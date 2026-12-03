@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 796,
+      "next_id": 797,
       "links": [
         {
           "id": 1,
@@ -7954,6 +7954,16 @@
           "title": "Office Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:39.662Z"
+        },
+        {
+          "id": 796,
+          "code": "0796",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/E2hvsTI2j7-senior-project-manager",
+          "url_hash": "4ae676ce824575101a79565d98d5dfefb819eb2b74cdacdcb1e20b0e476b44ea",
+          "title": "Senior Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:39.736Z"
         }
       ]
     }
