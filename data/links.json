@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 790,
+      "next_id": 791,
       "links": [
         {
           "id": 1,
@@ -7894,6 +7894,16 @@
           "title": "Head of Risk and Compliance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:39.205Z"
+        },
+        {
+          "id": 790,
+          "code": "0790",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DvwWVUaBpk-tax-compliance-accountant",
+          "url_hash": "78112ae9327b0e26fade378658227f729bc6c5b1a98007f2f5e18dcf01d793f3",
+          "title": "Tax compliance Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:39.276Z"
         }
       ]
     }
