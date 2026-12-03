@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 884,
+      "next_id": 885,
       "links": [
         {
           "id": 1,
@@ -8834,6 +8834,16 @@
           "title": "Coffee Department Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:46.457Z"
+        },
+        {
+          "id": 884,
+          "code": "0884",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/H9CTynqgNu-call-for-project-concept-note-proposal-funding-opportunities-in-smallholder-farmers-inclusive-projects-in-fruit-and-vegetable-sector",
+          "url_hash": "5daa039fa4ef393f9bd399b91f48e0818133188bc49b83fa5d67dd8a086c775b",
+          "title": "Call for Project Concept Note Proposal Funding Opportunities in Smallholder Farmers Inclusive Projec",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:46.536Z"
         }
       ]
     }
