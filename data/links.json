@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 693,
+      "next_id": 694,
       "links": [
         {
           "id": 1,
@@ -6924,6 +6924,16 @@
           "title": "FCSP Officer, Child Protection (Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:32.223Z"
+        },
+        {
+          "id": 693,
+          "code": "0693",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9nMOGvpTmx-finance-intern",
+          "url_hash": "37809d27d9b98c59d1b78e0dbe950d81a29a0b1dc7374811b210fa76f70707f5",
+          "title": "Finance Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:32.284Z"
         }
       ]
     }
