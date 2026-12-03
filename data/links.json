@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 386,
+      "next_id": 387,
       "links": [
         {
           "id": 1,
@@ -3854,6 +3854,16 @@
           "title": "Regional TB Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.906Z"
+        },
+        {
+          "id": 386,
+          "code": "0386",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/remote-call-agent-fresh-graduate-jobs-30-vacancies-f381913f",
+          "url_hash": "9e5796da8c333de2313877285430930faeb2d4dbb112339cc36ece7962e54ba4",
+          "title": "Remote Call Agent Fresh Graduate Jobs  – 30 Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.967Z"
         }
       ]
     }
