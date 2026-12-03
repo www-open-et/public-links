@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2049,
+      "next_id": 2050,
       "links": [
         {
           "id": 1,
@@ -20484,6 +20484,16 @@
           "title": "Production Manager – Furniture Manufacturing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:57.773Z"
+        },
+        {
+          "id": 2049,
+          "code": "2049",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yEbld76czO-documentation-officer-export",
+          "url_hash": "bc165e8177a0e6fc35b591d450988404c058acd807ec32e0f3d04b5961e0aaa9",
+          "title": "Documentation officer-Export",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:57.918Z"
         }
       ]
     }
