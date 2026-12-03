@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1217,
+      "next_id": 1218,
       "links": [
         {
           "id": 1,
@@ -12164,6 +12164,16 @@
           "title": "Assistant Veterinarian",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:15.848Z"
+        },
+        {
+          "id": 1217,
+          "code": "1217",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UfBeadNtW3-senior-welder",
+          "url_hash": "7ccb6cf49c2e3405c118e4a857f6a1934875adcf84bbd2cfb56f9e3b95a756f6",
+          "title": "Senior Welder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:15.949Z"
         }
       ]
     }
