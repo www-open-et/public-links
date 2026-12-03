@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 765,
+      "next_id": 766,
       "links": [
         {
           "id": 1,
@@ -7644,6 +7644,16 @@
           "title": "Call Center Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:37.343Z"
+        },
+        {
+          "id": 765,
+          "code": "0765",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CeyFE3KCes-tor-up-women-phase-i-graduates-tracer-study",
+          "url_hash": "ed4038d59f063d2a4928b4e79446090230b46222e127e1ecbd4d1416743c99e6",
+          "title": "TOR - UP-WOMEN PHASE I GRADUATES  TRACER STUDY",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:37.422Z"
         }
       ]
     }
