@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 409,
+      "next_id": 410,
       "links": [
         {
           "id": 1,
@@ -4084,6 +4084,16 @@
           "title": "Senior Warehouse Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.056Z"
+        },
+        {
+          "id": 409,
+          "code": "0409",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/service-quality-officer-5bc1a8f3",
+          "url_hash": "9421e615e58bfcb01a99091a523b2f83e484d9fb7d2b174311f3da5af1c32c41",
+          "title": "Service Quality Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.102Z"
         }
       ]
     }
