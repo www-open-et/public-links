@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 363,
+      "next_id": 364,
       "links": [
         {
           "id": 1,
@@ -3624,6 +3624,16 @@
           "title": "People and Culture Officer – HR Admin",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.806Z"
+        },
+        {
+          "id": 363,
+          "code": "0363",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/pharmaceutical-import-sales-logistics-coordinator-c50bc982",
+          "url_hash": "5efa53131e141a8138bf23d7ecac9c097dc78bc7ea9eed0dff666e776f6b7740",
+          "title": "Pharmaceutical Import Sales & Logistics Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.856Z"
         }
       ]
     }
