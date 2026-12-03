@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1101,
+      "next_id": 1102,
       "links": [
         {
           "id": 1,
@@ -11004,6 +11004,16 @@
           "title": "EV & Insurance Channel Development Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:04.997Z"
+        },
+        {
+          "id": 1101,
+          "code": "1101",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PryZVd99BY-senior-mine-planning-analyst",
+          "url_hash": "22840610e994e7e4d55a3248d360feab7c2985fbc5e4127c621ff67db86511a6",
+          "title": "Senior Mine Planning Analyst",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:05.086Z"
         }
       ]
     }
