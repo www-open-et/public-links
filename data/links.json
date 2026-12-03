@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1627,
+      "next_id": 1628,
       "links": [
         {
           "id": 1,
@@ -16264,6 +16264,16 @@
           "title": "Readvertised-Counseling Program Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:00.522Z"
+        },
+        {
+          "id": 1627,
+          "code": "1627",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/j9gpcYMOwO-office-engineer",
+          "url_hash": "9e5c5e03c81d070d23046e990be2be1ae68e91c28d702884a4155e7f6f0a0c3d",
+          "title": "Office Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:00.640Z"
         }
       ]
     }
