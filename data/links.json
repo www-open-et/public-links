@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1818,
+      "next_id": 1819,
       "links": [
         {
           "id": 1,
@@ -18174,6 +18174,16 @@
           "title": "Warehouse Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:24.364Z"
+        },
+        {
+          "id": 1818,
+          "code": "1818",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pzsQE5xTFj-sales-supervisor-upcountry",
+          "url_hash": "489b3a9704d88094cea7cce5644e7fb87f9a16391fb23d9b6096045f807cb4e9",
+          "title": "Sales Supervisor – Upcountry",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:24.476Z"
         }
       ]
     }
