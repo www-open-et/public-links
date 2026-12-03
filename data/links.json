@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1864,
+      "next_id": 1865,
       "links": [
         {
           "id": 1,
@@ -18634,6 +18634,16 @@
           "title": "Information Managment Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:30.222Z"
+        },
+        {
+          "id": 1864,
+          "code": "1864",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rUTpg3Mm3M-administrative-assistant",
+          "url_hash": "e9e5d8a16c2c24ec9da09ce8fbb6195ec33f7893d982206c04427d00e6fa5db4",
+          "title": "Administrative Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:30.355Z"
         }
       ]
     }
