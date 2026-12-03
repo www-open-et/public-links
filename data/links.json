@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 106,
+      "next_id": 107,
       "links": [
         {
           "id": 1,
@@ -1054,6 +1054,16 @@
           "title": "Office Support Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.245Z"
+        },
+        {
+          "id": 106,
+          "code": "0106",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSciFwRmKugpFtTF-Hnbf5-jGyPeK_haro9N2P4yiCKdeg33kw/viewform?usp=header",
+          "url_hash": "313535b03e9335308850f867a3d81f1213f364096ddcafa4f2dfef1d1765256a",
+          "title": "Junior Operator (Hawassa)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.285Z"
         }
       ]
     }
