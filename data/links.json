@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1853,
+      "next_id": 1854,
       "links": [
         {
           "id": 1,
@@ -18524,6 +18524,16 @@
           "title": "MHPSS Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:28.825Z"
+        },
+        {
+          "id": 1853,
+          "code": "1853",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/r8CWpqVZdk-production-quality-control-officer-wooden-furniture-manufacturing",
+          "url_hash": "c29a1a4d6e019c36ef3b86eefaa41b39b722e422d151db5a2b4040c5bab0bfea",
+          "title": "Production Quality Control Officer – Wooden Furniture Manufacturing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:28.955Z"
         }
       ]
     }
