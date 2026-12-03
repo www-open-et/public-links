@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1172,
+      "next_id": 1173,
       "links": [
         {
           "id": 1,
@@ -11714,6 +11714,16 @@
           "title": "Workshop Head (Hawassa)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:11.408Z"
+        },
+        {
+          "id": 1172,
+          "code": "1172",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SpAKoDa0tf-west-branch-sales-supervisor-jimma-re-vacant",
+          "url_hash": "00ae8b290e7192c40b8f97b027a15d97f7167ac9941801fc3e1130b4ec51139c",
+          "title": "Telegram & Social Media Operations Specialist -Re-Advertised Vacancy",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:11.513Z"
         }
       ]
     }
