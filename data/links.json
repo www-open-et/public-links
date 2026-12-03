@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2087,
+      "next_id": 2088,
       "links": [
         {
           "id": 1,
@@ -20864,6 +20864,16 @@
           "title": "Midwife Nurse Department: Health & Nutrition",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:03.057Z"
+        },
+        {
+          "id": 2087,
+          "code": "2087",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zNx0XlZjmt-furnas-operator",
+          "url_hash": "7e3649b78822b09e851221e24b2b9c3c32f162b6164387f122c55fb08591f05b",
+          "title": "Furnas Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:03.187Z"
         }
       ]
     }
