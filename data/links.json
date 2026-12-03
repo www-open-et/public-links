@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2017,
+      "next_id": 2018,
       "links": [
         {
           "id": 1,
@@ -20164,6 +20164,16 @@
           "title": "Senior Critical Care Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:51.048Z"
+        },
+        {
+          "id": 2017,
+          "code": "2017",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xANHnb1kZ4-business-development-coordinator",
+          "url_hash": "bf512e9e457d9efa9a7bbfa69274c22e79e40808672eb2be9da79f89cf5c7929",
+          "title": "Business Development Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:51.185Z"
         }
       ]
     }
