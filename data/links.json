@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1581,
+      "next_id": 1582,
       "links": [
         {
           "id": 1,
@@ -15804,6 +15804,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:54.989Z"
+        },
+        {
+          "id": 1581,
+          "code": "1581",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hr5QcwZqbM-hr-officer",
+          "url_hash": "24b82131e02a186cff960cb751fd0526e39311dbc78c6048a87d6c767841ef91",
+          "title": "HR Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:55.099Z"
         }
       ]
     }
