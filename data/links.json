@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 489,
+      "next_id": 490,
       "links": [
         {
           "id": 1,
@@ -4884,6 +4884,16 @@
           "title": "Registrar Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:19.391Z"
+        },
+        {
+          "id": 489,
+          "code": "0489",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1y22ak5dRn-social-media-marketing-expert",
+          "url_hash": "054d05f90bfb19dc3b29a1564a755ad25c19399b69ea7035dbc2c0d96ee849d0",
+          "title": "Social Media Marketing Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:19.445Z"
         }
       ]
     }
