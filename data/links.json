@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 627,
+      "next_id": 628,
       "links": [
         {
           "id": 1,
@@ -6264,6 +6264,16 @@
           "title": "Child Protection and Violence Against Women and Girls Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:27.848Z"
+        },
+        {
+          "id": 627,
+          "code": "0627",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7MbBwEyrL4-hr-intern",
+          "url_hash": "23af2f4466cdf8d17b9e2a1efccbbf27f616f903e39c1af719be0272f2aa9975",
+          "title": "HR Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:27.909Z"
         }
       ]
     }
