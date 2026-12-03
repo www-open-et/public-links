@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1487,
+      "next_id": 1488,
       "links": [
         {
           "id": 1,
@@ -14864,6 +14864,16 @@
           "title": "Junior Battery Swapper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:44.207Z"
+        },
+        {
+          "id": 1487,
+          "code": "1487",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/e8MjwB111y-general-manager",
+          "url_hash": "841f951f6381c8a28168ec3086870947cd0a12bbd80aa454dc9129a9e954096d",
+          "title": "General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:44.316Z"
         }
       ]
     }
