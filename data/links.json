@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1760,
+      "next_id": 1761,
       "links": [
         {
           "id": 1,
@@ -17594,6 +17594,16 @@
           "title": "Medical Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:16.961Z"
+        },
+        {
+          "id": 1760,
+          "code": "1760",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nx2i2QJF9C-senior-general-accountant",
+          "url_hash": "cda0a6a48e622cf94848064322e0b42b4d78c5ac32da488774bf1ccb2c059cf5",
+          "title": "Senior General Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:17.076Z"
         }
       ]
     }
