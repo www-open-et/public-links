@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1874,
+      "next_id": 1875,
       "links": [
         {
           "id": 1,
@@ -18734,6 +18734,16 @@
           "title": "General Mechanics",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:31.490Z"
+        },
+        {
+          "id": 1874,
+          "code": "1874",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rkJEb5j0vT-re-advertisement-project-facilitation-officer-training-and-workforce-development",
+          "url_hash": "3013b80253ed99c80f9328b0af863aec9f8671b5ecb18ff7e8004eea3c7e7880",
+          "title": "Re-Advertisement Project Facilitation Officer-Training and Workforce Development",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:31.636Z"
         }
       ]
     }
