@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1485,
+      "next_id": 1486,
       "links": [
         {
           "id": 1,
@@ -14844,6 +14844,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:43.991Z"
+        },
+        {
+          "id": 1485,
+          "code": "1485",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/e5CYfqnQNT-hr-administration-officer",
+          "url_hash": "975dbf42b4b3cac3143a3b1bc46ccc6341cc90cf7912024ed34fc42821f05b5f",
+          "title": "HR & Administration Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:44.097Z"
         }
       ]
     }
