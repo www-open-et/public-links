@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 907,
+      "next_id": 908,
       "links": [
         {
           "id": 1,
@@ -9064,6 +9064,16 @@
           "title": "Senior DevOps Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:48.228Z"
+        },
+        {
+          "id": 907,
+          "code": "0907",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/I1Ymz3YzQc-building-finishing-foreman",
+          "url_hash": "60305ac116a9c1eff70a13f043cc2aca62a5421eedded36f926ea86d1aa58b60",
+          "title": "Building Finishing Foreman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:48.305Z"
         }
       ]
     }
