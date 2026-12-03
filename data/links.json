@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 385,
+      "next_id": 386,
       "links": [
         {
           "id": 1,
@@ -3844,6 +3844,16 @@
           "title": "Real Estate Sales Professional",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.854Z"
+        },
+        {
+          "id": 385,
+          "code": "0385",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/regional-tb-advisor-afde7a6d",
+          "url_hash": "4e94fd479bc696dcae69630201bcdca9c74161f0e62d656cc29b5d88ec127c7c",
+          "title": "Regional TB Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.906Z"
         }
       ]
     }
