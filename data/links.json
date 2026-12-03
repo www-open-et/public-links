@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 801,
+      "next_id": 802,
       "links": [
         {
           "id": 1,
@@ -8004,6 +8004,16 @@
           "title": "Operation Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:40.041Z"
+        },
+        {
+          "id": 801,
+          "code": "0801",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EAB0eKuOGf-executive-assistant-management-coordinator",
+          "url_hash": "3eee1788f2a570f8279be5c625817ac77a69b4c96ddaff0ced7ad120714bc73b",
+          "title": "Executive Assistant & Management Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:40.115Z"
         }
       ]
     }
