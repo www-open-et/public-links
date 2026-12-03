@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 474,
+      "next_id": 475,
       "links": [
         {
           "id": 1,
@@ -4734,6 +4734,16 @@
           "title": "Senior Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.548Z"
+        },
+        {
+          "id": 474,
+          "code": "0474",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1Em8jN0gje-procurement-officer",
+          "url_hash": "a09ee8d69d574d5e1b98ae01a31e986031bdff6d7b761210536760ddcc71155b",
+          "title": "procurement officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.604Z"
         }
       ]
     }
