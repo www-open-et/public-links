@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1405,
+      "next_id": 1406,
       "links": [
         {
           "id": 1,
@@ -14044,6 +14044,16 @@
           "title": "Family and Community Strengthening Project Coordinator (FCSP Coordinator, Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:35.080Z"
+        },
+        {
+          "id": 1405,
+          "code": "1405",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bInOpmLTxR-operation-manager",
+          "url_hash": "5a8a4efe694b5215f649a1d13350b27e286edb643c37fc488a52b1a13ecd78ff",
+          "title": "Operation Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:35.179Z"
         }
       ]
     }
