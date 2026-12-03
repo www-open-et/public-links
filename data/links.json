@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 250,
+      "next_id": 251,
       "links": [
         {
           "id": 1,
@@ -2494,6 +2494,16 @@
           "title": "Digital Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.791Z"
+        },
+        {
+          "id": 250,
+          "code": "0250",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/digital-marketing-officer-d7ed5363",
+          "url_hash": "9ed0336899660d2a52ec85e5cb62aad03d0dc3b4d4e30c0532c9251f5193e041",
+          "title": "Digital Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.839Z"
         }
       ]
     }
