@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 390,
+      "next_id": 391,
       "links": [
         {
           "id": 1,
@@ -3894,6 +3894,16 @@
           "title": "Risk Management Officer – Awash Capital S.C. Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.118Z"
+        },
+        {
+          "id": 390,
+          "code": "0390",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/route-planning-officer-9276193b",
+          "url_hash": "12c9a87d30368ba941a48a58aa177811e58386feee694f1b2fc7a5472b16fc3c",
+          "title": "Route Planning Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:14.163Z"
         }
       ]
     }
