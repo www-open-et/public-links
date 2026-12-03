@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1251,
+      "next_id": 1252,
       "links": [
         {
           "id": 1,
@@ -12504,6 +12504,16 @@
           "title": "Production Helper (PCI)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:19.202Z"
+        },
+        {
+          "id": 1251,
+          "code": "1251",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VpI0mUmgdM-brace-technician",
+          "url_hash": "6f4adc44d1435e44025a3bde546adcbf407f4e7a4f2f9e29e627a3a3ffb699c4",
+          "title": "Brace Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:19.310Z"
         }
       ]
     }
