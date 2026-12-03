@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 233,
+      "next_id": 234,
       "links": [
         {
           "id": 1,
@@ -2324,6 +2324,16 @@
           "title": "Cook",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.086Z"
+        },
+        {
+          "id": 233,
+          "code": "0233",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/cooperative-bank-of-oromia-job-vacancies-2026-5-positions-0499e6ad",
+          "url_hash": "4c28b18aaf7117b1db4e5ccdadc140b702eae45212e27d6bf8f047623a988cba",
+          "title": "Cooperative Bank of Oromia Job Vacancies 2026 (5 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.134Z"
         }
       ]
     }
