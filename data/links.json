@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2092,
+      "next_id": 2093,
       "links": [
         {
           "id": 1,
@@ -20914,6 +20914,16 @@
           "title": "Senior IT Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:03.725Z"
+        },
+        {
+          "id": 2092,
+          "code": "2092",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zVmKIf7GKa-senior-procurement-officer",
+          "url_hash": "068fae937c113001fb2d49b3e392789dc09cbc97a4122a3992f4ddc138eb1ec3",
+          "title": "Senior Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:03.861Z"
         }
       ]
     }
