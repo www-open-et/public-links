@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 989,
+      "next_id": 990,
       "links": [
         {
           "id": 1,
@@ -9884,6 +9884,16 @@
           "title": "Sales and Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:55.318Z"
+        },
+        {
+          "id": 989,
+          "code": "0989",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/L5iXlbDFve-junior-finance-officer",
+          "url_hash": "fa9b9ff6c2e812987819a86799b22154fb8a565fd940c1e2887a238fea13ab3d",
+          "title": "Junior Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:55.397Z"
         }
       ]
     }
