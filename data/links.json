@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1724,
+      "next_id": 1725,
       "links": [
         {
           "id": 1,
@@ -17234,6 +17234,16 @@
           "title": "Excavator operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:12.686Z"
+        },
+        {
+          "id": 1724,
+          "code": "1724",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mTsQPGyRxt-exploration-manager",
+          "url_hash": "d0ad3c58c6ef917379dcd160e5a2fb07dd1e0149a0d57a6ca868afe8f711aedd",
+          "title": "Exploration Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:12.817Z"
         }
       ]
     }
