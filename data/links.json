@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 739,
+      "next_id": 740,
       "links": [
         {
           "id": 1,
@@ -7384,6 +7384,16 @@
           "title": "Chief Executive Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:35.461Z"
+        },
+        {
+          "id": 739,
+          "code": "0739",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Bn6ol5IT1N-principal-attorney-credit-department",
+          "url_hash": "3d0f7dfd88c4b493e846f3f3a27608fc372dd78a0fb8753e673a76a73e3ee2f5",
+          "title": "Principal Attorney (Credit Department)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:35.537Z"
         }
       ]
     }
