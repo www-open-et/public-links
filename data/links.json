@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1382,
+      "next_id": 1383,
       "links": [
         {
           "id": 1,
@@ -13814,6 +13814,16 @@
           "title": "Loader operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:32.598Z"
+        },
+        {
+          "id": 1382,
+          "code": "1382",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/aacqzR81Mn-hr-manager-kuriftu-bishoftu-resort",
+          "url_hash": "b33f7f13e4f8467299ebbeee61519a64f67e7f62f640672d3595ab9da634ff19",
+          "title": "HR MANAGER – KURIFTU BISHOFTU RESORT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:32.707Z"
         }
       ]
     }
