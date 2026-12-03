@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1906,
+      "next_id": 1907,
       "links": [
         {
           "id": 1,
@@ -19054,6 +19054,16 @@
           "title": "Digital Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:35.771Z"
+        },
+        {
+          "id": 1906,
+          "code": "1906",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/t5ItumiCvc-education-project-officer-epo",
+          "url_hash": "1618814f9e9ed604e54cbd95afd0c1518c7709c8632494ad4fc15483e94a4047",
+          "title": "Education Project Officer (EPO)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:35.892Z"
         }
       ]
     }
