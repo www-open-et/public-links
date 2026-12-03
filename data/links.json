@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2273,
+      "next_id": 2274,
       "links": [
         {
           "id": 1,
@@ -22724,6 +22724,16 @@
           "title": "Sales Executive - Protective Coatings",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:29.259Z"
+        },
+        {
+          "id": 2273,
+          "code": "2273",
+          "business": "kbjobs",
+          "url": "https://lnkd.in/eFBxy-sc",
+          "url_hash": "5a64d44b8f6bd772c38424be9cc6c4d66102938a1f2eebd0ac7c08dc68d1eef8",
+          "title": "Customer Service / Call Center Agent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:29.410Z"
         }
       ]
     }
