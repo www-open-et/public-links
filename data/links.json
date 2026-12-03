@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 134,
+      "next_id": 135,
       "links": [
         {
           "id": 1,
@@ -1334,6 +1334,16 @@
           "title": "SENIOR ACCOUNTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.252Z"
+        },
+        {
+          "id": 134,
+          "code": "0134",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeMwmBCTwAAhjpoP9YEH5lYrD_narkexokyI_658Fgu0YR5qQ/viewform",
+          "url_hash": "969f4d424b5aa2b8404a2a0af44163aa98fdb96997f2aa49ce06e0466f591e57",
+          "title": "Senior Project Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.294Z"
         }
       ]
     }
