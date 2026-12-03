@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1359,
+      "next_id": 1360,
       "links": [
         {
           "id": 1,
@@ -13584,6 +13584,16 @@
           "title": "Area Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:30.148Z"
+        },
+        {
+          "id": 1359,
+          "code": "1359",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZhaYFTB3TU-material-laboratory-technician-level-i",
+          "url_hash": "5dd3856c291860c535d13a7271c280c55f5eb99ccc30c334fbbb9d64866291d8",
+          "title": "Material Laboratory Technician Level I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:30.269Z"
         }
       ]
     }
