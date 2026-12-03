@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 950,
+      "next_id": 951,
       "links": [
         {
           "id": 1,
@@ -9494,6 +9494,16 @@
           "title": "Import Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:52.227Z"
+        },
+        {
+          "id": 950,
+          "code": "0950",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JlqHsXm3c1-senior-risk-and-compliance",
+          "url_hash": "c8b492a2286f6a80bce72ba29061910c136141f6a8927c0789b23eadb6852023",
+          "title": "Senior Risk and Compliance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:52.302Z"
         }
       ]
     }
