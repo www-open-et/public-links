@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2237,
+      "next_id": 2238,
       "links": [
         {
           "id": 1,
@@ -22364,6 +22364,16 @@
           "title": "Quality Assurance Lead (Bishoftu)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:24.008Z"
+        },
+        {
+          "id": 2237,
+          "code": "2237",
+          "business": "kbjobs",
+          "url": "https://https//careers.icrc.org/",
+          "url_hash": "bc4ceb5504319238b2754f1d1b7bb8e04703a82cb5e4aa86f6e46b0325c2cbfe",
+          "title": "Truck Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:24.141Z"
         }
       ]
     }
