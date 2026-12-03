@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 381,
+      "next_id": 382,
       "links": [
         {
           "id": 1,
@@ -3804,6 +3804,16 @@
           "title": "Protection from Violence (PfV) Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.665Z"
+        },
+        {
+          "id": 381,
+          "code": "0381",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/quality-controller-6847be0a",
+          "url_hash": "2c64fd08c9a1daac625b919a4e29dfce26e4cc36af657bd8ea9f8b96ae67c78c",
+          "title": "Quality Controller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.709Z"
         }
       ]
     }
