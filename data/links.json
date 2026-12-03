@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2353,
+      "next_id": 2354,
       "links": [
         {
           "id": 1,
@@ -23524,6 +23524,16 @@
           "title": "People and Culture (Human Resource) Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:41.031Z"
+        },
+        {
+          "id": 2353,
+          "code": "2353",
+          "business": "kbjobs",
+          "url": "https://vso2.my.salesforce-sites.com/VsoRoleBoard?RoleCountry=a1NP3000005Go9FMAS",
+          "url_hash": "84532573730f6661eb38a8bdf8a623ebca6d07e63ce03de5f8f410ddc3f6eaa2",
+          "title": "Monitoring, Evaluation, Accountability, Research, and Learning (MEARL) Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:41.195Z"
         }
       ]
     }
