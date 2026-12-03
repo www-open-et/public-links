@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 902,
+      "next_id": 903,
       "links": [
         {
           "id": 1,
@@ -9014,6 +9014,16 @@
           "title": "Band Building  Assistant Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:47.833Z"
+        },
+        {
+          "id": 902,
+          "code": "0902",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HoescAPEMk-sr-hr-administration-officer-i",
+          "url_hash": "f3ea00c90bfcc9de200aeb5d9fc3f2b7f6427a102bb38f79aecf3b0745a6240c",
+          "title": "Sr. HR Administration Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:47.913Z"
         }
       ]
     }
