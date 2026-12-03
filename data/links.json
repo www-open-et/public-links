@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 41,
+      "next_id": 42,
       "links": [
         {
           "id": 1,
@@ -404,6 +404,16 @@
           "title": "IT Infrastructure & Cyber Security Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.073Z"
+        },
+        {
+          "id": 41,
+          "code": "0041",
+          "business": "kbjobs",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2069&company=dashenbank",
+          "url_hash": "084a12d01de8309b3ebc25d3159af7074f17d3c005fb6ad9e772474ce68d7aa4",
+          "title": "Dashen Bank Job Vacancies 2026 – 4 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.106Z"
         }
       ]
     }
