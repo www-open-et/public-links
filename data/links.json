@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 283,
+      "next_id": 284,
       "links": [
         {
           "id": 1,
@@ -2824,6 +2824,16 @@
           "title": "Front Desk Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.223Z"
+        },
+        {
+          "id": 283,
+          "code": "0283",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/general-practitioner-medical-doctor-job-fe268f54",
+          "url_hash": "73fe2f8db42440c6ee57a9d7bdaf3e2015f72742791e4a7f4e93417ba3d4efbc",
+          "title": "General Practitioner (Medical Doctor) Job",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.269Z"
         }
       ]
     }
