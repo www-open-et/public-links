@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 937,
+      "next_id": 938,
       "links": [
         {
           "id": 1,
@@ -9364,6 +9364,16 @@
           "title": "ሲኒየር መካኒክ ኦፕሬተር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:51.256Z"
+        },
+        {
+          "id": 937,
+          "code": "0937",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/J7HtMtaIeD-x-ray-techniciantechnologist",
+          "url_hash": "749df7c9b86c73bb3e7553415aac832c99a51bebc5b0f618fa03c3c879cbb4a4",
+          "title": "X-ray Technician/Technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:51.331Z"
         }
       ]
     }
