@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1971,
+      "next_id": 1972,
       "links": [
         {
           "id": 1,
@@ -19704,6 +19704,16 @@
           "title": "Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:44.354Z"
+        },
+        {
+          "id": 1971,
+          "code": "1971",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vgbziUzWRC-sales-officers",
+          "url_hash": "0fc00c42854be7b1f70c62e392e4b37fcd6f2951df90dc0a44e86e1bd38a9781",
+          "title": "Sales Officers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:44.500Z"
         }
       ]
     }
