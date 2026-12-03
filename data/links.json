@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2119,
+      "next_id": 2120,
       "links": [
         {
           "id": 1,
@@ -21184,6 +21184,16 @@
           "title": "Program Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:07.383Z"
+        },
+        {
+          "id": 2119,
+          "code": "2119",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=7LiczSHmKkeXmlSatbokcO3sltrh3UpBpQAHIecpn-lUQVpTSjJFQ05ET0pZQTlZWFJSNkhSTk0wUi4u",
+          "url_hash": "51d2e5ebe7547d664a2967cce603d21da2d79b38bd7278908483b06405b8434c",
+          "title": "English to Sidaamu Afoo Translator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:07.535Z"
         }
       ]
     }
