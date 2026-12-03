@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1150,
+      "next_id": 1151,
       "links": [
         {
           "id": 1,
@@ -11494,6 +11494,16 @@
           "title": "Junior General Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:09.321Z"
+        },
+        {
+          "id": 1150,
+          "code": "1150",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RwK9HqH2ye-driver",
+          "url_hash": "806be7f1c2919c2cf48f980ffc4bd611284590ff352e25694b134e08ddc74d2f",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:09.420Z"
         }
       ]
     }
