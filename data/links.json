@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1116,
+      "next_id": 1117,
       "links": [
         {
           "id": 1,
@@ -11154,6 +11154,16 @@
           "title": "Graphics Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:06.312Z"
+        },
+        {
+          "id": 1116,
+          "code": "1116",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QcSMUZupVi-branch-business-relationship-manager-rmsme-for-meki-branch",
+          "url_hash": "2ab71063cb754602d1a98894315010230c363b4200a3081fc5f15420250059e3",
+          "title": "Branch Business Relationship Manager - RMSME for Meki Branch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:06.404Z"
         }
       ]
     }
