@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1447,
+      "next_id": 1448,
       "links": [
         {
           "id": 1,
@@ -14464,6 +14464,16 @@
           "title": "Community Facilitator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:39.694Z"
+        },
+        {
+          "id": 1447,
+          "code": "1447",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/csHiVGMF5m-bid-for-supply-polythene-tube",
+          "url_hash": "742e76d2af0bb807b0c5019e28c2fc9d87dc395daa682798ab81801773222ac5",
+          "title": "BID for Supply : Polythene Tube",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:39.798Z"
         }
       ]
     }
