@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 535,
+      "next_id": 536,
       "links": [
         {
           "id": 1,
@@ -5344,6 +5344,16 @@
           "title": "Community Health Worker (CHW)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:22.068Z"
+        },
+        {
+          "id": 535,
+          "code": "0535",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3uvOMy8fEy-earth-moving-machinery-mechanic",
+          "url_hash": "bebafd995660402b8b16c671abf6fc7b7d7f7e208213152fe2eecf7b99ce8185",
+          "title": "Earth Moving Machinery Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:22.135Z"
         }
       ]
     }
