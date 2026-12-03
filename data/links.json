@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2380,
+      "next_id": 2381,
       "links": [
         {
           "id": 1,
@@ -23794,6 +23794,16 @@
           "title": "Finance and Economy Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:45.281Z"
+        },
+        {
+          "id": 2380,
+          "code": "2380",
+          "business": "kbjobs",
+          "url": "https://www.arc-africa.org/",
+          "url_hash": "9a8db76b385ef6428cd57f857c9b30f59f6471b1b086601128d7f9299baf0e32",
+          "title": "Project Officers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:45.440Z"
         }
       ]
     }
