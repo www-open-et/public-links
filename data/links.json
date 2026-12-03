@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1644,
+      "next_id": 1645,
       "links": [
         {
           "id": 1,
@@ -16434,6 +16434,16 @@
           "title": "Transport Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:02.988Z"
+        },
+        {
+          "id": 1644,
+          "code": "1644",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jnYtYOtcaZ-administrative-assistant",
+          "url_hash": "5443d9f6b8d5a9a57ae3a98737c7c5af1991a1bfac9a5ffda3a2f00554c7a9c7",
+          "title": "Administrative Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:03.111Z"
         }
       ]
     }
