@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 185,
+      "next_id": 186,
       "links": [
         {
           "id": 1,
@@ -1844,6 +1844,16 @@
           "title": "9 Job Vacancies at ASER Construction",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.161Z"
+        },
+        {
+          "id": 185,
+          "code": "0185",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/9-job-vacancies-at-berhan-insurance-s-c-november-2026-c2d759d1",
+          "url_hash": "4b931803744d996704f11a5884f678cc483880e150959e3f2b99da5785cb43fe",
+          "title": "9 Job Vacancies at Berhan Insurance S.C. – November 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.200Z"
         }
       ]
     }
