@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2173,
+      "next_id": 2174,
       "links": [
         {
           "id": 1,
@@ -21724,6 +21724,16 @@
           "title": "Project Financing, Cost Planning & Controlling Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:14.790Z"
+        },
+        {
+          "id": 2173,
+          "code": "2173",
+          "business": "kbjobs",
+          "url": "https://forms.gle/NumkDCCXpbSfejMA7",
+          "url_hash": "6d31ee9040b314dbe19fb35288c7358ac33957afa58630189a542db682fec6ed",
+          "title": "Senior Chef",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:14.939Z"
         }
       ]
     }
