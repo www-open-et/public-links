@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2335,
+      "next_id": 2336,
       "links": [
         {
           "id": 1,
@@ -23344,6 +23344,16 @@
           "title": "Data Protection Officer (DPO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:38.267Z"
+        },
+        {
+          "id": 2335,
+          "code": "2335",
+          "business": "kbjobs",
+          "url": "https://talent.sage.hr/jobs/94e62386-310d-417d-8d32-838279ec6cdb",
+          "url_hash": "d02b2a5389a4a89c726ad8ea4cf38ae8f16c40ed799c39b9b8a5556ea5081210",
+          "title": "Readvertised-Counseling Program Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:38.423Z"
         }
       ]
     }
