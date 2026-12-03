@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1343,
+      "next_id": 1344,
       "links": [
         {
           "id": 1,
@@ -13424,6 +13424,16 @@
           "title": "Executive Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:28.500Z"
+        },
+        {
+          "id": 1343,
+          "code": "1343",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZG2q1qp13g-senior-real-estate-sales-agent",
+          "url_hash": "84df58f32598df5574d7e9d52b29eb57e5705329cc6cd00587b296a42511d64d",
+          "title": "Senior Real Estate Sales Agent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:28.604Z"
         }
       ]
     }
