@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1877,
+      "next_id": 1878,
       "links": [
         {
           "id": 1,
@@ -18764,6 +18764,16 @@
           "title": "Civil Engineer (QA-QC Engineer)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:31.882Z"
+        },
+        {
+          "id": 1877,
+          "code": "1877",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rpGkRVOa86-civil-enginer",
+          "url_hash": "24fbc9c6b77a7daf9eea3f734fc10d145b151017b3a5bae0f404f43100bf5f5c",
+          "title": "Civil Enginer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:32.007Z"
         }
       ]
     }
