@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 700,
+      "next_id": 701,
       "links": [
         {
           "id": 1,
@@ -6994,6 +6994,16 @@
           "title": "Sales manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:32.678Z"
+        },
+        {
+          "id": 700,
+          "code": "0700",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/A00XAnS6hc-general-mechanic-great-abyssinia-plc",
+          "url_hash": "95969ee33795bde995582ad8851dfd2f21cc584e19ef15d5dc7335af94cca290",
+          "title": "General Mechanic - Great Abyssinia PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:32.760Z"
         }
       ]
     }
