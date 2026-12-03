@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 899,
+      "next_id": 900,
       "links": [
         {
           "id": 1,
@@ -8984,6 +8984,16 @@
           "title": "Logistics Officers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:47.601Z"
+        },
+        {
+          "id": 899,
+          "code": "0899",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HjKyH2TxdE-program-assistant",
+          "url_hash": "1624b2440dffe2cdb2ede0e7c66a1e92f2b31a97879ec65dc600e7271a6c01ac",
+          "title": "Program Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:47.679Z"
         }
       ]
     }
