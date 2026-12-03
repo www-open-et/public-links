@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 380,
+      "next_id": 381,
       "links": [
         {
           "id": 1,
@@ -3794,6 +3794,16 @@
           "title": "Project Officer – Future4Binti Project Job",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.617Z"
+        },
+        {
+          "id": 380,
+          "code": "0380",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/protection-from-violence-pfv-project-manager-b4485287",
+          "url_hash": "d52b3406dc843242310249d77db49bf8e09e3c4cd547cb0e545b6c13ab65b638",
+          "title": "Protection from Violence (PfV) Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.665Z"
         }
       ]
     }
