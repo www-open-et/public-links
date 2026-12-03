@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1338,
+      "next_id": 1339,
       "links": [
         {
           "id": 1,
@@ -13374,6 +13374,16 @@
           "title": "Finance and Control Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:27.989Z"
+        },
+        {
+          "id": 1338,
+          "code": "1338",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Z1cmIjquQT-track-mounted-concrete-pump-operator-and-driver",
+          "url_hash": "76a422b30a2de60a718ceb37cfb333c07786b936ccf8b1a9e61e20b114690a1f",
+          "title": "track mounted concrete pump   operator and driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:28.094Z"
         }
       ]
     }
