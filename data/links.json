@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 145,
+      "next_id": 146,
       "links": [
         {
           "id": 1,
@@ -1444,6 +1444,16 @@
           "title": "IT, Technology and Software Engineering Jobs – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.655Z"
+        },
+        {
+          "id": 145,
+          "code": "0145",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfe-Jdsul-566qI4izA-WrHSsRKsulRfZjync_4ISaLgM6TkQ/viewform",
+          "url_hash": "529e76e6e100abef9f9efa3c98823ed2e19e720013b0434f3c9ebeee78d23f20",
+          "title": "Executive Personal Assistance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.689Z"
         }
       ]
     }
