@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1113,
+      "next_id": 1114,
       "links": [
         {
           "id": 1,
@@ -11124,6 +11124,16 @@
           "title": "Office Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:06.058Z"
+        },
+        {
+          "id": 1113,
+          "code": "1113",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QX63f4IeFq-planning-distribution-manager",
+          "url_hash": "f59c0905e335d7bb5c8591e009d900d7ea9c82931ce6125d0b7cbd8b23b74bc9",
+          "title": "Planning & Distribution Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:06.139Z"
         }
       ]
     }
