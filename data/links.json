@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 774,
+      "next_id": 775,
       "links": [
         {
           "id": 1,
@@ -7734,6 +7734,16 @@
           "title": "Site Foreman – Building Construction",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:37.976Z"
+        },
+        {
+          "id": 774,
+          "code": "0774",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DKSupyZRqT-regional-immunization-his-specialist-consultant",
+          "url_hash": "d889926f70be38c1090b18c68a53d51516bb85a44cdca0634705adb9795af901",
+          "title": "Regional Immunization HIS specialist – Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:38.044Z"
         }
       ]
     }
