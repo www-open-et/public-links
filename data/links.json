@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 768,
+      "next_id": 769,
       "links": [
         {
           "id": 1,
@@ -7674,6 +7674,16 @@
           "title": "Junior Furniture Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:37.571Z"
+        },
+        {
+          "id": 768,
+          "code": "0768",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Cv11Y53kfL-reception",
+          "url_hash": "ca484d5a6f585b135630ec57fc2072857ec72384747e47c71a2ce444ebeba579",
+          "title": "Reception",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:37.640Z"
         }
       ]
     }
