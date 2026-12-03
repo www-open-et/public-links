@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 697,
+      "next_id": 698,
       "links": [
         {
           "id": 1,
@@ -6964,6 +6964,16 @@
           "title": "Excavator Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:32.480Z"
+        },
+        {
+          "id": 697,
+          "code": "0697",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9wkdy9vaPl-general-manager",
+          "url_hash": "a11c29e7e215f6c3241e50c033b4fb6f7f61cb177ba4cabdca2ee03b1a97fc41",
+          "title": "General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:32.543Z"
         }
       ]
     }
