@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2128,
+      "next_id": 2129,
       "links": [
         {
           "id": 1,
@@ -21274,6 +21274,16 @@
           "title": "Data Collectors - Quantitative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:08.607Z"
+        },
+        {
+          "id": 2128,
+          "code": "2128",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/r/Dg6iHB6416?origin=lprLink",
+          "url_hash": "b25ffd2a1b187523e137c529df028e83b30678e19ddd8500ae18797dbf61af9f",
+          "title": "Account Developer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:08.747Z"
         }
       ]
     }
