@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1189,
+      "next_id": 1190,
       "links": [
         {
           "id": 1,
@@ -11884,6 +11884,16 @@
           "title": "Senior Laboratory Technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:13.103Z"
+        },
+        {
+          "id": 1189,
+          "code": "1189",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TZehOu4lq4-hse-engineer-manager",
+          "url_hash": "4c47e568ef9e22f75a3a685a099f4cb7f773b72bd43d0603a09a03cff1591d61",
+          "title": "HSE ENGINEER / MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:13.200Z"
         }
       ]
     }
