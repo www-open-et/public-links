@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2334,
+      "next_id": 2335,
       "links": [
         {
           "id": 1,
@@ -23334,6 +23334,16 @@
           "title": "Brace Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:38.093Z"
+        },
+        {
+          "id": 2334,
+          "code": "2334",
+          "business": "kbjobs",
+          "url": "https://talent.sage.hr/jobs/4e115f6b-2219-4e37-9a2e-5b16b419bf5b",
+          "url_hash": "f96b26c6afb5c48563ac937db1d936c2a55e64fc779a39469fe8b81df64ad64b",
+          "title": "Data Protection Officer (DPO)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:38.267Z"
         }
       ]
     }
