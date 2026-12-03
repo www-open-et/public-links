@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 92,
+      "next_id": 93,
       "links": [
         {
           "id": 1,
@@ -914,6 +914,16 @@
           "title": "Invitation for Consultancy Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:01.716Z"
+        },
+        {
+          "id": 92,
+          "code": "0092",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/document/d/1bk8P_aGCYOO6Q0cUmUG9wdxWltIoEDFv/edit",
+          "url_hash": "c4cb8bc7ea1d11c748eb57f3f64263725003fcb467c008c25dcb63498b8233dc",
+          "title": "Project Technical Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:01.751Z"
         }
       ]
     }
