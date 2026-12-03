@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1327,
+      "next_id": 1328,
       "links": [
         {
           "id": 1,
@@ -13264,6 +13264,16 @@
           "title": "English Language Learner (ELL) Support Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:26.868Z"
+        },
+        {
+          "id": 1327,
+          "code": "1327",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Yit9SW1LwO-receptionist-3-positions-for-kazanchis-and-kilinto-ipdc-branches",
+          "url_hash": "fb58c064a0b402551ca59d35b69cfae068a51fb23c1f619d0b426f4500e59473",
+          "title": "Receptionist – 3 Positions (for Kazanchis and Kilinto IPDC Branches)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:26.970Z"
         }
       ]
     }
