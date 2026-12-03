@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 462,
+      "next_id": 463,
       "links": [
         {
           "id": 1,
@@ -4614,6 +4614,16 @@
           "title": "Production Section Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:17.881Z"
+        },
+        {
+          "id": 462,
+          "code": "0462",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0uBC1JXABh-senior-body-man",
+          "url_hash": "1ab42ff7e9d1472f7732e4fcf9e058dd456927b94ce4c7d6fcace2371bfe9a29",
+          "title": "Senior Body Man",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:17.937Z"
         }
       ]
     }
