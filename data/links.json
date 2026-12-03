@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1945,
+      "next_id": 1946,
       "links": [
         {
           "id": 1,
@@ -19444,6 +19444,16 @@
           "title": "Junior IT Support",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:40.932Z"
+        },
+        {
+          "id": 1945,
+          "code": "1945",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ufeuckxvEG-management-and-administration-officer",
+          "url_hash": "eecf84f7390007d0eb1431071f53b68228ca7fd5ca598dc4c8a9da7d4bf813df",
+          "title": "Management and Administration Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:41.066Z"
         }
       ]
     }
