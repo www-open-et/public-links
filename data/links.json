@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 468,
+      "next_id": 469,
       "links": [
         {
           "id": 1,
@@ -4674,6 +4674,16 @@
           "title": "Junior Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.202Z"
+        },
+        {
+          "id": 468,
+          "code": "0468",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/18VktIDCrL-social-media-manager",
+          "url_hash": "af9099dd595dd9c1ba00b2923e609e23af8bec75014a1382acc6c3fd10070478",
+          "title": "Social Media Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.256Z"
         }
       ]
     }
