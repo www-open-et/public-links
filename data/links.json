@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 559,
+      "next_id": 560,
       "links": [
         {
           "id": 1,
@@ -5584,6 +5584,16 @@
           "title": "Radiology Technical Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:23.519Z"
+        },
+        {
+          "id": 559,
+          "code": "0559",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4eNDvXoc0J-mhnt-midwife-for-roster",
+          "url_hash": "ab571e0e5f5dbbdb69c545e09fca4d80146317212b41a5dd9ab54ce1915c38dc",
+          "title": "MHNT Midwife_ for Roster",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:23.592Z"
         }
       ]
     }
