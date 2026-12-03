@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1938,
+      "next_id": 1939,
       "links": [
         {
           "id": 1,
@@ -19374,6 +19374,16 @@
           "title": "PROGRAMME AND IMPACT OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:40.007Z"
+        },
+        {
+          "id": 1938,
+          "code": "1938",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uUkn9T8sI3-hatchery-officer",
+          "url_hash": "8316fb96a77c5af5677a90c00355774bc9af6b9fe7342a22316cfb6c2403a672",
+          "title": "Hatchery Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:40.139Z"
         }
       ]
     }
