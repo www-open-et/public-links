@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1500,
+      "next_id": 1501,
       "links": [
         {
           "id": 1,
@@ -14994,6 +14994,16 @@
           "title": "FINANCE MANAGER - On behalf Of Ekos Steel Manufacturing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:45.655Z"
+        },
+        {
+          "id": 1500,
+          "code": "1500",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/emgbVw6FsT-manager-construction-property-maintenance-management",
+          "url_hash": "0a8e505a78c2c6af47eb83c13ef799079c31af97df3cdf2ad1a9058ed748f1db",
+          "title": "Manager, construction, Property & Maintenance Management",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:45.778Z"
         }
       ]
     }
