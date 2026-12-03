@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2267,
+      "next_id": 2268,
       "links": [
         {
           "id": 1,
@@ -22664,6 +22664,16 @@
           "title": "CPiE and GBV Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:28.362Z"
+        },
+        {
+          "id": 2267,
+          "code": "2267",
+          "business": "kbjobs",
+          "url": "https://jobs.plan-international.org/job/Oromia-PA-%2CMoyalle-Project-Officer%2C-Future4Binti-project-Countering-Harmful-Practices/1454580733/",
+          "url_hash": "cbcdf78704df6724442ed71099ed9e19d75ca6c05b22dad3a902424ebc951166",
+          "title": "Project Officer – Future4Binti Project Job",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:28.510Z"
         }
       ]
     }
