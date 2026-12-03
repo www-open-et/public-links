@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 935,
+      "next_id": 936,
       "links": [
         {
           "id": 1,
@@ -9344,6 +9344,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:51.101Z"
+        },
+        {
+          "id": 935,
+          "code": "0935",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/J2AaDOL1Ad-junior-mechanic",
+          "url_hash": "c4beb645cbe0330f2ef99e9e83e65a17e6fa41116446f08e2974ac436f75a01c",
+          "title": "Junior mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:51.181Z"
         }
       ]
     }
