@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1149,
+      "next_id": 1150,
       "links": [
         {
           "id": 1,
@@ -11484,6 +11484,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:09.234Z"
+        },
+        {
+          "id": 1149,
+          "code": "1149",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RrYmYu7bt8-junior-general-accountant",
+          "url_hash": "bb052c14a21800377b79b6e5b16263dd787757b360c79d57f2176428ff17b518",
+          "title": "Junior General Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:09.321Z"
         }
       ]
     }
