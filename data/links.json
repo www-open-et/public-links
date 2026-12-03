@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1321,
+      "next_id": 1322,
       "links": [
         {
           "id": 1,
@@ -13204,6 +13204,16 @@
           "title": "(TOR) Consultancy Service for the Evaluation of the Facility-Based and Outreach Public Health Projec",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:26.215Z"
+        },
+        {
+          "id": 1321,
+          "code": "1321",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YZTORnyi8S-purchase-officer",
+          "url_hash": "bbd94702bb112db523949d9bd29c6a32b2961c8a851ef78a2fd38ee0decb8868",
+          "title": "Purchase Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:26.320Z"
         }
       ]
     }
