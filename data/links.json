@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 281,
+      "next_id": 282,
       "links": [
         {
           "id": 1,
@@ -2804,6 +2804,16 @@
           "title": "Foreign Affairs Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.141Z"
+        },
+        {
+          "id": 281,
+          "code": "0281",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/french-arabic-language-speaking-customer-service-associate-7e8de400",
+          "url_hash": "a0bab226dbb52207840707dba723326c093cd68c06d3636738f8cb1acb21e7e3",
+          "title": "French & Arabic Language Speaking Customer Service Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.184Z"
         }
       ]
     }
