@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1937,
+      "next_id": 1938,
       "links": [
         {
           "id": 1,
@@ -19364,6 +19364,16 @@
           "title": "Graphic/Motion Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:39.862Z"
+        },
+        {
+          "id": 1937,
+          "code": "1937",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uRVoKdoB8W-programme-and-impact-officer",
+          "url_hash": "8aeb8e4674842d6274d83cc3a0fd46329da22c47f6f68e71bb28202a92d27467",
+          "title": "PROGRAMME AND IMPACT OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:40.007Z"
         }
       ]
     }
