@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 313,
+      "next_id": 314,
       "links": [
         {
           "id": 1,
@@ -3124,6 +3124,16 @@
           "title": "Junior Battery Swapper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.545Z"
+        },
+        {
+          "id": 313,
+          "code": "0313",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/junior-battery-swapper-fresh-graduate-job-vacancy-abbedec3",
+          "url_hash": "6ffc5cb65e9f0b7f06472a28398299c8a8c23f3a1f5257da0aa30af5d0852892",
+          "title": "Junior Battery Swapper – Fresh Graduate Job Vacancy",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.585Z"
         }
       ]
     }
