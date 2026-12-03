@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2385,
+      "next_id": 2386,
       "links": [
         {
           "id": 1,
@@ -23844,6 +23844,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:46.305Z"
+        },
+        {
+          "id": 2385,
+          "code": "2385",
+          "business": "kbjobs",
+          "url": "https://www.engenderhealth.org/about/work-with-us/careers",
+          "url_hash": "74c4f6084d81019a66d0e49208dcc573e0225f22f50f6234e05a3b5829c7bae4",
+          "title": "RMNCH Officer-Oromia, Contract",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:46.556Z"
         }
       ]
     }
