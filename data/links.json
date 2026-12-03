@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1055,
+      "next_id": 1056,
       "links": [
         {
           "id": 1,
@@ -10544,6 +10544,16 @@
           "title": "Senior HR, Senior Accounatnt , Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:00.800Z"
+        },
+        {
+          "id": 1055,
+          "code": "1055",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/O2jfKpVTPO-customer-service-call-center-agent",
+          "url_hash": "572398384271b91f4bc8d2cf2cf54ff2d279a745fd4685b7b1fd2dd11120a6b8",
+          "title": "Customer Service / Call Center Agent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:00.878Z"
         }
       ]
     }
