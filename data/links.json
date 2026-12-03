@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1740,
+      "next_id": 1741,
       "links": [
         {
           "id": 1,
@@ -17394,6 +17394,16 @@
           "title": "Financial Reporting Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:14.607Z"
+        },
+        {
+          "id": 1740,
+          "code": "1740",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mzYvS2utxo-senior-auto-electrician",
+          "url_hash": "e784086a1250daad4cfc0d24ce850ae68a53c15e26323ee914325f1158ee451e",
+          "title": "Senior Auto Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:14.713Z"
         }
       ]
     }
