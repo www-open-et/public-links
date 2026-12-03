@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 464,
+      "next_id": 465,
       "links": [
         {
           "id": 1,
@@ -4634,6 +4634,16 @@
           "title": "Sales Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:17.983Z"
+        },
+        {
+          "id": 464,
+          "code": "0464",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0wJ4kcf8Rh-senior-auto-electrician",
+          "url_hash": "478758d9251728a726912a2f081f201a273978dbf3af522fb7dc963c49296d0f",
+          "title": "Senior Auto Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.037Z"
         }
       ]
     }
