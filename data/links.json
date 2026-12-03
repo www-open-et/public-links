@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 577,
+      "next_id": 578,
       "links": [
         {
           "id": 1,
@@ -5764,6 +5764,16 @@
           "title": "Sales & Marketing Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:24.653Z"
+        },
+        {
+          "id": 577,
+          "code": "0577",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5R9vk9dJSF-granite-quarry-operations-general-manager",
+          "url_hash": "9d3cef68a13cb2e5f965e205c3f1675f5afd789305bb6948d5e431e4f2d2f687",
+          "title": "Granite Quarry Operations & General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.716Z"
         }
       ]
     }
