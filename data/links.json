@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 506,
+      "next_id": 507,
       "links": [
         {
           "id": 1,
@@ -5054,6 +5054,16 @@
           "title": "Junior Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:20.380Z"
+        },
+        {
+          "id": 506,
+          "code": "0506",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2hROD8oFSj-senior-administration-officer",
+          "url_hash": "7f927d0f186deb95d35b9c422e443add65857942aae01758eecf638c4fd46613",
+          "title": "Senior Administration Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:20.438Z"
         }
       ]
     }
