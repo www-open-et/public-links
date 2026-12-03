@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 486,
+      "next_id": 487,
       "links": [
         {
           "id": 1,
@@ -4854,6 +4854,16 @@
           "title": "Sales Clerk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:19.202Z"
+        },
+        {
+          "id": 486,
+          "code": "0486",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1ncvF9nzgV-senior-accountant",
+          "url_hash": "7e4a941c3ba8590791c2495401f4fdeca8e43dcd24bc3c542c892b3a9f231cc5",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:19.267Z"
         }
       ]
     }
