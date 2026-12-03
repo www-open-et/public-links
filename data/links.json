@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1844,
+      "next_id": 1845,
       "links": [
         {
           "id": 1,
@@ -18434,6 +18434,16 @@
           "title": "Customer Service Officer I for Batu  Branch (Ziway)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:27.641Z"
+        },
+        {
+          "id": 1844,
+          "code": "1844",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qu0ZRJ4NRD-plastic-manufacturing-assistant-mechanic",
+          "url_hash": "08ba5aafb244ccb6e46b4af1c2bcec8797ef675f4fbde9e43e605cc27797518d",
+          "title": "Plastic Manufacturing Assistant Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:27.765Z"
         }
       ]
     }
