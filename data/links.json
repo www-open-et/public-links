@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 217,
+      "next_id": 218,
       "links": [
         {
           "id": 1,
@@ -2164,6 +2164,16 @@
           "title": "Belayab Motors Fresh Graduate Jobs 2026 – Accounting and Engineering Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.434Z"
+        },
+        {
+          "id": 217,
+          "code": "0217",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/branch-business-relationship-manager-interest-free-banking-ifb-10ba7cd4",
+          "url_hash": "e3c76beac60504159478d8c10e1d10db5199814f2592bbff5cfdb8315c55181a",
+          "title": "Branch Business Relationship Manager – Interest Free Banking (IFB)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.480Z"
         }
       ]
     }
