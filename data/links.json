@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1654,
+      "next_id": 1655,
       "links": [
         {
           "id": 1,
@@ -16534,6 +16534,16 @@
           "title": "Messengers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:04.314Z"
+        },
+        {
+          "id": 1654,
+          "code": "1654",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/k7elhscYeJ-copywriting-script-development",
+          "url_hash": "b9a100f2ada6a98d7962707926942532490630e63c574130dc42a32b4edf27c0",
+          "title": "Copywriting & Script Development",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:04.440Z"
         }
       ]
     }
