@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 237,
+      "next_id": 238,
       "links": [
         {
           "id": 1,
@@ -2364,6 +2364,16 @@
           "title": "Customer Service, Finance, Legal and Executive Positions 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.269Z"
+        },
+        {
+          "id": 237,
+          "code": "0237",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/customer-service-officer-10-vacancies-3b8c74d4",
+          "url_hash": "bd724360a49b2bcd59d2d8b9f083e1566a91fd3d3c39cb6e76c611223868f5f5",
+          "title": "Customer Service Officer – 10 Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.309Z"
         }
       ]
     }
