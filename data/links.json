@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 334,
+      "next_id": 335,
       "links": [
         {
           "id": 1,
@@ -3334,6 +3334,16 @@
           "title": "MAF Business Group Job Vacancies 2026 (11 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.462Z"
+        },
+        {
+          "id": 334,
+          "code": "0334",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/manufacturing-finance-sales-driver-and-admin-jobs-8-positions-10c89a7f",
+          "url_hash": "db6972d6402b31d410ed67fba0b89f9e867b2c139466316c07cb4feedf6d8fe2",
+          "title": "Manufacturing, Finance, Sales Driver, and Admin Jobs – 8 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.511Z"
         }
       ]
     }
