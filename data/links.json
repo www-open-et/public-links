@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2067,
+      "next_id": 2068,
       "links": [
         {
           "id": 1,
@@ -20664,6 +20664,16 @@
           "title": "Customer service Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:00.207Z"
+        },
+        {
+          "id": 2067,
+          "code": "2067",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yqMwPc8xJZ-senior-office-engineer",
+          "url_hash": "3f921b3f37076035a0de5f6e0015a1765645d2f7b715a61d562838837eb70634",
+          "title": "Senior Office Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:00.332Z"
         }
       ]
     }
