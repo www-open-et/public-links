@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 213,
+      "next_id": 214,
       "links": [
         {
           "id": 1,
@@ -2124,6 +2124,16 @@
           "title": "BAN-DRCE Job Vacancies 2026 – Fresh Graduates and Experienced Professionals",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.266Z"
+        },
+        {
+          "id": 213,
+          "code": "0213",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/banking-branch-management-and-operations-support-positions-5534d40a",
+          "url_hash": "6b320fbf843a8331d074a614a2b3b53ede1909c071d38f49023c7ecd7f83345e",
+          "title": "Banking, Branch Management and Operations Support Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.311Z"
         }
       ]
     }
