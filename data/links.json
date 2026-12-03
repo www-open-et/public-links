@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1636,
+      "next_id": 1637,
       "links": [
         {
           "id": 1,
@@ -16354,6 +16354,16 @@
           "title": "Youth skill Development Advisor.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:01.611Z"
+        },
+        {
+          "id": 1636,
+          "code": "1636",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jVlEPiuUyZ-accountant",
+          "url_hash": "9399f6bb72eab1ee833cfc97b48f655e7e49c1ec9da1caef1d6202f65a67a8fe",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:01.746Z"
         }
       ]
     }
