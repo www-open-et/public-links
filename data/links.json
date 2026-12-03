@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1586,
+      "next_id": 1587,
       "links": [
         {
           "id": 1,
@@ -15854,6 +15854,16 @@
           "title": "Senior Quantity Surveyor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:55.568Z"
+        },
+        {
+          "id": 1586,
+          "code": "1586",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/i2ZVDuDPFW-group-general-manager-gm",
+          "url_hash": "2af0df189090b2cc5e875ed5c5b6235d66df3685e73d410254c7bbf98e10aec4",
+          "title": "Group General Manager (GM)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:55.709Z"
         }
       ]
     }
