@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2391,
+      "next_id": 2392,
       "links": [
         {
           "id": 1,
@@ -23904,6 +23904,16 @@
           "title": "Advisor for Regional Government Cooperation, Community-based MHPSS and Peacebuilding",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:47.756Z"
+        },
+        {
+          "id": 2391,
+          "code": "2391",
+          "business": "kbjobs",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/?job=community-development-advisor-107-2026-addis-ababa-569a84b28965",
+          "url_hash": "70bad585127b16916d0c4aea371d6d44e6d7d458ae43f99e7f2de4c9023a78d5",
+          "title": "Productive Use and Livelihood Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:48.017Z"
         }
       ]
     }
