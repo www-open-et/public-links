@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 30,
+      "next_id": 31,
       "links": [
         {
           "id": 1,
@@ -294,6 +294,16 @@
           "title": "IMPORT AND PROCURMENT OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.776Z"
+        },
+        {
+          "id": 30,
+          "code": "0030",
+          "business": "kbjobs",
+          "url": "https://bit.ly/4iVlMSX",
+          "url_hash": "ca0f9462b071b81ccd78be47fbe4a4df2637cfc4a1e8ebb70f8f233922d529a0",
+          "title": "TECH & INNOVATION LEAD",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.802Z"
         }
       ]
     }
