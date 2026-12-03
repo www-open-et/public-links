@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1406,
+      "next_id": 1407,
       "links": [
         {
           "id": 1,
@@ -14054,6 +14054,16 @@
           "title": "Operation Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:35.179Z"
+        },
+        {
+          "id": 1406,
+          "code": "1406",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bL267tsmF9-site-engineer",
+          "url_hash": "eecc35c9408e2a77cb33e5685088f741e1263ae88b31b0f0890cdd513eb36020",
+          "title": "Site Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:35.281Z"
         }
       ]
     }
