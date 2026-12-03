@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 835,
+      "next_id": 836,
       "links": [
         {
           "id": 1,
@@ -8344,6 +8344,16 @@
           "title": "IT & Infrastructure Unit Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:42.634Z"
+        },
+        {
+          "id": 835,
+          "code": "0835",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FQPM0pM3Q8-laboratory-equipment-and-commodities-procurement-liaison-officercdc",
+          "url_hash": "4ffc95596a97b759706f4a03696403318291b1c4b20722cde1bf41e761baba29",
+          "title": "Laboratory Equipment and Commodities Procurement Liaison Officer(CDC)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:42.722Z"
         }
       ]
     }
