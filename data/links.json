@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 542,
+      "next_id": 543,
       "links": [
         {
           "id": 1,
@@ -5414,6 +5414,16 @@
           "title": "General Manager -Social Business",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:22.511Z"
+        },
+        {
+          "id": 542,
+          "code": "0542",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/48Olk4OKBL-senior-contract-engineer",
+          "url_hash": "ce32eeba676291a250dce7ad0c0b5f36c865ccd345d9339ff38998872dc9778f",
+          "title": "Senior Contract Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:22.574Z"
         }
       ]
     }
