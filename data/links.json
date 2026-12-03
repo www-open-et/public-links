@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1603,
+      "next_id": 1604,
       "links": [
         {
           "id": 1,
@@ -16024,6 +16024,16 @@
           "title": "CTE Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:57.641Z"
+        },
+        {
+          "id": 1603,
+          "code": "1603",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iYrOKSXdr2-senior-banking-business-officer",
+          "url_hash": "3f63c5449db52d9ec8c4fc31ff1e43c3fc2628cb085556c8d09860c0bf900bb6",
+          "title": "Senior Banking Business Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:57.762Z"
         }
       ]
     }
