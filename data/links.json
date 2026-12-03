@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 842,
+      "next_id": 843,
       "links": [
         {
           "id": 1,
@@ -8414,6 +8414,16 @@
           "title": "Junior Accountant (Male & Female)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:43.182Z"
+        },
+        {
+          "id": 842,
+          "code": "0842",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FdHS6ugdSK-casher",
+          "url_hash": "8505fa22d88e9171dc84caac59e0e0e9e763c1cde3b863aad1e2a3588b480440",
+          "title": "casher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:43.256Z"
         }
       ]
     }
