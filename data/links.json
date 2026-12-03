@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1701,
+      "next_id": 1702,
       "links": [
         {
           "id": 1,
@@ -17004,6 +17004,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:09.960Z"
+        },
+        {
+          "id": 1701,
+          "code": "1701",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lYggDS9DFn-finance-director",
+          "url_hash": "e3d1ed4c0d8db97cf0dcf89d8cee5e02d2e67df04a51e65529449f6096abb90c",
+          "title": "Finance Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:10.067Z"
         }
       ]
     }
