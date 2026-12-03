@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2309,
+      "next_id": 2310,
       "links": [
         {
           "id": 1,
@@ -23084,6 +23084,16 @@
           "title": "Digital Data Systems and MEAL Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:34.448Z"
+        },
+        {
+          "id": 2309,
+          "code": "2309",
+          "business": "kbjobs",
+          "url": "https://shorturl.at/BXbso",
+          "url_hash": "0be14b5f63ebacd9b6e84fb39b5f4e17c0d6e55754378b6011dc9ce57b9b2509",
+          "title": "Driver and Expeditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:34.592Z"
         }
       ]
     }
