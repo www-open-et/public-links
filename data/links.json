@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 518,
+      "next_id": 519,
       "links": [
         {
           "id": 1,
@@ -5174,6 +5174,16 @@
           "title": "Request for Quotation: Consultancy Services for the Implementation of QuickBooks Accounting System",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:21.049Z"
+        },
+        {
+          "id": 518,
+          "code": "0518",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3BslPcZ2Hu-marketing-officer",
+          "url_hash": "b2cf903e7997374d48ac237d99312aff18b85675f3f2d067625f67a0bc8ef631",
+          "title": "Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:21.116Z"
         }
       ]
     }
