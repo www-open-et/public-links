@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1175,
+      "next_id": 1176,
       "links": [
         {
           "id": 1,
@@ -11744,6 +11744,16 @@
           "title": "ERP Support & Training Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:11.717Z"
+        },
+        {
+          "id": 1175,
+          "code": "1175",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Sx8DusmeK4-sales-supervisor",
+          "url_hash": "a82c4e9f37f85ba1a45001d7a28968e61cc5e3de1de06f62b22c616550642bfb",
+          "title": "Sales Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:11.885Z"
         }
       ]
     }
