@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1676,
+      "next_id": 1677,
       "links": [
         {
           "id": 1,
@@ -16754,6 +16754,16 @@
           "title": "Junior Banking Business Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:06.985Z"
+        },
+        {
+          "id": 1676,
+          "code": "1676",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kxWeb0KeJF-ticket-sales-agent",
+          "url_hash": "e8034fe8667ca6e0c762d2c6a8482a9d8d8a99bdf8e0832f3fb7e81ac7d827e3",
+          "title": "Ticket Sales Agent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:07.086Z"
         }
       ]
     }
