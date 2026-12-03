@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2231,
+      "next_id": 2232,
       "links": [
         {
           "id": 1,
@@ -22304,6 +22304,16 @@
           "title": "Human Rights Officer, Disabilities and Older Person Rights",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:23.167Z"
+        },
+        {
+          "id": 2231,
+          "code": "2231",
+          "business": "kbjobs",
+          "url": "https://hris.ehrc.org/Vacancies/VacancyDetails/39c71ad9-b33d-43dd-a162-df041504ca3b",
+          "url_hash": "dded823672a51ed9213ebd7694907d51bf2bbbaad5b24e2b6cc31bac2312becd",
+          "title": "Human Rights Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:23.301Z"
         }
       ]
     }
