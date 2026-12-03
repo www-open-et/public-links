@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2366,
+      "next_id": 2367,
       "links": [
         {
           "id": 1,
@@ -23654,6 +23654,16 @@
           "title": "Mental Health and Psycho Social Support Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:43.029Z"
+        },
+        {
+          "id": 2366,
+          "code": "2366",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Afar-Ethiopia/Multi-Sectoral-Coordinator--District-Level-1_JR53668",
+          "url_hash": "f619bcb5b82ec412e8df28cae69146327e8b38a2436c721c2f39efbc2a047122",
+          "title": "Multi-Sectoral Coordinator, District Level 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:43.187Z"
         }
       ]
     }
