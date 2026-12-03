@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1053,
+      "next_id": 1054,
       "links": [
         {
           "id": 1,
@@ -10524,6 +10524,16 @@
           "title": "Senior Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:00.632Z"
+        },
+        {
+          "id": 1053,
+          "code": "1053",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NyOnj6qjMl-re-advert-finance-officer",
+          "url_hash": "219b032da9e921e90ad953dd2f8e863197c5339387f2e4f3d998925fb989f7df",
+          "title": "Re-Advert Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:00.716Z"
         }
       ]
     }
