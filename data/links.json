@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 647,
+      "next_id": 648,
       "links": [
         {
           "id": 1,
@@ -6464,6 +6464,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:29.196Z"
+        },
+        {
+          "id": 647,
+          "code": "0647",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8370X6Jgl5-construction-engineer",
+          "url_hash": "9c9aacb194339339e99b1d992d39204ffa09dc18aac7d3b070c0d0fc6a5340f6",
+          "title": "Construction Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:29.262Z"
         }
       ]
     }
