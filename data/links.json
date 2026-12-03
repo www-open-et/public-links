@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2061,
+      "next_id": 2062,
       "links": [
         {
           "id": 1,
@@ -20604,6 +20604,16 @@
           "title": "Deputy Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:59.444Z"
+        },
+        {
+          "id": 2061,
+          "code": "2061",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yfOYA7gPcb-senior-auto-engineer",
+          "url_hash": "26e1aaeba34085d73a0d95084ed75700907790023ab862b8a6b418c2d9714609",
+          "title": "Senior Auto-Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:59.576Z"
         }
       ]
     }
