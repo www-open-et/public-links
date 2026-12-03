@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2292,
+      "next_id": 2293,
       "links": [
         {
           "id": 1,
@@ -22914,6 +22914,16 @@
           "title": "Project Officer - Future4Binti project - Countering Harmful Practices",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:32.015Z"
+        },
+        {
+          "id": 2292,
+          "code": "2292",
+          "business": "kbjobs",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55244&company=PlanInt",
+          "url_hash": "4b704030c1dbf2bec2c8698d28db702f086b92b0d3dc59be2e4409e6d61a9bdb",
+          "title": "WASH, Sanitation, Hygiene and MERL Roster Positions in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:32.153Z"
         }
       ]
     }
