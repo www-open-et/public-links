@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1183,
+      "next_id": 1184,
       "links": [
         {
           "id": 1,
@@ -11824,6 +11824,16 @@
           "title": "Head of Cross-Selling & New Product Development",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:12.540Z"
+        },
+        {
+          "id": 1183,
+          "code": "1183",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/T98QSJfwGy-special-real-estate-sales-agent",
+          "url_hash": "b0283965dc52c92b0fa61031a8bdb3c445f3c84f782c6f1f372153eeb46202e0",
+          "title": "Special Real Estate Sales Agent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:12.632Z"
         }
       ]
     }
