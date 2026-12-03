@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2042,
+      "next_id": 2043,
       "links": [
         {
           "id": 1,
@@ -20414,6 +20414,16 @@
           "title": "Sanitary Forman/ Plumber",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:56.253Z"
+        },
+        {
+          "id": 2042,
+          "code": "2042",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xomTTuKkSv-transport-and-vehicle-maintenance-department-head",
+          "url_hash": "2ae497c8773a92322621c4c0771b217a47752321e1fca0414f4e967478630b29",
+          "title": "Transport and vehicle maintenance department head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:56.484Z"
         }
       ]
     }
