@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 245,
+      "next_id": 246,
       "links": [
         {
           "id": 1,
@@ -2444,6 +2444,16 @@
           "title": "Digaf Microcredit Job Vacancies 2026 – Multiple Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.593Z"
+        },
+        {
+          "id": 245,
+          "code": "0245",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/digaf-microcredit-job-vacancy-2026-2-positions-d1f6a2b1",
+          "url_hash": "ac03f2abd9970b23691db63c2a778b37678e8031b4572e9ac6684999f3fbfc7b",
+          "title": "Digaf Microcredit Job Vacancy 2026 (2 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.629Z"
         }
       ]
     }
