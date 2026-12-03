@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1777,
+      "next_id": 1778,
       "links": [
         {
           "id": 1,
@@ -17764,6 +17764,16 @@
           "title": "Asset Management & Control Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:19.042Z"
+        },
+        {
+          "id": 1777,
+          "code": "1777",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oZAZZiqWGh-auto-mechanic",
+          "url_hash": "5a2686a1adeeedca7fb2bf30a89a8a79497ea11cb11dcdca6b5fd367d850c9bc",
+          "title": "Auto Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:19.169Z"
         }
       ]
     }
