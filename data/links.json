@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2070,
+      "next_id": 2071,
       "links": [
         {
           "id": 1,
@@ -20694,6 +20694,16 @@
           "title": "Sales and Marketing Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:00.641Z"
+        },
+        {
+          "id": 2070,
+          "code": "2070",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ytemLQzvdb-infrastructure-project-manger",
+          "url_hash": "31a43ba0b3d66e2864058322e7e60c9815cb2fbdc686bd3dd937baae7fc7ae8c",
+          "title": "Infrastructure Project Manger",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:00.785Z"
         }
       ]
     }
