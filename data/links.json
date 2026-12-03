@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 621,
+      "next_id": 622,
       "links": [
         {
           "id": 1,
@@ -6204,6 +6204,16 @@
           "title": "Safety and Security Coordinator(Readvertised)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:27.468Z"
+        },
+        {
+          "id": 621,
+          "code": "0621",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/76KmeN4jRX-accountant",
+          "url_hash": "e1989a0814995dccdcf0079eaf4157ad7cefee52c5280f7e81c6cb39e5c11b17",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:27.530Z"
         }
       ]
     }
