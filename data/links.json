@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 288,
+      "next_id": 289,
       "links": [
         {
           "id": 1,
@@ -2874,6 +2874,16 @@
           "title": "Graduate Product Advocacy & Sales Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.453Z"
+        },
+        {
+          "id": 288,
+          "code": "0288",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/graduate-trainee-program-2026-commerce-finance-and-supply-chain-6d756f6d",
+          "url_hash": "a6df0e491a50000b05ba6efaa987e9a3538432d3704f833102a1b088bf7dbe8c",
+          "title": "Graduate Trainee Program 2026 – Commerce, Finance and Supply Chain",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.494Z"
         }
       ]
     }
