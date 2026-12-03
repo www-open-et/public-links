@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 614,
+      "next_id": 615,
       "links": [
         {
           "id": 1,
@@ -6134,6 +6134,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:27.023Z"
+        },
+        {
+          "id": 614,
+          "code": "0614",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6ut59bkxQs-protection-from-violence-project-manager",
+          "url_hash": "803a9ee549f0bed4584deca8346406f978f6e5ee7d363a4dc594013117436e9d",
+          "title": "Protection from Violence Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:27.087Z"
         }
       ]
     }
