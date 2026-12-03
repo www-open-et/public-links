@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1632,
+      "next_id": 1633,
       "links": [
         {
           "id": 1,
@@ -16314,6 +16314,16 @@
           "title": "Junior Sales Person (on behalf of Yusra Home)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:01.127Z"
+        },
+        {
+          "id": 1632,
+          "code": "1632",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jRGybarw3v-e-tutors-city-manager",
+          "url_hash": "55c40640d9b7b7a8801f54f5b84da1a715aebf2e758909e4165a7998d89f249b",
+          "title": "E-TUTORS CITY MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:01.244Z"
         }
       ]
     }
