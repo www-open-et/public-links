@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 277,
+      "next_id": 278,
       "links": [
         {
           "id": 1,
@@ -2764,6 +2764,16 @@
           "title": "Field Scouts / Sales Officers – 10 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.981Z"
+        },
+        {
+          "id": 277,
+          "code": "0277",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/finance-intern-38c9b5a4",
+          "url_hash": "a42323dda2a514e2a66562aa96ceb1df0304dd092f92c585da6234f478217aa7",
+          "title": "Finance Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.022Z"
         }
       ]
     }
