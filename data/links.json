@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1471,
+      "next_id": 1472,
       "links": [
         {
           "id": 1,
@@ -14704,6 +14704,16 @@
           "title": "Quantity Surveyor (Tender & Estimation)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:42.404Z"
+        },
+        {
+          "id": 1471,
+          "code": "1471",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ddREGFuCux-utility-operator",
+          "url_hash": "e84a5d7b38345dc288d70e31298b7734675f858fa0b8bd06f931ea09e07213c1",
+          "title": "Utility operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:42.517Z"
         }
       ]
     }
