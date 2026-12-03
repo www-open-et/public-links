@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1235,
+      "next_id": 1236,
       "links": [
         {
           "id": 1,
@@ -12344,6 +12344,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:17.609Z"
+        },
+        {
+          "id": 1235,
+          "code": "1235",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VISWMSjyHx-executive-secretary",
+          "url_hash": "f09cdb99c434ee8bc0e301a0bff969cac2bf8c9e73684364597197fee1192743",
+          "title": "Executive Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:17.699Z"
         }
       ]
     }
