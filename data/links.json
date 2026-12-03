@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1490,
+      "next_id": 1491,
       "links": [
         {
           "id": 1,
@@ -14894,6 +14894,16 @@
           "title": "System Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:44.535Z"
+        },
+        {
+          "id": 1490,
+          "code": "1490",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/eDUKxdWmBC-after-sales-service-receptionist",
+          "url_hash": "3f62bba80ad366b52f689a8bdd644f6e2dead2c4f9975c0419f56ba53130d2bd",
+          "title": "After-Sales Service Receptionist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:44.634Z"
         }
       ]
     }
