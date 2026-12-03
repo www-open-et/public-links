@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 794,
+      "next_id": 795,
       "links": [
         {
           "id": 1,
@@ -7934,6 +7934,16 @@
           "title": "Psychologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:39.503Z"
+        },
+        {
+          "id": 794,
+          "code": "0794",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/E1oAKtuqJp-mid-level-java-spring-boot-engineer",
+          "url_hash": "f2411a769fe06c37f239b63d7cd80ec6488e3c788deebe8fa823ee7a5cf5919b",
+          "title": "Mid-Level Java Spring Boot Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:39.579Z"
         }
       ]
     }
