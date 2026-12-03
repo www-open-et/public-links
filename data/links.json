@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1773,
+      "next_id": 1774,
       "links": [
         {
           "id": 1,
@@ -17724,6 +17724,16 @@
           "title": "Mechanic/Mechanical Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:18.492Z"
+        },
+        {
+          "id": 1773,
+          "code": "1773",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oQODgIHWnK-power-bi-data-analytics-intern",
+          "url_hash": "36aeaef5a206467f829ac2a4f0ad90c91982d5aaddb7aee9f0dbaaa470ed39ee",
+          "title": "Power BI & Data Analytics Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:18.630Z"
         }
       ]
     }
