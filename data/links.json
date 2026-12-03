@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 413,
+      "next_id": 414,
       "links": [
         {
           "id": 1,
@@ -4124,6 +4124,16 @@
           "title": "Sponsorship System & Data Management Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.251Z"
+        },
+        {
+          "id": 413,
+          "code": "0413",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/standard-insurance-6-job-vacancies-november-2026-35d76141",
+          "url_hash": "e552e1f5945723c8e503f17a4aee2db99071147e08b3804c12a33fdda3ad80c4",
+          "title": "Standard Insurance 6 Job Vacancies – November 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.303Z"
         }
       ]
     }
