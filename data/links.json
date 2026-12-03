@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 976,
+      "next_id": 977,
       "links": [
         {
           "id": 1,
@@ -9754,6 +9754,16 @@
           "title": "Logistics assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:54.248Z"
+        },
+        {
+          "id": 976,
+          "code": "0976",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KZqoAzCmYl-sales-team-leader",
+          "url_hash": "094e3cfebf25825c6727978b9229bfeba5806d7b279245c66f0bf3757adff743",
+          "title": "Sales Team Leader",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:54.338Z"
         }
       ]
     }
