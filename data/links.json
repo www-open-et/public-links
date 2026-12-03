@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1922,
+      "next_id": 1923,
       "links": [
         {
           "id": 1,
@@ -19214,6 +19214,16 @@
           "title": "Pharmacy Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:37.837Z"
+        },
+        {
+          "id": 1922,
+          "code": "1922",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tgDyJH20Ae-secretary",
+          "url_hash": "5034c63dbfb2b1f5e8249ec336905ddbdfec6aee9085e30bd7e071c98653f9d0",
+          "title": "Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:37.972Z"
         }
       ]
     }
