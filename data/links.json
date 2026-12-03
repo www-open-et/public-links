@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1830,
+      "next_id": 1831,
       "links": [
         {
           "id": 1,
@@ -18294,6 +18294,16 @@
           "title": "Sewing Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:25.854Z"
+        },
+        {
+          "id": 1830,
+          "code": "1830",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qRLucOqyPH-tender-price-estimation-specialist",
+          "url_hash": "8895247959072124f69b74b60d7db37bd84ff5fcf68e6a94e8f0c4e02fe0c647",
+          "title": "Tender & Price Estimation Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:25.980Z"
         }
       ]
     }
