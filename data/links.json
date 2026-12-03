@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 800,
+      "next_id": 801,
       "links": [
         {
           "id": 1,
@@ -7994,6 +7994,16 @@
           "title": "Commercial, Contracts & Collections Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:39.970Z"
+        },
+        {
+          "id": 800,
+          "code": "0800",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/E9rXVzIE0U-operation-manager",
+          "url_hash": "bac94b0e92222bec06a478622a152b68977f69bdcf082d992cc611b149aaf14f",
+          "title": "Operation Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:40.041Z"
         }
       ]
     }
