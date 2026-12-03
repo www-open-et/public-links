@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1613,
+      "next_id": 1614,
       "links": [
         {
           "id": 1,
@@ -16124,6 +16124,16 @@
           "title": "General Maintenance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:58.831Z"
+        },
+        {
+          "id": 1613,
+          "code": "1613",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ijeZn05M74-accountant",
+          "url_hash": "657c8e00c9aecbf98648a24882efe4368636f190c56193b33150816932ffeb1d",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:58.952Z"
         }
       ]
     }
