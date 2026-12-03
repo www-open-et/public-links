@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 295,
+      "next_id": 296,
       "links": [
         {
           "id": 1,
@@ -2944,6 +2944,16 @@
           "title": "Hijra Bank – 5 Job Vacancies | November 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.766Z"
+        },
+        {
+          "id": 295,
+          "code": "0295",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/hotel-and-security-job-vacancies-2026-b9ed04d2",
+          "url_hash": "91ed9500fa8068fb48a645320f6ee650118e5930dfe3ed9e14367b8ba935d4f7",
+          "title": "Hotel and Security Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.809Z"
         }
       ]
     }
