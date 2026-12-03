@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 309,
+      "next_id": 310,
       "links": [
         {
           "id": 1,
@@ -3084,6 +3084,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.378Z"
+        },
+        {
+          "id": 309,
+          "code": "0309",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/junior-accountant-c8a45794",
+          "url_hash": "6bd5eb496933cf2ccf5dad4d336801904f1b4b1856f284a959eefa1759eb6162",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.422Z"
         }
       ]
     }
