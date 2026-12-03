@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1223,
+      "next_id": 1224,
       "links": [
         {
           "id": 1,
@@ -12224,6 +12224,16 @@
           "title": "Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:16.425Z"
+        },
+        {
+          "id": 1223,
+          "code": "1223",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Us6x28QWlR-marketing-business-development-officer",
+          "url_hash": "adb6b1674bbfe00fcf405d5fd5ac5a6f6837d83b1bfd7e1b577ee0a610f3d974",
+          "title": "Marketing & Business Development Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:16.536Z"
         }
       ]
     }
