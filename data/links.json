@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1756,
+      "next_id": 1757,
       "links": [
         {
           "id": 1,
@@ -17554,6 +17554,16 @@
           "title": "Site Enginer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:16.505Z"
+        },
+        {
+          "id": 1756,
+          "code": "1756",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nq4e6ykT9a-finance-grant-director",
+          "url_hash": "bb2202d2c03756ec8d7d610bfd8338dd27703cc60980168aed7ded9f0e9e60c7",
+          "title": "Finance &Grant Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:16.617Z"
         }
       ]
     }
