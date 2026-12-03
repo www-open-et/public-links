@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1714,
+      "next_id": 1715,
       "links": [
         {
           "id": 1,
@@ -17134,6 +17134,16 @@
           "title": "Quality Assurance Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:11.437Z"
+        },
+        {
+          "id": 1714,
+          "code": "1714",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mASHZYKQgI-reservations-supervisor",
+          "url_hash": "30e68302b86e0ff46fbc94f2695442c2ae921f0c1cc7b86dfa210445db4d9f06",
+          "title": "Reservations Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:11.551Z"
         }
       ]
     }
