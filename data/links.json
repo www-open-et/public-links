@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2293,
+      "next_id": 2294,
       "links": [
         {
           "id": 1,
@@ -22924,6 +22924,16 @@
           "title": "WASH, Sanitation, Hygiene and MERL Roster Positions in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:32.153Z"
+        },
+        {
+          "id": 2293,
+          "code": "2293",
+          "business": "kbjobs",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55248&company=PlanInt",
+          "url_hash": "e82ae660268dad65ef80a8cbb06d62663a721b537381a48fe17727612af8b80b",
+          "title": "WASH, Sanitation, Hygiene and MERL Roster Positions in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:32.297Z"
         }
       ]
     }
