@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 615,
+      "next_id": 616,
       "links": [
         {
           "id": 1,
@@ -6144,6 +6144,16 @@
           "title": "Protection from Violence Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:27.087Z"
+        },
+        {
+          "id": 615,
+          "code": "0615",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6wIpGwVZE5-program-director",
+          "url_hash": "2ec94e63022e6ea2cf83251f07cd1a8241833b9c92e9a9220e83206d9570f5ea",
+          "title": "Program Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:27.149Z"
         }
       ]
     }
