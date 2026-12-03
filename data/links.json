@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 671,
+      "next_id": 672,
       "links": [
         {
           "id": 1,
@@ -6704,6 +6704,16 @@
           "title": "Communications and Digital Media Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:30.749Z"
+        },
+        {
+          "id": 671,
+          "code": "0671",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/97cYax6UQA-crusher-operator",
+          "url_hash": "8ab5778430a12c9838f56cf1ac218b9566dfec86d66b12189f6d0893d8a3993b",
+          "title": "Crusher Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:30.810Z"
         }
       ]
     }
