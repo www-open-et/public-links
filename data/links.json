@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2417,
+      "next_id": 2418,
       "links": [
         {
           "id": 1,
@@ -24164,6 +24164,16 @@
           "title": "REQUEST FOR EXPRESSIONS OF INTEREST Digital Working-Capital Lending for Sunflower Smallholder Farmer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:52.467Z"
+        },
+        {
+          "id": 2417,
+          "code": "2417",
+          "business": "kbjobs",
+          "url": "https://www.safecall.co.uk/report",
+          "url_hash": "47f04c95bc3afe077a129d96dd02b8aa7f3ca4b76c76216c0e4da58309217a41",
+          "title": "Area Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:52.615Z"
         }
       ]
     }
