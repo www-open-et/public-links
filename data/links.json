@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1709,
+      "next_id": 1710,
       "links": [
         {
           "id": 1,
@@ -17084,6 +17084,16 @@
           "title": "Monitoring and Evaluation Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:10.870Z"
+        },
+        {
+          "id": 1709,
+          "code": "1709",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/m48HhhTAaX-merchandiser",
+          "url_hash": "7710db8539b5130dc3282178c8fb1f5461dee0c616570ec00b29fc9d6cb28d67",
+          "title": "Merchandiser",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:10.982Z"
         }
       ]
     }
