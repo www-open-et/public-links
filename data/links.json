@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2083,
+      "next_id": 2084,
       "links": [
         {
           "id": 1,
@@ -20824,6 +20824,16 @@
           "title": "Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:02.512Z"
+        },
+        {
+          "id": 2083,
+          "code": "2083",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zJP9WoqJj0-light-vehicle-driver",
+          "url_hash": "c7067c891815f54cd49fd6c9c625e070f0328c83df4c45b97858422ebc45869c",
+          "title": "Light Vehicle Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:02.641Z"
         }
       ]
     }
