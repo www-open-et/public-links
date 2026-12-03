@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2158,
+      "next_id": 2159,
       "links": [
         {
           "id": 1,
@@ -21574,6 +21574,16 @@
           "title": "Junior Battery Swapper – Fresh Graduate Job Vacancy",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:12.706Z"
+        },
+        {
+          "id": 2158,
+          "code": "2158",
+          "business": "kbjobs",
+          "url": "https://forms.gle/EhZYKZRSMtrn7mev6",
+          "url_hash": "93aa6ef66f80a7433aa02dddf21e3dd25afb0df2d96efeaa19e032a8ab54d1e5",
+          "title": "Junior Assembly Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:12.844Z"
         }
       ]
     }
