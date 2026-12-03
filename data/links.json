@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 348,
+      "next_id": 349,
       "links": [
         {
           "id": 1,
@@ -3474,6 +3474,16 @@
           "title": "Natural Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.084Z"
+        },
+        {
+          "id": 348,
+          "code": "0348",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/nile-insurance-job-vacancy-2026-10-positions-d77f4f19",
+          "url_hash": "dd90b855f93e5c6824835fb9ea0e6c33c0508cab7fab9f4dd58e05a8e899c7c9",
+          "title": "Nile Insurance Job Vacancy 2026 – 10 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.131Z"
         }
       ]
     }
