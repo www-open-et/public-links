@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 451,
+      "next_id": 452,
       "links": [
         {
           "id": 1,
@@ -4504,6 +4504,16 @@
           "title": "Data Analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:17.242Z"
+        },
+        {
+          "id": 451,
+          "code": "0451",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0W4HknR5Ob-call-for-expressions-of-interest-members-of-cecoes-electoral-reform-technical-reference-group-trg",
+          "url_hash": "7568dba4ba49b1a31ac44ba628a88d2cfb453e2fcd03fb9acab847548e91f228",
+          "title": "Call for Expressions of Interest: Members of CECOE's Electoral Reform Technical Reference Group (TRG",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:17.291Z"
         }
       ]
     }
