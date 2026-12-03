@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2132,
+      "next_id": 2133,
       "links": [
         {
           "id": 1,
@@ -21314,6 +21314,16 @@
           "title": "Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:09.171Z"
+        },
+        {
+          "id": 2132,
+          "code": "2132",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/r/bjKiFWLxgM",
+          "url_hash": "0065278a34266be1d5eec2cc1e04e7fea19a41275b573922621b0da1c6275e94",
+          "title": "Data Clerk & Receptionist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:09.305Z"
         }
       ]
     }
