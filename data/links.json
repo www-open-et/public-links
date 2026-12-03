@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1542,
+      "next_id": 1543,
       "links": [
         {
           "id": 1,
@@ -15414,6 +15414,16 @@
           "title": "Procurement Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:50.480Z"
+        },
+        {
+          "id": 1542,
+          "code": "1542",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gNy2kQvQwn-wash-officer",
+          "url_hash": "d3f29fd00fd26cdb6fcada015346e223286a36bc284889fe10db103c4ed5d503",
+          "title": "WASH Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:50.585Z"
         }
       ]
     }
