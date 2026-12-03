@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2138,
+      "next_id": 2139,
       "links": [
         {
           "id": 1,
@@ -21374,6 +21374,16 @@
           "title": "Finance Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:09.982Z"
+        },
+        {
+          "id": 2138,
+          "code": "2138",
+          "business": "kbjobs",
+          "url": "https://forms.gle/1NezTacC4mgzNYNB8",
+          "url_hash": "6d7f2c023cff4d8e72f2f75b6657f56efd3293acd5c9bc663f48d6d7d1e59037",
+          "title": "Senior Project Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:10.090Z"
         }
       ]
     }
