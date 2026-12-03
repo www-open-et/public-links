@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 779,
+      "next_id": 780,
       "links": [
         {
           "id": 1,
@@ -7784,6 +7784,16 @@
           "title": "Senior Service Quality Officer for Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:38.362Z"
+        },
+        {
+          "id": 779,
+          "code": "0779",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DU6vzSCxjY-junior-coffee-roaster",
+          "url_hash": "004a3c59a84d87fd5390a54e850ba64467aaa72a95f004176d832ac1aedacdf5",
+          "title": "Junior Coffee Roaster",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:38.442Z"
         }
       ]
     }
