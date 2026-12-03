@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 915,
+      "next_id": 916,
       "links": [
         {
           "id": 1,
@@ -9144,6 +9144,16 @@
           "title": "Junior Salesperson",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:48.906Z"
+        },
+        {
+          "id": 915,
+          "code": "0915",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IRjMsj7ilX-junior-branch-coordinator",
+          "url_hash": "7ec71c4ba9a4e64e24c4ff337167d3b9e64dff72951de0c31068c19d3ab8ce5d",
+          "title": "Junior Branch Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:48.987Z"
         }
       ]
     }
