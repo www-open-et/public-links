@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1528,
+      "next_id": 1529,
       "links": [
         {
           "id": 1,
@@ -15274,6 +15274,16 @@
           "title": "Digital Marketer- On behalf of Yusra Homes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:48.878Z"
+        },
+        {
+          "id": 1528,
+          "code": "1528",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/g20XBY9WSV-electrical-graduate-trainee",
+          "url_hash": "3f7f58f9c9fdbf5b04c5dceb11fa69356fae4b9c84c67afb0a693b29459a4060",
+          "title": "Electrical Graduate Trainee",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:48.981Z"
         }
       ]
     }
