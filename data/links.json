@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 659,
+      "next_id": 660,
       "links": [
         {
           "id": 1,
@@ -6584,6 +6584,16 @@
           "title": "WASH Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:29.974Z"
+        },
+        {
+          "id": 659,
+          "code": "0659",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8dnTXgu49E-accountant",
+          "url_hash": "4acccc6a01646b56a71fdb95786128ae6805e6568772ef04431bea2ed804824d",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:30.042Z"
         }
       ]
     }
