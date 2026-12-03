@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1092,
+      "next_id": 1093,
       "links": [
         {
           "id": 1,
@@ -10914,6 +10914,16 @@
           "title": "Income Generating Activities (IGA) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:04.256Z"
+        },
+        {
+          "id": 1092,
+          "code": "1092",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PIAUzzqJFQ-senior-program-lead",
+          "url_hash": "1159c7a378345a4e43cf3de7c32af61d49d2e19a74f6705a7cb10d590278b4bc",
+          "title": "Senior Program Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:04.339Z"
         }
       ]
     }
