@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1019,
+      "next_id": 1020,
       "links": [
         {
           "id": 1,
@@ -10184,6 +10184,16 @@
           "title": "Planning and Control Tower Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:57.761Z"
+        },
+        {
+          "id": 1019,
+          "code": "1019",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MLuKgl7vqs-it-infrastructure-cyber-security-auditor",
+          "url_hash": "83fd0d46dc9f8155cae944791b43cef354776eb38406f98737394bd5c56e0f52",
+          "title": "IT Infrastructure & Cyber Security Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:57.849Z"
         }
       ]
     }
