@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1168,
+      "next_id": 1169,
       "links": [
         {
           "id": 1,
@@ -11674,6 +11674,16 @@
           "title": "Maintenance Technician (Elevator Maintenance)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:11.006Z"
+        },
+        {
+          "id": 1168,
+          "code": "1168",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SljxRLeOwF-junior-machine-operator",
+          "url_hash": "accdb1ba8f28a40529c01170d50c470dad675b716bce591246f07303133db028",
+          "title": "Junior Machine Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:11.137Z"
         }
       ]
     }
