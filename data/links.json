@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1322,
+      "next_id": 1323,
       "links": [
         {
           "id": 1,
@@ -13214,6 +13214,16 @@
           "title": "Purchase Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:26.320Z"
+        },
+        {
+          "id": 1322,
+          "code": "1322",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YaWmqSeF1R-installation-team-leader",
+          "url_hash": "4541d9fda776fa8e48c89a5b1b2092e83630f2b8693ca2439c7640ad52cedc6a",
+          "title": "Installation Team Leader",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:26.439Z"
         }
       ]
     }
