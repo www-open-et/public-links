@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 351,
+      "next_id": 352,
       "links": [
         {
           "id": 1,
@@ -3504,6 +3504,16 @@
           "title": "NRFS/CFND Staff Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.210Z"
+        },
+        {
+          "id": 351,
+          "code": "0351",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/occupational-health-safety-officer-i-4b88e508",
+          "url_hash": "42598f764a63d0fca9a9dae766f3711de7b14573c10ace03edc992f4ebf8d840",
+          "title": "Occupational Health & Safety Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.252Z"
         }
       ]
     }
