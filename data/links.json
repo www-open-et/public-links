@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1532,
+      "next_id": 1533,
       "links": [
         {
           "id": 1,
@@ -15314,6 +15314,16 @@
           "title": "Freight Price Evaluator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:49.308Z"
+        },
+        {
+          "id": 1532,
+          "code": "1532",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/g6HM60L56z-finance-head",
+          "url_hash": "eef805f38138450b3175f31e168c159861584dc3d8fd8b6eaa2b9de84d63b264",
+          "title": "Finance Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:49.430Z"
         }
       ]
     }
