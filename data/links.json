@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 197,
+      "next_id": 198,
       "links": [
         {
           "id": 1,
@@ -1964,6 +1964,16 @@
           "title": "After-Sales Engineer (Fresh Graduate)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.609Z"
+        },
+        {
+          "id": 197,
+          "code": "0197",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/agricultural-value-chain-and-market-development-specialist-d31e75ae",
+          "url_hash": "844353c0c6e36d097c4ab2ed313024cc551371c3c26ce1a7fb8bc1498fd04402",
+          "title": "Agricultural Value Chain and Market Development Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.649Z"
         }
       ]
     }
