@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 278,
+      "next_id": 279,
       "links": [
         {
           "id": 1,
@@ -2774,6 +2774,16 @@
           "title": "Finance Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.022Z"
+        },
+        {
+          "id": 278,
+          "code": "0278",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/finance-intern-b241b093",
+          "url_hash": "fb4d3c7d7b7d3baae355b304d2abc8c9217e7a2f4b2bb5f4f3cd780aa37ecbaf",
+          "title": "Finance Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.062Z"
         }
       ]
     }
