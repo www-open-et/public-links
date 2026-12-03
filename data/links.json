@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1407,
+      "next_id": 1408,
       "links": [
         {
           "id": 1,
@@ -14064,6 +14064,16 @@
           "title": "Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:35.281Z"
+        },
+        {
+          "id": 1407,
+          "code": "1407",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bO11DtPsPG-cashier",
+          "url_hash": "471e655a0dd397708b6a5c7fa00d880e1c3290d192c201c7a969871d06d04f58",
+          "title": "Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:35.375Z"
         }
       ]
     }
