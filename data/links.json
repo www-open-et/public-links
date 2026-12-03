@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1268,
+      "next_id": 1269,
       "links": [
         {
           "id": 1,
@@ -12674,6 +12674,16 @@
           "title": "Assistant Teachers (20)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:20.989Z"
+        },
+        {
+          "id": 1268,
+          "code": "1268",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WRAhRzlQCB-consultancy-service-for-gender-mainstreaming-training-facilitation",
+          "url_hash": "40a46684f19261be93a2c770f6db50acb9ff6fbc312a6dc2cc35c8b30aad0091",
+          "title": "Consultancy Service for Gender Mainstreaming Training Facilitation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:21.080Z"
         }
       ]
     }
