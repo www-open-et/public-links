@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1196,
+      "next_id": 1197,
       "links": [
         {
           "id": 1,
@@ -11954,6 +11954,16 @@
           "title": "Lead Technology & Development",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:13.799Z"
+        },
+        {
+          "id": 1196,
+          "code": "1196",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TrCjsmMfxk-route-to-market-coordinator-rtm-coordinator",
+          "url_hash": "ec8c66a0507a058ea381deebaa17676939fe65bd2834ed7cfc35669c5d553bbd",
+          "title": "Route To Market Coordinator /RTM Coordinator/",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:13.893Z"
         }
       ]
     }
