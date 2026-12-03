@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1983,
+      "next_id": 1984,
       "links": [
         {
           "id": 1,
@@ -19824,6 +19824,16 @@
           "title": "Procurement and Supply Division Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:46.071Z"
+        },
+        {
+          "id": 1983,
+          "code": "1983",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vzkWJvvtVm-insurance-lecturer",
+          "url_hash": "7af76e3cda631dca5a853fb340611a7f1235ccf05894d279ad490a8b0f603b89",
+          "title": "Insurance Lecturer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:46.214Z"
         }
       ]
     }
