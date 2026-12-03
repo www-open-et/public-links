@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1009,
+      "next_id": 1010,
       "links": [
         {
           "id": 1,
@@ -10084,6 +10084,16 @@
           "title": "Terms of Reference (ToR) for the Recruitment of a Consultant to Conduct an Assessment of the Victim-",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:56.953Z"
+        },
+        {
+          "id": 1009,
+          "code": "1009",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Lyph2Bbkb9-social-worker-officer",
+          "url_hash": "04a1c697d05f129ef9744ec2591dff3fda01883620050d1b2dc82c77d2daf914",
+          "title": "Social Worker Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:57.024Z"
         }
       ]
     }
