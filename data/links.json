@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1028,
+      "next_id": 1029,
       "links": [
         {
           "id": 1,
@@ -10274,6 +10274,16 @@
           "title": "Building Electrician I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:58.502Z"
+        },
+        {
+          "id": 1028,
+          "code": "1028",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MtWx9Xs3K2-merchandizing-executive",
+          "url_hash": "fc78f7cfd594348538538f68b43ca0207d1064989b7e693f6e14cd733153b793",
+          "title": "Merchandizing Executive",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:58.580Z"
         }
       ]
     }
