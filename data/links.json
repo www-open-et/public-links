@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2388,
+      "next_id": 2389,
       "links": [
         {
           "id": 1,
@@ -23874,6 +23874,16 @@
           "title": "General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:47.091Z"
+        },
+        {
+          "id": 2388,
+          "code": "2388",
+          "business": "kbjobs",
+          "url": "https://www.ethiojobs.net/",
+          "url_hash": "15e3a4cc1df71ef0ec6b639cfab611c53902a8131f2c38b9038df2a5eb5157d0",
+          "title": "Emergency Surgeon(IESO)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:47.331Z"
         }
       ]
     }
