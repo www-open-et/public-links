@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1417,
+      "next_id": 1418,
       "links": [
         {
           "id": 1,
@@ -14164,6 +14164,16 @@
           "title": "Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:36.430Z"
+        },
+        {
+          "id": 1417,
+          "code": "1417",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/btTiJShoy6-technical-sales-engineer",
+          "url_hash": "084ff4bca4ce1f66130c4e80f07c8f5ea131fadc789ba9afdc6e4d590dff6bcc",
+          "title": "Technical Sales Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:36.549Z"
         }
       ]
     }
