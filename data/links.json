@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 566,
+      "next_id": 567,
       "links": [
         {
           "id": 1,
@@ -5654,6 +5654,16 @@
           "title": "Insurance, Safety and Compliance Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:23.965Z"
+        },
+        {
+          "id": 566,
+          "code": "0566",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4zNa1uWxfM-soap-manufacturing-machine-technician",
+          "url_hash": "22afc29a0cdbfb537c2766f4825ffec0d92fa331ca0129e5a7862c7431d75429",
+          "title": "Soap Manufacturing Machine Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.023Z"
         }
       ]
     }
