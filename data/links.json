@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1170,
+      "next_id": 1171,
       "links": [
         {
           "id": 1,
@@ -11694,6 +11694,16 @@
           "title": "Clinical Nurses",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:11.226Z"
+        },
+        {
+          "id": 1170,
+          "code": "1170",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SlqohL0Cem-shelter-care-assistant",
+          "url_hash": "1eb9d494d4d586ddc6ca98a81921e2bbb5e8a82bc59cdcf52fd6a39b4c1dfc2b",
+          "title": "SHELTER CARE ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:11.318Z"
         }
       ]
     }
