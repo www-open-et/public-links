@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 616,
+      "next_id": 617,
       "links": [
         {
           "id": 1,
@@ -6154,6 +6154,16 @@
           "title": "Program Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:27.149Z"
+        },
+        {
+          "id": 616,
+          "code": "0616",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6xCuewilA2-gbv-case-management-officer-border-security-programme",
+          "url_hash": "3a16b3d20710e875ecb47193e2f00d632d15f881c8345144b0ac489c39524ef0",
+          "title": "GBV Case Management Officer – Border Security Programme",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:27.209Z"
         }
       ]
     }
