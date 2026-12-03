@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 710,
+      "next_id": 711,
       "links": [
         {
           "id": 1,
@@ -7094,6 +7094,16 @@
           "title": "IS Auditor I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:33.422Z"
+        },
+        {
+          "id": 710,
+          "code": "0710",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/AIVnqUFh9M-office-assistant",
+          "url_hash": "fed7984e6908df3befbd76ca206ab2c8a1afabb80cee8a56133fc51c1c76e64f",
+          "title": "Office Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:33.516Z"
         }
       ]
     }
