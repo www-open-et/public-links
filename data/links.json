@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 770,
+      "next_id": 771,
       "links": [
         {
           "id": 1,
@@ -7694,6 +7694,16 @@
           "title": "Accountant –Receivable",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:37.701Z"
+        },
+        {
+          "id": 770,
+          "code": "0770",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CzSuC3AJ0a-regional-project-coordinator",
+          "url_hash": "ed98ef2b094bf9388f1dd381803755d60f2e50314d9066cfdfb3551f67e2fb9b",
+          "title": "REGIONAL PROJECT COORDINATOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:37.771Z"
         }
       ]
     }
