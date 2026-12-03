@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1142,
+      "next_id": 1143,
       "links": [
         {
           "id": 1,
@@ -11414,6 +11414,16 @@
           "title": "Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:08.597Z"
+        },
+        {
+          "id": 1142,
+          "code": "1142",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RjlC021uXd-general-foreman",
+          "url_hash": "2fcec6f8ba2f0f0685812277deb6955f3050fc88818f6c9208b22e8fc3d52e43",
+          "title": "General foreman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:08.690Z"
         }
       ]
     }
