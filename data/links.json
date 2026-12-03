@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2039,
+      "next_id": 2040,
       "links": [
         {
           "id": 1,
@@ -20384,6 +20384,16 @@
           "title": "Supervising Engineer (Finishing Works)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:55.517Z"
+        },
+        {
+          "id": 2039,
+          "code": "2039",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xf7wJ6Grbs-invitation-to-bid-consultancy-for-market-systems-development-msd-research-in-south-omo-borena-tigray-and-addis-ababa-challenges-and-opportunities-for-inclusive-livelihoods",
+          "url_hash": "857a1db092a992d71a83a8fa6982e04cdbb9e77bda8fdeebefce53159a2611e7",
+          "title": "INVITATION TO BID CONSULTANCY FOR MARKET SYSTEMS DEVELOPMENT (MSD) RESEARCH IN SOUTH OMO, BORENA, TI",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:55.806Z"
         }
       ]
     }
