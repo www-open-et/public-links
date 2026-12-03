@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 639,
+      "next_id": 640,
       "links": [
         {
           "id": 1,
@@ -6384,6 +6384,16 @@
           "title": "Lead Data Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:28.698Z"
+        },
+        {
+          "id": 639,
+          "code": "0639",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7sFQI6NcuG-auto-electrician",
+          "url_hash": "143b782d9a9c45b592fb854d4732280af45718ce951d66f12a0d2cd843e1e289",
+          "title": "Auto Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:28.764Z"
         }
       ]
     }
