@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 704,
+      "next_id": 705,
       "links": [
         {
           "id": 1,
@@ -7034,6 +7034,16 @@
           "title": "Regional MEAL Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:32.986Z"
+        },
+        {
+          "id": 704,
+          "code": "0704",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/A3ffwAkiDB-operation-auditor-ii",
+          "url_hash": "254387a652c311c6f16957a3cc2de32671f969c9874ba86d54a780e18aed5e76",
+          "title": "Operation Auditor II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:33.063Z"
         }
       ]
     }
