@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 76,
+      "next_id": 77,
       "links": [
         {
           "id": 1,
@@ -754,6 +754,16 @@
           "title": "Clinical Community Outreach Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:01.178Z"
+        },
+        {
+          "id": 76,
+          "code": "0076",
+          "business": "kbjobs",
+          "url": "https://ccba.erecruit.co/candidateapp/Jobs/View/CCB260908-6",
+          "url_hash": "b1c0b8b10460dd0bcdb0ecc0e9a67db48f92a8f49540b1b9b1d24d9f4992cd64",
+          "title": "Accountant- Treasury",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:01.208Z"
         }
       ]
     }
