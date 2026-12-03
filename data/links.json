@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2200,
+      "next_id": 2201,
       "links": [
         {
           "id": 1,
@@ -21994,6 +21994,16 @@
           "title": "Midwife Nurse Department: Health & Nutrition",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:18.642Z"
+        },
+        {
+          "id": 2200,
+          "code": "2200",
+          "business": "kbjobs",
+          "url": "https://forms.gle/njb9LXWNwE1dpM2j6",
+          "url_hash": "b6ca229f945f560721ab9d0bd540c5dfa4412884ae8ea546ad797fda0155f149",
+          "title": "Nutrition Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:18.785Z"
         }
       ]
     }
