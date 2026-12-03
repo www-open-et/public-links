@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1497,
+      "next_id": 1498,
       "links": [
         {
           "id": 1,
@@ -14964,6 +14964,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:45.308Z"
+        },
+        {
+          "id": 1497,
+          "code": "1497",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/edjyrUY8Qr-call-for-papers-from-representation-to-influence-advancing-womens-leadership-and-decision-making-in-ethiopias-post-election-context",
+          "url_hash": "4087c1a5866bdddc7f3f83b4d84b65c66cceec7ce0639bf8e2a9af9bcd2ce677",
+          "title": "CALL FOR PAPERS:  From Representation to Influence: Advancing Women’s Leadership and Decision-Making",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:45.418Z"
         }
       ]
     }
