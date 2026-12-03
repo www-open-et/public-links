@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 783,
+      "next_id": 784,
       "links": [
         {
           "id": 1,
@@ -7824,6 +7824,16 @@
           "title": "Corporate Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:38.660Z"
+        },
+        {
+          "id": 783,
+          "code": "0783",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DeYbEZ1h4Z-laboratory-technologists",
+          "url_hash": "21255117f5d7799a4571aa3da8654014233999370681fda32e74f39d967f5628",
+          "title": "Laboratory Technologists",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:38.729Z"
         }
       ]
     }
