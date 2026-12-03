@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1978,
+      "next_id": 1979,
       "links": [
         {
           "id": 1,
@@ -19774,6 +19774,16 @@
           "title": "Quality  officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:45.334Z"
+        },
+        {
+          "id": 1978,
+          "code": "1978",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vtFRCSRcuJ-sales-clerk",
+          "url_hash": "f71491b1425c4683b97419c7395cdc9b3cc95b9a1ad7a7151541352eb6a58c94",
+          "title": "Sales Clerk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:45.501Z"
         }
       ]
     }
