@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1415,
+      "next_id": 1416,
       "links": [
         {
           "id": 1,
@@ -14144,6 +14144,16 @@
           "title": "ICT Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:36.201Z"
+        },
+        {
+          "id": 1415,
+          "code": "1415",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/boF1lE2mmx-social-worker",
+          "url_hash": "888f4722824d8433d893e15022bd3ce840c793e1169c3adf79e64109aedda8bc",
+          "title": "Social worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:36.328Z"
         }
       ]
     }
