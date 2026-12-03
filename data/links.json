@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1496,
+      "next_id": 1497,
       "links": [
         {
           "id": 1,
@@ -14954,6 +14954,16 @@
           "title": "Senior Loader Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:45.195Z"
+        },
+        {
+          "id": 1496,
+          "code": "1496",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/eWqvOcVYEv-senior-accountant",
+          "url_hash": "9e534c55ca0256d0e2bf9104b0e33d7d592837c114ad7e9eb8af3bc11a016924",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:45.308Z"
         }
       ]
     }
