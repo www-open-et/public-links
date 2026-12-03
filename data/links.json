@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 223,
+      "next_id": 224,
       "links": [
         {
           "id": 1,
@@ -2224,6 +2224,16 @@
           "title": "Cash Service Attendant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.687Z"
+        },
+        {
+          "id": 223,
+          "code": "0223",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/cashier-academic-program-officer-and-duplication-administrator-vacancies-2026-ee9c3644",
+          "url_hash": "1f6f1b2e2ce9e64fc12d26d6b6f545a9ee6c378b0ce385304e2d0c6845f0af86",
+          "title": "Cashier, Academic Program Officer and Duplication Administrator Vacancies – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.725Z"
         }
       ]
     }
