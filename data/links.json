@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 576,
+      "next_id": 577,
       "links": [
         {
           "id": 1,
@@ -5754,6 +5754,16 @@
           "title": "Technical Manager (Pharmaceutical)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:24.592Z"
+        },
+        {
+          "id": 576,
+          "code": "0576",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5LF1cT0Sd7-sales-marketing-supervisor",
+          "url_hash": "a78e13bda43374de816cf2cb57b8ab859f8b24e6df13e1676f2882ccf2fadbe4",
+          "title": "Sales & Marketing Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.653Z"
         }
       ]
     }
