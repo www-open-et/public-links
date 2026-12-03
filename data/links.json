@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1348,
+      "next_id": 1349,
       "links": [
         {
           "id": 1,
@@ -13474,6 +13474,16 @@
           "title": "Foreman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:29.041Z"
+        },
+        {
+          "id": 1348,
+          "code": "1348",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZSzWFIDj7E-life-underwriting-officer-ii",
+          "url_hash": "31d21c034c1e844f78ddb6243b236f88fb5cd312cf11cb1adf2d8d81a7109f2a",
+          "title": "Life Underwriting Officer II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:29.146Z"
         }
       ]
     }
