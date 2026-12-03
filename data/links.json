@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1809,
+      "next_id": 1810,
       "links": [
         {
           "id": 1,
@@ -18084,6 +18084,16 @@
           "title": "E-EXAM PREP CITY MANAGER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:23.092Z"
+        },
+        {
+          "id": 1809,
+          "code": "1809",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pafG2mkNi2-senior-accountant",
+          "url_hash": "9a3f22485e91b27aa0a51a50e9cbdb9abbb721396f75ab05dfcdb1e0d78fc4da",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:23.249Z"
         }
       ]
     }
