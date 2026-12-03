@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 734,
+      "next_id": 735,
       "links": [
         {
           "id": 1,
@@ -7334,6 +7334,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:35.108Z"
+        },
+        {
+          "id": 734,
+          "code": "0734",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/BI5PA5b4Gt-veterinary-drug-technical-manager",
+          "url_hash": "1f8d0fbce99cfb93e3830984c67ebbf8f4cbbd814a0ba35d3536a93bd86194d1",
+          "title": "Veterinary  Drug Technical Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:35.174Z"
         }
       ]
     }
