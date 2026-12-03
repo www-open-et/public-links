@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1352,
+      "next_id": 1353,
       "links": [
         {
           "id": 1,
@@ -13514,6 +13514,16 @@
           "title": "Sales Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:29.437Z"
+        },
+        {
+          "id": 1352,
+          "code": "1352",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZYHcg7NiAU-principal-institutional-banking-officer",
+          "url_hash": "26b4464504b646d2f97e202fb661a0176c128a153cacb79ea0e4f2be2d4dd01c",
+          "title": "Principal, Institutional Banking  Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:29.539Z"
         }
       ]
     }
