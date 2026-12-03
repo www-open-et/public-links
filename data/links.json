@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 418,
+      "next_id": 419,
       "links": [
         {
           "id": 1,
@@ -4174,6 +4174,16 @@
           "title": "Trainee Teller Accountant and Junior Customer Service Officer Jobs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.504Z"
+        },
+        {
+          "id": 418,
+          "code": "0418",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/transport-bus-captain-i-and-ii-vacancies-6e1ddec6",
+          "url_hash": "8daefca242e97ed3db00ad44e79efddef203437055321e31678b1d0c683c6c54",
+          "title": "Transport Bus Captain I and II Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.555Z"
         }
       ]
     }
