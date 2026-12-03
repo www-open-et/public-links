@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2336,
+      "next_id": 2337,
       "links": [
         {
           "id": 1,
@@ -23354,6 +23354,16 @@
           "title": "Readvertised-Counseling Program Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:38.423Z"
+        },
+        {
+          "id": 2336,
+          "code": "2336",
+          "business": "kbjobs",
+          "url": "https://theheinekencompany-rmk.jobs.hr.cloud.sap/job-invite/164931/",
+          "url_hash": "1515c7a84486aea6371f9c5e670cf14cc085044464aa429654a30d7c4f5343e4",
+          "title": "IT Help Desk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:38.564Z"
         }
       ]
     }
