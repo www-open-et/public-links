@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2401,
+      "next_id": 2402,
       "links": [
         {
           "id": 1,
@@ -24004,6 +24004,16 @@
           "title": "KK PLC is looking to recruit an experienced, energetic, and committed Deputy General Manager-Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:49.840Z"
+        },
+        {
+          "id": 2401,
+          "code": "2401",
+          "business": "kbjobs",
+          "url": "https://www.icrc.org/",
+          "url_hash": "18a845a80e5a8bf13754c1f678db0644ede2f9499dae3f0b08a0b7f56aa04911",
+          "title": "Truck Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:49.993Z"
         }
       ]
     }
