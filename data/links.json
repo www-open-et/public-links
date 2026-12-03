@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1526,
+      "next_id": 1527,
       "links": [
         {
           "id": 1,
@@ -15254,6 +15254,16 @@
           "title": "Director, Finance and Accounts Department",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:48.660Z"
+        },
+        {
+          "id": 1526,
+          "code": "1526",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/g1BweSOVbd-professional-electrical-engineer-supervisorav",
+          "url_hash": "09690bdcf67343fb5297b0b31b7e8078d6df08d4ff0648e9997cae1efb661f78",
+          "title": "Professional Electrical Engineer (Supervisor)AV",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:48.769Z"
         }
       ]
     }
