@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1501,
+      "next_id": 1502,
       "links": [
         {
           "id": 1,
@@ -15004,6 +15004,16 @@
           "title": "Manager, construction, Property & Maintenance Management",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:45.778Z"
+        },
+        {
+          "id": 1501,
+          "code": "1501",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/eng1f0zXPU-human-resource-manager",
+          "url_hash": "cddd0f1e25ab89e039d529a75b79c488c3a122bf9245e788a640023b7136e815",
+          "title": "Human Resource Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:45.921Z"
         }
       ]
     }
