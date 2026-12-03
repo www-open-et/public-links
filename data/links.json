@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1843,
+      "next_id": 1844,
       "links": [
         {
           "id": 1,
@@ -18424,6 +18424,16 @@
           "title": "Quality Assurance Supervisor - Yekatit Paper Converting PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:27.517Z"
+        },
+        {
+          "id": 1843,
+          "code": "1843",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qtXe4ykYgE-customer-service-officer-i-for-batu-branch-ziway",
+          "url_hash": "9ba5d36a011f0fba0caf547059c3f1a83a9720b611967849986ff5d3f5a4478e",
+          "title": "Customer Service Officer I for Batu  Branch (Ziway)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:27.641Z"
         }
       ]
     }
