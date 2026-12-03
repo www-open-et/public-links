@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1006,
+      "next_id": 1007,
       "links": [
         {
           "id": 1,
@@ -10054,6 +10054,16 @@
           "title": "Senior Human Resources Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:56.713Z"
+        },
+        {
+          "id": 1006,
+          "code": "1006",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LpN1oQZFKq-senior-accounting-reporting-officer",
+          "url_hash": "472663ef0d13e3b160a504ca774a47c5d4177dbbe56a7edcb54de6870305fe7b",
+          "title": "Senior Accounting & Reporting Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:56.793Z"
         }
       ]
     }
