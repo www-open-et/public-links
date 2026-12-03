@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1511,
+      "next_id": 1512,
       "links": [
         {
           "id": 1,
@@ -15104,6 +15104,16 @@
           "title": "Project Financing, Cost Planning & Controlling Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:46.993Z"
+        },
+        {
+          "id": 1511,
+          "code": "1511",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fEqit7kXv0-head-chef-executive-chef",
+          "url_hash": "89124ccdf97f724aad05aa0be94fc8f52b559ff531efed5b8ae9bdec489cc0a3",
+          "title": "HEAD CHEF / EXECUTIVE CHEF",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:47.098Z"
         }
       ]
     }
