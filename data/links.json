@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1758,
+      "next_id": 1759,
       "links": [
         {
           "id": 1,
@@ -17574,6 +17574,16 @@
           "title": "General Support Service Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:16.731Z"
+        },
+        {
+          "id": 1758,
+          "code": "1758",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nsQ49oYUSg-monitoring-and-evaluation-officer",
+          "url_hash": "9492e55b12356c9e384fb4466a4df668a965182bfeb758d3871025bffba0016b",
+          "title": "Monitoring and Evaluation Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:16.847Z"
         }
       ]
     }
