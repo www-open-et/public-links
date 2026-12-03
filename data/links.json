@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1210,
+      "next_id": 1211,
       "links": [
         {
           "id": 1,
@@ -12094,6 +12094,16 @@
           "title": "Junior Secretaries",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:15.158Z"
+        },
+        {
+          "id": 1210,
+          "code": "1210",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/USi3W34kmY-request-for-proposal-rfp",
+          "url_hash": "a173ca56099e1fa3a10d28c82f4a7a5f8ff86745d21d8806859f2127f86d35b9",
+          "title": "REQUEST FOR PROPOSAL (RFP)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:15.256Z"
         }
       ]
     }
