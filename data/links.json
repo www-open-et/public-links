@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2216,
+      "next_id": 2217,
       "links": [
         {
           "id": 1,
@@ -22154,6 +22154,16 @@
           "title": "Branch Manager I Dessie Branch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:21.000Z"
+        },
+        {
+          "id": 2216,
+          "code": "2216",
+          "business": "kbjobs",
+          "url": "https://forms.gle/wJ1q5EDMF9uKrXZa6",
+          "url_hash": "404fb226aa440141a18f0f97d39e8d7a3943419e8aab9ee33ce9bcd619531a2a",
+          "title": "Creative and Digital Marketing Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:21.134Z"
         }
       ]
     }
