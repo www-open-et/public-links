@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1158,
+      "next_id": 1159,
       "links": [
         {
           "id": 1,
@@ -11574,6 +11574,16 @@
           "title": "Customer Relationship Manager (CRM)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:10.103Z"
+        },
+        {
+          "id": 1158,
+          "code": "1158",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SOUmcYrCyI-director-youth-development-volunteers-and-members",
+          "url_hash": "297d7359153b02fc8da8347440e8c4bd97ed9edecc60e62720d0732ae868de4c",
+          "title": "Director, Youth Development, Volunteers, and Members",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:10.189Z"
         }
       ]
     }
