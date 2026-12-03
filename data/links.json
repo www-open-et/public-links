@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 415,
+      "next_id": 416,
       "links": [
         {
           "id": 1,
@@ -4144,6 +4144,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.352Z"
+        },
+        {
+          "id": 415,
+          "code": "0415",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/supply-chain-intern-ca897c8a",
+          "url_hash": "317b06f4e93c641dc491515f3f78ab10bb0c12d62b417edf97f3b1648e2b15a0",
+          "title": "Supply Chain Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.403Z"
         }
       ]
     }
