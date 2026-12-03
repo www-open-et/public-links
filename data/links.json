@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1968,
+      "next_id": 1969,
       "links": [
         {
           "id": 1,
@@ -19674,6 +19674,16 @@
           "title": "HEAD OF SECURITY",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:43.962Z"
+        },
+        {
+          "id": 1968,
+          "code": "1968",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vVrPnHbBch-head-of-agronomy-and-supply-chain",
+          "url_hash": "dac8f381aae84d123ed49445d33fe600e8480154cc5104d7d05667b6f5738f00",
+          "title": "Head of Agronomy and Supply Chain",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:44.078Z"
         }
       ]
     }
