@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1273,
+      "next_id": 1274,
       "links": [
         {
           "id": 1,
@@ -12724,6 +12724,16 @@
           "title": "Program Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:21.474Z"
+        },
+        {
+          "id": 1273,
+          "code": "1273",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Wa9C86AmkN-driver-ii",
+          "url_hash": "c9a9f5ec8e701280543891dc717bc1062b3aa9027aa0a9ab8e5f7bc753b0bcdd",
+          "title": "Pick-up Driver/ Driver I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:21.585Z"
         }
       ]
     }
