@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1253,
+      "next_id": 1254,
       "links": [
         {
           "id": 1,
@@ -12524,6 +12524,16 @@
           "title": "TOR: Enterprise Resource Planning (ERP) & Digital Infrastructure Transformation Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:19.411Z"
+        },
+        {
+          "id": 1253,
+          "code": "1253",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VvmIp2Rnez-cybersecurity-specialist",
+          "url_hash": "475033c98dcc12fffafc8ebed87449bcb6330a4fcb14209e4e52c5e53dc39ede",
+          "title": "Cybersecurity Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:19.525Z"
         }
       ]
     }
