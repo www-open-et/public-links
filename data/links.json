@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1111,
+      "next_id": 1112,
       "links": [
         {
           "id": 1,
@@ -11104,6 +11104,16 @@
           "title": "Program coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:05.895Z"
+        },
+        {
+          "id": 1111,
+          "code": "1111",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QGZtoeLBXh-senior-foreign-procurement-officer",
+          "url_hash": "3b92e8ee9b757ee0bf30d9d02766b53f52920cd77d4f4f966e26b82f139282e9",
+          "title": "Senior Foreign Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:05.982Z"
         }
       ]
     }
