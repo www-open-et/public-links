@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1024,
+      "next_id": 1025,
       "links": [
         {
           "id": 1,
@@ -10234,6 +10234,16 @@
           "title": "Midwife Mentor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:58.176Z"
+        },
+        {
+          "id": 1024,
+          "code": "1024",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Mkp61RWE1c-office-engineering-head",
+          "url_hash": "5da5741250c8cb884b548896e00965a1cc5016fda100ee7a178105fd9b033b51",
+          "title": "Office Engineering Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:58.253Z"
         }
       ]
     }
