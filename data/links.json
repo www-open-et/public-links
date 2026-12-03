@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1892,
+      "next_id": 1893,
       "links": [
         {
           "id": 1,
@@ -18914,6 +18914,16 @@
           "title": "Human Resource officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:33.888Z"
+        },
+        {
+          "id": 1892,
+          "code": "1892",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sWaIwzK2Zl-a-project-coordinator-human-resources-for-health-hrh-development-system-strengthening-project",
+          "url_hash": "a569e6e77bba61d1c0a67e73db6e491a2a3f5519ac2f892c75bdfe02fcdf578a",
+          "title": "Monitoring, Evaluation, Learning and Reporting (MELR) Officer – Human Resources for Health (HRH) Dev",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:34.016Z"
         }
       ]
     }
