@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1662,
+      "next_id": 1663,
       "links": [
         {
           "id": 1,
@@ -16614,6 +16614,16 @@
           "title": "EXPERIENCED ALL-ROUND CHEF",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:05.272Z"
+        },
+        {
+          "id": 1662,
+          "code": "1662",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kFVJIVzGex-technic-manager",
+          "url_hash": "e6efff80149f6786041d7b8b9d36fd3fbcf1092f5dc4cb94718c36e8e74332de",
+          "title": "Technic Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:05.380Z"
         }
       ]
     }
