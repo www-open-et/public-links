@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 342,
+      "next_id": 343,
       "links": [
         {
           "id": 1,
@@ -3414,6 +3414,16 @@
           "title": "Metemamen Microfinance Job Vacancies 2026 (2 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.822Z"
+        },
+        {
+          "id": 342,
+          "code": "0342",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/msc-graduate-fellow-genetic-diversity-forage-spp-collections-four-positions-9c7fe06d",
+          "url_hash": "4d98443c734e7267034044bc6783287eb20d3874a1869e4245eab9473a2ce2a5",
+          "title": "MSc Graduate Fellow - Genetic diversity forage spp collections (Four Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.865Z"
         }
       ]
     }
