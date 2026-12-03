@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 298,
+      "next_id": 299,
       "links": [
         {
           "id": 1,
@@ -2974,6 +2974,16 @@
           "title": "Human Capital Development Adviser (G7)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.904Z"
+        },
+        {
+          "id": 298,
+          "code": "0298",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/human-rights-and-administration-job-vacancies-2026-79eb54cd",
+          "url_hash": "e4e9f43352565f644cda93957a496263d333ff003a4ee96340543840d4bfc478",
+          "title": "Human Rights and Administration Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.947Z"
         }
       ]
     }
