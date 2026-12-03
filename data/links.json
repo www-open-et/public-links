@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1129,
+      "next_id": 1130,
       "links": [
         {
           "id": 1,
@@ -11284,6 +11284,16 @@
           "title": "MIS/IT Senior Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:07.430Z"
+        },
+        {
+          "id": 1129,
+          "code": "1129",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RHdQczLURt-project-technical-assistant",
+          "url_hash": "182f38be58ee825ccf3d71e374b989e253553dbad1df168458ef41a17f943d35",
+          "title": "Project Technical Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:07.514Z"
         }
       ]
     }
