@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2089,
+      "next_id": 2090,
       "links": [
         {
           "id": 1,
@@ -20884,6 +20884,16 @@
           "title": "Workshop Body Repair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:03.326Z"
+        },
+        {
+          "id": 2089,
+          "code": "2089",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zQgDKgJXn4-it-officer",
+          "url_hash": "da01a7a0e0984af4bbd7ed22d17828671404cf81d978a55629b3412d9c1546f8",
+          "title": "IT Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:03.459Z"
         }
       ]
     }
