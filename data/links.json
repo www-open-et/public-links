@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1050,
+      "next_id": 1051,
       "links": [
         {
           "id": 1,
@@ -10494,6 +10494,16 @@
           "title": "Registrar Data encoders",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:00.394Z"
+        },
+        {
+          "id": 1050,
+          "code": "1050",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NmyAPKpHkW-junior-accountant",
+          "url_hash": "46a6e1a3eaf65b506d146472687e4be200188db4f3602d852bbe8e9b4aea3412",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:00.473Z"
         }
       ]
     }
