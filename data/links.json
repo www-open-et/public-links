@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 297,
+      "next_id": 298,
       "links": [
         {
           "id": 1,
@@ -2964,6 +2964,16 @@
           "title": "HR Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.856Z"
+        },
+        {
+          "id": 297,
+          "code": "0297",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/human-capital-development-adviser-g7-48f3f192",
+          "url_hash": "d7befdccb3f8cf8efd5de8ba78c3f82f3dee3a5f4b19569949c3e164ade2580e",
+          "title": "Human Capital Development Adviser (G7)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.904Z"
         }
       ]
     }
