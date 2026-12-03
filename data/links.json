@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1512,
+      "next_id": 1513,
       "links": [
         {
           "id": 1,
@@ -15114,6 +15114,16 @@
           "title": "HEAD CHEF / EXECUTIVE CHEF",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:47.098Z"
+        },
+        {
+          "id": 1512,
+          "code": "1512",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fHjolU31Py-junior-accountant",
+          "url_hash": "d2a067ccb91ffa317b7d2443af1f4f9a1b705fd69e25aaa4348dd691a493fca6",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:47.211Z"
         }
       ]
     }
