@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1751,
+      "next_id": 1752,
       "links": [
         {
           "id": 1,
@@ -17504,6 +17504,16 @@
           "title": "Clinical Community Outreach Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:15.887Z"
+        },
+        {
+          "id": 1751,
+          "code": "1751",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nUZrKcP4DW-machinist",
+          "url_hash": "cd468620b971001ac3775351b4333eb3259e36b61991202b2bcc0d419f81bb14",
+          "title": "Machinist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:16.005Z"
         }
       ]
     }
