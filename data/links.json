@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 512,
+      "next_id": 513,
       "links": [
         {
           "id": 1,
@@ -5114,6 +5114,16 @@
           "title": "Finance supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:20.715Z"
+        },
+        {
+          "id": 512,
+          "code": "0512",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2pL9SAlDgr-clinical-psychologist",
+          "url_hash": "fbc84c053b625e23acd39b57fa0b5cea64d962ed9a0d05fbe66b195ad6cc5b0a",
+          "title": "Clinical Psychologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:20.773Z"
         }
       ]
     }
