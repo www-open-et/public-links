@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2163,
+      "next_id": 2164,
       "links": [
         {
           "id": 1,
@@ -21624,6 +21624,16 @@
           "title": "Regional Sales Supervisor ( Buna Pen & Buna Plate)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:13.378Z"
+        },
+        {
+          "id": 2163,
+          "code": "2163",
+          "business": "kbjobs",
+          "url": "https://forms.gle/Gh9EZmKBD3niQjZ77",
+          "url_hash": "4929fc0734c071a07ee4c83e12273d081318d5680af8fa0900638e88cb629a28",
+          "title": "Best Paint Industry General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:13.510Z"
         }
       ]
     }
