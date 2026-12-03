@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2159,
+      "next_id": 2160,
       "links": [
         {
           "id": 1,
@@ -21584,6 +21584,16 @@
           "title": "Junior Assembly Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:12.844Z"
+        },
+        {
+          "id": 2159,
+          "code": "2159",
+          "business": "kbjobs",
+          "url": "https://forms.gle/EwaeAwLY7Df3gDbA8",
+          "url_hash": "0d6a429b99f444da4f289f3ce2c7b97a394f30995838e9a48b3f129af979483d",
+          "title": "Executive Personal Assistance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:12.977Z"
         }
       ]
     }
