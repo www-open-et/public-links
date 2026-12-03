@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 19,
+      "next_id": 20,
       "links": [
         {
           "id": 1,
@@ -184,6 +184,16 @@
           "title": "Salesperson",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.494Z"
+        },
+        {
+          "id": 19,
+          "code": "0019",
+          "business": "kbjobs",
+          "url": "https://apollologistics.org/careers",
+          "url_hash": "47691cb838445f77ff3db120bc410f98f970caff2cf0f30eeb0831a8aaac4ab5",
+          "title": "Salesperson",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.517Z"
         }
       ]
     }
