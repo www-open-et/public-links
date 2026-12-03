@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1046,
+      "next_id": 1047,
       "links": [
         {
           "id": 1,
@@ -10454,6 +10454,16 @@
           "title": "Operation Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:00.026Z"
+        },
+        {
+          "id": 1046,
+          "code": "1046",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Nb3D5ixioX-dump-truck-driver",
+          "url_hash": "487c6fdc13c5d756746409476682c24ff0389505d4e53edbb66b5cfe8db71807",
+          "title": "Dump Truck Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:00.124Z"
         }
       ]
     }
