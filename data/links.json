@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 116,
+      "next_id": 117,
       "links": [
         {
           "id": 1,
@@ -1154,6 +1154,16 @@
           "title": "System Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.621Z"
+        },
+        {
+          "id": 116,
+          "code": "0116",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdPT59R6VRd0WKRuWRYrPNM4x8GZX4dL6QlVQYvmsVwRf1RKQ/viewform",
+          "url_hash": "4d4413ee458a02b15d9ecfea8ff3aeb589b816ddbfc811faf158d667a812b387",
+          "title": "Manager, Operation Department",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.654Z"
         }
       ]
     }
