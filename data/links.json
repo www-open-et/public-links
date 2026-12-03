@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 436,
+      "next_id": 437,
       "links": [
         {
           "id": 1,
@@ -4354,6 +4354,16 @@
           "title": "Yasu Software Job Vacancy 2026 (2 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:16.439Z"
+        },
+        {
+          "id": 436,
+          "code": "0436",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/yegna-microfinance-8-job-vacancies-2026-6af4e8be",
+          "url_hash": "0af9a362d0a80143a16d2b01185fdc7eebbbf496847a8f78ed8d7a9fa3ffd9f7",
+          "title": "Yegna Microfinance – 8 Job Vacancies | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:16.489Z"
         }
       ]
     }
