@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 419,
+      "next_id": 420,
       "links": [
         {
           "id": 1,
@@ -4184,6 +4184,16 @@
           "title": "Transport Bus Captain I and II Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.555Z"
+        },
+        {
+          "id": 419,
+          "code": "0419",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/tsehai-young-leaders-fellow-8a390523",
+          "url_hash": "95292f4eb29fb1c93a20666f286d55657e04fc89c4ecb1aba3b099876199d329",
+          "title": "Tsehai Young Leaders Fellow",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.602Z"
         }
       ]
     }
