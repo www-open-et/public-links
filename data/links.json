@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 221,
+      "next_id": 222,
       "links": [
         {
           "id": 1,
@@ -2204,6 +2204,16 @@
           "title": "Business and Financial Analysis Lead Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.610Z"
+        },
+        {
+          "id": 221,
+          "code": "0221",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/call-centre-student-advisor-86721087",
+          "url_hash": "f829d3dd043c50a97778569054404fccbd930758b841033bb9ce8af2596dccf6",
+          "title": "Call Centre Student Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.647Z"
         }
       ]
     }
