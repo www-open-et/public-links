@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 529,
+      "next_id": 530,
       "links": [
         {
           "id": 1,
@@ -5284,6 +5284,16 @@
           "title": "Project Cashier (Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:21.722Z"
+        },
+        {
+          "id": 529,
+          "code": "0529",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3hupzhPEUh-senior-mechanic",
+          "url_hash": "8d4ca3bba12a83dd6bada4b0779b4ebfedc841a3c6643fcd28af0826a310e1be",
+          "title": "Senior Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:21.779Z"
         }
       ]
     }
