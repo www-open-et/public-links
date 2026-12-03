@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1873,
+      "next_id": 1874,
       "links": [
         {
           "id": 1,
@@ -18724,6 +18724,16 @@
           "title": "Assistant Finance Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:31.373Z"
+        },
+        {
+          "id": 1873,
+          "code": "1873",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rk0DqS90Ho-general-mechanics",
+          "url_hash": "9fe56ac7ee1adcd2d10c30a9181aaf36e67d611293b889b03852f920a5da17e2",
+          "title": "General Mechanics",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:31.490Z"
         }
       ]
     }
