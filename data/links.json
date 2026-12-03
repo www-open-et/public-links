@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 391,
+      "next_id": 392,
       "links": [
         {
           "id": 1,
@@ -3904,6 +3904,16 @@
           "title": "Route Planning Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.163Z"
+        },
+        {
+          "id": 391,
+          "code": "0391",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/roving-education-project-manager-9a923436",
+          "url_hash": "0b31bb556a670dadfc70a3b09c38222f0f66c271900f535a5e1da4651702c560",
+          "title": "Roving Education Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:14.213Z"
         }
       ]
     }
