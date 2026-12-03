@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 454,
+      "next_id": 455,
       "links": [
         {
           "id": 1,
@@ -4534,6 +4534,16 @@
           "title": "Call for Applications: Digital Marketing Trainer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:17.413Z"
+        },
+        {
+          "id": 454,
+          "code": "0454",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0ZyQsz8TVO-marketing-and-social-media-management-officer",
+          "url_hash": "e24c2668d3b295165908d24a90e70a8be6b6880cb28972b3ae6ca19b21fc3d32",
+          "title": "Marketing and Social Media Management Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:17.477Z"
         }
       ]
     }
