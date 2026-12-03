@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 851,
+      "next_id": 852,
       "links": [
         {
           "id": 1,
@@ -8504,6 +8504,16 @@
           "title": "Export Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:43.908Z"
+        },
+        {
+          "id": 851,
+          "code": "0851",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/G1TFWbfO2J-terms-of-reference-consultancy-services-for-the-amharic-translation-of-nis-safeguarding-policy-and-related-materials",
+          "url_hash": "54b9a10ac32132c94f8438f0d3ca6f47149aa11daa035c159726815f83a0a2de",
+          "title": "Terms of Reference:  Consultancy Services for the Amharic Translation of NI's Safeguarding Policy an",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:43.985Z"
         }
       ]
     }
