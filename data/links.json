@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1652,
+      "next_id": 1653,
       "links": [
         {
           "id": 1,
@@ -16514,6 +16514,16 @@
           "title": "Deputy General Manager, Business & Support Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:04.048Z"
+        },
+        {
+          "id": 1652,
+          "code": "1652",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/k3X24xxI7D-human-resource-officer",
+          "url_hash": "f19f15bced906abf641aea04af12037cbaf8781981c5cdc9fe9ab53469219d90",
+          "title": "Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:04.177Z"
         }
       ]
     }
