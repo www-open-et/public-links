@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 168,
+      "next_id": 169,
       "links": [
         {
           "id": 1,
@@ -1674,6 +1674,16 @@
           "title": "After Sales Service Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.503Z"
+        },
+        {
+          "id": 168,
+          "code": "0168",
+          "business": "kbjobs",
+          "url": "https://erp.origintechnologies.org/jobs/detail/cashier-accountant-1291",
+          "url_hash": "cac7be57c2c350680251bf7e8e7f77d122e9d3b5728a4cb78970b9797d27ee5b",
+          "title": "Cashier Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.541Z"
         }
       ]
     }
