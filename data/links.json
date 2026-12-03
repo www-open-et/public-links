@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1376,
+      "next_id": 1377,
       "links": [
         {
           "id": 1,
@@ -13754,6 +13754,16 @@
           "title": "Software Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:31.983Z"
+        },
+        {
+          "id": 1376,
+          "code": "1376",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/aAIGSMCtoL-warehouse-assistant",
+          "url_hash": "d02cc519a808e1342e6c242e77263f319660cabd0833e63f01c3bdcd2cd37bcf",
+          "title": "Warehouse Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:32.073Z"
         }
       ]
     }
