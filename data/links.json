@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1453,
+      "next_id": 1454,
       "links": [
         {
           "id": 1,
@@ -14524,6 +14524,16 @@
           "title": "Wereda Education Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:40.360Z"
+        },
+        {
+          "id": 1453,
+          "code": "1453",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/d1sOdheMrp-internal-auditor",
+          "url_hash": "aa56793042651a59e313feb32dab2fc02e61eb08e0e24ed323399955f0658376",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:40.460Z"
         }
       ]
     }
