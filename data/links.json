@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2137,
+      "next_id": 2138,
       "links": [
         {
           "id": 1,
@@ -21364,6 +21364,16 @@
           "title": "Coordinator, Grants, Contract and Compliance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:09.825Z"
+        },
+        {
+          "id": 2137,
+          "code": "2137",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/r/upfjA0qmGF",
+          "url_hash": "4c9e1dbd6eb158d04d7a19ce3009cf056c0c3e9f9e40c75530ad5c22b6074237",
+          "title": "Finance Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:09.982Z"
         }
       ]
     }
