@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1335,
+      "next_id": 1336,
       "links": [
         {
           "id": 1,
@@ -13344,6 +13344,16 @@
           "title": "Junior Accounts Receivable (Local Credit)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:27.662Z"
+        },
+        {
+          "id": 1335,
+          "code": "1335",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YxdHFAodG0-over-head-crane-operator",
+          "url_hash": "e3acd345cd465fecf11e723973cfd80c78243f856402c84cd794d3b12261f9a7",
+          "title": "Over Head Crane Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:27.770Z"
         }
       ]
     }
