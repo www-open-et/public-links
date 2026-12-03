@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 775,
+      "next_id": 776,
       "links": [
         {
           "id": 1,
@@ -7744,6 +7744,16 @@
           "title": "Regional Immunization HIS specialist – Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:38.044Z"
+        },
+        {
+          "id": 775,
+          "code": "0775",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DKn9yzYzsb-pharmaceuticals-import-sales-office",
+          "url_hash": "57f0292001220d8dc040e0d6dd1ec0a4671274123d3cae90571a41b3ed787725",
+          "title": "Pharmaceuticals Import Sales Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:38.125Z"
         }
       ]
     }
