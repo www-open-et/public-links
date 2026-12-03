@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1637,
+      "next_id": 1638,
       "links": [
         {
           "id": 1,
@@ -16364,6 +16364,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:01.746Z"
+        },
+        {
+          "id": 1637,
+          "code": "1637",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jXgXtsekKF-health-and-safety-specialistenginner",
+          "url_hash": "d45034017bfa5b704b6bea8352efe4f4a4ed73e0b3969c046361a5ae42a7edc0",
+          "title": "HEALTH AND SAFETY SPECIALIST/ENGINNER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:01.878Z"
         }
       ]
     }
