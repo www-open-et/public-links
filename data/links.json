@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1229,
+      "next_id": 1230,
       "links": [
         {
           "id": 1,
@@ -12284,6 +12284,16 @@
           "title": "HR and Admin Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:17.022Z"
+        },
+        {
+          "id": 1229,
+          "code": "1229",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/V69iT07vqx-senior-finance-officer",
+          "url_hash": "8cca2af8c5c80b44d558f129199b2d0e2cc7fc5263bf4a6086c28b82fd2037ef",
+          "title": "Senior Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:17.112Z"
         }
       ]
     }
