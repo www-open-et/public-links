@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1115,
+      "next_id": 1116,
       "links": [
         {
           "id": 1,
@@ -11144,6 +11144,16 @@
           "title": "Health and Nutrition Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:06.227Z"
+        },
+        {
+          "id": 1115,
+          "code": "1115",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QcKyURX9F9-graphics-designer",
+          "url_hash": "19713af9b451456f74630996aa0995f94bb85b8c1f165656779bf039ae7cab2e",
+          "title": "Graphics Designer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:06.312Z"
         }
       ]
     }
