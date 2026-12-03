@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1611,
+      "next_id": 1612,
       "links": [
         {
           "id": 1,
@@ -16104,6 +16104,16 @@
           "title": "Parts and Service Sales Representative /PSSR/",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:58.579Z"
+        },
+        {
+          "id": 1611,
+          "code": "1611",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iitR2UUIa4-senior-executive-procurement",
+          "url_hash": "bf8376b0cc33470f8673e1905afe4eb197664ec1f05d01dc2d1afcca98747feb",
+          "title": "Senior Executive-Procurement",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:58.704Z"
         }
       ]
     }
