@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1682,
+      "next_id": 1683,
       "links": [
         {
           "id": 1,
@@ -16814,6 +16814,16 @@
           "title": "Accountant and Finance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:07.676Z"
+        },
+        {
+          "id": 1682,
+          "code": "1682",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/l9jatoy7uf-market-intelligence-specialist-i-for-head-office-addis-ababa",
+          "url_hash": "912e9f8f42f657ea5a515ddd157874ec3685b5869a727e7fe158214192ba5cf9",
+          "title": "Market Intelligence Specialist I for Head Office, Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:07.797Z"
         }
       ]
     }
