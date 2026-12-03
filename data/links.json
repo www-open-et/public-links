@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1693,
+      "next_id": 1694,
       "links": [
         {
           "id": 1,
@@ -16924,6 +16924,16 @@
           "title": "Coffee Cupper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:09.022Z"
+        },
+        {
+          "id": 1693,
+          "code": "1693",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lMUHWPYfzJ-regional-sales-representative",
+          "url_hash": "15551356bf1c27369bfa0f9d07bad62fd78c93b543c72bfbb47bb175fd53957f",
+          "title": "Regional Sales representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:09.137Z"
         }
       ]
     }
