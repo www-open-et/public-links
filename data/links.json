@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1039,
+      "next_id": 1040,
       "links": [
         {
           "id": 1,
@@ -10384,6 +10384,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:59.426Z"
+        },
+        {
+          "id": 1039,
+          "code": "1039",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NEB0wyonIC-general-manager-kerchanshe-equipment-construction-machineries-department",
+          "url_hash": "04872ff4114cb64452ec442cffe55be23994b97f9caf47637a0b1f269a954e2f",
+          "title": "General Manager-– Kerchanshe Equipment/ Construction Machineries Department",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:59.519Z"
         }
       ]
     }
