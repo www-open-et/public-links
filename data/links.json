@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 534,
+      "next_id": 535,
       "links": [
         {
           "id": 1,
@@ -5334,6 +5334,16 @@
           "title": "Senior HR Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:21.998Z"
+        },
+        {
+          "id": 534,
+          "code": "0534",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3qTfdbDZe1-community-health-worker-chw",
+          "url_hash": "3ffa1bc7d9a5003e805f81d6dd3318c5c6c8a801cf895a35718b89a109a060c3",
+          "title": "Community Health Worker (CHW)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:22.068Z"
         }
       ]
     }
