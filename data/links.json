@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 402,
+      "next_id": 403,
       "links": [
         {
           "id": 1,
@@ -4014,6 +4014,16 @@
           "title": "Salesperson, Sales Supervisor and Area Sales Manager Vacancies in Ethiopia – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.708Z"
+        },
+        {
+          "id": 402,
+          "code": "0402",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/secretary-cashier-b2a1ae39",
+          "url_hash": "4f2b7467ad34697fc0b7b0a002f7370f1bf652dd8e0370903018dc9878c266cf",
+          "title": "Secretary/Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:14.759Z"
         }
       ]
     }
