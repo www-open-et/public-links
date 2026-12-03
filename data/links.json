@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1042,
+      "next_id": 1043,
       "links": [
         {
           "id": 1,
@@ -10414,6 +10414,16 @@
           "title": "Export Documentation Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:59.694Z"
+        },
+        {
+          "id": 1042,
+          "code": "1042",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NNuQU4ZS7j-senior-mechanic",
+          "url_hash": "fb40c396ba86f629410f3eb9618ffb31e8017b4836201f4e47000fe3c6dfc4fa",
+          "title": "Senior Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:59.773Z"
         }
       ]
     }
