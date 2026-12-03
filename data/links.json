@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2281,
+      "next_id": 2282,
       "links": [
         {
           "id": 1,
@@ -22804,6 +22804,16 @@
           "title": "Machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:30.383Z"
+        },
+        {
+          "id": 2281,
+          "code": "2281",
+          "business": "kbjobs",
+          "url": "https://nibcandyplc.sharepoint.com/sites/HRM/_layouts/15/onedrive.aspx?p=26&s=aHR0cHM6Ly9uaWJjYW5keXBsYy5zaGFyZXBvaW50LmNvbS86Zjovcy9IUk0vSWdEYTdYZHFhOU1oUjVXNTV2RjlFN20zQVhZd0NwRG85N2JhY0FVMWs1Q2twUGs",
+          "url_hash": "c4108df731f0bbf3cf426df55826270e89958147cef8db4de3d04f3a0061c2ea",
+          "title": "Quality control officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:30.549Z"
         }
       ]
     }
