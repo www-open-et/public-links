@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 275,
+      "next_id": 276,
       "links": [
         {
           "id": 1,
@@ -2744,6 +2744,16 @@
           "title": "FDRE MESOB Service Job Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.892Z"
+        },
+        {
+          "id": 275,
+          "code": "0275",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/field-sales-officer-driver-vehicle-onboarding-10-positions-81771826",
+          "url_hash": "53d683e01e2ee592e63c7afcc0e2fb1538143bb6abab3374f70626583443ef63",
+          "title": "Field Sales Officer (Driver & Vehicle Onboarding) – 10 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.937Z"
         }
       ]
     }
