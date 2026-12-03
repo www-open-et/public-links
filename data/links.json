@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1474,
+      "next_id": 1475,
       "links": [
         {
           "id": 1,
@@ -14734,6 +14734,16 @@
           "title": "Field Monitoring, Evaluation, and Reporting Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:42.749Z"
+        },
+        {
+          "id": 1474,
+          "code": "1474",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/diknbaXQBE-chief-engineer",
+          "url_hash": "2392483a704c3eccd96519d9fbb8470b679c502ba6c41af77362782431daa466",
+          "title": "Chief Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:42.863Z"
         }
       ]
     }
