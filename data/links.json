@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1462,
+      "next_id": 1463,
       "links": [
         {
           "id": 1,
@@ -14614,6 +14614,16 @@
           "title": "Web design and Development, ICT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:41.417Z"
+        },
+        {
+          "id": 1462,
+          "code": "1462",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dJcHrpzO4n-mechanical-engineer",
+          "url_hash": "d5cd69213e30b92c20addb95ee67f495a26de872849c738e23948503c727e6be",
+          "title": "Mechanical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:41.524Z"
         }
       ]
     }
