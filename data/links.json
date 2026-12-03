@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 318,
+      "next_id": 319,
       "links": [
         {
           "id": 1,
@@ -3174,6 +3174,16 @@
           "title": "Junior Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.753Z"
+        },
+        {
+          "id": 318,
+          "code": "0318",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/junior-micro-biologist-8646248c",
+          "url_hash": "da424c93b387708e89de0c8b8d52bf4b8c2bf3376fb4a2cdffeab979f9a1e5c8",
+          "title": "Junior Micro Biologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.801Z"
         }
       ]
     }
