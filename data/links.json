@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1838,
+      "next_id": 1839,
       "links": [
         {
           "id": 1,
@@ -18374,6 +18374,16 @@
           "title": "Market System Development Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:26.853Z"
+        },
+        {
+          "id": 1838,
+          "code": "1838",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qfE6tqBGDl-head-nurse-for-aicu-medical-pediatrics-nicu-and-surgical-support-service",
+          "url_hash": "123029b90d93dbfe322bcb3e3d301c8670fc7e99bc41addd4bb03ae2e0dc79d9",
+          "title": "Head Nurse for (AICU, Medical , Pediatrics ,NICU and Surgical Support Service)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:26.993Z"
         }
       ]
     }
