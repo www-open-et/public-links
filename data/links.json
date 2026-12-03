@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1297,
+      "next_id": 1298,
       "links": [
         {
           "id": 1,
@@ -12964,6 +12964,16 @@
           "title": "Senior Laboratory Technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:23.901Z"
+        },
+        {
+          "id": 1297,
+          "code": "1297",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Xbx7hC7Vu3-meal-assistant",
+          "url_hash": "a4b22401218c4ad7558f685c78d2c065dfdb19a3c421d271b5808625746bdd99",
+          "title": "MEAL ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:23.991Z"
         }
       ]
     }
