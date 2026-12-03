@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1955,
+      "next_id": 1956,
       "links": [
         {
           "id": 1,
@@ -19544,6 +19544,16 @@
           "title": "Pharmacy Branch Manager - Bole Branch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:42.213Z"
+        },
+        {
+          "id": 1955,
+          "code": "1955",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vHMGdPAG1s-watsan-manager",
+          "url_hash": "c78c1a576a25e71d9d8cdf0e2711ba7fbd334feb1bc9cad84ba4c3954fc45141",
+          "title": "Watsan Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:42.368Z"
         }
       ]
     }
