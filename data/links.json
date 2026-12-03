@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 897,
+      "next_id": 898,
       "links": [
         {
           "id": 1,
@@ -8964,6 +8964,16 @@
           "title": "Executive Personal Assistance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:47.452Z"
+        },
+        {
+          "id": 897,
+          "code": "0897",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HZmfB3JBDC-cost-accountant",
+          "url_hash": "2f711c811c8dc0377c4c0cf901be8c8a5d0a3fbb7b6c5036e8ffd940c961be87",
+          "title": "Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:47.526Z"
         }
       ]
     }
