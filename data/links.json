@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 367,
+      "next_id": 368,
       "links": [
         {
           "id": 1,
@@ -3664,6 +3664,16 @@
           "title": "Political/Labor Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.999Z"
+        },
+        {
+          "id": 367,
+          "code": "0367",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/principal-attorney-and-branch-manager-positions-2026-7d875d35",
+          "url_hash": "4b8d7b3a0b9d117ec20893350d748060400c9c8defec7de2dbdd87d36147a61d",
+          "title": "Principal Attorney and Branch Manager Positions 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.044Z"
         }
       ]
     }
