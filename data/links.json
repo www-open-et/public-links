@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1465,
+      "next_id": 1466,
       "links": [
         {
           "id": 1,
@@ -14644,6 +14644,16 @@
           "title": "Regional Immunization HIS specialist – Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:41.743Z"
+        },
+        {
+          "id": 1465,
+          "code": "1465",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dS0janDnZt-production-division-supervisor",
+          "url_hash": "1a2c3d5fa651524743bbf02416a0b846f89e297d7dcdd2560c23cf69094f112b",
+          "title": "Production Division Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:41.854Z"
         }
       ]
     }
