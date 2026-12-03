@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 564,
+      "next_id": 565,
       "links": [
         {
           "id": 1,
@@ -5634,6 +5634,16 @@
           "title": "Marketing and Branding Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:23.845Z"
+        },
+        {
+          "id": 564,
+          "code": "0564",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4st2a1bynj-senior-laboratory-technologist",
+          "url_hash": "52b19f49424ccd071fdaba56f5cc0ee50b1dd12309d791d5db01e26676b0c87d",
+          "title": "Senior Laboratory Technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:23.906Z"
         }
       ]
     }
