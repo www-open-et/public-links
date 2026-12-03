@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1960,
+      "next_id": 1961,
       "links": [
         {
           "id": 1,
@@ -19594,6 +19594,16 @@
           "title": "Psychology Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:42.878Z"
+        },
+        {
+          "id": 1960,
+          "code": "1960",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vOYsUYLamH-",
+          "url_hash": "72a86c7396606c26be28bd1d0260f02c4d702f5857965b63f78561f182433e45",
+          "title": "የድራፍት ቢራ መቅጃ ማሽን ፅዳትና ቀላል ጥገና ባለሙያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:43.039Z"
         }
       ]
     }
