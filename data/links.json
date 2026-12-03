@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 34,
+      "next_id": 35,
       "links": [
         {
           "id": 1,
@@ -334,6 +334,16 @@
           "title": "Transport and vehicle maintenance department head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.880Z"
+        },
+        {
+          "id": 34,
+          "code": "0034",
+          "business": "kbjobs",
+          "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177239&DepartmentId=19012&MediaId=5",
+          "url_hash": "3f553f93c4c40486d52a4d61f45098a1e88b74c2ba7e38422656d1a40e189660",
+          "title": "Protection Officer - RPA/Monitoring",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.909Z"
         }
       ]
     }
