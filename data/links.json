@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 669,
+      "next_id": 670,
       "links": [
         {
           "id": 1,
@@ -6684,6 +6684,16 @@
           "title": "'CONSULTANCY FOR MARKET SYSTEMS DEVELOPMENT (MSD) RESEARCH IN SOUTH OMO, BORENA, TIGRAY AND ADDIS AB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:30.623Z"
+        },
+        {
+          "id": 669,
+          "code": "0669",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/971xc4Guj7-seals-and-tender-engineer",
+          "url_hash": "a6c0ba177059f99f99adbac5aad9ededeae8a3683d5b17f6fa5d55a8804ce3fd",
+          "title": "Seals and Tender Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:30.690Z"
         }
       ]
     }
