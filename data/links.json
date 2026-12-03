@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 172,
+      "next_id": 173,
       "links": [
         {
           "id": 1,
@@ -1714,6 +1714,16 @@
           "title": "Human Resource & Facility Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.655Z"
+        },
+        {
+          "id": 172,
+          "code": "0172",
+          "business": "kbjobs",
+          "url": "https://erp.origintechnologies.org/jobs/detail/junior-cashier-accountant-1282",
+          "url_hash": "305c52eb2a35a1bd00d8d4e8bb5b7888c36d103f5889dd2e9331688470d5d60d",
+          "title": "Junior Cashier/Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.695Z"
         }
       ]
     }
