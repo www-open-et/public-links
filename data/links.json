@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 733,
+      "next_id": 734,
       "links": [
         {
           "id": 1,
@@ -7324,6 +7324,16 @@
           "title": "Human Resources Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:35.044Z"
+        },
+        {
+          "id": 733,
+          "code": "0733",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/BGOg4iw5pj-accountant",
+          "url_hash": "fbe5861d83dc2e2335bdac1e7ecdd8f82dcd7d5489fb2586db2b679cf21100fb",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:35.108Z"
         }
       ]
     }
