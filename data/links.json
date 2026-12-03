@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2009,
+      "next_id": 2010,
       "links": [
         {
           "id": 1,
@@ -20084,6 +20084,16 @@
           "title": "Terms of Reference (ToR):  Consultancy Services to Conduct an Organizational Capacity Assessment (OC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:49.767Z"
+        },
+        {
+          "id": 2009,
+          "code": "2009",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wyF6eEwPwb-manager-key-accounts",
+          "url_hash": "1655ad121f573ec6fd5c7b79fc7b242f0fde994424db22a7884eb3a9785e4282",
+          "title": "Manager - Key Accounts",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:49.918Z"
         }
       ]
     }
