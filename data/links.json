@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 885,
+      "next_id": 886,
       "links": [
         {
           "id": 1,
@@ -8844,6 +8844,16 @@
           "title": "Call for Project Concept Note Proposal Funding Opportunities in Smallholder Farmers Inclusive Projec",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:46.536Z"
+        },
+        {
+          "id": 885,
+          "code": "0885",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HDcLUkWokV-ingo-group-programme-support-officer-readvertised",
+          "url_hash": "d56342dbe297213959d040e884725130ef4d7ebffe2c62e756d5b9f9125c349a",
+          "title": "INGO Group Programme support Officer Readvertised",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:46.614Z"
         }
       ]
     }
