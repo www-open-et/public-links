@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 234,
+      "next_id": 235,
       "links": [
         {
           "id": 1,
@@ -2334,6 +2334,16 @@
           "title": "Cooperative Bank of Oromia Job Vacancies 2026 (5 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.134Z"
+        },
+        {
+          "id": 234,
+          "code": "0234",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/customer-journey-optimisation-coordinator-83eb86e1",
+          "url_hash": "83aed198a46088485aca9b537e9b96957816fab8485e6cc8fb3308162db1ecd1",
+          "title": "Customer Journey Optimisation Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.181Z"
         }
       ]
     }
