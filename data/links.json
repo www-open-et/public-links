@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 157,
+      "next_id": 158,
       "links": [
         {
           "id": 1,
@@ -1564,6 +1564,16 @@
           "title": "Marketing and Business Development Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.082Z"
+        },
+        {
+          "id": 157,
+          "code": "0157",
+          "business": "kbjobs",
+          "url": "https://edtweb.eploy.net/registration.aspx?vacancyID=3621&modal=true",
+          "url_hash": "7f03533cc1a7af8f6c5774c2d4e31f26602933a1543846ec135f04e982790369",
+          "title": "Zonal Education Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.121Z"
         }
       ]
     }
