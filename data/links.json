@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 438,
+      "next_id": 439,
       "links": [
         {
           "id": 1,
@@ -4374,6 +4374,16 @@
           "title": "Yegna Microfinance Job Vacancies – 3 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:16.546Z"
+        },
+        {
+          "id": 438,
+          "code": "0438",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/yegna-microfinance-job-vacanciies-december-2026-eed1df38",
+          "url_hash": "d58dd9c21139299bc0502a640c3a38c816dcef7e27c80e3c4f6a3beb657e23e0",
+          "title": "Yegna Microfinance Job Vacanciies – December 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:16.606Z"
         }
       ]
     }
