@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1631,
+      "next_id": 1632,
       "links": [
         {
           "id": 1,
@@ -16304,6 +16304,16 @@
           "title": "Manager, Operation Department",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:01.005Z"
+        },
+        {
+          "id": 1631,
+          "code": "1631",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jNAB3xqtXe-junior-sales-person-on-behalf-of-yusra-home",
+          "url_hash": "1f8a3aba479cf3c7c0c44992504c7823bdf6601d5780b40e0fcbf614883f9687",
+          "title": "Junior Sales Person (on behalf of Yusra Home)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:01.127Z"
         }
       ]
     }
