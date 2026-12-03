@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1673,
+      "next_id": 1674,
       "links": [
         {
           "id": 1,
@@ -16724,6 +16724,16 @@
           "title": "Business Development Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:06.624Z"
+        },
+        {
+          "id": 1673,
+          "code": "1673",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/koY0qXvE7x-branch-laon-officer",
+          "url_hash": "a43302511ed54f8281bbdd5d450d387089ef636da7bb9dadb6566d28488a351a",
+          "title": "Branch Laon Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:06.737Z"
         }
       ]
     }
