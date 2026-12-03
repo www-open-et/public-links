@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1698,
+      "next_id": 1699,
       "links": [
         {
           "id": 1,
@@ -16974,6 +16974,16 @@
           "title": "Refferal Corridor Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:09.609Z"
+        },
+        {
+          "id": 1698,
+          "code": "1698",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lTr5YAoThY-office-support-manager",
+          "url_hash": "a6c08b1d2b8d34839ad9f1bedc97f9c10c6802a721678a31c59009a09a705f20",
+          "title": "Office Support Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:09.728Z"
         }
       ]
     }
