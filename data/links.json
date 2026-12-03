@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 918,
+      "next_id": 919,
       "links": [
         {
           "id": 1,
@@ -9174,6 +9174,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:49.182Z"
+        },
+        {
+          "id": 918,
+          "code": "0918",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IVnGArL0u5-sales-agronomist",
+          "url_hash": "a4fd388357838292b4811eba1bf0e0f4f5a6d911447cdba62cdd83b2501d07b1",
+          "title": "Sales Agronomist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:49.285Z"
         }
       ]
     }
