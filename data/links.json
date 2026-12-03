@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2234,
+      "next_id": 2235,
       "links": [
         {
           "id": 1,
@@ -22334,6 +22334,16 @@
           "title": "VIP/Close/ Protection Senior Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:23.577Z"
+        },
+        {
+          "id": 2234,
+          "code": "2234",
+          "business": "kbjobs",
+          "url": "https://hris.ehrc.org/Vacancies/VacancyDetails/e707a62d-25d2-4773-9df7-b19883505966",
+          "url_hash": "be33b3f4dfa5c4822f2c11730eb90c8badce7fc753fb9e21d194baf4d56a8857",
+          "title": "Intelligence, Risk Analysis Management, and Field Operations Senior Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:23.727Z"
         }
       ]
     }
