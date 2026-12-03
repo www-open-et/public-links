@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1757,
+      "next_id": 1758,
       "links": [
         {
           "id": 1,
@@ -17564,6 +17564,16 @@
           "title": "Finance &Grant Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:16.617Z"
+        },
+        {
+          "id": 1757,
+          "code": "1757",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nrb5Ong5Q0-general-support-service-head",
+          "url_hash": "66fe84fd0aebe4d76bf2184bd449d561641cee682f6d77299042220fe05d108b",
+          "title": "General Support Service Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:16.731Z"
         }
       ]
     }
