@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2303,
+      "next_id": 2304,
       "links": [
         {
           "id": 1,
@@ -23024,6 +23024,16 @@
           "title": "CPiE and GBV Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:33.608Z"
+        },
+        {
+          "id": 2303,
+          "code": "2303",
+          "business": "kbjobs",
+          "url": "https://plan-international.org/",
+          "url_hash": "9a03ddba611fd13f84114129e66ddb5591a28a84b13d76afb41b33e80659184d",
+          "title": "WASH, Sanitation, Hygiene and MERL Roster Positions in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:33.745Z"
         }
       ]
     }
