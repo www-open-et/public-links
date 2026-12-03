@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1036,
+      "next_id": 1037,
       "links": [
         {
           "id": 1,
@@ -10354,6 +10354,16 @@
           "title": "ሲኒየር መካኒክ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:59.178Z"
+        },
+        {
+          "id": 1036,
+          "code": "1036",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/N3GvPpupV4-shelter-care-assistant",
+          "url_hash": "0867ab3e9a15f46a30b5d878eff6ab786e9436480699eed0cef1dbdee8ae70f0",
+          "title": "SHELTER CARE ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:59.258Z"
         }
       ]
     }
