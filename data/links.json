@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1597,
+      "next_id": 1598,
       "links": [
         {
           "id": 1,
@@ -15964,6 +15964,16 @@
           "title": "Special Advisor for Human Resources for Health",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:56.919Z"
+        },
+        {
+          "id": 1597,
+          "code": "1597",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iL8c2vpgG8-marketing-communications-manager",
+          "url_hash": "92a074c1b8b3aaae5ac0d187fa32e3fcdde28f14613443def6de361542732761",
+          "title": "Marketing & Communications Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:57.030Z"
         }
       ]
     }
