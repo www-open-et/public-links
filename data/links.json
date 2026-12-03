@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 826,
+      "next_id": 827,
       "links": [
         {
           "id": 1,
@@ -8254,6 +8254,16 @@
           "title": "Social Media Content Creator & Copywriter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:41.923Z"
+        },
+        {
+          "id": 826,
+          "code": "0826",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/F43r4QGCsC-high-school-support-programme-director",
+          "url_hash": "90aa91d7cbbc612984c9311cc667c9f9a8c8460db788df373fabf68f6838567a",
+          "title": "HIGH SCHOOL SUPPORT PROGRAMME DIRECTOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:42.005Z"
         }
       ]
     }
