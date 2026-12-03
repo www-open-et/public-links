@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1660,
+      "next_id": 1661,
       "links": [
         {
           "id": 1,
@@ -16594,6 +16594,16 @@
           "title": "Senior Structural Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:05.038Z"
+        },
+        {
+          "id": 1660,
+          "code": "1660",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kDlIVvPJbE-quality-improvement-officer-re-post",
+          "url_hash": "3576ed9b0470b1d50cd21bc364052e7c420b1e4db031478b8734ad278d243de0",
+          "title": "Quality Improvement Officer (re-post )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:05.151Z"
         }
       ]
     }
