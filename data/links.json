@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1517,
+      "next_id": 1518,
       "links": [
         {
           "id": 1,
@@ -15164,6 +15164,16 @@
           "title": "Salesperson",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:47.650Z"
+        },
+        {
+          "id": 1517,
+          "code": "1517",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fNnzwUuOXt-monitoring-evaluation-accountability-and-learning-meal-supervisor",
+          "url_hash": "243ef0236645b1ad7e4094a658981ca62a582bf3d147e6ff8d6041bb63d8c14b",
+          "title": "Monitoring Evaluation, Accountability and Learning (MEAL) Supervisor.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:47.756Z"
         }
       ]
     }
