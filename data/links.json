@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 631,
+      "next_id": 632,
       "links": [
         {
           "id": 1,
@@ -6304,6 +6304,16 @@
           "title": "Environmental Health Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:28.127Z"
+        },
+        {
+          "id": 631,
+          "code": "0631",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7cBnYUKA2o-sales-officer-sales-representative",
+          "url_hash": "691378f7273976da0dd8c678784fccae3b6ad38f22c3f4b9fbb334047d8c4b43",
+          "title": "Sales Officer / Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:28.224Z"
         }
       ]
     }
