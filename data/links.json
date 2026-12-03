@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3,
+      "next_id": 4,
       "links": [
         {
           "id": 1,
@@ -24,6 +24,16 @@
           "title": "ECWC - 9 Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.169Z"
+        },
+        {
+          "id": 3,
+          "code": "0003",
+          "business": "kbjobs",
+          "url": "http://ilri.simplicant.com/",
+          "url_hash": "d305af3e25782b1551c30d189f0dc409f0f74e078887ac03fe9377a433fcde75",
+          "title": "Research, Programme Finance and Accounting Jobs – 2 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.188Z"
         }
       ]
     }
