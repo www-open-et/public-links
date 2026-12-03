@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1409,
+      "next_id": 1410,
       "links": [
         {
           "id": 1,
@@ -14084,6 +14084,16 @@
           "title": "Site Engineer – Building Construction",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:35.485Z"
+        },
+        {
+          "id": 1409,
+          "code": "1409",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bYvd19WYca-auto-mechanic",
+          "url_hash": "11427f14f2cfba023bad7fb8f51e716e282e62e2901c4769ae607ad8356f14f9",
+          "title": "Auto Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:35.599Z"
         }
       ]
     }
