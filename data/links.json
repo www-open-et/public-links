@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1562,
+      "next_id": 1563,
       "links": [
         {
           "id": 1,
@@ -15614,6 +15614,16 @@
           "title": "Lead Analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:52.786Z"
+        },
+        {
+          "id": 1562,
+          "code": "1562",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/h3IlTxeBOx-public-relations-head",
+          "url_hash": "ac05d51e8b63562ccd3b0d012faf39822f75f1b07fe506859c18ba0c501138d1",
+          "title": "Public Relations Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:52.894Z"
         }
       ]
     }
