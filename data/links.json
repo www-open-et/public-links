@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2193,
+      "next_id": 2194,
       "links": [
         {
           "id": 1,
@@ -21924,6 +21924,16 @@
           "title": "Manager, District Business",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:17.595Z"
+        },
+        {
+          "id": 2193,
+          "code": "2193",
+          "business": "kbjobs",
+          "url": "https://forms.gle/hSn2ACo7z64XWam37",
+          "url_hash": "7dd7f96273190be228dd5a276439c312bd6449f4f535636397705c875b717766",
+          "title": "Manager, Operation Department",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:17.755Z"
         }
       ]
     }
