@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2397,
+      "next_id": 2398,
       "links": [
         {
           "id": 1,
@@ -23964,6 +23964,16 @@
           "title": "Branch Manager I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:49.149Z"
+        },
+        {
+          "id": 2397,
+          "code": "2397",
+          "business": "kbjobs",
+          "url": "https://www.globalbankethiopia.com/vacancy/",
+          "url_hash": "d064c3908626d6f4a19d9dbf7b68279ae228e53c62c58bf11d183437b4c15d46",
+          "title": "Global Bank Ethiopia Job Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:49.324Z"
         }
       ]
     }
