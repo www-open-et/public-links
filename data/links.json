@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 209,
+      "next_id": 210,
       "links": [
         {
           "id": 1,
@@ -2084,6 +2084,16 @@
           "title": "Awash Bank Job Vacancies 2026 (4 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.095Z"
+        },
+        {
+          "id": 209,
+          "code": "0209",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/awash-insurance-five-job-vacancies-in-addis-ababa-c65b8e5b",
+          "url_hash": "19f4f289e35192804d89181c468a0bdfbfbe9b533b38df52383357e951616a7a",
+          "title": "Awash Insurance Five Job Vacancies in Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.140Z"
         }
       ]
     }
