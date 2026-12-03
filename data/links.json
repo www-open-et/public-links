@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 228,
+      "next_id": 229,
       "links": [
         {
           "id": 1,
@@ -2274,6 +2274,16 @@
           "title": "Child Protection and Violence Against Women and Girls Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.883Z"
+        },
+        {
+          "id": 228,
+          "code": "0228",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/client-service-representative-internship-ee3ba175",
+          "url_hash": "62a1e2c80e88e34738dee26e566ee6ec58dd1c743b52e774182972308adbcfb1",
+          "title": "Client Service Representative (Internship)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.922Z"
         }
       ]
     }
