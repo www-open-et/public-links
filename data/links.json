@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1072,
+      "next_id": 1073,
       "links": [
         {
           "id": 1,
@@ -10714,6 +10714,16 @@
           "title": "Head of Operations and Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:02.461Z"
+        },
+        {
+          "id": 1072,
+          "code": "1072",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Oo7c6OmAcT-social-studies-teacher",
+          "url_hash": "3ff2181d062e3700e7e12ba88821fb6566b40e2ca02a60a49b833f822e983569",
+          "title": "Social Studies Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:02.582Z"
         }
       ]
     }
