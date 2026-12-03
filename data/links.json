@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 104,
+      "next_id": 105,
       "links": [
         {
           "id": 1,
@@ -1034,6 +1034,16 @@
           "title": "IYCF Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.168Z"
+        },
+        {
+          "id": 104,
+          "code": "0104",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScYKrB_4wdtyc6lZIo5VRIG5WeJrLNzriqhaGjP3XroPgvezw/viewform",
+          "url_hash": "22eece2f1022a225c20650d58e4bb6a90b2eaa4330f9e071d2f426a688fef3e8",
+          "title": "Office Support Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.205Z"
         }
       ]
     }
