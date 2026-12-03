@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1981,
+      "next_id": 1982,
       "links": [
         {
           "id": 1,
@@ -19804,6 +19804,16 @@
           "title": "Quality Assurance Lead (Bishoftu)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:45.763Z"
+        },
+        {
+          "id": 1981,
+          "code": "1981",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vyOQvDm35y-hst-consulting-is-looking-for-experienced-energetic-and-committed-recruitment-platform-marketing-and-business-development-senior-officer",
+          "url_hash": "2f0a6a6dbed20353689488f22c4e748b889b14276129f72eb37ede1e82b63aa7",
+          "title": "HST Consulting is looking for experienced, energetic, and committed Recruitment Platform Marketing a",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:45.912Z"
         }
       ]
     }
