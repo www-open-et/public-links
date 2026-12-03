@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1583,
+      "next_id": 1584,
       "links": [
         {
           "id": 1,
@@ -15824,6 +15824,16 @@
           "title": "Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:55.216Z"
+        },
+        {
+          "id": 1583,
+          "code": "1583",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hz2ZbF1lzO-general-science-teacher",
+          "url_hash": "f0ad44a02f571ac75c34610b0cf348ec84dad8c89aab398759d78dfc0d5f7883",
+          "title": "General Science Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:55.327Z"
         }
       ]
     }
