@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 207,
+      "next_id": 208,
       "links": [
         {
           "id": 1,
@@ -2064,6 +2064,16 @@
           "title": "Associate Branch Sales & Customer Service Officer – Fresh Graduates",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.021Z"
+        },
+        {
+          "id": 207,
+          "code": "0207",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/attorney-5401a817",
+          "url_hash": "f109e01bdf3205e8e67cce7584e122cf0d077dc64a816e262ce0c729de4db7ac",
+          "title": "Attorney",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.058Z"
         }
       ]
     }
