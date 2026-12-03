@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2276,
+      "next_id": 2277,
       "links": [
         {
           "id": 1,
@@ -22754,6 +22754,16 @@
           "title": "Sales Invoice Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:29.692Z"
+        },
+        {
+          "id": 2276,
+          "code": "2276",
+          "business": "kbjobs",
+          "url": "https://misconduct-disclosure-scheme.org/",
+          "url_hash": "1b74351c781cf3877a2012debfd1669e75d8cf2069d60e98fb2dcfc4425f7b6b",
+          "title": "Terms of reference for Regional Manager – South Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:29.831Z"
         }
       ]
     }
