@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 729,
+      "next_id": 730,
       "links": [
         {
           "id": 1,
@@ -7284,6 +7284,16 @@
           "title": "Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:34.766Z"
+        },
+        {
+          "id": 729,
+          "code": "0729",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/B62Fqm8BBg-tender-price-estimation-specialist",
+          "url_hash": "5f49d8bd4931b3c391d1bdd86d079e6854db47275602b4776d76b45b05c5a05d",
+          "title": "Tender & Price Estimation Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:34.830Z"
         }
       ]
     }
