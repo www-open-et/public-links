@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1093,
+      "next_id": 1094,
       "links": [
         {
           "id": 1,
@@ -10924,6 +10924,16 @@
           "title": "Senior Program Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:04.339Z"
+        },
+        {
+          "id": 1093,
+          "code": "1093",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PMufyy0IdZ-cash-programming-officer",
+          "url_hash": "20accb5cdfbc173d47d619323e359ab086824e4d7cff3412b7c43b2bc6cff499",
+          "title": "Cash Programming Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:04.421Z"
         }
       ]
     }
