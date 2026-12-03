@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1056,
+      "next_id": 1057,
       "links": [
         {
           "id": 1,
@@ -10554,6 +10554,16 @@
           "title": "Customer Service / Call Center Agent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:00.878Z"
+        },
+        {
+          "id": 1056,
+          "code": "1056",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/O3dedfwmsW-social-service-worker-ssw",
+          "url_hash": "b94aae4ba95c3fb223a4cf5059d6cc707efc4af30627e73f51afbe736f18dccc",
+          "title": "Social Service Worker (SSW)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:00.955Z"
         }
       ]
     }
