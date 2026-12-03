@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 670,
+      "next_id": 671,
       "links": [
         {
           "id": 1,
@@ -6694,6 +6694,16 @@
           "title": "Seals and Tender Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:30.690Z"
+        },
+        {
+          "id": 670,
+          "code": "0670",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/975aYKBZLw-communications-and-digital-media-specialist",
+          "url_hash": "35875ef69b7bb029f72a75e79c3cb3edb7c2e2f780b53241f61269bfd4754707",
+          "title": "Communications and Digital Media Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:30.749Z"
         }
       ]
     }
