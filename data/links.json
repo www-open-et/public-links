@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2221,
+      "next_id": 2222,
       "links": [
         {
           "id": 1,
@@ -22204,6 +22204,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:21.726Z"
+        },
+        {
+          "id": 2221,
+          "code": "2221",
+          "business": "kbjobs",
+          "url": "https://forms.gle/zPNiyDVZj8Pyir9x9",
+          "url_hash": "19c4d0827602177d8958dbbb2668109352b077bf5663d66344310e05f1ebcb02",
+          "title": "MHPSS Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:21.862Z"
         }
       ]
     }
