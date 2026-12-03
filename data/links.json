@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 328,
+      "next_id": 329,
       "links": [
         {
           "id": 1,
@@ -3274,6 +3274,16 @@
           "title": "Livelihood Project Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.213Z"
+        },
+        {
+          "id": 328,
+          "code": "0328",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/livelihood-project-officer-2-positions-6de04078",
+          "url_hash": "35174acd9283ed39128f00188620756b4c4cb11d5cb36149a54a51e524e5756c",
+          "title": "Livelihood Project Officer - 2 positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.262Z"
         }
       ]
     }
