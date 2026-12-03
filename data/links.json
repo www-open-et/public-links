@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1901,
+      "next_id": 1902,
       "links": [
         {
           "id": 1,
@@ -19004,6 +19004,16 @@
           "title": "Community Nutrition Promotor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:35.067Z"
+        },
+        {
+          "id": 1901,
+          "code": "1901",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/soBmcKiilp-commercial-and-contracts-manager",
+          "url_hash": "901550cc9b597db2395021efc4c1dcd56e8cf13db8c6cde80fa37c39c311d606",
+          "title": "Commercial and Contracts Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:35.188Z"
         }
       ]
     }
