@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2220,
+      "next_id": 2221,
       "links": [
         {
           "id": 1,
@@ -22194,6 +22194,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:21.596Z"
+        },
+        {
+          "id": 2220,
+          "code": "2220",
+          "business": "kbjobs",
+          "url": "https://forms.gle/xtXxH3CAYmFrsH3g7",
+          "url_hash": "872277eb1348c03495dfcb20d6fd82015eb897d36488d25ee73f44467c5a8c6c",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:21.726Z"
         }
       ]
     }
