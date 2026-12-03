@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1294,
+      "next_id": 1295,
       "links": [
         {
           "id": 1,
@@ -12934,6 +12934,16 @@
           "title": "Senior Food Safety & Quality Assurance Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:23.600Z"
+        },
+        {
+          "id": 1294,
+          "code": "1294",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XTB08ZIG88-senior-diesel-engine-heavy-equipment-mechanic",
+          "url_hash": "c094bd254b770a186b265c534c709e578545bc7d48ddc3bbdcc9ed1125a14332",
+          "title": "SENIOR DIESEL ENGINE & HEAVY EQUIPMENT MECHANIC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:23.692Z"
         }
       ]
     }
