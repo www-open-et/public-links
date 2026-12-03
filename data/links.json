@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 481,
+      "next_id": 482,
       "links": [
         {
           "id": 1,
@@ -4804,6 +4804,16 @@
           "title": "Rolling Mill Control Room Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.920Z"
+        },
+        {
+          "id": 481,
+          "code": "0481",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1gYmLF2fOT-system-development-division-head",
+          "url_hash": "85cce35938cd3b49a1e04ff57589119b0087a9cb199c16a21f7adbb60aa1e362",
+          "title": "System Development Division Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.971Z"
         }
       ]
     }
