@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1557,
+      "next_id": 1558,
       "links": [
         {
           "id": 1,
@@ -15564,6 +15564,16 @@
           "title": "Data Analyst/Research Assistance in Economics and Financing of Food Systems Policy in Africa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:52.168Z"
+        },
+        {
+          "id": 1557,
+          "code": "1557",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gw9jD0rNsQ-auto-electrician",
+          "url_hash": "81ab53bd9757723309ccb3393ef34bc42775482525f28c8d81225b365bcb6e96",
+          "title": "Auto Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:52.290Z"
         }
       ]
     }
