@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1467,
+      "next_id": 1468,
       "links": [
         {
           "id": 1,
@@ -14664,6 +14664,16 @@
           "title": "Senior Auto mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:41.974Z"
+        },
+        {
+          "id": 1467,
+          "code": "1467",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dX42rAKegp-field-health-nutrition-specialist",
+          "url_hash": "5da10a8ef62987e68f6f6dcdbb7ed74458e2a8b88c6b27ac271868235886b520",
+          "title": "Field Health & Nutrition Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:42.082Z"
         }
       ]
     }
