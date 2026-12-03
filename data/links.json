@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 682,
+      "next_id": 683,
       "links": [
         {
           "id": 1,
@@ -6814,6 +6814,16 @@
           "title": "Data Encoder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:31.451Z"
+        },
+        {
+          "id": 682,
+          "code": "0682",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9H5h50KDMS-senior-research-and-project-management-assistant",
+          "url_hash": "27e7b857b029d47879d4bfffa5c6868462aac9bbed06a9cd57b0bf992c339720",
+          "title": "Senior Research and Project Management Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:31.519Z"
         }
       ]
     }
