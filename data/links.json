@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2185,
+      "next_id": 2186,
       "links": [
         {
           "id": 1,
@@ -21844,6 +21844,16 @@
           "title": "Social Worker Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:16.483Z"
+        },
+        {
+          "id": 2185,
+          "code": "2185",
+          "business": "kbjobs",
+          "url": "https://forms.gle/ZjmDPUGyV2s1ERGy5",
+          "url_hash": "91ea88692d1e97d4c7e3091587394e9542559758da13ebea9c147208cf7574aa",
+          "title": "Principal Attorney (Credit Department)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:16.618Z"
         }
       ]
     }
