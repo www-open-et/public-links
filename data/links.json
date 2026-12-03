@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 9,
+      "next_id": 10,
       "links": [
         {
           "id": 1,
@@ -84,6 +84,16 @@
           "title": "Area Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.284Z"
+        },
+        {
+          "id": 9,
+          "code": "0009",
+          "business": "kbjobs",
+          "url": "http://www.ethiojobs.com/",
+          "url_hash": "f3ce0f657d2a12dc55ee688c0f6a8d8d11306c8b2bd84b6fabcd7339063abf31",
+          "title": "General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.304Z"
         }
       ]
     }
