@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1262,
+      "next_id": 1263,
       "links": [
         {
           "id": 1,
@@ -12614,6 +12614,16 @@
           "title": "Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:20.351Z"
+        },
+        {
+          "id": 1262,
+          "code": "1262",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WCx4XBUQPk-senior-accountant",
+          "url_hash": "cfa2708e559b57122505b19f4045d40c96895152696cb9fb901a131f57159afe",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:20.454Z"
         }
       ]
     }
