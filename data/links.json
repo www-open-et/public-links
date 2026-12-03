@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1948,
+      "next_id": 1949,
       "links": [
         {
           "id": 1,
@@ -19474,6 +19474,16 @@
           "title": "Data Protection Officer (DPO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:41.325Z"
+        },
+        {
+          "id": 1948,
+          "code": "1948",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uzBv6IQaFT-certification-compliance-and-traceability-officer",
+          "url_hash": "fe8d1f438b13809e86924fce92fbb59051506f2fed858e34d5ba222b5f66d87f",
+          "title": "Certification, Compliance and Traceability Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:41.449Z"
         }
       ]
     }
