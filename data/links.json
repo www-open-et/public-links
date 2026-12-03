@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 64,
+      "next_id": 65,
       "links": [
         {
           "id": 1,
@@ -634,6 +634,16 @@
           "title": "FCSP Officer, Education",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.802Z"
+        },
+        {
+          "id": 64,
+          "code": "0064",
+          "business": "kbjobs",
+          "url": "https://careers-sos-kd.icims.com/jobs/2961/project-cashier-%28kebribeyah%29/job?mode=view",
+          "url_hash": "ad1a52ac8588e88ef25e63343293686093c92a8c12d1b35b16349d26e2ee8e83",
+          "title": "Project Cashier (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.834Z"
         }
       ]
     }
