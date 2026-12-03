@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2249,
+      "next_id": 2250,
       "links": [
         {
           "id": 1,
@@ -22484,6 +22484,16 @@
           "title": "Talent Acquisition Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:25.725Z"
+        },
+        {
+          "id": 2249,
+          "code": "2249",
+          "business": "kbjobs",
+          "url": "https://internal-sos-kd.icims.com/jobs/2835/communications-lead---iwork-programme/job",
+          "url_hash": "74bf9841887fd0ea3169be6812c19247c8492eb8b0db542e895ba0ce57f15dcd",
+          "title": "Communications Lead - iWork Programme",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:25.884Z"
         }
       ]
     }
