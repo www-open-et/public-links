@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 336,
+      "next_id": 337,
       "links": [
         {
           "id": 1,
@@ -3354,6 +3354,16 @@
           "title": "Marketing and Communications Assistant – Horti-LIFE Green Growth Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.561Z"
+        },
+        {
+          "id": 336,
+          "code": "0336",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/mcm-comprehensive-specialized-hospital-korean-hospital-job-vacancy-2026-6-positions-2be0c74d",
+          "url_hash": "68110caeed16cc700d198409c9f3d3b714660de3db706391412fbc85f6710378",
+          "title": "MCM Comprehensive Specialized Hospital (Korean Hospital) Job Vacancy 2026 – 6 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.605Z"
         }
       ]
     }
