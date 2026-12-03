@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1433,
+      "next_id": 1434,
       "links": [
         {
           "id": 1,
@@ -14324,6 +14324,16 @@
           "title": "Best Paint Industry General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:38.165Z"
+        },
+        {
+          "id": 1433,
+          "code": "1433",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cOLmUlbVdi-feeder-calender-operator",
+          "url_hash": "c41ed379466c3c2894b6e3e8090d0b56bbe50f0024cb883b7f9d2d825bf526e0",
+          "title": "Feeder Calender Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:38.276Z"
         }
       ]
     }
