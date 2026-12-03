@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1718,
+      "next_id": 1719,
       "links": [
         {
           "id": 1,
@@ -17174,6 +17174,16 @@
           "title": "Field System Support  /FSS/",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:11.922Z"
+        },
+        {
+          "id": 1718,
+          "code": "1718",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mM5UHPgs07-senior-cost-accountant",
+          "url_hash": "58cf039a41340fcdabb695c019358fca53aca272e3847a9dd0de2677702de027",
+          "title": "Senior Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:12.052Z"
         }
       ]
     }
