@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 195,
+      "next_id": 196,
       "links": [
         {
           "id": 1,
@@ -1944,6 +1944,16 @@
           "title": "Administrative Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.521Z"
+        },
+        {
+          "id": 195,
+          "code": "0195",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/administrative-support-10e2384a",
+          "url_hash": "75a6d91972e68ba64653c01d2ac577b3527fb13c53cd1bf07218cba81f490b2c",
+          "title": "Administrative Support",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.564Z"
         }
       ]
     }
