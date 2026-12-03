@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 651,
+      "next_id": 652,
       "links": [
         {
           "id": 1,
@@ -6504,6 +6504,16 @@
           "title": "Deputy General Manager, Operations & Technical",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:29.457Z"
+        },
+        {
+          "id": 651,
+          "code": "0651",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8F6inwjDtc-it-support-officer-bpo-operations",
+          "url_hash": "4ba983e268f6f9460b9ab6fd7d9c390b32c4bd850d3f9071aef381eaf0009741",
+          "title": "IT SUPPORT OFFICER – BPO OPERATIONS",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:29.518Z"
         }
       ]
     }
