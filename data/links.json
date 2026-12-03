@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 556,
+      "next_id": 557,
       "links": [
         {
           "id": 1,
@@ -5554,6 +5554,16 @@
           "title": "Consulting service of Review/Adoption of Child Safeguarding Policy and Development of Reporting and ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:23.342Z"
+        },
+        {
+          "id": 556,
+          "code": "0556",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4XevXnBTN7-project-manager",
+          "url_hash": "eb045d63faeb522832fb214279c63a3732f139a455c6d10a56ce9893e280f9b1",
+          "title": "Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:23.397Z"
         }
       ]
     }
