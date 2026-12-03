@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 236,
+      "next_id": 237,
       "links": [
         {
           "id": 1,
@@ -2354,6 +2354,16 @@
           "title": "Customer Service, Cashier and Branch Management Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.222Z"
+        },
+        {
+          "id": 236,
+          "code": "0236",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/customer-service-finance-legal-and-executive-positions-2026-09f1fe66",
+          "url_hash": "71c33e3baa2102e98d9266b03fd2618c54b287a5ae88f8f1e7659a599f9f3546",
+          "title": "Customer Service, Finance, Legal and Executive Positions 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.269Z"
         }
       ]
     }
