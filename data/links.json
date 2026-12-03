@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1792,
+      "next_id": 1793,
       "links": [
         {
           "id": 1,
@@ -17914,6 +17914,16 @@
           "title": "SENIOR LATHE MACHINE OPERATOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:20.915Z"
+        },
+        {
+          "id": 1792,
+          "code": "1792",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/p0IthyDZL0-tsfp-facilitators",
+          "url_hash": "3a8da51d76ff63f5b0447e2a610adea3ff9e1e682ed8f3e603314fdb235f25c8",
+          "title": "TSFP Facilitators",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:21.040Z"
         }
       ]
     }
