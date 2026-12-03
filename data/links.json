@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 874,
+      "next_id": 875,
       "links": [
         {
           "id": 1,
@@ -8734,6 +8734,16 @@
           "title": "Building Electrical Forman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:45.701Z"
+        },
+        {
+          "id": 874,
+          "code": "0874",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GqGjaWwGqd-senior-corporate-customer-relationship-officer-re-advertized",
+          "url_hash": "ec74d5d7837f9396b8886aeb38f4f4f955de2da5ca0e3b0068f5f72eb4e97a99",
+          "title": "Senior Corporate Customer Relationship Officer (Re-Advertised)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:45.784Z"
         }
       ]
     }
