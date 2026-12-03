@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1887,
+      "next_id": 1888,
       "links": [
         {
           "id": 1,
@@ -18864,6 +18864,16 @@
           "title": "Secretary Account",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:33.209Z"
+        },
+        {
+          "id": 1887,
+          "code": "1887",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sLbynHV6w2-senior-auto-mechanic",
+          "url_hash": "a633a67e12472f523ebc0315e8e1f1665270dff19e81b97a37f0ffecf145e0d5",
+          "title": "Senior Auto Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:33.355Z"
         }
       ]
     }
