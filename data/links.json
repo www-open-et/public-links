@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 844,
+      "next_id": 845,
       "links": [
         {
           "id": 1,
@@ -8434,6 +8434,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:43.335Z"
+        },
+        {
+          "id": 844,
+          "code": "0844",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FeFODmm26G-terms-of-reference-tor-baseline-survey-gtm-compressive-and-inclusive-outreach-eye-care-ser-vices-20-2026-2030",
+          "url_hash": "e041ba9ac34ba6450ff0bdf7469100e6b410e4aa12e7c9fd8336022261eb8b1d",
+          "title": "TERMS OF REFERENCE (TOR) Baseline Survey – GTM Compressive and Inclusive outreach Eye care ser-vices",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:43.438Z"
         }
       ]
     }
