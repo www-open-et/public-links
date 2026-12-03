@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1556,
+      "next_id": 1557,
       "links": [
         {
           "id": 1,
@@ -15554,6 +15554,16 @@
           "title": "CNC Machinery Assistant Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:52.045Z"
+        },
+        {
+          "id": 1556,
+          "code": "1556",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gvL74TOJc0-data-analystresearch-assistance-in-economics-and-financing-of-food-systems-policy-in-africa",
+          "url_hash": "12bcb6b8f4d3ff559c1109f854307974ce6313e2f85d5dcd7662679e4e7ca445",
+          "title": "Data Analyst/Research Assistance in Economics and Financing of Food Systems Policy in Africa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:52.168Z"
         }
       ]
     }
