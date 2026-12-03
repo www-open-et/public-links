@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1628,
+      "next_id": 1629,
       "links": [
         {
           "id": 1,
@@ -16274,6 +16274,16 @@
           "title": "Office Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:00.640Z"
+        },
+        {
+          "id": 1628,
+          "code": "1628",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jC3f0XLGMy-dos-tb-lon-iii-procurement-officer",
+          "url_hash": "5561f948c509ee80a9b11b6706180de15ebd30a20b83a9e6c544382acd0df580",
+          "title": "DOS TB LON III - Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:00.755Z"
         }
       ]
     }
