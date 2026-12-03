@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 194,
+      "next_id": 195,
       "links": [
         {
           "id": 1,
@@ -1934,6 +1934,16 @@
           "title": "Administrative, Academic, IT, HR and TVET Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.483Z"
+        },
+        {
+          "id": 194,
+          "code": "0194",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/administrative-assistant-15061efe",
+          "url_hash": "1d1013faba5ed22824088ddf784625689181ba2b93249481bedef366eb89036c",
+          "title": "Administrative Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.521Z"
         }
       ]
     }
