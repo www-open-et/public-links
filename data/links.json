@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2057,
+      "next_id": 2058,
       "links": [
         {
           "id": 1,
@@ -20564,6 +20564,16 @@
           "title": "Import/Export Documentation Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:58.906Z"
+        },
+        {
+          "id": 2057,
+          "code": "2057",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yYb7c9gcug-manager-district-business",
+          "url_hash": "39606d5ec5a23b87b4b9a387ca470141b64ef39f77324819ae051ab9aaaf1abe",
+          "title": "Manager, District Business",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:59.048Z"
         }
       ]
     }
