@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2390,
+      "next_id": 2391,
       "links": [
         {
           "id": 1,
@@ -23894,6 +23894,16 @@
           "title": "IT Infrastructure & Cyber Security Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:47.554Z"
+        },
+        {
+          "id": 2390,
+          "code": "2390",
+          "business": "kbjobs",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/?job=advisor-for-regional-government-cooperation-community-based-mhpss-and-peacebuilding-mek-36fb24c63da7",
+          "url_hash": "acfc2474d3f844ffe70e79b966bf6635207b8e3a9f567f47b3b6252d724cc732",
+          "title": "Advisor for Regional Government Cooperation, Community-based MHPSS and Peacebuilding",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:47.756Z"
         }
       ]
     }
