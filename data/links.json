@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1088,
+      "next_id": 1089,
       "links": [
         {
           "id": 1,
@@ -10874,6 +10874,16 @@
           "title": "Assistant Resident Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:03.934Z"
+        },
+        {
+          "id": 1088,
+          "code": "1088",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PCaGlEmVP7-front-office-supervisor-duty-manager",
+          "url_hash": "3207576d73ce5e3c17d044b67c7e8150ec7810ed23da56304a6c195479bcdb9a",
+          "title": "Front Office Supervisor/ Duty Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:04.011Z"
         }
       ]
     }
