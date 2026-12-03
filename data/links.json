@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2130,
+      "next_id": 2131,
       "links": [
         {
           "id": 1,
@@ -21294,6 +21294,16 @@
           "title": "Qualitative interviewer and analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:08.879Z"
+        },
+        {
+          "id": 2130,
+          "code": "2130",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/r/V08Yc4QLwr",
+          "url_hash": "360767b0c02f0cd08a784098f783dd0a0b5165d4f6787e15c2d9451a87891b27",
+          "title": "Logistics & Procurement Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:09.030Z"
         }
       ]
     }
