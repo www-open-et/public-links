@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1422,
+      "next_id": 1423,
       "links": [
         {
           "id": 1,
@@ -14214,6 +14214,16 @@
           "title": "Camera Operator, Video Editor and Social Media Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:36.989Z"
+        },
+        {
+          "id": 1422,
+          "code": "1422",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/c48ubmXzbp-head-chef",
+          "url_hash": "24d123d79ef73a2e1e1786ec01c1d5b9f1484cde7143e238932ce8fcde6f32ef",
+          "title": "Head Chef",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:37.089Z"
         }
       ]
     }
