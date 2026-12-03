@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1103,
+      "next_id": 1104,
       "links": [
         {
           "id": 1,
@@ -11024,6 +11024,16 @@
           "title": "Supervision Coordinator (Building)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:05.170Z"
+        },
+        {
+          "id": 1103,
+          "code": "1103",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Pu3e98bMXn-loader-operator",
+          "url_hash": "e49cd23b3c6f42b5ef2bbcb6b8cf1c4f16705ef177b9dceff50bb92b3a388878",
+          "title": "Loader Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:05.250Z"
         }
       ]
     }
