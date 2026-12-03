@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1727,
+      "next_id": 1728,
       "links": [
         {
           "id": 1,
@@ -17264,6 +17264,16 @@
           "title": "Production Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:13.054Z"
+        },
+        {
+          "id": 1727,
+          "code": "1727",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mbqGm6tw3j-mathematics-teacher",
+          "url_hash": "6e82ef0b381c8a537abfbe25068660c2e36c93bd43332aaf941c91d1e24ee172",
+          "title": "Mathematics Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:13.165Z"
         }
       ]
     }
