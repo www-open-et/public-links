@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 384,
+      "next_id": 385,
       "links": [
         {
           "id": 1,
@@ -3834,6 +3834,16 @@
           "title": "Real Estate Jobs in Ethiopia 2026 – 4 Positions (160 Vacancies)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.803Z"
+        },
+        {
+          "id": 384,
+          "code": "0384",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/real-estate-sales-professional-2b6d6770",
+          "url_hash": "c41d091e91e194871251f155e7c8d6cb84146fdb482741037e888c3a0ce6b7f8",
+          "title": "Real Estate Sales Professional",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.854Z"
         }
       ]
     }
