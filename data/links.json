@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2357,
+      "next_id": 2358,
       "links": [
         {
           "id": 1,
@@ -23564,6 +23564,16 @@
           "title": "Logistics Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:41.681Z"
+        },
+        {
+          "id": 2357,
+          "code": "2357",
+          "business": "kbjobs",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8261b9ff-695c-4b5d-9a47-28313687b567&ccId=19000101_000001&lang=en_US&jobId=667827",
+          "url_hash": "46d19ab03e2b952cbbc473399dec8e19107a62e12284152a8e6949209d22c934",
+          "title": "Marketing & Communications Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:41.837Z"
         }
       ]
     }
