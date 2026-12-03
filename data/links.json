@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 931,
+      "next_id": 932,
       "links": [
         {
           "id": 1,
@@ -9304,6 +9304,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:50.782Z"
+        },
+        {
+          "id": 931,
+          "code": "0931",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IyRSSvgBu3-automotive-business-development-import-operations-officer",
+          "url_hash": "56b80fe1e5e8871fe857a8084aca3615a5265a45a2c5529ddff442fdf49fcf03",
+          "title": "Finance, Accounting & Administration Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:50.860Z"
         }
       ]
     }
