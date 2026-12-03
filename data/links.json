@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1697,
+      "next_id": 1698,
       "links": [
         {
           "id": 1,
@@ -16964,6 +16964,16 @@
           "title": "Manager, Operation Department",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:09.471Z"
+        },
+        {
+          "id": 1697,
+          "code": "1697",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lT8ZqWb0Ws-refferal-corridor-officer",
+          "url_hash": "414b6884e9b65bd2133fb624af23097f32aba66c9a86745e498048dd8b0efefe",
+          "title": "Refferal Corridor Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:09.609Z"
         }
       ]
     }
