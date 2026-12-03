@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1205,
+      "next_id": 1206,
       "links": [
         {
           "id": 1,
@@ -12044,6 +12044,16 @@
           "title": "SPA Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:14.685Z"
+        },
+        {
+          "id": 1205,
+          "code": "1205",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UB4Mc0ZhGw-junior-assembly-technician",
+          "url_hash": "b7fbe09c3636fd280a5b55c22d73ae655aa7266ee96268ced48c65f6a6077d5d",
+          "title": "Junior Assembly Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:14.768Z"
         }
       ]
     }
