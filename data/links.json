@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2019,
+      "next_id": 2020,
       "links": [
         {
           "id": 1,
@@ -20184,6 +20184,16 @@
           "title": "REQUEST FOR PROPOSAL (RFP)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:51.322Z"
+        },
+        {
+          "id": 2019,
+          "code": "2019",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xBswtsGGwA-contract-procurement-division-head",
+          "url_hash": "2406e14ae499ba0b5f6d7de581dd22b4c6f2fc1ec483454b272b8eb5f7902415",
+          "title": "Contract Procurement Division Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:51.465Z"
         }
       ]
     }
