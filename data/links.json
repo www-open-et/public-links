@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2306,
+      "next_id": 2307,
       "links": [
         {
           "id": 1,
@@ -23054,6 +23054,16 @@
           "title": "ZamZam Bank S.C. Job Vacancy 2026 – 3 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:34.020Z"
+        },
+        {
+          "id": 2306,
+          "code": "2306",
+          "business": "kbjobs",
+          "url": "https://secure.dc7.pageuppeople.com/apply/671/gateway/default.aspx?c=apply&lJobID=596735&lJobSourceTypeID=796&sLanguage=en-us",
+          "url_hash": "2b05ec45fc1dfc91ae4fae2eab2b9c334e3d5ff3fd880fb681234c984b123b34",
+          "title": "Driver (G-2)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:34.156Z"
         }
       ]
     }
