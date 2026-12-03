@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1811,
+      "next_id": 1812,
       "links": [
         {
           "id": 1,
@@ -18104,6 +18104,16 @@
           "title": "ICT Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:23.427Z"
+        },
+        {
+          "id": 1811,
+          "code": "1811",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pf6ySYDXET-junior-microbiologist",
+          "url_hash": "a80e818854cdf9d5fb08eafe652ba4e6e497ce66974ecc5e3e840c148d7dcc6d",
+          "title": "Junior Microbiologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:23.566Z"
         }
       ]
     }
