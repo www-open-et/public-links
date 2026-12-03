@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 420,
+      "next_id": 421,
       "links": [
         {
           "id": 1,
@@ -4194,6 +4194,16 @@
           "title": "Tsehai Young Leaders Fellow",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.602Z"
+        },
+        {
+          "id": 420,
+          "code": "0420",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/tsehay-bank-multiple-job-vacancies-2026-5-positions-0d9b0ca2",
+          "url_hash": "c2f489a01514b054a73da7c0384807f8a1ea27a1716f4beef764b1cc6d829b06",
+          "title": "Tsehay Bank Multiple Job Vacancies 2026 – 5 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.650Z"
         }
       ]
     }
