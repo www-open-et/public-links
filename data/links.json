@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1114,
+      "next_id": 1115,
       "links": [
         {
           "id": 1,
@@ -11134,6 +11134,16 @@
           "title": "Planning & Distribution Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:06.139Z"
+        },
+        {
+          "id": 1114,
+          "code": "1114",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Qbghu0L7BE-health-and-nutrition-officer",
+          "url_hash": "75c39b718d2f5cf8060ed3ca75906e8a64f902f5fdfe8e6678e69aa6dd8cf0fc",
+          "title": "Health and Nutrition Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:06.227Z"
         }
       ]
     }
