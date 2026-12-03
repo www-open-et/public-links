@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 691,
+      "next_id": 692,
       "links": [
         {
           "id": 1,
@@ -6904,6 +6904,16 @@
           "title": "Auto Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:32.094Z"
+        },
+        {
+          "id": 691,
+          "code": "0691",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9lefmoJs4G-junior-hr-officers-2-positions",
+          "url_hash": "40ef7e352e14bcfd648cb6d7ba0afe673d2de74113356b6db41d8680ac9bb64c",
+          "title": "Junior HR Officers – 2 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:32.162Z"
         }
       ]
     }
