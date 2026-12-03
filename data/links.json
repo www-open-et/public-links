@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1369,
+      "next_id": 1370,
       "links": [
         {
           "id": 1,
@@ -13684,6 +13684,16 @@
           "title": "People and Culture (Human Resource) Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:31.240Z"
+        },
+        {
+          "id": 1369,
+          "code": "1369",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/a0UTZxXvxD-hardware-engineer",
+          "url_hash": "1d2ab993f60ff064a49f51331ca602ab3300a1cac60c33fdfedffe221add9eb5",
+          "title": "Hardware Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:31.344Z"
         }
       ]
     }
