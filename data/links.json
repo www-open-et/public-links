@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 214,
+      "next_id": 215,
       "links": [
         {
           "id": 1,
@@ -2134,6 +2134,16 @@
           "title": "Banking, Branch Management and Operations Support Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.311Z"
+        },
+        {
+          "id": 214,
+          "code": "0214",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/banking-customer-service-and-administrative-job-vacancies-5b4a01d1",
+          "url_hash": "9fb438da524b6b0dfec2d2090cbddd468a318642c4cf85ebfdb6318bcc1e5dd0",
+          "title": "Banking, Customer Service and Administrative Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.351Z"
         }
       ]
     }
