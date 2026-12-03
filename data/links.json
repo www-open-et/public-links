@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1027,
+      "next_id": 1028,
       "links": [
         {
           "id": 1,
@@ -10264,6 +10264,16 @@
           "title": "Senior Electrician CUM Machinery Inspector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:58.418Z"
+        },
+        {
+          "id": 1027,
+          "code": "1027",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Mqla6GmZZl-building-electrician-i",
+          "url_hash": "c436b2f150dad5e055f8c68607cf12a82c0fa5d9e5ff168381a9399e07a042da",
+          "title": "Building Electrician I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:58.502Z"
         }
       ]
     }
