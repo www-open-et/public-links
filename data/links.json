@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1330,
+      "next_id": 1331,
       "links": [
         {
           "id": 1,
@@ -13294,6 +13294,16 @@
           "title": "Chemistry Laboratory Professional",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:27.158Z"
+        },
+        {
+          "id": 1330,
+          "code": "1330",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YlZiI9xfFm-equipment-administrator",
+          "url_hash": "f3805188217a6c540332cbc8183e3e9e2ec91371739927d48f69f65aae9ff693",
+          "title": "Equipment Administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:27.251Z"
         }
       ]
     }
