@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 433,
+      "next_id": 434,
       "links": [
         {
           "id": 1,
@@ -4324,6 +4324,16 @@
           "title": "WASH Specialist (NO-3)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:16.287Z"
+        },
+        {
+          "id": 433,
+          "code": "0433",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/wfp-vacancy-in-ethiopia-monitoring-assistant-g4-65beba90",
+          "url_hash": "273b44830254eee64cb920cd18a6d0f54ba73774dc265037290664c7c84b9e0a",
+          "title": "WFP Vacancy in Ethiopia – Monitoring Assistant (G4)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:16.337Z"
         }
       ]
     }
