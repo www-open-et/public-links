@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1394,
+      "next_id": 1395,
       "links": [
         {
           "id": 1,
@@ -13934,6 +13934,16 @@
           "title": "Store keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:33.883Z"
+        },
+        {
+          "id": 1394,
+          "code": "1394",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/b8sLR39ctK-commercial-and-contracts-manager",
+          "url_hash": "5bc355f3aec619d76d9b374d98d2966d525cc2a46bde5863f4b0ba278c991a52",
+          "title": "Commercial and Contracts Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:34.005Z"
         }
       ]
     }
