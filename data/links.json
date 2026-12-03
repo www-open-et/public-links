@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1912,
+      "next_id": 1913,
       "links": [
         {
           "id": 1,
@@ -19114,6 +19114,16 @@
           "title": "Manager - Customer Support & Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:36.519Z"
+        },
+        {
+          "id": 1912,
+          "code": "1912",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/t7wT2gywwu-purchasing-manager",
+          "url_hash": "6d4d0489dae1d1a446d702560226a9b039b1474e35647a65ced4aa8ebe774f76",
+          "title": "Purchasing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:36.642Z"
         }
       ]
     }
