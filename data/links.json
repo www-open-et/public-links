@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 975,
+      "next_id": 976,
       "links": [
         {
           "id": 1,
@@ -9744,6 +9744,16 @@
           "title": "IMPORT AND PROCURMENT OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:54.161Z"
+        },
+        {
+          "id": 975,
+          "code": "0975",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KZZonGwsHh-logistics-assistant",
+          "url_hash": "a6bdbb9d0ef6d388c85d36b9b4f50704eb74fba44ac1c7c66a294215e5ca8d85",
+          "title": "Logistics assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:54.248Z"
         }
       ]
     }
