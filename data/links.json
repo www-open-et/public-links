@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 702,
+      "next_id": 703,
       "links": [
         {
           "id": 1,
@@ -7014,6 +7014,16 @@
           "title": "Sr. Machinist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:32.835Z"
+        },
+        {
+          "id": 702,
+          "code": "0702",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/A0YMUOTPX7-executive-secretary",
+          "url_hash": "b0bb6115db27579f259dfb13e68c545d0cf3d306fc839c1b4455f64a1ba5f5c6",
+          "title": "Executive Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:32.900Z"
         }
       ]
     }
