@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 725,
+      "next_id": 726,
       "links": [
         {
           "id": 1,
@@ -7244,6 +7244,16 @@
           "title": "Financial Operation Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:34.506Z"
+        },
+        {
+          "id": 725,
+          "code": "0725",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/B0gaOgGRDk-health-systems-strengthening-lead",
+          "url_hash": "f8b976befc3943dc34993787dd2e2d4d166baf218432f4aae04fe45f6c344596",
+          "title": "Health Systems Strengthening Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:34.571Z"
         }
       ]
     }
