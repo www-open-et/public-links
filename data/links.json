@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1572,
+      "next_id": 1573,
       "links": [
         {
           "id": 1,
@@ -15714,6 +15714,16 @@
           "title": "Sales Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:53.970Z"
+        },
+        {
+          "id": 1572,
+          "code": "1572",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hQWvZXWCpa-laboratory-quality-officer",
+          "url_hash": "d2559bf0499e4f2d6eedc4c112f72e0dd2dfa3002ebd0bdd541751c3f8e02ec7",
+          "title": "Laboratory Quality Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:54.092Z"
         }
       ]
     }
