@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 925,
+      "next_id": 926,
       "links": [
         {
           "id": 1,
@@ -9244,6 +9244,16 @@
           "title": "Senior Electro Mechanical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:50.092Z"
+        },
+        {
+          "id": 925,
+          "code": "0925",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IjJpONC2im-planning-and-monitoring-evaluation-engineer",
+          "url_hash": "fdc3c5ed9fda779122732c9ce496132f2980d819675aa51a96856237cd7e1196",
+          "title": "Planning and Monitoring Evaluation Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:50.248Z"
         }
       ]
     }
