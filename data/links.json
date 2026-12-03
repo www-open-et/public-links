@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2051,
+      "next_id": 2052,
       "links": [
         {
           "id": 1,
@@ -20504,6 +20504,16 @@
           "title": "Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:58.067Z"
+        },
+        {
+          "id": 2051,
+          "code": "2051",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yFVngmCqya-animal-health-technician",
+          "url_hash": "22666dc78c37685db4316d970a9877742ef3bfa1bfb02223dc751807c565244a",
+          "title": "Animal Health Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:58.206Z"
         }
       ]
     }
