@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 833,
+      "next_id": 834,
       "links": [
         {
           "id": 1,
@@ -8324,6 +8324,16 @@
           "title": "Pharmacy Instructor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:42.476Z"
+        },
+        {
+          "id": 833,
+          "code": "0833",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FMpRTKXoAJ-request-for-expressions-of-interest-eoi-concepts-for-a-shared-digital-coordination-and-supply-visibility-platform",
+          "url_hash": "0c9342281a3532ac4edc1feaa7642ff7b27065dc0de901391e26f5701e08143f",
+          "title": "REQUEST FOR EXPRESSIONS OF INTEREST (EOI) CONCEPTS FOR A SHARED DIGITAL COORDINATION AND SUPPLY VISI",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:42.555Z"
         }
       ]
     }
