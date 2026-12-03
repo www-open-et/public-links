@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 490,
+      "next_id": 491,
       "links": [
         {
           "id": 1,
@@ -4894,6 +4894,16 @@
           "title": "Social Media Marketing Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:19.445Z"
+        },
+        {
+          "id": 490,
+          "code": "0490",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/20xTqkMMJY-english-to-sidaamu-afoo-translator",
+          "url_hash": "6c21108b2688aeffa1d2a05bd04a0163021455d1c93efa61b7490f53981681bd",
+          "title": "English to Sidaamu Afoo Translator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:19.499Z"
         }
       ]
     }
