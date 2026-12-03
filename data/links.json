@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2125,
+      "next_id": 2126,
       "links": [
         {
           "id": 1,
@@ -21244,6 +21244,16 @@
           "title": "Monitoring Evaluation, Accountability and Learning (MEAL) Supervisor.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:08.202Z"
+        },
+        {
+          "id": 2125,
+          "code": "2125",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/e/QM6bjyULpt",
+          "url_hash": "740bede795646f44c4d7520f51c29b7e65ef5a23d29b6776840d6350a62ad9eb",
+          "title": "PROTECTION ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:08.334Z"
         }
       ]
     }
