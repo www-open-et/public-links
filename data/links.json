@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 815,
+      "next_id": 816,
       "links": [
         {
           "id": 1,
@@ -8144,6 +8144,16 @@
           "title": "Project Office Engineering Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:41.064Z"
+        },
+        {
+          "id": 815,
+          "code": "0815",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EhkzS5I7zX-student-support-service-coordinator",
+          "url_hash": "dd54f6461245f7e942688db2488b9a016fd249ab146a06a85c1610aa026496fa",
+          "title": "Student Support Service/ coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:41.146Z"
         }
       ]
     }
