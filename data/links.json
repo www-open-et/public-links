@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 600,
+      "next_id": 601,
       "links": [
         {
           "id": 1,
@@ -5994,6 +5994,16 @@
           "title": "Project Administrative Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:26.088Z"
+        },
+        {
+          "id": 600,
+          "code": "0600",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6LZwyHMLte-office-administrator",
+          "url_hash": "2561959bae4e1ddcd80c5c6f4917a56497c052a6d13261d153586f2e926f86c5",
+          "title": "Office Administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:26.156Z"
         }
       ]
     }
