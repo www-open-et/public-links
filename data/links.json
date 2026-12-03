@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 95,
+      "next_id": 96,
       "links": [
         {
           "id": 1,
@@ -944,6 +944,16 @@
           "title": "Call for Project Concept Note Proposal Funding Opportunities in Smallholder Farmers Inclusive Projec",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:01.823Z"
+        },
+        {
+          "id": 95,
+          "code": "0095",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/document/d/1w6pUZrSATLLNLM_CnwaC_X_LrgTcUXUp/edit?usp=sharing&ouid=110887480410632260964&rtpof=true&sd=true",
+          "url_hash": "4ab09123e78740ae0d61ffb4390e9356e4a5e0e4acbf65f0f95bc0eb048ec81c",
+          "title": "Procurement of Consultancy Service for Assessment of Ground Water for irrigation in selected sites a",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:01.860Z"
         }
       ]
     }
