@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 108,
+      "next_id": 109,
       "links": [
         {
           "id": 1,
@@ -1074,6 +1074,16 @@
           "title": "General Service Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.317Z"
+        },
+        {
+          "id": 108,
+          "code": "0108",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSclfECrtEbdNRLbcs4toiDjrFp5ngc39dJLMGt-aDRNGh8BFg/viewform",
+          "url_hash": "12b98b17f66e9170e44f691d7769730b242cc5b5bfbd40123b25aa21d97743cb",
+          "title": "DevOps Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.357Z"
         }
       ]
     }
