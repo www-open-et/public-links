@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 795,
+      "next_id": 796,
       "links": [
         {
           "id": 1,
@@ -7944,6 +7944,16 @@
           "title": "Mid-Level Java Spring Boot Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:39.579Z"
+        },
+        {
+          "id": 795,
+          "code": "0795",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/E1qSJX6fGQ-office-manager",
+          "url_hash": "eca27853d38482933b85fa1ed6b62ffc5e1ceed44e64131cc61316fbba3a51a7",
+          "title": "Office Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:39.662Z"
         }
       ]
     }
