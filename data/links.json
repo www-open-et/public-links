@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1585,
+      "next_id": 1586,
       "links": [
         {
           "id": 1,
@@ -15844,6 +15844,16 @@
           "title": "Senior Medical Specialists(OPEN POSITIONS - Senior Internist  Senior Emergency & Critical Care Speci",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:55.441Z"
+        },
+        {
+          "id": 1585,
+          "code": "1585",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hzJHs8YKJJ-senior-quantity-surveyor",
+          "url_hash": "48a896b29bb1ffd532743401c6067c04f543b32896130bdf03214388fa423e71",
+          "title": "Senior Quantity Surveyor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:55.568Z"
         }
       ]
     }
