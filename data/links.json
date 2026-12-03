@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1849,
+      "next_id": 1850,
       "links": [
         {
           "id": 1,
@@ -18484,6 +18484,16 @@
           "title": "Project senior Office Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:28.296Z"
+        },
+        {
+          "id": 1849,
+          "code": "1849",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qz8xaM5W4U-cashier",
+          "url_hash": "c2682530e39097db3c8321e257aab1312528e2061cce3a21be7920662769853d",
+          "title": "Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:28.426Z"
         }
       ]
     }
