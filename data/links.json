@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1765,
+      "next_id": 1766,
       "links": [
         {
           "id": 1,
@@ -17644,6 +17644,16 @@
           "title": "Sales Representative – Van-Based Sales - Re advertise",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:17.552Z"
+        },
+        {
+          "id": 1765,
+          "code": "1765",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/o3HR6S2YK1-cashier",
+          "url_hash": "1bcf7d8a0e76eea2c190f3d8847e581f53bd07f396f080d6b48cf4bf429cfce7",
+          "title": "Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:17.660Z"
         }
       ]
     }
