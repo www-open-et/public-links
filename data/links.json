@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1972,
+      "next_id": 1973,
       "links": [
         {
           "id": 1,
@@ -19714,6 +19714,16 @@
           "title": "Sales Officers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:44.500Z"
+        },
+        {
+          "id": 1972,
+          "code": "1972",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vkwsQsP8xA-monitoring-evaluation-reporting-learning-merl-director",
+          "url_hash": "680f863aa6d4c3b1db4b705cb02d680a4ae74ba886d5c7588fc352d7b4319f43",
+          "title": "Monitoring, Evaluation, Reporting & Learning (MERL) Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:44.660Z"
         }
       ]
     }
