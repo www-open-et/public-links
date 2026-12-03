@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2389,
+      "next_id": 2390,
       "links": [
         {
           "id": 1,
@@ -23884,6 +23884,16 @@
           "title": "Emergency Surgeon(IESO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:47.331Z"
+        },
+        {
+          "id": 2389,
+          "code": "2389",
+          "business": "kbjobs",
+          "url": "https://www.facebook.com/DashenBankOfficial",
+          "url_hash": "9555342eb867dadec5a9747f3abcd8edf609bc7dd9fabcd39eb81950b0b6e8a5",
+          "title": "IT Infrastructure & Cyber Security Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:47.554Z"
         }
       ]
     }
