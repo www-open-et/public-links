@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 323,
+      "next_id": 324,
       "links": [
         {
           "id": 1,
@@ -3224,6 +3224,16 @@
           "title": "Junior Software Developer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.987Z"
+        },
+        {
+          "id": 323,
+          "code": "0323",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/junior-software-developer-8bcee3ce",
+          "url_hash": "8fe5c8e3939fedc7505f3e4b46f0542cb7361ecb14355e35ec2b04031fce2e14",
+          "title": "Junior Software Developer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.036Z"
         }
       ]
     }
