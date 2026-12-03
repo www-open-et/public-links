@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1299,
+      "next_id": 1300,
       "links": [
         {
           "id": 1,
@@ -12984,6 +12984,16 @@
           "title": "Rental Division Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:24.083Z"
+        },
+        {
+          "id": 1299,
+          "code": "1299",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Xd9s54nyuf-social-worker",
+          "url_hash": "75e994f1e79363c8ddf67968b5d5fe3f8e7f410be8a568e171af8c2406d392c8",
+          "title": "Social Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:24.189Z"
         }
       ]
     }
