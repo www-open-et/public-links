@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2100,
+      "next_id": 2101,
       "links": [
         {
           "id": 1,
@@ -20994,6 +20994,16 @@
           "title": "Import Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:04.829Z"
+        },
+        {
+          "id": 2100,
+          "code": "2100",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zk1On09fQO-srh-project-officer",
+          "url_hash": "bc53adaf7e2c87960f1f748beb4c563f52a91ccb61e16a97559bd28b241fcfd6",
+          "title": "SRH Project officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:04.954Z"
         }
       ]
     }
