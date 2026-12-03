@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1984,
+      "next_id": 1985,
       "links": [
         {
           "id": 1,
@@ -19834,6 +19834,16 @@
           "title": "Insurance Lecturer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:46.214Z"
+        },
+        {
+          "id": 1984,
+          "code": "1984",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/w0CH4sMczN-senior-hr-officers-2-position",
+          "url_hash": "3d3f48a8b6c7230fe866ed9fb386bfff8a733f2859df3449651f89674d05266d",
+          "title": "Senior HR Officers – 2 Position",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:46.364Z"
         }
       ]
     }
