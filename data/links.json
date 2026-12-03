@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 970,
+      "next_id": 971,
       "links": [
         {
           "id": 1,
@@ -9694,6 +9694,16 @@
           "title": "Junior Micro Biologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:53.754Z"
+        },
+        {
+          "id": 970,
+          "code": "0970",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KKFEh9SoYg-emergency-surgeonieso",
+          "url_hash": "0bdb777ec3d85cc80287a31aef093a51229d694ca3bc7a942c8549a8810a10ba",
+          "title": "Emergency Surgeon(IESO)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:53.837Z"
         }
       ]
     }
