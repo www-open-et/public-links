@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1386,
+      "next_id": 1387,
       "links": [
         {
           "id": 1,
@@ -13854,6 +13854,16 @@
           "title": "Mechanic II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:33.011Z"
+        },
+        {
+          "id": 1386,
+          "code": "1386",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/atpTsyaopd-finishing-general-foreman",
+          "url_hash": "fa4b240aeff5fbb89f1c06ab949583b25b6f563302fb4e8023349eff5df31242",
+          "title": "Finishing General foreman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:33.121Z"
         }
       ]
     }
