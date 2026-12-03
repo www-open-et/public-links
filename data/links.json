@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2297,
+      "next_id": 2298,
       "links": [
         {
           "id": 1,
@@ -22964,6 +22964,16 @@
           "title": "WASH, Sanitation, Hygiene and MERL Roster Positions in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:32.721Z"
+        },
+        {
+          "id": 2297,
+          "code": "2297",
+          "business": "kbjobs",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55259&company=PlanInt",
+          "url_hash": "b6b301892809c5e18c6f5a3151d7ca7ebfc1b4559d3b0f7060324dfdaa228072",
+          "title": "Child Protection in Emergency Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:32.863Z"
         }
       ]
     }
