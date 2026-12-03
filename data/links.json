@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 256,
+      "next_id": 257,
       "links": [
         {
           "id": 1,
@@ -2554,6 +2554,16 @@
           "title": "ECWC - 9 Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.065Z"
+        },
+        {
+          "id": 256,
+          "code": "0256",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ecwc-fresh-graduate-engineering-trainer-vacancies-2026-563002a9",
+          "url_hash": "24d3a4c887fe9742f8e66e7db26e919187db506b316e1877c520b80375ac1abe",
+          "title": "ECWC Fresh Graduate Engineering Trainer Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.105Z"
         }
       ]
     }
