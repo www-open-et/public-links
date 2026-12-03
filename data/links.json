@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1269,
+      "next_id": 1270,
       "links": [
         {
           "id": 1,
@@ -12684,6 +12684,16 @@
           "title": "Consultancy Service for Gender Mainstreaming Training Facilitation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:21.080Z"
+        },
+        {
+          "id": 1269,
+          "code": "1269",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WSsg0l6o8f-senior-anesthesia-professional",
+          "url_hash": "9ee1921b304ba5e532f3386bda22a49a8924c81bd78470b4fc14cb3c47831fee",
+          "title": "Senior Anesthesia Professional",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:21.179Z"
         }
       ]
     }
