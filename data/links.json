@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 33,
+      "next_id": 34,
       "links": [
         {
           "id": 1,
@@ -324,6 +324,16 @@
           "title": "Production Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.852Z"
+        },
+        {
+          "id": 33,
+          "code": "0033",
+          "business": "kbjobs",
+          "url": "https://bit.ly/4zw5xC5",
+          "url_hash": "866720b3bf514f05bef6bd44bc6370395109f1d0c0dc796b38c21a4008966afe",
+          "title": "Transport and vehicle maintenance department head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.880Z"
         }
       ]
     }
