@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 872,
+      "next_id": 873,
       "links": [
         {
           "id": 1,
@@ -8714,6 +8714,16 @@
           "title": "INVITATION TO BID  PROCUREMENT OF AUDIT SERVICES FOR BRIDGE+, LIWAY II & Horti Life-Green Growth PRO",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:45.530Z"
+        },
+        {
+          "id": 872,
+          "code": "0872",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GgjpmkLl1L-ground-support-equipment-gse-operator",
+          "url_hash": "7a9d0d1ed9247a1ae2de8333ca482868aeaa7160f79ec13b4cee34cea354c440",
+          "title": "Ground Support Equipment (GSE) Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:45.611Z"
         }
       ]
     }
