@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 494,
+      "next_id": 495,
       "links": [
         {
           "id": 1,
@@ -4934,6 +4934,16 @@
           "title": "Financing Appraisal Officer II (Re-advertised)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:19.673Z"
+        },
+        {
+          "id": 494,
+          "code": "0494",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2BWb0IZyZR-program-director",
+          "url_hash": "b1e1dec94bb1f599de1f06b7e0fdb7962640f4d7d3713a11ddca87bf7bc493c3",
+          "title": "PROGRAM DIRECTOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:19.724Z"
         }
       ]
     }
