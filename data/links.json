@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 930,
+      "next_id": 931,
       "links": [
         {
           "id": 1,
@@ -9294,6 +9294,16 @@
           "title": "HIV Services Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:50.696Z"
+        },
+        {
+          "id": 930,
+          "code": "0930",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IwkHp4xyzI-project-coordinator",
+          "url_hash": "d8090a488af969c262ca0a0946e5179ced634e00f15ab1f9e3afea649d23c05d",
+          "title": "Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:50.782Z"
         }
       ]
     }
