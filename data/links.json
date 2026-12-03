@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1573,
+      "next_id": 1574,
       "links": [
         {
           "id": 1,
@@ -15724,6 +15724,16 @@
           "title": "Laboratory Quality Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:54.092Z"
+        },
+        {
+          "id": 1573,
+          "code": "1573",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hXrqpjGk8V-project-officers",
+          "url_hash": "a382ac342320ea40ddf7fbc621075888c33fdf4b47dac2d352bf015f4fb904ef",
+          "title": "Project Officers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:54.209Z"
         }
       ]
     }
