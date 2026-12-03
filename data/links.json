@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2253,
+      "next_id": 2254,
       "links": [
         {
           "id": 1,
@@ -22524,6 +22524,16 @@
           "title": "Abay Bank Banking and IT Job Vacancies – 3 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:26.291Z"
+        },
+        {
+          "id": 2253,
+          "code": "2253",
+          "business": "kbjobs",
+          "url": "https://jobs.addisbanksc.com/jobs",
+          "url_hash": "17beb3bcea8597cf2478391bf2da9d017718077ef8116e82d5ad55ad6fe52dd2",
+          "title": "Banking, Customer Service and Administrative Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:26.425Z"
         }
       ]
     }
