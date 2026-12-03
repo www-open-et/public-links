@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1188,
+      "next_id": 1189,
       "links": [
         {
           "id": 1,
@@ -11874,6 +11874,16 @@
           "title": "Finance and Administration Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:13.004Z"
+        },
+        {
+          "id": 1188,
+          "code": "1188",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TZTkgxLTgl-senior-laboratory-technologist",
+          "url_hash": "4998fb3c2e3427a82b5d7219e155f4b8ca035b06e73748dcdd9a0d26c927f403",
+          "title": "Senior Laboratory Technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:13.103Z"
         }
       ]
     }
