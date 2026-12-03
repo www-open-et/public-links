@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 222,
+      "next_id": 223,
       "links": [
         {
           "id": 1,
@@ -2214,6 +2214,16 @@
           "title": "Call Centre Student Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.647Z"
+        },
+        {
+          "id": 222,
+          "code": "0222",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/cash-service-attendant-176f6eba",
+          "url_hash": "407c2f0708aa293e2958e1770577df71d85c33fbdf26cc47032f36019108b50e",
+          "title": "Cash Service Attendant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.687Z"
         }
       ]
     }
