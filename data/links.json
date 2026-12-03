@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2062,
+      "next_id": 2063,
       "links": [
         {
           "id": 1,
@@ -20614,6 +20614,16 @@
           "title": "Senior Auto-Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:59.576Z"
+        },
+        {
+          "id": 2062,
+          "code": "2062",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ygqPTQvgKS-machine-operator-paint-tinter",
+          "url_hash": "19c9052c5efda6e9a71ec470753695c61147092b67f42790ad194188e8d3a837",
+          "title": "– Machine Operator- Paint Tinter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:59.699Z"
         }
       ]
     }
