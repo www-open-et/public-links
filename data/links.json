@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1533,
+      "next_id": 1534,
       "links": [
         {
           "id": 1,
@@ -15324,6 +15324,16 @@
           "title": "Finance Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:49.430Z"
+        },
+        {
+          "id": 1533,
+          "code": "1533",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/g6qZ8OoH6I-occupational-therapy-internship-addis-guzo",
+          "url_hash": "2a5c4b0209a15f5ee2df8fba906b04a15153f0f1b9fa23c6f0e7ee6d215724f4",
+          "title": "Occupational Therapy Internship – Addis Guzo",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:49.539Z"
         }
       ]
     }
