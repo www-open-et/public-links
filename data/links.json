@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1145,
+      "next_id": 1146,
       "links": [
         {
           "id": 1,
@@ -11444,6 +11444,16 @@
           "title": "Area Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:08.887Z"
+        },
+        {
+          "id": 1145,
+          "code": "1145",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RkLaIqg0Av-senior-accountant",
+          "url_hash": "b74d2edf2d83feb4852d364dc39fd2dd8d6b15b132456ad6706053008c77d3f5",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:08.977Z"
         }
       ]
     }
