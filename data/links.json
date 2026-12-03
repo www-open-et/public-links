@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 517,
+      "next_id": 518,
       "links": [
         {
           "id": 1,
@@ -5164,6 +5164,16 @@
           "title": "Sales Officer / Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:20.990Z"
+        },
+        {
+          "id": 517,
+          "code": "0517",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3AclIQswBZ-request-for-quotation-consultancy-services-for-the-implementation-of-quickbooks-accounting-system",
+          "url_hash": "e1d2e042772cf1b83162af2e02d906ecc3b84fe2af21481b7f954cc8728315fb",
+          "title": "Request for Quotation: Consultancy Services for the Implementation of QuickBooks Accounting System",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:21.049Z"
         }
       ]
     }
