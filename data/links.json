@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2286,
+      "next_id": 2287,
       "links": [
         {
           "id": 1,
@@ -22854,6 +22854,16 @@
           "title": "Procurement Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:31.101Z"
+        },
+        {
+          "id": 2286,
+          "code": "2286",
+          "business": "kbjobs",
+          "url": "https://papda.odoo.com/jobs/hr-intern-343",
+          "url_hash": "f2a72d52b61a7045f48563e1a07a65808480b05856d49896b66c69eca61fb612",
+          "title": "Intern (HR, Procurement, Program Support, and IT)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:31.242Z"
         }
       ]
     }
