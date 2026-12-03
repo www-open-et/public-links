@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 127,
+      "next_id": 128,
       "links": [
         {
           "id": 1,
@@ -1264,6 +1264,16 @@
           "title": "Senior IT Security Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.008Z"
+        },
+        {
+          "id": 127,
+          "code": "0127",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtRZE6Gu_p7_8GTxPERpSXvefLdmmBZNRFC3n8Oky7N0TXuw/viewform?usp=dialog",
+          "url_hash": "f6ea43a365ef9c81ec9a94ce8bd418d81f2f745624319f3304df00471d7c2bf0",
+          "title": "Senior IT Security Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.038Z"
         }
       ]
     }
