@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 617,
+      "next_id": 618,
       "links": [
         {
           "id": 1,
@@ -6164,6 +6164,16 @@
           "title": "GBV Case Management Officer – Border Security Programme",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:27.209Z"
+        },
+        {
+          "id": 617,
+          "code": "0617",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6xk1Rakw13-sales-representative",
+          "url_hash": "832c13c27000293dd14f8405985aea06fade378f814cc541c9fd7931419e1458",
+          "title": "Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:27.271Z"
         }
       ]
     }
