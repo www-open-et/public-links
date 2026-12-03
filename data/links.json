@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2177,
+      "next_id": 2178,
       "links": [
         {
           "id": 1,
@@ -21764,6 +21764,16 @@
           "title": "Program Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:15.371Z"
+        },
+        {
+          "id": 2177,
+          "code": "2177",
+          "business": "kbjobs",
+          "url": "https://forms.gle/U9osi1HrYRKa8cLz6",
+          "url_hash": "9a33561d25a3163a6f456331efcbd11907f4a4475cd8b0880525ce9ca31d3769",
+          "title": "IYCF Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:15.510Z"
         }
       ]
     }
