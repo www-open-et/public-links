@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 466,
+      "next_id": 467,
       "links": [
         {
           "id": 1,
@@ -4654,6 +4654,16 @@
           "title": "SENIOR EXPERT FINANCE AND ACCOUNTS",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.090Z"
+        },
+        {
+          "id": 466,
+          "code": "0466",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/15ulact4e6-accountant",
+          "url_hash": "5508b43824cb6724744a7926845850bcfb4d508f86d252084160a3fe424f3a9c",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.154Z"
         }
       ]
     }
