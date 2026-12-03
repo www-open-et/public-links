@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 903,
+      "next_id": 904,
       "links": [
         {
           "id": 1,
@@ -9024,6 +9024,16 @@
           "title": "Sr. HR Administration Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:47.913Z"
+        },
+        {
+          "id": 903,
+          "code": "0903",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HpSxMnmHfq-sanitary-engineer",
+          "url_hash": "886bef2e9ebd2e13c4a4ab002841ef6a0471e0a5d6fa7f506e24bab316e9dd09",
+          "title": "Sanitary Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:47.993Z"
         }
       ]
     }
