@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 593,
+      "next_id": 594,
       "links": [
         {
           "id": 1,
@@ -5924,6 +5924,16 @@
           "title": "Gender and Safeguarding Manager -i work program",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:25.651Z"
+        },
+        {
+          "id": 593,
+          "code": "0593",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/667G25Os84-consultancy-opportunity-establishment-operationalization-and-quality-assurance-of-a-shelter-for-male-survivors-of-human-trafficking-and-exploitation",
+          "url_hash": "9c9a881d9a9bdc18199bc55066e424dc8d1cb9a8c0b5165f072dadcea9a2fde7",
+          "title": "Consultancy Opportunity: Establishment, Operationalization and Quality Assurance of a Shelter for Ma",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:25.710Z"
         }
       ]
     }
