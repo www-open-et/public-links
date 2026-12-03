@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2381,
+      "next_id": 2382,
       "links": [
         {
           "id": 1,
@@ -23804,6 +23804,16 @@
           "title": "Project Officers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:45.440Z"
+        },
+        {
+          "id": 2381,
+          "code": "2381",
+          "business": "kbjobs",
+          "url": "https://www.bandrce.com/",
+          "url_hash": "555a5dd1693b0b545d5e0a579ea50733d6d7b151b29dc3c06cf31a984dc1f143",
+          "title": "BAN-DRCE Job Vacancies 2026 – Fresh Graduates and Experienced Professionals",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:45.614Z"
         }
       ]
     }
