@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1263,
+      "next_id": 1264,
       "links": [
         {
           "id": 1,
@@ -12624,6 +12624,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:20.454Z"
+        },
+        {
+          "id": 1263,
+          "code": "1263",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WE1IEPVwDr-logistics-technical-fleet-assistant",
+          "url_hash": "357b1a9acdc5cc0196e6685e55ad351399b4bcd8281ba5d0c81afda990b83183",
+          "title": "Logistics Technical / Fleet Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:20.572Z"
         }
       ]
     }
