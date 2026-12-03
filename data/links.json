@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1793,
+      "next_id": 1794,
       "links": [
         {
           "id": 1,
@@ -17924,6 +17924,16 @@
           "title": "TSFP Facilitators",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:21.040Z"
+        },
+        {
+          "id": 1793,
+          "code": "1793",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/p2TnpDqxJU-sponsorship-system-data-management-specialist",
+          "url_hash": "7bed079989d7ad4da9b62deb017c4eeb2a97783725d8918442f6c3f8851d765c",
+          "title": "Sponsorship System & Data Management Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:21.175Z"
         }
       ]
     }
