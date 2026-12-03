@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1285,
+      "next_id": 1286,
       "links": [
         {
           "id": 1,
@@ -12844,6 +12844,16 @@
           "title": "Wastewater Treatment Plant Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:22.692Z"
+        },
+        {
+          "id": 1285,
+          "code": "1285",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XCdzOEXEfw-senior-auto-mechanic",
+          "url_hash": "d6a29395ac7dc574707240859839fd244f4eb36039fe7bda1e225f6f4e649bbe",
+          "title": "Senior Auto Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:22.796Z"
         }
       ]
     }
