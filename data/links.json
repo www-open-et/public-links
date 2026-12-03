@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2225,
+      "next_id": 2226,
       "links": [
         {
           "id": 1,
@@ -22244,6 +22244,16 @@
           "title": "Principal Attorney and Branch Manager Positions 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:22.297Z"
+        },
+        {
+          "id": 2225,
+          "code": "2225",
+          "business": "kbjobs",
+          "url": "https://globalcareers-rtiinc.icims.com/jobs/14329/access-to-finance-officer---jimma/job?mode=view",
+          "url_hash": "b7396e057fcdb23dcb20a2f11fa354407ed6bf0f9946154c61314c33bdbbf945",
+          "title": "Access to Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:22.436Z"
         }
       ]
     }
