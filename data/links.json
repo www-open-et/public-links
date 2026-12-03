@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1271,
+      "next_id": 1272,
       "links": [
         {
           "id": 1,
@@ -12704,6 +12704,16 @@
           "title": "Manager, Internal Audit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:21.278Z"
+        },
+        {
+          "id": 1271,
+          "code": "1271",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WXnlU4adaX-site-engineer",
+          "url_hash": "2e6e57ec01ea4dae51b2562ea2b4da7a1151f85a705f23dba421fea2354a5b92",
+          "title": "Site Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:21.382Z"
         }
       ]
     }
