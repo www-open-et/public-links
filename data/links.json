@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2147,
+      "next_id": 2148,
       "links": [
         {
           "id": 1,
@@ -21464,6 +21464,16 @@
           "title": "Deputy General Manager, Business & Support Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:11.191Z"
+        },
+        {
+          "id": 2147,
+          "code": "2147",
+          "business": "kbjobs",
+          "url": "https://forms.gle/5bkyskuWYZ5Ti4oC6",
+          "url_hash": "f60f4278db2cd682e3a0fc213914d97bc20621852b1c46782538cd16eecb071f",
+          "title": "System Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:11.333Z"
         }
       ]
     }
