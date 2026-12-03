@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 96,
+      "next_id": 97,
       "links": [
         {
           "id": 1,
@@ -954,6 +954,16 @@
           "title": "Procurement of Consultancy Service for Assessment of Ground Water for irrigation in selected sites a",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:01.860Z"
+        },
+        {
+          "id": 96,
+          "code": "0096",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/document/d/1x0R0er7OeNw1t5HhtGDasNP9Nc3V9EfNhJp-7jgBFv8/edit?usp=sharing",
+          "url_hash": "6e9c51075798229ca90ba1ccc40834c666f2fc00b6a88ae74824212c73b368ac",
+          "title": "CALL FOR PAPERS:  From Representation to Influence: Advancing Women’s Leadership and Decision-Making",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:01.898Z"
         }
       ]
     }
