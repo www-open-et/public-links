@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 568,
+      "next_id": 569,
       "links": [
         {
           "id": 1,
@@ -5674,6 +5674,16 @@
           "title": "Logistics Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:24.083Z"
+        },
+        {
+          "id": 568,
+          "code": "0568",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/53ZPNdNhSE-pharmacy-technician-for-roster",
+          "url_hash": "5acbc59b6ed93b63952d6c64e63570ce9e29f8b33488e03a45b76a32c25dc407",
+          "title": "Pharmacy Technician - for Roster",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.142Z"
         }
       ]
     }
