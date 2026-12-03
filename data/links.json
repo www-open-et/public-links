@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1726,
+      "next_id": 1727,
       "links": [
         {
           "id": 1,
@@ -17254,6 +17254,16 @@
           "title": "Human Rights Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:12.930Z"
+        },
+        {
+          "id": 1726,
+          "code": "1726",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mY27aXAYX6-production-supervisor",
+          "url_hash": "b70fb37bf6f556b999ce25651bb024da5e1acc48a6ea97ab2e5c6ab999949c19",
+          "title": "Production Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:13.054Z"
         }
       ]
     }
