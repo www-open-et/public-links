@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1257,
+      "next_id": 1258,
       "links": [
         {
           "id": 1,
@@ -12564,6 +12564,16 @@
           "title": "Junior Sales Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:19.824Z"
+        },
+        {
+          "id": 1257,
+          "code": "1257",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/W5N6RgpnTF-collector-accounts-receivable",
+          "url_hash": "7f9cef373bc2486b0933e48fc0f723ef968baadaa487bb91ef31b4fdb6ed9115",
+          "title": "Collector (Accounts Receivable)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:19.924Z"
         }
       ]
     }
