@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1482,
+      "next_id": 1483,
       "links": [
         {
           "id": 1,
@@ -14814,6 +14814,16 @@
           "title": "Machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:43.646Z"
+        },
+        {
+          "id": 1482,
+          "code": "1482",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/e1rcIHF6XA-cashier-accountant",
+          "url_hash": "c15e8a5c24d35554a3d7ff79a815c6db9471b7f02dc333f6d8e24cb72ade8517",
+          "title": "Cashier Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:43.769Z"
         }
       ]
     }
