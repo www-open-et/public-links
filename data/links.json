@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1820,
+      "next_id": 1821,
       "links": [
         {
           "id": 1,
@@ -18194,6 +18194,16 @@
           "title": "Branch Laon Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:24.594Z"
+        },
+        {
+          "id": 1820,
+          "code": "1820",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/q3Al5vtAZl-senior-accountant",
+          "url_hash": "ca56dc76988376982ca3bb3213fb76a6a785427c8739199b64bfffd01134c5c5",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:24.724Z"
         }
       ]
     }
