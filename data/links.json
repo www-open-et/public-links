@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1928,
+      "next_id": 1929,
       "links": [
         {
           "id": 1,
@@ -19274,6 +19274,16 @@
           "title": "Laundry Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:38.651Z"
+        },
+        {
+          "id": 1928,
+          "code": "1928",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tw5GD8Ovqr-pva-teacher",
+          "url_hash": "bfb061660845f94b81bdc341f28dc80cececca8227141ae01d026e6935e1b130",
+          "title": "PVA Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:38.813Z"
         }
       ]
     }
