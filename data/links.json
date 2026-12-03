@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 269,
+      "next_id": 270,
       "links": [
         {
           "id": 1,
@@ -2684,6 +2684,16 @@
           "title": "Ethiopia Country Lead - Economic Transformation & Growth",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.609Z"
+        },
+        {
+          "id": 269,
+          "code": "0269",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ethiopian-airlines-job-vacancy-2026-2-part-time-positions-d39ad4ba",
+          "url_hash": "e16bbac62efe61ae7bc188cbf9cf58a81cd3f6978c0505721f40712599cf02c7",
+          "title": "Ethiopian Airlines Job Vacancy 2026 – 2 Part-Time Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.651Z"
         }
       ]
     }
