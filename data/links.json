@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1738,
+      "next_id": 1739,
       "links": [
         {
           "id": 1,
@@ -17374,6 +17374,16 @@
           "title": "REGIONAL PROJECT COORDINATOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:14.383Z"
+        },
+        {
+          "id": 1738,
+          "code": "1738",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mxObBh2w25-senior-accountant",
+          "url_hash": "e08fb2a4eb5f83cd0f44f656bb87392d9ac3c6ba8615abf74563c8e3ebb5b51c",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:14.493Z"
         }
       ]
     }
