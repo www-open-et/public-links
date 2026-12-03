@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1130,
+      "next_id": 1131,
       "links": [
         {
           "id": 1,
@@ -11294,6 +11294,16 @@
           "title": "Project Technical Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:07.514Z"
+        },
+        {
+          "id": 1130,
+          "code": "1130",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RLOrWoXydg-deputy-executive-director-program-manager",
+          "url_hash": "11391d5b6f32cb4f80b695b9dae6bf4b7da60b4409f3f86c5e4959795a26912c",
+          "title": "Deputy Executive Director / Program Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:07.602Z"
         }
       ]
     }
