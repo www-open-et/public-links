@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1247,
+      "next_id": 1248,
       "links": [
         {
           "id": 1,
@@ -12464,6 +12464,16 @@
           "title": "Cost and Management Accountant / Finance Analyst officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:18.816Z"
+        },
+        {
+          "id": 1247,
+          "code": "1247",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VgYJCvcmxN-meal-officer",
+          "url_hash": "60c386145acfc25abf09690f4927f8fb42e8c82f2db0312f818e7d1d5d977787",
+          "title": "MEAL Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:18.916Z"
         }
       ]
     }
