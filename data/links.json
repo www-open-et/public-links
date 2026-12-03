@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 369,
+      "next_id": 370,
       "links": [
         {
           "id": 1,
@@ -3684,6 +3684,16 @@
           "title": "Principal Datacenter Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.098Z"
+        },
+        {
+          "id": 369,
+          "code": "0369",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/procurement-officer-42647af2",
+          "url_hash": "006594d87801eb60ebacda18d2df31e3abfd4bf4240b839cbb4d29328272da73",
+          "title": "Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.155Z"
         }
       ]
     }
