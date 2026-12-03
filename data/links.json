@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1570,
+      "next_id": 1571,
       "links": [
         {
           "id": 1,
@@ -15694,6 +15694,16 @@
           "title": "Facility and Property Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:53.741Z"
+        },
+        {
+          "id": 1570,
+          "code": "1570",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hJPBZL74LU-laboratory-techniciantechnologist",
+          "url_hash": "328700cec0c180873f466106a91ccb90e32dd4a2c5fbcce7e71f51b94a588e3f",
+          "title": "Laboratory technician/technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:53.847Z"
         }
       ]
     }
