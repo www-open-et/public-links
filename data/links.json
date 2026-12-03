@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 307,
+      "next_id": 308,
       "links": [
         {
           "id": 1,
@@ -3064,6 +3064,16 @@
           "title": "IT, Technology and Software Engineering Jobs – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.294Z"
+        },
+        {
+          "id": 307,
+          "code": "0307",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/iycf-e-officer-af1971fb",
+          "url_hash": "dc651ff612ee448ea0e1b7bf15b855fc9d6dbcff30628ba78bae842cd947750c",
+          "title": "IYCF-E Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.338Z"
         }
       ]
     }
