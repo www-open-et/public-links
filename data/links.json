@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 383,
+      "next_id": 384,
       "links": [
         {
           "id": 1,
@@ -3824,6 +3824,16 @@
           "title": "Rammis Bank Job Vacancy 2026 – 10 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.755Z"
+        },
+        {
+          "id": 383,
+          "code": "0383",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/real-estate-jobs-in-ethiopia-2026-4-positions-160-vacancies-bfdc3d7b",
+          "url_hash": "041411a32ac8022557daa787103693f723f6d5eedb1719f4e3ff80b17550b950",
+          "title": "Real Estate Jobs in Ethiopia 2026 – 4 Positions (160 Vacancies)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.803Z"
         }
       ]
     }
