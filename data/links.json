@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1702,
+      "next_id": 1703,
       "links": [
         {
           "id": 1,
@@ -17014,6 +17014,16 @@
           "title": "Finance Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:10.067Z"
+        },
+        {
+          "id": 1702,
+          "code": "1702",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lbXukm7oaW-biomedical-engineer",
+          "url_hash": "2f64f728707ccb8baf331d4f99a1f6f071562feacc1a0480690dd72c2fa1fbe4",
+          "title": "Biomedical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:10.180Z"
         }
       ]
     }
