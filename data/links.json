@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1816,
+      "next_id": 1817,
       "links": [
         {
           "id": 1,
@@ -18154,6 +18154,16 @@
           "title": "Junior Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:24.096Z"
+        },
+        {
+          "id": 1816,
+          "code": "1816",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pvY58OcJqE-chief-accountant-cost-inventory-fixed-assets",
+          "url_hash": "0f60f1fbcabd1ce94f0f39ac035b8ba3a5c36b79fe251a8735848e8e34088fc5",
+          "title": "Chief Accountant – Cost, Inventory & Fixed assets",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:24.229Z"
         }
       ]
     }
