@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1083,
+      "next_id": 1084,
       "links": [
         {
           "id": 1,
@@ -10824,6 +10824,16 @@
           "title": "HR Business Partner (Batu)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:03.522Z"
+        },
+        {
+          "id": 1083,
+          "code": "1083",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/P4Yb5PW7fR-senior-mechanic",
+          "url_hash": "befbfa149b7d19b75d338979a84287428b8e860362f8ca4788b69a3e431f4caf",
+          "title": "Senior Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:03.610Z"
         }
       ]
     }
