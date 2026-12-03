@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2096,
+      "next_id": 2097,
       "links": [
         {
           "id": 1,
@@ -20954,6 +20954,16 @@
           "title": "Treasury and Trade Finance Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:04.285Z"
+        },
+        {
+          "id": 2096,
+          "code": "2096",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zd2rDLU9AF-marketing-business-development-manager",
+          "url_hash": "4c6125fb90b5d67cd5fe17850a873d7569fa4b2024867d5f088891c083a759f9",
+          "title": "Marketing & Business Development Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:04.423Z"
         }
       ]
     }
