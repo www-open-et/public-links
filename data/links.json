@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 177,
+      "next_id": 178,
       "links": [
         {
           "id": 1,
@@ -1764,6 +1764,16 @@
           "title": "Oromia Bank S.C. Job Vacancies 2026 (5 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.851Z"
+        },
+        {
+          "id": 177,
+          "code": "0177",
+          "business": "kbjobs",
+          "url": "https://erp.yenehealth.com/jobs/yenehealth/senior-accountant-",
+          "url_hash": "e18793d16631d5132c6645503aacaac22a91e5ac807a8d45f62c62ace600b159",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.893Z"
         }
       ]
     }
