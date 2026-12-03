@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 608,
+      "next_id": 609,
       "links": [
         {
           "id": 1,
@@ -6074,6 +6074,16 @@
           "title": "Talent Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:26.633Z"
+        },
+        {
+          "id": 608,
+          "code": "0608",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6fsKfC55lq-protection-officer",
+          "url_hash": "b38dae05a062023056374877aeb235688db0dfbd516d0947e938084bbc00b1d6",
+          "title": "Protection Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:26.696Z"
         }
       ]
     }
