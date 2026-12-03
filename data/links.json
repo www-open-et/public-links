@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 819,
+      "next_id": 820,
       "links": [
         {
           "id": 1,
@@ -8184,6 +8184,16 @@
           "title": "Project Manager (PM)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:41.367Z"
+        },
+        {
+          "id": 819,
+          "code": "0819",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EsURwQncSd-hr-opertional-head",
+          "url_hash": "1ad658d0f1ca18136ab526aaf1d4c990bf1dda097334e67b6efb6125539cf579",
+          "title": "HR Opertional Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:41.457Z"
         }
       ]
     }
