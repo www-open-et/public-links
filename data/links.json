@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1653,
+      "next_id": 1654,
       "links": [
         {
           "id": 1,
@@ -16524,6 +16524,16 @@
           "title": "Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:04.177Z"
+        },
+        {
+          "id": 1653,
+          "code": "1653",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/k5SWTFNL8d-messengers",
+          "url_hash": "31ecb10439fb8fe9a66d387fd49957622cb3b2e6fda222a055599ec8dde4f265",
+          "title": "Messengers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:04.314Z"
         }
       ]
     }
