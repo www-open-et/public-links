@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 485,
+      "next_id": 486,
       "links": [
         {
           "id": 1,
@@ -4844,6 +4844,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:19.144Z"
+        },
+        {
+          "id": 485,
+          "code": "0485",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1nbrj2Z4GX-salres-clerk",
+          "url_hash": "7a39469404a1f2e1d4361e5ac7a98773c13ded596fc104459d89c79c6e48a97d",
+          "title": "Sales Clerk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:19.202Z"
         }
       ]
     }
