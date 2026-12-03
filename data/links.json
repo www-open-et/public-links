@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2358,
+      "next_id": 2359,
       "links": [
         {
           "id": 1,
@@ -23574,6 +23574,16 @@
           "title": "Marketing & Communications Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:41.837Z"
+        },
+        {
+          "id": 2358,
+          "code": "2358",
+          "business": "kbjobs",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8261b9ff-695c-4b5d-9a47-28313687b567&ccId=19000101_000001&lang=en_US&jobId=668451",
+          "url_hash": "5d8dcf3ddff568bd36c9c2aeb25ab8d1f5b470172e058efa342f648c7a8ea45e",
+          "title": "Deputy Chief of Party / Technical Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:41.992Z"
         }
       ]
     }
