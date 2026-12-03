@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 901,
+      "next_id": 902,
       "links": [
         {
           "id": 1,
@@ -9004,6 +9004,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:47.757Z"
+        },
+        {
+          "id": 901,
+          "code": "0901",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HnZ0zEEXdB-band-building-assistant-operator",
+          "url_hash": "44d657e2efb636108af627994a9c78e16bc11a2fa9b99c57b2db66d65aba0068",
+          "title": "Band Building  Assistant Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:47.833Z"
         }
       ]
     }
