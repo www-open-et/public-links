@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1272,
+      "next_id": 1273,
       "links": [
         {
           "id": 1,
@@ -12714,6 +12714,16 @@
           "title": "Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:21.382Z"
+        },
+        {
+          "id": 1272,
+          "code": "1272",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WZllF8RACR-program-assistant",
+          "url_hash": "8979d02705ac6c4fbbf4a984f4c4e968b367c374152ee40b02bc452a02f7b2ee",
+          "title": "Program Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:21.474Z"
         }
       ]
     }
