@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 601,
+      "next_id": 602,
       "links": [
         {
           "id": 1,
@@ -6004,6 +6004,16 @@
           "title": "Office Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:26.156Z"
+        },
+        {
+          "id": 601,
+          "code": "0601",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6LhKwmEmDp-finance-manager",
+          "url_hash": "e12619d18f5b1741e70e404fc87a76270949c300a7ea8595443913a8772f4bc0",
+          "title": "Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:26.220Z"
         }
       ]
     }
