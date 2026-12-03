@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 787,
+      "next_id": 788,
       "links": [
         {
           "id": 1,
@@ -7864,6 +7864,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:38.975Z"
+        },
+        {
+          "id": 787,
+          "code": "0787",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DuIiadmrpO-finance-officer",
+          "url_hash": "4696b2b8d4e8fdb9b3ac004b9c8ff2078b9c5a4490faf119e7cee7a18813ef83",
+          "title": "Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:39.045Z"
         }
       ]
     }
