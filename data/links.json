@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1283,
+      "next_id": 1284,
       "links": [
         {
           "id": 1,
@@ -12824,6 +12824,16 @@
           "title": "MHPSS Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:22.468Z"
+        },
+        {
+          "id": 1283,
+          "code": "1283",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WyKfMOscJG-social-worker",
+          "url_hash": "f1aec65333de036c9276322e709e92733d37e18aa7df1ec9f375a4161455969f",
+          "title": "Social Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:22.577Z"
         }
       ]
     }
