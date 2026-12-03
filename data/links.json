@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1180,
+      "next_id": 1181,
       "links": [
         {
           "id": 1,
@@ -11794,6 +11794,16 @@
           "title": "Sales Analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:12.242Z"
+        },
+        {
+          "id": 1180,
+          "code": "1180",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/T3DIOfwJn1-structural-designer",
+          "url_hash": "5fabbe9506b894f0aa56fd82f787707d03444b927dae51489f0911214ddc2f45",
+          "title": "Structural Designer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:12.338Z"
         }
       ]
     }
