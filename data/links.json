@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1413,
+      "next_id": 1414,
       "links": [
         {
           "id": 1,
@@ -14124,6 +14124,16 @@
           "title": "Senior Marketing and Tender Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:35.978Z"
+        },
+        {
+          "id": 1413,
+          "code": "1413",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bkcaJ0wVnR-chinese-interpreter",
+          "url_hash": "d3261f8ecbf0ebb95eeed0880a696eeb26b87ea68afe0daffd2d1b0cc249c6a8",
+          "title": "Chinese Interpreter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:36.083Z"
         }
       ]
     }
