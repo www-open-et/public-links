@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 152,
+      "next_id": 153,
       "links": [
         {
           "id": 1,
@@ -1514,6 +1514,16 @@
           "title": "INGO Group Programme support Officer Readvertised",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.897Z"
+        },
+        {
+          "id": 152,
+          "code": "0152",
+          "business": "kbjobs",
+          "url": "https://drc.ngo/jobs/job/?id=177160",
+          "url_hash": "fe962164cfaa90517850616d2dbfd3a91476b5a34242984485b0890262b62d58",
+          "title": "INGO Group Programme support Officer Readvertised",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.937Z"
         }
       ]
     }
