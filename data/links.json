@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 961,
+      "next_id": 962,
       "links": [
         {
           "id": 1,
@@ -9604,6 +9604,16 @@
           "title": "Data Collectors - Quantitative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:53.053Z"
+        },
+        {
+          "id": 961,
+          "code": "0961",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/K3CYzPMPhn-",
+          "url_hash": "56f0c6859bd26c86b8caa023ccd6ba5b152f1a61524700798746ed4a4b9454f9",
+          "title": "የጨረታ ማስታወቂያ የኤሌክትሪክ ሞተር-ሳይክል አቅርቦት/ሽያጭ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:53.130Z"
         }
       ]
     }
