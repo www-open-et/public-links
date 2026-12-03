@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 968,
+      "next_id": 969,
       "links": [
         {
           "id": 1,
@@ -9674,6 +9674,16 @@
           "title": "Communications, Media and Advocacy Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:53.599Z"
+        },
+        {
+          "id": 968,
+          "code": "0968",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KEsXyPfeR7-hr-administration-main-section-head",
+          "url_hash": "bb5afee1f03b3832cfb821e8eeffef686257c7ba0e284fca5b13063b48ab717c",
+          "title": "HR Administration Main Section Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:53.680Z"
         }
       ]
     }
