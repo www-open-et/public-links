@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1695,
+      "next_id": 1696,
       "links": [
         {
           "id": 1,
@@ -16944,6 +16944,16 @@
           "title": "Sales Executive - Protective Coatings",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:09.241Z"
+        },
+        {
+          "id": 1695,
+          "code": "1695",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lOwMumGPcp-production-and-technical-manager-chilalo-food-complex",
+          "url_hash": "f96c2461bc31dd3e741a10984f57570f4273fafdb257d27b7d10fa56a106894e",
+          "title": "Production and Technical Manager – Chilalo Food Complex",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:09.349Z"
         }
       ]
     }
