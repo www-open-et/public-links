@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2081,
+      "next_id": 2082,
       "links": [
         {
           "id": 1,
@@ -20804,6 +20804,16 @@
           "title": "Senior Agricultural Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:02.220Z"
+        },
+        {
+          "id": 2081,
+          "code": "2081",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zHD0ICYcfa-accounts-receivable-and-trade-accountant",
+          "url_hash": "51a6c7b0299e2a2cb5283f1f59d403407f0b6d93ce818d4d30978d02898b4f91",
+          "title": "Accounts Receivable and Trade Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:02.365Z"
         }
       ]
     }
