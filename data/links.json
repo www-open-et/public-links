@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1866,
+      "next_id": 1867,
       "links": [
         {
           "id": 1,
@@ -18654,6 +18654,16 @@
           "title": "ICT Network and Support Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:30.482Z"
+        },
+        {
+          "id": 1866,
+          "code": "1866",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rXIbwQwzVB-access-to-finance-officer",
+          "url_hash": "2fda254f8f2b796263766d5272e6a8227372051d208d1cf0cb7ceaa1e00f3b75",
+          "title": "Access to Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:30.609Z"
         }
       ]
     }
