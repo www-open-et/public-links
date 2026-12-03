@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 589,
+      "next_id": 590,
       "links": [
         {
           "id": 1,
@@ -5884,6 +5884,16 @@
           "title": "SOCIAL AND GENDER-BASED VIOLENCE (GBV) SPECIALIST/SOCIAL EXPERT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:25.411Z"
+        },
+        {
+          "id": 589,
+          "code": "0589",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5rwayjoSeU-planning-controlling-engineer-i",
+          "url_hash": "36dcb01b639c4b51887ee8f834f660ca728e98e38cfeaa283b02d97eca5297f5",
+          "title": "Planning & Controlling Engineer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:25.469Z"
         }
       ]
     }
