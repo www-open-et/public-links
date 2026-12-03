@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 932,
+      "next_id": 933,
       "links": [
         {
           "id": 1,
@@ -9314,6 +9314,16 @@
           "title": "Finance, Accounting & Administration Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:50.860Z"
+        },
+        {
+          "id": 932,
+          "code": "0932",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IyitcHKp8g-warehouse-supervisor",
+          "url_hash": "7a4d9365a7981e364d22a3cb20e84f4a1a9bb8a10d5722ed115ab0741e1fa66f",
+          "title": "Warehouse Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:50.936Z"
         }
       ]
     }
