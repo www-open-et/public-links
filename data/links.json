@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1988,
+      "next_id": 1989,
       "links": [
         {
           "id": 1,
@@ -19874,6 +19874,16 @@
           "title": "Project Driver (Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:46.760Z"
+        },
+        {
+          "id": 1988,
+          "code": "1988",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wFnr4Mg7yK-peace-and-conflict-transformation-officer",
+          "url_hash": "ef157535ecc89becd1b04bdfa5fab493028c47a066e431ae8ddb7ad2499502e9",
+          "title": "Peace and Conflict Transformation Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:46.907Z"
         }
       ]
     }
