@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2305,
+      "next_id": 2306,
       "links": [
         {
           "id": 1,
@@ -23044,6 +23044,16 @@
           "title": "Rammis Bank Job Vacancy 2026 – 10 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:33.885Z"
+        },
+        {
+          "id": 2305,
+          "code": "2305",
+          "business": "kbjobs",
+          "url": "https://rb.gy/3rtgvg",
+          "url_hash": "08a633650cfe009787be7e3261bc98145d627976e1571c5024eee6ee2f52729e",
+          "title": "ZamZam Bank S.C. Job Vacancy 2026 – 3 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:34.020Z"
         }
       ]
     }
