@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 750,
+      "next_id": 751,
       "links": [
         {
           "id": 1,
@@ -7494,6 +7494,16 @@
           "title": "Technician – Facility Maintenance Job details",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:36.256Z"
+        },
+        {
+          "id": 750,
+          "code": "0750",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CAI7cexO3W-consultancy-service-request-for-training-on-mhpss-burnout-prevention-coping-skills-and-disability-inclusive-health-services",
+          "url_hash": "cbb4c826e1908c8dccac2c1a464d615bd4546db4cf4f9ba4053d6526e8e5c53f",
+          "title": "Consultancy Service Request For Training on MHPSS, Burnout Prevention, Coping Skills, and Disability",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:36.324Z"
         }
       ]
     }
