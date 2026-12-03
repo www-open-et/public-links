@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 855,
+      "next_id": 856,
       "links": [
         {
           "id": 1,
@@ -8544,6 +8544,16 @@
           "title": "ADMINISTRATION AND OPERATIONS ASSOCIATE",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:44.231Z"
+        },
+        {
+          "id": 855,
+          "code": "0855",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GBzc3IhmtX-senior-accountant",
+          "url_hash": "3fe7007a8d8eccdad2029b51380f04a2c076979b071255656961661fda526039",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:44.308Z"
         }
       ]
     }
