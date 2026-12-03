@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 866,
+      "next_id": 867,
       "links": [
         {
           "id": 1,
@@ -8654,6 +8654,16 @@
           "title": "Sales Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:45.081Z"
+        },
+        {
+          "id": 866,
+          "code": "0866",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GW0Lr8epcN-senior-customer-relationship-officer-i",
+          "url_hash": "cd767fae46c5b0f0647c5186e96c0796291869daca84a433452fed7b4fada301",
+          "title": "Customer Relation Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:45.148Z"
         }
       ]
     }
