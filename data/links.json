@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1998,
+      "next_id": 1999,
       "links": [
         {
           "id": 1,
@@ -19974,6 +19974,16 @@
           "title": "Senior Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:48.158Z"
+        },
+        {
+          "id": 1998,
+          "code": "1998",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wRkZwtRLF8-senior-solar-sales-officer",
+          "url_hash": "ffbb677c18649238da18fbb6630145fa0c7d277f348eeae943f3b17d5e8a227d",
+          "title": "Senior Solar Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:48.306Z"
         }
       ]
     }
