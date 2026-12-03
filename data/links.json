@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 407,
+      "next_id": 408,
       "links": [
         {
           "id": 1,
@@ -4064,6 +4064,16 @@
           "title": "Senior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.958Z"
+        },
+        {
+          "id": 407,
+          "code": "0407",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-researcher-112105a7",
+          "url_hash": "e3ae4d608996ddc427f743f0af32a845fb2866b8d7bc151f2d2a8e6a4cd024fb",
+          "title": "Senior Researcher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.005Z"
         }
       ]
     }
