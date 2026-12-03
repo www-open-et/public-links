@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2105,
+      "next_id": 2106,
       "links": [
         {
           "id": 1,
@@ -21044,6 +21044,16 @@
           "title": "General Manager (GM)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:05.526Z"
+        },
+        {
+          "id": 2105,
+          "code": "2105",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ztAgLJ14cC-deputy-general-manager",
+          "url_hash": "30e1dc6c9a6fcfdbcb403e1d657be185ee74b726c26749c0e140025bcafc0f4f",
+          "title": "Deputy General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:05.667Z"
         }
       ]
     }
