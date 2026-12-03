@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 417,
+      "next_id": 418,
       "links": [
         {
           "id": 1,
@@ -4164,6 +4164,16 @@
           "title": "Tax, Audit, Finance, Legal and Administration Jobs – 67 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.454Z"
+        },
+        {
+          "id": 417,
+          "code": "0417",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/trainee-teller-accountant-and-junior-customer-service-officer-jobs-0ca50725",
+          "url_hash": "4eac943bb1dd1fc745ffd318e86afbcccea74a6fb2d4fa699842c60df7a61144",
+          "title": "Trainee Teller Accountant and Junior Customer Service Officer Jobs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.504Z"
         }
       ]
     }
