@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2192,
+      "next_id": 2193,
       "links": [
         {
           "id": 1,
@@ -21914,6 +21914,16 @@
           "title": "Warehouse Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:17.443Z"
+        },
+        {
+          "id": 2192,
+          "code": "2192",
+          "business": "kbjobs",
+          "url": "https://forms.gle/eSBomazcqpxkWb5G8",
+          "url_hash": "7f9a16984e39230f3b0858ff061db39c5d21bc6a656077ea06c494f5b2dbb9ef",
+          "title": "Manager, District Business",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:17.595Z"
         }
       ]
     }
