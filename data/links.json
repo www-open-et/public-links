@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2348,
+      "next_id": 2349,
       "links": [
         {
           "id": 1,
@@ -23474,6 +23474,16 @@
           "title": "Livelihood Project Officer - 2 positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:40.199Z"
+        },
+        {
+          "id": 2348,
+          "code": "2348",
+          "business": "kbjobs",
+          "url": "https://toppansecurity.teamtailor.com/jobs/6574799-technician-facility-maintenance",
+          "url_hash": "486891295679810fc9ad299fb026f73a4ad1aa4036d121f6bbb71bc092e493b1",
+          "title": "Technician – Facility Maintenance Job details",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:40.338Z"
         }
       ]
     }
