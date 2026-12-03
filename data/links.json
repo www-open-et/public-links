@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 723,
+      "next_id": 724,
       "links": [
         {
           "id": 1,
@@ -7224,6 +7224,16 @@
           "title": "Medical Radiology Technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:34.366Z"
+        },
+        {
+          "id": 723,
+          "code": "0723",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Aw3iY9dKwa-accountant",
+          "url_hash": "31366d561479427b42628e45885761998e6052576f0e895c3620c698e9615bdc",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:34.434Z"
         }
       ]
     }
