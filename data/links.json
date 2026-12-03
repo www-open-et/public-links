@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1609,
+      "next_id": 1610,
       "links": [
         {
           "id": 1,
@@ -16084,6 +16084,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:58.338Z"
+        },
+        {
+          "id": 1609,
+          "code": "1609",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ih5iotH9EY-mental-health-and-psycho-social-support-officer",
+          "url_hash": "c294f5771ef2e773304bae91ee48d32ec9113a12886a9817b88bd83dc481bbdf",
+          "title": "Mental Health and Psycho Social Support Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:58.447Z"
         }
       ]
     }
