@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 581,
+      "next_id": 582,
       "links": [
         {
           "id": 1,
@@ -5804,6 +5804,16 @@
           "title": "Cloud Business Development (Cloud BD)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:24.885Z"
+        },
+        {
+          "id": 581,
+          "code": "0581",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5Z5wMrSYJv-project-education-officer-kebribeyah",
+          "url_hash": "2e15af93406073b21dd13a94e213117bd94532a79f3798eba33b6a6b91a61a8f",
+          "title": "Project Education Officer (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.948Z"
         }
       ]
     }
