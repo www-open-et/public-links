@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2245,
+      "next_id": 2246,
       "links": [
         {
           "id": 1,
@@ -22444,6 +22444,16 @@
           "title": "Procurement Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:25.164Z"
+        },
+        {
+          "id": 2245,
+          "code": "2245",
+          "business": "kbjobs",
+          "url": "https://inspira.un.org/psp/PUNA1J/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&UNAction=Apply&JobOpeningId=287555&languageCd=ENG",
+          "url_hash": "016d148d88ebb7dae3c9aa47b4e655590f9595940841d5fab7a3f1e90a951d32",
+          "title": "NRFS/CFND Staff Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:25.315Z"
         }
       ]
     }
