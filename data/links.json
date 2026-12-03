@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 66,
+      "next_id": 67,
       "links": [
         {
           "id": 1,
@@ -654,6 +654,16 @@
           "title": "Project Finance and Admin Officer (Kebribeyah)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.865Z"
+        },
+        {
+          "id": 66,
+          "code": "0066",
+          "business": "kbjobs",
+          "url": "https://careers-sos-kd.icims.com/jobs/2963/project-livelihood-officer-%28kebribeyah%29/job?mode=view",
+          "url_hash": "cb0dabe42d274226e79c14797faa1f10be50195f3963fa0880ddf99b114987a5",
+          "title": "Project Livelihood Officer (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.895Z"
         }
       ]
     }
