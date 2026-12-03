@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1445,
+      "next_id": 1446,
       "links": [
         {
           "id": 1,
@@ -14444,6 +14444,16 @@
           "title": "File Clerks",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:39.468Z"
+        },
+        {
+          "id": 1445,
+          "code": "1445",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ckjRm741FZ-cashier",
+          "url_hash": "e7698a73a9994455600a6480fcad7bcc67cc52bf14b7fd15f8b07ee6b6b8a292",
+          "title": "Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:39.584Z"
         }
       ]
     }
