@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1918,
+      "next_id": 1919,
       "links": [
         {
           "id": 1,
@@ -19174,6 +19174,16 @@
           "title": "Electric Vehicle Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:37.264Z"
+        },
+        {
+          "id": 1918,
+          "code": "1918",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tJP4rtsi4C-gastroenterologist",
+          "url_hash": "4b6d2db2eeb86fce46ba990a26b7923215eef5f0ed72a16b227c33984a462ecf",
+          "title": "Gastroenterologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:37.397Z"
         }
       ]
     }
