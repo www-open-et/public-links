@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 408,
+      "next_id": 409,
       "links": [
         {
           "id": 1,
@@ -4074,6 +4074,16 @@
           "title": "Senior Researcher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.005Z"
+        },
+        {
+          "id": 408,
+          "code": "0408",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-warehouse-officer-4b457ae4",
+          "url_hash": "d7bbf91be6ef437ff1cce888608754e1ee26701853c52dfe9a31b16a8ca33425",
+          "title": "Senior Warehouse Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.056Z"
         }
       ]
     }
