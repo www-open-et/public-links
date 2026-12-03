@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2170,
+      "next_id": 2171,
       "links": [
         {
           "id": 1,
@@ -21694,6 +21694,16 @@
           "title": "Manager, Internal Audit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:14.349Z"
+        },
+        {
+          "id": 2170,
+          "code": "2170",
+          "business": "kbjobs",
+          "url": "https://forms.gle/MdSkSu8FaaVDVVTd9",
+          "url_hash": "b5132cd2ed2f6b7c34e3da74c1a84e45d08ab4fb2e189a9769948899a733fba8",
+          "title": "Junior Software developer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:14.496Z"
         }
       ]
     }
