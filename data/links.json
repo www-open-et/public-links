@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1833,
+      "next_id": 1834,
       "links": [
         {
           "id": 1,
@@ -18324,6 +18324,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:26.226Z"
+        },
+        {
+          "id": 1833,
+          "code": "1833",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qYYO4WANKJ-internal-auditor",
+          "url_hash": "f68966840f11f9eb12440e5def9e3d2c94127ea3b716ee58918ac76e7540e77f",
+          "title": "Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:26.359Z"
         }
       ]
     }
