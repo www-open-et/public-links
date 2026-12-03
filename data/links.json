@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 421,
+      "next_id": 422,
       "links": [
         {
           "id": 1,
@@ -4204,6 +4204,16 @@
           "title": "Tsehay Bank Multiple Job Vacancies 2026 – 5 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.650Z"
+        },
+        {
+          "id": 421,
+          "code": "0421",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/tsehay-insurance-s-c-job-vacancy-2026-6-positions-2efad827",
+          "url_hash": "c304c96624bf9d50052ab6594ce7e3f37d7b9139f460b33be1be0eea6ca26005",
+          "title": "Tsehay Insurance S.C. Job Vacancy 2026 – 6 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.699Z"
         }
       ]
     }
