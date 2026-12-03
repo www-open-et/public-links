@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 728,
+      "next_id": 729,
       "links": [
         {
           "id": 1,
@@ -7274,6 +7274,16 @@
           "title": "Junior Sales Representative (Traditional Trade & Modern Trade)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:34.705Z"
+        },
+        {
+          "id": 728,
+          "code": "0728",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/B5HrFbK6pN-internal-auditor",
+          "url_hash": "94ff7f4fc4eac7b14711400e528e6f253fed0442e5b52d953aada6a58d51bc42",
+          "title": "Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:34.766Z"
         }
       ]
     }
