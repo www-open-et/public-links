@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1488,
+      "next_id": 1489,
       "links": [
         {
           "id": 1,
@@ -14874,6 +14874,16 @@
           "title": "General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:44.316Z"
+        },
+        {
+          "id": 1488,
+          "code": "1488",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/eAy6CFXiSW-supply-chain-division-head",
+          "url_hash": "6ba6288cd6cc3a0773bfd8d3abbc264f43f9418dc9e44fdb01e15fc8a738cc36",
+          "title": "Supply Chain Division Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:44.426Z"
         }
       ]
     }
