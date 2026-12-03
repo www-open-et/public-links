@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1899,
+      "next_id": 1900,
       "links": [
         {
           "id": 1,
@@ -18984,6 +18984,16 @@
           "title": "Technical Manager and Sales Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:34.824Z"
+        },
+        {
+          "id": 1899,
+          "code": "1899",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/smHTcN0zMt-manager-operations-support",
+          "url_hash": "7a089d1dd7c31f1a94830a2d0345b56b684fe337d37dcb0876ab6dd0dda446c7",
+          "title": "Manager, Operations Support",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:34.953Z"
         }
       ]
     }
