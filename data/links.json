@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1178,
+      "next_id": 1179,
       "links": [
         {
           "id": 1,
@@ -11774,6 +11774,16 @@
           "title": "MIS/IT Officer-II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:12.064Z"
+        },
+        {
+          "id": 1178,
+          "code": "1178",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/T1Y5awvp42-a-project-coordinator-human-resources-for-health-hrh-development-system-strengthening-project",
+          "url_hash": "8e9e90c389c7152e892fe3365bded5f00175cc8e916a827126e05b9bb86a0073",
+          "title": "Project Coordinator – Human Resources for Health (HRH) Development System Strengthening project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:12.152Z"
         }
       ]
     }
