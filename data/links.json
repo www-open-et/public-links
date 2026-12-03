@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1640,
+      "next_id": 1641,
       "links": [
         {
           "id": 1,
@@ -16394,6 +16394,16 @@
           "title": "Takaful Division Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:02.209Z"
+        },
+        {
+          "id": 1640,
+          "code": "1640",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jbAtkflImy-senior-wood-furniture-carpenter",
+          "url_hash": "0a5f29fc35b51f9f7ddbcc3aa2f6a755e4cd018b545d354c3b0ad6406110d59a",
+          "title": "Senior Wood Furniture Carpenter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:02.319Z"
         }
       ]
     }
