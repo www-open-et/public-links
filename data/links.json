@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1898,
+      "next_id": 1899,
       "links": [
         {
           "id": 1,
@@ -18974,6 +18974,16 @@
           "title": "Senior IT Security Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:34.683Z"
+        },
+        {
+          "id": 1898,
+          "code": "1898",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/slADi8ogPK-technical-manager-and-sales-manager",
+          "url_hash": "7085b3b03590d54279e4f21914c42a2e96a7b5d3d9f310f1e261d1aada37553f",
+          "title": "Technical Manager and Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:34.824Z"
         }
       ]
     }
