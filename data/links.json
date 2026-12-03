@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1917,
+      "next_id": 1918,
       "links": [
         {
           "id": 1,
@@ -19164,6 +19164,16 @@
           "title": "Regional Immunization HIS specialist – Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:37.139Z"
+        },
+        {
+          "id": 1917,
+          "code": "1917",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tIeGQ3gQ7b-electric-vehicle-technician",
+          "url_hash": "df65eb3ae5ebf22c8a5d475303b638b169254b4c2464b408aa8234642d3e1fb1",
+          "title": "Electric Vehicle Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:37.264Z"
         }
       ]
     }
