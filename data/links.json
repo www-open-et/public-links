@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1910,
+      "next_id": 1911,
       "links": [
         {
           "id": 1,
@@ -19094,6 +19094,16 @@
           "title": "PROTECTION ASSISTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:36.275Z"
+        },
+        {
+          "id": 1910,
+          "code": "1910",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/t7MpEOMXgR-automotive-business-development-import-operations-officer",
+          "url_hash": "b0f9722ce45cc707f4e103d33eeba917a321b7f00b07cb053f44277a9bfb336c",
+          "title": "AUTOMOTIVE BUSINESS DEVELOPMENT & IMPORT OPERATIONS officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:36.403Z"
         }
       ]
     }
