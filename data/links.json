@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 660,
+      "next_id": 661,
       "links": [
         {
           "id": 1,
@@ -6594,6 +6594,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:30.042Z"
+        },
+        {
+          "id": 660,
+          "code": "0660",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8ePXbs2t2e-site-storekeeper",
+          "url_hash": "fc82ebc5ff92ed3db8f554a9e6f6f141dcc418661798fa651d6fff82e2d947e4",
+          "title": "Site Storekeeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:30.105Z"
         }
       ]
     }
