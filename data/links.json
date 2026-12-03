@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1120,
+      "next_id": 1121,
       "links": [
         {
           "id": 1,
@@ -11194,6 +11194,16 @@
           "title": "Cashier Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:06.672Z"
+        },
+        {
+          "id": 1120,
+          "code": "1120",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QjkyXKPdUo-cluster-coordinator-bonga",
+          "url_hash": "bd652f6e166ed47bca9f31b5a22aabb271f628056c7095eaad5e838afe31e0b3",
+          "title": "Cluster Coordinator - Bonga",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:06.753Z"
         }
       ]
     }
