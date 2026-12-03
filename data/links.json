@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1872,
+      "next_id": 1873,
       "links": [
         {
           "id": 1,
@@ -18714,6 +18714,16 @@
           "title": "Senior General Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:31.256Z"
+        },
+        {
+          "id": 1872,
+          "code": "1872",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/riXsd2Oj3D-assistant-finance-director",
+          "url_hash": "f088cf89be7fc1bd92b23daf832c77087fea1e5d7370d33bf488c7d84253dd96",
+          "title": "Assistant Finance Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:31.373Z"
         }
       ]
     }
