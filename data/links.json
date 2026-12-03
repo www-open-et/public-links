@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 824,
+      "next_id": 825,
       "links": [
         {
           "id": 1,
@@ -8234,6 +8234,16 @@
           "title": "Fridge & Dispenser Technician (Debre Markos)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:41.741Z"
+        },
+        {
+          "id": 824,
+          "code": "0824",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/F34OtAezAz-electrical-engineer",
+          "url_hash": "4d36a9a95b9609f1d7a79c4d380a6681a262e30d5cb1d783af2362f98dab28f7",
+          "title": "Electrical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:41.829Z"
         }
       ]
     }
