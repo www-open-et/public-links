@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 146,
+      "next_id": 147,
       "links": [
         {
           "id": 1,
@@ -1454,6 +1454,16 @@
           "title": "Executive Personal Assistance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.689Z"
+        },
+        {
+          "id": 146,
+          "code": "0146",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfe-Jdsul-566qI4izA-WrHSsRKsulRfZjync_4ISaLgM6TkQ/viewform?usp=send_form",
+          "url_hash": "c36b065849362d29cea26c4ca65cf797322fd4f4034bd6f32c4c3d9cb621a314",
+          "title": "Human Resources Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.722Z"
         }
       ]
     }
