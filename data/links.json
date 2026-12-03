@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 227,
+      "next_id": 228,
       "links": [
         {
           "id": 1,
@@ -2264,6 +2264,16 @@
           "title": "Chief Field Office – UNICEF Vacancy in Ethiopia (Awasa)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.846Z"
+        },
+        {
+          "id": 227,
+          "code": "0227",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/child-protection-and-violence-against-women-and-girls-officer-8ff7c189",
+          "url_hash": "5d473b21de484fe641c1e62fc9cdb5cd36ab3a978ccdfd9bf17c93832b6d7205",
+          "title": "Child Protection and Violence Against Women and Girls Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.883Z"
         }
       ]
     }
