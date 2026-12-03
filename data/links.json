@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1451,
+      "next_id": 1452,
       "links": [
         {
           "id": 1,
@@ -14504,6 +14504,16 @@
           "title": "Executive Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:40.116Z"
+        },
+        {
+          "id": 1451,
+          "code": "1451",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cxhkUXcVck-procurement-officer-for-addis-ababa",
+          "url_hash": "12f7bf9356901920627a8e1381a90c415f68d23b1745919ff925f06751bba9a2",
+          "title": "Procurement Officer for Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:40.241Z"
         }
       ]
     }
