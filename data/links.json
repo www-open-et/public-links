@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 777,
+      "next_id": 778,
       "links": [
         {
           "id": 1,
@@ -7764,6 +7764,16 @@
           "title": "Transport Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:38.201Z"
+        },
+        {
+          "id": 777,
+          "code": "0777",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DQ6tQXqUz8-facility-and-property-manager",
+          "url_hash": "72b3e37485fac13876638309176a8d1fbaa33c919439843f993758b05802bfc4",
+          "title": "Facility and Property Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:38.284Z"
         }
       ]
     }
