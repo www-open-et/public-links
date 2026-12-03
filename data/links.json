@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 389,
+      "next_id": 390,
       "links": [
         {
           "id": 1,
@@ -3884,6 +3884,16 @@
           "title": "Research, Programme Finance and Accounting Jobs – 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.065Z"
+        },
+        {
+          "id": 389,
+          "code": "0389",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/risk-management-officer-awash-capital-s-c-vacancy-2026-bb579483",
+          "url_hash": "fe3eca3e3207260525e375a351a179499c108b737ed22cec4483230e8ce39c21",
+          "title": "Risk Management Officer – Awash Capital S.C. Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:14.118Z"
         }
       ]
     }
