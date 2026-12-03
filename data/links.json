@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1944,
+      "next_id": 1945,
       "links": [
         {
           "id": 1,
@@ -19434,6 +19434,16 @@
           "title": "English Language Arts (ELA) Lead Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:40.792Z"
+        },
+        {
+          "id": 1944,
+          "code": "1944",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ufW9WNmgJ2-junior-it-support",
+          "url_hash": "3b32ac405274eff5f8c9f44d8d1aa9e64bcf72f0ece545af07e0fa8ae76a9d8e",
+          "title": "Junior IT Support",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:40.932Z"
         }
       ]
     }
