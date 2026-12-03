@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2169,
+      "next_id": 2170,
       "links": [
         {
           "id": 1,
@@ -21684,6 +21684,16 @@
           "title": "Light Vehicle Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:14.195Z"
+        },
+        {
+          "id": 2169,
+          "code": "2169",
+          "business": "kbjobs",
+          "url": "https://forms.gle/LjyFFefSJaCJCyo16",
+          "url_hash": "6b6385f1f8ebe1e87b7760410f261520d00d0ceb6a35f4325ab3e83187b0fa24",
+          "title": "Manager, Internal Audit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:14.349Z"
         }
       ]
     }
