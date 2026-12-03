@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2153,
+      "next_id": 2154,
       "links": [
         {
           "id": 1,
@@ -21524,6 +21524,16 @@
           "title": "Risk Management Officer – Awash Capital S.C. Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:12.012Z"
+        },
+        {
+          "id": 2153,
+          "code": "2153",
+          "business": "kbjobs",
+          "url": "https://forms.gle/DnUDEbG5W7tDSLM47",
+          "url_hash": "3efc6eb96a38680e582b402834933be7871b53ffc3b204d20d1034df2089892a",
+          "title": "AMG Holdings Job Vacancies – 13 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:12.156Z"
         }
       ]
     }
