@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1571,
+      "next_id": 1572,
       "links": [
         {
           "id": 1,
@@ -15704,6 +15704,16 @@
           "title": "Laboratory technician/technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:53.847Z"
+        },
+        {
+          "id": 1571,
+          "code": "1571",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hLlhK9C9w1-sales-consultant",
+          "url_hash": "858162821bb028a0320ef852eabc7ebac5905becf6f59b92112c80c7e078cde1",
+          "title": "Sales Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:53.970Z"
         }
       ]
     }
