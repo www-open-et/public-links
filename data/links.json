@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1202,
+      "next_id": 1203,
       "links": [
         {
           "id": 1,
@@ -12014,6 +12014,16 @@
           "title": "Protection from Violence Programme Development Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:14.403Z"
+        },
+        {
+          "id": 1202,
+          "code": "1202",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/U18XdOI2Q5-senior-planning-monitoring-evaluation-officer",
+          "url_hash": "049c886df75a0b9c8431e941b5f714a2bfedf85a5536d96a3bea898c40c2085c",
+          "title": "Senior Planning, Monitoring & Evaluation Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:14.495Z"
         }
       ]
     }
