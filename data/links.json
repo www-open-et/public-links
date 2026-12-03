@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1529,
+      "next_id": 1530,
       "links": [
         {
           "id": 1,
@@ -15284,6 +15284,16 @@
           "title": "Electrical Graduate Trainee",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:48.981Z"
+        },
+        {
+          "id": 1529,
+          "code": "1529",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/g2mB7JxtaG-foreign-procurement-manager",
+          "url_hash": "1b721af50f7a70d0e464d8940ab1b3a6165817de557759b2a553d69e430ada85",
+          "title": "Foreign Procurement Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:49.086Z"
         }
       ]
     }
