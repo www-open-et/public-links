@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1078,
+      "next_id": 1079,
       "links": [
         {
           "id": 1,
@@ -10774,6 +10774,16 @@
           "title": "Senior Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:03.056Z"
+        },
+        {
+          "id": 1078,
+          "code": "1078",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Owjht3rYVf-sales-representative",
+          "url_hash": "a973fe55ddeabead816df36fbe4a8707c73b7a9064c595ca937dca212c1dbc51",
+          "title": "Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:03.149Z"
         }
       ]
     }
