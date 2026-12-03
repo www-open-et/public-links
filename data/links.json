@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1630,
+      "next_id": 1631,
       "links": [
         {
           "id": 1,
@@ -16294,6 +16294,16 @@
           "title": "Quality Assurance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:00.865Z"
+        },
+        {
+          "id": 1630,
+          "code": "1630",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jIz0tPbx4G-manager-operation-department",
+          "url_hash": "a438cf4080a0bc3f3c376a9883085724aabe9cfe4ae99a0d1307358f8cc1498f",
+          "title": "Manager, Operation Department",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:01.005Z"
         }
       ]
     }
