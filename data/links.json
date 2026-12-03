@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2378,
+      "next_id": 2379,
       "links": [
         {
           "id": 1,
@@ -23774,6 +23774,16 @@
           "title": "Junior BIM & CAD Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:44.931Z"
+        },
+        {
+          "id": 2378,
+          "code": "2378",
+          "business": "kbjobs",
+          "url": "https://www.allgsgroup.com/jobs/senior-agricultural-engineer-149",
+          "url_hash": "54190434879d00717e8e9ca800c7091021a5a164593c38dd08be943b41da82dd",
+          "title": "Senior Agricultural Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:45.096Z"
         }
       ]
     }
