@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1010,
+      "next_id": 1011,
       "links": [
         {
           "id": 1,
@@ -10094,6 +10094,16 @@
           "title": "Social Worker Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:57.024Z"
+        },
+        {
+          "id": 1010,
+          "code": "1010",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/M0dI7NMQ9o-kindergarten-assistance-teacher",
+          "url_hash": "b2738df93883ae1c54f414b3f0f6257533589fbea571d4d03c699e5503772490",
+          "title": "Kindergarten Assistance teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:57.102Z"
         }
       ]
     }
