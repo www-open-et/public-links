@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 778,
+      "next_id": 779,
       "links": [
         {
           "id": 1,
@@ -7774,6 +7774,16 @@
           "title": "Facility and Property Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:38.284Z"
+        },
+        {
+          "id": 778,
+          "code": "0778",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DQBd0d35vg-senior-service-quality-officer-for-addis-ababa",
+          "url_hash": "d6d64518c26667c3bfb273d847203debeab8f9b0348783ceacb658c95dccce9c",
+          "title": "Senior Service Quality Officer for Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:38.362Z"
         }
       ]
     }
