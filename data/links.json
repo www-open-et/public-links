@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 894,
+      "next_id": 895,
       "links": [
         {
           "id": 1,
@@ -8934,6 +8934,16 @@
           "title": "mechanical engineering (cnc operator )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:47.210Z"
+        },
+        {
+          "id": 894,
+          "code": "0894",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HWR7VGIRmd-citizenship-teacher",
+          "url_hash": "50debc4801ec56b7e1e320a4fb0b0cb38875045c7a3aef35529f45caa1b43129",
+          "title": "Citizenship Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:47.286Z"
         }
       ]
     }
