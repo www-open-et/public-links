@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1590,
+      "next_id": 1591,
       "links": [
         {
           "id": 1,
@@ -15894,6 +15894,16 @@
           "title": "Senior Specialist Clearing and Settlement",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:56.071Z"
+        },
+        {
+          "id": 1590,
+          "code": "1590",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iA0RFUwpDd-storekeeper",
+          "url_hash": "cdbf94c2f28a9e63b7ff1448078d04c69d2c2c0ecfb2d1f25333326d84a9e2c1",
+          "title": "Storekeeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:56.200Z"
         }
       ]
     }
