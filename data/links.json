@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1933,
+      "next_id": 1934,
       "links": [
         {
           "id": 1,
@@ -19324,6 +19324,16 @@
           "title": "Sales officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:39.363Z"
+        },
+        {
+          "id": 1933,
+          "code": "1933",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uHjSDpIOou-project-manager",
+          "url_hash": "8409f2b85835ae2675b0118851d5dec2dfce1d1bd9c687daa5d6e56ac12fde3a",
+          "title": "Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:39.482Z"
         }
       ]
     }
