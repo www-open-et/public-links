@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1395,
+      "next_id": 1396,
       "links": [
         {
           "id": 1,
@@ -13944,6 +13944,16 @@
           "title": "Commercial and Contracts Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:34.005Z"
+        },
+        {
+          "id": 1395,
+          "code": "1395",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/b9VMdaoQNO-junior-underwriting-officer",
+          "url_hash": "8bebb64c0d8750d0cc323353b4b830b2f7fb7c399c9ffc9bea87f8cfbc3d35e0",
+          "title": "Junior Underwriting Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:34.128Z"
         }
       ]
     }
