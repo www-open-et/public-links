@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2218,
+      "next_id": 2219,
       "links": [
         {
           "id": 1,
@@ -22174,6 +22174,16 @@
           "title": "Senior Planning, Monitoring & Evaluation Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:21.274Z"
+        },
+        {
+          "id": 2218,
+          "code": "2218",
+          "business": "kbjobs",
+          "url": "https://forms.gle/xQg7WV4efvuciy4j8",
+          "url_hash": "b45985ccf7187abf6e99f287f15fcf1996cff0ad907330f9f552127a3b466612",
+          "title": "Logistics Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:21.438Z"
         }
       ]
     }
