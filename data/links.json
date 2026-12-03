@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2028,
+      "next_id": 2029,
       "links": [
         {
           "id": 1,
@@ -20274,6 +20274,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:52.780Z"
+        },
+        {
+          "id": 2028,
+          "code": "2028",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xNWYQ5VAkJ-cost-accountant",
+          "url_hash": "2a067a66a9c326dcc58a0d523fb27dd7b1fff54b7cc0dcbc22a7da31a1abf9bb",
+          "title": "Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:52.989Z"
         }
       ]
     }
