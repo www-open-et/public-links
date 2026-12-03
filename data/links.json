@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1089,
+      "next_id": 1090,
       "links": [
         {
           "id": 1,
@@ -10884,6 +10884,16 @@
           "title": "Front Office Supervisor/ Duty Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:04.011Z"
+        },
+        {
+          "id": 1089,
+          "code": "1089",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PD67frK9rZ-general-manager",
+          "url_hash": "59deeac6f12b5fd69e32b4b2268df4d23d5be4962e6e615298baa70a2baf4209",
+          "title": "General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:04.088Z"
         }
       ]
     }
