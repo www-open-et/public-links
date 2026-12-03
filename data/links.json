@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 201,
+      "next_id": 202,
       "links": [
         {
           "id": 1,
@@ -2004,6 +2004,16 @@
           "title": "Akufada MFI – 16 Job Vacancies in Ethiopia (2026)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.776Z"
+        },
+        {
+          "id": 201,
+          "code": "0201",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/amg-holdings-job-vacancies-13-positions-58318905",
+          "url_hash": "8d6e65835abc498cc6d2d0257088a436a245372fb4ec96f043ed8a3d4f05ea60",
+          "title": "AMG Holdings Job Vacancies – 13 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.819Z"
         }
       ]
     }
