@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 193,
+      "next_id": 194,
       "links": [
         {
           "id": 1,
@@ -1924,6 +1924,16 @@
           "title": "Addis Ababa City Administration ITDB – 46 Job Opportunities",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.449Z"
+        },
+        {
+          "id": 193,
+          "code": "0193",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/administrative-academic-it-hr-and-tvet-job-vacancies-2026-e309f3f5",
+          "url_hash": "f7d956fd9a6ab94ad29e5829cfc3d87944e06cda128186c4d57960924f67bdd5",
+          "title": "Administrative, Academic, IT, HR and TVET Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.483Z"
         }
       ]
     }
