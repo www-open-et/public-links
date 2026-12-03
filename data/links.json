@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1548,
+      "next_id": 1549,
       "links": [
         {
           "id": 1,
@@ -15474,6 +15474,16 @@
           "title": "INVITATION TO BID FOR THE SUPPLY OF JUTE BAGS",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:51.141Z"
+        },
+        {
+          "id": 1548,
+          "code": "1548",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/giMaMRHBH9-project-store-head",
+          "url_hash": "3cba1fe6099b79a2c8033ee228cd2770c53c5db7a1970bf32ccf4ee8e1389b10",
+          "title": "Project Store Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:51.253Z"
         }
       ]
     }
