@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 262,
+      "next_id": 263,
       "links": [
         {
           "id": 1,
@@ -2614,6 +2614,16 @@
           "title": "Elon Academy Job Vacancy 2026 (4 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.316Z"
+        },
+        {
+          "id": 262,
+          "code": "0262",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/engineering-and-quality-control-job-vacancies-a91bce43",
+          "url_hash": "674fa27d2ba5e525ed9d0f732ea86d5593085dfa36faae96a86053c8a36037a5",
+          "title": "Engineering and Quality Control Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.354Z"
         }
       ]
     }
