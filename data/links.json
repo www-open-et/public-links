@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2338,
+      "next_id": 2339,
       "links": [
         {
           "id": 1,
@@ -23374,6 +23374,16 @@
           "title": "Business Development Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:38.704Z"
+        },
+        {
+          "id": 2338,
+          "code": "2338",
+          "business": "kbjobs",
+          "url": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Addis-Ababa-Ethiopia/Cash-Programming-Officer_JR00006108",
+          "url_hash": "9818a145ab70887c26208983e2d2c9f6bae24e3e77c3b56a31b043f7aeffc683",
+          "title": "Cash Programming Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:38.845Z"
         }
       ]
     }
