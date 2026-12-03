@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 891,
+      "next_id": 892,
       "links": [
         {
           "id": 1,
@@ -8904,6 +8904,16 @@
           "title": "Receptionist and cashier.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:46.975Z"
+        },
+        {
+          "id": 891,
+          "code": "0891",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HSkQfLiebl-project-livelihood-officer-kebribeyah",
+          "url_hash": "507aad2de3baa2b35e5d158cffdf21e6d2673e30a97bf8949d64bdd67cde2c3e",
+          "title": "Project Livelihood Officer (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:47.048Z"
         }
       ]
     }
