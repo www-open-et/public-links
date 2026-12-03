@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 838,
+      "next_id": 839,
       "links": [
         {
           "id": 1,
@@ -8374,6 +8374,16 @@
           "title": "F &B / Food and beverage control",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:42.874Z"
+        },
+        {
+          "id": 838,
+          "code": "0838",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FbKUIUOmb8-senior-accountant",
+          "url_hash": "3e2f3a2c5ced25e6d349f6415e7eb70f1a693197b3cabc9a793efcd4bcaa1198",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:42.954Z"
         }
       ]
     }
