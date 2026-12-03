@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1509,
+      "next_id": 1510,
       "links": [
         {
           "id": 1,
@@ -15084,6 +15084,16 @@
           "title": "Sales Executive Luxury Furniture",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:46.775Z"
+        },
+        {
+          "id": 1509,
+          "code": "1509",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/f7o9Bzs2AG-junior-accountant",
+          "url_hash": "5068319a6481da5f332ce96598ebbc9f00ed93eb5e8753d1ead8a7961a03525c",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:46.889Z"
         }
       ]
     }
