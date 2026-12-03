@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2037,
+      "next_id": 2038,
       "links": [
         {
           "id": 1,
@@ -20364,6 +20364,16 @@
           "title": "Customs Clearance Site Managers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:55.051Z"
+        },
+        {
+          "id": 2037,
+          "code": "2037",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xbkLUp2CXV-back-loader-operator",
+          "url_hash": "a4be385db43ade7da97fe8eb6413ebc133648bcda3ff5d0a76f4ea747341325d",
+          "title": "Back Loader Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:55.259Z"
         }
       ]
     }
