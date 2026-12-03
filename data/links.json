@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1969,
+      "next_id": 1970,
       "links": [
         {
           "id": 1,
@@ -19684,6 +19684,16 @@
           "title": "Head of Agronomy and Supply Chain",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:44.078Z"
+        },
+        {
+          "id": 1969,
+          "code": "1969",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vbEbWeGC6s-sales-account-manager-customer-experience-specialist",
+          "url_hash": "9d0c90965ae37c24b26c7a311088c7efbf05c195c904c84e0a5287c71b64c9f4",
+          "title": "Sales Account Manager & Customer Experience Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:44.225Z"
         }
       ]
     }
