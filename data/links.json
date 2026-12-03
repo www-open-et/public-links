@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1067,
+      "next_id": 1068,
       "links": [
         {
           "id": 1,
@@ -10664,6 +10664,16 @@
           "title": "Import Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:01.927Z"
+        },
+        {
+          "id": 1067,
+          "code": "1067",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OVyKglgLVB-junior-software-developer",
+          "url_hash": "ddaf10bb3042db94bb2115abd8fa82cbd46f2203e839d643d703e59f99ce7678",
+          "title": "Junior Software developer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:02.042Z"
         }
       ]
     }
