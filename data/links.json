@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 226,
+      "next_id": 227,
       "links": [
         {
           "id": 1,
@@ -2254,6 +2254,16 @@
           "title": "CBETU Admin and Finance Job Vacancies 2026 – 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.806Z"
+        },
+        {
+          "id": 226,
+          "code": "0226",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/chief-field-office-unicef-vacancy-in-ethiopia-awasa-a105c9f7",
+          "url_hash": "343a52188e5cdeb81135da7eb2144d4211e10a5c1e3f2eb7722c450ce1b75dce",
+          "title": "Chief Field Office – UNICEF Vacancy in Ethiopia (Awasa)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.846Z"
         }
       ]
     }
