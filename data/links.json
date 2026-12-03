@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1177,
+      "next_id": 1178,
       "links": [
         {
           "id": 1,
@@ -11764,6 +11764,16 @@
           "title": "ሞተረኛ/Moterist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:11.974Z"
+        },
+        {
+          "id": 1177,
+          "code": "1177",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/T1XguqRxpG-misit-officer-ii",
+          "url_hash": "3f0ee9599a98396cf0af47dca76e76e047cd97d63832919b38bc957e2bd38d14",
+          "title": "MIS/IT Officer-II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:12.064Z"
         }
       ]
     }
