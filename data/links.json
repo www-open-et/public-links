@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1427,
+      "next_id": 1428,
       "links": [
         {
           "id": 1,
@@ -14264,6 +14264,16 @@
           "title": "Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:37.521Z"
+        },
+        {
+          "id": 1427,
+          "code": "1427",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cE22vA1nnP-academic-program-officer",
+          "url_hash": "677e89718a948ecb3acc706c9b70562da2f3d206fb19c8bde6c732e0fbd39a36",
+          "title": "Academic Program Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:37.627Z"
         }
       ]
     }
