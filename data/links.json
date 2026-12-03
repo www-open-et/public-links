@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1331,
+      "next_id": 1332,
       "links": [
         {
           "id": 1,
@@ -13304,6 +13304,16 @@
           "title": "Equipment Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:27.251Z"
+        },
+        {
+          "id": 1331,
+          "code": "1331",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YsYuH3yuJz-head-of-catering-and-hygiene",
+          "url_hash": "e1bc3ca0fe4513434319211738fc231217606aaa58ae6068d8c4826fcbaf35f3",
+          "title": "Head of Catering and Hygiene",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:27.356Z"
         }
       ]
     }
