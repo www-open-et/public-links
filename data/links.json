@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1233,
+      "next_id": 1234,
       "links": [
         {
           "id": 1,
@@ -12324,6 +12324,16 @@
           "title": "Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:17.426Z"
+        },
+        {
+          "id": 1233,
+          "code": "1233",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VAigIbRp3u-qa-engineer",
+          "url_hash": "c9540913d5796eeb7fd92806c17712e4f4af70ad5cb935599da89e122428d60c",
+          "title": "QA Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:17.518Z"
         }
       ]
     }
