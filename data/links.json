@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 635,
+      "next_id": 636,
       "links": [
         {
           "id": 1,
@@ -6344,6 +6344,16 @@
           "title": "Project Finance and Admin Officer (Kebribeyah)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:28.433Z"
+        },
+        {
+          "id": 635,
+          "code": "0635",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7oHwDQzT2s-senior-chemists",
+          "url_hash": "a38f613fc6a7d66760f130851b82428f787b7d089381de086af3da743aa4f28c",
+          "title": "Senior Chemists",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:28.499Z"
         }
       ]
     }
