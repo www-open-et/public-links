@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1616,
+      "next_id": 1617,
       "links": [
         {
           "id": 1,
@@ -16154,6 +16154,16 @@
           "title": "Community Facilitator / Social Worker (2 positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:59.184Z"
+        },
+        {
+          "id": 1616,
+          "code": "1616",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/irUBu2j6cD-driverwork-as-an-office-transport-service-driver",
+          "url_hash": "d226424988de37fae3a686d40fcfa365f88f3ba41cdf3b4f57d08c3d8509b2ed",
+          "title": "Driver/Work as an office transport service driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:59.299Z"
         }
       ]
     }
