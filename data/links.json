@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1045,
+      "next_id": 1046,
       "links": [
         {
           "id": 1,
@@ -10444,6 +10444,16 @@
           "title": "ICT Officer (አይሲቲ ኦፊሰር )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:59.942Z"
+        },
+        {
+          "id": 1045,
+          "code": "1045",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NVabS91KXp-operation-manager",
+          "url_hash": "3e175de69dd99db5684a9c15ddc3bbfd1af6a250e3d5b7a37a724ec713e74e21",
+          "title": "Operation Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:00.026Z"
         }
       ]
     }
