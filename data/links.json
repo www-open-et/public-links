@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1861,
+      "next_id": 1862,
       "links": [
         {
           "id": 1,
@@ -18604,6 +18604,16 @@
           "title": "Bus/truck Vehicle driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:29.858Z"
+        },
+        {
+          "id": 1861,
+          "code": "1861",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rRZH4256jv-attorney",
+          "url_hash": "5eaec7616cd547933fafdcc51917d08ca6247d92cd0cda5a02ad6f89f00dab09",
+          "title": "Attorney",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:29.978Z"
         }
       ]
     }
