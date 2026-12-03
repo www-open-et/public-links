@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 753,
+      "next_id": 754,
       "links": [
         {
           "id": 1,
@@ -7524,6 +7524,16 @@
           "title": "Smart Office & Administration Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:36.471Z"
+        },
+        {
+          "id": 753,
+          "code": "0753",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CEZAoEBQQj-senior-cost-accountant-re-advert",
+          "url_hash": "1958675f7988e830c50697d2dfee47fc9e7f2be6b4cfd6942d4211fafdeb8c51",
+          "title": "Senior Cost Accountant ( Re-advert)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:36.549Z"
         }
       ]
     }
