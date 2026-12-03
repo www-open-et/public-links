@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1390,
+      "next_id": 1391,
       "links": [
         {
           "id": 1,
@@ -13894,6 +13894,16 @@
           "title": "Store Person",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:33.467Z"
+        },
+        {
+          "id": 1390,
+          "code": "1390",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/b7PXg88SQa-human-resources-officer",
+          "url_hash": "c9bfa719650fa57e865fba89b8ef1b7d961fc838759a40cd738eb64f8f237cf7",
+          "title": "Human Resources Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:33.570Z"
         }
       ]
     }
