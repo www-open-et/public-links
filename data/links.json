@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 858,
+      "next_id": 859,
       "links": [
         {
           "id": 1,
@@ -8574,6 +8574,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:44.474Z"
+        },
+        {
+          "id": 858,
+          "code": "0858",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GGAdRShNRb-medical-laboratory-technologist",
+          "url_hash": "d18ff3a51bb280ec8612307e67f02163dc27d84c10e3770c26966f1d922c5191",
+          "title": "Medical Laboratory Technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:44.548Z"
         }
       ]
     }
