@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 5,
+      "next_id": 6,
       "links": [
         {
           "id": 1,
@@ -44,6 +44,16 @@
           "title": "CPiE and GBV Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.207Z"
+        },
+        {
+          "id": 5,
+          "code": "0005",
+          "business": "kbjobs",
+          "url": "http://www.aaitdb.gov.et/vacancies",
+          "url_hash": "badc9b9498d521bfa7c8ef24f2588908db58e25b4dc4f1462cc4ecf021c4105e",
+          "title": "Addis Ababa City Administration ITDB – 46 Job Opportunities",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.226Z"
         }
       ]
     }
