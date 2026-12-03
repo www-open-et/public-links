@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 687,
+      "next_id": 688,
       "links": [
         {
           "id": 1,
@@ -6864,6 +6864,16 @@
           "title": "Terms of reference for Regional Manager – South Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:31.806Z"
+        },
+        {
+          "id": 687,
+          "code": "0687",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9WTe3Kgm1q-referral-officer-border-security-programme",
+          "url_hash": "0348fa38e08e24b6c3ba5cf4dd7974f6a1c4c4b33c62a86d8302e469bba6285c",
+          "title": "Referral Officer – Border Security Programme",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:31.873Z"
         }
       ]
     }
