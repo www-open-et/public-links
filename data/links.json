@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 118,
+      "next_id": 119,
       "links": [
         {
           "id": 1,
@@ -1174,6 +1174,16 @@
           "title": "Clinical Nurse Department: Health & Nutrition",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.694Z"
+        },
+        {
+          "id": 118,
+          "code": "0118",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUWGQmYgATUggwZyYk5uLfyH1ANZJA9I3tJcp-rH-9jDD9vg/viewform",
+          "url_hash": "232aa2ecb8db97f8d767fb56daf15f8b3fe6dc750517e74b0833cc34ca398d27",
+          "title": "Customer Relation Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.732Z"
         }
       ]
     }
