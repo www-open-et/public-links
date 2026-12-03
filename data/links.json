@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1961,
+      "next_id": 1962,
       "links": [
         {
           "id": 1,
@@ -19604,6 +19604,16 @@
           "title": "የድራፍት ቢራ መቅጃ ማሽን ፅዳትና ቀላል ጥገና ባለሙያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:43.039Z"
+        },
+        {
+          "id": 1961,
+          "code": "1961",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vPj8AkN7j3-after-sales-engineer",
+          "url_hash": "98db0ed5a7f9c8a09cbef5692b4d5f7521eb11af174d285aa3c542ee0b0955c2",
+          "title": "After sales engineer(fresh graduates)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:43.173Z"
         }
       ]
     }
