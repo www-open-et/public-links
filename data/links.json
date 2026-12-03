@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1383,
+      "next_id": 1384,
       "links": [
         {
           "id": 1,
@@ -13824,6 +13824,16 @@
           "title": "HR MANAGER – KURIFTU BISHOFTU RESORT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:32.707Z"
+        },
+        {
+          "id": 1383,
+          "code": "1383",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/aiD3Z1MYOi-it-lecturer",
+          "url_hash": "329ba5b79093d3a4055edbb82bd9905faad75e7d86d47d1369a54737ff122864",
+          "title": "IT Lecturer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:32.811Z"
         }
       ]
     }
