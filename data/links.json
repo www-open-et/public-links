@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1424,
+      "next_id": 1425,
       "links": [
         {
           "id": 1,
@@ -14234,6 +14234,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:37.202Z"
+        },
+        {
+          "id": 1424,
+          "code": "1424",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/c92MA5EvRb-workshop-mechanic",
+          "url_hash": "d1602ecf980a2176461ebe1561d987edf58f44ef637fd6d15f3e6f0acff478b5",
+          "title": "Workshop Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:37.304Z"
         }
       ]
     }
