@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1296,
+      "next_id": 1297,
       "links": [
         {
           "id": 1,
@@ -12954,6 +12954,16 @@
           "title": "Senior Technical Advisor, Tobacco Control, Eastern and Central Africa Region",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:23.808Z"
+        },
+        {
+          "id": 1296,
+          "code": "1296",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XZfN6HQ3rE-senior-laboratory-technologist",
+          "url_hash": "89f606832afdfb4bdcecd0c1ac0ffec29d2da5986e145c50593b6577c4e2e6f2",
+          "title": "Senior Laboratory Technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:23.901Z"
         }
       ]
     }
