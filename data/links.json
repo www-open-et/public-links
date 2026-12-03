@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1868,
+      "next_id": 1869,
       "links": [
         {
           "id": 1,
@@ -18674,6 +18674,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:30.728Z"
+        },
+        {
+          "id": 1868,
+          "code": "1868",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rcABPgMez2-cleaner",
+          "url_hash": "1fb250598e62fec53c907135bc2ded317732f86a2db3f9716bbf1cef87e8acaa",
+          "title": "ጽዳት ሠራተኛ (Cleaner)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:30.868Z"
         }
       ]
     }
