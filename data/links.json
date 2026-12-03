@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 372,
+      "next_id": 373,
       "links": [
         {
           "id": 1,
@@ -3714,6 +3714,16 @@
           "title": "Program Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.260Z"
+        },
+        {
+          "id": 372,
+          "code": "0372",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/program-associate-reintegration-g-5-6e7aa89b",
+          "url_hash": "0161dcb344fc485e45a909c0185a39218b9ced050bde16895ec85511b9c6e49b",
+          "title": "Program Associate (Reintegration) – G-5",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.305Z"
         }
       ]
     }
