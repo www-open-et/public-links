@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2322,
+      "next_id": 2323,
       "links": [
         {
           "id": 1,
@@ -23214,6 +23214,16 @@
           "title": "Special Advisor for Human Resources for Health",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:36.335Z"
+        },
+        {
+          "id": 2322,
+          "code": "2322",
+          "business": "kbjobs",
+          "url": "https://t.me/MoHCareerOpportu%E2%80%9D",
+          "url_hash": "485f0d2f551ca9ba0e60bb014df4b19a49ea37f24f9af4ecf9f2947ef0b740ed",
+          "title": "Special Advisor for Human Resources for Health",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:36.480Z"
         }
       ]
     }
