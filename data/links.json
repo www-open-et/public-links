@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 966,
+      "next_id": 967,
       "links": [
         {
           "id": 1,
@@ -9654,6 +9654,16 @@
           "title": "Senior Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:53.450Z"
+        },
+        {
+          "id": 966,
+          "code": "0966",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KB5JnwQd2i-cleaning-department-head",
+          "url_hash": "83c62cfef4c0f88f0ed13e76ed7017838e28c85ffe01d88524f557c891598245",
+          "title": "Cleaning Department Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:53.526Z"
         }
       ]
     }
