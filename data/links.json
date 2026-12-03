@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1284,
+      "next_id": 1285,
       "links": [
         {
           "id": 1,
@@ -12834,6 +12834,16 @@
           "title": "Social Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:22.577Z"
+        },
+        {
+          "id": 1284,
+          "code": "1284",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XBsacRIfZ5-wastewater-treatment-plant-operator",
+          "url_hash": "8515a17c45439b2bc198840b16dc0d702eed499751e0413d776ccef9b18424b3",
+          "title": "Wastewater Treatment Plant Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:22.692Z"
         }
       ]
     }
