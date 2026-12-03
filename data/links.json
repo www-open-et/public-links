@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 949,
+      "next_id": 950,
       "links": [
         {
           "id": 1,
@@ -9484,6 +9484,16 @@
           "title": "Auxiliary machine Operators/Mechanics",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:52.151Z"
+        },
+        {
+          "id": 949,
+          "code": "0949",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JkGFiOkPUt-import-cost-accountant",
+          "url_hash": "770b7e4d1732e50f9758820d70781d275e6f5a029fd55f5155ec2b5c1baeb2e3",
+          "title": "Import Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:52.227Z"
         }
       ]
     }
