@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1054,
+      "next_id": 1055,
       "links": [
         {
           "id": 1,
@@ -10534,6 +10534,16 @@
           "title": "Re-Advert Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:00.716Z"
+        },
+        {
+          "id": 1054,
+          "code": "1054",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/O0SmOZXMIY-senior-hr-senior-accounatnt-accountant",
+          "url_hash": "8ed753a75233d0b338962fa32b344323340b182ff7bb6df5430c40f082839af4",
+          "title": "Senior HR, Senior Accounatnt , Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:00.800Z"
         }
       ]
     }
