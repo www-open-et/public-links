@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2126,
+      "next_id": 2127,
       "links": [
         {
           "id": 1,
@@ -21254,6 +21254,16 @@
           "title": "PROTECTION ASSISTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:08.334Z"
+        },
+        {
+          "id": 2126,
+          "code": "2126",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/r/27gtVRHYvY",
+          "url_hash": "42af18febd9f94a142b71d9f6e5265ba093717531686420dc7d84b8e20be2ea6",
+          "title": "HR Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:08.476Z"
         }
       ]
     }
