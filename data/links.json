@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1638,
+      "next_id": 1639,
       "links": [
         {
           "id": 1,
@@ -16374,6 +16374,16 @@
           "title": "HEALTH AND SAFETY SPECIALIST/ENGINNER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:01.878Z"
+        },
+        {
+          "id": 1638,
+          "code": "1638",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ja9ZwLWQCX-accounting-assistant-female",
+          "url_hash": "4fa8a691cc1830ed253a311289b8ee8cc25b36d92347bca6079ee08846b3d33e",
+          "title": "Accounting Assistant (Female)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:02.026Z"
         }
       ]
     }
