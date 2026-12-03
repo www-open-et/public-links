@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 781,
+      "next_id": 782,
       "links": [
         {
           "id": 1,
@@ -7804,6 +7804,16 @@
           "title": "IT Support & Systems Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:38.518Z"
+        },
+        {
+          "id": 781,
+          "code": "0781",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DYxFAXySu6-area-sales-supervisor",
+          "url_hash": "d5ed187670efb0a67b8448b21acb4bdcf681fda953a191ce58df91224dd9cdef",
+          "title": "Area Sales Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:38.584Z"
         }
       ]
     }
