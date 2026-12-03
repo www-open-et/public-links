@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 440,
+      "next_id": 441,
       "links": [
         {
           "id": 1,
@@ -4394,6 +4394,16 @@
           "title": "ZamZam Bank S.C. Job Vacancy 2026 – 3 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:16.664Z"
+        },
+        {
+          "id": 440,
+          "code": "0440",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/zemen-bank-job-vacancy-2026-4-positions-6d87a453",
+          "url_hash": "fd22adfa5e617ebf70926af0fd23b10e92951e8208d5baafeb349d3d2e07055e",
+          "title": "Zemen Bank Job Vacancy 2026 – 4 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:16.709Z"
         }
       ]
     }
