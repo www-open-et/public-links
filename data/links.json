@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 545,
+      "next_id": 546,
       "links": [
         {
           "id": 1,
@@ -5444,6 +5444,16 @@
           "title": "Legal & Compliance Content Reviewer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:22.702Z"
+        },
+        {
+          "id": 545,
+          "code": "0545",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4E0qRjkpbV-junior-cashier",
+          "url_hash": "dcf8ac34ecdfb5d2e80d716dde44464acb728bd78a6192a57182b9736362c18c",
+          "title": "Junior Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:22.760Z"
         }
       ]
     }
