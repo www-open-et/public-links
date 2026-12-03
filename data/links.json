@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1238,
+      "next_id": 1239,
       "links": [
         {
           "id": 1,
@@ -12374,6 +12374,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:17.900Z"
+        },
+        {
+          "id": 1238,
+          "code": "1238",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VOUs1eRh1A-software-engineer-ai-edtech-solutions",
+          "url_hash": "d9df5b446c607699a62af0f5cc933e3a87866974d167d6304a04eba41ac7809b",
+          "title": "Software Engineer (AI & EdTech Solutions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:17.998Z"
         }
       ]
     }
