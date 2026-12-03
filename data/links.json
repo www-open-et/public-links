@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2050,
+      "next_id": 2051,
       "links": [
         {
           "id": 1,
@@ -20494,6 +20494,16 @@
           "title": "Documentation officer-Export",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:57.918Z"
+        },
+        {
+          "id": 2050,
+          "code": "2050",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yFSKs7oj4i-receptionist",
+          "url_hash": "fdca7184b08f95c7f047165d663cf9a5c3b79231d63ade602965a87c07ddf737",
+          "title": "Receptionist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:58.067Z"
         }
       ]
     }
