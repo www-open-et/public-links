@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 943,
+      "next_id": 944,
       "links": [
         {
           "id": 1,
@@ -9424,6 +9424,16 @@
           "title": "Thermo Mechanical treatment (TMT) Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:51.688Z"
+        },
+        {
+          "id": 943,
+          "code": "0943",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JIQT6wds0c-procurement-officer-erp-procurement-documentation",
+          "url_hash": "122ac8506ce5fb627ec48b88479c2d3f32b5ee86ead4c2189619407bc2dd9cb5",
+          "title": "Procurement Officer – ERP & Procurement Documentation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:51.761Z"
         }
       ]
     }
