@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 356,
+      "next_id": 357,
       "links": [
         {
           "id": 1,
@@ -3554,6 +3554,16 @@
           "title": "Onboarding Officer / Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.469Z"
+        },
+        {
+          "id": 356,
+          "code": "0356",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/operations-job-vacancies-at-a-microfinance-institution-2026-9391e3c6",
+          "url_hash": "59eb4a180274979378377bcddd7a14aa572c7b8136b817f154bd984c36c68e36",
+          "title": "Operations Job Vacancies at a Microfinance Institution – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.515Z"
         }
       ]
     }
