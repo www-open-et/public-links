@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1578,
+      "next_id": 1579,
       "links": [
         {
           "id": 1,
@@ -15774,6 +15774,16 @@
           "title": "Logistics & Procurement Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:54.652Z"
+        },
+        {
+          "id": 1578,
+          "code": "1578",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hhKX3Eo44p-project-finance-and-admin-officer-jinka",
+          "url_hash": "8679337d469d95166ca3c0d7a8dc12e7f25f710ac5e78dc9868ec6641956af6c",
+          "title": "Project Finance and Admin Officer (Jinka)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:54.761Z"
         }
       ]
     }
