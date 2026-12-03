@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 305,
+      "next_id": 306,
       "links": [
         {
           "id": 1,
@@ -3044,6 +3044,16 @@
           "title": "IT, Banking Operations and Branch Management Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.209Z"
+        },
+        {
+          "id": 305,
+          "code": "0305",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/it-intern-7ac8679a",
+          "url_hash": "e41c22162232bcd4e16665b4797811f2fcdf428591b6b42deccc19c8c2a8b92a",
+          "title": "IT Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.255Z"
         }
       ]
     }
