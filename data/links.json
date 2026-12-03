@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1201,
+      "next_id": 1202,
       "links": [
         {
           "id": 1,
@@ -12004,6 +12004,16 @@
           "title": "Mechanical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:14.304Z"
+        },
+        {
+          "id": 1201,
+          "code": "1201",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Tzk09541wt-protection-from-violence-programme-development-manager",
+          "url_hash": "8a183245c44b3a750527b839b7fca181fac51940d1836bfcf4934afb55c4c6ff",
+          "title": "Protection from Violence Programme Development Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:14.403Z"
         }
       ]
     }
