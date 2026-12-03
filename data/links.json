@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 399,
+      "next_id": 400,
       "links": [
         {
           "id": 1,
@@ -3984,6 +3984,16 @@
           "title": "Sales Representatives – 6 Vacancies in Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.560Z"
+        },
+        {
+          "id": 399,
+          "code": "0399",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/sales-team-leader-25-vacancies-2b50f4f6",
+          "url_hash": "7ad233de13af4c5bdd725be935c110902b99672ec4d0ec0f082001fb55b1af89",
+          "title": "Sales Team Leader (25 Vacancies)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:14.610Z"
         }
       ]
     }
