@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2209,
+      "next_id": 2210,
       "links": [
         {
           "id": 1,
@@ -22084,6 +22084,16 @@
           "title": "Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:19.975Z"
+        },
+        {
+          "id": 2209,
+          "code": "2209",
+          "business": "kbjobs",
+          "url": "https://forms.gle/ttEMMdfZ5pVuB41Q8",
+          "url_hash": "aa2e522fe0ebe12bd2e726dd445e707bb98e6c39d3cf54a6a2baa0dec3c85a32",
+          "title": "Lead –  Import and Export",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:20.099Z"
         }
       ]
     }
