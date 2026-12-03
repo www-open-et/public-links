@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 47,
+      "next_id": 48,
       "links": [
         {
           "id": 1,
@@ -464,6 +464,16 @@
           "title": "Dashen Bank Job Vacancies 2026 – 3 Specialist Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.277Z"
+        },
+        {
+          "id": 47,
+          "code": "0047",
+          "business": "kbjobs",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2511&company=dashenbank",
+          "url_hash": "be90d69181bd27815ca5435b367aaa42b1b1eed938fcf3cd8f05fbaef6c163bb",
+          "title": "Senior Service Quality Officer for Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.309Z"
         }
       ]
     }
