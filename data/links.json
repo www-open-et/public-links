@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1629,
+      "next_id": 1630,
       "links": [
         {
           "id": 1,
@@ -16284,6 +16284,16 @@
           "title": "DOS TB LON III - Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:00.755Z"
+        },
+        {
+          "id": 1629,
+          "code": "1629",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jIcRqQCytZ-quality-assurance-manager",
+          "url_hash": "fd8e258995a096edd807410ac8076715c950aa6e63b33c828b1c5e38d9cecb58",
+          "title": "Quality Assurance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:00.865Z"
         }
       ]
     }
