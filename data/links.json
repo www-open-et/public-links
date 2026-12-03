@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2382,
+      "next_id": 2383,
       "links": [
         {
           "id": 1,
@@ -23814,6 +23814,16 @@
           "title": "BAN-DRCE Job Vacancies 2026 – Fresh Graduates and Experienced Professionals",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:45.614Z"
+        },
+        {
+          "id": 2382,
+          "code": "2382",
+          "business": "kbjobs",
+          "url": "https://www.bandrce.com/careers",
+          "url_hash": "a33c7e65d85c11f0484a748d54b60300900d8c93cd65ffc863b30bc49b4f2827",
+          "title": "BAN-DRCE Job Vacancies 2026 – Fresh Graduates and Experienced Professionals",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:45.825Z"
         }
       ]
     }
