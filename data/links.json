@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 373,
+      "next_id": 374,
       "links": [
         {
           "id": 1,
@@ -3724,6 +3724,16 @@
           "title": "Program Associate (Reintegration) – G-5",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.305Z"
+        },
+        {
+          "id": 373,
+          "code": "0373",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/programme-management-intern-9a6c7ab9",
+          "url_hash": "1bbdb384025c892ea6da2a61a4718e91faa6944773a2804fb1a72c7d7dd443a3",
+          "title": "Programme Management Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.353Z"
         }
       ]
     }
