@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2181,
+      "next_id": 2182,
       "links": [
         {
           "id": 1,
@@ -21804,6 +21804,16 @@
           "title": "Tsehai Young Leaders Fellow",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:15.923Z"
+        },
+        {
+          "id": 2181,
+          "code": "2181",
+          "business": "kbjobs",
+          "url": "https://forms.gle/WBNnbCtsqDXx366H9",
+          "url_hash": "e81ce1a5a78b1a2e8fb7b747001c496c1310b24108c558bcda982b83c060cc15",
+          "title": "IT Help Desk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:16.062Z"
         }
       ]
     }
