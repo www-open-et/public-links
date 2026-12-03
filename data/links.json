@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 788,
+      "next_id": 789,
       "links": [
         {
           "id": 1,
@@ -7874,6 +7874,16 @@
           "title": "Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:39.045Z"
+        },
+        {
+          "id": 788,
+          "code": "0788",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DuVwOBFo13-pharmaceuticals-wholesale-store-keeper",
+          "url_hash": "0240e6d0265f07c1784baa47182bb30cea800a1887421a0767efff573f8a6068",
+          "title": "Pharmaceuticals Wholesale Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:39.128Z"
         }
       ]
     }
