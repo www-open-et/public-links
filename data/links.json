@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2207,
+      "next_id": 2208,
       "links": [
         {
           "id": 1,
@@ -22064,6 +22064,16 @@
           "title": "Research Fellow in Economics and Financing of Food Systems in Africa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:19.659Z"
+        },
+        {
+          "id": 2207,
+          "code": "2207",
+          "business": "kbjobs",
+          "url": "https://forms.gle/s3cTs95ny2gNUjvx7",
+          "url_hash": "266495567a7b3eba245d93a7d97f9c4c9cb8c0f14d4d24198c9206a9ff956397",
+          "title": "Sales person",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:19.817Z"
         }
       ]
     }
