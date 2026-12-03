@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1669,
+      "next_id": 1670,
       "links": [
         {
           "id": 1,
@@ -16684,6 +16684,16 @@
           "title": "Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:06.110Z"
+        },
+        {
+          "id": 1669,
+          "code": "1669",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kcjVExjtpU-migrationprotection-officer-border-security-programme",
+          "url_hash": "46aefb23d12748505307d6339d8386811cedb7515ffa40c04fb194a5f97d2be0",
+          "title": "Migration/Protection Officer – Border Security Programme",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:06.241Z"
         }
       ]
     }
