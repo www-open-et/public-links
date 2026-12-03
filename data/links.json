@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1314,
+      "next_id": 1315,
       "links": [
         {
           "id": 1,
@@ -13134,6 +13134,16 @@
           "title": "Dump Truck Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:25.503Z"
+        },
+        {
+          "id": 1314,
+          "code": "1314",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YBL1WxF7w0-packaging-operator-kilinto-on-behalf-of-heineken",
+          "url_hash": "2c4375eb7c1f2c0ddb506d7bd8fbd4fbe2d0a63faa6b7ae71a2b3a44dd589b74",
+          "title": "Packaging Operator - Kilinto ( on behalf of Heineken)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:25.610Z"
         }
       ]
     }
