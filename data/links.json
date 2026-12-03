@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2074,
+      "next_id": 2075,
       "links": [
         {
           "id": 1,
@@ -20734,6 +20734,16 @@
           "title": "HR Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:01.202Z"
+        },
+        {
+          "id": 2074,
+          "code": "2074",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/z4E5R532hr-lawyer",
+          "url_hash": "05c4ae2677fd983ec67140ae35182f27fb2304f9fe298d0a74e32a1c897558e1",
+          "title": "Lawyer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:01.356Z"
         }
       ]
     }
