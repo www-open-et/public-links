@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1085,
+      "next_id": 1086,
       "links": [
         {
           "id": 1,
@@ -10844,6 +10844,16 @@
           "title": "Senior Architect",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:03.689Z"
+        },
+        {
+          "id": 1085,
+          "code": "1085",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/P9T8PZ96yF-operation-logistics-officer",
+          "url_hash": "2b4920770c7f3e74e87361d8449b39b9b80dfdb8c0ecbca43a557c318730a1af",
+          "title": "Operation & Logistics Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:03.772Z"
         }
       ]
     }
