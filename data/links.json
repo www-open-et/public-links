@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1171,
+      "next_id": 1172,
       "links": [
         {
           "id": 1,
@@ -11704,6 +11704,16 @@
           "title": "SHELTER CARE ASSISTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:11.318Z"
+        },
+        {
+          "id": 1171,
+          "code": "1171",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/So5iLPHpn9-workshop-head-hawassa",
+          "url_hash": "1d9af5ce74370f20404856a9f21a3b1aaf9e4fc7d6c38f4a89b80a3ce997bba4",
+          "title": "Workshop Head (Hawassa)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:11.408Z"
         }
       ]
     }
