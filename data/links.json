@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 473,
+      "next_id": 474,
       "links": [
         {
           "id": 1,
@@ -4724,6 +4724,16 @@
           "title": "DIGITAL ENERGY (DATA CENTER) ENGINEER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.493Z"
+        },
+        {
+          "id": 473,
+          "code": "0473",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1ER1189sjR-senior-sales-officer",
+          "url_hash": "ac7fb458b4da814bac29e57dc53198981f40205b7256e3022adf96b288fec41f",
+          "title": "Senior Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.548Z"
         }
       ]
     }
