@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2251,
+      "next_id": 2252,
       "links": [
         {
           "id": 1,
@@ -22504,6 +22504,16 @@
           "title": "General Manager -Social Business",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:26.008Z"
+        },
+        {
+          "id": 2251,
+          "code": "2251",
+          "business": "kbjobs",
+          "url": "https://job.kadiscohospital.com/",
+          "url_hash": "2f0b6409dda5b0f290e529d03f8221309c4151adbc7aa9dd69c4b273af0afde1",
+          "title": "Senior Human Resources Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:26.154Z"
         }
       ]
     }
