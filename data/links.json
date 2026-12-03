@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 560,
+      "next_id": 561,
       "links": [
         {
           "id": 1,
@@ -5594,6 +5594,16 @@
           "title": "MHNT Midwife_ for Roster",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:23.592Z"
+        },
+        {
+          "id": 560,
+          "code": "0560",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4fV54LEzpx-accountant",
+          "url_hash": "99cb50b977cb05c41ef593ee095fbbd7c3320dae485b80499a0f758c3049b872",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:23.647Z"
         }
       ]
     }
