@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 853,
+      "next_id": 854,
       "links": [
         {
           "id": 1,
@@ -8524,6 +8524,16 @@
           "title": "Front Desk (Service Reception)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:44.053Z"
+        },
+        {
+          "id": 853,
+          "code": "0853",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GA1C3WFcZZ-centre-lead-srh-centre",
+          "url_hash": "d535eb12cd4e963e2e406f30dcbde72b14cccbeb55baebc783815065c5e3407e",
+          "title": "Centre lead -SRH Centre",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:44.153Z"
         }
       ]
     }
