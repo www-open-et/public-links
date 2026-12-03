@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1540,
+      "next_id": 1541,
       "links": [
         {
           "id": 1,
@@ -15394,6 +15394,16 @@
           "title": "IT Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:50.224Z"
+        },
+        {
+          "id": 1540,
+          "code": "1540",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gJdbaCfiOU-safety-officer",
+          "url_hash": "14cf25bc85e86f24387d5438168e81f24fabaa335c85a60d3d4f10f5226300de",
+          "title": "Safety Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:50.359Z"
         }
       ]
     }
