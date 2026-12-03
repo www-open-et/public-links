@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 208,
+      "next_id": 209,
       "links": [
         {
           "id": 1,
@@ -2074,6 +2074,16 @@
           "title": "Attorney",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.058Z"
+        },
+        {
+          "id": 208,
+          "code": "0208",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/awash-bank-job-vacancies-2026-4-positions-96ab60ce",
+          "url_hash": "22ad7594f006b22f6376d5ea77a916295fb08a0ec464c0401ac06653d288b448",
+          "title": "Awash Bank Job Vacancies 2026 (4 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.095Z"
         }
       ]
     }
