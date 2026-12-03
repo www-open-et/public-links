@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2308,
+      "next_id": 2309,
       "links": [
         {
           "id": 1,
@@ -23074,6 +23074,16 @@
           "title": "Chief Field Office – UNICEF Vacancy in Ethiopia (Awasa)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:34.295Z"
+        },
+        {
+          "id": 2308,
+          "code": "2308",
+          "business": "kbjobs",
+          "url": "https://selfhelpafrica.org/ie/careers-apply/?jbcd=500QD000015s2pT%20-%20Digital%20Data%20Systems%20and%20MEAL%20Specialist%20(101916",
+          "url_hash": "9267a437dd510fbdc0be480cdd2221689dfd917a522d840946e459f6ec4a6454",
+          "title": "Digital Data Systems and MEAL Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:34.448Z"
         }
       ]
     }
