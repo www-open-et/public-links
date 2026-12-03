@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 274,
+      "next_id": 275,
       "links": [
         {
           "id": 1,
@@ -2734,6 +2734,16 @@
           "title": "Executive Assistant to the Ambassador",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.848Z"
+        },
+        {
+          "id": 274,
+          "code": "0274",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/fdre-mesob-service-job-vacancy-2026-dcce0a80",
+          "url_hash": "070c2fc0b9cf618f9994d4e37497bf9e4e735fbee9d6004d7aba10d34afc9ab6",
+          "title": "FDRE MESOB Service Job Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.892Z"
         }
       ]
     }
