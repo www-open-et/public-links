@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1267,
+      "next_id": 1268,
       "links": [
         {
           "id": 1,
@@ -12664,6 +12664,16 @@
           "title": "Store Team leader",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:20.891Z"
+        },
+        {
+          "id": 1267,
+          "code": "1267",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WGHM1UKo3N-assistant-teachers-20",
+          "url_hash": "39f6b059806b077d44260127123b626a7cc16343602d7ed8a94443024171467e",
+          "title": "Assistant Teachers (20)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:20.989Z"
         }
       ]
     }
