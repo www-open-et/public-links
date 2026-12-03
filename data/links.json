@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 653,
+      "next_id": 654,
       "links": [
         {
           "id": 1,
@@ -6524,6 +6524,16 @@
           "title": "Project Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:29.581Z"
+        },
+        {
+          "id": 653,
+          "code": "0653",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8NGTOM6YJZ-office-engineer",
+          "url_hash": "28d52666eb5bbdd874c61f4a108f776c91502adc24dd19775228a47fc2bed147",
+          "title": "Office Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:29.654Z"
         }
       ]
     }
