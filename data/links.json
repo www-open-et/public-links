@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 971,
+      "next_id": 972,
       "links": [
         {
           "id": 1,
@@ -9704,6 +9704,16 @@
           "title": "Emergency Surgeon(IESO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:53.837Z"
+        },
+        {
+          "id": 971,
+          "code": "0971",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KN0Yal3HPR-head-of-finance",
+          "url_hash": "708be951772e9b2bfc8aa891c825c41b679c0491a4f619d689d66c0aba722af5",
+          "title": "Head of Finance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:53.913Z"
         }
       ]
     }
