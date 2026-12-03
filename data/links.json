@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 499,
+      "next_id": 500,
       "links": [
         {
           "id": 1,
@@ -4984,6 +4984,16 @@
           "title": "Cleaning and Messenger Staff",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:19.974Z"
+        },
+        {
+          "id": 499,
+          "code": "0499",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2O4GZObduU-community-development-advisor",
+          "url_hash": "3aeaa905a905121b51878bb36191d9ad98dc4333e171bbc533568371c6442bef",
+          "title": "Community Development Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:20.034Z"
         }
       ]
     }
