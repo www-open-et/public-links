@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1182,
+      "next_id": 1183,
       "links": [
         {
           "id": 1,
@@ -11814,6 +11814,16 @@
           "title": "Cluster Coordinator - Shashemene",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:12.439Z"
+        },
+        {
+          "id": 1182,
+          "code": "1182",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/T6jWVTP0xv-head-of-cross-selling-new-product-development",
+          "url_hash": "d26e73efb7d95fdf7faa9a32795bdde2a57362ed3085eb170b0657b561c3c2a7",
+          "title": "Head of Cross-Selling & New Product Development",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:12.540Z"
         }
       ]
     }
