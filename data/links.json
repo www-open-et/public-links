@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1008,
+      "next_id": 1009,
       "links": [
         {
           "id": 1,
@@ -10074,6 +10074,16 @@
           "title": "Supply Chain & Admin Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:56.878Z"
+        },
+        {
+          "id": 1008,
+          "code": "1008",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LwK0Sbhj2F-terms-of-reference-tor-for-the-recruitment-of-a-consultant-to-conduct-an-assessment-of-the-victim-centredness-of-ethiopias-transitional-justice-process",
+          "url_hash": "a4ad83b5b53db5f3c3b0da39a650a6b242a1e733b607fb7693b963c024251010",
+          "title": "Terms of Reference (ToR) for the Recruitment of a Consultant to Conduct an Assessment of the Victim-",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:56.953Z"
         }
       ]
     }
