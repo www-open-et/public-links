@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1882,
+      "next_id": 1883,
       "links": [
         {
           "id": 1,
@@ -18814,6 +18814,16 @@
           "title": "ADMINISTRATION AND OPERATIONS ASSOCIATE",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:32.555Z"
+        },
+        {
+          "id": 1882,
+          "code": "1882",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/s5RHwNR248-senior-internal-auditor-for-hawassa-banking-center",
+          "url_hash": "fab2c28b6df02e36c3938c50fd2929cf0e8579922292826932f63b2f53f83f58",
+          "title": "Senior Internal Auditor - for Hawassa Banking Center",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:32.686Z"
         }
       ]
     }
