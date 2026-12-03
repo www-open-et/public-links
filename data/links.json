@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1799,
+      "next_id": 1800,
       "links": [
         {
           "id": 1,
@@ -17984,6 +17984,16 @@
           "title": "IT PROGRAMMER / SOFTWARE DEVELOPER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:21.798Z"
+        },
+        {
+          "id": 1799,
+          "code": "1799",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pHSUgv8OQD-assistant-store-keeper",
+          "url_hash": "ceefbe67a5d7883df0016f67228a8fd756897370724b8b2dbb9af03de76c88e8",
+          "title": "Assistant Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:21.922Z"
         }
       ]
     }
