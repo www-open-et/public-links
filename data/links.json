@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1705,
+      "next_id": 1706,
       "links": [
         {
           "id": 1,
@@ -17044,6 +17044,16 @@
           "title": "Plastic Manufacturing Assistant Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:10.407Z"
+        },
+        {
+          "id": 1705,
+          "code": "1705",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lquTXHn1AE-driver-ii",
+          "url_hash": "cfcfc69c2fb3332bdfb7cb3a27205295bd45540111c7565f94543dd94e05340c",
+          "title": "Driver II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:10.521Z"
         }
       ]
     }
