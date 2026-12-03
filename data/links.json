@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2135,
+      "next_id": 2136,
       "links": [
         {
           "id": 1,
@@ -21344,6 +21344,16 @@
           "title": "Medical Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:09.559Z"
+        },
+        {
+          "id": 2135,
+          "code": "2135",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/r/tRWRmpwhZM",
+          "url_hash": "7a131b2ac1992d909a31f10151057a1064945c86893dcf4e214ec0fbe12d2548",
+          "title": "Mental Health Psychosocial Support Services Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:09.687Z"
         }
       ]
     }
