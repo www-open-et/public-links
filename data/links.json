@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 632,
+      "next_id": 633,
       "links": [
         {
           "id": 1,
@@ -6314,6 +6314,16 @@
           "title": "Sales Officer / Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:28.224Z"
+        },
+        {
+          "id": 632,
+          "code": "0632",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7emSxn1eD3-resident-engineer",
+          "url_hash": "0541ee390e71e100cbc15c36977ef962eb9ed277ee65301339d2cab7c1686a2f",
+          "title": "Resident Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:28.297Z"
         }
       ]
     }
