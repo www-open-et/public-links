@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2064,
+      "next_id": 2065,
       "links": [
         {
           "id": 1,
@@ -20634,6 +20634,16 @@
           "title": "General Foreman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:59.836Z"
+        },
+        {
+          "id": 2064,
+          "code": "2064",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yli2q9ZCek-import-operations-officer",
+          "url_hash": "c12e79201e8de2e672130fd9f66af149c091333f5a6de6bd6df8db499eed6809",
+          "title": "Import Operations Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:59.972Z"
         }
       ]
     }
