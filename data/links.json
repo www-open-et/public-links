@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2178,
+      "next_id": 2179,
       "links": [
         {
           "id": 1,
@@ -21774,6 +21774,16 @@
           "title": "IYCF Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:15.510Z"
+        },
+        {
+          "id": 2178,
+          "code": "2178",
+          "business": "kbjobs",
+          "url": "https://forms.gle/Ua3oTvt1SkzR975t5",
+          "url_hash": "a7ea5fd9ce7194a271e20190e81c06a0ad2e8843d8b53b38b5457b4ab9794079",
+          "title": "FDRE MESOB Service Job Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:15.638Z"
         }
       ]
     }
