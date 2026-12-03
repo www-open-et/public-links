@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1746,
+      "next_id": 1747,
       "links": [
         {
           "id": 1,
@@ -17454,6 +17454,16 @@
           "title": "Senior Chemical Engineers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:15.308Z"
+        },
+        {
+          "id": 1746,
+          "code": "1746",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nDS42pIUC6-senior-data-science-expert",
+          "url_hash": "34a11614109c8344e6fe72227683eb03ccc7de0071e3fe800a6b9c8225c9c52f",
+          "title": "Senior Data Science Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:15.417Z"
         }
       ]
     }
