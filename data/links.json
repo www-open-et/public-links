@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 666,
+      "next_id": 667,
       "links": [
         {
           "id": 1,
@@ -6654,6 +6654,16 @@
           "title": "Junior Maintenance Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:30.423Z"
+        },
+        {
+          "id": 666,
+          "code": "0666",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8wtK0B2IeV-real-estate-sales-officer",
+          "url_hash": "248a18e7cbdd20732ef7a7ca0241d5dd54fef7c522973826730439d11c401c18",
+          "title": "Real Estate Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:30.494Z"
         }
       ]
     }
