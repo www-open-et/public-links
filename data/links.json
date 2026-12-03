@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1499,
+      "next_id": 1500,
       "links": [
         {
           "id": 1,
@@ -14984,6 +14984,16 @@
           "title": "Civil Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:45.534Z"
+        },
+        {
+          "id": 1499,
+          "code": "1499",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/el84GuL4Fj-finance-manager-on-behalf-of-ekos-steel-manufacturing",
+          "url_hash": "c6958d2cd8b8fbdae53c262147ee69f991e83c5db47ea03bfe370695cd5188c2",
+          "title": "FINANCE MANAGER - On behalf Of Ekos Steel Manufacturing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:45.655Z"
         }
       ]
     }
