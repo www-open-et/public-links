@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 590,
+      "next_id": 591,
       "links": [
         {
           "id": 1,
@@ -5894,6 +5894,16 @@
           "title": "Planning & Controlling Engineer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:25.469Z"
+        },
+        {
+          "id": 590,
+          "code": "0590",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5wcQdSErVT-two-roll-calender-operator",
+          "url_hash": "ed7ec80643fc28f6d7fa052ab482d1cf5c49c179c6c7dac200bf629204fcff54",
+          "title": "Two-Roll, Calender  Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:25.530Z"
         }
       ]
     }
