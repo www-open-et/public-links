@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2189,
+      "next_id": 2190,
       "links": [
         {
           "id": 1,
@@ -21884,6 +21884,16 @@
           "title": "Social Media Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:17.040Z"
+        },
+        {
+          "id": 2189,
+          "code": "2189",
+          "business": "kbjobs",
+          "url": "https://forms.gle/bSLZYNfgYCEBwath9",
+          "url_hash": "8a6f424c75e77831e1ed644e847a2bc15fff9cf0c8e1f12c3d820733cdae34ce",
+          "title": "Legal Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:17.177Z"
         }
       ]
     }
