@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 327,
+      "next_id": 328,
       "links": [
         {
           "id": 1,
@@ -3264,6 +3264,16 @@
           "title": "Learning Support Assistant and Primary School Teacher Jobs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.171Z"
+        },
+        {
+          "id": 327,
+          "code": "0327",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/livelihood-project-assistance-6fd6a919",
+          "url_hash": "ff656c95e40c947229c451cd73fb481e3037bd595c3f9a06620f04f4342f12f1",
+          "title": "Livelihood Project Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.213Z"
         }
       ]
     }
