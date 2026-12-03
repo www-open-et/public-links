@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1885,
+      "next_id": 1886,
       "links": [
         {
           "id": 1,
@@ -18844,6 +18844,16 @@
           "title": "Half-Crane Operator (Truck-Mounted Crane Operator)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:32.941Z"
+        },
+        {
+          "id": 1885,
+          "code": "1885",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sE5XruMM93-marketing-and-sales-manager",
+          "url_hash": "ff5cecf94f20bbc46b634768df14545da91c2be092435d7bc330c6f20759f77a",
+          "title": "Marketing and Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:33.073Z"
         }
       ]
     }
