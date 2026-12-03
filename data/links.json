@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 496,
+      "next_id": 497,
       "links": [
         {
           "id": 1,
@@ -4954,6 +4954,16 @@
           "title": "Project Officer - Future4Binti project - Countering Harmful Practices",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:19.781Z"
+        },
+        {
+          "id": 496,
+          "code": "0496",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2GnKd6pnc9-",
+          "url_hash": "298a42ed52a083c006a48e5669d1a44123ec76376cd72bf8518a057e80e31079",
+          "title": "የቴክኒክና ጥገና ባለሙያ እና የማርከቲንግ ባለሙያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:19.850Z"
         }
       ]
     }
