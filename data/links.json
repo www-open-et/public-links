@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2400,
+      "next_id": 2401,
       "links": [
         {
           "id": 1,
@@ -23994,6 +23994,16 @@
           "title": "DevOps Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:49.646Z"
+        },
+        {
+          "id": 2400,
+          "code": "2400",
+          "business": "kbjobs",
+          "url": "https://www.hst.et.com/",
+          "url_hash": "16fcbda5f9e77c6222b58ee4e59c1ac0669808993328f2650b3216e4f1ee7479",
+          "title": "KK PLC is looking to recruit an experienced, energetic, and committed Deputy General Manager-Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:49.840Z"
         }
       ]
     }
