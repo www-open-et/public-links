@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 324,
+      "next_id": 325,
       "links": [
         {
           "id": 1,
@@ -3234,6 +3234,16 @@
           "title": "Junior Software Developer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.036Z"
+        },
+        {
+          "id": 324,
+          "code": "0324",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/knowledge-management-lead-5971dd1e",
+          "url_hash": "86350c06fd3fbe930c043cfcee216bc57cc1b104c7b416397518c30710e646c0",
+          "title": "Knowledge Management Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.078Z"
         }
       ]
     }
