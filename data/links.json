@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 969,
+      "next_id": 970,
       "links": [
         {
           "id": 1,
@@ -9684,6 +9684,16 @@
           "title": "HR Administration Main Section Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:53.680Z"
+        },
+        {
+          "id": 969,
+          "code": "0969",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KJpN3HWgdG-junior-micro-biologist",
+          "url_hash": "4cb2b8de4c835cd7e4451f282b16cac24db3a67be31cda921d3ffba2a96e9b2f",
+          "title": "Junior Micro Biologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:53.754Z"
         }
       ]
     }
