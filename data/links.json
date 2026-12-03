@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1923,
+      "next_id": 1924,
       "links": [
         {
           "id": 1,
@@ -19224,6 +19224,16 @@
           "title": "Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:37.972Z"
+        },
+        {
+          "id": 1923,
+          "code": "1923",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/thIQaPMOsJ-community-safety-and-wellbeing-officer",
+          "url_hash": "02c978783f67dfe5073e25486cdb881e1587b129c6c5b5eae1b2dea5c6c15079",
+          "title": "Community Safety and Wellbeing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:38.107Z"
         }
       ]
     }
