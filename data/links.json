@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2240,
+      "next_id": 2241,
       "links": [
         {
           "id": 1,
@@ -22394,6 +22394,16 @@
           "title": "Business Development Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:24.416Z"
+        },
+        {
+          "id": 2240,
+          "code": "2240",
+          "business": "kbjobs",
+          "url": "https://https//theirc.wd1.myworkdayjobs.com/External_Careers/job/Harar-Ethiopia/Women-Protection-and-Empowerment-Officer-1_JR00006098",
+          "url_hash": "62a76336311f681c4dc9a530dac0dbad8f9b3651ff9e86d43f1f29a38afccb4e",
+          "title": "Women Protection and Empowerment (WPE) Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:24.587Z"
         }
       ]
     }
