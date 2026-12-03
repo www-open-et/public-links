@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1708,
+      "next_id": 1709,
       "links": [
         {
           "id": 1,
@@ -17074,6 +17074,16 @@
           "title": "Safety Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:10.753Z"
+        },
+        {
+          "id": 1708,
+          "code": "1708",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lyo0zFZ99b-monitoring-and-evaluation-officer",
+          "url_hash": "4d29762f61652a9241ada4554ab5a7b32ef9b55d0539b3c2ad0ed3b960e25092",
+          "title": "Monitoring and Evaluation Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:10.870Z"
         }
       ]
     }
