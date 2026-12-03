@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 503,
+      "next_id": 504,
       "links": [
         {
           "id": 1,
@@ -5024,6 +5024,16 @@
           "title": "Food Security and Livelihood Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:20.216Z"
+        },
+        {
+          "id": 503,
+          "code": "0503",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2XQwWuqWkY-junior-sales-officer",
+          "url_hash": "728e70757c9702d942a6c2d061ca29425d9ab9750e199cf60f7efe7829bf63ed",
+          "title": "Junior Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:20.269Z"
         }
       ]
     }
