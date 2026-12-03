@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1241,
+      "next_id": 1242,
       "links": [
         {
           "id": 1,
@@ -12404,6 +12404,16 @@
           "title": "Lead EHS Head- On behalf of our Clients",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:18.207Z"
+        },
+        {
+          "id": 1241,
+          "code": "1241",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VWDLQNa4MJ-soap-manufacturing-manager",
+          "url_hash": "351299a1883c1a0c62f5e1d7bbadfc95fbdba054df43fa0194ea7d7ea7ee9a54",
+          "title": "Soap Manufacturing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:18.302Z"
         }
       ]
     }
