@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1345,
+      "next_id": 1346,
       "links": [
         {
           "id": 1,
@@ -13444,6 +13444,16 @@
           "title": "Performance Evaluation and Monitoring",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:28.722Z"
+        },
+        {
+          "id": 1345,
+          "code": "1345",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZNacbgJYKI-junior-chemist",
+          "url_hash": "0c88b2782afd86e3d1dd5a12af0f6ea005734ceb6d1862d39e6600c56471f98b",
+          "title": "Junior Chemist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:28.831Z"
         }
       ]
     }
