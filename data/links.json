@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 843,
+      "next_id": 844,
       "links": [
         {
           "id": 1,
@@ -8424,6 +8424,16 @@
           "title": "casher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:43.256Z"
+        },
+        {
+          "id": 843,
+          "code": "0843",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FdvF1RAUTJ-accountant",
+          "url_hash": "d854630d915d8fa893a8b6db0deae302be2c146f92bc07ee346d49209fedb03b",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:43.335Z"
         }
       ]
     }
