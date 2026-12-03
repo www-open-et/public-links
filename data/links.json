@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1156,
+      "next_id": 1157,
       "links": [
         {
           "id": 1,
@@ -11554,6 +11554,16 @@
           "title": "Supervising Engineer (Work Inspector)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:09.918Z"
+        },
+        {
+          "id": 1156,
+          "code": "1156",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SBYH1jFC08-mnchn-lead",
+          "url_hash": "428eef953735e8095277a2f57b93a9e9ca7416e5f2a6fe1cdccf3874f8ed3659",
+          "title": "MNCH+N Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:10.012Z"
         }
       ]
     }
