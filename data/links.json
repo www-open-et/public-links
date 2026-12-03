@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1784,
+      "next_id": 1785,
       "links": [
         {
           "id": 1,
@@ -17834,6 +17834,16 @@
           "title": "Senior Safty Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:19.913Z"
+        },
+        {
+          "id": 1784,
+          "code": "1784",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ojBNor9eMB-quantity-surveyor",
+          "url_hash": "a244f08204680e1b9b8fbf410dd15353965223c9073afd05c159b3d8674b7903",
+          "title": "QUANTITY SURVEYOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:20.043Z"
         }
       ]
     }
