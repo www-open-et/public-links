@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 162,
+      "next_id": 163,
       "links": [
         {
           "id": 1,
@@ -1614,6 +1614,16 @@
           "title": "Protection from Violence Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.269Z"
+        },
+        {
+          "id": 162,
+          "code": "0162",
+          "business": "kbjobs",
+          "url": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/job/22048/share/300001461057512?utm_medium=jobshare&utm_source=Internal%20Job%20Share",
+          "url_hash": "d2085a555da6e9704f589640c497908b92431bf6ab22baedba8edd1e9516b1ec",
+          "title": "Education Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.311Z"
         }
       ]
     }
