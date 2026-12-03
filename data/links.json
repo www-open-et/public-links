@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1468,
+      "next_id": 1469,
       "links": [
         {
           "id": 1,
@@ -14674,6 +14674,16 @@
           "title": "Field Health & Nutrition Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:42.082Z"
+        },
+        {
+          "id": 1468,
+          "code": "1468",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dZ24WTkgcI-fcsp-officer-livelihood-jinka",
+          "url_hash": "714076b78b502f63fd782c2d12b22f609d5144fa2e56086a44bd32df3717d79a",
+          "title": "FCSP Officer, Livelihood (Jinka)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:42.190Z"
         }
       ]
     }
