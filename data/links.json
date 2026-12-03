@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 425,
+      "next_id": 426,
       "links": [
         {
           "id": 1,
@@ -4244,6 +4244,16 @@
           "title": "UN ECA Job Vacancy in Ethiopia – Nurse (G-6)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.848Z"
+        },
+        {
+          "id": 425,
+          "code": "0425",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/underwriting-claims-reinsurance-assistant-i-604beee8",
+          "url_hash": "04750cde45e15d74c574db14a6f5daaf02f6d41d77f8123160e467105ff33cb5",
+          "title": "Underwriting Claims/Reinsurance Assistant I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.895Z"
         }
       ]
     }
