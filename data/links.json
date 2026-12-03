@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 792,
+      "next_id": 793,
       "links": [
         {
           "id": 1,
@@ -7914,6 +7914,16 @@
           "title": "PROJECT COORDINATOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:39.357Z"
+        },
+        {
+          "id": 792,
+          "code": "0792",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/E0dwWhQfF5-operation-manager",
+          "url_hash": "0c5fe73630f91bc7ce6f1faf6aace623c931830e472f372f1fb991a472d7e494",
+          "title": "Operation Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:39.425Z"
         }
       ]
     }
