@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2143,
+      "next_id": 2144,
       "links": [
         {
           "id": 1,
@@ -21424,6 +21424,16 @@
           "title": "Office Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:10.653Z"
+        },
+        {
+          "id": 2143,
+          "code": "2143",
+          "business": "kbjobs",
+          "url": "https://forms.gle/3hEt6uESc4S51kRu8",
+          "url_hash": "3418e85513a1a107399ae215d74c9d744324866e8363583e020a8a4a3deb4143",
+          "title": "General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:10.789Z"
         }
       ]
     }
