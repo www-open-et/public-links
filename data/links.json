@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 955,
+      "next_id": 956,
       "links": [
         {
           "id": 1,
@@ -9544,6 +9544,16 @@
           "title": "Talent Acquisition Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:52.605Z"
+        },
+        {
+          "id": 955,
+          "code": "0955",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JvPMh6hyK9-purchasing-and-logistics-officer",
+          "url_hash": "ffefacd0792d312e0b9b2aa3d1891d44a62edd883ed12379fb839c8a72cb8e23",
+          "title": "Purchasing and Logistics Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:52.684Z"
         }
       ]
     }
