@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 763,
+      "next_id": 764,
       "links": [
         {
           "id": 1,
@@ -7624,6 +7624,16 @@
           "title": "Financing Appraisal Officer II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:37.197Z"
+        },
+        {
+          "id": 763,
+          "code": "0763",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CYxxvPXMuF-electrical-and-general-maintenance-service-officer",
+          "url_hash": "b1de2d93a8f788c4727f2c2043f74f5e201c24d051d8473871c28972257bac53",
+          "title": "Electrical and General Maintenance Service Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:37.267Z"
         }
       ]
     }
