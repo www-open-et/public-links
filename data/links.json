@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1368,
+      "next_id": 1369,
       "links": [
         {
           "id": 1,
@@ -13674,6 +13674,16 @@
           "title": "Production Quality Control Officer – Wooden Furniture Manufacturing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:31.122Z"
+        },
+        {
+          "id": 1368,
+          "code": "1368",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZxxZXxBNAa-people-and-culture-human-resource-associate",
+          "url_hash": "c4b0bc51656b891fdb4d1aefe15f3f003c8770e3878f8924ff95d8b60894cd8e",
+          "title": "People and Culture (Human Resource) Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:31.240Z"
         }
       ]
     }
