@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 532,
+      "next_id": 533,
       "links": [
         {
           "id": 1,
@@ -5314,6 +5314,16 @@
           "title": "Kindergarten Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:21.890Z"
+        },
+        {
+          "id": 532,
+          "code": "0532",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3ldluYNMx5-tender-price-estimation-specialist",
+          "url_hash": "78732656df4f0ba4b97b3141dc89e359f6f7d8d772fc4ea9e6e9b392770814d0",
+          "title": "Tender & Price Estimation Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:21.942Z"
         }
       ]
     }
