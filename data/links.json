@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 554,
+      "next_id": 555,
       "links": [
         {
           "id": 1,
@@ -5534,6 +5534,16 @@
           "title": "Advisor for Regional Government Cooperation, Community-based MHPSS and Peacebuilding",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:23.227Z"
+        },
+        {
+          "id": 554,
+          "code": "0554",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4Rq0d8Q9o8-project-manager",
+          "url_hash": "212b3bf81ac98898c2e510703cc9eae56676ee01fb17168c5eb7f264c108c3ea",
+          "title": "Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:23.286Z"
         }
       ]
     }
