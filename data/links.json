@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1220,
+      "next_id": 1221,
       "links": [
         {
           "id": 1,
@@ -12194,6 +12194,16 @@
           "title": "Research Fellow Postdoctoral Fellow on Food System Metrics & Data Analytics",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:16.135Z"
+        },
+        {
+          "id": 1220,
+          "code": "1220",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UkygPfgjIs-senior-cost-accountant",
+          "url_hash": "861c41685e94eb15680b9827cfa11457855578d86219408f30d3c41102545944",
+          "title": "Senior Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:16.232Z"
         }
       ]
     }
