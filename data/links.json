@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1929,
+      "next_id": 1930,
       "links": [
         {
           "id": 1,
@@ -19284,6 +19284,16 @@
           "title": "PVA Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:38.813Z"
+        },
+        {
+          "id": 1929,
+          "code": "1929",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/u161dlfurK-ict-manager",
+          "url_hash": "8499cd6bd180bfce8feb22154040e59256e0c093e473b30fd0c65c1e9c2b082b",
+          "title": "ICT Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:38.945Z"
         }
       ]
     }
