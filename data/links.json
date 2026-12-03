@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1316,
+      "next_id": 1317,
       "links": [
         {
           "id": 1,
@@ -13154,6 +13154,16 @@
           "title": "Division Head, Study, Design & Construction",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:25.716Z"
+        },
+        {
+          "id": 1316,
+          "code": "1316",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YHLXP6VPaI-project-coordinator",
+          "url_hash": "29573cc3b4617fc01d9b6923c3dd569d02b6c9ccccfe8e9858d3a8d056ce43ba",
+          "title": "Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:25.822Z"
         }
       ]
     }
