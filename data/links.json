@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 495,
+      "next_id": 496,
       "links": [
         {
           "id": 1,
@@ -4944,6 +4944,16 @@
           "title": "PROGRAM DIRECTOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:19.724Z"
+        },
+        {
+          "id": 495,
+          "code": "0495",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2FxxS75DAh-project-officer-future4binti-project-countering-harmful-practices",
+          "url_hash": "ec464967723847c61be5cc34963124ae83ba5f073c560a3e349b525355425ef9",
+          "title": "Project Officer - Future4Binti project - Countering Harmful Practices",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:19.781Z"
         }
       ]
     }
