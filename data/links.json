@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1164,
+      "next_id": 1165,
       "links": [
         {
           "id": 1,
@@ -11634,6 +11634,16 @@
           "title": "Production Quality Control Officer – Wooden Furniture Manufacturing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:10.652Z"
+        },
+        {
+          "id": 1164,
+          "code": "1164",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SUz1N5ysmj-trainee-mechanical-cum-machinery-inspector",
+          "url_hash": "a99c2b9c2c4af2f2e9b6229f37c631c2a1269e7575d7a48813e7d952a44342fd",
+          "title": "Trainee Mechanical CUM Machinery Inspector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:10.732Z"
         }
       ]
     }
