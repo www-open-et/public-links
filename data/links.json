@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1336,
+      "next_id": 1337,
       "links": [
         {
           "id": 1,
@@ -13354,6 +13354,16 @@
           "title": "Over Head Crane Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:27.770Z"
+        },
+        {
+          "id": 1336,
+          "code": "1336",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YxdSLQRem9-general-service-officer",
+          "url_hash": "7eaa91b840428ca5035fb8d16decf74e2d1b4d100490533f3c987eb692ebbe78",
+          "title": "General Service Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:27.875Z"
         }
       ]
     }
