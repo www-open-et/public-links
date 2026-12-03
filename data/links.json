@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1392,
+      "next_id": 1393,
       "links": [
         {
           "id": 1,
@@ -13914,6 +13914,16 @@
           "title": "Regional Sales Manager (West)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:33.672Z"
+        },
+        {
+          "id": 1392,
+          "code": "1392",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/b8gv3gJ8lc-national-sales-manager",
+          "url_hash": "ccfd5875568165690f1e0feb8a0842ad099f98a2d5a28dc1fbf4d832ee4502ff",
+          "title": "National Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:33.778Z"
         }
       ]
     }
