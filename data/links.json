@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2038,
+      "next_id": 2039,
       "links": [
         {
           "id": 1,
@@ -20374,6 +20374,16 @@
           "title": "Back Loader Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:55.259Z"
+        },
+        {
+          "id": 2038,
+          "code": "2038",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xeFIdVZ9oN-supervising-engineer-finishing-works",
+          "url_hash": "2dd1fa7d65a42c6c99fca4d5d64c9979d472083013bfcc7114e15a9f6c121382",
+          "title": "Supervising Engineer (Finishing Works)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:55.517Z"
         }
       ]
     }
