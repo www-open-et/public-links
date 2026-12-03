@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 823,
+      "next_id": 824,
       "links": [
         {
           "id": 1,
@@ -8224,6 +8224,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:41.670Z"
+        },
+        {
+          "id": 823,
+          "code": "0823",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EzQ7DqBQBi-fridge-dispenser-technician-debre-markos",
+          "url_hash": "d9dfd3e2fae229b89b72fa806c4e2db7e80db36903c9821ad3fb676f9ab588ce",
+          "title": "Fridge & Dispenser Technician (Debre Markos)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:41.741Z"
         }
       ]
     }
