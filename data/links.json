@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 791,
+      "next_id": 792,
       "links": [
         {
           "id": 1,
@@ -7904,6 +7904,16 @@
           "title": "Tax compliance Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:39.276Z"
+        },
+        {
+          "id": 791,
+          "code": "0791",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DydGY5U3Sl-project-coordinator",
+          "url_hash": "596cf5b349ee424b4d8bd5bb97e2f03c576ce6d514b08e19f9aa8156419e8705",
+          "title": "PROJECT COORDINATOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:39.357Z"
         }
       ]
     }
