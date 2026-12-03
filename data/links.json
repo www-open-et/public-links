@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 188,
+      "next_id": 189,
       "links": [
         {
           "id": 1,
@@ -1874,6 +1874,16 @@
           "title": "Accountant and Sales Officer Jobs at DSA – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.269Z"
+        },
+        {
+          "id": 188,
+          "code": "0188",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/accountant-ee88580e",
+          "url_hash": "291bd9a3ef8c3db1634b6f34746bfe8013854b5ce286806c13b0a185db95e4a9",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.306Z"
         }
       ]
     }
