@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1962,
+      "next_id": 1963,
       "links": [
         {
           "id": 1,
@@ -19614,6 +19614,16 @@
           "title": "After sales engineer(fresh graduates)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:43.173Z"
+        },
+        {
+          "id": 1962,
+          "code": "1962",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vQgRoaW6eu-call-for-proposals-external-audit-services",
+          "url_hash": "023dc6212e35aa955c968ecfa9ea7d3ff03182ad923f97535de11ba49e15f427",
+          "title": "CALL FOR PROPOSALS: EXTERNAL AUDIT SERVICES",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:43.301Z"
         }
       ]
     }
