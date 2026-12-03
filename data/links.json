@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 271,
+      "next_id": 272,
       "links": [
         {
           "id": 1,
@@ -2704,6 +2704,16 @@
           "title": "Ethiopian Engineering Corporation – Multiple Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.701Z"
+        },
+        {
+          "id": 271,
+          "code": "0271",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ethiopian-skylight-hotel-job-vacancy-2026-987c9612",
+          "url_hash": "7acd8519bd1f96d54ee18407fe5690953ade1d116acdbbf32f0b8faf12099eed",
+          "title": "Ethiopian Skylight Hotel Job Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.755Z"
         }
       ]
     }
