@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1457,
+      "next_id": 1458,
       "links": [
         {
           "id": 1,
@@ -14564,6 +14564,16 @@
           "title": "Senior IT Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:40.837Z"
+        },
+        {
+          "id": 1457,
+          "code": "1457",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dAn5LkHhVq-",
+          "url_hash": "e2fbbf2f23d9df91acb6d659a7415b357309e2fd0785c064668eb5b85c0b3b50",
+          "title": "የሪል እስቴት ልማት፣ ፕሮጀክት ማኔጅመንትና ሽያጭ ኃላፊ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:40.960Z"
         }
       ]
     }
