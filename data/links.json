@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2048,
+      "next_id": 2049,
       "links": [
         {
           "id": 1,
@@ -20474,6 +20474,16 @@
           "title": "Hygiene Promoter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:57.618Z"
+        },
+        {
+          "id": 2048,
+          "code": "2048",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yBXIw4dBDx-production-manager-furniture-manufacturing",
+          "url_hash": "59502282bc43d587e6df8da91204e03fb689ab4890a53259af005c6b2bf1627f",
+          "title": "Production Manager – Furniture Manufacturing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:57.773Z"
         }
       ]
     }
