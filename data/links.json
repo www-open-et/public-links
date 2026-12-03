@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1841,
+      "next_id": 1842,
       "links": [
         {
           "id": 1,
@@ -18404,6 +18404,16 @@
           "title": "Senior Solar Water Pump Specialists",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:27.258Z"
+        },
+        {
+          "id": 1841,
+          "code": "1841",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qqk0ZDfh5u-senior-system-administrator",
+          "url_hash": "814bfaa023dd5bac6d1e43d3e7ad70406c231e4d7713a9077e67717c53d80829",
+          "title": "Senior System Administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:27.394Z"
         }
       ]
     }
