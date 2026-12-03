@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 712,
+      "next_id": 713,
       "links": [
         {
           "id": 1,
@@ -7114,6 +7114,16 @@
           "title": "Drilling Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:33.594Z"
+        },
+        {
+          "id": 712,
+          "code": "0712",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/AOPq1COcqr-operation-manager-gas-carton-production",
+          "url_hash": "90528ca6542e9f27add51e3fb78c6b66586f68ca694504afebbec1adda64e1f0",
+          "title": "Operation manager (Gas & Carton production)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:33.676Z"
         }
       ]
     }
