@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 379,
+      "next_id": 380,
       "links": [
         {
           "id": 1,
@@ -3784,6 +3784,16 @@
           "title": "Project Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.571Z"
+        },
+        {
+          "id": 379,
+          "code": "0379",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/project-officer-future4binti-project-job-5e9d0af6",
+          "url_hash": "c3b835599712f744802fce333c74a8caad762f0101836ff068469184696f2b90",
+          "title": "Project Officer – Future4Binti Project Job",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.617Z"
         }
       ]
     }
