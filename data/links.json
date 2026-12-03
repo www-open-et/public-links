@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1545,
+      "next_id": 1546,
       "links": [
         {
           "id": 1,
@@ -15444,6 +15444,16 @@
           "title": "Senior Maintenance Mechanic - Yekatit Paper Converting PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:50.802Z"
+        },
+        {
+          "id": 1545,
+          "code": "1545",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gZDlA9Hf1r-cctv-operator",
+          "url_hash": "8c2a705113b509e7924cd4a8900cd5ccb4e3e8943abdb7db05ecaf8825c95689",
+          "title": "CCTV Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:50.905Z"
         }
       ]
     }
