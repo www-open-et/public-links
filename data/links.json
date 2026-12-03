@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 430,
+      "next_id": 431,
       "links": [
         {
           "id": 1,
@@ -4294,6 +4294,16 @@
           "title": "Volunteer and Internship Opportunities at Let Me Be A Child e.V. – Fresh Graduates",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:16.117Z"
+        },
+        {
+          "id": 430,
+          "code": "0430",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/walia-steel-industry-job-vacancies-2026-9-positions-c7975dc4",
+          "url_hash": "6e8b6e43526f80d989d751338097ada7d40e906d908256e255ec7af76c680684",
+          "title": "Walia Steel Industry Job Vacancies 2026 – 9 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:16.172Z"
         }
       ]
     }
