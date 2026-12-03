@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2314,
+      "next_id": 2315,
       "links": [
         {
           "id": 1,
@@ -23134,6 +23134,16 @@
           "title": "Pharmacy Branch Manager - Bole Branch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:35.150Z"
+        },
+        {
+          "id": 2314,
+          "code": "2314",
+          "business": "kbjobs",
+          "url": "https://t.me/DashenBankEthiopia",
+          "url_hash": "9d909a4158156ac31c0827b9ebcf9ee57e2f7c52251d63f058d10afdcc844493",
+          "title": "IT Infrastructure & Cyber Security Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:35.301Z"
         }
       ]
     }
