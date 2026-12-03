@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1560,
+      "next_id": 1561,
       "links": [
         {
           "id": 1,
@@ -15594,6 +15594,16 @@
           "title": "Legal & Compliance Content Reviewer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:52.540Z"
+        },
+        {
+          "id": 1560,
+          "code": "1560",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/h06P7MeAzV-sales-representative-code-0003-animal-feed-processing",
+          "url_hash": "544311446f21a4afad71e22ea24b0278f2ac2ad42f93e797c45b247934c72fda",
+          "title": "Sales Representative - Code: 0003 (Animal Feed Processing)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:52.664Z"
         }
       ]
     }
