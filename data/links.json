@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 701,
+      "next_id": 702,
       "links": [
         {
           "id": 1,
@@ -7004,6 +7004,16 @@
           "title": "General Mechanic - Great Abyssinia PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:32.760Z"
+        },
+        {
+          "id": 701,
+          "code": "0701",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/A0FCsswp8C-sr-machinist",
+          "url_hash": "83dae6d03e0522b4112de7e73e15dc3d91b0c4a7a8fd8ddba053aa48af836fae",
+          "title": "Sr. Machinist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:32.835Z"
         }
       ]
     }
