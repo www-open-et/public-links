@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2341,
+      "next_id": 2342,
       "links": [
         {
           "id": 1,
@@ -23404,6 +23404,16 @@
           "title": "Women Protection and Empowerment (WPE) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:39.161Z"
+        },
+        {
+          "id": 2341,
+          "code": "2341",
+          "business": "kbjobs",
+          "url": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/details/Food-Security-and-Livelihood-Manager_JR00006085",
+          "url_hash": "a261af55fb12ee5be7bb7ca17aab4d1ae5b40b9c2d2ea43d18e432258b4d0f37",
+          "title": "Food Security and Livelihood Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:39.314Z"
         }
       ]
     }
