@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1011,
+      "next_id": 1012,
       "links": [
         {
           "id": 1,
@@ -10104,6 +10104,16 @@
           "title": "Kindergarten Assistance teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:57.102Z"
+        },
+        {
+          "id": 1011,
+          "code": "1011",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/M3v9I4z9qc-intern-hr-procurement-program-support-and-it",
+          "url_hash": "e61b7aae1ff9dcfc045b08a3bf30104321ffc9faa0aa4e41c1049a43ac05af0d",
+          "title": "Intern (HR, Procurement, Program Support, and IT)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:57.176Z"
         }
       ]
     }
