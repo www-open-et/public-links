@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1510,
+      "next_id": 1511,
       "links": [
         {
           "id": 1,
@@ -15094,6 +15094,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:46.889Z"
+        },
+        {
+          "id": 1510,
+          "code": "1510",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/f98QnihTUl-project-financing-cost-planning-controlling-specialist",
+          "url_hash": "b7c896ea20ba9f6df3e14c557d844e1354d62728d23282255d4841442621fade",
+          "title": "Project Financing, Cost Planning & Controlling Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:46.993Z"
         }
       ]
     }
