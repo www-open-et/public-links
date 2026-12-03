@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1610,
+      "next_id": 1611,
       "links": [
         {
           "id": 1,
@@ -16094,6 +16094,16 @@
           "title": "Mental Health and Psycho Social Support Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:58.447Z"
+        },
+        {
+          "id": 1610,
+          "code": "1610",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ihYwpMn7Yo-parts-and-service-sales-representative-pssr",
+          "url_hash": "c69a04656baaae2b6bcdb93895da3b6a83bbb1b69a831de800f6a83d38a8ec9b",
+          "title": "Parts and Service Sales Representative /PSSR/",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:58.579Z"
         }
       ]
     }
