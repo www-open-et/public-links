@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1261,
+      "next_id": 1262,
       "links": [
         {
           "id": 1,
@@ -12604,6 +12604,16 @@
           "title": "Regional Immunization HIS specialist – Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:20.238Z"
+        },
+        {
+          "id": 1261,
+          "code": "1261",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WAJ7028wCp-cost-accountant",
+          "url_hash": "0a58daaee0855e9b9bb13daa6ffbc21613b58ecfc3e73966392bf2959f6692b8",
+          "title": "Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:20.351Z"
         }
       ]
     }
