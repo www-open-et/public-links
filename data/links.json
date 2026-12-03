@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 667,
+      "next_id": 668,
       "links": [
         {
           "id": 1,
@@ -6664,6 +6664,16 @@
           "title": "Real Estate Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:30.494Z"
+        },
+        {
+          "id": 667,
+          "code": "0667",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/917qmL6kGl-expression-of-interest-eoi-youth-advocates-empowerment-youth-led-policy-dialogue-media-engagement-and-strategic-communication",
+          "url_hash": "202e3eae4df838889bbc49d6a5aa98ebcb404dcf2c3fa8704bc34e9a31f7b054",
+          "title": "Expression of Interest (EOI): Youth Advocates Empowerment, Youth-Led Policy Dialogue, Media Engageme",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:30.562Z"
         }
       ]
     }
