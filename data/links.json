@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1443,
+      "next_id": 1444,
       "links": [
         {
           "id": 1,
@@ -14424,6 +14424,16 @@
           "title": "Learning Support Assistant (LSA)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:39.236Z"
+        },
+        {
+          "id": 1443,
+          "code": "1443",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cbqCJMo5Dk-inclusive-eye-health-coordinator-senior-project-officer",
+          "url_hash": "6eaefa1a701772298e6b29c45750aceefb14a02b756a86cd7b0c3563165c767e",
+          "title": "Inclusive eye health coordinator (Senior project officer)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:39.353Z"
         }
       ]
     }
