@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1228,
+      "next_id": 1229,
       "links": [
         {
           "id": 1,
@@ -12274,6 +12274,16 @@
           "title": "Heavy Truck Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:16.920Z"
+        },
+        {
+          "id": 1228,
+          "code": "1228",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/V1U3XnOyYG-hr-and-admin-manager",
+          "url_hash": "37fa5966eaef94a7c36479c7a4883fd972d052d38d07adbb8a7435308bc61af5",
+          "title": "HR and Admin Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:17.022Z"
         }
       ]
     }
