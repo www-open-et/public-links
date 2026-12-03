@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1507,
+      "next_id": 1508,
       "links": [
         {
           "id": 1,
@@ -15064,6 +15064,16 @@
           "title": "Supervisors",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:46.528Z"
+        },
+        {
+          "id": 1507,
+          "code": "1507",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/f5TcY8lfQv-counsellor",
+          "url_hash": "0ba87178006a88d1f6e57eb430bee5e892527d444aa9fa6ba4149cca03944d96",
+          "title": "Counsellor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:46.657Z"
         }
       ]
     }
