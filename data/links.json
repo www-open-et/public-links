@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 130,
+      "next_id": 131,
       "links": [
         {
           "id": 1,
@@ -1294,6 +1294,16 @@
           "title": "Banking Business Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.105Z"
+        },
+        {
+          "id": 130,
+          "code": "0130",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeACeG8zVzy9yymaV5DWNhUiehEdxdSlfhB0JoRuu8RcCuvxw/viewform?usp=header",
+          "url_hash": "e1150a7d066420de050983848a1ce369a46889b03cda6d4f0d107d1ea32c3a91",
+          "title": "Marketing  & Sales Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.142Z"
         }
       ]
     }
