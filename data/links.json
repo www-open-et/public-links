@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1568,
+      "next_id": 1569,
       "links": [
         {
           "id": 1,
@@ -15674,6 +15674,16 @@
           "title": "Staff Nurse for Immunization",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:53.497Z"
+        },
+        {
+          "id": 1568,
+          "code": "1568",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hHXu9l1BGr-junior-cost-accountant",
+          "url_hash": "da3f49c27ab0c365c52d7d29beca956b0df39ff1f7465f241d1ff1551216c891",
+          "title": "Junior Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:53.638Z"
         }
       ]
     }
