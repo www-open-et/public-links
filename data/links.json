@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 482,
+      "next_id": 483,
       "links": [
         {
           "id": 1,
@@ -4814,6 +4814,16 @@
           "title": "System Development Division Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.971Z"
+        },
+        {
+          "id": 482,
+          "code": "0482",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1h8uxQwR1F-aluminum-technician",
+          "url_hash": "5f0377f9ccafdc9327751f84251ae7741ce81c45003d6240e331b3639f0da02c",
+          "title": "Aluminum Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:19.022Z"
         }
       ]
     }
