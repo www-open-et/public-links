@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 848,
+      "next_id": 849,
       "links": [
         {
           "id": 1,
@@ -8474,6 +8474,16 @@
           "title": "Senior Research Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:43.687Z"
+        },
+        {
+          "id": 848,
+          "code": "0848",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FolISz7Osr-senior-institutional-banking-officer-re-advertisement",
+          "url_hash": "40099de19474869e07affc2ce5f6f174b599520c1755975cc3a59e9feb1e2dc7",
+          "title": "Senior, Institutional Banking  Officer (Re-advertisement)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:43.761Z"
         }
       ]
     }
