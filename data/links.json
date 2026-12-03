@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1618,
+      "next_id": 1619,
       "links": [
         {
           "id": 1,
@@ -16174,6 +16174,16 @@
           "title": "Account Developer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:59.431Z"
+        },
+        {
+          "id": 1618,
+          "code": "1618",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iuIHfGFiVQ-executive-secretary",
+          "url_hash": "66c073a890f12dfdb428ec86bc4e233b92320785f54be6174eb3d31545da4d52",
+          "title": "Executive Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:59.562Z"
         }
       ]
     }
