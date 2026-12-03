@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1719,
+      "next_id": 1720,
       "links": [
         {
           "id": 1,
@@ -17184,6 +17184,16 @@
           "title": "Senior Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:12.052Z"
+        },
+        {
+          "id": 1719,
+          "code": "1719",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mO1yDPM3Ue-senior-machinist-factory-adama",
+          "url_hash": "f049506e1f1a041fc8fb6555a0f5a4b44b5a969f4d6562aff0ef480915d3169f",
+          "title": "Senior Machinist (Factory Adama)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:12.187Z"
         }
       ]
     }
