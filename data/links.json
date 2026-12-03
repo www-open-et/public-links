@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2059,
+      "next_id": 2060,
       "links": [
         {
           "id": 1,
@@ -20584,6 +20584,16 @@
           "title": "Executive Assistant to the Group CEO",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:59.175Z"
+        },
+        {
+          "id": 2059,
+          "code": "2059",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yZh96X7sKN-human-resource-officer",
+          "url_hash": "5d91a5f2e4234673655e3b4d1abb213e10172f98ebc0d78f35e59ec281a91aee",
+          "title": "Human Resource  Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:59.317Z"
         }
       ]
     }
