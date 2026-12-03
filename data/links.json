@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 938,
+      "next_id": 939,
       "links": [
         {
           "id": 1,
@@ -9374,6 +9374,16 @@
           "title": "X-ray Technician/Technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:51.331Z"
+        },
+        {
+          "id": 938,
+          "code": "0938",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/J9e79a9fdP-safety-environment-officer",
+          "url_hash": "8c6121771964173157b98e77ba268ebb9b19e6e43e497b3cda2b6ec9f66cfa4c",
+          "title": "Safety & Environment Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:51.406Z"
         }
       ]
     }
