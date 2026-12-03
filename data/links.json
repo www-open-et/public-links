@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2224,
+      "next_id": 2225,
       "links": [
         {
           "id": 1,
@@ -22234,6 +22234,16 @@
           "title": "IT Audit Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:22.140Z"
+        },
+        {
+          "id": 2224,
+          "code": "2224",
+          "business": "kbjobs",
+          "url": "https://gadaabank.com.et/resources/vacancy",
+          "url_hash": "5f53de1f7c8106f3d6ca41edff4a2419346680db34076486bd52d60504a9c2a6",
+          "title": "Principal Attorney and Branch Manager Positions 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:22.297Z"
         }
       ]
     }
