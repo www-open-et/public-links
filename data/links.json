@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1889,
+      "next_id": 1890,
       "links": [
         {
           "id": 1,
@@ -18884,6 +18884,16 @@
           "title": "Senior Backend Developer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:33.496Z"
+        },
+        {
+          "id": 1889,
+          "code": "1889",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sNRFcAlzpc-project-logistics-administration-finance-officer",
+          "url_hash": "4ff329a9c617f2e3ce058621543092339c5a4c0751d2e330154d81aa26e384da",
+          "title": "Project Logistics, Administration & Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:33.615Z"
         }
       ]
     }
