@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 694,
+      "next_id": 695,
       "links": [
         {
           "id": 1,
@@ -6934,6 +6934,16 @@
           "title": "Finance Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:32.284Z"
+        },
+        {
+          "id": 694,
+          "code": "0694",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9qrwSHY12C-data-analytics-officer-i",
+          "url_hash": "14050a6d13588fc68755af955b7f7556658643e7ac193c05ae599c45c839c21f",
+          "title": "Data Analytics Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:32.349Z"
         }
       ]
     }
