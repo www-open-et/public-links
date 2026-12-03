@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 182,
+      "next_id": 183,
       "links": [
         {
           "id": 1,
@@ -1814,6 +1814,16 @@
           "title": "354 Trainer and Instructor Job Vacancies at Addis Ababa TVET Bureau – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.044Z"
+        },
+        {
+          "id": 182,
+          "code": "0182",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/5-job-vacancies-at-aby-manufacturing-plc-december-2026-e6f91e2c",
+          "url_hash": "1fce6008d29e5afbc56ab8f60cb931f30e1c07ebb1e2875aa52fcd01ea7d6ba6",
+          "title": "5 Job Vacancies at ABY Manufacturing PLC – December 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.086Z"
         }
       ]
     }
