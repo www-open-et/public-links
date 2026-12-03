@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2410,
+      "next_id": 2411,
       "links": [
         {
           "id": 1,
@@ -24094,6 +24094,16 @@
           "title": "Customer Service / Call Center Agent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:51.257Z"
+        },
+        {
+          "id": 2410,
+          "code": "2410",
+          "business": "kbjobs",
+          "url": "https://www.lonadd.com/",
+          "url_hash": "9a3bd42f04c50cc383abb3e91091f69bcf2113c9a50e71a3544f881ed254e900",
+          "title": "Purchasing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:51.419Z"
         }
       ]
     }
