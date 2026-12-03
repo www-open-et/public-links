@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 23,
+      "next_id": 24,
       "links": [
         {
           "id": 1,
@@ -224,6 +224,16 @@
           "title": "Laboratory Equipment and Commodities Procurement Liaison Officer(CDC)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.591Z"
+        },
+        {
+          "id": 23,
+          "code": "0023",
+          "business": "kbjobs",
+          "url": "https://ats.ethiojobs.net/company/jobs/corporate-hr@greatabyssinia.com",
+          "url_hash": "70354f380fb32178ff6380e0f59e0a26a0b4e02ca9483d8104101a9ed6d9049d",
+          "title": "Senior Site Engineer - ASSEGA Construction",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.616Z"
         }
       ]
     }
