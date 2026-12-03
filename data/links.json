@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 396,
+      "next_id": 397,
       "links": [
         {
           "id": 1,
@@ -3954,6 +3954,16 @@
           "title": "Sales Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.398Z"
+        },
+        {
+          "id": 396,
+          "code": "0396",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/sales-executive-protective-coatings-a6f81029",
+          "url_hash": "0c563f9a9e69a7f4edbe7354988ecdb17d1f14df5abf671027c1001ba8ba8d3c",
+          "title": "Sales Executive – Protective Coatings",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:14.445Z"
         }
       ]
     }
