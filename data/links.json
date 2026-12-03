@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1685,
+      "next_id": 1686,
       "links": [
         {
           "id": 1,
@@ -16844,6 +16844,16 @@
           "title": "Human Resources (HR) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:08.041Z"
+        },
+        {
+          "id": 1685,
+          "code": "1685",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lBTSc7crP7-cashier-accountant",
+          "url_hash": "9623b32eff0543143a07eea31b689a3672e831e52023512252b35db658185cfb",
+          "title": "Cashier Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:08.158Z"
         }
       ]
     }
