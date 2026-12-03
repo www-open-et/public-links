@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 912,
+      "next_id": 913,
       "links": [
         {
           "id": 1,
@@ -9114,6 +9114,16 @@
           "title": "Head Clinic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:48.628Z"
+        },
+        {
+          "id": 912,
+          "code": "0912",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ICMO76bnEc-emergency-response-project-manager",
+          "url_hash": "f4ca6c0405b9834a3a225cb04eb08b3b72a263aed0a65a6b80169598e1069b3d",
+          "title": "Emergency Response Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:48.709Z"
         }
       ]
     }
