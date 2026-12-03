@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1932,
+      "next_id": 1933,
       "links": [
         {
           "id": 1,
@@ -19314,6 +19314,16 @@
           "title": "Cold Shear Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:39.222Z"
+        },
+        {
+          "id": 1932,
+          "code": "1932",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uCMyt3SldT-sales-officer",
+          "url_hash": "faf1a1eb3f33ccac569d59c9ec529de609e29abde56f1c7e6827f4b26840074d",
+          "title": "Sales officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:39.363Z"
         }
       ]
     }
