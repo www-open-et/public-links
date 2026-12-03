@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 477,
+      "next_id": 478,
       "links": [
         {
           "id": 1,
@@ -4764,6 +4764,16 @@
           "title": "TERMS OF REFERENCE FOR Development of an HDP Nexus Operational Guideline and Delivery of Leadership ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.707Z"
+        },
+        {
+          "id": 477,
+          "code": "0477",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1K2goQ7omM-bid-announcement-of-external-audit-firmsre-advertisement",
+          "url_hash": "e62d04fe1325b5ea31c25338129fd6efc8144eb0a8d255a1abaeafeac472689d",
+          "title": "Bid Announcement of External Audit Firms(Re-Advertisement)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.760Z"
         }
       ]
     }
