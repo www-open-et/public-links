@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2118,
+      "next_id": 2119,
       "links": [
         {
           "id": 1,
@@ -21174,6 +21174,16 @@
           "title": "Human Capital Development Adviser (G7)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:07.253Z"
+        },
+        {
+          "id": 2118,
+          "code": "2118",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=7LiczSHmKkeXmlSatbokcO3sltrh3UpBpQAHIecpn-lUOVZSOFRRSE9BNTlIRjJGWlJOWlkzV0hQWi4u",
+          "url_hash": "fa58d25e6610e72ce99388a02c55b0c301cb6e3aebaccf4770e7a58bbee24290",
+          "title": "Program Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:07.383Z"
         }
       ]
     }
