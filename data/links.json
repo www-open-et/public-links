@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 143,
+      "next_id": 144,
       "links": [
         {
           "id": 1,
@@ -1424,6 +1424,16 @@
           "title": "Deputy General Manager, Business & Support Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.584Z"
+        },
+        {
+          "id": 143,
+          "code": "0143",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfU0JoZ4W3JZj4CZE6l16Ie1Ax_1Ie4jISrnG07YMXQ6aGt5Q/viewform",
+          "url_hash": "92d20dd8128f580cbcee938736689cf6cf4419f64efbb480d69ba00e516891da",
+          "title": "GBV OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.621Z"
         }
       ]
     }
