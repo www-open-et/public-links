@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1379,
+      "next_id": 1380,
       "links": [
         {
           "id": 1,
@@ -13784,6 +13784,16 @@
           "title": "Procurement of Consultancy Service for Assessment of Ground Water for irrigation in selected sites a",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:32.276Z"
+        },
+        {
+          "id": 1379,
+          "code": "1379",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/aMjG7MSmkz-gas-filling-operator",
+          "url_hash": "800453a9f3208961cd60733b9d712073e0bcbdebfa622313d201278aba137cb1",
+          "title": "Gas filling operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:32.382Z"
         }
       ]
     }
