@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1222,
+      "next_id": 1223,
       "links": [
         {
           "id": 1,
@@ -12214,6 +12214,16 @@
           "title": "TERMS OF REFERENCE (ToR): Training on Effective Media Engagement and Online Safety for Women Politic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:16.325Z"
+        },
+        {
+          "id": 1222,
+          "code": "1222",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UmOPmdVaHo-teacher",
+          "url_hash": "02a1b669805508e210fe3316715eaf18e3efbbf497eac69c5c029114c455fa5f",
+          "title": "Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:16.425Z"
         }
       ]
     }
