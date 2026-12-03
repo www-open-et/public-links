@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 537,
+      "next_id": 538,
       "links": [
         {
           "id": 1,
@@ -5364,6 +5364,16 @@
           "title": "CONSULTANCY ANNOUNCEMENT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:22.193Z"
+        },
+        {
+          "id": 537,
+          "code": "0537",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3z3gshQfBo-office-engineering-head",
+          "url_hash": "8b02bd02941ff5953fd5de8a82da3412923bf0dd2a403036f8a41c16559d68a8",
+          "title": "Office Engineering Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:22.252Z"
         }
       ]
     }
