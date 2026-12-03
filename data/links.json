@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2152,
+      "next_id": 2153,
       "links": [
         {
           "id": 1,
@@ -21514,6 +21514,16 @@
           "title": "Human Resources Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:11.872Z"
+        },
+        {
+          "id": 2152,
+          "code": "2152",
+          "business": "kbjobs",
+          "url": "https://forms.gle/D6k71qRJwJ72ySxQ9",
+          "url_hash": "13599fab9eccf7f52be2341fc45581cb61930a87cb754d831babbe6f6475f6fc",
+          "title": "Risk Management Officer – Awash Capital S.C. Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:12.012Z"
         }
       ]
     }
