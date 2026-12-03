@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1397,
+      "next_id": 1398,
       "links": [
         {
           "id": 1,
@@ -13964,6 +13964,16 @@
           "title": "Request for Proposals (RFP) & Terms of Reference (ToR)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:34.234Z"
+        },
+        {
+          "id": 1397,
+          "code": "1397",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bAjNSqXSuK-human-resource-facility-officer",
+          "url_hash": "cf687ae873f1a6fb5063ca51b6f669e66be5425a6714ffda08b16ec29bd32899",
+          "title": "Human Resource & Facility Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:34.333Z"
         }
       ]
     }
