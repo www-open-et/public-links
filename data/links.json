@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1265,
+      "next_id": 1266,
       "links": [
         {
           "id": 1,
@@ -12644,6 +12644,16 @@
           "title": "Consultancy Service Request For Mental Health Awareness and Skill-Based Counseling Intervention Trai",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:20.683Z"
+        },
+        {
+          "id": 1265,
+          "code": "1265",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WEpHVIo8Km-senior-human-rights-officer",
+          "url_hash": "4b89f2d001079808e4100bda79278a1ef4d0728370c2cbd766a8496ee3523493",
+          "title": "Senior Human Rights Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:20.787Z"
         }
       ]
     }
