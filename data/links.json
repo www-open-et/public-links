@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2055,
+      "next_id": 2056,
       "links": [
         {
           "id": 1,
@@ -20544,6 +20544,16 @@
           "title": "SENIOR ICT SYSTEM INTEGRATION & KEY ACCOUNT MANAGER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:58.628Z"
+        },
+        {
+          "id": 2055,
+          "code": "2055",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yUI3WTIJ7Z-project-officer-coffee",
+          "url_hash": "ccfc9879b5e4b2755f0c516f15560d6de829c034a66f522254f17784bdee26e8",
+          "title": "Project Officer _ Coffee",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:58.754Z"
         }
       ]
     }
