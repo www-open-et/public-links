@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 889,
+      "next_id": 890,
       "links": [
         {
           "id": 1,
@@ -8884,6 +8884,16 @@
           "title": "Data Encoder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:46.829Z"
+        },
+        {
+          "id": 889,
+          "code": "0889",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HNv1yqKVz8-light-vehicle-driver",
+          "url_hash": "17193d71a76ccd9034dfc5362499d8de819e91f43b2d95fa911b8f531bb8e3bd",
+          "title": "Light Vehicle Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:46.898Z"
         }
       ]
     }
