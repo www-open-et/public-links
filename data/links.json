@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2271,
+      "next_id": 2272,
       "links": [
         {
           "id": 1,
@@ -22704,6 +22704,16 @@
           "title": "Marketing and Communications Assistant – Horti-LIFE Green Growth Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:28.940Z"
+        },
+        {
+          "id": 2271,
+          "code": "2271",
+          "business": "kbjobs",
+          "url": "https://jobs.worksimplehr.com/companies/nile-insurance-s-c",
+          "url_hash": "a4a6a4b88a4c903cf8dcb8aef9f53813ce1a6f038c62209ec7f851f08502b982",
+          "title": "Nile Insurance Job Vacancy 2026 – 10 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:29.106Z"
         }
       ]
     }
