@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 684,
+      "next_id": 685,
       "links": [
         {
           "id": 1,
@@ -6834,6 +6834,16 @@
           "title": "Forklift Operator (Sebeta)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:31.594Z"
+        },
+        {
+          "id": 684,
+          "code": "0684",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9LR2w8RVDD-expression-of-interest-eoi-technical-capacity-strengthening-of-f4b-csos-and-local-actors-on-disability-and-social-inclusion-and-disability-responsive-programming",
+          "url_hash": "1476e35b763ebb49705ae919277b7b2dfc168259a997afdc9183bc993074fdd7",
+          "title": "Expression of Interest (EOI) – Technical Capacity Strengthening of F4B CSOs and Local Actors on Disa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:31.666Z"
         }
       ]
     }
