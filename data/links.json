@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 181,
+      "next_id": 182,
       "links": [
         {
           "id": 1,
@@ -1804,6 +1804,16 @@
           "title": "30 Sales Consultant Vacancies in Ethiopia 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.007Z"
+        },
+        {
+          "id": 181,
+          "code": "0181",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/354-trainer-and-instructor-job-vacancies-at-addis-ababa-tvet-bureau-2026-0d46f327",
+          "url_hash": "5da16d6dc4a59db2e41dc38ca6b5be2edf57c5eae441fffc7af4e1c1763e69cf",
+          "title": "354 Trainer and Instructor Job Vacancies at Addis Ababa TVET Bureau – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.044Z"
         }
       ]
     }
