@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1286,
+      "next_id": 1287,
       "links": [
         {
           "id": 1,
@@ -12854,6 +12854,16 @@
           "title": "Senior Auto Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:22.796Z"
+        },
+        {
+          "id": 1286,
+          "code": "1286",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XEaCfmEOO4-program-director",
+          "url_hash": "2533780d7a153d39382e9919156dd5b9a8888bad7dbe33cc06b493630015bf7e",
+          "title": "Program Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:22.882Z"
         }
       ]
     }
