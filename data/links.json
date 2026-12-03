@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1550,
+      "next_id": 1551,
       "links": [
         {
           "id": 1,
@@ -15494,6 +15494,16 @@
           "title": "Graduate Trainee Program (Local) – Supply Chain",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:51.362Z"
+        },
+        {
+          "id": 1550,
+          "code": "1550",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gpHH2Pa8FU-structural-foreman",
+          "url_hash": "c6229282554b48771c9078cb1f8e4984d030e6e6f041bb07ca3c81b71bf1297d",
+          "title": "Structural Foreman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:51.470Z"
         }
       ]
     }
