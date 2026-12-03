@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2265,
+      "next_id": 2266,
       "links": [
         {
           "id": 1,
@@ -22644,6 +22644,16 @@
           "title": "Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:28.060Z"
+        },
+        {
+          "id": 2265,
+          "code": "2265",
+          "business": "kbjobs",
+          "url": "https://jobs.plan-international.org/job-invite/55310/",
+          "url_hash": "0314bbf2911728277d304537290d629e2b8c3920b10013bd30c15f5065aa596f",
+          "title": "Education Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:28.201Z"
         }
       ]
     }
