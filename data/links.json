@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2316,
+      "next_id": 2317,
       "links": [
         {
           "id": 1,
@@ -23154,6 +23154,16 @@
           "title": "Baching Plant Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:35.443Z"
+        },
+        {
+          "id": 2316,
+          "code": "2316",
+          "business": "kbjobs",
+          "url": "https://t.me/Etcareersjobs",
+          "url_hash": "692fee6b6a49f0b7ba0978e9873c33dc5ced8cb520db9d043747b78e6c6d0311",
+          "title": "Cash Service Attendant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:35.583Z"
         }
       ]
     }
