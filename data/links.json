@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 35,
+      "next_id": 36,
       "links": [
         {
           "id": 1,
@@ -344,6 +344,16 @@
           "title": "Protection Officer - RPA/Monitoring",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.909Z"
+        },
+        {
+          "id": 35,
+          "code": "0035",
+          "business": "kbjobs",
+          "url": "https://career.peopleinneed.net/?pos=1209",
+          "url_hash": "ca081860cfcf7998154b6fa451e4296fc89db79fd6f32588e652755ca034eb04",
+          "title": "PIN Multiple Job Vacancies in Ethiopia 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.934Z"
         }
       ]
     }
