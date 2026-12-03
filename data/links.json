@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 394,
+      "next_id": 395,
       "links": [
         {
           "id": 1,
@@ -3934,6 +3934,16 @@
           "title": "Sales Clerk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.308Z"
+        },
+        {
+          "id": 394,
+          "code": "0394",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/sales-customer-service-and-automotive-technical-job-vacancies-2026-bee976fb",
+          "url_hash": "cda29f02648699011bc8c6968a1c7d5b9ed42b0307a4cb812a56791d744a4929",
+          "title": "Sales, Customer Service and Automotive Technical Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:14.354Z"
         }
       ]
     }
