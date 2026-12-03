@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1967,
+      "next_id": 1968,
       "links": [
         {
           "id": 1,
@@ -19664,6 +19664,16 @@
           "title": "Sales & Marketing Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:43.827Z"
+        },
+        {
+          "id": 1967,
+          "code": "1967",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vVKP5S3d4e-head-of-security",
+          "url_hash": "955af849141f61f4d645c44719b6d0639780fa91125c8ea5c94bffd37df2d503",
+          "title": "HEAD OF SECURITY",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:43.962Z"
         }
       ]
     }
