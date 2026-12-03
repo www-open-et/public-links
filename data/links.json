@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1333,
+      "next_id": 1334,
       "links": [
         {
           "id": 1,
@@ -13324,6 +13324,16 @@
           "title": "Project Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:27.464Z"
+        },
+        {
+          "id": 1333,
+          "code": "1333",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YwkZg5PoDj-accountant",
+          "url_hash": "1b991757c311e07ce85aa3a0b892e55b1802b18efd7ce96a3886072dbea7f0e2",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:27.570Z"
         }
       ]
     }
