@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1801,
+      "next_id": 1802,
       "links": [
         {
           "id": 1,
@@ -18004,6 +18004,16 @@
           "title": "Creative Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:22.047Z"
+        },
+        {
+          "id": 1801,
+          "code": "1801",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pOULuFnfbd-logistics-manager",
+          "url_hash": "9938eaf1560263cb2bc498c0347b4b81debdf93d4f7bfb4dd4ece55fe4574c40",
+          "title": "Logistics Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:22.167Z"
         }
       ]
     }
