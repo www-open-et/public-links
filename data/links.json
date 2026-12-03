@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1538,
+      "next_id": 1539,
       "links": [
         {
           "id": 1,
@@ -15374,6 +15374,16 @@
           "title": "Child Protection / GBV Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:49.987Z"
+        },
+        {
+          "id": 1538,
+          "code": "1538",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gH74gnI0Jl-marketing-officer",
+          "url_hash": "28076e96b702063e089948cb39201f8f256ebf817f296b924513aea48e4f5ee4",
+          "title": "Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:50.104Z"
         }
       ]
     }
