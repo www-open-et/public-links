@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 784,
+      "next_id": 785,
       "links": [
         {
           "id": 1,
@@ -7834,6 +7834,16 @@
           "title": "Laboratory Technologists",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:38.729Z"
+        },
+        {
+          "id": 784,
+          "code": "0784",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Di7le6n2ev-general-accountant",
+          "url_hash": "e03d2e55dca4e120cde09c5ae1042d1613011bf004c12342ba5c1eb9175f58f5",
+          "title": "General Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:38.804Z"
         }
       ]
     }
