@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 235,
+      "next_id": 236,
       "links": [
         {
           "id": 1,
@@ -2344,6 +2344,16 @@
           "title": "Customer Journey Optimisation Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.181Z"
+        },
+        {
+          "id": 235,
+          "code": "0235",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/customer-service-cashier-and-branch-management-job-vacancies-2026-31936799",
+          "url_hash": "7a0d07cb2eb058eb69ee236172832b3a607803d986edc8c3f3f9fcd96a8a4b96",
+          "title": "Customer Service, Cashier and Branch Management Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.222Z"
         }
       ]
     }
