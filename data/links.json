@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1044,
+      "next_id": 1045,
       "links": [
         {
           "id": 1,
@@ -10434,6 +10434,16 @@
           "title": "Senior Software Development and    Service Integration Officer (Re-advertisement)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:59.856Z"
+        },
+        {
+          "id": 1044,
+          "code": "1044",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NVZy0DRPGi-ict-officer",
+          "url_hash": "d1aa467b43195fd9c8b3bc996e57eb80c319f71eba71666ca42ad3e1e92cca87",
+          "title": "ICT Officer (አይሲቲ ኦፊሰር )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:59.942Z"
         }
       ]
     }
