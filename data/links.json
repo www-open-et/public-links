@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 382,
+      "next_id": 383,
       "links": [
         {
           "id": 1,
@@ -3814,6 +3814,16 @@
           "title": "Quality Controller",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.709Z"
+        },
+        {
+          "id": 382,
+          "code": "0382",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/rammis-bank-job-vacancy-2026-10-positions-1a9c8577",
+          "url_hash": "568bc206faf8524a1dec5b52370b87c77ca2f5e3206ee61c011cec6be5688f4e",
+          "title": "Rammis Bank Job Vacancy 2026 – 10 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.755Z"
         }
       ]
     }
