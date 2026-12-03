@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1813,
+      "next_id": 1814,
       "links": [
         {
           "id": 1,
@@ -18124,6 +18124,16 @@
           "title": "Executive – Optometrist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:23.706Z"
+        },
+        {
+          "id": 1813,
+          "code": "1813",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pjPz4KVP3H-open-bid-moterbike-injection",
+          "url_hash": "95a16686b632ba1900ef4081ee1c5db35b8f11afd9d43763d392f969a3ac98dc",
+          "title": "OPEN BID: Moterbike (Injection)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:23.836Z"
         }
       ]
     }
