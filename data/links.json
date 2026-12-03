@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1479,
+      "next_id": 1480,
       "links": [
         {
           "id": 1,
@@ -14784,6 +14784,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:43.295Z"
+        },
+        {
+          "id": 1479,
+          "code": "1479",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dpW4wrcMow-sales-officer",
+          "url_hash": "940386cafca10d17b9b272fbf59e785ddc92c25e5e2e2a1e99cfc0699cb43786",
+          "title": "Sales officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:43.414Z"
         }
       ]
     }
