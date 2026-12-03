@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1504,
+      "next_id": 1505,
       "links": [
         {
           "id": 1,
@@ -15034,6 +15034,16 @@
           "title": "Inventory Controller",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:46.150Z"
+        },
+        {
+          "id": 1504,
+          "code": "1504",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/exfMpg7lpS-electrical-engineer-sms-maintenance-on-behalf-of-our-client",
+          "url_hash": "2e5f7fc509d67d2d25cc6bd33be65a54c5d684c13932b416c20e813d7add9be8",
+          "title": "Electrical Engineer – SMS Maintenance- On Behalf of Our Client",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:46.289Z"
         }
       ]
     }
