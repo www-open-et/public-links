@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2123,
+      "next_id": 2124,
       "links": [
         {
           "id": 1,
@@ -21224,6 +21224,16 @@
           "title": "MEAL ASSISTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:07.952Z"
+        },
+        {
+          "id": 2123,
+          "code": "2123",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=K-qPwVmLHEikU3LK3T1ufdKGGk5uDKVLomPSsZoCf0VURE1XSk5UUUY5UDVZUVI0WjJFRTQ1SFdHUi4u",
+          "url_hash": "5495d5cf6281a3525471b62004ddda83a0b73043d06c41b799cac6682bc889cd",
+          "title": "Administrative Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:08.065Z"
         }
       ]
     }
