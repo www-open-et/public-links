@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 293,
+      "next_id": 294,
       "links": [
         {
           "id": 1,
@@ -2924,6 +2924,16 @@
           "title": "Health, Nutrition, Faith Engagement and HIV/TB Leadership Jobs – 4 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.678Z"
+        },
+        {
+          "id": 293,
+          "code": "0293",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/hibret-bank-multiple-banking-and-it-job-vacancies-2026-d019e4c3",
+          "url_hash": "b67c52f784c04df01d88f01b03bcdbb482ac604a8f5bc07d0f54cf055841905c",
+          "title": "Hibret Bank Multiple Banking and IT Job Vacancies– 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.722Z"
         }
       ]
     }
