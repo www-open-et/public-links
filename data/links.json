@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 316,
+      "next_id": 317,
       "links": [
         {
           "id": 1,
@@ -3154,6 +3154,16 @@
           "title": "Junior IT Officer – Fresh Graduate Vacancy in Ethiopia 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.671Z"
+        },
+        {
+          "id": 316,
+          "code": "0316",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/junior-legal-advisor-c2012444",
+          "url_hash": "8b73ab93a6e04ad239a5b0cfae7a07edaf1a56ce73a91e4b66b6758a3d17a509",
+          "title": "Junior Legal Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.715Z"
         }
       ]
     }
