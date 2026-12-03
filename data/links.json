@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1313,
+      "next_id": 1314,
       "links": [
         {
           "id": 1,
@@ -13124,6 +13124,16 @@
           "title": "Welder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:25.402Z"
+        },
+        {
+          "id": 1313,
+          "code": "1313",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YAf1jSmSzf-dump-truck-driver",
+          "url_hash": "c2e7b53950ba4b597a417b30e8e86af872f2153055ab466ddd1cb5b18baa4215",
+          "title": "Dump Truck Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:25.503Z"
         }
       ]
     }
