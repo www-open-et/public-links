@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 772,
+      "next_id": 773,
       "links": [
         {
           "id": 1,
@@ -7714,6 +7714,16 @@
           "title": "Director of Finance and Operations (DFO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:37.835Z"
+        },
+        {
+          "id": 772,
+          "code": "0772",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/D3tCeKAbEX-administrative-assistant-semera-1052026",
+          "url_hash": "95bcf9a19721075aa08159b1403bd3c739fa3d2505137ec1dddfb6b50d973cff",
+          "title": "Administrative Assistant-Semera-105/2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:37.901Z"
         }
       ]
     }
