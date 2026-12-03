@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1139,
+      "next_id": 1140,
       "links": [
         {
           "id": 1,
@@ -11384,6 +11384,16 @@
           "title": "Program Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:08.335Z"
+        },
+        {
+          "id": 1139,
+          "code": "1139",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ReszcB4wtf-head-of-store",
+          "url_hash": "a6946ba0aa879c5bbad9bb41dcc2ce76733158c8e2f73043e9501247084888e0",
+          "title": "Head of Store",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:08.425Z"
         }
       ]
     }
