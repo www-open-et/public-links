@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1927,
+      "next_id": 1928,
       "links": [
         {
           "id": 1,
@@ -19264,6 +19264,16 @@
           "title": "Brand Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:38.498Z"
+        },
+        {
+          "id": 1927,
+          "code": "1927",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tv9VaCmP38-laundry-supervisor",
+          "url_hash": "5cb35feb3966535947956ef174b43c4ca4f036048554550d1608f7f134355391",
+          "title": "Laundry Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:38.651Z"
         }
       ]
     }
