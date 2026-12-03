@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1152,
+      "next_id": 1153,
       "links": [
         {
           "id": 1,
@@ -11514,6 +11514,16 @@
           "title": "Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:09.552Z"
+        },
+        {
+          "id": 1152,
+          "code": "1152",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RzRYjygBep-senior-sanitary-engineer",
+          "url_hash": "b540a4b8676700d489e81c71dbdb317df90e12ad55cd154d8da7dc85bcc76dee",
+          "title": "Senior Sanitary Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:09.643Z"
         }
       ]
     }
