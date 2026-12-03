@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 184,
+      "next_id": 185,
       "links": [
         {
           "id": 1,
@@ -1834,6 +1834,16 @@
           "title": "5 Job Vacancies in Engineering, Laboratory, Workshop, HR and Logistics – November 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.124Z"
+        },
+        {
+          "id": 184,
+          "code": "0184",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/9-job-vacancies-at-aser-construction-1fff6642",
+          "url_hash": "ff798362b926547d53383ebb4288f687564f669edb7f1129a2b026f14f48c7e1",
+          "title": "9 Job Vacancies at ASER Construction",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.161Z"
         }
       ]
     }
