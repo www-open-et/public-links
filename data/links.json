@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1921,
+      "next_id": 1922,
       "links": [
         {
           "id": 1,
@@ -19204,6 +19204,16 @@
           "title": "PROJECT COORDINATOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:37.696Z"
+        },
+        {
+          "id": 1921,
+          "code": "1921",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tc0IjK7VpE-pharmacy-head",
+          "url_hash": "ffa97708d5d17fadbe25300a5935a7ac51b2584d37bb5acd4118e503d3d4c8ec",
+          "title": "Pharmacy Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:37.837Z"
         }
       ]
     }
