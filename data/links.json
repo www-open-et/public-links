@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 543,
+      "next_id": 544,
       "links": [
         {
           "id": 1,
@@ -5424,6 +5424,16 @@
           "title": "Senior Contract Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:22.574Z"
+        },
+        {
+          "id": 543,
+          "code": "0543",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4AsFLWSbVw-senior-safety-security-and-access-coordinator",
+          "url_hash": "dd860bf954e0cdde02e3e926d1ade2a6d65cefb87a5530301f3523a2131f7773",
+          "title": "Senior Safety, Security and Access Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:22.635Z"
         }
       ]
     }
