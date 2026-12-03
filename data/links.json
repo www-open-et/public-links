@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1925,
+      "next_id": 1926,
       "links": [
         {
           "id": 1,
@@ -19244,6 +19244,16 @@
           "title": "Senior Product Development Expert - Retail & MSME",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:38.236Z"
+        },
+        {
+          "id": 1925,
+          "code": "1925",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/toPWPWspsb-senior-internal-auditor",
+          "url_hash": "209342e6cc77b2cbb9e829ef4f56ec60b7eef697f7742b92f22dd1d29282910d",
+          "title": "Senior Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:38.365Z"
         }
       ]
     }
