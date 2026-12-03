@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 945,
+      "next_id": 946,
       "links": [
         {
           "id": 1,
@@ -9444,6 +9444,16 @@
           "title": "Production Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:51.840Z"
+        },
+        {
+          "id": 945,
+          "code": "0945",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JWRLYK6GKg-senior-auto-mechanic",
+          "url_hash": "ea5feb154c9407832e2ffe61062c9db62e99e278e4806f33e1024108e3a18ccb",
+          "title": "Senior Auto Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:51.919Z"
         }
       ]
     }
