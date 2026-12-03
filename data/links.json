@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1914,
+      "next_id": 1915,
       "links": [
         {
           "id": 1,
@@ -19134,6 +19134,16 @@
           "title": "Logistics Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:36.755Z"
+        },
+        {
+          "id": 1914,
+          "code": "1914",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/t9ajSINNj7-sen-agronomy-coordinator",
+          "url_hash": "5ef1598c168a43c99ee99cdcf30ade3e68b14b8e52bf5ebcf601294397fdf3eb",
+          "title": "Sen. Agronomy Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:36.872Z"
         }
       ]
     }
