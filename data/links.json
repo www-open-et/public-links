@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1576,
+      "next_id": 1577,
       "links": [
         {
           "id": 1,
@@ -15754,6 +15754,16 @@
           "title": "Monitoring, Evaluation, Accountability, Research, and Learning (MEARL) Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:54.439Z"
+        },
+        {
+          "id": 1576,
+          "code": "1576",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hdRi8p0hSS-office-manager",
+          "url_hash": "9502e0117d52556cf7f72faabe5c4a046cd731d112c50ff4b33eda90eb9ded7a",
+          "title": "Office Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:54.547Z"
         }
       ]
     }
