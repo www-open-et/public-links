@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1489,
+      "next_id": 1490,
       "links": [
         {
           "id": 1,
@@ -14884,6 +14884,16 @@
           "title": "Supply Chain Division Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:44.426Z"
+        },
+        {
+          "id": 1489,
+          "code": "1489",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/eCybHXXPI8-system-assistant",
+          "url_hash": "46982c359554153ace84c789b20f196138d41c385e46b8b6e87393a3ccbc372d",
+          "title": "System Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:44.535Z"
         }
       ]
     }
