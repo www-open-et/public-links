@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1987,
+      "next_id": 1988,
       "links": [
         {
           "id": 1,
@@ -19864,6 +19864,16 @@
           "title": "Senior Accountant (Female)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:46.621Z"
+        },
+        {
+          "id": 1987,
+          "code": "1987",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wBbN7GG99J-project-driver-jinka",
+          "url_hash": "0c1b563f0a15b530e0d95c5436774cd39e1d5ff74861dc16c76717178ff9e17b",
+          "title": "Project Driver (Jinka)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:46.760Z"
         }
       ]
     }
