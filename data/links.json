@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1879,
+      "next_id": 1880,
       "links": [
         {
           "id": 1,
@@ -18784,6 +18784,16 @@
           "title": "Senior Banking Business Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:32.144Z"
+        },
+        {
+          "id": 1879,
+          "code": "1879",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rz9BtzIaDW-senior-compliance-officer-re-advertised",
+          "url_hash": "22f9f979270df0c41f218420487102d42de455b6d1424c591111f3977aa9b113",
+          "title": "Senior Compliance Officer Re- Advertised",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:32.259Z"
         }
       ]
     }
