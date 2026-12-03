@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1525,
+      "next_id": 1526,
       "links": [
         {
           "id": 1,
@@ -15244,6 +15244,16 @@
           "title": "Coffee Processing Factory Shift Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:48.528Z"
+        },
+        {
+          "id": 1525,
+          "code": "1525",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/g0ehk0ry9n-director-finance-and-accounts-department",
+          "url_hash": "5978a0de61312b77253662cc1a63b7c234d1be3acee6c594d51a4586dfa1ceb1",
+          "title": "Director, Finance and Accounts Department",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:48.660Z"
         }
       ]
     }
