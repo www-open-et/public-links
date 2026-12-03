@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 742,
+      "next_id": 743,
       "links": [
         {
           "id": 1,
@@ -7414,6 +7414,16 @@
           "title": "Senior Chemist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:35.676Z"
+        },
+        {
+          "id": 742,
+          "code": "0742",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Bx6yOmyU8T-production-quality-control-officer-wooden-furniture-manufacturing",
+          "url_hash": "27bbef6e123924fa742149ce82cc7bebe432688603e526a190863570682ffc65",
+          "title": "Production Quality Control Officer – Wooden Furniture Manufacturing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:35.761Z"
         }
       ]
     }
