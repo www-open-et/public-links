@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 664,
+      "next_id": 665,
       "links": [
         {
           "id": 1,
@@ -6634,6 +6634,16 @@
           "title": "Data Clerk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:30.295Z"
+        },
+        {
+          "id": 664,
+          "code": "0664",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8p2sBhghzs-researcher-panda-unit",
+          "url_hash": "a1a565ffa16b62d8eac3c707088996d6dd9dbfec8fc52663a98cde2fb9674798",
+          "title": "Researcher – PANDA Unit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:30.361Z"
         }
       ]
     }
