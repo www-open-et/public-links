@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2374,
+      "next_id": 2375,
       "links": [
         {
           "id": 1,
@@ -23734,6 +23734,16 @@
           "title": "Community Nutrition Promotor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:44.307Z"
+        },
+        {
+          "id": 2374,
+          "code": "2374",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/en-US/WorldVisionInternational/job/Tigray-Region-Ethiopia/IYCF-E-Officer_JR53815?locationCountry=db69c460446c11de98360015c5e6daf6",
+          "url_hash": "2714e1ca01718970b568d3bce01b14466c3bffb5bde143c832bd27099c79f1e1",
+          "title": "IYCF-E Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:44.478Z"
         }
       ]
     }
