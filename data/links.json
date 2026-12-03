@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 580,
+      "next_id": 581,
       "links": [
         {
           "id": 1,
@@ -5794,6 +5794,16 @@
           "title": "Property Administration",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:24.829Z"
+        },
+        {
+          "id": 580,
+          "code": "0580",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5YuXvHfkOf-cloud-business-development-cloud-bd",
+          "url_hash": "8b29d6afb134559fa2f0606f1f89ed521ae674b56cc5cea0b606fe4d2e0a8c3f",
+          "title": "Cloud Business Development (Cloud BD)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.885Z"
         }
       ]
     }
