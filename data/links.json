@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 972,
+      "next_id": 973,
       "links": [
         {
           "id": 1,
@@ -9714,6 +9714,16 @@
           "title": "Head of Finance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:53.913Z"
+        },
+        {
+          "id": 972,
+          "code": "0972",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KRq2d8IQZF-food-court-supervisor",
+          "url_hash": "d304df9f236f4bb4193ef3cf385b69dbfa0215e2f80558567904ce605d477e7d",
+          "title": "Food Court Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:53.979Z"
         }
       ]
     }
