@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2384,
+      "next_id": 2385,
       "links": [
         {
           "id": 1,
@@ -23834,6 +23834,16 @@
           "title": "GBV OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:46.089Z"
+        },
+        {
+          "id": 2384,
+          "code": "2384",
+          "business": "kbjobs",
+          "url": "https://www.dololoet.com/",
+          "url_hash": "1f2f6acceb4bdccbb6c62eee695880a3fce76a4b656446f3f42bf92a9fc4a90f",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:46.305Z"
         }
       ]
     }
