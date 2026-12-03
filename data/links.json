@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1845,
+      "next_id": 1846,
       "links": [
         {
           "id": 1,
@@ -18444,6 +18444,16 @@
           "title": "Plastic Manufacturing Assistant Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:27.765Z"
+        },
+        {
+          "id": 1845,
+          "code": "1845",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/quJXbUnseu-accountant-erppos-system-administrator",
+          "url_hash": "841bfa5aa83c422fabed7bd2f1e96ee444e9ffec69549a4ed5406e75be65974b",
+          "title": "Accountant – ERP/POS System Administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:27.923Z"
         }
       ]
     }
