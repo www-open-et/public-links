@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1080,
+      "next_id": 1081,
       "links": [
         {
           "id": 1,
@@ -10794,6 +10794,16 @@
           "title": "Finance Intern - Nunhems Ethiopia Plc",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:03.236Z"
+        },
+        {
+          "id": 1080,
+          "code": "1080",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/P1wb7ftLBu-english-teacher",
+          "url_hash": "db76525c9f1082e561d6d56fb6ad20125521be575b50e54540fd19e0c9f7466b",
+          "title": "English Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:03.330Z"
         }
       ]
     }
