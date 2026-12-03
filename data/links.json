@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1061,
+      "next_id": 1062,
       "links": [
         {
           "id": 1,
@@ -10604,6 +10604,16 @@
           "title": "Senior Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:01.328Z"
+        },
+        {
+          "id": 1061,
+          "code": "1061",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OCDvK8zaM2-general-manager",
+          "url_hash": "9e1aa08c9b8d87029e3b9a12688127f19f0bac6ae7a4167e9df40e30aee93751",
+          "title": "General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:01.433Z"
         }
       ]
     }
