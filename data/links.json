@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1791,
+      "next_id": 1792,
       "links": [
         {
           "id": 1,
@@ -17904,6 +17904,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:20.791Z"
+        },
+        {
+          "id": 1791,
+          "code": "1791",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oxboNCifWh-senior-lathe-machine-operator",
+          "url_hash": "59abe951da451ece96dfe00d6696602bf9fa48ce7b734d57e9a34b11f2eb44a0",
+          "title": "SENIOR LATHE MACHINE OPERATOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:20.915Z"
         }
       ]
     }
