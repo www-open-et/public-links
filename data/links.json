@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 202,
+      "next_id": 203,
       "links": [
         {
           "id": 1,
@@ -2014,6 +2014,16 @@
           "title": "AMG Holdings Job Vacancies – 13 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.819Z"
+        },
+        {
+          "id": 202,
+          "code": "0202",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/amg-holdings-multiple-job-vacancies-2026-77a39669",
+          "url_hash": "604b24f60bc623ace154c5b1c9fb746afcd82cfdb0250abe73b7d171b0ad99b4",
+          "title": "AMG Holdings – Multiple Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.859Z"
         }
       ]
     }
