@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 392,
+      "next_id": 393,
       "links": [
         {
           "id": 1,
@@ -3914,6 +3914,16 @@
           "title": "Roving Education Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.213Z"
+        },
+        {
+          "id": 392,
+          "code": "0392",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/sales-and-cashier-fresh-graduate-positions-2026-de3a9166",
+          "url_hash": "ca9aa7d218bc65a66671135fbbaffcbe127134c48bd1495409195d6534ec0b1b",
+          "title": "Sales and Cashier Fresh Graduate Positions 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:14.258Z"
         }
       ]
     }
