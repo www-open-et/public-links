@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 364,
+      "next_id": 365,
       "links": [
         {
           "id": 1,
@@ -3634,6 +3634,16 @@
           "title": "Pharmaceutical Import Sales & Logistics Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.856Z"
+        },
+        {
+          "id": 364,
+          "code": "0364",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/pharmacy-and-nursing-job-vacancies-5c4e9371",
+          "url_hash": "6ac4eb6c28c9e52268088d849f10b240047b934b2368740686d395ca291f84b2",
+          "title": "Pharmacy and Nursing Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.904Z"
         }
       ]
     }
