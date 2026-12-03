@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 461,
+      "next_id": 462,
       "links": [
         {
           "id": 1,
@@ -4604,6 +4604,16 @@
           "title": "Sales Invoice Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:17.831Z"
+        },
+        {
+          "id": 461,
+          "code": "0461",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0rETG8Cobp-production-section-head",
+          "url_hash": "5c023e024395b192107b681970014952ae90a2856d4a0becd9256d2a0b0314c8",
+          "title": "Production Section Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:17.881Z"
         }
       ]
     }
