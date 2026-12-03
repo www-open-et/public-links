@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 563,
+      "next_id": 564,
       "links": [
         {
           "id": 1,
@@ -5624,6 +5624,16 @@
           "title": "Legal Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:23.781Z"
+        },
+        {
+          "id": 563,
+          "code": "0563",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4lVciaXn5o-marketing-and-branding-manager",
+          "url_hash": "6306f5ea5681440168c0a3a67e17b302bf8c298754c1aed215fcfddee9b86d44",
+          "title": "Marketing and Branding Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:23.845Z"
         }
       ]
     }
