@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1216,
+      "next_id": 1217,
       "links": [
         {
           "id": 1,
@@ -12154,6 +12154,16 @@
           "title": "SENIOR DIGITAL MARKETING MANAGER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:15.749Z"
+        },
+        {
+          "id": 1216,
+          "code": "1216",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UejNVZ32Kj-assistant-veterinarian",
+          "url_hash": "3c49caba2dc03cca206812d7f2caff185dd234fb34a31298df8287a1f6755a23",
+          "title": "Assistant Veterinarian",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:15.848Z"
         }
       ]
     }
