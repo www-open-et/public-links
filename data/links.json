@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1324,
+      "next_id": 1325,
       "links": [
         {
           "id": 1,
@@ -13234,6 +13234,16 @@
           "title": "Ophthalmic Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:26.546Z"
+        },
+        {
+          "id": 1324,
+          "code": "1324",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YfqorTTGvB-sr-machinery-sales-engineer",
+          "url_hash": "86bf4d484471f3b8080d0ef0f2ccbb68ce62711ca0c593142302af6b73cbfba8",
+          "title": "Sr. Machinery Sales Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:26.659Z"
         }
       ]
     }
