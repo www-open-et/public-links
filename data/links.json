@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1434,
+      "next_id": 1435,
       "links": [
         {
           "id": 1,
@@ -14334,6 +14334,16 @@
           "title": "Feeder Calender Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:38.276Z"
+        },
+        {
+          "id": 1434,
+          "code": "1434",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cR83bHUtre-regional-sales-supervisor-buna-pen-buna-plate",
+          "url_hash": "54018aff5ab45b768361f4eb68768475bd2c9f982fbc51ff1e1aa234f8a48357",
+          "title": "Regional Sales Supervisor ( Buna Pen & Buna Plate)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:38.383Z"
         }
       ]
     }
