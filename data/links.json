@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 51,
+      "next_id": 52,
       "links": [
         {
           "id": 1,
@@ -504,6 +504,16 @@
           "title": "Dashen Bank Job Vacancies 2026 – 4 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.400Z"
+        },
+        {
+          "id": 51,
+          "code": "0051",
+          "business": "kbjobs",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2541&company=dashenbank",
+          "url_hash": "782625c729d35915a6532b299157568eba8198566dc20c8840c5ee235bb13ff2",
+          "title": "Warehouse Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.433Z"
         }
       ]
     }
