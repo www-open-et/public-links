@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2003,
+      "next_id": 2004,
       "links": [
         {
           "id": 1,
@@ -20024,6 +20024,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:48.898Z"
+        },
+        {
+          "id": 2003,
+          "code": "2003",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wboGZ50OLw-import-export-officer",
+          "url_hash": "51ffb2404f75f39349e34c193e273ee60cfa01d0f7e91f482bdde252a59c15c2",
+          "title": "Import Export Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:49.035Z"
         }
       ]
     }
