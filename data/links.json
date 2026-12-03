@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1916,
+      "next_id": 1917,
       "links": [
         {
           "id": 1,
@@ -19154,6 +19154,16 @@
           "title": "Truck Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:37.011Z"
+        },
+        {
+          "id": 1916,
+          "code": "1916",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tE7WAQCoag-regional-immunization-his-specialist-consultant",
+          "url_hash": "8704b574c918eae82a75d21c323ec9f2f9c0076634e43a3ead40150386aeb6ca",
+          "title": "Regional Immunization HIS specialist – Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:37.139Z"
         }
       ]
     }
