@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1800,
+      "next_id": 1801,
       "links": [
         {
           "id": 1,
@@ -17994,6 +17994,16 @@
           "title": "Assistant Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:21.922Z"
+        },
+        {
+          "id": 1800,
+          "code": "1800",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pNPEQIiiAV-creative-director",
+          "url_hash": "7164788cc0f08e120800ece8adbe4f5c186129f7712ae59e6b1065429d66ab90",
+          "title": "Creative Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:22.047Z"
         }
       ]
     }
