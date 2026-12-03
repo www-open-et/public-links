@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1484,
+      "next_id": 1485,
       "links": [
         {
           "id": 1,
@@ -14834,6 +14834,16 @@
           "title": "Micro Insurance Underwriting Officer II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:43.875Z"
+        },
+        {
+          "id": 1484,
+          "code": "1484",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/e3tNOfc52G-junior-accountant",
+          "url_hash": "88465575fdbc185f4bbfe5702e9308bcdb4dc0a214fb5780259cb98a548a623a",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:43.991Z"
         }
       ]
     }
