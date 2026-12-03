@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 54,
+      "next_id": 55,
       "links": [
         {
           "id": 1,
@@ -534,6 +534,16 @@
           "title": "Senior District Credit Analyst-Dire Dawa District",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.493Z"
+        },
+        {
+          "id": 54,
+          "code": "0054",
+          "business": "kbjobs",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2566&company=dashenbank",
+          "url_hash": "a03b302ef292e2e6d3c9c13c1cff805d089c7c3e797750c4c6dd7c7a05845ca6",
+          "title": "Market Intelligence Specialist I for Head Office, Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.526Z"
         }
       ]
     }
