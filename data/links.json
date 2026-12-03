@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 575,
+      "next_id": 576,
       "links": [
         {
           "id": 1,
@@ -5744,6 +5744,16 @@
           "title": "CALL FOR PROPOSALS: CONSULTANCY SERVICES FOR AN AUTOMATED MEAL SYSTEM",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:24.533Z"
+        },
+        {
+          "id": 575,
+          "code": "0575",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5KBcnsxYrU-technical-manager-pharmaceutical",
+          "url_hash": "857c692ee0891e4e3b1211a6ef0eb455fb92eb9abf15cba7a93218e99df26fe4",
+          "title": "Technical Manager (Pharmaceutical)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.592Z"
         }
       ]
     }
