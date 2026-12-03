@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1137,
+      "next_id": 1138,
       "links": [
         {
           "id": 1,
@@ -11364,6 +11364,16 @@
           "title": "MEAL Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:08.164Z"
+        },
+        {
+          "id": 1137,
+          "code": "1137",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Rb7iWVpDHE-senior-operating-room-or-nurse",
+          "url_hash": "0a1811a65d3008328bc61a15fd48db393de6ec5dc94e47f10f90e35a7cca48fd",
+          "title": "Senior Operating Room (OR) Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:08.242Z"
         }
       ]
     }
