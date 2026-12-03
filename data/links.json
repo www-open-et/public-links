@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1607,
+      "next_id": 1608,
       "links": [
         {
           "id": 1,
@@ -16064,6 +16064,16 @@
           "title": "Senior Associate – Corporate and Commercial Law",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:58.116Z"
+        },
+        {
+          "id": 1607,
+          "code": "1607",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ieMQXkdN2X-purchasing-manager",
+          "url_hash": "9e973e52788556592dcf9eed17ea3de8c340c04d500a95277623023d69e52470",
+          "title": "Purchasing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:58.230Z"
         }
       ]
     }
