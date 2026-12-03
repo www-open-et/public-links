@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 148,
+      "next_id": 149,
       "links": [
         {
           "id": 1,
@@ -1474,6 +1474,16 @@
           "title": "Import and Export Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.756Z"
+        },
+        {
+          "id": 148,
+          "code": "0148",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfs7RmqyKytS3GwvMKZC4R5ai-B26-xy6dIBBf3ja920IudsQ/viewform",
+          "url_hash": "e6c50daa6a486dad84b9af90ae443cbd08e0c239b1e0ef7c1865e485baa3b458",
+          "title": "Planning and Control Tower Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.791Z"
         }
       ]
     }
