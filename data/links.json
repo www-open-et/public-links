@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1264,
+      "next_id": 1265,
       "links": [
         {
           "id": 1,
@@ -12634,6 +12634,16 @@
           "title": "Logistics Technical / Fleet Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:20.572Z"
+        },
+        {
+          "id": 1264,
+          "code": "1264",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WEMDxpjSfh-consultancy-service-request-for-mental-health-awareness-and-skill-based-counseling-intervention-training",
+          "url_hash": "c95fe76c08f1a46dec8c8dcc904fd0ac152b20d26766c68af518a0382b22eb36",
+          "title": "Consultancy Service Request For Mental Health Awareness and Skill-Based Counseling Intervention Trai",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:20.683Z"
         }
       ]
     }
