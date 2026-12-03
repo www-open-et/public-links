@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 411,
+      "next_id": 412,
       "links": [
         {
           "id": 1,
@@ -4104,6 +4104,16 @@
           "title": "Social Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.151Z"
+        },
+        {
+          "id": 411,
+          "code": "0411",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/specialist-permits-internal-external-17071797",
+          "url_hash": "095cf69705751ccf8269ee37841dc4952b377b99aadc8399240db18d4783a660",
+          "title": "Specialist – Permits ( Internal/External)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.203Z"
         }
       ]
     }
