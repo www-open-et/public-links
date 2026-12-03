@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2056,
+      "next_id": 2057,
       "links": [
         {
           "id": 1,
@@ -20554,6 +20554,16 @@
           "title": "Project Officer _ Coffee",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:58.754Z"
+        },
+        {
+          "id": 2056,
+          "code": "2056",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yVXjpkiGM4-importexport-documentation-officer",
+          "url_hash": "91c0c6ccdee6e722b7a12dce0e3e9b73a0bfeabc607dfad3b3719aaf57880ff7",
+          "title": "Import/Export Documentation Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:58.906Z"
         }
       ]
     }
