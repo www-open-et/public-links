@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1207,
+      "next_id": 1208,
       "links": [
         {
           "id": 1,
@@ -12064,6 +12064,16 @@
           "title": "Senior Operation Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:14.853Z"
+        },
+        {
+          "id": 1207,
+          "code": "1207",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UNEFCZ89Cp-graduate-trainee-program-local-finance",
+          "url_hash": "fbbc8d3961a3bda96f7ef26812af0c439cb06bd4b55d1e6232abc3f9b63fa212",
+          "title": "Graduate Trainee Program (Local) – Finance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:14.969Z"
         }
       ]
     }
