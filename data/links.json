@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 216,
+      "next_id": 217,
       "links": [
         {
           "id": 1,
@@ -2154,6 +2154,16 @@
           "title": "Banking Management, Operations, Security and Driver Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.394Z"
+        },
+        {
+          "id": 216,
+          "code": "0216",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/belayab-motors-fresh-graduate-jobs-2026-accounting-and-engineering-positions-97fa9aa1",
+          "url_hash": "17f65c9813f99c9424bccffb98985b63c5a286842485025a0ee8cdd72ef3e118",
+          "title": "Belayab Motors Fresh Graduate Jobs 2026 – Accounting and Engineering Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.434Z"
         }
       ]
     }
