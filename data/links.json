@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2360,
+      "next_id": 2361,
       "links": [
         {
           "id": 1,
@@ -23594,6 +23594,16 @@
           "title": "Faith Engagement Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:42.143Z"
+        },
+        {
+          "id": 2360,
+          "code": "2360",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Addis-Ababa-Ethiopia/HIV-TB-Lead_JR53868",
+          "url_hash": "90e80c06dcce5301e69f4adc32abf8fd198f21bbc6297cbb0450882fa6acd5e9",
+          "title": "HIV/TB Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:42.293Z"
         }
       ]
     }
