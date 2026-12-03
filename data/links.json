@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 141,
+      "next_id": 142,
       "links": [
         {
           "id": 1,
@@ -1404,6 +1404,16 @@
           "title": "Junior Customer Support Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.506Z"
+        },
+        {
+          "id": 141,
+          "code": "0141",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEArCvnMe2CPMoePRyCmQZoO78Jbfjduu_fWUevLgwOpMh9g/viewform?usp=sharing&ouid=103725463362891559433",
+          "url_hash": "0254513e74f20efc801d73b7ca318ac0efd38e67172ae55080dcd73ee3e0f227",
+          "title": "Sales Trainee",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.545Z"
         }
       ]
     }
