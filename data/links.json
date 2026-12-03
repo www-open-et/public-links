@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1731,
+      "next_id": 1732,
       "links": [
         {
           "id": 1,
@@ -17304,6 +17304,16 @@
           "title": "Youth skill Development Advisor.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:13.556Z"
+        },
+        {
+          "id": 1731,
+          "code": "1731",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mlLT2gyd0B-monitoring-and-evaluation-me-officer-hrh-project",
+          "url_hash": "f117c00710fc2e5deb3ef22d6932760548358b5c464d5e7383dfe93157e2d967",
+          "title": "Monitoring and Evaluation (M&E) Officer – HRH Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:13.685Z"
         }
       ]
     }
