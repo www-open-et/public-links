@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 854,
+      "next_id": 855,
       "links": [
         {
           "id": 1,
@@ -8534,6 +8534,16 @@
           "title": "Centre lead -SRH Centre",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:44.153Z"
+        },
+        {
+          "id": 854,
+          "code": "0854",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GB7SjJZnjo-administration-and-operations-associate",
+          "url_hash": "6473aed9fdea36e64d5ab23836b76de1d16d8d8849a17e26e46222ee5da6cd35",
+          "title": "ADMINISTRATION AND OPERATIONS ASSOCIATE",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:44.231Z"
         }
       ]
     }
