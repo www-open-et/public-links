@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1169,
+      "next_id": 1170,
       "links": [
         {
           "id": 1,
@@ -11684,6 +11684,16 @@
           "title": "Junior Machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:11.137Z"
+        },
+        {
+          "id": 1169,
+          "code": "1169",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SlntKqoMqi-clinical-nurses",
+          "url_hash": "b68a044591427be437cfa443656e0d761fa59e5779b8537ef638fa84a2475c07",
+          "title": "Clinical Nurses",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:11.226Z"
         }
       ]
     }
