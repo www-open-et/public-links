@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 981,
+      "next_id": 982,
       "links": [
         {
           "id": 1,
@@ -9804,6 +9804,16 @@
           "title": "CPiE and GBV Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:54.642Z"
+        },
+        {
+          "id": 981,
+          "code": "0981",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KrX1JJjoAd-senior-clinical-nurse",
+          "url_hash": "37d4b7124aeec19757f90545b247df8a36a57423a7e3cfbff29cb5778654b794",
+          "title": "Senior Clinical Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:54.725Z"
         }
       ]
     }
