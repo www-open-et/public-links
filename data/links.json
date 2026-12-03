@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1254,
+      "next_id": 1255,
       "links": [
         {
           "id": 1,
@@ -12534,6 +12534,16 @@
           "title": "Cybersecurity Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:19.525Z"
+        },
+        {
+          "id": 1254,
+          "code": "1254",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Vw9R4Nvda3-loading-worker",
+          "url_hash": "207f2e01c8ccc50962c31a4ebd2c6c1beef60ece1b2941c2d695ed31c5a5a9ff",
+          "title": "Loading Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:19.628Z"
         }
       ]
     }
