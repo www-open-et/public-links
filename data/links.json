@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1823,
+      "next_id": 1824,
       "links": [
         {
           "id": 1,
@@ -18224,6 +18224,16 @@
           "title": "Junior Customer Service Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:24.962Z"
+        },
+        {
+          "id": 1823,
+          "code": "1823",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qBw2N4sLqb-principal-system-administration-officer-for-addis-ababa",
+          "url_hash": "2d0d81c314c0ec148d2ab5b823d33f200995952cc83171052ac2fae542945f8c",
+          "title": "Principal System Administration Officer for Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:25.073Z"
         }
       ]
     }
