@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 79,
+      "next_id": 80,
       "links": [
         {
           "id": 1,
@@ -784,6 +784,16 @@
           "title": "Specialist: Customer Care & Support",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:01.273Z"
+        },
+        {
+          "id": 79,
+          "code": "0079",
+          "business": "kbjobs",
+          "url": "https://cecoe.org/download/special-voting-arrangements-in-ethiopia-lessons-to-be-learnt-from-international-standards-and-other-jurisdictions/",
+          "url_hash": "69e032f49bdeb89e1f3be090d6cc2b098ba83ccbc1390b18d0ad612f544fc869",
+          "title": "Terms of Reference: Study on Special Voting Arrangements and Disability-Inclusive Electoral Particip",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:01.310Z"
         }
       ]
     }
