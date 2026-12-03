@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 338,
+      "next_id": 339,
       "links": [
         {
           "id": 1,
@@ -3374,6 +3374,16 @@
           "title": "Mechanical, Electrical and Quality Control Job Vacancies – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.648Z"
+        },
+        {
+          "id": 338,
+          "code": "0338",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/medical-pharmaceutical-accounting-and-it-job-vacancies-1509a56a",
+          "url_hash": "ae906ce19d2b9ea67073502f0071ead8520ff0b515fc97faf7b44c3827a132b8",
+          "title": "Medical, Pharmaceutical, Accounting and IT Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.689Z"
         }
       ]
     }
