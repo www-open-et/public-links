@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 26,
+      "next_id": 27,
       "links": [
         {
           "id": 1,
@@ -254,6 +254,16 @@
           "title": "Senior Researcher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.669Z"
+        },
+        {
+          "id": 26,
+          "code": "0026",
+          "business": "kbjobs",
+          "url": "https://bit.ly/47WRcn7",
+          "url_hash": "2b2c271150f2dbe3fb254880b29865fd13403afb0dd445b60ff71ad79c4d4c0c",
+          "title": "Junior mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.694Z"
         }
       ]
     }
