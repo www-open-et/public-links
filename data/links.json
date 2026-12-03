@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 963,
+      "next_id": 964,
       "links": [
         {
           "id": 1,
@@ -9624,6 +9624,16 @@
           "title": "Senior budget accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:53.211Z"
+        },
+        {
+          "id": 963,
+          "code": "0963",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/K4oi82Itz3-women-protection-and-empowerment-wpe-officer",
+          "url_hash": "f59a9ecdf067be99e09431dabbeb020b232d3c4a2526050853926f19dfa2bf41",
+          "title": "Women Protection and Empowerment (WPE) Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:53.285Z"
         }
       ]
     }
