@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1181,
+      "next_id": 1182,
       "links": [
         {
           "id": 1,
@@ -11804,6 +11804,16 @@
           "title": "Structural Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:12.338Z"
+        },
+        {
+          "id": 1181,
+          "code": "1181",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/T5qYuDyBy8-cluster-coordinator-shashemene",
+          "url_hash": "982b54dcfd54b9e66bc37c08cc48d09bc98a40dcc8908c47a4be7cd8cbff1ab9",
+          "title": "Cluster Coordinator - Shashemene",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:12.439Z"
         }
       ]
     }
