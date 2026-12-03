@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1541,
+      "next_id": 1542,
       "links": [
         {
           "id": 1,
@@ -15404,6 +15404,16 @@
           "title": "Safety Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:50.359Z"
+        },
+        {
+          "id": 1541,
+          "code": "1541",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gKgvlVWfOP-procurement-manager",
+          "url_hash": "02c321be7c7e727f6d51b56ad40b4e678a05a02231b98ae30c1a3801b6192ef7",
+          "title": "Procurement Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:50.480Z"
         }
       ]
     }
