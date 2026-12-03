@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1410,
+      "next_id": 1411,
       "links": [
         {
           "id": 1,
@@ -14094,6 +14094,16 @@
           "title": "Auto Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:35.599Z"
+        },
+        {
+          "id": 1410,
+          "code": "1410",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bZcOM2arLg-inventory-controller",
+          "url_hash": "e6040a08b374ae240f068e36b08433e3f63f4f481bae9d8cbfe00ebfd5d8fd68",
+          "title": "Inventory Controller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:35.731Z"
         }
       ]
     }
