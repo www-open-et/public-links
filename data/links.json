@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1165,
+      "next_id": 1166,
       "links": [
         {
           "id": 1,
@@ -11644,6 +11644,16 @@
           "title": "Trainee Mechanical CUM Machinery Inspector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:10.732Z"
+        },
+        {
+          "id": 1165,
+          "code": "1165",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SYSe5AyDb5-medical-radiology-technology",
+          "url_hash": "fb5971614a71ddd973db88eab1be34ed10d4eb7c7cf89ddf6be8dcf5f9f13741",
+          "title": "Medical Radiology Technology",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:10.829Z"
         }
       ]
     }
