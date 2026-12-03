@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2095,
+      "next_id": 2096,
       "links": [
         {
           "id": 1,
@@ -20944,6 +20944,16 @@
           "title": "Junior Real Estate Sales Agent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:04.163Z"
+        },
+        {
+          "id": 2095,
+          "code": "2095",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zaexdTfLpw-treasury-and-trade-finance-accountant",
+          "url_hash": "b9521947c9944b306cb9fe236bd27a2039b2605fd5ad7654f479c9e631d825e5",
+          "title": "Treasury and Trade Finance Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:04.285Z"
         }
       ]
     }
