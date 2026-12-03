@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 658,
+      "next_id": 659,
       "links": [
         {
           "id": 1,
@@ -6574,6 +6574,16 @@
           "title": "VIP/Close/ Protection Senior Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:29.904Z"
+        },
+        {
+          "id": 658,
+          "code": "0658",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8ccuf2Iwin-wash-officer",
+          "url_hash": "071f0a873b4596ee985e4eb19b1b7af891c57ea77369b9fa38f88bdcf4a43c03",
+          "title": "WASH Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:29.974Z"
         }
       ]
     }
