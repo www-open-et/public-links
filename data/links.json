@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2418,
+      "next_id": 2419,
       "links": [
         {
           "id": 1,
@@ -24174,6 +24174,16 @@
           "title": "Area Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:52.615Z"
+        },
+        {
+          "id": 2418,
+          "code": "2418",
+          "business": "kbjobs",
+          "url": "https://www.selamchildrenvillage.org/",
+          "url_hash": "0b038229be654a458fb10ad6dd354bce14aab8aba74e4e830fca56cae54485c4",
+          "title": "Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:52.763Z"
         }
       ]
     }
