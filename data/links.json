@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2229,
+      "next_id": 2230,
       "links": [
         {
           "id": 1,
@@ -22284,6 +22284,16 @@
           "title": "Program Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:22.867Z"
+        },
+        {
+          "id": 2229,
+          "code": "2229",
+          "business": "kbjobs",
+          "url": "https://hris.ehrc.org/Vacancies/Index",
+          "url_hash": "3d22b78a0f1c4ab7481b0965765fd850fce5afc47788923e402b7664181ddf6f",
+          "title": "Human Rights and Administration Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:23.016Z"
         }
       ]
     }
