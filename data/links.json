@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 291,
+      "next_id": 292,
       "links": [
         {
           "id": 1,
@@ -2904,6 +2904,16 @@
           "title": "Gudina Tumsa Foundation (GTF) Job Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.581Z"
+        },
+        {
+          "id": 291,
+          "code": "0291",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/habesha-cement-12-job-vacancies-in-ethiopia-2026-dd5fe02e",
+          "url_hash": "b1fd839f322652c051df3904674b96450599349749ea4ad5891d242166437f7a",
+          "title": "Habesha Cement – 12 Job Vacancies in Ethiopia 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.629Z"
         }
       ]
     }
