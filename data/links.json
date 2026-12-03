@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 300,
+      "next_id": 301,
       "links": [
         {
           "id": 1,
@@ -2994,6 +2994,16 @@
           "title": "ILRI Internship 2026 – Liaison and Protocol Unit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.989Z"
+        },
+        {
+          "id": 300,
+          "code": "0300",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/information-security-engineering-and-audit-jobs-5242ca76",
+          "url_hash": "8666d8bd742486a6a2bec0fc6148a0d531e90f67c5060c0011640f83de2b172a",
+          "title": "Information Security, Engineering and Audit Jobs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.033Z"
         }
       ]
     }
