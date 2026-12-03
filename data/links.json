@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1672,
+      "next_id": 1673,
       "links": [
         {
           "id": 1,
@@ -16714,6 +16714,16 @@
           "title": "Higher senior Marketing  and promotion Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:06.486Z"
+        },
+        {
+          "id": 1672,
+          "code": "1672",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/klOTcgziVP-business-development-manager",
+          "url_hash": "5c12d4939fe68f9ef4767c5bb799d1705afb7e9cb4b7c0d8b56207419f8b9018",
+          "title": "Business Development Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:06.624Z"
         }
       ]
     }
