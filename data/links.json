@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1743,
+      "next_id": 1744,
       "links": [
         {
           "id": 1,
@@ -17424,6 +17424,16 @@
           "title": "mechanical engineering (cnc opretar)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:14.976Z"
+        },
+        {
+          "id": 1743,
+          "code": "1743",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/n5mqyNkCJL-light-vehicle-driver",
+          "url_hash": "1d2fb7b41afb102e993132c8f768c0facaaa24eb79ddcd270e5f92bb995ec214",
+          "title": "Light Vehicle Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:15.084Z"
         }
       ]
     }
