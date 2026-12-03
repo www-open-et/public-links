@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1360,
+      "next_id": 1361,
       "links": [
         {
           "id": 1,
@@ -13594,6 +13594,16 @@
           "title": "Material Laboratory Technician Level I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:30.269Z"
+        },
+        {
+          "id": 1360,
+          "code": "1360",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZjxaTF3bd0-bid-notice-installation-of-a-battery-operated-power-system",
+          "url_hash": "e828b65f2e31518008acf004d5fa21b4bffb309edc5a6f24a4754dd04b06eafe",
+          "title": "Bid Notice Installation of a Battery-operated Power System",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:30.388Z"
         }
       ]
     }
