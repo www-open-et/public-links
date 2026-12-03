@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1957,
+      "next_id": 1958,
       "links": [
         {
           "id": 1,
@@ -19564,6 +19564,16 @@
           "title": "Coffee Cupper and Quality Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:42.503Z"
+        },
+        {
+          "id": 1957,
+          "code": "1957",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vLwneYKQYE-marketing-specialist",
+          "url_hash": "bf00f5a6588a2e24c3daf50becea9d4ed86ecd1215a377df601bf46c9c0dfdd6",
+          "title": "Marketing Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:42.630Z"
         }
       ]
     }
