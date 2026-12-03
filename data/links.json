@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2323,
+      "next_id": 2324,
       "links": [
         {
           "id": 1,
@@ -23224,6 +23224,16 @@
           "title": "Special Advisor for Human Resources for Health",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:36.480Z"
+        },
+        {
+          "id": 2323,
+          "code": "2323",
+          "business": "kbjobs",
+          "url": "https://t.me/Tedymass",
+          "url_hash": "ece3021ae8b7545e3637ba63ad5f9a9245c0a3c1aff5c5cd222093a2d09b74b2",
+          "title": "Field Scouts / Sales Officers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:36.641Z"
         }
       ]
     }
