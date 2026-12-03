@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 285,
+      "next_id": 286,
       "links": [
         {
           "id": 1,
@@ -2844,6 +2844,16 @@
           "title": "Global Bank Ethiopia Job Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.312Z"
+        },
+        {
+          "id": 285,
+          "code": "0285",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/global-insurance-company-job-vacancies-2026-5-positions-35c9541a",
+          "url_hash": "881374d6075b72ec0b00d6dc3cb3ae10aa7d5bf468526adb27d253658b0c177d",
+          "title": "Global Insurance Company Job Vacancies 2026 – 5 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.363Z"
         }
       ]
     }
