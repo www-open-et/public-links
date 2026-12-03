@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1292,
+      "next_id": 1293,
       "links": [
         {
           "id": 1,
@@ -12914,6 +12914,16 @@
           "title": "Parts and Service Sales Rep.(PSSR)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:23.396Z"
+        },
+        {
+          "id": 1292,
+          "code": "1292",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XN8osxSrSw-administrative-manager",
+          "url_hash": "ac651432beb54bf7161c79823c11b28f943c760fe0695ff8bf80219126632403",
+          "title": "Administrative Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:23.495Z"
         }
       ]
     }
