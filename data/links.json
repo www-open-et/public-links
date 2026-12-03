@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2327,
+      "next_id": 2328,
       "links": [
         {
           "id": 1,
@@ -23264,6 +23264,16 @@
           "title": "Senior Real Estate Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:37.083Z"
+        },
+        {
+          "id": 2327,
+          "code": "2327",
+          "business": "kbjobs",
+          "url": "https://t.me/debiengineering/",
+          "url_hash": "4a77014a03fe931de5bee9b9babc6cc4028dd34bac00592b7bc8f7ec4ff0ad5e",
+          "title": "Junior Accountant, Salesperson and Marketing Personnel Jobs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:37.223Z"
         }
       ]
     }
