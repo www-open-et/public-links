@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 867,
+      "next_id": 868,
       "links": [
         {
           "id": 1,
@@ -8664,6 +8664,16 @@
           "title": "Customer Relation Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:45.148Z"
+        },
+        {
+          "id": 867,
+          "code": "0867",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GcHyvsS2si-hr-officer",
+          "url_hash": "a996e851f1a13c14580ab5b067fc5cdee772918d7e08c1e1069352127ff817ed",
+          "title": "Coffee export and documentation specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:45.229Z"
         }
       ]
     }
