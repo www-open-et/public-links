@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 699,
+      "next_id": 700,
       "links": [
         {
           "id": 1,
@@ -6984,6 +6984,16 @@
           "title": "ENVIRONMENTAL ENGINEER/SPECIALIST",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:32.605Z"
+        },
+        {
+          "id": 699,
+          "code": "0699",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9yx35d0EFw-sales-manager",
+          "url_hash": "cab20ccaaeec6bc274c4b9cfb99154a4c7c50c4594bbbfbd330f47a97791a4c0",
+          "title": "Sales manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:32.678Z"
         }
       ]
     }
