@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1699,
+      "next_id": 1700,
       "links": [
         {
           "id": 1,
@@ -16984,6 +16984,16 @@
           "title": "Office Support Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:09.728Z"
+        },
+        {
+          "id": 1699,
+          "code": "1699",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lUcH3qLfNN-marketing-manager",
+          "url_hash": "e8fd05f68697a382565d0188cdf6131255c945f89d6d4256461b1dde058b290b",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:09.846Z"
         }
       ]
     }
