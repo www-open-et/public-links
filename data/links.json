@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1842,
+      "next_id": 1843,
       "links": [
         {
           "id": 1,
@@ -18414,6 +18414,16 @@
           "title": "Senior System Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:27.394Z"
+        },
+        {
+          "id": 1842,
+          "code": "1842",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qtC6EoUPhZ-quality-assurance-supervisor-yekatit-paper-converting-plc",
+          "url_hash": "314ca265366f241ed473d2814ac9c298e975d99b4919f638e8adbdb6e7fc3341",
+          "title": "Quality Assurance Supervisor - Yekatit Paper Converting PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:27.517Z"
         }
       ]
     }
