@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 871,
+      "next_id": 872,
       "links": [
         {
           "id": 1,
@@ -8704,6 +8704,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:45.453Z"
+        },
+        {
+          "id": 871,
+          "code": "0871",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GgZsnuACqX-invitation-to-bid-procurement-of-audit-services-for-bridge-liway-ii-horti-life-green-growth-projects-bid-number-06826snv",
+          "url_hash": "26617a0af49f1cff4655f311b67d3606f025908555639b6463348447775be314",
+          "title": "INVITATION TO BID  PROCUREMENT OF AUDIT SERVICES FOR BRIDGE+, LIWAY II & Horti Life-Green Growth PRO",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:45.530Z"
         }
       ]
     }
