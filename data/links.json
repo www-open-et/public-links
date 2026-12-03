@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 514,
+      "next_id": 515,
       "links": [
         {
           "id": 1,
@@ -5134,6 +5134,16 @@
           "title": "Professional Mechanical Engineer (Supervisor)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:20.828Z"
+        },
+        {
+          "id": 514,
+          "code": "0514",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2wnzrwXkLD-receptionist-giz-minaye-office",
+          "url_hash": "f7a39db4d61d8875e15410d19aa14b7499e137c480182574791553c31e3e1972",
+          "title": "Receptionist-GIZ Minaye Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:20.880Z"
         }
       ]
     }
