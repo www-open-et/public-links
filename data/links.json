@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1754,
+      "next_id": 1755,
       "links": [
         {
           "id": 1,
@@ -17534,6 +17534,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:16.242Z"
+        },
+        {
+          "id": 1754,
+          "code": "1754",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ngb1P3NnLO-storekeeper",
+          "url_hash": "36b70a3516c700a0ef51ff5bee21d33a237c73e397b6b13fad41a818413c17f5",
+          "title": "Storekeeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:16.389Z"
         }
       ]
     }
