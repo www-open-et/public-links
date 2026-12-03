@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1473,
+      "next_id": 1474,
       "links": [
         {
           "id": 1,
@@ -14724,6 +14724,16 @@
           "title": "KIZEN & Operating Procedure Expert - Yekatit Paper Converting PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:42.639Z"
+        },
+        {
+          "id": 1473,
+          "code": "1473",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dfLXtFiEui-field-monitoring-evaluation-and-reporting-officer",
+          "url_hash": "62152177b677d75238725c82e2d6f6a451df66e5c515124bb844c23641e7903a",
+          "title": "Field Monitoring, Evaluation, and Reporting Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:42.749Z"
         }
       ]
     }
