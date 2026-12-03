@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1976,
+      "next_id": 1977,
       "links": [
         {
           "id": 1,
@@ -19754,6 +19754,16 @@
           "title": "Regional Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:45.049Z"
+        },
+        {
+          "id": 1976,
+          "code": "1976",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vpqVVbANwn-category-manager-commerce-on-behalf-of-our-client",
+          "url_hash": "54457c924197cf7d0bb93ffc9e4c0cdeed5b32cb6cd53cee5382f472926a9e4e",
+          "title": "Category Manager – Commerce ( on behalf of our client)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:45.193Z"
         }
       ]
     }
