@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1133,
+      "next_id": 1134,
       "links": [
         {
           "id": 1,
@@ -11324,6 +11324,16 @@
           "title": "Property Administration Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:07.779Z"
+        },
+        {
+          "id": 1133,
+          "code": "1133",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RTK965UgJq-hr-officer",
+          "url_hash": "7d4fe0bea1086178660b687094ff5b58b6dbdb42bcec4eb2aaec9f37311524d1",
+          "title": "HR officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:07.875Z"
         }
       ]
     }
