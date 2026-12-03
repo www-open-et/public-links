@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 676,
+      "next_id": 677,
       "links": [
         {
           "id": 1,
@@ -6754,6 +6754,16 @@
           "title": "Banking Business Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:31.066Z"
+        },
+        {
+          "id": 676,
+          "code": "0676",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/998m0AQgul-senior-landscape-designer",
+          "url_hash": "f094a683e2f28d287f89be0c9a7326c86471ccdee042816349316e3f9dc5b27e",
+          "title": "Senior Landscape Designer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:31.135Z"
         }
       ]
     }
