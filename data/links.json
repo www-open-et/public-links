@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 940,
+      "next_id": 941,
       "links": [
         {
           "id": 1,
@@ -9394,6 +9394,16 @@
           "title": "Area Sales Manager(Bishoftu, Bale Robe,Debreberhan,  Adola,Hossana)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:51.479Z"
+        },
+        {
+          "id": 940,
+          "code": "0940",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JG5Y8tfjEs-finance-department-head",
+          "url_hash": "b23fde95b408f455a6d182d953fc90d2814def5c414c42bb6ebc7d2c03cbf2be",
+          "title": "Finance Department Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:51.550Z"
         }
       ]
     }
