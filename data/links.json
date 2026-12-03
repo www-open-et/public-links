@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2097,
+      "next_id": 2098,
       "links": [
         {
           "id": 1,
@@ -20964,6 +20964,16 @@
           "title": "Marketing & Business Development Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:04.423Z"
+        },
+        {
+          "id": 2097,
+          "code": "2097",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zd4sxx3uy9-physical-education-pe-teachers",
+          "url_hash": "5de3733aa2ce52a155b4c8dc83d20ebbad9bbc7d78c1777decce4f6bace81df0",
+          "title": "Physical Education [PE] Teachers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:04.566Z"
         }
       ]
     }
