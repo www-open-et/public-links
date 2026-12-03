@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1566,
+      "next_id": 1567,
       "links": [
         {
           "id": 1,
@@ -15654,6 +15654,16 @@
           "title": "Property Adminstration Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:53.247Z"
+        },
+        {
+          "id": 1566,
+          "code": "1566",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hEEPQVWQ6H-human-resources-officer",
+          "url_hash": "75e5912f7ca446ca749175bbc6921c4a7c4ed55539d65cdf1d2c76b9a43103af",
+          "title": "Human Resources Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:53.385Z"
         }
       ]
     }
