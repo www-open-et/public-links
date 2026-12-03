@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1594,
+      "next_id": 1595,
       "links": [
         {
           "id": 1,
@@ -15934,6 +15934,16 @@
           "title": "Intern Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:56.575Z"
+        },
+        {
+          "id": 1594,
+          "code": "1594",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iE14iJ5aQY-nanny",
+          "url_hash": "0070aa36ac7d69f1ef5bff9c8881a26fccd120dbc6199e08402fe6a72433884d",
+          "title": "Nanny",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:56.692Z"
         }
       ]
     }
