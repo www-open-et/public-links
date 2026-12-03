@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1456,
+      "next_id": 1457,
       "links": [
         {
           "id": 1,
@@ -14554,6 +14554,16 @@
           "title": "senior auto electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:40.709Z"
+        },
+        {
+          "id": 1456,
+          "code": "1456",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/d9Frj7VsNu-senior-it-officer",
+          "url_hash": "946bc2814c4c77a95eb02c2906e565f4ed6f495c0d68d5091d6d0f732cb7baa2",
+          "title": "Senior IT Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:40.837Z"
         }
       ]
     }
