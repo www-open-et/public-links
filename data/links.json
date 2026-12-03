@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 505,
+      "next_id": 506,
       "links": [
         {
           "id": 1,
@@ -5044,6 +5044,16 @@
           "title": "Senior Accountant –",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:20.325Z"
+        },
+        {
+          "id": 505,
+          "code": "0505",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2fk2Ta1VSv-junior-sales-officer",
+          "url_hash": "dce99d6b34b678f0883232d6a19bf17abdddf98a2d3cad9e4aa6b257224b6d0c",
+          "title": "Junior Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:20.380Z"
         }
       ]
     }
