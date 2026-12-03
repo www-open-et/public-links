@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1749,
+      "next_id": 1750,
       "links": [
         {
           "id": 1,
@@ -17484,6 +17484,16 @@
           "title": "Senior Planning & Monitoring Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:15.656Z"
+        },
+        {
+          "id": 1749,
+          "code": "1749",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nGtYM5n5LK-administrative-assistant-male-chinese-speaking-applicants-only",
+          "url_hash": "b38a9d629e0af81d928af3dd258877fcea54b15bbc1b0742ad008a9a51152a07",
+          "title": "Administrative Assistant (Male Chinese-Speaking Applicants Only)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:15.774Z"
         }
       ]
     }
