@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 243,
+      "next_id": 244,
       "links": [
         {
           "id": 1,
@@ -2424,6 +2424,16 @@
           "title": "Data Encoder – Fresh Graduates",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.515Z"
+        },
+        {
+          "id": 243,
+          "code": "0243",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/deputy-project-manager-horti-life-green-growth-project-c91197e8",
+          "url_hash": "a143c82db649aa5d67ef31394290a7952e9237044d24fd14e0dd05c6f079fc9f",
+          "title": "Deputy Project Manager – Horti-LIFE Green Growth Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.552Z"
         }
       ]
     }
