@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 997,
+      "next_id": 998,
       "links": [
         {
           "id": 1,
@@ -9964,6 +9964,16 @@
           "title": "Manager, Strategic planning & Monitoring",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:55.973Z"
+        },
+        {
+          "id": 997,
+          "code": "0997",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LP2ExA2eB6-invitation-for-bids-printing-of-training-bulletins-and-toolkits",
+          "url_hash": "26eead62c36f735538d4dfc4248ccfbbe7f055f1005885c2a6c724efdd918c38",
+          "title": "Invitation for Bids-Printing of Training Bulletins and Toolkits",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:56.044Z"
         }
       ]
     }
