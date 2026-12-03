@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2235,
+      "next_id": 2236,
       "links": [
         {
           "id": 1,
@@ -22344,6 +22344,16 @@
           "title": "Intelligence, Risk Analysis Management, and Field Operations Senior Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:23.727Z"
+        },
+        {
+          "id": 2235,
+          "code": "2235",
+          "business": "kbjobs",
+          "url": "https://hrmis.holland-dairy.com/jobs/it-specialist-217",
+          "url_hash": "c76e293a61c3012c6ccde86ea7d4c11694ddabeeee24b5f54e519585f75fbfa8",
+          "title": "IT Support Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:23.867Z"
         }
       ]
     }
