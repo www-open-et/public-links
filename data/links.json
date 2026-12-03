@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1470,
+      "next_id": 1471,
       "links": [
         {
           "id": 1,
@@ -14694,6 +14694,16 @@
           "title": "SOCIAL WORKER AND PSYCHOSOCIAL SUPPORT OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:42.296Z"
+        },
+        {
+          "id": 1470,
+          "code": "1470",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dbDVmUwSjh-quantity-surveyor-tender-estimation",
+          "url_hash": "f9916f3c23ec314f3de8c23487027911299f11dc689adf4f9c318b54178e0652",
+          "title": "Quantity Surveyor (Tender & Estimation)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:42.404Z"
         }
       ]
     }
