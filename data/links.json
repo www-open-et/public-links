@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 859,
+      "next_id": 860,
       "links": [
         {
           "id": 1,
@@ -8584,6 +8584,16 @@
           "title": "Medical Laboratory Technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:44.548Z"
+        },
+        {
+          "id": 859,
+          "code": "0859",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GGqki2siAH-tema-leader-for-addis-ababa-country-office",
+          "url_hash": "4dbea6f3d20ba368e635d2ab7f4f7e1d24fd6661ce1cf3860930884b1460e9b9",
+          "title": "Team Leader",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:44.618Z"
         }
       ]
     }
