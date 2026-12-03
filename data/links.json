@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1007,
+      "next_id": 1008,
       "links": [
         {
           "id": 1,
@@ -10064,6 +10064,16 @@
           "title": "Senior Accounting & Reporting Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:56.793Z"
+        },
+        {
+          "id": 1007,
+          "code": "1007",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Lt5jBAoh6A-supply-chain-admin-officer",
+          "url_hash": "8b0970e5a4fab03f838e807b498319aef7352f01c4b468805837df8024247558",
+          "title": "Supply Chain & Admin Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:56.878Z"
         }
       ]
     }
