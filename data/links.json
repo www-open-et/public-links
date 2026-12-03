@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 100,
+      "next_id": 101,
       "links": [
         {
           "id": 1,
@@ -994,6 +994,16 @@
           "title": "Pharmacy Branch Manager - Bole Branch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.015Z"
+        },
+        {
+          "id": 100,
+          "code": "0100",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5NLlZLtYcOy9XOXMhh_Lqz1Re4NiE4VpG_viWfu2NG6VxOg/viewform?usp=send_form",
+          "url_hash": "7989fa86c90977f53c2edb9a870f0df1a4abf3e60a956fdd5ac4338aa75de10d",
+          "title": "Research Fellow in Economics and Financing of Food Systems in Africa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.053Z"
         }
       ]
     }
