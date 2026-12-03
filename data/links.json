@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2117,
+      "next_id": 2118,
       "links": [
         {
           "id": 1,
@@ -21164,6 +21164,16 @@
           "title": "Program Associate (Reintegration) – G-5",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:07.127Z"
+        },
+        {
+          "id": 2117,
+          "code": "2117",
+          "business": "kbjobs",
+          "url": "https://fco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/4/pl/1/opp/27475-27475-Human-Capital-Development-Adviser-G7-Human-Capital-Development-Team-ADD/en-GB",
+          "url_hash": "2cd9530db922a3731f17fd1ecc0173d9d80331b7e6aca15cc1a421686cd9e494",
+          "title": "Human Capital Development Adviser (G7)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:07.253Z"
         }
       ]
     }
