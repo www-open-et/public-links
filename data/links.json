@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1021,
+      "next_id": 1022,
       "links": [
         {
           "id": 1,
@@ -10204,6 +10204,16 @@
           "title": "Physical Education [PE] Teachers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:57.937Z"
+        },
+        {
+          "id": 1021,
+          "code": "1021",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MQEHVuIgtJ-community-programme-and-finance-support-officer",
+          "url_hash": "2d72e5376b1af4208091413daa82ee2c38674e943fcc86c78b9e62596ea50947",
+          "title": "COMMUNITY PROGRAMME AND FINANCE SUPPORT OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:58.020Z"
         }
       ]
     }
