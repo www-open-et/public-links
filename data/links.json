@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2320,
+      "next_id": 2321,
       "links": [
         {
           "id": 1,
@@ -23194,6 +23194,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:36.037Z"
+        },
+        {
+          "id": 2320,
+          "code": "2320",
+          "business": "kbjobs",
+          "url": "https://t.me/Meklit_tt",
+          "url_hash": "a60a4d51de0dce0cdc9d6f510f73c71f55247564b90e950bd62b2b67239acb24",
+          "title": "Junior Real Estate Sales Agent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:36.188Z"
         }
       ]
     }
