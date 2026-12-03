@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 873,
+      "next_id": 874,
       "links": [
         {
           "id": 1,
@@ -8724,6 +8724,16 @@
           "title": "Ground Support Equipment (GSE) Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:45.611Z"
+        },
+        {
+          "id": 873,
+          "code": "0873",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GlbUtEw73J-building-electrical-forman",
+          "url_hash": "f2e456e8c4c9075431cd3414017ec2dcec401c79aee7f82969ae2527fcfc96b8",
+          "title": "Building Electrical Forman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:45.701Z"
         }
       ]
     }
