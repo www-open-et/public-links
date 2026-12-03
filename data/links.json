@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1646,
+      "next_id": 1647,
       "links": [
         {
           "id": 1,
@@ -16454,6 +16454,16 @@
           "title": "Digital Data Systems and MEAL Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:03.241Z"
+        },
+        {
+          "id": 1646,
+          "code": "1646",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/juKK9nMtE3-sales-representative-outdoor-sales",
+          "url_hash": "5299e91557af6afbf7cc4ab5589dc2cf1b453c13b7c7d27060ed2d22f5427474",
+          "title": "Sales Representative (Outdoor Sales)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:03.375Z"
         }
       ]
     }
