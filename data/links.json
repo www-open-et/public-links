@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 911,
+      "next_id": 912,
       "links": [
         {
           "id": 1,
@@ -9104,6 +9104,16 @@
           "title": "Program Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:48.542Z"
+        },
+        {
+          "id": 911,
+          "code": "0911",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/I71xVRQk3X-head-clinic",
+          "url_hash": "4eceef721279672db97b2dac868d757d565a69552ef309beee293539a6878840",
+          "title": "Head Clinic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:48.628Z"
         }
       ]
     }
