@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1455,
+      "next_id": 1456,
       "links": [
         {
           "id": 1,
@@ -14544,6 +14544,16 @@
           "title": "Junior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:40.597Z"
+        },
+        {
+          "id": 1455,
+          "code": "1455",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/d3P18Knkmw-senior-auto-electrician",
+          "url_hash": "a811bbb5c30b0f7e596dfbfe1d542fbec5b85741f2b9deeaff1815a1c2b542e9",
+          "title": "senior auto electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:40.709Z"
         }
       ]
     }
