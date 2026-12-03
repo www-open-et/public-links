@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 272,
+      "next_id": 273,
       "links": [
         {
           "id": 1,
@@ -2714,6 +2714,16 @@
           "title": "Ethiopian Skylight Hotel Job Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.755Z"
+        },
+        {
+          "id": 272,
+          "code": "0272",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/executive-assistant-49e5347c",
+          "url_hash": "f13db7f767019ab468b423050b2a2664bc099d6fcedfdefed13b87eebf1a16b7",
+          "title": "Executive Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.805Z"
         }
       ]
     }
