@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1452,
+      "next_id": 1453,
       "links": [
         {
           "id": 1,
@@ -14514,6 +14514,16 @@
           "title": "Procurement Officer for Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:40.241Z"
+        },
+        {
+          "id": 1452,
+          "code": "1452",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cxmVJF5xcw-wereda-education-supervisor",
+          "url_hash": "9f70fcbfdc3e78c730f6ef5f559e92135d16cf9437e868538eaea9627d1cbeb2",
+          "title": "Wereda Education Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:40.360Z"
         }
       ]
     }
