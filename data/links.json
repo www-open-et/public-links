@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1658,
+      "next_id": 1659,
       "links": [
         {
           "id": 1,
@@ -16574,6 +16574,16 @@
           "title": "Local Purchaser",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:04.776Z"
+        },
+        {
+          "id": 1658,
+          "code": "1658",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kCM23r8ocX-production-supervisor",
+          "url_hash": "15f12491b1d50bff4c1af92faae4df9ba9af0822dfa880a2172f56ed7d0dabe8",
+          "title": "Production Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:04.919Z"
         }
       ]
     }
