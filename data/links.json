@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 531,
+      "next_id": 532,
       "links": [
         {
           "id": 1,
@@ -5304,6 +5304,16 @@
           "title": "REQUEST FOR QUOTATION (RFQ): EXTERNAL AUDIT FOR FY 2026 AND AGREED-UPON PROCEDURES",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:21.834Z"
+        },
+        {
+          "id": 531,
+          "code": "0531",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3kIWIoKUXB-kindergarten-teacher",
+          "url_hash": "95e80f8151d5c091c4a8ded4962afd9c9bca290be5792ebbaef5984fc5b55348",
+          "title": "Kindergarten Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:21.890Z"
         }
       ]
     }
