@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 232,
+      "next_id": 233,
       "links": [
         {
           "id": 1,
@@ -2314,6 +2314,16 @@
           "title": "Construction, Engineering, Logistics and Technical Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.043Z"
+        },
+        {
+          "id": 232,
+          "code": "0232",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/cook-ea5b3705",
+          "url_hash": "475ccd42dda7f54fcd1f7cd956ccf450417755bb211fd58c847d412cd83248cf",
+          "title": "Cook",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.086Z"
         }
       ]
     }
