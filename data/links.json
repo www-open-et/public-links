@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1323,
+      "next_id": 1324,
       "links": [
         {
           "id": 1,
@@ -13224,6 +13224,16 @@
           "title": "Installation Team Leader",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:26.439Z"
+        },
+        {
+          "id": 1323,
+          "code": "1323",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Yd1b3ro3wH-ophthalmic-nurse",
+          "url_hash": "0199270011025b8d0eca663a04b5504fb5eccc486419afa55b37b9cbd26c7759",
+          "title": "Ophthalmic Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:26.546Z"
         }
       ]
     }
