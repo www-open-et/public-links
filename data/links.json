@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 86,
+      "next_id": 87,
       "links": [
         {
           "id": 1,
@@ -854,6 +854,16 @@
           "title": "CBE Job Vacancy – Vice President – IS Project Management Office (VP – IS PMO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:01.507Z"
+        },
+        {
+          "id": 86,
+          "code": "0086",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/document/d/1HstEz7_KkZqO1lABnW1MkfvrBJqeupfD/edit?usp=sharing&ouid=100196715550210544788&rtpof=true&sd=true",
+          "url_hash": "44e1c3b2aef11bba39dd03388b4e6790f457381aa9f769e150b228962fec2082",
+          "title": "Call for Consultancy Service for Outsourcing Data Encoding Support  for SNV in Ethiopia - RAYEE II P",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:01.538Z"
         }
       ]
     }
