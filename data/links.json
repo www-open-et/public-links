@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 487,
+      "next_id": 488,
       "links": [
         {
           "id": 1,
@@ -4864,6 +4864,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:19.267Z"
+        },
+        {
+          "id": 487,
+          "code": "0487",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1ouhRkBomC-dgm-support-service",
+          "url_hash": "5ad55372ed50128c30de72e2a2d2506ca02d180619531f84cea97072254879e8",
+          "title": "DGM- Support Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:19.330Z"
         }
       ]
     }
