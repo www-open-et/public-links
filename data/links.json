@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1623,
+      "next_id": 1624,
       "links": [
         {
           "id": 1,
@@ -16224,6 +16224,16 @@
           "title": "IT Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:00.007Z"
+        },
+        {
+          "id": 1623,
+          "code": "1623",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/j3Rsxsz0f5-excavator-operator",
+          "url_hash": "6c5940bab77efdc75f627a5790f4f764143918f1d6473364a3479beee8c8ca55",
+          "title": "Excavator Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:00.139Z"
         }
       ]
     }
