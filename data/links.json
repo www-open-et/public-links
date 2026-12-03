@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2191,
+      "next_id": 2192,
       "links": [
         {
           "id": 1,
@@ -21904,6 +21904,16 @@
           "title": "Packaging Operator – Kilinto",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:17.303Z"
+        },
+        {
+          "id": 2191,
+          "code": "2191",
+          "business": "kbjobs",
+          "url": "https://forms.gle/dQtpzqGHQYD2zp3AA",
+          "url_hash": "9ac2dd0521ee17ac1583b143b6b7efcee2d1b36d6cf902007c0b064e21d8ddb7",
+          "title": "Warehouse Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:17.443Z"
         }
       ]
     }
