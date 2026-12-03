@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1536,
+      "next_id": 1537,
       "links": [
         {
           "id": 1,
@@ -15354,6 +15354,16 @@
           "title": "Junior Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:49.762Z"
+        },
+        {
+          "id": 1536,
+          "code": "1536",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/g9zGeN1lFQ-logistics-officer",
+          "url_hash": "b2048cd0d2fed8b069f3db348d56eec4dcccf2e4f2da43644a3cf9b8ef3bc91e",
+          "title": "Logistics Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:49.876Z"
         }
       ]
     }
