@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 513,
+      "next_id": 514,
       "links": [
         {
           "id": 1,
@@ -5124,6 +5124,16 @@
           "title": "Clinical Psychologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:20.773Z"
+        },
+        {
+          "id": 513,
+          "code": "0513",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2u0uGy83nA-professional-mechanical-engineer-supervisor",
+          "url_hash": "a2a70c34ce60bd28e2172dadd46ff71f4fbc1558d96ad35b184712827a00406b",
+          "title": "Professional Mechanical Engineer (Supervisor)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:20.828Z"
         }
       ]
     }
