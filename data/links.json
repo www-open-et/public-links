@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1522,
+      "next_id": 1523,
       "links": [
         {
           "id": 1,
@@ -15214,6 +15214,16 @@
           "title": "Monitoring, Evaluation, Accountability and Learning Officer- BSP",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:48.197Z"
+        },
+        {
+          "id": 1522,
+          "code": "1522",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fdRODGuIJN-quality-improvement-qi-and-knowledge-management-km-specialist",
+          "url_hash": "22a16298cd6d11d351110e73d36ffe87c3e0c5b73b7a64088e5d26815cbdaace",
+          "title": "Quality Improvement (QI) and Knowledge Management (KM) Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:48.306Z"
         }
       ]
     }
