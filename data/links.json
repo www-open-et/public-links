@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2099,
+      "next_id": 2100,
       "links": [
         {
           "id": 1,
@@ -20984,6 +20984,16 @@
           "title": "Senior Quality Assurance and Teacher Development Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:04.702Z"
+        },
+        {
+          "id": 2099,
+          "code": "2099",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zgSNPCNCXq-import-officer",
+          "url_hash": "31fc2f78c5add9fe43f8d4f904ca8749cc483b52d351afe3a0907ed8ad69137c",
+          "title": "Import Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:04.829Z"
         }
       ]
     }
