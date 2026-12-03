@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1763,
+      "next_id": 1764,
       "links": [
         {
           "id": 1,
@@ -17624,6 +17624,16 @@
           "title": "Senior Security and Compliance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:17.325Z"
+        },
+        {
+          "id": 1763,
+          "code": "1763",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/o1SFj6ZLus-senior-chemist",
+          "url_hash": "820271ae8ad6d1bc5616efd34d24844f32f2c9f73174ee49fa97210a59c97dd7",
+          "title": "Senior Chemist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:17.440Z"
         }
       ]
     }
