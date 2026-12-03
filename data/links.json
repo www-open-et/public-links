@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1287,
+      "next_id": 1288,
       "links": [
         {
           "id": 1,
@@ -12864,6 +12864,16 @@
           "title": "Program Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:22.882Z"
+        },
+        {
+          "id": 1287,
+          "code": "1287",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XHM6nKnI4C-qa-analystre-advert",
+          "url_hash": "7fa21da2f895b893cf9c1609b16b2f0fdbc8d59df72540b2962eca435e20693b",
+          "title": "QA Analyst/Re-Advert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:22.977Z"
         }
       ]
     }
