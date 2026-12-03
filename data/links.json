@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 276,
+      "next_id": 277,
       "links": [
         {
           "id": 1,
@@ -2754,6 +2754,16 @@
           "title": "Field Sales Officer (Driver & Vehicle Onboarding) – 10 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.937Z"
+        },
+        {
+          "id": 276,
+          "code": "0276",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/field-scouts-sales-officers-10-positions-b47cb851",
+          "url_hash": "d8a90fb793b7953af959ff89536cb3d856a0cd35f21f9c42c3fe2bd8da152d88",
+          "title": "Field Scouts / Sales Officers – 10 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.981Z"
         }
       ]
     }
