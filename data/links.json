@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 358,
+      "next_id": 359,
       "links": [
         {
           "id": 1,
@@ -3574,6 +3574,16 @@
           "title": "Operations Manager [Open to Tier 0, 1 & 2 applicants]",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.565Z"
+        },
+        {
+          "id": 358,
+          "code": "0358",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/oromia-bank-banking-legal-administrative-and-driver-jobs-4-positions-add75026",
+          "url_hash": "a21ff2757a0d809f24f4c11a703a037a2844299d3a2323f5b0f931156c57215d",
+          "title": "Oromia Bank Banking, Legal, Administrative and Driver Jobs – 4 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.612Z"
         }
       ]
     }
