@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1647,
+      "next_id": 1648,
       "links": [
         {
           "id": 1,
@@ -16464,6 +16464,16 @@
           "title": "Sales Representative (Outdoor Sales)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:03.375Z"
+        },
+        {
+          "id": 1647,
+          "code": "1647",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jv0HHgWgDq-junior-data-specialist-female-applicants-only",
+          "url_hash": "21da100b0dca5de0db6f768eaf1b94a59f48b2a8555e7a00d338fec870ea237a",
+          "title": "Junior Data Specialist (Female Applicants Only)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:03.500Z"
         }
       ]
     }
