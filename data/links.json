@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 397,
+      "next_id": 398,
       "links": [
         {
           "id": 1,
@@ -3964,6 +3964,16 @@
           "title": "Sales Executive – Protective Coatings",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.445Z"
+        },
+        {
+          "id": 397,
+          "code": "0397",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/sales-human-resources-coffee-export-and-administrative-job-vacancies-dbadd581",
+          "url_hash": "e53acb6f135d298f253ccfabed4ebc64aa113796d5bd706da9ed1a8ebf478705",
+          "title": "Sales, Human Resources, Coffee Export and Administrative Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:14.499Z"
         }
       ]
     }
