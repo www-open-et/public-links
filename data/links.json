@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 982,
+      "next_id": 983,
       "links": [
         {
           "id": 1,
@@ -9814,6 +9814,16 @@
           "title": "Senior Clinical Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:54.725Z"
+        },
+        {
+          "id": 982,
+          "code": "0982",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ksu43tVxvj-international-export-communication-expert",
+          "url_hash": "63d9d2469d10d839aa83610b735d23c2ed1ab3628f63e22cdf12cb353795b022",
+          "title": "International Export Communication Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:54.818Z"
         }
       ]
     }
