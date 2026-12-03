@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 952,
+      "next_id": 953,
       "links": [
         {
           "id": 1,
@@ -9514,6 +9514,16 @@
           "title": "Equipment Administration officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:52.375Z"
+        },
+        {
+          "id": 952,
+          "code": "0952",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JpAP2fVWtt-regional-ta-for-gavi-tca-project",
+          "url_hash": "6865410b67999d6f6a0c35228fa9cd5c561d88eb78695874daa6a418b3ab4dfa",
+          "title": "Regional TA for Gavi TCA project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:52.452Z"
         }
       ]
     }
