@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 995,
+      "next_id": 996,
       "links": [
         {
           "id": 1,
@@ -9944,6 +9944,16 @@
           "title": "Building Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:55.800Z"
+        },
+        {
+          "id": 995,
+          "code": "0995",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LOKyRLNj85-cleaner",
+          "url_hash": "7e329770c6fba6158c1180485ac8cae6c3df9b5393906f268ef8e05dad143386",
+          "title": "Cleaner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:55.880Z"
         }
       ]
     }
