@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1401,
+      "next_id": 1402,
       "links": [
         {
           "id": 1,
@@ -14004,6 +14004,16 @@
           "title": "Coordinator, Grants, Contract and Compliance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:34.634Z"
+        },
+        {
+          "id": 1401,
+          "code": "1401",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bGZmfX4o6S-senior-electrical-instrument-technician",
+          "url_hash": "9e90cec62a7c49ba1049553f347ed1fab062d4c27cb9f1853762b15eda255554",
+          "title": "Senior Electrical /Instrument Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:34.743Z"
         }
       ]
     }
