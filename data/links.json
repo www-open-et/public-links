@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1665,
+      "next_id": 1666,
       "links": [
         {
           "id": 1,
@@ -16644,6 +16644,16 @@
           "title": "Equipment Maintenance officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:05.617Z"
+        },
+        {
+          "id": 1665,
+          "code": "1665",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kOj2gkTjj0-sales-representative-medical-representative",
+          "url_hash": "1d76ca961b947dae8b0e7e895dfd306a51c6f57c091cbb591bb9524b7c842ca5",
+          "title": "Sales Representative – Medical Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:05.745Z"
         }
       ]
     }
