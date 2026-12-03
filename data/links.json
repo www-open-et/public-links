@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1716,
+      "next_id": 1717,
       "links": [
         {
           "id": 1,
@@ -17154,6 +17154,16 @@
           "title": "PROGRAMME AND IMPACT OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:11.673Z"
+        },
+        {
+          "id": 1716,
+          "code": "1716",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mENAgdtfpr-shelter-and-operations-coordinator",
+          "url_hash": "e02d32fc82e2dec6f697ed63b2c9fb62a43323f7ee1ce341a396283183638e63",
+          "title": "SHELTER AND OPERATIONS COORDINATOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:11.808Z"
         }
       ]
     }
