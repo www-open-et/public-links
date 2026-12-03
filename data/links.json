@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2004,
+      "next_id": 2005,
       "links": [
         {
           "id": 1,
@@ -20034,6 +20034,16 @@
           "title": "Import Export Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:49.035Z"
+        },
+        {
+          "id": 2004,
+          "code": "2004",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wbxw2lbC04-assistant-teacher",
+          "url_hash": "a9f0f5a79b010618a227a57c233a4242a000b51a8b12dd759d1ca3f6351bddc7",
+          "title": "Assistant Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:49.198Z"
         }
       ]
     }
