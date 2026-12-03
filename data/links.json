@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 578,
+      "next_id": 579,
       "links": [
         {
           "id": 1,
@@ -5774,6 +5774,16 @@
           "title": "Granite Quarry Operations & General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:24.716Z"
+        },
+        {
+          "id": 578,
+          "code": "0578",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5Vq7tdHMdl-tvet-trainer",
+          "url_hash": "8f6ea311c458b7c883f6501854d81339a82802ab5a8c9ff5df3c4526c40849f5",
+          "title": "TVET Trainer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.774Z"
         }
       ]
     }
