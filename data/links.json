@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1248,
+      "next_id": 1249,
       "links": [
         {
           "id": 1,
@@ -12474,6 +12474,16 @@
           "title": "MEAL Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:18.916Z"
+        },
+        {
+          "id": 1248,
+          "code": "1248",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Vjd1yyAzwD-tb-tyre-building-assistant-operator",
+          "url_hash": "b4d26dc5db4a83c61fcb083d0f8501083b077fa2e1a4a7195422c5e943f57dcf",
+          "title": "TB Tyre Building  Assistant Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:19.017Z"
         }
       ]
     }
