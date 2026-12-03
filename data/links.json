@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 459,
+      "next_id": 460,
       "links": [
         {
           "id": 1,
@@ -4584,6 +4584,16 @@
           "title": "RE-Advertise Senior Finance & Admin Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:17.716Z"
+        },
+        {
+          "id": 459,
+          "code": "0459",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0ox3HClygj-driver",
+          "url_hash": "717bc47e8e988664bdff713a7d568fc075e5a49a31d6748adbfb2e6f5becafe0",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:17.779Z"
         }
       ]
     }
