@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 964,
+      "next_id": 965,
       "links": [
         {
           "id": 1,
@@ -9634,6 +9634,16 @@
           "title": "Women Protection and Empowerment (WPE) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:53.285Z"
+        },
+        {
+          "id": 964,
+          "code": "0964",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/K5FAv853t5-finance-and-administration-manager",
+          "url_hash": "de76d0de15d750c04d4001c63d9fea7bb76d7912f51c9ffd7acd21a9eba3b963",
+          "title": "Finance And Administration Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:53.369Z"
         }
       ]
     }
