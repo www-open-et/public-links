@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 527,
+      "next_id": 528,
       "links": [
         {
           "id": 1,
@@ -5264,6 +5264,16 @@
           "title": "Marketing Officer – Digital Marketing & Growth",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:21.607Z"
+        },
+        {
+          "id": 527,
+          "code": "0527",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3TyqOFUxcK-light-vehicle-driver",
+          "url_hash": "9a6c111fb269254f24976ec12d49ee469818e4a637120f109ab5729b4fb57918",
+          "title": "Light Vehicle Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:21.664Z"
         }
       ]
     }
