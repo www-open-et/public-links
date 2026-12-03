@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 857,
+      "next_id": 858,
       "links": [
         {
           "id": 1,
@@ -8564,6 +8564,16 @@
           "title": "CALL FOR APPLICATIONS: CONSULTANT(S) TO DEVELOP A TRAINING MANUAL AND DELIVER SIX CAPACITY-BUILDING ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:44.390Z"
+        },
+        {
+          "id": 857,
+          "code": "0857",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GFtKsPjYBK-marketing-manager",
+          "url_hash": "7188bfeeb7ca3b2eafe4c67c646d9efd5f01e9137606db6a8a45c6d6a2d2ddfa",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:44.474Z"
         }
       ]
     }
