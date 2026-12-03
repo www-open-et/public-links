@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 807,
+      "next_id": 808,
       "links": [
         {
           "id": 1,
@@ -8064,6 +8064,16 @@
           "title": "HR and Administrative Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:40.496Z"
+        },
+        {
+          "id": 807,
+          "code": "0807",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EKWNjkkAb9-assistant-executive-housekeeper",
+          "url_hash": "bbf754d251cfdf47fca3c328c7286b579158be9a9b9c6bc4ebc2da456269d7f4",
+          "title": "Assistant Executive Housekeeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:40.564Z"
         }
       ]
     }
