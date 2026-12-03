@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 332,
+      "next_id": 333,
       "links": [
         {
           "id": 1,
@@ -3314,6 +3314,16 @@
           "title": "Logistics Officer (Workshop & Spare Parts Store Manager), CST 1, Adama, Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.379Z"
+        },
+        {
+          "id": 332,
+          "code": "0332",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/logistics-procurement-intern-2b8dde9b",
+          "url_hash": "f13a52e7d5a58469072c58f114cb15e75c45fcc7b1caea2b1c1d53c5f200fd4f",
+          "title": "Logistics & Procurement Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.422Z"
         }
       ]
     }
