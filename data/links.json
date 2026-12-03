@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1851,
+      "next_id": 1852,
       "links": [
         {
           "id": 1,
@@ -18504,6 +18504,16 @@
           "title": "Forklift Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:28.555Z"
+        },
+        {
+          "id": 1851,
+          "code": "1851",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/r4I32RXHCi-warehouse-coordinator",
+          "url_hash": "5a4255543df617be541000835e50ee1c848cacb7fbb3e031d8862bb7d593a736",
+          "title": "Warehouse Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:28.680Z"
         }
       ]
     }
