@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2120,
+      "next_id": 2121,
       "links": [
         {
           "id": 1,
@@ -21194,6 +21194,16 @@
           "title": "English to Sidaamu Afoo Translator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:07.535Z"
+        },
+        {
+          "id": 2120,
+          "code": "2120",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=FtY08Elfj0Odi5pTm7okrBeHQZpXUlZBn3gRp-Om-fFUQzZHR0RXNjYyT0FWSUM0MEg0NlBYVjIwNyQlQCNjPTEu",
+          "url_hash": "74953f72f14d4fcbf796a1acfffecb6fd7cffb43cfbb54ec0e5232d02f8a86d9",
+          "title": "Logistics & Procurement Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:07.689Z"
         }
       ]
     }
