@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 558,
+      "next_id": 559,
       "links": [
         {
           "id": 1,
@@ -5574,6 +5574,16 @@
           "title": "Regional Immunization HIS specialist – Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:23.458Z"
+        },
+        {
+          "id": 558,
+          "code": "0558",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4cXIgay4l8-radiology-technical-assistant",
+          "url_hash": "21f6083576c1e08cfe943ab055ffea9591cebd9f3817b1fa905693476725729b",
+          "title": "Radiology Technical Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:23.519Z"
         }
       ]
     }
