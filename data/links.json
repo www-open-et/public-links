@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1190,
+      "next_id": 1191,
       "links": [
         {
           "id": 1,
@@ -11894,6 +11894,16 @@
           "title": "HSE ENGINEER / MANAGER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:13.200Z"
+        },
+        {
+          "id": 1190,
+          "code": "1190",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TaPldUAThg-storekeeper",
+          "url_hash": "f55c72e93a2604915a40c4d4eeea659f971bdad246a5f83769a1a6e8a0447224",
+          "title": "ንብረት ተቆጣጣሪ (Storekeeper)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:13.304Z"
         }
       ]
     }
