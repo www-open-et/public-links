@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1520,
+      "next_id": 1521,
       "links": [
         {
           "id": 1,
@@ -15194,6 +15194,16 @@
           "title": "Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:47.986Z"
+        },
+        {
+          "id": 1520,
+          "code": "1520",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fWawx5nBZc-banking-business-officer-i",
+          "url_hash": "88130d6026e8add8cd45045dac4f252e983e1dc2851427f881d2d22ffe179193",
+          "title": "Banking Business Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:48.090Z"
         }
       ]
     }
