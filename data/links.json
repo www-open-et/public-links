@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1105,
+      "next_id": 1106,
       "links": [
         {
           "id": 1,
@@ -11044,6 +11044,16 @@
           "title": "HR & Administration Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:05.333Z"
+        },
+        {
+          "id": 1105,
+          "code": "1105",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Q1OlIYxojs-senior-cost-accountant",
+          "url_hash": "16a5a9b425725cda64e12cd5695db59044d30e9c1f2dbc37d64fbd74b79b3873",
+          "title": "Senior Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:05.419Z"
         }
       ]
     }
