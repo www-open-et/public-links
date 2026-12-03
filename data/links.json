@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1696,
+      "next_id": 1697,
       "links": [
         {
           "id": 1,
@@ -16954,6 +16954,16 @@
           "title": "Production and Technical Manager – Chilalo Food Complex",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:09.349Z"
+        },
+        {
+          "id": 1696,
+          "code": "1696",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lPiIpkcrH2-manager-operation-department",
+          "url_hash": "e6d11234fecd72159bf70d2912e2bf0c8ac99ce6d16a9237be1dd9357a445aee",
+          "title": "Manager, Operation Department",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:09.471Z"
         }
       ]
     }
