@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1425,
+      "next_id": 1426,
       "links": [
         {
           "id": 1,
@@ -14244,6 +14244,16 @@
           "title": "Workshop Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:37.304Z"
+        },
+        {
+          "id": 1425,
+          "code": "1425",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cALg3Bn8LB-transport-and-fleet-management-manager",
+          "url_hash": "0f320a6e6667bc3f970f7b5cc7b3e7fbf9a0bfa4bb48725fa357050a59279bc2",
+          "title": "Transport and Fleet Management Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:37.418Z"
         }
       ]
     }
