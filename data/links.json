@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 991,
+      "next_id": 992,
       "links": [
         {
           "id": 1,
@@ -9904,6 +9904,16 @@
           "title": "Junior Cashier/Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:55.473Z"
+        },
+        {
+          "id": 991,
+          "code": "0991",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LE4JgrmbNO-project-manager",
+          "url_hash": "7a2625079f478d65b34be24eda97bbad5a8c1a4db2df20c11215b307a17f974e",
+          "title": "Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:55.560Z"
         }
       ]
     }
