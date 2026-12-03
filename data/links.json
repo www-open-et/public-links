@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1717,
+      "next_id": 1718,
       "links": [
         {
           "id": 1,
@@ -17164,6 +17164,16 @@
           "title": "SHELTER AND OPERATIONS COORDINATOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:11.808Z"
+        },
+        {
+          "id": 1717,
+          "code": "1717",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mF06FJ2Mi6-field-system-support-fss",
+          "url_hash": "07ae77874a0b1f7ffe22c76f2e67aa16f4d0e5f7409834fbf5dc1feabf923910",
+          "title": "Field System Support  /FSS/",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:11.922Z"
         }
       ]
     }
