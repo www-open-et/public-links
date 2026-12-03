@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1730,
+      "next_id": 1731,
       "links": [
         {
           "id": 1,
@@ -17294,6 +17294,16 @@
           "title": "Terms of Reference for the  Documentation of Women-Led Localization & Transformative Action at Raya ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:13.432Z"
+        },
+        {
+          "id": 1730,
+          "code": "1730",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mgZlblh2AG-jimma",
+          "url_hash": "1906c26ccd03e7aeaa2f552171d34c97871b9f73059b0b9ec5e70e0c0d686fad",
+          "title": "Youth skill Development Advisor.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:13.556Z"
         }
       ]
     }
