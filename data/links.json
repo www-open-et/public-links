@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 540,
+      "next_id": 541,
       "links": [
         {
           "id": 1,
@@ -5394,6 +5394,16 @@
           "title": "Pick-up Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:22.375Z"
+        },
+        {
+          "id": 540,
+          "code": "0540",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/44GesqMJzu-reintegration-officer",
+          "url_hash": "61e24362c1aac631706b8a5024ce05ab459c17d7a05951f37e2fa000d5655879",
+          "title": "REINTEGRATION OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:22.445Z"
         }
       ]
     }
