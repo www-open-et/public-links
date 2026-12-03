@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 761,
+      "next_id": 762,
       "links": [
         {
           "id": 1,
@@ -7604,6 +7604,16 @@
           "title": "Group Head of Strategic Partnerships",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:37.051Z"
+        },
+        {
+          "id": 761,
+          "code": "0761",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CYimLwhwWr-senior-auto-mechanic",
+          "url_hash": "792ac0f02b7815d3ce853ead9b47d3f57fcd4beb94dde336b99173410e4bc1ff",
+          "title": "Senior Auto Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:37.119Z"
         }
       ]
     }
