@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2247,
+      "next_id": 2248,
       "links": [
         {
           "id": 1,
@@ -22464,6 +22464,16 @@
           "title": "UN ECA Job Vacancy in Ethiopia – Nurse (G-6)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:25.453Z"
+        },
+        {
+          "id": 2247,
+          "code": "2247",
+          "business": "kbjobs",
+          "url": "https://internal-sos-kd.icims.com/jobs/2833/gender-and-safeguarding-manager--i-work-program/job",
+          "url_hash": "693888eaef2eb822f7476b203bbe3987fc48a9a2b8e32eed2d4b898bee055d97",
+          "title": "Gender and Safeguarding Manager -i work program",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:25.586Z"
         }
       ]
     }
