@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1232,
+      "next_id": 1233,
       "links": [
         {
           "id": 1,
@@ -12314,6 +12314,16 @@
           "title": "Field Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:17.325Z"
+        },
+        {
+          "id": 1232,
+          "code": "1232",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VAakeemAd7-internal-auditor",
+          "url_hash": "7337dd72d0584efca71016cac0ef3d3200cfe7036ef5b7520480863030d04da9",
+          "title": "Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:17.426Z"
         }
       ]
     }
