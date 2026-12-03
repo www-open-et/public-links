@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 203,
+      "next_id": 204,
       "links": [
         {
           "id": 1,
@@ -2024,6 +2024,16 @@
           "title": "AMG Holdings – Multiple Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.859Z"
+        },
+        {
+          "id": 203,
+          "code": "0203",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/assistant-accountant-fmd-bdbf3949",
+          "url_hash": "bb9019c935ae197cdd166eb0a0f578e982c5444237461d24a215dd293d826382",
+          "title": "Assistant Accountant - FMD",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.902Z"
         }
       ]
     }
