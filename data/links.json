@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1435,
+      "next_id": 1436,
       "links": [
         {
           "id": 1,
@@ -14344,6 +14344,16 @@
           "title": "Regional Sales Supervisor ( Buna Pen & Buna Plate)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:38.383Z"
+        },
+        {
+          "id": 1435,
+          "code": "1435",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cSApCejUgS-accountant",
+          "url_hash": "104b3f12509cb87b1bae21d9c265b4d486f24e65da856cc42019ef9abd18ab99",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:38.495Z"
         }
       ]
     }
