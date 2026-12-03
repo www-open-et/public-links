@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1121,
+      "next_id": 1122,
       "links": [
         {
           "id": 1,
@@ -11204,6 +11204,16 @@
           "title": "Cluster Coordinator - Bonga",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:06.753Z"
+        },
+        {
+          "id": 1121,
+          "code": "1121",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Qo2giA6DNx-workshop-painting",
+          "url_hash": "506d311f580abacaccc50a7555cae1e87e329e0775f0ba10468c28e0e4a279b9",
+          "title": "Workshop Painting",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:06.835Z"
         }
       ]
     }
