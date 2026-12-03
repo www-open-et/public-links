@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2278,
+      "next_id": 2279,
       "links": [
         {
           "id": 1,
@@ -22774,6 +22774,16 @@
           "title": "Procurement Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:29.983Z"
+        },
+        {
+          "id": 2278,
+          "code": "2278",
+          "business": "kbjobs",
+          "url": "https://nibcandyplc.sharepoint.com/sites/HRM/_layouts/15/onedrive.aspx?p=26&s=aHR0cHM6Ly9uaWJjYW5keXBsYy5zaGFyZXBvaW50LmNvbS86Zjovcy9IUk0vSWdBTkRlTnZsV0NKUktkczQ2SVk2LXRnQWNQQmRrNHBYLTRpMm9ieG1tQUw4Ym8",
+          "url_hash": "fc713d9a764ee8cb684e489a2b022841026c27fcf43f9d7649ff7f0663cedd8a",
+          "title": "Junior mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:30.113Z"
         }
       ]
     }
