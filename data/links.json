@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2424,
+      "next_id": 2425,
       "links": [
         {
           "id": 1,
@@ -24234,6 +24234,16 @@
           "title": "Senior Technical Advisor, Tobacco Control, Eastern and Central Africa Region",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:53.550Z"
+        },
+        {
+          "id": 2424,
+          "code": "2424",
+          "business": "kbjobs",
+          "url": "https://www.welthungerhilfe.org/tenders/",
+          "url_hash": "d67aa6c1e43b8e2449c4f3fb7b8f5a9335e2cfd87084e942c810337775b3cce6",
+          "title": "Invitation for Consultancy Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:53.724Z"
         }
       ]
     }
