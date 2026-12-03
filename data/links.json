@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 603,
+      "next_id": 604,
       "links": [
         {
           "id": 1,
@@ -6024,6 +6024,16 @@
           "title": "Information Technology Officer (IT Officer)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:26.283Z"
+        },
+        {
+          "id": 603,
+          "code": "0603",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6OoBBPcxki-senior-accountant",
+          "url_hash": "a1898fc4083a13c392bd2ea1dcb9c5ab5da0da3755c41991bd7a1871aa626d39",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:26.367Z"
         }
       ]
     }
