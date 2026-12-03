@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2266,
+      "next_id": 2267,
       "links": [
         {
           "id": 1,
@@ -22654,6 +22654,16 @@
           "title": "Education Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:28.201Z"
+        },
+        {
+          "id": 2266,
+          "code": "2266",
+          "business": "kbjobs",
+          "url": "https://jobs.plan-international.org/job-invite/55341/",
+          "url_hash": "f1b785df12722f026e9fb23bb8d11a3d4ad919f2517937678cd0a9cabd2729f5",
+          "title": "CPiE and GBV Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:28.362Z"
         }
       ]
     }
