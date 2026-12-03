@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 579,
+      "next_id": 580,
       "links": [
         {
           "id": 1,
@@ -5784,6 +5784,16 @@
           "title": "TVET Trainer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:24.774Z"
+        },
+        {
+          "id": 579,
+          "code": "0579",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5XqKvg8Sti-property-administration",
+          "url_hash": "ab00903f5329be870f7486ebd8a937c25177346e1e66f69d86d8936d5a5b80dc",
+          "title": "Property Administration",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.829Z"
         }
       ]
     }
