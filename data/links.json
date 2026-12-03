@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1569,
+      "next_id": 1570,
       "links": [
         {
           "id": 1,
@@ -15684,6 +15684,16 @@
           "title": "Junior Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:53.638Z"
+        },
+        {
+          "id": 1569,
+          "code": "1569",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hIfioCW15H-facility-and-property-manager",
+          "url_hash": "2749dc1423a020094dc86c72db60dedb602f323be1d20acd958960cda2978ed3",
+          "title": "Facility and Property Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:53.741Z"
         }
       ]
     }
