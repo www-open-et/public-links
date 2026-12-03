@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1903,
+      "next_id": 1904,
       "links": [
         {
           "id": 1,
@@ -19024,6 +19024,16 @@
           "title": "Vendor Management Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:35.331Z"
+        },
+        {
+          "id": 1903,
+          "code": "1903",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/syL6A8BoIn-clinical-officer",
+          "url_hash": "53da3be1684018b958077128650c619496ce618719512d9083f8c6a36dae1875",
+          "title": "Clinical Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:35.491Z"
         }
       ]
     }
