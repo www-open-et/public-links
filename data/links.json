@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 426,
+      "next_id": 427,
       "links": [
         {
           "id": 1,
@@ -4254,6 +4254,16 @@
           "title": "Underwriting Claims/Reinsurance Assistant I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.895Z"
+        },
+        {
+          "id": 426,
+          "code": "0426",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/undp-internship-2026-national-intern-regional-trade-associate-49f5af2f",
+          "url_hash": "703205f8a1e253c6c90e25e6057de2709ecb765289c4fa528285ca1694f1b850",
+          "title": "UNDP Internship 2026 – National Intern, Regional Trade Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.948Z"
         }
       ]
     }
