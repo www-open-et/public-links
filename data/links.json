@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2114,
+      "next_id": 2115,
       "links": [
         {
           "id": 1,
@@ -21134,6 +21134,16 @@
           "title": "Call for Consultancy Service for Outsourcing Data Encoding Support  for SNV in Ethiopia - RAYEE II P",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:06.729Z"
+        },
+        {
+          "id": 2114,
+          "code": "2114",
+          "business": "kbjobs",
+          "url": "https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1ZMgYVu9JaAF1WqQGj_7pBVUZv0Amkklj%2Fedit%3Fusp%3Dsharing%26ouid%3D100196715550210544788%26rtpof%3Dtrue%26sd%3Dtrue&data=05%7C02%7Cbassefa%40snv.org%7Cefee80a4864749aec93e08df3b3308bc%7C44b97030a737446183c04f575c209c43%7C0%7C0%7C639294762502434879%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=HYyVgaQCAqmShQsBp9WXOnP7bL4gcuRRqeYNOSQwqFE%3D&reserved=0",
+          "url_hash": "9a177f2fab2d4df615ab371db6b9ff521ceeba8b3289a19d7f4f4a582865e548",
+          "title": "Call for freelance consultants to write business plans for seed multipliers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:06.876Z"
         }
       ]
     }
