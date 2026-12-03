@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 668,
+      "next_id": 669,
       "links": [
         {
           "id": 1,
@@ -6674,6 +6674,16 @@
           "title": "Expression of Interest (EOI): Youth Advocates Empowerment, Youth-Led Policy Dialogue, Media Engageme",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:30.562Z"
+        },
+        {
+          "id": 668,
+          "code": "0668",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/93J7yosuHz-consultancy-for-market-systems-development-msd-research-in-south-omo-borena-tigray-and-addis-ababa-challenges-and-opportunities-for-inclusive-livelihoods",
+          "url_hash": "40adba150775363cb2042d98d43f3ae5b356c399ed50754d622a0feec58598b9",
+          "title": "'CONSULTANCY FOR MARKET SYSTEMS DEVELOPMENT (MSD) RESEARCH IN SOUTH OMO, BORENA, TIGRAY AND ADDIS AB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:30.623Z"
         }
       ]
     }
