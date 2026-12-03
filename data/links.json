@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 199,
+      "next_id": 200,
       "links": [
         {
           "id": 1,
@@ -1984,6 +1984,16 @@
           "title": "Ahadu Bank Job Vacancy 2026 – 3 Customer Service Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.692Z"
+        },
+        {
+          "id": 199,
+          "code": "0199",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ahadu-bank-job-vacancy-2026-3-positions-c34cf49e",
+          "url_hash": "49f7344afa87ec82ab63ef4166533db3068b0d1e837957577b203c786db877da",
+          "title": "Ahadu Bank Job Vacancy 2026 – 3 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.733Z"
         }
       ]
     }
