@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1742,
+      "next_id": 1743,
       "links": [
         {
           "id": 1,
@@ -17414,6 +17414,16 @@
           "title": "Secretary & Office Management",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:14.836Z"
+        },
+        {
+          "id": 1742,
+          "code": "1742",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/n2alfG2Xm4-mechanical-engineering-cnc-opretar",
+          "url_hash": "9dc13ae05c0eda167eb9272b80eead693df7949519d582e58510b28eeeab57e5",
+          "title": "mechanical engineering (cnc opretar)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:14.976Z"
         }
       ]
     }
