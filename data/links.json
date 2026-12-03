@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2166,
+      "next_id": 2167,
       "links": [
         {
           "id": 1,
@@ -21654,6 +21654,16 @@
           "title": "Senior Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:13.804Z"
+        },
+        {
+          "id": 2166,
+          "code": "2166",
+          "business": "kbjobs",
+          "url": "https://forms.gle/KVz1bHy1A9yVsSrV7",
+          "url_hash": "6eb272374b4978924bd23b54ed7e262f4a45c0f7f0b9debff5657622bc60adee",
+          "title": "Ahadu Bank Job Vacancy 2026 – 3 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:13.946Z"
         }
       ]
     }
