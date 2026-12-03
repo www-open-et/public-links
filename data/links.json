@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 680,
+      "next_id": 681,
       "links": [
         {
           "id": 1,
@@ -6794,6 +6794,16 @@
           "title": "Senior Quantity Surveyor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:31.323Z"
+        },
+        {
+          "id": 680,
+          "code": "0680",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9F5rYpZjUx-cashier",
+          "url_hash": "163e287372ce38373a8b570ce1f5178136734d7c365d8c09b99bfdb62b184554",
+          "title": "Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:31.387Z"
         }
       ]
     }
