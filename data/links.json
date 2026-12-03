@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 280,
+      "next_id": 281,
       "links": [
         {
           "id": 1,
@@ -2794,6 +2794,16 @@
           "title": "Food Security and Livelihood Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.101Z"
+        },
+        {
+          "id": 280,
+          "code": "0280",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/foreign-affairs-assistant-0da8bdd5",
+          "url_hash": "7a75d51cd260cb255ae63bd07f4991b82593e7d274c2a9b9548b097688ab0d16",
+          "title": "Foreign Affairs Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.141Z"
         }
       ]
     }
