@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 862,
+      "next_id": 863,
       "links": [
         {
           "id": 1,
@@ -8614,6 +8614,16 @@
           "title": "Senior Cupper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:44.769Z"
+        },
+        {
+          "id": 862,
+          "code": "0862",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GKE1Xsa13O-it-intern",
+          "url_hash": "65a32b21b98a38ef520b4f786e73f3b9e9679588413fc20b42671779a3936121",
+          "title": "IT Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:44.851Z"
         }
       ]
     }
