@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1979,
+      "next_id": 1980,
       "links": [
         {
           "id": 1,
@@ -19784,6 +19784,16 @@
           "title": "Sales Clerk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:45.501Z"
+        },
+        {
+          "id": 1979,
+          "code": "1979",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vwJKTicNVt-professional-electrical-engineer-supervisor",
+          "url_hash": "f23dcf0b8044f191ea2c06bd296b8c2241a307d2b39a9565cfeb383c05b6eb31",
+          "title": "Professional Electrical Engineer (Supervisor)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:45.638Z"
         }
       ]
     }
