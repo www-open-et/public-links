@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1370,
+      "next_id": 1371,
       "links": [
         {
           "id": 1,
@@ -13694,6 +13694,16 @@
           "title": "Hardware Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:31.344Z"
+        },
+        {
+          "id": 1370,
+          "code": "1370",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/a1zMX6DnRO-foreign-affairs-assistant",
+          "url_hash": "e17efa76aba561394da1afa3d202bb12972e3593a1895b3e914ba03cdc17f5fe",
+          "title": "Foreign Affairs Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:31.450Z"
         }
       ]
     }
