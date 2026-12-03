@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2393,
+      "next_id": 2394,
       "links": [
         {
           "id": 1,
@@ -23924,6 +23924,16 @@
           "title": "Community Development Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:48.287Z"
+        },
+        {
+          "id": 2393,
+          "code": "2393",
+          "business": "kbjobs",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/?job=gcr-advisor-4b12e0e0b856",
+          "url_hash": "172b89c71514222f8105662e17ee428c1cb1592201d59865335466da96b21b9c",
+          "title": "Advisor for Regional Government Cooperation, Community-based MHPSS and Peacebuilding",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:48.512Z"
         }
       ]
     }
