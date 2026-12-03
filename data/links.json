@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2409,
+      "next_id": 2410,
       "links": [
         {
           "id": 1,
@@ -24084,6 +24084,16 @@
           "title": "IT Infrastructure & Cyber Security Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:51.085Z"
+        },
+        {
+          "id": 2409,
+          "code": "2409",
+          "business": "kbjobs",
+          "url": "https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FeFBxy-sc&urlhash=GUsy&mt=6TGbYZsui4D3077xbXJvWQPwGv-vYOKNWQNwSggqunnFaUrySQnTSaM3SM-ToOCauCfkyMuMNhaewVBMSGsB0bblyXTOPn6G9msTCT5A9JYU-BSmoR7TMsfEaOLD1y2U4H79UpVab2vNHNmebUtbtowfJ9Hf29BsEMXapyVjaVkxYBLqkYab90Q5SrLfscy4-g&isSdui=true",
+          "url_hash": "5f5fc0ff0192731f1c43646de282bc65cba90ac8c3763620addf9d9b7b31c6ba",
+          "title": "Customer Service / Call Center Agent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:51.257Z"
         }
       ]
     }
