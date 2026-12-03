@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 780,
+      "next_id": 781,
       "links": [
         {
           "id": 1,
@@ -7794,6 +7794,16 @@
           "title": "Junior Coffee Roaster",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:38.442Z"
+        },
+        {
+          "id": 780,
+          "code": "0780",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DXE7ZU3jdv-it-support-systems-technician",
+          "url_hash": "bb6885ceb67d737d6d1e041dcb257db5d81b020c2bc9a0523cf37ebc241e8837",
+          "title": "IT Support & Systems Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:38.518Z"
         }
       ]
     }
