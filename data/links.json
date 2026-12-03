@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1934,
+      "next_id": 1935,
       "links": [
         {
           "id": 1,
@@ -19334,6 +19334,16 @@
           "title": "Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:39.482Z"
+        },
+        {
+          "id": 1934,
+          "code": "1934",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uJ0Q1DnYzn-science-teacher",
+          "url_hash": "8f52da1f1e5713c48604bad505428468bdca3e16cb4fffd7433b6c4939ad6485",
+          "title": "Science Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:39.616Z"
         }
       ]
     }
