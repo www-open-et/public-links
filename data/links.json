@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 737,
+      "next_id": 738,
       "links": [
         {
           "id": 1,
@@ -7364,6 +7364,16 @@
           "title": "Citizenship Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:35.322Z"
+        },
+        {
+          "id": 737,
+          "code": "0737",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/BRgo60xrwZ-human-resource-officer",
+          "url_hash": "cfbda00578fd12ed03873839050e5b5d19754543dc6efd849e9a3232887a099c",
+          "title": "Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:35.393Z"
         }
       ]
     }
