@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 928,
+      "next_id": 929,
       "links": [
         {
           "id": 1,
@@ -9274,6 +9274,16 @@
           "title": "Human Resources Administration Division Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:50.502Z"
+        },
+        {
+          "id": 928,
+          "code": "0928",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IrQPlVP5vD-human-resources-manager",
+          "url_hash": "84ad038ab92790d4466a9b64cc6891ab402c8260197f4b9fa6bd4df7bb3fb65c",
+          "title": "Human Resources Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:50.606Z"
         }
       ]
     }
