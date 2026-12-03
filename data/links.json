@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1728,
+      "next_id": 1729,
       "links": [
         {
           "id": 1,
@@ -17274,6 +17274,16 @@
           "title": "Mathematics Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:13.165Z"
+        },
+        {
+          "id": 1728,
+          "code": "1728",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mdreeXZXyc-junior-accountant",
+          "url_hash": "621903e349cdf31d08b1a3c611ef088233bfe7213107d8a0af49c689ae592bd0",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:13.308Z"
         }
       ]
     }
