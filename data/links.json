@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 550,
+      "next_id": 551,
       "links": [
         {
           "id": 1,
@@ -5494,6 +5494,16 @@
           "title": "Mental Health Psychosocial Support Services Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:22.997Z"
+        },
+        {
+          "id": 550,
+          "code": "0550",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4NaC03cx8s-accountant",
+          "url_hash": "3ede4c71f38a2225c1779b940d45a55b7cec28dfa9fae47073b26728ff63c7d5",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:23.049Z"
         }
       ]
     }
