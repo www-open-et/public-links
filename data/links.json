@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1066,
+      "next_id": 1067,
       "links": [
         {
           "id": 1,
@@ -10654,6 +10654,16 @@
           "title": "Neurosurgeon",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:01.807Z"
+        },
+        {
+          "id": 1066,
+          "code": "1066",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OQXMsI6Gam-import-accountant",
+          "url_hash": "c4adbfd04321b73fc6bf1e4cc607304cf137dde098fad1c750bf3a6c328f3be9",
+          "title": "Import Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:01.927Z"
         }
       ]
     }
