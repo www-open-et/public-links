@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1404,
+      "next_id": 1405,
       "links": [
         {
           "id": 1,
@@ -14034,6 +14034,16 @@
           "title": "Midwife",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:34.969Z"
+        },
+        {
+          "id": 1404,
+          "code": "1404",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bHkPoFCRbG-amily-and-community-strengthening-project-coordinator-fcsp-coordinator-jinka",
+          "url_hash": "da03d68ecadccc39c2abffe988b5d5e2479f40533c50cfbbc297bc5c131285a7",
+          "title": "Family and Community Strengthening Project Coordinator (FCSP Coordinator, Jinka)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:35.080Z"
         }
       ]
     }
