@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 312,
+      "next_id": 313,
       "links": [
         {
           "id": 1,
@@ -3114,6 +3114,16 @@
           "title": "Junior Agent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.506Z"
+        },
+        {
+          "id": 312,
+          "code": "0312",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/junior-battery-swapper-cd05665a",
+          "url_hash": "44845c4e22d4fe6d4a49185f1d054091fdecea11a38141941c9bab33215b4d16",
+          "title": "Junior Battery Swapper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.545Z"
         }
       ]
     }
