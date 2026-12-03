@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1804,
+      "next_id": 1805,
       "links": [
         {
           "id": 1,
@@ -18034,6 +18034,16 @@
           "title": "Logistics Finance and Admin Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:22.459Z"
+        },
+        {
+          "id": 1804,
+          "code": "1804",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pRAuCOQ4gw-heavy-truck-driver",
+          "url_hash": "871a55d7e119b14aae6ae7fd28de7ee146a356d7918ab990e47a4028189b9d89",
+          "title": "Heavy Truck Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:22.577Z"
         }
       ]
     }
