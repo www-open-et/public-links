@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 827,
+      "next_id": 828,
       "links": [
         {
           "id": 1,
@@ -8264,6 +8264,16 @@
           "title": "HIGH SCHOOL SUPPORT PROGRAMME DIRECTOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:42.005Z"
+        },
+        {
+          "id": 827,
+          "code": "0827",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FEqZf7d2Nw-internal-auditor",
+          "url_hash": "ce5f9ef61d7a79fa226b8f314221e1d50db99de099651bd39f92ffe0ae85606c",
+          "title": "Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:42.080Z"
         }
       ]
     }
