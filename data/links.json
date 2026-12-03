@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1589,
+      "next_id": 1590,
       "links": [
         {
           "id": 1,
@@ -15884,6 +15884,16 @@
           "title": "Education Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:55.944Z"
+        },
+        {
+          "id": 1589,
+          "code": "1589",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/i7cKogun36-senior-specialist-clearing-and-settlement",
+          "url_hash": "988b9e28e4898a649ae68067a9668de942d0c82e15f977d846e709c4a888ca81",
+          "title": "Senior Specialist Clearing and Settlement",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:56.071Z"
         }
       ]
     }
