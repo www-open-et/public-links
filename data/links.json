@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 254,
+      "next_id": 255,
       "links": [
         {
           "id": 1,
@@ -2534,6 +2534,16 @@
           "title": "Driver III Vacancy at Siinqee Bank – Multiple Locations",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.969Z"
+        },
+        {
+          "id": 254,
+          "code": "0254",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/economic-affairs-intern-925ecc3c",
+          "url_hash": "05b2f892cb7b4d72a13d74a416305488dcb7ed54695dd76c13aa3b09c15c66a8",
+          "title": "Economic Affairs Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.014Z"
         }
       ]
     }
