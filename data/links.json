@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1119,
+      "next_id": 1120,
       "links": [
         {
           "id": 1,
@@ -11184,6 +11184,16 @@
           "title": "Regional Capacity Building Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:06.581Z"
+        },
+        {
+          "id": 1119,
+          "code": "1119",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QhC3OC8V7P-cashier-accountant",
+          "url_hash": "b501bdeefe0d81eff0d89b95c707c12538d918c6cfa0c2556e26f18a03c0a63c",
+          "title": "Cashier Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:06.672Z"
         }
       ]
     }
