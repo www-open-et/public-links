@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 377,
+      "next_id": 378,
       "links": [
         {
           "id": 1,
@@ -3764,6 +3764,16 @@
           "title": "Project Finance and Admin Officer (Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.487Z"
+        },
+        {
+          "id": 377,
+          "code": "0377",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/project-intern-6af38cb6",
+          "url_hash": "5bb887505b0d626b4e0eaf6b1e42b93b6f9ee9e11d0cc83bb173c3f70def914a",
+          "title": "Project Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.529Z"
         }
       ]
     }
