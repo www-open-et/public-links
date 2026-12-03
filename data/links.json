@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 105,
+      "next_id": 106,
       "links": [
         {
           "id": 1,
@@ -1044,6 +1044,16 @@
           "title": "Office Support Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.205Z"
+        },
+        {
+          "id": 105,
+          "code": "0105",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScYKrB_4wdtyc6lZIo5VRIG5WeJrLNzriqhaGjP3XroPgvezw/viewform?usp=header",
+          "url_hash": "b8e193dbe1888c99dbdaca3ece1983580a307453d99df3459cc4b98ef53ceb13",
+          "title": "Office Support Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.245Z"
         }
       ]
     }
