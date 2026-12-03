@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2228,
+      "next_id": 2229,
       "links": [
         {
           "id": 1,
@@ -22274,6 +22274,16 @@
           "title": "Senior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:22.707Z"
+        },
+        {
+          "id": 2228,
+          "code": "2228",
+          "business": "kbjobs",
+          "url": "https://hris.ehrc.org/Vacancies/Create/4a14bc3a-0936-46b8-8434-bb8055cf325e",
+          "url_hash": "d52d103e3b14e25ee9009b6672edc08694234878410aa26116f9c0f1464e99aa",
+          "title": "Program Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:22.867Z"
         }
       ]
     }
