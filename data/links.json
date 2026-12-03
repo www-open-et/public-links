@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2133,
+      "next_id": 2134,
       "links": [
         {
           "id": 1,
@@ -21324,6 +21324,16 @@
           "title": "Data Clerk & Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:09.305Z"
+        },
+        {
+          "id": 2133,
+          "code": "2133",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/r/kvC1NcVUSZ",
+          "url_hash": "5acde8bd486577c9311137d985e4315c5c3e21f4e5e450afc98a7994230c32ed",
+          "title": "PROCUREMENT REFERENCE NUMBER: WVIE/SCM/0025/27 Invitation to Bid for Provision of endline evaluation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:09.438Z"
         }
       ]
     }
