@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1086,
+      "next_id": 1087,
       "links": [
         {
           "id": 1,
@@ -10854,6 +10854,16 @@
           "title": "Operation & Logistics Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:03.772Z"
+        },
+        {
+          "id": 1086,
+          "code": "1086",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PA9FKtWre5-social-science-teacher",
+          "url_hash": "59385ab21f701393c83bb0f72d6980c40911a3a325cf9721863de198daa14560",
+          "title": "Social Science Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:03.853Z"
         }
       ]
     }
