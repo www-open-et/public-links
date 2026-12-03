@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 49,
+      "next_id": 50,
       "links": [
         {
           "id": 1,
@@ -484,6 +484,16 @@
           "title": "Principal System Administration Officer for Head Office, Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.338Z"
+        },
+        {
+          "id": 49,
+          "code": "0049",
+          "business": "kbjobs",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2519&company=dashenbank",
+          "url_hash": "7581072efca1d778a71690ae6e0ddd0ae4bc86a85d3d618cb922642b5f39c311",
+          "title": "Branch Business Relationship Manager - RMSME for Meki Branch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.368Z"
         }
       ]
     }
