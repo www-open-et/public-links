@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1614,
+      "next_id": 1615,
       "links": [
         {
           "id": 1,
@@ -16134,6 +16134,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:58.952Z"
+        },
+        {
+          "id": 1614,
+          "code": "1614",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ik22avG4Au-regional-immunization-his-specialist-consultant",
+          "url_hash": "48f8a36713610d7f20867fa86866679b82cfb5d8ca5458d4f6954fb23f0d366e",
+          "title": "Regional Immunization HIS specialist – Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:59.067Z"
         }
       ]
     }
