@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1349,
+      "next_id": 1350,
       "links": [
         {
           "id": 1,
@@ -13484,6 +13484,16 @@
           "title": "Life Underwriting Officer II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:29.146Z"
+        },
+        {
+          "id": 1349,
+          "code": "1349",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZTRc7IilfR-protection-officer",
+          "url_hash": "2a4b5ab65896f20c577732df36916216d9cc0f1621bada9cf3eeb0a5ac6463f6",
+          "title": "Protection Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:29.236Z"
         }
       ]
     }
