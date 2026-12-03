@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 648,
+      "next_id": 649,
       "links": [
         {
           "id": 1,
@@ -6474,6 +6474,16 @@
           "title": "Construction Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:29.262Z"
+        },
+        {
+          "id": 648,
+          "code": "0648",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/85mDOFh3Lt-category-brand-manager",
+          "url_hash": "5f705473645370638b47fc8fdf68673ec984875fb8361d00fa9a4f4556018768",
+          "title": "Category  Brand Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:29.331Z"
         }
       ]
     }
