@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2255,
+      "next_id": 2256,
       "links": [
         {
           "id": 1,
@@ -22544,6 +22544,16 @@
           "title": "CPiE and GBV Case Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:26.557Z"
+        },
+        {
+          "id": 2255,
+          "code": "2255",
+          "business": "kbjobs",
+          "url": "https://jobs.plan-international.org/job-invite/55244/",
+          "url_hash": "ef611416d1303bb5d7e9cdcd258c8f5154ad1c20bc465c972c699b989ea151b9",
+          "title": "WASH, Sanitation, Hygiene and MERL Roster Positions in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:26.722Z"
         }
       ]
     }
