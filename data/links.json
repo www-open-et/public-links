@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1194,
+      "next_id": 1195,
       "links": [
         {
           "id": 1,
@@ -11934,6 +11934,16 @@
           "title": "Farm Clerk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:13.594Z"
+        },
+        {
+          "id": 1194,
+          "code": "1194",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Tga5YkCP0c-digital-marketing-web-administrator",
+          "url_hash": "4b630a3e112f94c0197975ea43b4a7fe67a828246a34103c7480c9cea222a204",
+          "title": "Digital Marketing & web administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:13.699Z"
         }
       ]
     }
