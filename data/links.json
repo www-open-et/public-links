@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 865,
+      "next_id": 866,
       "links": [
         {
           "id": 1,
@@ -8644,6 +8644,16 @@
           "title": "Finance head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:45.009Z"
+        },
+        {
+          "id": 865,
+          "code": "0865",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GQRttlL3bQ-sales-executive",
+          "url_hash": "b21996241d19772f5657e9d89006b5a848d4796416dc830bcee67d653dcc36cb",
+          "title": "Sales Executive",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:45.081Z"
         }
       ]
     }
