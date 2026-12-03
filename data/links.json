@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2423,
+      "next_id": 2424,
       "links": [
         {
           "id": 1,
@@ -24224,6 +24224,16 @@
           "title": "Operations Manager [Open to Tier 0, 1 & 2 applicants]",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:53.399Z"
+        },
+        {
+          "id": 2423,
+          "code": "2423",
+          "business": "kbjobs",
+          "url": "https://www.vitalstrategies.org/",
+          "url_hash": "8c5141d36682fd8a02cabdb28bf5dbe3ead3573b4b81856be0ccf0172a637f5a",
+          "title": "Senior Technical Advisor, Tobacco Control, Eastern and Central Africa Region",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:53.550Z"
         }
       ]
     }
