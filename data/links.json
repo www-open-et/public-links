@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 624,
+      "next_id": 625,
       "links": [
         {
           "id": 1,
@@ -6234,6 +6234,16 @@
           "title": "Human Resource & Organizational Development Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:27.662Z"
+        },
+        {
+          "id": 624,
+          "code": "0624",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7Ehy2UcjE2-terms-of-reference-to-hire-a-consultant-to-conduct-a-comprehensive-participatory-assessment",
+          "url_hash": "2ef7c7662e4aa1441c3c41fcc3e12be93337a200977a302f0b0eaeeb6534e4bc",
+          "title": "Terms of Reference to Hire a Consultant to Conduct a Comprehensive Participatory Assessment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:27.726Z"
         }
       ]
     }
