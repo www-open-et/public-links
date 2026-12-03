@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 567,
+      "next_id": 568,
       "links": [
         {
           "id": 1,
@@ -5664,6 +5664,16 @@
           "title": "Soap Manufacturing Machine Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:24.023Z"
+        },
+        {
+          "id": 567,
+          "code": "0567",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4zwvF3keJb-logistics-officer",
+          "url_hash": "8f1fb5245eb74c4cb6d61dfcece1b3b2fcae2a3c05668bbab749cb20e5fe1d4d",
+          "title": "Logistics Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.083Z"
         }
       ]
     }
