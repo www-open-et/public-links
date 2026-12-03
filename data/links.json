@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1246,
+      "next_id": 1247,
       "links": [
         {
           "id": 1,
@@ -12454,6 +12454,16 @@
           "title": "Accountant- General Accounts",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:18.720Z"
+        },
+        {
+          "id": 1246,
+          "code": "1246",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Vcpvyo7qMD-cost-and-management-accountant-finance-analyst-officer",
+          "url_hash": "af91826ffc9729068e5587ad82e08d76055f804cf05c79e8360635ae226db00b",
+          "title": "Cost and Management Accountant / Finance Analyst officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:18.816Z"
         }
       ]
     }
