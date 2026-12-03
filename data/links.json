@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2242,
+      "next_id": 2243,
       "links": [
         {
           "id": 1,
@@ -22414,6 +22414,16 @@
           "title": "Supply Chain Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:24.743Z"
+        },
+        {
+          "id": 2242,
+          "code": "2242",
+          "business": "kbjobs",
+          "url": "https://ilri.simplicant.com/jobs/63056/apply",
+          "url_hash": "d6cd88f5dc7121b8926f92f71ccb3910a9136e77ca654f201e8746e3622ae45c",
+          "title": "ILRI Internship 2026 – Liaison and Protocol Unit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:24.880Z"
         }
       ]
     }
