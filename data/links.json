@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 189,
+      "next_id": 190,
       "links": [
         {
           "id": 1,
@@ -1884,6 +1884,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.306Z"
+        },
+        {
+          "id": 189,
+          "code": "0189",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/accountant-f345e702",
+          "url_hash": "70c20726194c717b52085f3e841408b4b90ed61d075c0942ead28963eab370c9",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.345Z"
         }
       ]
     }
