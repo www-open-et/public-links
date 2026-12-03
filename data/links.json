@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2066,
+      "next_id": 2067,
       "links": [
         {
           "id": 1,
@@ -20654,6 +20654,16 @@
           "title": "Haramaya University Project Management Foundation Online Short Course",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:00.089Z"
+        },
+        {
+          "id": 2066,
+          "code": "2066",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yqDA5SMdLH-customer-service-supervisor",
+          "url_hash": "be5c6baef50be2d3a91f7b3cfe5bc29859c0a6fe40c9e9f1ad23cbf2b3741975",
+          "title": "Customer service Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:00.207Z"
         }
       ]
     }
