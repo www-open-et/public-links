@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2108,
+      "next_id": 2109,
       "links": [
         {
           "id": 1,
@@ -21074,6 +21074,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:05.939Z"
+        },
+        {
+          "id": 2108,
+          "code": "2108",
+          "business": "kbjobs",
+          "url": "https://ethiotalent.com/job/jobdetails/386",
+          "url_hash": "be71f9fd93164aec39a9f957b896e2b34e0109688cdc9b4ae93e597b2fd68814",
+          "title": "Senior Research Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:06.076Z"
         }
       ]
     }
