@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1894,
+      "next_id": 1895,
       "links": [
         {
           "id": 1,
@@ -18934,6 +18934,16 @@
           "title": "General Manager-Js Metal Factory",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:34.148Z"
+        },
+        {
+          "id": 1894,
+          "code": "1894",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sZjtFmqfhg-deputy-manager-operations-french-speaker",
+          "url_hash": "0bb905ac044716736aeb610066cb6945ceb3f1ecea5f99c9e3debb7adabb8a07",
+          "title": "Deputy Manager-Operations (French Speaker)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:34.294Z"
         }
       ]
     }
