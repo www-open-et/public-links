@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2422,
+      "next_id": 2423,
       "links": [
         {
           "id": 1,
@@ -24214,6 +24214,16 @@
           "title": "UNDP Internship 2026 – National Intern, Regional Trade Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:53.229Z"
+        },
+        {
+          "id": 2422,
+          "code": "2422",
+          "business": "kbjobs",
+          "url": "https://www.undp.org/scam-alert",
+          "url_hash": "dfbe422095e80c646be20f54e4c70f5ff123ac6c811ab95764dfb093864f7030",
+          "title": "Operations Manager [Open to Tier 0, 1 & 2 applicants]",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:53.399Z"
         }
       ]
     }
