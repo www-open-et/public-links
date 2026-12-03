@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 985,
+      "next_id": 986,
       "links": [
         {
           "id": 1,
@@ -9844,6 +9844,16 @@
           "title": "IT Help Desk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:54.996Z"
+        },
+        {
+          "id": 985,
+          "code": "0985",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ky5WizQGv6-electrical-graduate-trainee",
+          "url_hash": "8a1cb23dfc08c47a0d564becedc782e0b8edd83c105e19cb43789669c50abf0b",
+          "title": "Graduate Mechanical Trainee (10 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:55.075Z"
         }
       ]
     }
