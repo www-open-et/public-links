@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 205,
+      "next_id": 206,
       "links": [
         {
           "id": 1,
@@ -2044,6 +2044,16 @@
           "title": "Assistant Material Controller",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.946Z"
+        },
+        {
+          "id": 205,
+          "code": "0205",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/assistant-store-keeper-b7c9cd11",
+          "url_hash": "18177b3148894a63bbb970a71cc454b82a44d8116f2754dac2a6dad3e0e8b43f",
+          "title": "Assistant Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.985Z"
         }
       ]
     }
