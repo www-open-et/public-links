@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1047,
+      "next_id": 1048,
       "links": [
         {
           "id": 1,
@@ -10464,6 +10464,16 @@
           "title": "Dump Truck Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:00.124Z"
+        },
+        {
+          "id": 1047,
+          "code": "1047",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NiBKMHy1QV-iycf-officer",
+          "url_hash": "297962de907aa8102f118d606b09b015b82d9c0404a753939be87e045e9d80bc",
+          "title": "IYCF Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:00.211Z"
         }
       ]
     }
