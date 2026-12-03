@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2034,
+      "next_id": 2035,
       "links": [
         {
           "id": 1,
@@ -20334,6 +20334,16 @@
           "title": "Research Fellow in Economics and Financing of Food Systems in Africa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:54.247Z"
+        },
+        {
+          "id": 2034,
+          "code": "2034",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xZIUmmfzL5-import-export-manager",
+          "url_hash": "521e8cb799a7254159bea3d2895fbbb25d81820346e637191c7fc613f6b00204",
+          "title": "Import & Export Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:54.530Z"
         }
       ]
     }
