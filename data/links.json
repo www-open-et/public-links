@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1408,
+      "next_id": 1409,
       "links": [
         {
           "id": 1,
@@ -14074,6 +14074,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:35.375Z"
+        },
+        {
+          "id": 1408,
+          "code": "1408",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bVXsc8DN6Z-site-engineer-building-construction",
+          "url_hash": "70602c1576b4ad7c95481515c615668055d7260d4a4cbf56a91d77cf30d8e0cd",
+          "title": "Site Engineer – Building Construction",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:35.485Z"
         }
       ]
     }
