@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1357,
+      "next_id": 1358,
       "links": [
         {
           "id": 1,
@@ -13564,6 +13564,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:29.940Z"
+        },
+        {
+          "id": 1357,
+          "code": "1357",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZcfjfmJhrz-senior-financing-follow-up-and-work-out-officer",
+          "url_hash": "fef0b0e13865a1fc2adc8ddb8a58914f327d7915ccd2162639052822cdaa2bd3",
+          "title": "Senior Financing Follow-up and Work-out Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:30.036Z"
         }
       ]
     }
