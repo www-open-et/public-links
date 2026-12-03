@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1318,
+      "next_id": 1319,
       "links": [
         {
           "id": 1,
@@ -13174,6 +13174,16 @@
           "title": "Sales person",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:25.921Z"
+        },
+        {
+          "id": 1318,
+          "code": "1318",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YNZDkXmB1z-monitoring-evaluation-officer",
+          "url_hash": "7be7b8f34d3bc2da0f83ed5fbed3306659afe3850c21f5c6fc1344560fc42fa9",
+          "title": "Monitoring & Evaluation officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:26.020Z"
         }
       ]
     }
