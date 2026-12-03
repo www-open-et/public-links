@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1748,
+      "next_id": 1749,
       "links": [
         {
           "id": 1,
@@ -17474,6 +17474,16 @@
           "title": "Grant and Finance Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:15.536Z"
+        },
+        {
+          "id": 1748,
+          "code": "1748",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nDzrT2Vpml-senior-planning-monitoring-officer",
+          "url_hash": "b77cd727894ebd6adda1158580a10c2a10456675a909f68e042652cf9f307d13",
+          "title": "Senior Planning & Monitoring Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:15.656Z"
         }
       ]
     }
