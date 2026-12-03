@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 782,
+      "next_id": 783,
       "links": [
         {
           "id": 1,
@@ -7814,6 +7814,16 @@
           "title": "Area Sales Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:38.584Z"
+        },
+        {
+          "id": 782,
+          "code": "0782",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Dc32ajoGpX-corporate-finance-manager",
+          "url_hash": "12d357169b7f76724c5f8800084f2adbe16652b87f37dc6cc35c0747310b4414",
+          "title": "Corporate Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:38.660Z"
         }
       ]
     }
