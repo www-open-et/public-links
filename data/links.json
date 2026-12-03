@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1997,
+      "next_id": 1998,
       "links": [
         {
           "id": 1,
@@ -19964,6 +19964,16 @@
           "title": "Executive Secretary to the CEO",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:48.026Z"
+        },
+        {
+          "id": 1997,
+          "code": "1997",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wQDTslOEoK-senior-procurement-officer",
+          "url_hash": "542eba395029cfa9fd6fd8732fa807e1bc1521b6113ad6e15432c48a3e818ff8",
+          "title": "Senior Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:48.158Z"
         }
       ]
     }
