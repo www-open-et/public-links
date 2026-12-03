@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 304,
+      "next_id": 305,
       "links": [
         {
           "id": 1,
@@ -3034,6 +3034,16 @@
           "title": "IT Audit Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.165Z"
+        },
+        {
+          "id": 304,
+          "code": "0304",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/it-banking-operations-and-branch-management-job-vacancies-2026-5973db86",
+          "url_hash": "0db497899a622f5c61129c659b05f2971c72c448aa170626853f9c1203e98141",
+          "title": "IT, Banking Operations and Branch Management Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.209Z"
         }
       ]
     }
