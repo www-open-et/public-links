@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 655,
+      "next_id": 656,
       "links": [
         {
           "id": 1,
@@ -6544,6 +6544,16 @@
           "title": "Women Protection and Empowerment and Child Protection Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:29.714Z"
+        },
+        {
+          "id": 655,
+          "code": "0655",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8UMOtZYg2d-junior-accountant",
+          "url_hash": "998cda77769947dfe4421af3d0223c4cd8bf9039910bca3ab67d7280425f0ba3",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:29.781Z"
         }
       ]
     }
