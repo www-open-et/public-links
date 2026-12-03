@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 609,
+      "next_id": 610,
       "links": [
         {
           "id": 1,
@@ -6084,6 +6084,16 @@
           "title": "Protection Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:26.696Z"
+        },
+        {
+          "id": 609,
+          "code": "0609",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6gMeTiBx2p-program-coordinator",
+          "url_hash": "c556c1567308a811d6b0e367dfb33839f93c91474319d66265632be5e7339675",
+          "title": "Program Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:26.757Z"
         }
       ]
     }
