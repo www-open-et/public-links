@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 131,
+      "next_id": 132,
       "links": [
         {
           "id": 1,
@@ -1304,6 +1304,16 @@
           "title": "Marketing  & Sales Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.142Z"
+        },
+        {
+          "id": 131,
+          "code": "0131",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeIHuflcnp8XW4WT9tRPcBqNs6q3Q-mttitQ4RGSeDi1cXzxQ/viewform",
+          "url_hash": "518da11f86bfd672bc25297220060d194ff24fbae30883c2244afc44e290c71f",
+          "title": "Communications and Digital Media Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.181Z"
         }
       ]
     }
