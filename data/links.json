@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 536,
+      "next_id": 537,
       "links": [
         {
           "id": 1,
@@ -5354,6 +5354,16 @@
           "title": "Earth Moving Machinery Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:22.135Z"
+        },
+        {
+          "id": 536,
+          "code": "0536",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3yWWgfQNez-consultancy-announcement",
+          "url_hash": "2c425f6d362db909481008ae94ac6bc2f5ddb58a6b4e62ff63e0c2e08585e378",
+          "title": "CONSULTANCY ANNOUNCEMENT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:22.193Z"
         }
       ]
     }
