@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2268,
+      "next_id": 2269,
       "links": [
         {
           "id": 1,
@@ -22674,6 +22674,16 @@
           "title": "Project Officer – Future4Binti Project Job",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:28.510Z"
+        },
+        {
+          "id": 2268,
+          "code": "2268",
+          "business": "kbjobs",
+          "url": "https://jobs.smartrecruiters.com/SNV/744000162740449-driver-2-positions?oga=true",
+          "url_hash": "eee04316ef106b83d9bcc06c28976015a50c284f0c0b1047981151dddb546504",
+          "title": "Driver – 2 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:28.662Z"
         }
       ]
     }
