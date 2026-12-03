@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1939,
+      "next_id": 1940,
       "links": [
         {
           "id": 1,
@@ -19384,6 +19384,16 @@
           "title": "Hatchery Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:40.139Z"
+        },
+        {
+          "id": 1939,
+          "code": "1939",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uZ6h61nfoJ-marketing-manager",
+          "url_hash": "a369566b0b3bfa3c66747cc0d5587d3259efad4e4f268e1de99bc41f46b0c4b2",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:40.265Z"
         }
       ]
     }
