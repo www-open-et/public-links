@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 315,
+      "next_id": 316,
       "links": [
         {
           "id": 1,
@@ -3144,6 +3144,16 @@
           "title": "Junior Data Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.630Z"
+        },
+        {
+          "id": 315,
+          "code": "0315",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/junior-it-officer-fresh-graduate-vacancy-in-ethiopia-2026-522ba331",
+          "url_hash": "54f9cb0b4390334db44bfee15bab020ba7e04fa86f1a03d6b6501c37f3825abb",
+          "title": "Junior IT Officer – Fresh Graduate Vacancy in Ethiopia 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.671Z"
         }
       ]
     }
