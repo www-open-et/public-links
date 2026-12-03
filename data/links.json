@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 215,
+      "next_id": 216,
       "links": [
         {
           "id": 1,
@@ -2144,6 +2144,16 @@
           "title": "Banking, Customer Service and Administrative Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.351Z"
+        },
+        {
+          "id": 215,
+          "code": "0215",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/banking-management-operations-security-and-driver-job-vacancies-2026-bf904a9b",
+          "url_hash": "1348027f1e8a146547769860f3548f5bce133f62c08df31033ee751aef849954",
+          "title": "Banking Management, Operations, Security and Driver Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.394Z"
         }
       ]
     }
