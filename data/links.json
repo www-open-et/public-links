@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1478,
+      "next_id": 1479,
       "links": [
         {
           "id": 1,
@@ -14774,6 +14774,16 @@
           "title": "Social Media Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:43.185Z"
+        },
+        {
+          "id": 1478,
+          "code": "1478",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/doCuEMf5LV-accountant",
+          "url_hash": "8c4426dca7d9a09111acb16286fd44623a69401a37d9d6a49526a4779e53e789",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:43.295Z"
         }
       ]
     }
