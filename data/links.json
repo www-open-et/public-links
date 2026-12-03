@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1713,
+      "next_id": 1714,
       "links": [
         {
           "id": 1,
@@ -17124,6 +17124,16 @@
           "title": "Best Plastic Industry General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:11.327Z"
+        },
+        {
+          "id": 1713,
+          "code": "1713",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mA5QGAPHmL-quality-assurance-expert",
+          "url_hash": "9732d6ea02c11787a0f23197276f7576d2ba3b39d8dbf566f6214ca1a7c38575",
+          "title": "Quality Assurance Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:11.437Z"
         }
       ]
     }
