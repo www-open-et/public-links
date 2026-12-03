@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2333,
+      "next_id": 2334,
       "links": [
         {
           "id": 1,
@@ -23324,6 +23324,16 @@
           "title": "Clinical Program Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:37.959Z"
+        },
+        {
+          "id": 2333,
+          "code": "2333",
+          "business": "kbjobs",
+          "url": "https://talent.sage.hr/jobs/4d5291d1-2a3d-47fa-80f6-997354cec4aa",
+          "url_hash": "50c619361c64c70a456af2fc84ddd7fddccc1d7d4147e8aa9d38c99b5b063e3f",
+          "title": "Brace Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:38.093Z"
         }
       ]
     }
