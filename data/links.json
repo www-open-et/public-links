@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1965,
+      "next_id": 1966,
       "links": [
         {
           "id": 1,
@@ -19644,6 +19644,16 @@
           "title": "Livelihood Project Officer - 2 positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:43.560Z"
+        },
+        {
+          "id": 1965,
+          "code": "1965",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vT6jTdZrhH-academic-department-heads",
+          "url_hash": "0e14a0f02244d9855c50d76a8b4acda3b84ecb56e14a847aaf29228142b48d23",
+          "title": "Academic Department Heads",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:43.695Z"
         }
       ]
     }
