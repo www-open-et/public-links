@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 352,
+      "next_id": 353,
       "links": [
         {
           "id": 1,
@@ -3514,6 +3514,16 @@
           "title": "Occupational Health & Safety Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.252Z"
+        },
+        {
+          "id": 352,
+          "code": "0352",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/occupational-therapy-internship-c39f3ebf",
+          "url_hash": "c0906f6ba9442c5d985fca737e4786b453e5dd40397c7f648f7e5cd30f3f751d",
+          "title": "Occupational Therapy Internship",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.302Z"
         }
       ]
     }
