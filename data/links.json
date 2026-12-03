@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1744,
+      "next_id": 1745,
       "links": [
         {
           "id": 1,
@@ -17434,6 +17434,16 @@
           "title": "Light Vehicle Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:15.084Z"
+        },
+        {
+          "id": 1744,
+          "code": "1744",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/n8AN2bLPGB-chief-procurement-officer",
+          "url_hash": "fe872cd0abe0cb251c75d6932c87b203d02a75e1674904013cede51fb377ecb3",
+          "title": "Chief Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:15.197Z"
         }
       ]
     }
