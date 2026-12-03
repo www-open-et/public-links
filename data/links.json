@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2036,
+      "next_id": 2037,
       "links": [
         {
           "id": 1,
@@ -20354,6 +20354,16 @@
           "title": "Store Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:54.799Z"
+        },
+        {
+          "id": 2036,
+          "code": "2036",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xaECwy2e7t-customs-clearance-site-managers",
+          "url_hash": "89b3dc58e46d3168ed04f8472af82f091104f23d0e740110bc926347f85c9b28",
+          "title": "Customs Clearance Site Managers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:55.051Z"
         }
       ]
     }
