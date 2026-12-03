@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1881,
+      "next_id": 1882,
       "links": [
         {
           "id": 1,
@@ -18804,6 +18804,16 @@
           "title": "Human Resources and Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:32.405Z"
+        },
+        {
+          "id": 1881,
+          "code": "1881",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/s4q48BrBYS-administration-and-operations-associate",
+          "url_hash": "5d5c84eef1105f5eab1e7c218346156c6a8b5df7bec01706cbb9963c4d6efdc2",
+          "title": "ADMINISTRATION AND OPERATIONS ASSOCIATE",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:32.555Z"
         }
       ]
     }
