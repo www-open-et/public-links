@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1706,
+      "next_id": 1707,
       "links": [
         {
           "id": 1,
@@ -17054,6 +17054,16 @@
           "title": "Driver II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:10.521Z"
+        },
+        {
+          "id": 1706,
+          "code": "1706",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lx9gACKynv-banking-business-officer-i",
+          "url_hash": "699f56711177a1520d4df60e2c22d6ff6fd36de46c69a99782e0237b9cc6effa",
+          "title": "Banking Business Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:10.631Z"
         }
       ]
     }
