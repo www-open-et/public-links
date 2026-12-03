@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1143,
+      "next_id": 1144,
       "links": [
         {
           "id": 1,
@@ -11424,6 +11424,16 @@
           "title": "General foreman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:08.690Z"
+        },
+        {
+          "id": 1143,
+          "code": "1143",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RjtIRKaqoo-senior-human-resource-officerhr-head",
+          "url_hash": "1aec51d72b6037121840067bc5d30c502d203a5adfbdbae6c4a5aa768e7fb5ae",
+          "title": "Senior Human Resource Officer/HR Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:08.799Z"
         }
       ]
     }
