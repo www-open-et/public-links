@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1704,
+      "next_id": 1705,
       "links": [
         {
           "id": 1,
@@ -17034,6 +17034,16 @@
           "title": "Solar Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:10.293Z"
+        },
+        {
+          "id": 1704,
+          "code": "1704",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/liJQZBSCvm-plastic-manufacturing-assistant-mechanic",
+          "url_hash": "e4840f4e1b9a8723f886864f3f9ba72fca5fceb800277253423eee640a213f7c",
+          "title": "Plastic Manufacturing Assistant Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:10.407Z"
         }
       ]
     }
