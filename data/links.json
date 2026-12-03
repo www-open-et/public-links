@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1398,
+      "next_id": 1399,
       "links": [
         {
           "id": 1,
@@ -13974,6 +13974,16 @@
           "title": "Human Resource & Facility Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:34.333Z"
+        },
+        {
+          "id": 1398,
+          "code": "1398",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bBUFjxEl99-accountant",
+          "url_hash": "4a66cc491af866e9e82d2c13af7b924d9c3a5d67ff894ab22f2fb75a7fb6bfb1",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:34.443Z"
         }
       ]
     }
