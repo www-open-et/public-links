@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2363,
+      "next_id": 2364,
       "links": [
         {
           "id": 1,
@@ -23624,6 +23624,16 @@
           "title": "MNCH+N Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:42.585Z"
+        },
+        {
+          "id": 2363,
+          "code": "2363",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Afar-Ethiopia/Child-Protection-and-Violence-Against-Women-and-Girls-Officer_JR53671",
+          "url_hash": "92d09714bd52220bbb61d8d74efdd3e435be608b829d4121f24a14eee50a1dbb",
+          "title": "Child Protection and Violence Against Women and Girls Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:42.725Z"
         }
       ]
     }
