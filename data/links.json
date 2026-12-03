@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 876,
+      "next_id": 877,
       "links": [
         {
           "id": 1,
@@ -8754,6 +8754,16 @@
           "title": "Head of Investment and Advisory",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:45.861Z"
+        },
+        {
+          "id": 876,
+          "code": "0876",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GvLeikb6XK-cost-accountant",
+          "url_hash": "bf468a8562dcecc4b945bca99211c5e072830f0ac315ce79472e8413fe22381e",
+          "title": "Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:45.934Z"
         }
       ]
     }
