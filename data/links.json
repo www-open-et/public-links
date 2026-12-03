@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1472,
+      "next_id": 1473,
       "links": [
         {
           "id": 1,
@@ -14714,6 +14714,16 @@
           "title": "Utility operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:42.517Z"
+        },
+        {
+          "id": 1472,
+          "code": "1472",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/deG08S2Bgm-kizen-operating-procedure-expert-yekatit-paper-converting-plc",
+          "url_hash": "ed51cd1233415ab55156d2a9f04a69a862b5f53e195f6dcbfae08db241fffa44",
+          "title": "KIZEN & Operating Procedure Expert - Yekatit Paper Converting PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:42.639Z"
         }
       ]
     }
