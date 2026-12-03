@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 898,
+      "next_id": 899,
       "links": [
         {
           "id": 1,
@@ -8974,6 +8974,16 @@
           "title": "Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:47.526Z"
+        },
+        {
+          "id": 898,
+          "code": "0898",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HeiWA7PXZV-logistics-officers",
+          "url_hash": "a53320c0d377fe601583dba5116853ff187a2c76a3938eddf93d9d6a64a0e2f8",
+          "title": "Logistics Officers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:47.601Z"
         }
       ]
     }
