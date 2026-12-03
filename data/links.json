@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1266,
+      "next_id": 1267,
       "links": [
         {
           "id": 1,
@@ -12654,6 +12654,16 @@
           "title": "Senior Human Rights Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:20.787Z"
+        },
+        {
+          "id": 1266,
+          "code": "1266",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WFCbg2oTY7-store-team-leader",
+          "url_hash": "17174b12999d0d38b901849181194a93c5d3b381f5d80a5729b5eb1c27fccf08",
+          "title": "Store Team leader",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:20.891Z"
         }
       ]
     }
