@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1122,
+      "next_id": 1123,
       "links": [
         {
           "id": 1,
@@ -11214,6 +11214,16 @@
           "title": "Workshop Painting",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:06.835Z"
+        },
+        {
+          "id": 1122,
+          "code": "1122",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QrMYp2s4rF-senior-financial-auditor",
+          "url_hash": "5ecca1420dc4981292feb5322a7d77fa9c4bed0089758e4c98f460b527e7e73e",
+          "title": "Senior Financial Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:06.920Z"
         }
       ]
     }
