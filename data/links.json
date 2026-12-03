@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1308,
+      "next_id": 1309,
       "links": [
         {
           "id": 1,
@@ -13074,6 +13074,16 @@
           "title": "Production Supervisor - Great Abyssinia Plc.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:24.934Z"
+        },
+        {
+          "id": 1308,
+          "code": "1308",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Y24gOH0TEW-prevention-officer",
+          "url_hash": "cfa514931e5ca786ef3eb2875ad8d9935d723d4b2750d008ca002769c3f19c8e",
+          "title": "Prevention Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:25.032Z"
         }
       ]
     }
