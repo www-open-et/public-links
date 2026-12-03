@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 570,
+      "next_id": 571,
       "links": [
         {
           "id": 1,
@@ -5694,6 +5694,16 @@
           "title": "Senior Cybersecurity Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:24.200Z"
+        },
+        {
+          "id": 570,
+          "code": "0570",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/56CVSqTZ5C-production-manageroperation-manager",
+          "url_hash": "b4b5bf4b64c3efe51a5418bceca9ba577cecbc259670399bfef96443980fec8b",
+          "title": "Production Manager/Operation Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.270Z"
         }
       ]
     }
