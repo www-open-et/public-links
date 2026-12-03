@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 698,
+      "next_id": 699,
       "links": [
         {
           "id": 1,
@@ -6974,6 +6974,16 @@
           "title": "General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:32.543Z"
+        },
+        {
+          "id": 698,
+          "code": "0698",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9ybdKPhO8P-environmental-engineerspecialist",
+          "url_hash": "72332734e8779622eacc448a3650c172bd28fa7b9aea48921362cfc7370b3f75",
+          "title": "ENVIRONMENTAL ENGINEER/SPECIALIST",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:32.605Z"
         }
       ]
     }
