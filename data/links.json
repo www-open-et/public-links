@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1091,
+      "next_id": 1092,
       "links": [
         {
           "id": 1,
@@ -10904,6 +10904,16 @@
           "title": "CALL FOR CONSULTANCY PROPOSALS Development of a Practical Peacebuilding Training Manual and Afaan Or",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:04.169Z"
+        },
+        {
+          "id": 1091,
+          "code": "1091",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PFMANOZu4j-income-generating-activities-iga-officer",
+          "url_hash": "f4def89cc143b0c1552325a1d2e18a217c88d895232aa8a89a45f86d5d9108e0",
+          "title": "Income Generating Activities (IGA) Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:04.256Z"
         }
       ]
     }
