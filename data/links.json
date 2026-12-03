@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1796,
+      "next_id": 1797,
       "links": [
         {
           "id": 1,
@@ -17954,6 +17954,16 @@
           "title": "Quality  Officer (MLT)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:21.410Z"
+        },
+        {
+          "id": 1796,
+          "code": "1796",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pCkamn4T1x-senior-electrician",
+          "url_hash": "28b068fc5b260e067fa6913974581cebab7d66d4678c448195d71084f51b62f9",
+          "title": "Senior Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:21.526Z"
         }
       ]
     }
