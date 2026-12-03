@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 365,
+      "next_id": 366,
       "links": [
         {
           "id": 1,
@@ -3644,6 +3644,16 @@
           "title": "Pharmacy and Nursing Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.904Z"
+        },
+        {
+          "id": 365,
+          "code": "0365",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/pin-multiple-job-vacancies-in-ethiopia-2026-fb14789f",
+          "url_hash": "0bb11a1248233fe9877ce51d64543573109074777fcdaea541aed3547189fa5c",
+          "title": "PIN Multiple Job Vacancies in Ethiopia 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.945Z"
         }
       ]
     }
