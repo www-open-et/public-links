@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1732,
+      "next_id": 1733,
       "links": [
         {
           "id": 1,
@@ -17314,6 +17314,16 @@
           "title": "Monitoring and Evaluation (M&E) Officer – HRH Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:13.685Z"
+        },
+        {
+          "id": 1732,
+          "code": "1732",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mq4JuD7O58-vacancy-announcement-various-roster-positions",
+          "url_hash": "cc7ce657bf7337e449602368ed8d126fb9a7ea82d05c59f3471d201706e59135",
+          "title": "Vacancy Announcement: Various Roster Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:13.801Z"
         }
       ]
     }
