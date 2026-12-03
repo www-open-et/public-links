@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1819,
+      "next_id": 1820,
       "links": [
         {
           "id": 1,
@@ -18184,6 +18184,16 @@
           "title": "Sales Supervisor – Upcountry",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:24.476Z"
+        },
+        {
+          "id": 1819,
+          "code": "1819",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/q05s5QmPfP-branch-laon-officer",
+          "url_hash": "4d4f96e09aece5567c1bcfd9de023b9c6400b3015f15f05755d9337684793288",
+          "title": "Branch Laon Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:24.594Z"
         }
       ]
     }
