@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1977,
+      "next_id": 1978,
       "links": [
         {
           "id": 1,
@@ -19764,6 +19764,16 @@
           "title": "Category Manager – Commerce ( on behalf of our client)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:45.193Z"
+        },
+        {
+          "id": 1977,
+          "code": "1977",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vrAmjI2SAW-quality-officer",
+          "url_hash": "0fbb24c58978768d1f0978bce60209139323c1914418a2eb6085c67b78419db1",
+          "title": "Quality  officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:45.334Z"
         }
       ]
     }
