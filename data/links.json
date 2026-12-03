@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1648,
+      "next_id": 1649,
       "links": [
         {
           "id": 1,
@@ -16474,6 +16474,16 @@
           "title": "Junior Data Specialist (Female Applicants Only)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:03.500Z"
+        },
+        {
+          "id": 1648,
+          "code": "1648",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jy1xZkSD35-call-for-consultancy-services",
+          "url_hash": "63def6fcc76ba1f9c60d90518b08a5ea4e2fa6eec546e5db2215065fee12fad0",
+          "title": "CALL FOR CONSULTANCY SERVICES",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:03.623Z"
         }
       ]
     }
