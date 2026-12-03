@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1213,
+      "next_id": 1214,
       "links": [
         {
           "id": 1,
@@ -12124,6 +12124,16 @@
           "title": "Finance Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:15.445Z"
+        },
+        {
+          "id": 1213,
+          "code": "1213",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UZMJ8Zv7vQ-bid-and-tender-officers",
+          "url_hash": "08b6fa524490f66d89dd54003702298f73ded884d0a645e72db97f84247fedb9",
+          "title": "Bid and Tender Officers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:15.537Z"
         }
       ]
     }
