@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 109,
+      "next_id": 110,
       "links": [
         {
           "id": 1,
@@ -1084,6 +1084,16 @@
           "title": "DevOps Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.357Z"
+        },
+        {
+          "id": 109,
+          "code": "0109",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScn2UPG2WDfnyTq7Db7Ckqpm8JymjxjwD-tZNYjdt2JIeFcOw/viewform",
+          "url_hash": "7367154c972d8878722dea22032d79285283321a2ae1f1ad8f01448d33ce69dc",
+          "title": "Program Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.393Z"
         }
       ]
     }
