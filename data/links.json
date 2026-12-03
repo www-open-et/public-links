@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 834,
+      "next_id": 835,
       "links": [
         {
           "id": 1,
@@ -8334,6 +8334,16 @@
           "title": "REQUEST FOR EXPRESSIONS OF INTEREST (EOI) CONCEPTS FOR A SHARED DIGITAL COORDINATION AND SUPPLY VISI",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:42.555Z"
+        },
+        {
+          "id": 834,
+          "code": "0834",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FPoI5PV6uL-it-infrastructure-unit-head",
+          "url_hash": "b2d4c7734e585ad9250d80adf6b24399905b7afb079e10b03c3e77ffaf08c5b7",
+          "title": "IT & Infrastructure Unit Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:42.634Z"
         }
       ]
     }
