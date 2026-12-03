@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 973,
+      "next_id": 974,
       "links": [
         {
           "id": 1,
@@ -9724,6 +9724,16 @@
           "title": "Food Court Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:53.979Z"
+        },
+        {
+          "id": 973,
+          "code": "0973",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KWSzEwZg7a-general-service-officer",
+          "url_hash": "ae88243d8244de40497c8bf805fc0d992b2e6d33d73687a04701b41ab884a7aa",
+          "title": "General service Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:54.063Z"
         }
       ]
     }
