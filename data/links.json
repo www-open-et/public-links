@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1449,
+      "next_id": 1450,
       "links": [
         {
           "id": 1,
@@ -14484,6 +14484,16 @@
           "title": "Protection Officer - RPA/Monitoring",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:39.900Z"
+        },
+        {
+          "id": 1449,
+          "code": "1449",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cuJThvb3rN-executive-assistant-to-the-ambassador",
+          "url_hash": "4ad7727890100f4bb703f419ec26afc0045b39115a1442596db92c48a0ca3730",
+          "title": "Executive Assistant to the Ambassador",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:40.003Z"
         }
       ]
     }
