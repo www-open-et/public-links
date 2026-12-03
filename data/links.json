@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 403,
+      "next_id": 404,
       "links": [
         {
           "id": 1,
@@ -4024,6 +4024,16 @@
           "title": "Secretary/Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.759Z"
+        },
+        {
+          "id": 403,
+          "code": "0403",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/security-safety-officer-2-c216c415",
+          "url_hash": "93e4a80a7f70f64671f81ae6c582bd5d1f9a4ad0a1a1ed485c6939ea24eb25a8",
+          "title": "Security & Safety Officer 2",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:14.804Z"
         }
       ]
     }
