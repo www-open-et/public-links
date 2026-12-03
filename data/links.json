@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2399,
+      "next_id": 2400,
       "links": [
         {
           "id": 1,
@@ -23984,6 +23984,16 @@
           "title": "Invitation for Bids-Printing of Training Bulletins and Toolkits",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:49.485Z"
+        },
+        {
+          "id": 2399,
+          "code": "2399",
+          "business": "kbjobs",
+          "url": "https://www.guzogo.com/",
+          "url_hash": "834c7467583fdaca931548732167f33d7fae6520bf8c7e1904f831d184fc8940",
+          "title": "DevOps Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:49.646Z"
         }
       ]
     }
