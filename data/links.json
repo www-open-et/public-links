@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 642,
+      "next_id": 643,
       "links": [
         {
           "id": 1,
@@ -6414,6 +6414,16 @@
           "title": "HEAD OF FINANCE & STRATEGIC FINANCIAL MANAGEMENT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:28.877Z"
+        },
+        {
+          "id": 642,
+          "code": "0642",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7yazyRVkpM-invitation-for-consultancy-service",
+          "url_hash": "676001d5affa1969265028448d2ac1480c900e12651bc24a766cc40d55b3fedb",
+          "title": "Invitation for Consultancy Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:28.936Z"
         }
       ]
     }
