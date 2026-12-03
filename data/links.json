@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1602,
+      "next_id": 1603,
       "links": [
         {
           "id": 1,
@@ -16014,6 +16014,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:57.510Z"
+        },
+        {
+          "id": 1602,
+          "code": "1602",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iXu7Xl8EL0-cte-teacher",
+          "url_hash": "457cf4baf671521683d24d41e8e40697027e514f0556ce0f7e190a6dc8c2381e",
+          "title": "CTE Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:57.641Z"
         }
       ]
     }
