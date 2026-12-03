@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1224,
+      "next_id": 1225,
       "links": [
         {
           "id": 1,
@@ -12234,6 +12234,16 @@
           "title": "Marketing & Business Development Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:16.536Z"
+        },
+        {
+          "id": 1224,
+          "code": "1224",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UyFNVLPprO-project-manager",
+          "url_hash": "e0896445e84d20962e1046c0f563dee61d3c0546e687e0af9a5e0d6108e079b4",
+          "title": "Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:16.638Z"
         }
       ]
     }
