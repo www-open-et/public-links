@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1211,
+      "next_id": 1212,
       "links": [
         {
           "id": 1,
@@ -12104,6 +12104,16 @@
           "title": "REQUEST FOR PROPOSAL (RFP)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:15.256Z"
+        },
+        {
+          "id": 1211,
+          "code": "1211",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UYXuxcgdRh-natural-resource-officer",
+          "url_hash": "12a35b482e96ef93630e44e963228916cbc7f99623b619bcf6cb27c653acb7d1",
+          "title": "Natural Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:15.346Z"
         }
       ]
     }
