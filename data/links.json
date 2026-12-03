@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 914,
+      "next_id": 915,
       "links": [
         {
           "id": 1,
@@ -9134,6 +9134,16 @@
           "title": "HR Business Partner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:48.807Z"
+        },
+        {
+          "id": 914,
+          "code": "0914",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IJgPhG68D0-junior-salesperson",
+          "url_hash": "08b5a535f992add04ee00db30d1a4fe731d49a633fa9ec9f0bec558793d1999f",
+          "title": "Junior Salesperson",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:48.906Z"
         }
       ]
     }
