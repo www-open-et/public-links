@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1226,
+      "next_id": 1227,
       "links": [
         {
           "id": 1,
@@ -12254,6 +12254,16 @@
           "title": "Material Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:16.730Z"
+        },
+        {
+          "id": 1226,
+          "code": "1226",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UzmiyN6cUX-customer-service-officer",
+          "url_hash": "0f32b71540d89c419c1234b8f43e7a6a38ebd9f3d574dcbf3aba04eae376a0ae",
+          "title": "Customer service officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:16.823Z"
         }
       ]
     }
