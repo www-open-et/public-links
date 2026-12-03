@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 816,
+      "next_id": 817,
       "links": [
         {
           "id": 1,
@@ -8154,6 +8154,16 @@
           "title": "Student Support Service/ coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:41.146Z"
+        },
+        {
+          "id": 816,
+          "code": "0816",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ep2AKN0Kye-technology-specialist",
+          "url_hash": "283da2efc150195458cc55303dc329a77890e273c53105c495b7bcbe50ff9901",
+          "title": "Technology Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:41.223Z"
         }
       ]
     }
