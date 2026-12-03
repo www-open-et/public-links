@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2356,
+      "next_id": 2357,
       "links": [
         {
           "id": 1,
@@ -23554,6 +23554,16 @@
           "title": "354 Trainer and Instructor Job Vacancies at Addis Ababa TVET Bureau – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:41.532Z"
+        },
+        {
+          "id": 2356,
+          "code": "2356",
+          "business": "kbjobs",
+          "url": "https://wfp.wd3.myworkdayjobs.com/extprivateposting/login?redirect=%2Fextprivateposting%2Fjob%2Fbahir-dar-ethiopia-federal-dem-rep/logistics-assistant_jr128574%2Fapply%2FapplyManually",
+          "url_hash": "a791676b02e5653cb25a19f73693f705c89cca5093cdde2baea4c80123af8222",
+          "title": "Logistics Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:41.681Z"
         }
       ]
     }
