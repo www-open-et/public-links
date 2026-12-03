@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 933,
+      "next_id": 934,
       "links": [
         {
           "id": 1,
@@ -9324,6 +9324,16 @@
           "title": "Warehouse Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:50.936Z"
+        },
+        {
+          "id": 933,
+          "code": "0933",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/J18blGBiax-fleet-coordinator",
+          "url_hash": "6a3f2a5af4dfb44d30b8a52722c08fa1c55f1033779784edb2a135e61dbafe9a",
+          "title": "Fleet Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:51.023Z"
         }
       ]
     }
