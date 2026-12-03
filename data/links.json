@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 863,
+      "next_id": 864,
       "links": [
         {
           "id": 1,
@@ -8624,6 +8624,16 @@
           "title": "IT Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:44.851Z"
+        },
+        {
+          "id": 863,
+          "code": "0863",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GM1lg16pPv-security-guard",
+          "url_hash": "90c106b049cb76149cd3c79497b5368c5690a6f26c32ee2d4887da0b4251a01a",
+          "title": "Security guard",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:44.930Z"
         }
       ]
     }
