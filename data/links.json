@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 677,
+      "next_id": 678,
       "links": [
         {
           "id": 1,
@@ -6764,6 +6764,16 @@
           "title": "Senior Landscape Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:31.135Z"
+        },
+        {
+          "id": 677,
+          "code": "0677",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9AXjbIeh5w-branch-laon-officer",
+          "url_hash": "0c759cf92d57afe45f587029939e9c45b128a3d6f62f53cd41ad106f1dfdc7a6",
+          "title": "Branch Laon Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:31.192Z"
         }
       ]
     }
