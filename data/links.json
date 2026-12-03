@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 178,
+      "next_id": 179,
       "links": [
         {
           "id": 1,
@@ -1774,6 +1774,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.893Z"
+        },
+        {
+          "id": 178,
+          "code": "0178",
+          "business": "kbjobs",
+          "url": "https://erp2.ecogreen.et/jobs",
+          "url_hash": "4123038c425c7b8b32a75ec3adc41722376b9ff3d4187cceb766f8aa20eea4aa",
+          "title": "HEAD OF FINANCE & STRATEGIC FINANCIAL MANAGEMENT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.930Z"
         }
       ]
     }
