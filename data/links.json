@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1174,
+      "next_id": 1175,
       "links": [
         {
           "id": 1,
@@ -11734,6 +11734,16 @@
           "title": "Equipment Administration Division Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:11.615Z"
+        },
+        {
+          "id": 1174,
+          "code": "1174",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Sx3WBsF0NQ-erp-support-training-specialist",
+          "url_hash": "70b3d1dc53ea3525efe2a32fad0ce65709f4ca30ed9291b5d27723681d5c65ee",
+          "title": "ERP Support & Training Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:11.717Z"
         }
       ]
     }
