@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2376,
+      "next_id": 2377,
       "links": [
         {
           "id": 1,
@@ -23754,6 +23754,16 @@
           "title": "354 Trainer and Instructor Job Vacancies at Addis Ababa TVET Bureau – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:44.633Z"
+        },
+        {
+          "id": 2376,
+          "code": "2376",
+          "business": "kbjobs",
+          "url": "https://www.abaybanksc.com/exciting-job-opportunity-apply-now-28/",
+          "url_hash": "8e0cd840d521e587d3a92eace01e3a9b24680729b5bccd02bc78bd867950570b",
+          "title": "IT, Banking Operations and Branch Management Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:44.784Z"
         }
       ]
     }
