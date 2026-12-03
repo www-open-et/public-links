@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2213,
+      "next_id": 2214,
       "links": [
         {
           "id": 1,
@@ -22124,6 +22124,16 @@
           "title": "Clinical Nurse Department: Health & Nutrition",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:20.527Z"
+        },
+        {
+          "id": 2213,
+          "code": "2213",
+          "business": "kbjobs",
+          "url": "https://forms.gle/vMTFnsfN5mkdN2Z36",
+          "url_hash": "af5f217c04dc2115a7ea8f67335f1d613095fa0b28d6cc59d050d7bd9c3b9492",
+          "title": "Attorney",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:20.692Z"
         }
       ]
     }
