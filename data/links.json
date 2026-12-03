@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1684,
+      "next_id": 1685,
       "links": [
         {
           "id": 1,
@@ -16834,6 +16834,16 @@
           "title": "Project Coordinator – HRH Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:07.912Z"
+        },
+        {
+          "id": 1684,
+          "code": "1684",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/l9s7s7CnfU-human-resources-hr-officer",
+          "url_hash": "76bceb55025ab4b50b7fa81f2c4c889d15321f14183c11e0ee89867ba150fab0",
+          "title": "Human Resources (HR) Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:08.041Z"
         }
       ]
     }
