@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1242,
+      "next_id": 1243,
       "links": [
         {
           "id": 1,
@@ -12414,6 +12414,16 @@
           "title": "Soap Manufacturing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:18.302Z"
+        },
+        {
+          "id": 1242,
+          "code": "1242",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VWrymwH3o1-junior-customer-support-officer",
+          "url_hash": "ba45deee1974f3d1072e05e6b5e570f8df273f2381cf39f8809fb2ddec4e78b2",
+          "title": "Junior Customer Support Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:18.400Z"
         }
       ]
     }
