@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 469,
+      "next_id": 470,
       "links": [
         {
           "id": 1,
@@ -4684,6 +4684,16 @@
           "title": "Social Media Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.256Z"
+        },
+        {
+          "id": 469,
+          "code": "0469",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/18kbYSqrSA-cashier",
+          "url_hash": "f2b9ba0f49ee917a8c6824299cf6e05b111f9dc2153f6c354ebf2027b79c6123",
+          "title": "Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.321Z"
         }
       ]
     }
