@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 169,
+      "next_id": 170,
       "links": [
         {
           "id": 1,
@@ -1684,6 +1684,16 @@
           "title": "Cashier Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.541Z"
+        },
+        {
+          "id": 169,
+          "code": "0169",
+          "business": "kbjobs",
+          "url": "https://erp.origintechnologies.org/jobs/detail/facility-and-property-manager-1150",
+          "url_hash": "dc8108453a83b852a44583bb96b91216a01f17c06eb78541218377ea0a826004",
+          "title": "Facility and Property Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.580Z"
         }
       ]
     }
