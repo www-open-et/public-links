@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1334,
+      "next_id": 1335,
       "links": [
         {
           "id": 1,
@@ -13334,6 +13334,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:27.570Z"
+        },
+        {
+          "id": 1334,
+          "code": "1334",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YxBRIrGpMA-junior-accounts-receivable-local-credit",
+          "url_hash": "fa78ddc4c391e1713fa16d24b1e04601d5bf74a744035915ab9fb69bebebc1c8",
+          "title": "Junior Accounts Receivable (Local Credit)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:27.662Z"
         }
       ]
     }
