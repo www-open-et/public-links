@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1884,
+      "next_id": 1885,
       "links": [
         {
           "id": 1,
@@ -18834,6 +18834,16 @@
           "title": "Team Leader of Project Zero",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:32.822Z"
+        },
+        {
+          "id": 1884,
+          "code": "1884",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sCUe1MOuB1-half-crane-operator-truck-mounted-crane-operator",
+          "url_hash": "d56d1a56fef40fecef8d7f4881f9e0cd8b7f42b0e2c5236089fd6b3573a51fe2",
+          "title": "Half-Crane Operator (Truck-Mounted Crane Operator)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:32.941Z"
         }
       ]
     }
