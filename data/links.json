@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 378,
+      "next_id": 379,
       "links": [
         {
           "id": 1,
@@ -3774,6 +3774,16 @@
           "title": "Project Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.529Z"
+        },
+        {
+          "id": 378,
+          "code": "0378",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/project-officer-93e203c5",
+          "url_hash": "2e3b66dcb24f460ae92f52722ba514b4b1f7933a5d536d58e4aa37be8d6752bf",
+          "title": "Project Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.571Z"
         }
       ]
     }
