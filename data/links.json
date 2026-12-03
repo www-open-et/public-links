@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 993,
+      "next_id": 994,
       "links": [
         {
           "id": 1,
@@ -9924,6 +9924,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:55.640Z"
+        },
+        {
+          "id": 993,
+          "code": "0993",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LGqqDHjVBs-sales-supervisor",
+          "url_hash": "863bde1340d6b63f429652df10e61ee1c525c57fd7598a3b9add6a3b64d3048d",
+          "title": "Sales Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:55.717Z"
         }
       ]
     }
