@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2183,
+      "next_id": 2184,
       "links": [
         {
           "id": 1,
@@ -21824,6 +21824,16 @@
           "title": "Junior Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:16.223Z"
+        },
+        {
+          "id": 2183,
+          "code": "2183",
+          "business": "kbjobs",
+          "url": "https://forms.gle/YeWcSNfhDmMjAXUw7",
+          "url_hash": "e8cc5d1fac9153f4ab90265e658835b54d4d6a0259645c5bd95dfe594d2c260c",
+          "title": "QA Analyst/Re-Advert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:16.355Z"
         }
       ]
     }
