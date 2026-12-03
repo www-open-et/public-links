@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 158,
+      "next_id": 159,
       "links": [
         {
           "id": 1,
@@ -1574,6 +1574,16 @@
           "title": "Zonal Education Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.121Z"
+        },
+        {
+          "id": 158,
+          "code": "0158",
+          "business": "kbjobs",
+          "url": "https://ee-eu.kobotoolbox.org/x/kpa2DcCE",
+          "url_hash": "e4943532273f4a3016e45465dedb8657d010a1c7449aca03d7dc6ccc5b7bada3",
+          "title": "Team Leader",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.156Z"
         }
       ]
     }
