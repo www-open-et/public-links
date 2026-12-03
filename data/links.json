@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1162,
+      "next_id": 1163,
       "links": [
         {
           "id": 1,
@@ -11614,6 +11614,16 @@
           "title": "Junior Electrician - Sebeta",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:10.482Z"
+        },
+        {
+          "id": 1162,
+          "code": "1162",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SSXRvSrojl-senior-property-administrator",
+          "url_hash": "f33810564ece8f8c4ea9684b4724a362dd004aba8227442cdcb19ff18b851057",
+          "title": "Senior Property Administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:10.566Z"
         }
       ]
     }
