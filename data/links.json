@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1554,
+      "next_id": 1555,
       "links": [
         {
           "id": 1,
@@ -15534,6 +15534,16 @@
           "title": "Junior Electrician (Sebeta Plant)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:51.821Z"
+        },
+        {
+          "id": 1554,
+          "code": "1554",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/guGHqrtbDv-senior-real-estate-sales-representative",
+          "url_hash": "b60ee3afdf2dff7088673d6dc7c27e97938f2e316fdbcc8160648f84eafc7dc4",
+          "title": "Senior Real Estate Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:51.931Z"
         }
       ]
     }
