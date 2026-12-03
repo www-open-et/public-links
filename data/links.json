@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1766,
+      "next_id": 1767,
       "links": [
         {
           "id": 1,
@@ -17654,6 +17654,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:17.660Z"
+        },
+        {
+          "id": 1766,
+          "code": "1766",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/o3y1ui3yr6-deputy-school-principal-kindergarten-primary-secondary",
+          "url_hash": "b8f05345c80be2cfb125c4267a273cc7f31aeaf0f20e8fde0e48cfffe71964ae",
+          "title": "Deputy School Principal [Kindergarten, Primary, Secondary]",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:17.795Z"
         }
       ]
     }
