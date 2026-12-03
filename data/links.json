@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 129,
+      "next_id": 130,
       "links": [
         {
           "id": 1,
@@ -1284,6 +1284,16 @@
           "title": "Procurement & Supply Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.071Z"
+        },
+        {
+          "id": 129,
+          "code": "0129",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSe5_7Z8t1J7AyKAdZzx94N9-vRfMwPnV-pUZyBNSS5bWVELug/viewform",
+          "url_hash": "8c7bd425341e4adf486db97a0b2e7b35147b87e79eca2b00e5670489fd3b1ac4",
+          "title": "Banking Business Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.105Z"
         }
       ]
     }
