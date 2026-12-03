@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1197,
+      "next_id": 1198,
       "links": [
         {
           "id": 1,
@@ -11964,6 +11964,16 @@
           "title": "Route To Market Coordinator /RTM Coordinator/",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:13.893Z"
+        },
+        {
+          "id": 1197,
+          "code": "1197",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TsYB8X8dQM-senior-internal-auditor-re-advert",
+          "url_hash": "79f8ee2ce4b7fcddd3990f55fa78f03fcf8f535bd9b943900630d2e5afd6fcaa",
+          "title": "Senior Internal Auditor ( Re-advert)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:13.985Z"
         }
       ]
     }
