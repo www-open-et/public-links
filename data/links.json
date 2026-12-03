@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1909,
+      "next_id": 1910,
       "links": [
         {
           "id": 1,
@@ -19084,6 +19084,16 @@
           "title": "Bus Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:36.144Z"
+        },
+        {
+          "id": 1909,
+          "code": "1909",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/t6zL4gBnND-protection-assistant",
+          "url_hash": "4dcf7ba5d36aaa566ae0e04278bb70d2805b461b922ab6d443fef2a5231d1b70",
+          "title": "PROTECTION ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:36.275Z"
         }
       ]
     }
