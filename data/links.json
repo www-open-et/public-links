@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1795,
+      "next_id": 1796,
       "links": [
         {
           "id": 1,
@@ -17944,6 +17944,16 @@
           "title": "Electrician (Re-Advert)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:21.297Z"
+        },
+        {
+          "id": 1795,
+          "code": "1795",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pBHtUqYE4C-quality-officer-mlt",
+          "url_hash": "e857e17f4514933ea8cf3c136216c4d44dedacd5521ef66ae1a1eee05566b2f1",
+          "title": "Quality  Officer (MLT)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:21.410Z"
         }
       ]
     }
