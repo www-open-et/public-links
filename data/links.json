@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1483,
+      "next_id": 1484,
       "links": [
         {
           "id": 1,
@@ -14824,6 +14824,16 @@
           "title": "Cashier Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:43.769Z"
+        },
+        {
+          "id": 1483,
+          "code": "1483",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/e3mgvFSX8B-micro-insurance-underwriting-officer-ii",
+          "url_hash": "a9ca7ffac00489f8e8b13c006c54589750c560885a30782cf4c3e2911614a551",
+          "title": "Micro Insurance Underwriting Officer II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:43.875Z"
         }
       ]
     }
