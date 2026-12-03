@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 458,
+      "next_id": 459,
       "links": [
         {
           "id": 1,
@@ -4574,6 +4574,16 @@
           "title": "Sr. Electrical Engineer -II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:17.662Z"
+        },
+        {
+          "id": 458,
+          "code": "0458",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0lxcnsJrL6-senior-finance-admin-officer",
+          "url_hash": "a61e43089d01c22c8abb1565adbab26217d42537e425b056943e404912e55fc6",
+          "title": "RE-Advertise Senior Finance & Admin Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:17.716Z"
         }
       ]
     }
