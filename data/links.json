@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 716,
+      "next_id": 717,
       "links": [
         {
           "id": 1,
@@ -7154,6 +7154,16 @@
           "title": "Construction Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:33.886Z"
+        },
+        {
+          "id": 716,
+          "code": "0716",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/AaaeouR5Bj-executive-secretaries",
+          "url_hash": "38ba971999bafee741c3e06df7ceda8916da83b4e25dec636a9726588536fcee",
+          "title": "Executive Secretaries",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:33.963Z"
         }
       ]
     }
