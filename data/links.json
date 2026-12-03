@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 599,
+      "next_id": 600,
       "links": [
         {
           "id": 1,
@@ -5984,6 +5984,16 @@
           "title": "IT Specialist /ERP Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:26.015Z"
+        },
+        {
+          "id": 599,
+          "code": "0599",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6KSeu4bwe3-project-administrative-assistant",
+          "url_hash": "21c9dfe552c78e24566b2197307fdb052cce546182e33197edf7a9429784a67c",
+          "title": "Project Administrative Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:26.088Z"
         }
       ]
     }
