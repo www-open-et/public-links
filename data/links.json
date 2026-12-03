@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2168,
+      "next_id": 2169,
       "links": [
         {
           "id": 1,
@@ -21674,6 +21674,16 @@
           "title": "Bid Tracker Unpaid intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:14.066Z"
+        },
+        {
+          "id": 2168,
+          "code": "2168",
+          "business": "kbjobs",
+          "url": "https://forms.gle/LiZDLajfHYDnWYPJA",
+          "url_hash": "13d7fc799b3e38e7e2fc5d53fcbc73f0682dde311b485ee4d135c06ecd9773d4",
+          "title": "Light Vehicle Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:14.195Z"
         }
       ]
     }
