@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1768,
+      "next_id": 1769,
       "links": [
         {
           "id": 1,
@@ -17674,6 +17674,16 @@
           "title": "General Manager (GM)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:17.911Z"
+        },
+        {
+          "id": 1768,
+          "code": "1768",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oKp2o3x1Er-field-scouts-sales-officers",
+          "url_hash": "b2649c8d20920fb1c4c22bf4308ad0e71e5b090e1da0c80f17d3f8a5fdbea085",
+          "title": "Field Scouts / Sales Officers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:18.032Z"
         }
       ]
     }
