@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1109,
+      "next_id": 1110,
       "links": [
         {
           "id": 1,
@@ -11084,6 +11084,16 @@
           "title": "Procurement & Supply Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:05.713Z"
+        },
+        {
+          "id": 1109,
+          "code": "1109",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QD9k9QgyMh-data-encoder",
+          "url_hash": "22646ff49e2fa868d126a5880aa42eec6ea922783f95b950d9d750d08c111913",
+          "title": "Data Encoder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:05.804Z"
         }
       ]
     }
