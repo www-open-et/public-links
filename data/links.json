@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2264,
+      "next_id": 2265,
       "links": [
         {
           "id": 1,
@@ -22634,6 +22634,16 @@
           "title": "Emergency Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:27.923Z"
+        },
+        {
+          "id": 2264,
+          "code": "2264",
+          "business": "kbjobs",
+          "url": "https://jobs.plan-international.org/job-invite/55267/",
+          "url_hash": "215c96669c5d46179070489d2b71aa2ef972aa51f6b8d23a0f720f6c7f9416b8",
+          "title": "Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:28.060Z"
         }
       ]
     }
