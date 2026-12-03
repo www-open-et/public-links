@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1218,
+      "next_id": 1219,
       "links": [
         {
           "id": 1,
@@ -12174,6 +12174,16 @@
           "title": "Senior Welder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:15.949Z"
+        },
+        {
+          "id": 1218,
+          "code": "1218",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UgTWJuzZPx-mechanical-engineer",
+          "url_hash": "f191f888ed626ffdeca6e3994e1221060997ca19fda816ec2081e27a40e3addf",
+          "title": "Mechanical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:16.052Z"
         }
       ]
     }
