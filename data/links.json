@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2188,
+      "next_id": 2189,
       "links": [
         {
           "id": 1,
@@ -21874,6 +21874,16 @@
           "title": "Laboratory technician/technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:16.901Z"
+        },
+        {
+          "id": 2188,
+          "code": "2188",
+          "business": "kbjobs",
+          "url": "https://forms.gle/b5H27QksdKfMvFid7",
+          "url_hash": "734e91e15917f50f9d25c65eba0211c281bf683ea41417a7bbcd0d67a8a541a4",
+          "title": "Social Media Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:17.040Z"
         }
       ]
     }
