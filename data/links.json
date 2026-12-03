@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1110,
+      "next_id": 1111,
       "links": [
         {
           "id": 1,
@@ -11094,6 +11094,16 @@
           "title": "Data Encoder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:05.804Z"
+        },
+        {
+          "id": 1110,
+          "code": "1110",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QGYQsvDrEM-program-coordinator",
+          "url_hash": "5ac6e80b152a4ff81624db8467202505027e19d05bef9ea390235ce1631f7fe3",
+          "title": "Program coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:05.895Z"
         }
       ]
     }
