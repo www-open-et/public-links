@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2372,
+      "next_id": 2373,
       "links": [
         {
           "id": 1,
@@ -23714,6 +23714,16 @@
           "title": "TSFP Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:44.007Z"
+        },
+        {
+          "id": 2372,
+          "code": "2372",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Tigray-Region-Ethiopia/TSFP-Facilitators_JR53817",
+          "url_hash": "7bfb8f5b2aec5c0466f00572128766581d8dd28249729b509d5216c46666948c",
+          "title": "TSFP Facilitators",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:44.153Z"
         }
       ]
     }
