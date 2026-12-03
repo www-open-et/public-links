@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 793,
+      "next_id": 794,
       "links": [
         {
           "id": 1,
@@ -7924,6 +7924,16 @@
           "title": "Operation Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:39.425Z"
+        },
+        {
+          "id": 793,
+          "code": "0793",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/E1mYkgNudC-psychologist",
+          "url_hash": "079365b0fd5123b00a9640982c7e98e484dc619f4fd65943e97794a05f9ef934",
+          "title": "Psychologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:39.503Z"
         }
       ]
     }
