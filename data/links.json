@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 735,
+      "next_id": 736,
       "links": [
         {
           "id": 1,
@@ -7344,6 +7344,16 @@
           "title": "Veterinary  Drug Technical Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:35.174Z"
+        },
+        {
+          "id": 735,
+          "code": "0735",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/BOMidHGSPP-training-and-development-officer",
+          "url_hash": "56fbefe9321707c542f17ecc459c8cfbacf57f2d59142cc9ee726f47717dc0a0",
+          "title": "TRAINING AND DEVELOPMENT OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:35.249Z"
         }
       ]
     }
