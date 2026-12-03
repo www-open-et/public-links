@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1980,
+      "next_id": 1981,
       "links": [
         {
           "id": 1,
@@ -19794,6 +19794,16 @@
           "title": "Professional Electrical Engineer (Supervisor)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:45.638Z"
+        },
+        {
+          "id": 1980,
+          "code": "1980",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vx2ezSe4Ls-quality-assurance-lead-bishoftu",
+          "url_hash": "30e5210fdee7a8db1c36c5abcd0584f6469d5107990464aa68ee924aba7c4b39",
+          "title": "Quality Assurance Lead (Bishoftu)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:45.763Z"
         }
       ]
     }
