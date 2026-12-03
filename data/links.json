@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1954,
+      "next_id": 1955,
       "links": [
         {
           "id": 1,
@@ -19534,6 +19534,16 @@
           "title": "Junior Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:42.080Z"
+        },
+        {
+          "id": 1954,
+          "code": "1954",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vHHitza6qo-pharmacy-branch-manager-bole-branch",
+          "url_hash": "c6085c0a721610cec4838d7f820ee4e120f20d768b937b5a7ce92e465a936e87",
+          "title": "Pharmacy Branch Manager - Bole Branch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:42.213Z"
         }
       ]
     }
