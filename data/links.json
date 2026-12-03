@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2029,
+      "next_id": 2030,
       "links": [
         {
           "id": 1,
@@ -20284,6 +20284,16 @@
           "title": "Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:52.989Z"
+        },
+        {
+          "id": 2029,
+          "code": "2029",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xQSiNjd1yh-talent-acquisition-specialist",
+          "url_hash": "afdf38659c0259082d05e86ecae8e6a5e9411775afa324ba25030706a48392d1",
+          "title": "Talent Acquisition Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:53.229Z"
         }
       ]
     }
