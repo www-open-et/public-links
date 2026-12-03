@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 890,
+      "next_id": 891,
       "links": [
         {
           "id": 1,
@@ -8894,6 +8894,16 @@
           "title": "Light Vehicle Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:46.898Z"
+        },
+        {
+          "id": 890,
+          "code": "0890",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HRVor94p38-receptionist-and-cashier",
+          "url_hash": "c96c369b81a8edaac2f558cdfdf514c66a9058cf208a234d99e5b7bba10dbe40",
+          "title": "Receptionist and cashier.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:46.975Z"
         }
       ]
     }
