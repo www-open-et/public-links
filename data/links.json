@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 174,
+      "next_id": 175,
       "links": [
         {
           "id": 1,
@@ -1734,6 +1734,16 @@
           "title": "Production Controller (Readvertised)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.731Z"
+        },
+        {
+          "id": 174,
+          "code": "0174",
+          "business": "kbjobs",
+          "url": "https://erp.origintechnologies.org/jobs/detail/senior-auto-mechanic-1292",
+          "url_hash": "13eabe7ae5e676b984d1ba7876f9b664d7e36172e6c0e36943a9a0826be290f6",
+          "title": "Senior Auto Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.775Z"
         }
       ]
     }
