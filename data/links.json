@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 880,
+      "next_id": 881,
       "links": [
         {
           "id": 1,
@@ -8794,6 +8794,16 @@
           "title": "Forman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:46.146Z"
+        },
+        {
+          "id": 880,
+          "code": "0880",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/H1rVceAVxp-reintegration-officer",
+          "url_hash": "1d7ed4a923fb873e8ae848563030ce4aaf6397db2ab7411b518a435d2b915746",
+          "title": "REINTEGRATION OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:46.223Z"
         }
       ]
     }
