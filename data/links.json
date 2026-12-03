@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1018,
+      "next_id": 1019,
       "links": [
         {
           "id": 1,
@@ -10174,6 +10174,16 @@
           "title": "Senior Designer – Furniture Manufacturing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:57.684Z"
+        },
+        {
+          "id": 1018,
+          "code": "1018",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MLWVyCNWIz-planning-and-control-tower-manager",
+          "url_hash": "3d5674991cb9a2b82c9777912f432838a57b1dcac7ced75acc1d807ba6b4400c",
+          "title": "Planning and Control Tower Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:57.761Z"
         }
       ]
     }
