@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 72,
+      "next_id": 73,
       "links": [
         {
           "id": 1,
@@ -714,6 +714,16 @@
           "title": "Re-Advertisement Project Facilitation Officer-Training and Workforce Development",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:01.056Z"
+        },
+        {
+          "id": 72,
+          "code": "0072",
+          "business": "kbjobs",
+          "url": "https://careers.ecoet.org/",
+          "url_hash": "0f3fa01eb7fe4b29d64c1a9a63ff76929b568613ce0eae9b2274db813213f7ae",
+          "title": "Engineering Corporation of Oromia Job Vacancies 2026 (5 Positions – 11 Vacancies)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:01.086Z"
         }
       ]
     }
