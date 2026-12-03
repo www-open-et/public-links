@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1065,
+      "next_id": 1066,
       "links": [
         {
           "id": 1,
@@ -10644,6 +10644,16 @@
           "title": "Projects & Engineering Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:01.702Z"
+        },
+        {
+          "id": 1065,
+          "code": "1065",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OMoAQTBFjf-neurosurgeon",
+          "url_hash": "da2c86bb6800da5703681e522c85be0ef1a83770c2f4774a4aeb303b3bfa6316",
+          "title": "Neurosurgeon",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:01.807Z"
         }
       ]
     }
