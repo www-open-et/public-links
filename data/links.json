@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 191,
+      "next_id": 192,
       "links": [
         {
           "id": 1,
@@ -1904,6 +1904,16 @@
           "title": "Accounting, Engineering, Audit and Project Management Jobs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.380Z"
+        },
+        {
+          "id": 191,
+          "code": "0191",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/accounts-supervisor-9d6a38ee",
+          "url_hash": "19e3e40cafb0be652b1019ab5e1adf02017795c18b8073000997be55c9dd84f0",
+          "title": "Accounts Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.414Z"
         }
       ]
     }
