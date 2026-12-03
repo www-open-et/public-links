@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 370,
+      "next_id": 371,
       "links": [
         {
           "id": 1,
@@ -3694,6 +3694,16 @@
           "title": "Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.155Z"
+        },
+        {
+          "id": 370,
+          "code": "0370",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/production-helper-pci-c810f76c",
+          "url_hash": "29ca5ab26ac4f295ceb39c1e87fc8df934b47c211121be432ca49940b8ec9b41",
+          "title": "Production Helper (PCI)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.206Z"
         }
       ]
     }
