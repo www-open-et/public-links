@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1372,
+      "next_id": 1373,
       "links": [
         {
           "id": 1,
@@ -13714,6 +13714,16 @@
           "title": "Qualitative interviewer and analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:31.551Z"
+        },
+        {
+          "id": 1372,
+          "code": "1372",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/a3jETioBUO-bid-tracker-unpaid-intern",
+          "url_hash": "b0f1822c630d89cd7b56d7999992d5fb9cf672e5760e56b3b999ecd944f1ea26",
+          "title": "Bid Tracker Unpaid intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:31.656Z"
         }
       ]
     }
