@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1896,
+      "next_id": 1897,
       "links": [
         {
           "id": 1,
@@ -18954,6 +18954,16 @@
           "title": "Machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:34.424Z"
+        },
+        {
+          "id": 1896,
+          "code": "1896",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/si92dqjWQ6-call-for-consultancy-service",
+          "url_hash": "247b3f23d2d7be419bdc90760e5d8503e292d366a69fcf9f818dbda53db29c8a",
+          "title": "Call for Consultancy Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:34.539Z"
         }
       ]
     }
