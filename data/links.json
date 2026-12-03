@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 986,
+      "next_id": 987,
       "links": [
         {
           "id": 1,
@@ -9854,6 +9854,16 @@
           "title": "Graduate Mechanical Trainee (10 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:55.075Z"
+        },
+        {
+          "id": 986,
+          "code": "0986",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/L1qQFOk1jD-quality-control-officer",
+          "url_hash": "7356fe814be480915633b9d549eb86794857d0fe831275a2507c53cdc8d663fa",
+          "title": "Quality control officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:55.157Z"
         }
       ]
     }
