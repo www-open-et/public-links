@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 810,
+      "next_id": 811,
       "links": [
         {
           "id": 1,
@@ -8094,6 +8094,16 @@
           "title": "Call for freelance consultants to write business plans for seed multipliers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:40.710Z"
+        },
+        {
+          "id": 810,
+          "code": "0810",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EQS9F1bdEn-finance-intern",
+          "url_hash": "6789ee6f29729377124f7d626c293a8f7dcd88745f19e9193576c62a23b70321",
+          "title": "Finance Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:40.775Z"
         }
       ]
     }
