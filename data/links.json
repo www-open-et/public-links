@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1117,
+      "next_id": 1118,
       "links": [
         {
           "id": 1,
@@ -11164,6 +11164,16 @@
           "title": "Branch Business Relationship Manager - RMSME for Meki Branch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:06.404Z"
+        },
+        {
+          "id": 1117,
+          "code": "1117",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Qca3Zpjvq3-roller-operator",
+          "url_hash": "f4b49d0256b54ece872c505cca42d3890f15d3e1b45e9c7dfacfe86cc70f79fb",
+          "title": "Roller operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:06.493Z"
         }
       ]
     }
