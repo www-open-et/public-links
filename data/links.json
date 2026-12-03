@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1790,
+      "next_id": 1791,
       "links": [
         {
           "id": 1,
@@ -17894,6 +17894,16 @@
           "title": "Manager, Finance and Accounts Department",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:20.667Z"
+        },
+        {
+          "id": 1790,
+          "code": "1790",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ounNvuWiTm-store-keeper",
+          "url_hash": "4923f327193492eeb5a2e893c933f776ff4107496867493ec00346cf4519989b",
+          "title": "Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:20.791Z"
         }
       ]
     }
