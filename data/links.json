@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2187,
+      "next_id": 2188,
       "links": [
         {
           "id": 1,
@@ -21864,6 +21864,16 @@
           "title": "Regional Sales Supervisor ( Buna Pen & Buna Plate)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:16.759Z"
+        },
+        {
+          "id": 2187,
+          "code": "2187",
+          "business": "kbjobs",
+          "url": "https://forms.gle/b5FqoWRBpGWBxJyh9",
+          "url_hash": "5d7e276ba13d25e5ec249e67ef2977d876527610b8b0ba077f8f1f688e8e5a85",
+          "title": "Laboratory technician/technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:16.901Z"
         }
       ]
     }
