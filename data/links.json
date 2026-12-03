@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2364,
+      "next_id": 2365,
       "links": [
         {
           "id": 1,
@@ -23634,6 +23634,16 @@
           "title": "Child Protection and Violence Against Women and Girls Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:42.725Z"
+        },
+        {
+          "id": 2364,
+          "code": "2364",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Afar-Ethiopia/Community-Safety-and-Wellbeing-Officer-1_JR53677",
+          "url_hash": "cb77930668afcb38d59e6f1e0ead0565a01de46d3675b8399a4da75efc29d0ad",
+          "title": "Community Safety and Wellbeing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:42.877Z"
         }
       ]
     }
