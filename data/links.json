@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1587,
+      "next_id": 1588,
       "links": [
         {
           "id": 1,
@@ -15864,6 +15864,16 @@
           "title": "Group General Manager (GM)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:55.709Z"
+        },
+        {
+          "id": 1587,
+          "code": "1587",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/i3tApUITSC-senior-database-administrator",
+          "url_hash": "904a3fd20e9f0224e2d29ef79f95a7fb8214d26bd3a0270535d78cf62d242d3c",
+          "title": "Senior Database Administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:55.828Z"
         }
       ]
     }
