@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 325,
+      "next_id": 326,
       "links": [
         {
           "id": 1,
@@ -3244,6 +3244,16 @@
           "title": "Knowledge Management Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.078Z"
+        },
+        {
+          "id": 325,
+          "code": "0325",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/lead-corporate-secretariat-1efbbf85",
+          "url_hash": "e92177ded7ee5537f23bdab3515997e243af7a9d713c79a8e0fe2a4ad3ebe9bf",
+          "title": "Lead – Corporate Secretariat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.124Z"
         }
       ]
     }
