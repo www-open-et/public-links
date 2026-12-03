@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 36,
+      "next_id": 37,
       "links": [
         {
           "id": 1,
@@ -354,6 +354,16 @@
           "title": "PIN Multiple Job Vacancies in Ethiopia 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.934Z"
+        },
+        {
+          "id": 36,
+          "code": "0036",
+          "business": "kbjobs",
+          "url": "https://career.peopleinneed.net/?pos=1232",
+          "url_hash": "aff4e21f4225ee95a7f8b6009ee60f46e8defbcc5b905981d63d0da4ac38bd78",
+          "title": "PIN Multiple Job Vacancies in Ethiopia 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.964Z"
         }
       ]
     }
