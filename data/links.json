@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1686,
+      "next_id": 1687,
       "links": [
         {
           "id": 1,
@@ -16854,6 +16854,16 @@
           "title": "Cashier Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:08.158Z"
+        },
+        {
+          "id": 1686,
+          "code": "1686",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lC8rEbN0VN-kp-friendly-clinic-nurse",
+          "url_hash": "12f62b71ad63c60f8a323eaa2d489cf0dd395e6d0a3fb0460d368b375f5ac74f",
+          "title": "KP friendly clinic Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:08.264Z"
         }
       ]
     }
