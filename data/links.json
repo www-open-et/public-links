@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2272,
+      "next_id": 2273,
       "links": [
         {
           "id": 1,
@@ -22714,6 +22714,16 @@
           "title": "Nile Insurance Job Vacancy 2026 – 10 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:29.106Z"
+        },
+        {
+          "id": 2272,
+          "code": "2272",
+          "business": "kbjobs",
+          "url": "https://jotun.wd3.myworkdayjobs.com/Jotun_careers/job/Addis-Ababa/Sales-Executive---Protective-Coatings_R10641",
+          "url_hash": "2f052b114c94fa43e0fe571339067a59b1374351ff9034fc164f0ba7dc86d957",
+          "title": "Sales Executive - Protective Coatings",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:29.259Z"
         }
       ]
     }
