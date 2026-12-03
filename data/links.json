@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2149,
+      "next_id": 2150,
       "links": [
         {
           "id": 1,
@@ -21484,6 +21484,16 @@
           "title": "Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:11.474Z"
+        },
+        {
+          "id": 2149,
+          "code": "2149",
+          "business": "kbjobs",
+          "url": "https://forms.gle/7Gdmf5EU2ssbGQxd6",
+          "url_hash": "f78c6e46152f91f57134049329afc55a05c5c91e8a1df3945f72bb03dfa23a58",
+          "title": "Data Analyst/Research Assistance in Economics and Financing of Food Systems Policy in Africa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:11.611Z"
         }
       ]
     }
