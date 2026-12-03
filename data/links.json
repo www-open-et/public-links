@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1195,
+      "next_id": 1196,
       "links": [
         {
           "id": 1,
@@ -11944,6 +11944,16 @@
           "title": "Digital Marketing & web administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:13.699Z"
+        },
+        {
+          "id": 1195,
+          "code": "1195",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Tr5bazCVyO-lead-technology-development",
+          "url_hash": "965cbc92316e98c63c4f2028b48ca0210eac077a2054d8017e533c50bee00ae0",
+          "title": "Lead Technology & Development",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:13.799Z"
         }
       ]
     }
