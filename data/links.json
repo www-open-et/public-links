@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2368,
+      "next_id": 2369,
       "links": [
         {
           "id": 1,
@@ -23674,6 +23674,16 @@
           "title": "Social Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:43.343Z"
+        },
+        {
+          "id": 2368,
+          "code": "2368",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Ambassel-Ethiopia/Sponsorship-System---Data-Management-Specialist_JR54041",
+          "url_hash": "cf57d643c7d98cc6c9ca0d718adbd065b488b907e19e3bd3ff37e9ca96f84be8",
+          "title": "Sponsorship System & Data Management Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:43.509Z"
         }
       ]
     }
