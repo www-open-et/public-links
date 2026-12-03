@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2179,
+      "next_id": 2180,
       "links": [
         {
           "id": 1,
@@ -21784,6 +21784,16 @@
           "title": "FDRE MESOB Service Job Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:15.638Z"
+        },
+        {
+          "id": 2179,
+          "code": "2179",
+          "business": "kbjobs",
+          "url": "https://forms.gle/VAVVTC6Q93hNSYhp7",
+          "url_hash": "846d01c1a72f5401cdf9ab9367b0c1bcb2a8c23d3eec6e34c071e0af43547476",
+          "title": "General Manager-– Kerchanshe Equipment/ Construction Machineries Department",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:15.772Z"
         }
       ]
     }
