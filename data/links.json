@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1446,
+      "next_id": 1447,
       "links": [
         {
           "id": 1,
@@ -14454,6 +14454,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:39.584Z"
+        },
+        {
+          "id": 1446,
+          "code": "1446",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/coRn60iuaT-community-facilitator",
+          "url_hash": "9e0dffb7aa6fd8d454940876aeb41ad106c9163ce37075ee8f7397e1ed716046",
+          "title": "Community Facilitator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:39.694Z"
         }
       ]
     }
