@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1124,
+      "next_id": 1125,
       "links": [
         {
           "id": 1,
@@ -11234,6 +11234,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:07.006Z"
+        },
+        {
+          "id": 1124,
+          "code": "1124",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QxxwzDOgdA-financial-reporting-manager",
+          "url_hash": "05ef1ab3034d413a18931b9ac0840a1b6c1caba09d9b64c28cfa483f1bb966b8",
+          "title": "Financial Reporting Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:07.085Z"
         }
       ]
     }
