@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1720,
+      "next_id": 1721,
       "links": [
         {
           "id": 1,
@@ -17194,6 +17194,16 @@
           "title": "Senior Machinist (Factory Adama)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:12.187Z"
+        },
+        {
+          "id": 1720,
+          "code": "1720",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mPFPy2iSr0-finance-and-economy-manager",
+          "url_hash": "c0865c8a99db538f4a8c5547a550e1b71facd4d487e0dd3f45d5152f2dca70dc",
+          "title": "Finance and Economy Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:12.307Z"
         }
       ]
     }
