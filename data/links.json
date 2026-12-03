@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1580,
+      "next_id": 1581,
       "links": [
         {
           "id": 1,
@@ -15794,6 +15794,16 @@
           "title": "Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:54.876Z"
+        },
+        {
+          "id": 1580,
+          "code": "1580",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hoEV5Gd7wW-accountant",
+          "url_hash": "e1294e74d21a19a87bddce02c3f84408c451c7630cc04cd21bd2feab2004e280",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:54.989Z"
         }
       ]
     }
