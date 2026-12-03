@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1886,
+      "next_id": 1887,
       "links": [
         {
           "id": 1,
@@ -18854,6 +18854,16 @@
           "title": "Marketing and Sales Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:33.073Z"
+        },
+        {
+          "id": 1886,
+          "code": "1886",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sHabZD3plJ-secretary-account",
+          "url_hash": "a4fbb844d756bb21fbe3c35f63b7bd581d3c85192af5b101cb57311475d3993e",
+          "title": "Secretary Account",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:33.209Z"
         }
       ]
     }
