@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2160,
+      "next_id": 2161,
       "links": [
         {
           "id": 1,
@@ -21594,6 +21594,16 @@
           "title": "Executive Personal Assistance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:12.977Z"
+        },
+        {
+          "id": 2160,
+          "code": "2160",
+          "business": "kbjobs",
+          "url": "https://forms.gle/Fo17EbFsLwbdpHeo7",
+          "url_hash": "5c49df14a6a1db49402386d358afe7dd83c8b2c3b5d6c0b7ec4d2432bf99e8e0",
+          "title": "Medical, Pharmaceutical, Accounting and IT Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:13.118Z"
         }
       ]
     }
