@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 641,
+      "next_id": 642,
       "links": [
         {
           "id": 1,
@@ -6404,6 +6404,16 @@
           "title": "Branch Laon Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:28.824Z"
+        },
+        {
+          "id": 641,
+          "code": "0641",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7xLksRLOie-head-of-finance-strategic-financial-management",
+          "url_hash": "2fde4b45c165d80045431850210fe74e81e10ecb3d4baaab061efd7c05f57e6a",
+          "title": "HEAD OF FINANCE & STRATEGIC FINANCIAL MANAGEMENT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:28.877Z"
         }
       ]
     }
