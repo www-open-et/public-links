@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2148,
+      "next_id": 2149,
       "links": [
         {
           "id": 1,
@@ -21474,6 +21474,16 @@
           "title": "System Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:11.333Z"
+        },
+        {
+          "id": 2148,
+          "code": "2148",
+          "business": "kbjobs",
+          "url": "https://forms.gle/5e35nqdBmxxLqMnH8",
+          "url_hash": "998093eb7f3e5b1fec84fe80254be5bbbd1fae318f0ba4ebf36f06f629194d77",
+          "title": "Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:11.474Z"
         }
       ]
     }
