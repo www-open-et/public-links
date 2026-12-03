@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1332,
+      "next_id": 1333,
       "links": [
         {
           "id": 1,
@@ -13314,6 +13314,16 @@
           "title": "Head of Catering and Hygiene",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:27.356Z"
+        },
+        {
+          "id": 1332,
+          "code": "1332",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YtIwZRYpCN-project-officer",
+          "url_hash": "53d3c84b7b967f641ed1cfd127374f333ac9f11c90ab49314099cb67ea64d4d1",
+          "title": "Project Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:27.464Z"
         }
       ]
     }
