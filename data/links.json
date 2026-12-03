@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 238,
+      "next_id": 239,
       "links": [
         {
           "id": 1,
@@ -2374,6 +2374,16 @@
           "title": "Customer Service Officer – 10 Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.309Z"
+        },
+        {
+          "id": 238,
+          "code": "0238",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/dashen-bank-job-vacancies-2026-2-positions-13ca045a",
+          "url_hash": "9270e1b157d98daa64f5642feba33d3dc99de65710a8448bf825a5be3a765204",
+          "title": "Dashen Bank Job Vacancies 2026 | 2 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.354Z"
         }
       ]
     }
