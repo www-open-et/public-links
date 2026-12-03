@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1141,
+      "next_id": 1142,
       "links": [
         {
           "id": 1,
@@ -11404,6 +11404,16 @@
           "title": "Auto Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:08.510Z"
+        },
+        {
+          "id": 1141,
+          "code": "1141",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RjQYzpDXJ4-finance-manager",
+          "url_hash": "141f7441f7d0b00c439e10fde061a5b23a3acbc4698b37b4040d79c633333d1d",
+          "title": "Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:08.597Z"
         }
       ]
     }
