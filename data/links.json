@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 122,
+      "next_id": 123,
       "links": [
         {
           "id": 1,
@@ -1214,6 +1214,16 @@
           "title": "IT SUPPORT OFFICER – BPO OPERATIONS",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.836Z"
+        },
+        {
+          "id": 122,
+          "code": "0122",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSde5HrxWpw6zO63I2mCmSfFPH5CYgMkD9Ita1H3JqNfBProlw/viewform",
+          "url_hash": "7c971bcfa3e0635d4e766f6fac5f5ab697f547627b3320dd9390315ce801b4bb",
+          "title": "Digital Marketing and Social Media Management Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.869Z"
         }
       ]
     }
