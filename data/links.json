@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1761,
+      "next_id": 1762,
       "links": [
         {
           "id": 1,
@@ -17604,6 +17604,16 @@
           "title": "Senior General Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:17.076Z"
+        },
+        {
+          "id": 1761,
+          "code": "1761",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nxdU12LKYn-human-resource-officer",
+          "url_hash": "bb760138503be270382b00c5364c61a797cc7f710cde6b9af282b498974f9e7c",
+          "title": "Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:17.199Z"
         }
       ]
     }
