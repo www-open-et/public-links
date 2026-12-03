@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1735,
+      "next_id": 1736,
       "links": [
         {
           "id": 1,
@@ -17344,6 +17344,16 @@
           "title": "IT Support Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:14.037Z"
+        },
+        {
+          "id": 1735,
+          "code": "1735",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mvoyr6PXiw-optical-dispensing-executive",
+          "url_hash": "058f8b9c37433f2df6dd100f4de02bae30127bad6890f30a4633022ce5959ca6",
+          "title": "Optical Dispensing Executive",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:14.151Z"
         }
       ]
     }
