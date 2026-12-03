@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 695,
+      "next_id": 696,
       "links": [
         {
           "id": 1,
@@ -6944,6 +6944,16 @@
           "title": "Data Analytics Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:32.349Z"
+        },
+        {
+          "id": 695,
+          "code": "0695",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9v2LjlnnSe-hospital-receptionist",
+          "url_hash": "d7241f5cdd7b32e4f10892a45e1461a3e950d7224ec3e0ae13d5cb140217d676",
+          "title": "Hospital Receptionist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:32.411Z"
         }
       ]
     }
