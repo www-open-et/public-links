@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 83,
+      "next_id": 84,
       "links": [
         {
           "id": 1,
@@ -824,6 +824,16 @@
           "title": "Terms of Reference: Rapid Assessment of the Role of CSOs in Civic Education Before and After the CSO",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:01.407Z"
+        },
+        {
+          "id": 83,
+          "code": "0083",
+          "business": "kbjobs",
+          "url": "https://cecoe.org/jobs/terms-of-reference-study-on-special-voting-arrangements-and-disability-inclusive-electoral-participation-in-ethiopia/",
+          "url_hash": "0b3ffa6d730689d87f3224b7d873255577201b97f976e9b95c2476f32b972ade",
+          "title": "Terms of Reference: Study on Special Voting Arrangements and Disability-Inclusive Electoral Particip",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:01.442Z"
         }
       ]
     }
