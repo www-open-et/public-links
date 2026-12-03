@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1835,
+      "next_id": 1836,
       "links": [
         {
           "id": 1,
@@ -18344,6 +18344,16 @@
           "title": "Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:26.489Z"
+        },
+        {
+          "id": 1835,
+          "code": "1835",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qbyzL1m1EZ-ict-works-supervisor",
+          "url_hash": "3443ff051de15bf3623b9002d1f5a51219ce926b4341572f01689e0723915783",
+          "title": "ICT Works Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:26.614Z"
         }
       ]
     }
