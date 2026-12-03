@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 136,
+      "next_id": 137,
       "links": [
         {
           "id": 1,
@@ -1354,6 +1354,16 @@
           "title": "Nutrition Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.334Z"
+        },
+        {
+          "id": 136,
+          "code": "0136",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSedbaG-UNe5Y7R6FaxCnM0UtMOKRvOXaZzfIuVP_8HJ1M42nQ/viewform?usp=send_form",
+          "url_hash": "20f90fd6e1942e4dbf658c73a7f1ef729ceff516cd4bbf79b53126116af0ea76",
+          "title": "Business Development & Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.367Z"
         }
       ]
     }
