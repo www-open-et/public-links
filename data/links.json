@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 156,
+      "next_id": 157,
       "links": [
         {
           "id": 1,
@@ -1554,6 +1554,16 @@
           "title": "Supply Chain & Admin Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.048Z"
+        },
+        {
+          "id": 156,
+          "code": "0156",
+          "business": "kbjobs",
+          "url": "https://ebobizztech.com/vacancy-marketing-bd-coordinator.html",
+          "url_hash": "62abace621f092f0d9918faa81fc698dd6387258912ccd21eaf10cadb7bc613a",
+          "title": "Marketing and Business Development Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.082Z"
         }
       ]
     }
