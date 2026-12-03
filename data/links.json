@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 344,
+      "next_id": 345,
       "links": [
         {
           "id": 1,
@@ -3434,6 +3434,16 @@
           "title": "Multi-Sectoral Coordinator, District Level 1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.910Z"
+        },
+        {
+          "id": 344,
+          "code": "0344",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/multiple-banking-legal-risk-audit-and-it-job-vacancies-2026-b9817b26",
+          "url_hash": "7e5cd00aff9b4469379e1bec208e69ab7c0e0ba6e867da8b3018c68d5f0b1a06",
+          "title": "Multiple Banking, Legal, Risk, Audit and IT Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.952Z"
         }
       ]
     }
