@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 856,
+      "next_id": 857,
       "links": [
         {
           "id": 1,
@@ -8554,6 +8554,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:44.308Z"
+        },
+        {
+          "id": 856,
+          "code": "0856",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GCAaL14i0q-call-for-applications-consultants-to-develop-a-training-manual-and-deliver-six-capacity-building-trainings-on-ai-digital-safety-and-gender-sensitive-reporting",
+          "url_hash": "4a077da19adab321ca4fd68a9d9525ec650d09429389682411f991f7e92d81ef",
+          "title": "CALL FOR APPLICATIONS: CONSULTANT(S) TO DEVELOP A TRAINING MANUAL AND DELIVER SIX CAPACITY-BUILDING ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:44.390Z"
         }
       ]
     }
