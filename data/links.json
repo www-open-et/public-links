@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1298,
+      "next_id": 1299,
       "links": [
         {
           "id": 1,
@@ -12974,6 +12974,16 @@
           "title": "MEAL ASSISTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:23.991Z"
+        },
+        {
+          "id": 1298,
+          "code": "1298",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XckxE6MZrK-rental-division-head",
+          "url_hash": "f6998d3d2cdaac434a0f1425749143e6b1f374b39b3cd9331a503f0d1019718a",
+          "title": "Rental Division Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:24.083Z"
         }
       ]
     }
