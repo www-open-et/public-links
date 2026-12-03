@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 165,
+      "next_id": 166,
       "links": [
         {
           "id": 1,
@@ -1644,6 +1644,16 @@
           "title": "Terms of reference for Regional Manager – South Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.390Z"
+        },
+        {
+          "id": 165,
+          "code": "0165",
+          "business": "kbjobs",
+          "url": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=rjzlrjv3pt0&returnToSearch=true&jnum=79027&orgId=79",
+          "url_hash": "8606f90583c0f2b1153960bc17719a74b29994750cfc2ab60e8e4f47d02cbf10",
+          "title": "Political/Labor Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.428Z"
         }
       ]
     }
