@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1295,
+      "next_id": 1296,
       "links": [
         {
           "id": 1,
@@ -12944,6 +12944,16 @@
           "title": "SENIOR DIESEL ENGINE & HEAVY EQUIPMENT MECHANIC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:23.692Z"
+        },
+        {
+          "id": 1295,
+          "code": "1295",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XWNJKkf1nh-senior-technical-advisor-tobacco-control-eastern-and-central-africa-region",
+          "url_hash": "67aa45c8070d91617308f0b61530f16da9c38ba2ade015bcb668c340bc3e2110",
+          "title": "Senior Technical Advisor, Tobacco Control, Eastern and Central Africa Region",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:23.808Z"
         }
       ]
     }
