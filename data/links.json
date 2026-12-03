@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 284,
+      "next_id": 285,
       "links": [
         {
           "id": 1,
@@ -2834,6 +2834,16 @@
           "title": "General Practitioner (Medical Doctor) Job",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.269Z"
+        },
+        {
+          "id": 284,
+          "code": "0284",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/global-bank-ethiopia-job-vacancy-2026-aa5542c7",
+          "url_hash": "cd928a3e5409fff4ff6dbb5308ba2e53aeb5e086c9175f46f95d1cba670c6e90",
+          "title": "Global Bank Ethiopia Job Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.312Z"
         }
       ]
     }
