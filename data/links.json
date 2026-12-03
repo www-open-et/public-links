@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2283,
+      "next_id": 2284,
       "links": [
         {
           "id": 1,
@@ -22824,6 +22824,16 @@
           "title": "Senior Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:30.693Z"
+        },
+        {
+          "id": 2283,
+          "code": "2283",
+          "business": "kbjobs",
+          "url": "https://oas.reachet.org.et/job-application?uuid=ef901891-87e2-4bc7-bf19-9593d9011015",
+          "url_hash": "235712b03a3567a78bdc9cfa1fbaf902c8741710707e38a39b2c49e960a19100",
+          "title": "DOS TB LON III - Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:30.832Z"
         }
       ]
     }
