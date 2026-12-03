@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2302,
+      "next_id": 2303,
       "links": [
         {
           "id": 1,
@@ -23014,6 +23014,16 @@
           "title": "Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:33.460Z"
+        },
+        {
+          "id": 2302,
+          "code": "2302",
+          "business": "kbjobs",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55341&company=PlanInt",
+          "url_hash": "45b4df01173b0440a3aaceb03ccbb3fe4007b1c32dca6e84c7569209a807df8a",
+          "title": "CPiE and GBV Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:33.608Z"
         }
       ]
     }
