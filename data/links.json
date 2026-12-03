@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2012,
+      "next_id": 2013,
       "links": [
         {
           "id": 1,
@@ -20114,6 +20114,16 @@
           "title": "Marketing and Business Development Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:50.338Z"
+        },
+        {
+          "id": 2012,
+          "code": "2012",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/x5ysKbnJhI-invitation-for-consultancy-service",
+          "url_hash": "21b3808b2086966f25283749aac27692858d722cd786f76b94163e0f500a25d5",
+          "title": "Invitation for Consultancy Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:50.470Z"
         }
       ]
     }
