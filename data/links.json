@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1890,
+      "next_id": 1891,
       "links": [
         {
           "id": 1,
@@ -18894,6 +18894,16 @@
           "title": "Project Logistics, Administration & Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:33.615Z"
+        },
+        {
+          "id": 1890,
+          "code": "1890",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sOySuaSFLh-commercial-manager",
+          "url_hash": "8581e1db72158e67a2ab522a46db70b453a02f2406d0d132f018b959204f8f4b",
+          "title": "Commercial Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:33.733Z"
         }
       ]
     }
