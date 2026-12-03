@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 268,
+      "next_id": 269,
       "links": [
         {
           "id": 1,
@@ -2674,6 +2674,16 @@
           "title": "Ethio Tebib General Hospital Job Vacancies 2026 (12 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.560Z"
+        },
+        {
+          "id": 268,
+          "code": "0268",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ethiopia-country-lead-economic-transformation-growth-1b8c30b0",
+          "url_hash": "a65c16863abdc02f49c96a1ed2af7dc942140d754e4f683f44538dc0732e2d08",
+          "title": "Ethiopia Country Lead - Economic Transformation & Growth",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.609Z"
         }
       ]
     }
