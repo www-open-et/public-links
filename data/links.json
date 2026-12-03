@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1125,
+      "next_id": 1126,
       "links": [
         {
           "id": 1,
@@ -11244,6 +11244,16 @@
           "title": "Financial Reporting Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:07.085Z"
+        },
+        {
+          "id": 1125,
+          "code": "1125",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QxzR5jcZoX-auto-electrician",
+          "url_hash": "decd7376665c57d17f3423efccdb4ab28ab94579eee035f1d54f2485bcac2d72",
+          "title": "Auto Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:07.178Z"
         }
       ]
     }
