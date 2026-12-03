@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 562,
+      "next_id": 563,
       "links": [
         {
           "id": 1,
@@ -5614,6 +5614,16 @@
           "title": "Senior Health & Nutrition Officer - (For Two months)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:23.709Z"
+        },
+        {
+          "id": 562,
+          "code": "0562",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4hmLe2ZUU5-legal-officer",
+          "url_hash": "1358e400dbcb8cd16cc1d0fdef058e76c04ddd4934ca14bbe0b3781c96ff0c05",
+          "title": "Legal Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:23.781Z"
         }
       ]
     }
