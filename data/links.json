@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 944,
+      "next_id": 945,
       "links": [
         {
           "id": 1,
@@ -9434,6 +9434,16 @@
           "title": "Procurement Officer – ERP & Procurement Documentation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:51.761Z"
+        },
+        {
+          "id": 944,
+          "code": "0944",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JRQXPtzLfj-production-supervisor",
+          "url_hash": "49b434e2f5a3df3c60c8927ccd72c51f135d89d4a0f42b390650229949c52de8",
+          "title": "Production Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:51.840Z"
         }
       ]
     }
