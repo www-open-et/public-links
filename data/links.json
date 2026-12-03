@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1860,
+      "next_id": 1861,
       "links": [
         {
           "id": 1,
@@ -18594,6 +18594,16 @@
           "title": "Terms of Reference for Recruiting Community Enumerators",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:29.727Z"
+        },
+        {
+          "id": 1860,
+          "code": "1860",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rPee3e4n5y-bustruck-vehicle-driver",
+          "url_hash": "c6e2232513d682c41203f575fbdca6059e36a4e55895a78abfeeb3d9a697fcb2",
+          "title": "Bus/truck Vehicle driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:29.858Z"
         }
       ]
     }
