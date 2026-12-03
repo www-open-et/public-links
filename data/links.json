@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 126,
+      "next_id": 127,
       "links": [
         {
           "id": 1,
@@ -1254,6 +1254,16 @@
           "title": "CUSTOMER SERVICE OFFICER I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.970Z"
+        },
+        {
+          "id": 126,
+          "code": "0126",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtRZE6Gu_p7_8GTxPERpSXvefLdmmBZNRFC3n8Oky7N0TXuw/viewform",
+          "url_hash": "20521b414b916aad49873fc3eeb6beb2e5b10dc1c0c5096b258f3b7b44c05cf1",
+          "title": "Senior IT Security Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.008Z"
         }
       ]
     }
