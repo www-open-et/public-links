@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1355,
+      "next_id": 1356,
       "links": [
         {
           "id": 1,
@@ -13544,6 +13544,16 @@
           "title": "SURVEYOR/CAD OPERATOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:29.737Z"
+        },
+        {
+          "id": 1355,
+          "code": "1355",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZaBJaw5ATl-call-for-consultancy-proposals-consultancy-services-for-an-integrated-baseline-assessment",
+          "url_hash": "5a0bdb65c5b931060b115ac13b1ec5e7a790cb774ea4b7010cfb5128ec902c17",
+          "title": "CALL FOR CONSULTANCY PROPOSALS Consultancy Services for an Integrated Baseline Assessment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:29.838Z"
         }
       ]
     }
