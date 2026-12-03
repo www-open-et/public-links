@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 29,
+      "next_id": 30,
       "links": [
         {
           "id": 1,
@@ -284,6 +284,16 @@
           "title": "Senior Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.748Z"
+        },
+        {
+          "id": 29,
+          "code": "0029",
+          "business": "kbjobs",
+          "url": "https://bit.ly/4fbimuk",
+          "url_hash": "0fcc832f340b5a9873ced0fc1f35085e48b75e360af5bc323e85f9014c162b19",
+          "title": "IMPORT AND PROCURMENT OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.776Z"
         }
       ]
     }
