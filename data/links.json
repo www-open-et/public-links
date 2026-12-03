@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1870,
+      "next_id": 1871,
       "links": [
         {
           "id": 1,
@@ -18694,6 +18694,16 @@
           "title": "Graphic Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:30.999Z"
+        },
+        {
+          "id": 1870,
+          "code": "1870",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rhyFLE53z1-health-officer",
+          "url_hash": "46c793edde953f17ce706b24960eb435614fd7606c6315844c48245c22e5289b",
+          "title": "Health Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:31.128Z"
         }
       ]
     }
