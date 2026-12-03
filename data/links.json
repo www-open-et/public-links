@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 864,
+      "next_id": 865,
       "links": [
         {
           "id": 1,
@@ -8634,6 +8634,16 @@
           "title": "Security guard",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:44.930Z"
+        },
+        {
+          "id": 864,
+          "code": "0864",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GOBwrPRhmU-finance-head",
+          "url_hash": "ab01f9e34b8745518ad7ddf242b57330937f9608d84468cc8215e4287dcbb596",
+          "title": "Finance head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:45.009Z"
         }
       ]
     }
