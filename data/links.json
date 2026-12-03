@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 266,
+      "next_id": 267,
       "links": [
         {
           "id": 1,
@@ -2654,6 +2654,16 @@
           "title": "Entry-Level Accounting and Data Entry Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.475Z"
+        },
+        {
+          "id": 266,
+          "code": "0266",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/erp-functional-consultant-and-senior-functional-consultant-jobs-2026-8bc30235",
+          "url_hash": "8a533709776e3186dd543c6cbbddd8f2b2066a65a506079358fe087bd48954d5",
+          "title": "ERP Functional Consultant and Senior Functional Consultant Jobs 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.521Z"
         }
       ]
     }
