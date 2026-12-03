@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 618,
+      "next_id": 619,
       "links": [
         {
           "id": 1,
@@ -6174,6 +6174,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:27.271Z"
+        },
+        {
+          "id": 618,
+          "code": "0618",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/70n24k8cRJ-child-protection-in-emergency-officer",
+          "url_hash": "fa74eaa234bbbf7310a4771522d76e5e9297c71472d985d13e3fc2fdd3e5231f",
+          "title": "Child Protection in Emergency Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:27.331Z"
         }
       ]
     }
