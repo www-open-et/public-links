@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2307,
+      "next_id": 2308,
       "links": [
         {
           "id": 1,
@@ -23064,6 +23064,16 @@
           "title": "Driver (G-2)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:34.156Z"
+        },
+        {
+          "id": 2307,
+          "code": "2307",
+          "business": "kbjobs",
+          "url": "https://secure.dc7.pageuppeople.com/apply/671/gateway/default.aspx?c=apply&lJobID=596804&lJobSourceTypeID=796&sLanguage=en-us",
+          "url_hash": "3d4bf276431629d182d793d908e5bd3ec59f02ea5687bb7198a2d2fca875a0f5",
+          "title": "Chief Field Office – UNICEF Vacancy in Ethiopia (Awasa)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:34.295Z"
         }
       ]
     }
