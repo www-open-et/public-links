@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 249,
+      "next_id": 250,
       "links": [
         {
           "id": 1,
@@ -2484,6 +2484,16 @@
           "title": "Digital Marketing, Income Generating Activities & Human Resources Officer Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.748Z"
+        },
+        {
+          "id": 249,
+          "code": "0249",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/digital-marketing-officer-3f4ed70b",
+          "url_hash": "8f2308f62e64d92bd8e8684f15071206a3ac670ef151d6e726c6ec49664d8044",
+          "title": "Digital Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.791Z"
         }
       ]
     }
