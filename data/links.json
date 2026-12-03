@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1776,
+      "next_id": 1777,
       "links": [
         {
           "id": 1,
@@ -17754,6 +17754,16 @@
           "title": "HR officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:18.904Z"
+        },
+        {
+          "id": 1776,
+          "code": "1776",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oW8iMFmkjC-asset-management-control-officer",
+          "url_hash": "ff5c8bb8a67ad2d5c80c1d77a4dbba6be5fd0150a9ec121f40c6ae664e0b7742",
+          "title": "Asset Management & Control Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:19.042Z"
         }
       ]
     }
