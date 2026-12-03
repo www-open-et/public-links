@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1992,
+      "next_id": 1993,
       "links": [
         {
           "id": 1,
@@ -19914,6 +19914,16 @@
           "title": "Showroom Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:47.322Z"
+        },
+        {
+          "id": 1992,
+          "code": "1992",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wLh03Ojvx0-online-tutors-e-exam-prep-city",
+          "url_hash": "65cb8f08d97402e766d9a3405409b4dc90421ff3d002a5db413dc82f9af915ff",
+          "title": "Online Tutors – E-Exam Prep City",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:47.473Z"
         }
       ]
     }
