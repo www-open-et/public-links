@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2172,
+      "next_id": 2173,
       "links": [
         {
           "id": 1,
@@ -21714,6 +21714,16 @@
           "title": "Banking Business Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:14.649Z"
+        },
+        {
+          "id": 2172,
+          "code": "2172",
+          "business": "kbjobs",
+          "url": "https://forms.gle/NsX4ndx2R4kCzYXo7",
+          "url_hash": "0120fb8e3b20d00778a52089ef2d22712d6c69eac6386a9e035a5d80db0144b1",
+          "title": "Project Financing, Cost Planning & Controlling Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:14.790Z"
         }
       ]
     }
