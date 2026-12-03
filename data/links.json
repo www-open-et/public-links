@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 310,
+      "next_id": 311,
       "links": [
         {
           "id": 1,
@@ -3094,6 +3094,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.422Z"
+        },
+        {
+          "id": 310,
+          "code": "0310",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/junior-accountant-salesperson-and-marketing-personnel-jobs-001a2e90",
+          "url_hash": "391330a2f19263060ac960c146f4ed953b9e29f7611a25d2e22e842ccaca76a3",
+          "title": "Junior Accountant, Salesperson and Marketing Personnel Jobs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.464Z"
         }
       ]
     }
