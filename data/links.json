@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 335,
+      "next_id": 336,
       "links": [
         {
           "id": 1,
@@ -3344,6 +3344,16 @@
           "title": "Manufacturing, Finance, Sales Driver, and Admin Jobs – 8 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.511Z"
+        },
+        {
+          "id": 335,
+          "code": "0335",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/marketing-and-communications-assistant-horti-life-green-growth-project-f0bbba14",
+          "url_hash": "49614c66f0c76b30ec4b1675417f225e8a0d3fc0d384b7ba9996660cb535aea3",
+          "title": "Marketing and Communications Assistant – Horti-LIFE Green Growth Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.561Z"
         }
       ]
     }
