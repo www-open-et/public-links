@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2136,
+      "next_id": 2137,
       "links": [
         {
           "id": 1,
@@ -21354,6 +21354,16 @@
           "title": "Mental Health Psychosocial Support Services Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:09.687Z"
+        },
+        {
+          "id": 2136,
+          "code": "2136",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/r/tuV1iFkgN4",
+          "url_hash": "51c46b1fc09369259face36110f0fb7beac3f59f6c99cb519d41deed8ffa188d",
+          "title": "Coordinator, Grants, Contract and Compliance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:09.825Z"
         }
       ]
     }
