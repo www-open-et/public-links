@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 77,
+      "next_id": 78,
       "links": [
         {
           "id": 1,
@@ -764,6 +764,16 @@
           "title": "Accountant- Treasury",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:01.208Z"
+        },
+        {
+          "id": 77,
+          "code": "0077",
+          "business": "kbjobs",
+          "url": "https://ccba.erecruit.co/candidateapp/Jobs/View/CCB261113-7",
+          "url_hash": "522013648c3b6e07e7eb89db0212133cb94addbdb9d41131b5e196ab8b93eba9",
+          "title": "Line Process Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:01.240Z"
         }
       ]
     }
