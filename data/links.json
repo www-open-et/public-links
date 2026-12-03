@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 166,
+      "next_id": 167,
       "links": [
         {
           "id": 1,
@@ -1654,6 +1654,16 @@
           "title": "Political/Labor Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.428Z"
+        },
+        {
+          "id": 166,
+          "code": "0166",
+          "business": "kbjobs",
+          "url": "https://erp.ecogreen.et/jobs",
+          "url_hash": "5391fce63aa2c83e8652b270edc5a749dba0754b81d7245a9d0a6d115598a95a",
+          "title": "HEAD OF FINANCE & STRATEGIC FINANCIAL MANAGEMENT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.467Z"
         }
       ]
     }
