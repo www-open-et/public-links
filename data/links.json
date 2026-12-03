@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1402,
+      "next_id": 1403,
       "links": [
         {
           "id": 1,
@@ -14014,6 +14014,16 @@
           "title": "Senior Electrical /Instrument Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:34.743Z"
+        },
+        {
+          "id": 1402,
+          "code": "1402",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bHHumWxnZ1-junior-accountant-junior-account-payable-p2p",
+          "url_hash": "0324684d85aea1f07d776162cbfbb51d58c0968cc5acb62f3be64765b3cb5c73",
+          "title": "Junior Accountant - Junior Account Payable P2P",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:34.858Z"
         }
       ]
     }
