@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1097,
+      "next_id": 1098,
       "links": [
         {
           "id": 1,
@@ -10964,6 +10964,16 @@
           "title": "Sales person",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:04.658Z"
+        },
+        {
+          "id": 1097,
+          "code": "1097",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PYHYonyO4V-security-supervisor",
+          "url_hash": "c6de1e4a61f4209d0bda94a1fed3d1340ac91e7f03c7a7538dac2c3b22eb022a",
+          "title": "Security Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:04.735Z"
         }
       ]
     }
