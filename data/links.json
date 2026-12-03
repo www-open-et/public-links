@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 922,
+      "next_id": 923,
       "links": [
         {
           "id": 1,
@@ -9214,6 +9214,16 @@
           "title": "Marketing Management Lecturer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:49.732Z"
+        },
+        {
+          "id": 922,
+          "code": "0922",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IfnyZO9Iio-external-auditor",
+          "url_hash": "0a27e454ecfa76b35cd116925102a1798bb98cff13bedba903eabcaafc775b57",
+          "title": "External Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:49.843Z"
         }
       ]
     }
