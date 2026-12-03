@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 432,
+      "next_id": 433,
       "links": [
         {
           "id": 1,
@@ -4314,6 +4314,16 @@
           "title": "WASH, Sanitation, Hygiene and MERL Roster Positions in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:16.232Z"
+        },
+        {
+          "id": 432,
+          "code": "0432",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/wash-specialist-no-3-21197ba4",
+          "url_hash": "ddfc995c766127991872bfcb690cc3a3bbcf9bff2379e983052c327e00a9b6d2",
+          "title": "WASH Specialist (NO-3)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:16.287Z"
         }
       ]
     }
