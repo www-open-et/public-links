@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1341,
+      "next_id": 1342,
       "links": [
         {
           "id": 1,
@@ -13404,6 +13404,16 @@
           "title": "TERMS OF REFERENCE (ToR): Engagement of a Social Media Promotion and Boosting Service Provider",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:28.281Z"
+        },
+        {
+          "id": 1341,
+          "code": "1341",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Z8OWLTGacr-import-documentation",
+          "url_hash": "74aa80adbfa0ca08a3e9f7509a6ff0cae25818da6f5c385fe34e6c38484d0feb",
+          "title": "Import Documentation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:28.392Z"
         }
       ]
     }
