@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 149,
+      "next_id": 150,
       "links": [
         {
           "id": 1,
@@ -1484,6 +1484,16 @@
           "title": "Planning and Control Tower Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.791Z"
+        },
+        {
+          "id": 149,
+          "code": "0149",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfuQbM_4mc_424_Y531dyCdGNuEgueS0Xm4xRQ-a_wRdTnI2w/viewform",
+          "url_hash": "cdde101bfb2aa9a1701d1c389744041254e8624e489ef69871da5f8c4d46cafa",
+          "title": "Laboratory technician/technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.825Z"
         }
       ]
     }
