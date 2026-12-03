@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2184,
+      "next_id": 2185,
       "links": [
         {
           "id": 1,
@@ -21834,6 +21834,16 @@
           "title": "QA Analyst/Re-Advert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:16.355Z"
+        },
+        {
+          "id": 2184,
+          "code": "2184",
+          "business": "kbjobs",
+          "url": "https://forms.gle/ZiL8dNT5SgMQm1rN8",
+          "url_hash": "44064dcb3ba363a7c9dc7d64944b561209d48d2e6d5441edcf10ac87eca49b84",
+          "title": "Social Worker Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:16.483Z"
         }
       ]
     }
