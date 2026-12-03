@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2347,
+      "next_id": 2348,
       "links": [
         {
           "id": 1,
@@ -23464,6 +23464,16 @@
           "title": "Women Protection and Empowerment and Child Protection Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:40.058Z"
+        },
+        {
+          "id": 2347,
+          "code": "2347",
+          "business": "kbjobs",
+          "url": "https://theirc.wd1.myworkdayjobs.com/external_careers/login?redirect=%2Fexternal_careers%2Fjob%2Fharar-ethiopia/livelihood-project-officer_jr00006091%2Fapply%2FapplyManually",
+          "url_hash": "1bb5f66b816d1f482121ef243177e74e78fc98bb623358a00fdd5b1a1b7027e2",
+          "title": "Livelihood Project Officer - 2 positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:40.199Z"
         }
       ]
     }
