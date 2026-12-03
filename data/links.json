@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 785,
+      "next_id": 786,
       "links": [
         {
           "id": 1,
@@ -7844,6 +7844,16 @@
           "title": "General Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:38.804Z"
+        },
+        {
+          "id": 785,
+          "code": "0785",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DmjIyBPwKA-customer-relationship-marketing-officer",
+          "url_hash": "1973bf3f6335d0ef10128657daccd0cfd828135eb74d831288eb4dd4b9362666",
+          "title": "Customer Relationship / Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:38.899Z"
         }
       ]
     }
