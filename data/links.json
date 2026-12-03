@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1633,
+      "next_id": 1634,
       "links": [
         {
           "id": 1,
@@ -16324,6 +16324,16 @@
           "title": "E-TUTORS CITY MANAGER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:01.244Z"
+        },
+        {
+          "id": 1633,
+          "code": "1633",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jRy6twK4Cn-construction-site-foreman",
+          "url_hash": "37a76fcb6dc92bfcc94ec815791fffdd0ecd685e95241cee647738f4bd1520b1",
+          "title": "Construction Site Foreman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:01.358Z"
         }
       ]
     }
