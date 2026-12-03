@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2046,
+      "next_id": 2047,
       "links": [
         {
           "id": 1,
@@ -20454,6 +20454,16 @@
           "title": "Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:57.211Z"
+        },
+        {
+          "id": 2046,
+          "code": "2046",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/y2rrPtxSo3-primary-school-teacher",
+          "url_hash": "5ce56b8bd39cf8e449717bf0ffdf900250a3b1b38593339acb4e13820755afe1",
+          "title": "Primary School Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:57.439Z"
         }
       ]
     }
