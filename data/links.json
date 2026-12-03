@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2182,
+      "next_id": 2183,
       "links": [
         {
           "id": 1,
@@ -21814,6 +21814,16 @@
           "title": "IT Help Desk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:16.062Z"
+        },
+        {
+          "id": 2182,
+          "code": "2182",
+          "business": "kbjobs",
+          "url": "https://forms.gle/Wa3PH6Wz1SvHRxMk9",
+          "url_hash": "1a1ff3f149b085c6d6a05c30dd52b1424aa98f8b0467701628e6f18da6e26d47",
+          "title": "Junior Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:16.223Z"
         }
       ]
     }
