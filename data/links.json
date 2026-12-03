@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1013,
+      "next_id": 1014,
       "links": [
         {
           "id": 1,
@@ -10124,6 +10124,16 @@
           "title": "Structural Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:57.263Z"
+        },
+        {
+          "id": 1013,
+          "code": "1013",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/M7yUK7ts59-human-resource-director",
+          "url_hash": "43c9902941e546955b278a8f83d8192f6a50e4857b86fd70f18d8a36099b45d2",
+          "title": "Human Resource  Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:57.351Z"
         }
       ]
     }
