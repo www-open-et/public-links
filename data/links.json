@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 688,
+      "next_id": 689,
       "links": [
         {
           "id": 1,
@@ -6874,6 +6874,16 @@
           "title": "Referral Officer – Border Security Programme",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:31.873Z"
+        },
+        {
+          "id": 688,
+          "code": "0688",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9ZJRF88Gfp-manager-software-development-and-integration-division",
+          "url_hash": "4861a6cb255fde135349cbc12ad7f6588933d702a8c2285fbb4eeec896d7abee",
+          "title": "Manager, Software Development and Integration Division",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:31.944Z"
         }
       ]
     }
