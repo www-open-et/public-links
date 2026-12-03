@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1869,
+      "next_id": 1870,
       "links": [
         {
           "id": 1,
@@ -18684,6 +18684,16 @@
           "title": "ጽዳት ሠራተኛ (Cleaner)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:30.868Z"
+        },
+        {
+          "id": 1869,
+          "code": "1869",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/reFkCKXeEA-graphic-designer",
+          "url_hash": "7ec499e707b560566c245db5990dd8c51131844b8f28b9dbcb4eb49d5e3e4fe8",
+          "title": "Graphic Designer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:30.999Z"
         }
       ]
     }
