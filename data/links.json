@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2310,
+      "next_id": 2311,
       "links": [
         {
           "id": 1,
@@ -23094,6 +23094,16 @@
           "title": "Driver and Expeditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:34.592Z"
+        },
+        {
+          "id": 2310,
+          "code": "2310",
+          "business": "kbjobs",
+          "url": "https://siketbank.com/vacancy",
+          "url_hash": "739acddca18c40d7694079535f776844890b9fc776a91918aa08d312a414dcc8",
+          "title": "Multiple Banking, Legal, Risk, Audit and IT Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:34.732Z"
         }
       ]
     }
