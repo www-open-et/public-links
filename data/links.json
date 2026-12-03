@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 634,
+      "next_id": 635,
       "links": [
         {
           "id": 1,
@@ -6334,6 +6334,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:28.372Z"
+        },
+        {
+          "id": 634,
+          "code": "0634",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7l1gYR55cL-project-finance-and-admin-officer-kebribeyah",
+          "url_hash": "f4e5f05cedea4135cea49fe9bd471b82029b598b858232e1d8437a3ed9cafbd3",
+          "title": "Project Finance and Admin Officer (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:28.433Z"
         }
       ]
     }
