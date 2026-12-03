@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2403,
+      "next_id": 2404,
       "links": [
         {
           "id": 1,
@@ -24024,6 +24024,16 @@
           "title": "Truck Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:50.145Z"
+        },
+        {
+          "id": 2403,
+          "code": "2403",
+          "business": "kbjobs",
+          "url": "https://www.ilri.org/",
+          "url_hash": "70019d22916ab60c8ff23b264eb360fb0a6ff9ce37af2e0fb1e80f2b4dd09604",
+          "title": "MSc Graduate Fellow - Genetic diversity forage spp collections (Four Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:50.294Z"
         }
       ]
     }
