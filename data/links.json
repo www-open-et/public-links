@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 758,
+      "next_id": 759,
       "links": [
         {
           "id": 1,
@@ -7574,6 +7574,16 @@
           "title": "Head, Quality Management & Clinical Governance (HQM&CG",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:36.848Z"
+        },
+        {
+          "id": 758,
+          "code": "0758",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CJRVILysR9-senior-human-resource-officer",
+          "url_hash": "eae44dfe89406c7940a39b7f00b5def8c5758eb1c5ad9dacc97d90d34e9a1500",
+          "title": "Senior Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:36.914Z"
         }
       ]
     }
