@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1915,
+      "next_id": 1916,
       "links": [
         {
           "id": 1,
@@ -19144,6 +19144,16 @@
           "title": "Sen. Agronomy Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:36.872Z"
+        },
+        {
+          "id": 1915,
+          "code": "1915",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tC0JNf74QK-truck-driver",
+          "url_hash": "5588b3df9e6c0d997fc17820919a6657ec2a92d64fb5d1fb7488fe50ddffc762",
+          "title": "Truck Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:37.011Z"
         }
       ]
     }
