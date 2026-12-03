@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 988,
+      "next_id": 989,
       "links": [
         {
           "id": 1,
@@ -9874,6 +9874,16 @@
           "title": "Project Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:55.240Z"
+        },
+        {
+          "id": 988,
+          "code": "0988",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/L4VaNxP5XC-sales-and-marketing-manager",
+          "url_hash": "76722965880ecc5350cc0b60f707f35c37857c2fd96cf003905971884202b9c3",
+          "title": "Sales and Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:55.318Z"
         }
       ]
     }
