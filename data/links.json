@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 257,
+      "next_id": 258,
       "links": [
         {
           "id": 1,
@@ -2564,6 +2564,16 @@
           "title": "ECWC Fresh Graduate Engineering Trainer Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.105Z"
+        },
+        {
+          "id": 257,
+          "code": "0257",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ekt-trade-and-investment-fresh-graduate-jobs-2026-2-positions-aa62308e",
+          "url_hash": "b622d338774c67dd87354982a929a58ae54d73b33ccd53e903372ee6b2537500",
+          "title": "EKT Trade and Investment Fresh Graduate Jobs 2026 – 2 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.151Z"
         }
       ]
     }
