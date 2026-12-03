@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1288,
+      "next_id": 1289,
       "links": [
         {
           "id": 1,
@@ -12874,6 +12874,16 @@
           "title": "QA Analyst/Re-Advert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:22.977Z"
+        },
+        {
+          "id": 1288,
+          "code": "1288",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XI9GbJEvjW-account-management-head-client-relations",
+          "url_hash": "8a9a11e80d88e28f8816d1139eaaba8a72e51f6b88017cdb2eec0d7383d1fa09",
+          "title": "Account Management Head & Client Relations",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:23.068Z"
         }
       ]
     }
