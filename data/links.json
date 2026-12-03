@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 936,
+      "next_id": 937,
       "links": [
         {
           "id": 1,
@@ -9354,6 +9354,16 @@
           "title": "Junior mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:51.181Z"
+        },
+        {
+          "id": 936,
+          "code": "0936",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/J6nzGTP9CI-",
+          "url_hash": "0ef2da04153101c9ec6bb38a0ba63175c2a0bc48e3c589d028a9383b6663c1c1",
+          "title": "ሲኒየር መካኒክ ኦፕሬተር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:51.256Z"
         }
       ]
     }
