@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2156,
+      "next_id": 2157,
       "links": [
         {
           "id": 1,
@@ -21554,6 +21554,16 @@
           "title": "General Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:12.441Z"
+        },
+        {
+          "id": 2156,
+          "code": "2156",
+          "business": "kbjobs",
+          "url": "https://forms.gle/ETdAU682qj4oesxt6",
+          "url_hash": "80ae1646ce76c340e02b403ec9774ff58b9495d893900e9072f666d618f1be38",
+          "title": "Business Development & Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:12.567Z"
         }
       ]
     }
