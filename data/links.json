@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 908,
+      "next_id": 909,
       "links": [
         {
           "id": 1,
@@ -9074,6 +9074,16 @@
           "title": "Building Finishing Foreman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:48.305Z"
+        },
+        {
+          "id": 908,
+          "code": "0908",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/I2NZeIwu3E-junior-legal-advisor",
+          "url_hash": "7397efe0e3a3015e17186cf322d9e47a8224dabb7b2d2796c99cbf92acc7cb92",
+          "title": "Junior Legal Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:48.382Z"
         }
       ]
     }
