@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1951,
+      "next_id": 1952,
       "links": [
         {
           "id": 1,
@@ -19504,6 +19504,16 @@
           "title": "Cashier Secretary I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:41.720Z"
+        },
+        {
+          "id": 1951,
+          "code": "1951",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/v71Mg15niJ-manager-administration",
+          "url_hash": "f30b678538cc1617041cb54b619dbac092e344e52745f0a668f10f190b20cc0c",
+          "title": "Manager – Administration",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:41.841Z"
         }
       ]
     }
