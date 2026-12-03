@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1619,
+      "next_id": 1620,
       "links": [
         {
           "id": 1,
@@ -16184,6 +16184,16 @@
           "title": "Executive Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:59.562Z"
+        },
+        {
+          "id": 1619,
+          "code": "1619",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ivMZZdkQbc-terms-of-reference-study-on-special-voting-arrangements-and-disability-inclusive-electoral-participation-in-ethiopia",
+          "url_hash": "81e7e9cbfc9a9e48fa12f1dbcd7df9bad251aa741f0a2486d6ab0a237437c310",
+          "title": "Terms of Reference: Study on Special Voting Arrangements and Disability-Inclusive Electoral Particip",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:59.673Z"
         }
       ]
     }
