@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2069,
+      "next_id": 2070,
       "links": [
         {
           "id": 1,
@@ -20684,6 +20684,16 @@
           "title": "Senior Microbiology Analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:00.487Z"
+        },
+        {
+          "id": 2069,
+          "code": "2069",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yrUGhR7ngC-sales-and-marketing-supervisor",
+          "url_hash": "93f81a29d9889b2e5bc778eda645df4a5f387cee598f861f074a66b429afa203",
+          "title": "Sales and Marketing Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:00.641Z"
         }
       ]
     }
