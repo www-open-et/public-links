@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 204,
+      "next_id": 205,
       "links": [
         {
           "id": 1,
@@ -2034,6 +2034,16 @@
           "title": "Assistant Accountant - FMD",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.902Z"
+        },
+        {
+          "id": 204,
+          "code": "0204",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/assistant-material-controller-02707be5",
+          "url_hash": "d68bd81a34cf79798026edf812a43ff5264cab741aec8b00797625412e98c090",
+          "title": "Assistant Material Controller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.946Z"
         }
       ]
     }
