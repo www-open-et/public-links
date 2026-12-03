@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 803,
+      "next_id": 804,
       "links": [
         {
           "id": 1,
@@ -8024,6 +8024,16 @@
           "title": "Secretary / Admin Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:40.186Z"
+        },
+        {
+          "id": 803,
+          "code": "0803",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EBTlCCja43-senior-human-resources-officer",
+          "url_hash": "b759438edca1164ee01ae38b4abbfddab0e9a6065b10c806f141bc66a0ad31a7",
+          "title": "Senior Human Resources Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:40.258Z"
         }
       ]
     }
