@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1418,
+      "next_id": 1419,
       "links": [
         {
           "id": 1,
@@ -14174,6 +14174,16 @@
           "title": "Technical Sales Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:36.549Z"
+        },
+        {
+          "id": 1418,
+          "code": "1418",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bwPUCjQ98W-general-service-officer-i",
+          "url_hash": "61131923116e0f7064e753ae6b39a796956b49aaf0305a32f7988c2ec997c385",
+          "title": "General Service Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:36.660Z"
         }
       ]
     }
