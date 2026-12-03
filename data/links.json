@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 260,
+      "next_id": 261,
       "links": [
         {
           "id": 1,
@@ -2594,6 +2594,16 @@
           "title": "Electrical Engineer Internship – 5 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.233Z"
+        },
+        {
+          "id": 260,
+          "code": "0260",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/electrical-graduate-trainee-22ee15ae",
+          "url_hash": "ab9ef3b5e97298ef6cbd8986c8d694f1c901848f665ded7984d70e8c80e5fcbc",
+          "title": "Electrical Graduate Trainee",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.275Z"
         }
       ]
     }
