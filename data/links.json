@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2013,
+      "next_id": 2014,
       "links": [
         {
           "id": 1,
@@ -20124,6 +20124,16 @@
           "title": "Invitation for Consultancy Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:50.470Z"
+        },
+        {
+          "id": 2013,
+          "code": "2013",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/x7iib9ul8X-branch-laon-officer",
+          "url_hash": "7d3549ada30c02ec3dc0e55eb549e228693e1a82710f8247096d57a4e9bdfa70",
+          "title": "Branch Laon Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:50.611Z"
         }
       ]
     }
