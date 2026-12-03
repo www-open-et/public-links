@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 766,
+      "next_id": 767,
       "links": [
         {
           "id": 1,
@@ -7654,6 +7654,16 @@
           "title": "TOR - UP-WOMEN PHASE I GRADUATES  TRACER STUDY",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:37.422Z"
+        },
+        {
+          "id": 766,
+          "code": "0766",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CqnpMGR24c-records-and-archives-clerk",
+          "url_hash": "780115b7bbe7bb2e046e60f76a9dcc477b0c0f3dca90e4d76a3a6ff530cfdaf3",
+          "title": "Records and Archives Clerk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:37.503Z"
         }
       ]
     }
