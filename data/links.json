@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1250,
+      "next_id": 1251,
       "links": [
         {
           "id": 1,
@@ -12494,6 +12494,16 @@
           "title": "Forklift Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:19.104Z"
+        },
+        {
+          "id": 1250,
+          "code": "1250",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Vl14D6w8rB-production-helper-pci",
+          "url_hash": "dd3818d21530472044d495bac47c35d411ae0b4edc06d83954e9e02c469b0fdc",
+          "title": "Production Helper (PCI)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:19.202Z"
         }
       ]
     }
