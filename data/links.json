@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2411,
+      "next_id": 2412,
       "links": [
         {
           "id": 1,
@@ -24104,6 +24104,16 @@
           "title": "Purchasing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:51.419Z"
+        },
+        {
+          "id": 2411,
+          "code": "2411",
+          "business": "kbjobs",
+          "url": "https://www.marakisoft.com/apply",
+          "url_hash": "309fad891cc52776619567670f41369ec2c1111a9c46fe45c53384d02f14ab90",
+          "title": "Office Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:51.594Z"
         }
       ]
     }
