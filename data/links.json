@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 164,
+      "next_id": 165,
       "links": [
         {
           "id": 1,
@@ -1634,6 +1634,16 @@
           "title": "Protection from Violence Programme Development Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.353Z"
+        },
+        {
+          "id": 164,
+          "code": "0164",
+          "business": "kbjobs",
+          "url": "https://empleoayudaenaccion.talentclue.com/en/node/130557095/12623479",
+          "url_hash": "cd06af6ca0ce4ef06468557de1580fd529f9e90d0c25591b96c363e70cd98814",
+          "title": "Terms of reference for Regional Manager – South Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.390Z"
         }
       ]
     }
