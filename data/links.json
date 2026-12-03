@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 345,
+      "next_id": 346,
       "links": [
         {
           "id": 1,
@@ -3444,6 +3444,16 @@
           "title": "Multiple Banking, Legal, Risk, Audit and IT Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.952Z"
+        },
+        {
+          "id": 345,
+          "code": "0345",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/multiple-job-vacancies-2026-ground-operations-administration-and-procurement-089f3470",
+          "url_hash": "77ce76624a3f8af4e44ae47e23c77cbe5e901939a13dc14046a9c8c44c71460c",
+          "title": "Multiple Job Vacancies 2026 – Ground Operations, Administration and Procurement",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.003Z"
         }
       ]
     }
