@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1821,
+      "next_id": 1822,
       "links": [
         {
           "id": 1,
@@ -18204,6 +18204,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:24.724Z"
+        },
+        {
+          "id": 1821,
+          "code": "1821",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/q7ZZXYO7JG-trainee-quality-control-and-assurance-chemist",
+          "url_hash": "0657a28a8fc9808b141df60ab95c28be5626fed0940dad73d804148f46163e18",
+          "title": "Trainee Quality Control and Assurance Chemist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:24.846Z"
         }
       ]
     }
