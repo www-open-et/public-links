@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1782,
+      "next_id": 1783,
       "links": [
         {
           "id": 1,
@@ -17814,6 +17814,16 @@
           "title": "Monitoring & Evaluation (M&E) Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:19.672Z"
+        },
+        {
+          "id": 1782,
+          "code": "1782",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oexN7ztXOX-senior-operation-officer",
+          "url_hash": "3baf407f8d55dc239514c323b38245f82b2140fb4398bd4475fa64de21cd79bd",
+          "title": "Senior Operation Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:19.798Z"
         }
       ]
     }
