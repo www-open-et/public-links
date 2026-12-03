@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 646,
+      "next_id": 647,
       "links": [
         {
           "id": 1,
@@ -6454,6 +6454,16 @@
           "title": "Material Management Officer - Yekatit Paper Converting PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:29.129Z"
+        },
+        {
+          "id": 646,
+          "code": "0646",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/81aiViXDgl-senior-accountant",
+          "url_hash": "03c9a75f1f922c1a8575e5ba32e778fbce3d22706c8fb33b6dea55397c2283ea",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:29.196Z"
         }
       ]
     }
