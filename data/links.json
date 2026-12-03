@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1856,
+      "next_id": 1857,
       "links": [
         {
           "id": 1,
@@ -18554,6 +18554,16 @@
           "title": "Accountant (Gelan)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:29.192Z"
+        },
+        {
+          "id": 1856,
+          "code": "1856",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rJt3kvCrvr-junior-biomedical-engineer",
+          "url_hash": "8dd8ff5ca83e81d866be4d02ca95671b4fcf0c9487a7b6611ff272d3d761ba7f",
+          "title": "Junior Biomedical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:29.335Z"
         }
       ]
     }
