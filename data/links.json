@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 406,
+      "next_id": 407,
       "links": [
         {
           "id": 1,
@@ -4054,6 +4054,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.908Z"
+        },
+        {
+          "id": 406,
+          "code": "0406",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-finance-officer-9f416b8a",
+          "url_hash": "74f6648e58c7fc7d5ae1b8cc0941ffeacde4f547c279e56e3f0289fd1bea4f91",
+          "title": "Senior Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:14.958Z"
         }
       ]
     }
