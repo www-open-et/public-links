@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1087,
+      "next_id": 1088,
       "links": [
         {
           "id": 1,
@@ -10864,6 +10864,16 @@
           "title": "Social Science Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:03.853Z"
+        },
+        {
+          "id": 1087,
+          "code": "1087",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PAJGWsDs0f-assistant-resident-engineer",
+          "url_hash": "a31d06cd42a6c47fc114a5419b8b79ffdaa06bcc379f74ad72af22ab1001428b",
+          "title": "Assistant Resident Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:03.934Z"
         }
       ]
     }
