@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 219,
+      "next_id": 220,
       "links": [
         {
           "id": 1,
@@ -2184,6 +2184,16 @@
           "title": "Branch Manager I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.518Z"
+        },
+        {
+          "id": 219,
+          "code": "0219",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/branch-manager-iii-1227a4a8",
+          "url_hash": "f76f135d46c187ea34a78b82659773feb98d2a2b7db18523b5feeba2bcb5eac3",
+          "title": "Branch Manager III",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.563Z"
         }
       ]
     }
