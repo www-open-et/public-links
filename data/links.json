@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2204,
+      "next_id": 2205,
       "links": [
         {
           "id": 1,
@@ -22034,6 +22034,16 @@
           "title": "IS Auditor I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:19.236Z"
+        },
+        {
+          "id": 2204,
+          "code": "2204",
+          "business": "kbjobs",
+          "url": "https://forms.gle/qh52XtWacP6ZXCnx8",
+          "url_hash": "317ca8158c552cd79e3ae4d7873f1c8bd4acef3cb111afe3a9493cc0af0576d8",
+          "title": "Project Associate & Digital Publisher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:19.381Z"
         }
       ]
     }
