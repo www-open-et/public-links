@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1069,
+      "next_id": 1070,
       "links": [
         {
           "id": 1,
@@ -10684,6 +10684,16 @@
           "title": "Intelligence, Risk Analysis Management, and Field Operations Senior Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:02.152Z"
+        },
+        {
+          "id": 1069,
+          "code": "1069",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OeCVtK15HS-assistant-fleet-manager",
+          "url_hash": "ada3d4c08264b1d95795f7baa2e743d3e343ffd95a11eb9d6a11a4bf1a448e1b",
+          "title": "Assistant Fleet Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:02.251Z"
         }
       ]
     }
