@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 637,
+      "next_id": 638,
       "links": [
         {
           "id": 1,
@@ -6364,6 +6364,16 @@
           "title": "Store Keeper I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:28.566Z"
+        },
+        {
+          "id": 637,
+          "code": "0637",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7rVn79cWtN-medical-doctor",
+          "url_hash": "f9c4987e241f2392ff7fc9cb02ef73568634bced6701e14cc7329d8b4b760d70",
+          "title": "Medical Doctor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:28.631Z"
         }
       ]
     }
