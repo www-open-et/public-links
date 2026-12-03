@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1198,
+      "next_id": 1199,
       "links": [
         {
           "id": 1,
@@ -11974,6 +11974,16 @@
           "title": "Senior Internal Auditor ( Re-advert)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:13.985Z"
+        },
+        {
+          "id": 1198,
+          "code": "1198",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Tu8u5PjMeg-project-manager",
+          "url_hash": "ff34d129c7527c1af21621439fb04fe4265fd35f35741ac9b3541d0df44dc861",
+          "title": "Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:14.085Z"
         }
       ]
     }
