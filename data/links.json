@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1764,
+      "next_id": 1765,
       "links": [
         {
           "id": 1,
@@ -17634,6 +17634,16 @@
           "title": "Senior Chemist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:17.440Z"
+        },
+        {
+          "id": 1764,
+          "code": "1764",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/o1tDdLU7QY-sales-representative-van-based-sales-re-advertise",
+          "url_hash": "77a1c80fc12f0cd90d24c02c87a0d1d3015c870f9576d9a34d314b6554d2e106",
+          "title": "Sales Representative – Van-Based Sales - Re advertise",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:17.552Z"
         }
       ]
     }
