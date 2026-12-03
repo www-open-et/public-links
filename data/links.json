@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1071,
+      "next_id": 1072,
       "links": [
         {
           "id": 1,
@@ -10704,6 +10704,16 @@
           "title": "Human Resource  Experts",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:02.347Z"
+        },
+        {
+          "id": 1071,
+          "code": "1071",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Oh4MBRT0D1-head-of-operations-and-delivery",
+          "url_hash": "faeea98b3b04a5a64870276744ee6a1c28158bfb5763810d8fb70e1fe1a149cf",
+          "title": "Head of Operations and Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:02.461Z"
         }
       ]
     }
