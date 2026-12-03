@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 65,
+      "next_id": 66,
       "links": [
         {
           "id": 1,
@@ -644,6 +644,16 @@
           "title": "Project Cashier (Kebribeyah)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.834Z"
+        },
+        {
+          "id": 65,
+          "code": "0065",
+          "business": "kbjobs",
+          "url": "https://careers-sos-kd.icims.com/jobs/2962/project-finance-and-admin-officer-%28kebribeyah%29/job?mode=view",
+          "url_hash": "1906a1b12e5b853249e65732cc1bb973e004397cc8115e4b52f23cd5eb47d75f",
+          "title": "Project Finance and Admin Officer (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.865Z"
         }
       ]
     }
