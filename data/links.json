@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 220,
+      "next_id": 221,
       "links": [
         {
           "id": 1,
@@ -2194,6 +2194,16 @@
           "title": "Branch Manager III",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.563Z"
+        },
+        {
+          "id": 220,
+          "code": "0220",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/business-and-financial-analysis-lead-vacancy-2026-0fbae8da",
+          "url_hash": "8885212d9e35ea0a89515646759709d4f609743af02ae6cb25eb1e0f5c09ce81",
+          "title": "Business and Financial Analysis Lead Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.610Z"
         }
       ]
     }
