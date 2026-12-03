@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1429,
+      "next_id": 1430,
       "links": [
         {
           "id": 1,
@@ -14284,6 +14284,16 @@
           "title": "Senior Welder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:37.721Z"
+        },
+        {
+          "id": 1429,
+          "code": "1429",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cGdBpcuKV0-senior-human-resource-officer",
+          "url_hash": "673dee4085f7996eb2d1f969a66b10a65bf1a8b294cb655d6a2af9ee5bd32f39",
+          "title": "Senior Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:37.831Z"
         }
       ]
     }
