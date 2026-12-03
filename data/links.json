@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 583,
+      "next_id": 584,
       "links": [
         {
           "id": 1,
@@ -5824,6 +5824,16 @@
           "title": "Junior accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:25.010Z"
+        },
+        {
+          "id": 583,
+          "code": "0583",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5a1DupXHbh-",
+          "url_hash": "0163fdc7c1ed0f0a749ccb9f1288c00e1eb11ee666079a13d989484009da7a2e",
+          "title": "የጠርሙስ ቢራ ማቀዝቀዣዎች ( ) ገጠማና ጥገና ባለሙያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:25.065Z"
         }
       ]
     }
