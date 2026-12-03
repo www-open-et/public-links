@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2101,
+      "next_id": 2102,
       "links": [
         {
           "id": 1,
@@ -21004,6 +21004,16 @@
           "title": "SRH Project officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:04.954Z"
+        },
+        {
+          "id": 2101,
+          "code": "2101",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zksT8Ar9a9-senior-customer-service-officer-batu-branch-ziway",
+          "url_hash": "431f7d7e3091ac8cf1298cb96b51ea0e0c3c85b575c53aae52f8048d571c62b6",
+          "title": "Senior Customer Service Officer  Batu Branch (Ziway)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:05.077Z"
         }
       ]
     }
