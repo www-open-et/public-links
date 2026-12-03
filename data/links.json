@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1794,
+      "next_id": 1795,
       "links": [
         {
           "id": 1,
@@ -17934,6 +17934,16 @@
           "title": "Sponsorship System & Data Management Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:21.175Z"
+        },
+        {
+          "id": 1794,
+          "code": "1794",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/p3kZSAGHg9-electrician-re-advert",
+          "url_hash": "bef24826ede868e413539604ef6d014b1d77f54693d4ac480e94e6403d3d39da",
+          "title": "Electrician (Re-Advert)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:21.297Z"
         }
       ]
     }
