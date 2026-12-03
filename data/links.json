@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1346,
+      "next_id": 1347,
       "links": [
         {
           "id": 1,
@@ -13454,6 +13454,16 @@
           "title": "Junior Chemist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:28.831Z"
+        },
+        {
+          "id": 1346,
+          "code": "1346",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZRmv1jcaGU-procurement-officer",
+          "url_hash": "5a8ab53388e0b8926f47aa6cf1293226db768f629859bc2d42e5125f40d9a1e2",
+          "title": "Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:28.937Z"
         }
       ]
     }
