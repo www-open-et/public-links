@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1070,
+      "next_id": 1071,
       "links": [
         {
           "id": 1,
@@ -10694,6 +10694,16 @@
           "title": "Assistant Fleet Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:02.251Z"
+        },
+        {
+          "id": 1070,
+          "code": "1070",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OfzGYWqGSG-human-resource-experts",
+          "url_hash": "3e95c0d928f186fc7e7faed663bfbabac41a0af33e4a0982b7d82509a8840e22",
+          "title": "Human Resource  Experts",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:02.347Z"
         }
       ]
     }
