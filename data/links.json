@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 674,
+      "next_id": 675,
       "links": [
         {
           "id": 1,
@@ -6734,6 +6734,16 @@
           "title": "M&E Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:30.938Z"
+        },
+        {
+          "id": 674,
+          "code": "0674",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/97xnWbnmfw-senior-accountant",
+          "url_hash": "f0d8b2cdd2f352ab5e795af06a9d4b326f57c824a9d082374b1b0a40069c8988",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:31.003Z"
         }
       ]
     }
