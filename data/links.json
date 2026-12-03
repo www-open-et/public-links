@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1486,
+      "next_id": 1487,
       "links": [
         {
           "id": 1,
@@ -14854,6 +14854,16 @@
           "title": "HR & Administration Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:44.097Z"
+        },
+        {
+          "id": 1486,
+          "code": "1486",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/e7HuamncIg-junior-battery-swapper",
+          "url_hash": "6dbeebdf0ed27aaac6fbe08992dd1981edaecd80c0b7e9f8abeb1bc2b5e0cfe8",
+          "title": "Junior Battery Swapper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:44.207Z"
         }
       ]
     }
