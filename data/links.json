@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 357,
+      "next_id": 358,
       "links": [
         {
           "id": 1,
@@ -3564,6 +3564,16 @@
           "title": "Operations Job Vacancies at a Microfinance Institution – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.515Z"
+        },
+        {
+          "id": 357,
+          "code": "0357",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/operations-manager-open-to-tier-0-1-2-applicants-83be4bcc",
+          "url_hash": "67eb41b11b293a23c65d72907c3a417891b54d51cfa26d9465e70aed537564dc",
+          "title": "Operations Manager [Open to Tier 0, 1 & 2 applicants]",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.565Z"
         }
       ]
     }
