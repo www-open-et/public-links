@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 63,
+      "next_id": 64,
       "links": [
         {
           "id": 1,
@@ -624,6 +624,16 @@
           "title": "FCSP Officer, Livelihood (Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.770Z"
+        },
+        {
+          "id": 63,
+          "code": "0063",
+          "business": "kbjobs",
+          "url": "https://careers-sos-kd.icims.com/jobs/2959/fcsp-officer%2c-education/job",
+          "url_hash": "5923f9624cf816365c849a8517a4e5a1546a9e5fa044ce2a3c6e9d0f785368c2",
+          "title": "FCSP Officer, Education",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.802Z"
         }
       ]
     }
