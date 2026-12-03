@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2313,
+      "next_id": 2314,
       "links": [
         {
           "id": 1,
@@ -23124,6 +23124,16 @@
           "title": "Project Officer _ Coffee",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:35.010Z"
+        },
+        {
+          "id": 2313,
+          "code": "2313",
+          "business": "kbjobs",
+          "url": "https://t.me/+rzblIkhQe745NDQ8",
+          "url_hash": "68567aa9e9f9fee901712f0f1723450b7e44703788ec1f2481c80b2fcdf44570",
+          "title": "Pharmacy Branch Manager - Bole Branch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:35.150Z"
         }
       ]
     }
