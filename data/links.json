@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 200,
+      "next_id": 201,
       "links": [
         {
           "id": 1,
@@ -1994,6 +1994,16 @@
           "title": "Ahadu Bank Job Vacancy 2026 – 3 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:05.733Z"
+        },
+        {
+          "id": 200,
+          "code": "0200",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/akufada-mfi-16-job-vacancies-in-ethiopia-2026-4dac5c1c",
+          "url_hash": "17d21b61db03075625a398a4c49635ec1441ab16c0d61dcdb7e5b03f7cfdfd4a",
+          "title": "Akufada MFI – 16 Job Vacancies in Ethiopia (2026)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:05.776Z"
         }
       ]
     }
