@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 743,
+      "next_id": 744,
       "links": [
         {
           "id": 1,
@@ -7424,6 +7424,16 @@
           "title": "Production Quality Control Officer – Wooden Furniture Manufacturing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:35.761Z"
+        },
+        {
+          "id": 743,
+          "code": "0743",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ByhJGk1cwz-human-resource-manager",
+          "url_hash": "3ed6aa4e0a3d91dc856183b6489f575fc8616bbac8db614f48ab820a9384f8ea",
+          "title": "Human Resource Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:35.832Z"
         }
       ]
     }
