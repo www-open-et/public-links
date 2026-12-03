@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1779,
+      "next_id": 1780,
       "links": [
         {
           "id": 1,
@@ -17784,6 +17784,16 @@
           "title": "Senior Secretaries",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:19.309Z"
+        },
+        {
+          "id": 1779,
+          "code": "1779",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/obmYjsRCNf-junior-accountant-ar-and-collection-o2c",
+          "url_hash": "7a6b9ae4250f2b1f9ad9fbed70e30c0d30d9fee291718aaa467c20e59184cdd6",
+          "title": "Junior Accountant - AR and Collection (O2C)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:19.437Z"
         }
       ]
     }
