@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1772,
+      "next_id": 1773,
       "links": [
         {
           "id": 1,
@@ -17714,6 +17714,16 @@
           "title": "Consultancy Opportunity: Establishment, Operationalization and Quality Assurance of a Shelter for Ma",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:18.383Z"
+        },
+        {
+          "id": 1772,
+          "code": "1772",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oQ0ribSAYX-mechanicmechanical-technician",
+          "url_hash": "2e53055ee2a9b6d942b6076b9d9e055f926221bd33c9f38de535d6c46542c5e1",
+          "title": "Mechanic/Mechanical Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:18.492Z"
         }
       ]
     }
