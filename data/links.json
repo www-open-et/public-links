@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2217,
+      "next_id": 2218,
       "links": [
         {
           "id": 1,
@@ -22164,6 +22164,16 @@
           "title": "Creative and Digital Marketing Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:21.134Z"
+        },
+        {
+          "id": 2217,
+          "code": "2217",
+          "business": "kbjobs",
+          "url": "https://forms.gle/wShmkfeb8CRuMseB8",
+          "url_hash": "2d733d49c814f6eef3c4762e1b75f9288d73bf06ff1c1db6de37edc8b73ab873",
+          "title": "Senior Planning, Monitoring & Evaluation Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:21.274Z"
         }
       ]
     }
