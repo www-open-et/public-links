@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 443,
+      "next_id": 444,
       "links": [
         {
           "id": 1,
@@ -4424,6 +4424,16 @@
           "title": "Zonal TB Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:16.822Z"
+        },
+        {
+          "id": 443,
+          "code": "0443",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/companies/amg-steel-factory/jobs",
+          "url_hash": "2dcee8f71131f4ce7118d0fed0e93f3743da07e1c76cbceb0fb184254ba3a979",
+          "title": "AMG Holdings Job Vacancies – 13 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:16.882Z"
         }
       ]
     }
