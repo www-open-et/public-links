@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 806,
+      "next_id": 807,
       "links": [
         {
           "id": 1,
@@ -8054,6 +8054,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:40.401Z"
+        },
+        {
+          "id": 806,
+          "code": "0806",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EEroBHEctX-hr-and-administrative-supervisor",
+          "url_hash": "097eb2df9cb082e421b6692554b1106e2ff13a572d3a70ecb222d58dffd9a863",
+          "title": "HR and Administrative Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:40.496Z"
         }
       ]
     }
