@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 596,
+      "next_id": 597,
       "links": [
         {
           "id": 1,
@@ -5954,6 +5954,16 @@
           "title": "Machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:25.822Z"
+        },
+        {
+          "id": 596,
+          "code": "0596",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6Gw292soeG-laboratory-technician",
+          "url_hash": "5f22ac01735e6b88d15e7384a05f2c58e130154737ce64f8398dedd1edc9a38c",
+          "title": "Laboratory Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:25.894Z"
         }
       ]
     }
