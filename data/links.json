@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1312,
+      "next_id": 1313,
       "links": [
         {
           "id": 1,
@@ -13114,6 +13114,16 @@
           "title": "Credit Risk and Portfolio Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:25.311Z"
+        },
+        {
+          "id": 1312,
+          "code": "1312",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Y9p8GVFaSJ-welder",
+          "url_hash": "3a6e98ded9cd889233d649868f030862ca5790b069a101b0e8864244ba567cd5",
+          "title": "Welder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:25.402Z"
         }
       ]
     }
