@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 587,
+      "next_id": 588,
       "links": [
         {
           "id": 1,
@@ -5864,6 +5864,16 @@
           "title": "Transformation Project Manager & Executive Advisor to the CEO",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:25.281Z"
+        },
+        {
+          "id": 587,
+          "code": "0587",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5lefTSzpvV-officer-for-canadas-engagement-with-the-african-union",
+          "url_hash": "e9c3e35f3da3eda36b651fac4b570c256602c861089e74797e7e1b571b40d214",
+          "title": "Officer for Canada’s Engagement with the African Union",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:25.347Z"
         }
       ]
     }
