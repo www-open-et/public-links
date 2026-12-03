@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 611,
+      "next_id": 612,
       "links": [
         {
           "id": 1,
@@ -6104,6 +6104,16 @@
           "title": "Product Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:26.820Z"
+        },
+        {
+          "id": 611,
+          "code": "0611",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6kSeBmPhkd-invitation-to-bid-supply-and-delivery-of-gabion-stone-construction-materials-wera-sire-and-kalu-woredas",
+          "url_hash": "6f7865464e609eb0efdd03bbe3b2c922637688e265e7f57f355de28333275591",
+          "title": "Invitation to Bid  Supply and Delivery of Gabion Stone & Construction Materials: Wera, Sire, and Kal",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:26.895Z"
         }
       ]
     }
