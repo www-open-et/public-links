@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1986,
+      "next_id": 1987,
       "links": [
         {
           "id": 1,
@@ -19854,6 +19854,16 @@
           "title": "Legal aid Focal Person for Harar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:46.506Z"
+        },
+        {
+          "id": 1986,
+          "code": "1986",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/w21ukR2Axw-senior-accountant-female",
+          "url_hash": "2cf3ed99fda79feccdc9707ce4b73d49d4cd4a7c53d1ccdf1e460f0baeded10f",
+          "title": "Senior Accountant (Female)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:46.621Z"
         }
       ]
     }
