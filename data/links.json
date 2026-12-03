@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1994,
+      "next_id": 1995,
       "links": [
         {
           "id": 1,
@@ -19934,6 +19934,16 @@
           "title": "Afan Oromo Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:47.617Z"
+        },
+        {
+          "id": 1994,
+          "code": "1994",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wOk4wdw60s-asst-manager-maintenance-planning-asset-care",
+          "url_hash": "43e9e6d4ecf1c15bf006dadb77311ac027963b00f7fd79e735c78819a238f031",
+          "title": "Asst. Manager- Maintenance Planning & Asset care",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:47.753Z"
         }
       ]
     }
