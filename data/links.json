@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1675,
+      "next_id": 1676,
       "links": [
         {
           "id": 1,
@@ -16744,6 +16744,16 @@
           "title": "Junior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:06.865Z"
+        },
+        {
+          "id": 1675,
+          "code": "1675",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kqki1uHyun-junior-banking-business-officer",
+          "url_hash": "41eab3c49ad5ef938d973941ae2667c07289eb1c2aa87fa59a301ccf26f8d67c",
+          "title": "Junior Banking Business Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:06.985Z"
         }
       ]
     }
