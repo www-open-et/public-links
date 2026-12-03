@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2073,
+      "next_id": 2074,
       "links": [
         {
           "id": 1,
@@ -20724,6 +20724,16 @@
           "title": "Chief Technology Officer (CTO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:01.074Z"
+        },
+        {
+          "id": 2073,
+          "code": "2073",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/z25yiCqjTb-hr-secretary",
+          "url_hash": "b528455668b8bf012fb91aceac70a1674f1dfdfb9e9da9eb9c1bf9ea925b7afc",
+          "title": "HR Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:01.202Z"
         }
       ]
     }
