@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2425,
+      "next_id": 2426,
       "links": [
         {
           "id": 1,
@@ -24244,6 +24244,16 @@
           "title": "Invitation for Consultancy Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:53.724Z"
+        },
+        {
+          "id": 2425,
+          "code": "2425",
+          "business": "kbjobs",
+          "url": "https://www.wfp.org/",
+          "url_hash": "df1cb4afb97d9932e9de7927c2fe49e04999982096e70b0814cc0c70c1c7ec42",
+          "title": "Logistics Officer (Workshop & Spare Parts Store Manager), CST 1, Adama, Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:53.881Z"
         }
       ]
     }
