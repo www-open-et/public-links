@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 449,
+      "next_id": 450,
       "links": [
         {
           "id": 1,
@@ -4484,6 +4484,16 @@
           "title": "Import and Export Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:17.142Z"
+        },
+        {
+          "id": 449,
+          "code": "0449",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0R3xqTHZaJ-senior-mechanic",
+          "url_hash": "8b869392199548329c1fae5767a8af1c894a5707bf612db114401d4688a334ba",
+          "title": "Senior mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:17.192Z"
         }
       ]
     }
