@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 726,
+      "next_id": 727,
       "links": [
         {
           "id": 1,
@@ -7254,6 +7254,16 @@
           "title": "Health Systems Strengthening Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:34.571Z"
+        },
+        {
+          "id": 726,
+          "code": "0726",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/B0hygNvGPb-graphic-designer-digital-content-designer",
+          "url_hash": "114b957205a7cbb86bf0f308f257e66b07ee5afbc69b5799b0d2f0262ce3ec0c",
+          "title": "Graphic Designer & Digital Content Designer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:34.638Z"
         }
       ]
     }
