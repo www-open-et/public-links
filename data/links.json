@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1612,
+      "next_id": 1613,
       "links": [
         {
           "id": 1,
@@ -16114,6 +16114,16 @@
           "title": "Senior Executive-Procurement",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:58.704Z"
+        },
+        {
+          "id": 1612,
+          "code": "1612",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ijXDSIOzuT-general-maintenance",
+          "url_hash": "f041be65506ee82115768da8b9532dd3e147efcd1953be7988f71f2cf9ee8168",
+          "title": "General Maintenance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:58.831Z"
         }
       ]
     }
