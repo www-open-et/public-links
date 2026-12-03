@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1441,
+      "next_id": 1442,
       "links": [
         {
           "id": 1,
@@ -14404,6 +14404,16 @@
           "title": "Senior Mobile App Developer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:39.044Z"
+        },
+        {
+          "id": 1441,
+          "code": "1441",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cZsOL31x2T-cluster-coordinator",
+          "url_hash": "425e2350cd33cafcec538ca53250ebc4c99b67b9df6e77f25f773abda7ff9e98",
+          "title": "Cluster Coordinator - Sodo",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:39.146Z"
         }
       ]
     }
