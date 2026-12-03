@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1664,
+      "next_id": 1665,
       "links": [
         {
           "id": 1,
@@ -16634,6 +16634,16 @@
           "title": "Faith Engagement Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:05.497Z"
+        },
+        {
+          "id": 1664,
+          "code": "1664",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kNuufCHn5U-equipment-maintenance-officer",
+          "url_hash": "ed42306c58054bde4718405009fbb7a80690d33e9dd44b26131693aa229ad830",
+          "title": "Equipment Maintenance officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:05.617Z"
         }
       ]
     }
