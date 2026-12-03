@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 448,
+      "next_id": 449,
       "links": [
         {
           "id": 1,
@@ -4474,6 +4474,16 @@
           "title": "Clinical Nurse Department: Health & Nutrition",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:17.088Z"
+        },
+        {
+          "id": 448,
+          "code": "0448",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0MsfBXRvB7-import-and-export-department-manager",
+          "url_hash": "69a8e5cb94bf4582a862c1fc3479d85fd1dba98d9edc26ee0fa4bd16fd0578c8",
+          "title": "Import and Export Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:17.142Z"
         }
       ]
     }
