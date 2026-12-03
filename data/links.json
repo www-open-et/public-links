@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 953,
+      "next_id": 954,
       "links": [
         {
           "id": 1,
@@ -9524,6 +9524,16 @@
           "title": "Regional TA for Gavi TCA project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:52.452Z"
+        },
+        {
+          "id": 953,
+          "code": "0953",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JtpNiFzQPr-it-training-officer",
+          "url_hash": "5fec5a8dbff306347917fa39eb5fc356de27d6d8400361340a4b6520cf6c92bf",
+          "title": "IT & Training Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:52.527Z"
         }
       ]
     }
