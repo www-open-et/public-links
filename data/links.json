@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1154,
+      "next_id": 1155,
       "links": [
         {
           "id": 1,
@@ -11534,6 +11534,16 @@
           "title": "Senior cost and Budget  head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:09.734Z"
+        },
+        {
+          "id": 1154,
+          "code": "1154",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/S34fKtTxD1-creative-and-digital-marketing-supervisor",
+          "url_hash": "c66be675c10890a47c7ebb1a7430ce846c586c9c39e48c9290cafaec8c1c1520",
+          "title": "Creative and Digital Marketing Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:09.823Z"
         }
       ]
     }
