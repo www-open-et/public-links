@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1947,
+      "next_id": 1948,
       "links": [
         {
           "id": 1,
@@ -19464,6 +19464,16 @@
           "title": "Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:41.201Z"
+        },
+        {
+          "id": 1947,
+          "code": "1947",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uyths424jS-data-protection-officer-dpo",
+          "url_hash": "52aa6005ee4e3789039b4c6b0a29ae3a3d3ed233bd4fab958db585dc5f7bbe7c",
+          "title": "Data Protection Officer (DPO)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:41.325Z"
         }
       ]
     }
