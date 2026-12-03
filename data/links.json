@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 745,
+      "next_id": 746,
       "links": [
         {
           "id": 1,
@@ -7444,6 +7444,16 @@
           "title": "Production and Technique Operation Planning and Controlling Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:35.900Z"
+        },
+        {
+          "id": 745,
+          "code": "0745",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/C1JJBZP2JS-branch-manager-ii",
+          "url_hash": "7d746d01cef6062bd7afeb0982523f3813a43175d9fa4fc151376d283f988eac",
+          "title": "Branch Manager-II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:35.970Z"
         }
       ]
     }
