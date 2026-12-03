@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 630,
+      "next_id": 631,
       "links": [
         {
           "id": 1,
@@ -6294,6 +6294,16 @@
           "title": "Nursing Technical Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:28.043Z"
+        },
+        {
+          "id": 630,
+          "code": "0630",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7WRHDIcf2O-environmental-health-expert",
+          "url_hash": "ee25f8a4d67800f196dd280f1b06509e7581912d117e6c0c87b27cacb25e1cb9",
+          "title": "Environmental Health Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:28.127Z"
         }
       ]
     }
