@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 457,
+      "next_id": 458,
       "links": [
         {
           "id": 1,
@@ -4564,6 +4564,16 @@
           "title": "Office Enginer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:17.594Z"
+        },
+        {
+          "id": 457,
+          "code": "0457",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0i2r09tlkq-sr-electrical-engineer-ii",
+          "url_hash": "c935b4f8a3fcc22d883b6ab98ccd592d042ca5651ad8bc8ced5f105fdde70123",
+          "title": "Sr. Electrical Engineer -II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:17.662Z"
         }
       ]
     }
