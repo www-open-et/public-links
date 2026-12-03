@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1403,
+      "next_id": 1404,
       "links": [
         {
           "id": 1,
@@ -14024,6 +14024,16 @@
           "title": "Junior Accountant - Junior Account Payable P2P",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:34.858Z"
+        },
+        {
+          "id": 1403,
+          "code": "1403",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bHQ16gWTWt-midwife",
+          "url_hash": "ccc2986b013aed25c98d82668c19ff9883da20598e6394aaae1e099c37ba1549",
+          "title": "Midwife",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:34.969Z"
         }
       ]
     }
