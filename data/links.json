@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1905,
+      "next_id": 1906,
       "links": [
         {
           "id": 1,
@@ -19044,6 +19044,16 @@
           "title": "Health Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:35.646Z"
+        },
+        {
+          "id": 1905,
+          "code": "1905",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/t4BbQIAxYT-digital-officer",
+          "url_hash": "6a36f726cb4f53ca908113ed21c2d8ff22c8babd21a6e536eac9c9cef8139266",
+          "title": "Digital Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:35.771Z"
         }
       ]
     }
