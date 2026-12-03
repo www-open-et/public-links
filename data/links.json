@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1458,
+      "next_id": 1459,
       "links": [
         {
           "id": 1,
@@ -14574,6 +14574,16 @@
           "title": "የሪል እስቴት ልማት፣ ፕሮጀክት ማኔጅመንትና ሽያጭ ኃላፊ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:40.960Z"
+        },
+        {
+          "id": 1458,
+          "code": "1458",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dCZbMKyClz-executive-key-accounts",
+          "url_hash": "7e969cdc2f856d52cd5aece44d903cb8ff950e697b95b194cd882a7830de15fa",
+          "title": "Executive - Key Accounts",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:41.078Z"
         }
       ]
     }
