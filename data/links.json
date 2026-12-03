@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 511,
+      "next_id": 512,
       "links": [
         {
           "id": 1,
@@ -5104,6 +5104,16 @@
           "title": "Area Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:20.658Z"
+        },
+        {
+          "id": 511,
+          "code": "0511",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2n7dBr9wH1-finance-supervisor",
+          "url_hash": "9e9d5259a0b434619dd7423d2f6f56935f13818b483b31683e551547e8509c50",
+          "title": "Finance supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:20.715Z"
         }
       ]
     }
