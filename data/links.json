@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1815,
+      "next_id": 1816,
       "links": [
         {
           "id": 1,
@@ -18144,6 +18144,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:23.969Z"
+        },
+        {
+          "id": 1815,
+          "code": "1815",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pqjjDYA0gF-junior-mechanic",
+          "url_hash": "470bde2f3e3ca3cde5d10499b77c63d1486412d1a2d72adb352580ee2c28ea12",
+          "title": "Junior Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:24.096Z"
         }
       ]
     }
