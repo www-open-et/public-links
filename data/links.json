@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1306,
+      "next_id": 1307,
       "links": [
         {
           "id": 1,
@@ -13054,6 +13054,16 @@
           "title": "COMMUNITY PROGRAMME AND FINANCE SUPPORT OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:24.748Z"
+        },
+        {
+          "id": 1306,
+          "code": "1306",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XseUz2X8EV-data-collector",
+          "url_hash": "f2fc3a22b269bd450df14b62d39a3c840f4c06f34c83403075c743137fd0be90",
+          "title": "Data Collector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:24.840Z"
         }
       ]
     }
