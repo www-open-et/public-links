@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 410,
+      "next_id": 411,
       "links": [
         {
           "id": 1,
@@ -4094,6 +4094,16 @@
           "title": "Service Quality Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.102Z"
+        },
+        {
+          "id": 410,
+          "code": "0410",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/social-worker-0ec6f5e6",
+          "url_hash": "6635ca3a1d7c4d78ae852e04640150ca09cee06225c2a2a9308ef085e30ae90e",
+          "title": "Social Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.151Z"
         }
       ]
     }
