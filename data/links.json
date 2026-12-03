@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 644,
+      "next_id": 645,
       "links": [
         {
           "id": 1,
@@ -6434,6 +6434,16 @@
           "title": "Automotive Maintenance Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:29.002Z"
+        },
+        {
+          "id": 644,
+          "code": "0644",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/80LkCS4j6i-construction-auditor",
+          "url_hash": "300c351edbc8dff546cfded937da3011113f9adfbb5a23152884a4b7a2e24678",
+          "title": "Construction Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:29.066Z"
         }
       ]
     }
