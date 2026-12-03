@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1852,
+      "next_id": 1853,
       "links": [
         {
           "id": 1,
@@ -18514,6 +18514,16 @@
           "title": "Warehouse Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:28.680Z"
+        },
+        {
+          "id": 1852,
+          "code": "1852",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/r4QERAb3Jc-mhpss-coordinator",
+          "url_hash": "86bbf40cc430af07f8bcc9d96fa26c30373cce1c3475dac1a99bd4c314c63e4d",
+          "title": "MHPSS Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:28.825Z"
         }
       ]
     }
