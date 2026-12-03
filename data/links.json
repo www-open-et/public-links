@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2269,
+      "next_id": 2270,
       "links": [
         {
           "id": 1,
@@ -22684,6 +22684,16 @@
           "title": "Driver – 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:28.662Z"
+        },
+        {
+          "id": 2269,
+          "code": "2269",
+          "business": "kbjobs",
+          "url": "https://jobs.smartrecruiters.com/SNV/744000162751610-deputy-project-manager-horti-life-green-growth-project?oga=true",
+          "url_hash": "670a3dafad4c62ad803ed539b854a2874d011df5b71c72adac959f459a9072c2",
+          "title": "Deputy Project Manager – Horti-LIFE Green Growth Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:28.801Z"
         }
       ]
     }
