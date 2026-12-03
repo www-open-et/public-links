@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 978,
+      "next_id": 979,
       "links": [
         {
           "id": 1,
@@ -9774,6 +9774,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:54.408Z"
+        },
+        {
+          "id": 978,
+          "code": "0978",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KbIAp0lNjD-senior-architectural-engineer",
+          "url_hash": "053ed7e464f0f90f2e5a1cfe9488aa3b667420877f405fc4efb8e1bf00c2d590",
+          "title": "Senior Architectural Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:54.480Z"
         }
       ]
     }
