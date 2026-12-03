@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2106,
+      "next_id": 2107,
       "links": [
         {
           "id": 1,
@@ -21054,6 +21054,16 @@
           "title": "Deputy General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:05.667Z"
+        },
+        {
+          "id": 2106,
+          "code": "2106",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zxRspKRyBX-inclusion-safeguarding-and-accountability-officer-project-officer",
+          "url_hash": "b69af3eba7174fca3b6946606aabe2dd6a56e0531c548112184e4ea5428e3d5e",
+          "title": "Inclusion, Safeguarding and Accountability Officer (Project Officer)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:05.809Z"
         }
       ]
     }
