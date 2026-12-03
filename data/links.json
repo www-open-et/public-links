@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1179,
+      "next_id": 1180,
       "links": [
         {
           "id": 1,
@@ -11784,6 +11784,16 @@
           "title": "Project Coordinator – Human Resources for Health (HRH) Development System Strengthening project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:12.152Z"
+        },
+        {
+          "id": 1179,
+          "code": "1179",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/T2ngWGavXc-sales-analyst",
+          "url_hash": "bb8a86c1c48e0b5c4abd2c785abe7173ced36d6909701b28f52d8d38b400ef19",
+          "title": "Sales Analyst",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:12.242Z"
         }
       ]
     }
