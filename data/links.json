@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2332,
+      "next_id": 2333,
       "links": [
         {
           "id": 1,
@@ -23314,6 +23314,16 @@
           "title": "Marketing & Catering Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:37.827Z"
+        },
+        {
+          "id": 2332,
+          "code": "2332",
+          "business": "kbjobs",
+          "url": "https://talent.sage.hr/jobs/45483dd4-0e2a-44ca-9f03-c6299f1629bb",
+          "url_hash": "49e95418615ce1eb73763ef64cb83dafe96cd1feaf1688ef1287e5974983b79c",
+          "title": "Clinical Program Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:37.959Z"
         }
       ]
     }
