@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1329,
+      "next_id": 1330,
       "links": [
         {
           "id": 1,
@@ -13284,6 +13284,16 @@
           "title": "Tsehai Young Leaders Fellowship — Paid",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:27.062Z"
+        },
+        {
+          "id": 1329,
+          "code": "1329",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Yl85OBqra4-chemistry-laboratory-professional",
+          "url_hash": "f6d57eec41838a2ae2bc2df1b7b1fc0b95564b5fb098b86e6dcfe67452cb3e39",
+          "title": "Chemistry Laboratory Professional",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:27.158Z"
         }
       ]
     }
