@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1469,
+      "next_id": 1470,
       "links": [
         {
           "id": 1,
@@ -14684,6 +14684,16 @@
           "title": "FCSP Officer, Livelihood (Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:42.190Z"
+        },
+        {
+          "id": 1469,
+          "code": "1469",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dZgISbx0WS-social-worker-and-psychosocial-support-officer",
+          "url_hash": "89d8cece0afd66188c987a2ac6cd96326af170201ef1dd7a0660de0cc8a6eb9c",
+          "title": "SOCIAL WORKER AND PSYCHOSOCIAL SUPPORT OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:42.296Z"
         }
       ]
     }
