@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2080,
+      "next_id": 2081,
       "links": [
         {
           "id": 1,
@@ -20794,6 +20794,16 @@
           "title": "Store Keeper I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:02.090Z"
+        },
+        {
+          "id": 2080,
+          "code": "2080",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zF3JABUyWp-senior-agricultural-engineer",
+          "url_hash": "4f3c3f8b4bc42b6dd97919d85e1f64e1ea9d1a0200d9a1ce8140efb9d40bf6fb",
+          "title": "Senior Agricultural Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:02.220Z"
         }
       ]
     }
