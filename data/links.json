@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 934,
+      "next_id": 935,
       "links": [
         {
           "id": 1,
@@ -9334,6 +9334,16 @@
           "title": "Fleet Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:51.023Z"
+        },
+        {
+          "id": 934,
+          "code": "0934",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/J1QN2BgozS-accountant",
+          "url_hash": "b227e4d4e1916b2a31277e60529c40c81ca55cb20d4ff21be0f0bcc19c9c5e59",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:51.101Z"
         }
       ]
     }
