@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1412,
+      "next_id": 1413,
       "links": [
         {
           "id": 1,
@@ -14114,6 +14114,16 @@
           "title": "TECH & INNOVATION LEAD",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:35.864Z"
+        },
+        {
+          "id": 1412,
+          "code": "1412",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bhn3qCBrrZ-senior-marketing-and-tender-officer",
+          "url_hash": "bef3ca303dae50743b41dff8d6e00a2cf27e15c76d4564368614661e5478d2ec",
+          "title": "Senior Marketing and Tender Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:35.978Z"
         }
       ]
     }
