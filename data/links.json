@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 597,
+      "next_id": 598,
       "links": [
         {
           "id": 1,
@@ -5964,6 +5964,16 @@
           "title": "Laboratory Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:25.894Z"
+        },
+        {
+          "id": 597,
+          "code": "0597",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6H2fsQGzah-consultancy-services-for-translation-of-the-empowering-selam-comic-book",
+          "url_hash": "12c7fb86f295faca3afbc4b4a852043d31bd365d696e963000efd37e58e407d6",
+          "title": "Consultancy Services for Translation of the “Empowering Selam” Comic Book",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:25.952Z"
         }
       ]
     }
