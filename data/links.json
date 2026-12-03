@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 368,
+      "next_id": 369,
       "links": [
         {
           "id": 1,
@@ -3674,6 +3674,16 @@
           "title": "Principal Attorney and Branch Manager Positions 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:13.044Z"
+        },
+        {
+          "id": 368,
+          "code": "0368",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/principal-datacenter-officer-381195b3",
+          "url_hash": "e566a1c1243a1d3ec6831a9cad28e109b19e12f37924473d2d706050855bef4f",
+          "title": "Principal Datacenter Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:13.098Z"
         }
       ]
     }
