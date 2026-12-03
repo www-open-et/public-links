@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1703,
+      "next_id": 1704,
       "links": [
         {
           "id": 1,
@@ -17024,6 +17024,16 @@
           "title": "Biomedical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:10.180Z"
+        },
+        {
+          "id": 1703,
+          "code": "1703",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lenm8cZU79-solar-technician",
+          "url_hash": "9c71865a43fec8fb9384805803eb2a8d030b7542587620e6c9cc1d5772ec3d50",
+          "title": "Solar Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:10.293Z"
         }
       ]
     }
