@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1351,
+      "next_id": 1352,
       "links": [
         {
           "id": 1,
@@ -13504,6 +13504,16 @@
           "title": "Senior IT Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:29.326Z"
+        },
+        {
+          "id": 1351,
+          "code": "1351",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZUgcABIfNq-sales-consultant",
+          "url_hash": "c9ae1bb18bceb308372fb4607247593fd49869c678945f8e6462c905c3dcb33e",
+          "title": "Sales Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:29.437Z"
         }
       ]
     }
