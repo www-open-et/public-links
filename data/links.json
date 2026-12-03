@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2,
+      "next_id": 3,
       "links": [
         {
           "id": 1,
@@ -14,6 +14,16 @@
           "title": "Material Laboratory Technician Level I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.149Z"
+        },
+        {
+          "id": 2,
+          "code": "0002",
+          "business": "kbjobs",
+          "url": "http://196.189.151.126/open-vacancies/",
+          "url_hash": "0f1780933ddbecaf1cd6cc6d97a8e2818fda068d13fc638949a15b54a3777b79",
+          "title": "ECWC - 9 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.169Z"
         }
       ]
     }
