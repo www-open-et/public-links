@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1064,
+      "next_id": 1065,
       "links": [
         {
           "id": 1,
@@ -10634,6 +10634,16 @@
           "title": "Senior Site Engineer - ASSEGA Construction",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:01.610Z"
+        },
+        {
+          "id": 1064,
+          "code": "1064",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OK0i82buiZ-projects-engineering-coordinator",
+          "url_hash": "fc95e4bb03613b8b66e054642540928bc20dc70605228a16fdf090ee9a6a607c",
+          "title": "Projects & Engineering Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:01.702Z"
         }
       ]
     }
