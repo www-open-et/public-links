@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 947,
+      "next_id": 948,
       "links": [
         {
           "id": 1,
@@ -9464,6 +9464,16 @@
           "title": "Senior Quantity Surveyor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:52.000Z"
+        },
+        {
+          "id": 947,
+          "code": "0947",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JhLZIzjCMV-multi-sectoral-coordinator-district-level-1",
+          "url_hash": "d50ebc434f8d8822de753cb1385ed25d0e4ab1e57b25c8456abd46d5f1407147",
+          "title": "Multi-Sectoral Coordinator, District Level 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:52.077Z"
         }
       ]
     }
