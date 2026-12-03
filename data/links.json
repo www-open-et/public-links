@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1781,
+      "next_id": 1782,
       "links": [
         {
           "id": 1,
@@ -17804,6 +17804,16 @@
           "title": "Protection Team Leader",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:19.547Z"
+        },
+        {
+          "id": 1781,
+          "code": "1781",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/odwrqAtyAL-monitoring-evaluation-me-manager",
+          "url_hash": "c95aac71b0445a410b99080c1635b472c317f61aa0d57cb68f0ce01ab5653cee",
+          "title": "Monitoring & Evaluation (M&E) Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:19.672Z"
         }
       ]
     }
