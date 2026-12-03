@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 638,
+      "next_id": 639,
       "links": [
         {
           "id": 1,
@@ -6374,6 +6374,16 @@
           "title": "Medical Doctor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:28.631Z"
+        },
+        {
+          "id": 638,
+          "code": "0638",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7s2KoMLfdk-lead-data-engineer",
+          "url_hash": "fead3d74405e333b265b5b6042c841f47a1121562f317fb4ad9ef2e86c147587",
+          "title": "Lead Data Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:28.698Z"
         }
       ]
     }
