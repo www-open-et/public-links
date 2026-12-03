@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2367,
+      "next_id": 2368,
       "links": [
         {
           "id": 1,
@@ -23664,6 +23664,16 @@
           "title": "Multi-Sectoral Coordinator, District Level 1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:43.187Z"
+        },
+        {
+          "id": 2367,
+          "code": "2367",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Afar-Ethiopia/Social-Worker_JR53667-1",
+          "url_hash": "e9ad67c87a4548a777d8213c154ce6f099967d497b15fe4ee6dd0e69d1cc81de",
+          "title": "Social Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:43.343Z"
         }
       ]
     }
