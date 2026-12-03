@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1037,
+      "next_id": 1038,
       "links": [
         {
           "id": 1,
@@ -10364,6 +10364,16 @@
           "title": "SHELTER CARE ASSISTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:59.258Z"
+        },
+        {
+          "id": 1037,
+          "code": "1037",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NAlIv0PnP3-tvet-vice-dean",
+          "url_hash": "5ad4bcf4e3ad4a7cb6698604d12f8eff4b22cc8794e210eb1135ff21a4ecd3e1",
+          "title": "TVET Vice Dean",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:59.334Z"
         }
       ]
     }
