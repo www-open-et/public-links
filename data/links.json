@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1850,
+      "next_id": 1851,
       "links": [
         {
           "id": 1,
@@ -18494,6 +18494,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:28.426Z"
+        },
+        {
+          "id": 1850,
+          "code": "1850",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/r3Oe9iQ5tV-forklift-operator",
+          "url_hash": "f65c7950570c3c79034234c5c6e60dff10cbfbe974b1cd13fc957645995b3299",
+          "title": "Forklift Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:28.555Z"
         }
       ]
     }
