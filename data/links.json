@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1828,
+      "next_id": 1829,
       "links": [
         {
           "id": 1,
@@ -18274,6 +18274,16 @@
           "title": "Accountant- Treasury",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:25.589Z"
+        },
+        {
+          "id": 1828,
+          "code": "1828",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qIu9WMrNOL-pre-recorded-video-teachers",
+          "url_hash": "bf64a540926cf07b0a147f0309738bac6e0c7a0e5b39e4806f9df555c706a7ff",
+          "title": "Pre-Recorded Video Teachers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:25.724Z"
         }
       ]
     }
