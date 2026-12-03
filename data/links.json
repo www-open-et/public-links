@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1208,
+      "next_id": 1209,
       "links": [
         {
           "id": 1,
@@ -12074,6 +12074,16 @@
           "title": "Graduate Trainee Program (Local) – Finance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:14.969Z"
+        },
+        {
+          "id": 1208,
+          "code": "1208",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UO283Go0Ei-junior-sales",
+          "url_hash": "4e6988614fc111ddd5da3aa55eb94885a3495c9c775b172f3969e551a35f86b1",
+          "title": "Junior Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:15.061Z"
         }
       ]
     }
