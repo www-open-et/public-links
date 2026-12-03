@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1282,
+      "next_id": 1283,
       "links": [
         {
           "id": 1,
@@ -12814,6 +12814,16 @@
           "title": "Junior Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:22.373Z"
+        },
+        {
+          "id": 1282,
+          "code": "1282",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WvxURmQciZ-mhpss-officer",
+          "url_hash": "bf98c7b324d510bd48c31840f1897bc205bdbe038bc067eef603e27c5183db9c",
+          "title": "MHPSS Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:22.468Z"
         }
       ]
     }
