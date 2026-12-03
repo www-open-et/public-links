@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 786,
+      "next_id": 787,
       "links": [
         {
           "id": 1,
@@ -7854,6 +7854,16 @@
           "title": "Customer Relationship / Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:38.899Z"
+        },
+        {
+          "id": 786,
+          "code": "0786",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DtkUzHv715-senior-accountant",
+          "url_hash": "e192cb2d845c99faee6b4a27b941cb00e9f6efbd584717b707787ceed4e89cc1",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:38.975Z"
         }
       ]
     }
