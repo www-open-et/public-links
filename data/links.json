@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 261,
+      "next_id": 262,
       "links": [
         {
           "id": 1,
@@ -2604,6 +2604,16 @@
           "title": "Electrical Graduate Trainee",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.275Z"
+        },
+        {
+          "id": 261,
+          "code": "0261",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/elon-academy-job-vacancy-2026-4-positions-7f0530d3",
+          "url_hash": "13612bb6e6192ceda5686527259e5e936b3155879a94f15f35632935ec591693",
+          "title": "Elon Academy Job Vacancy 2026 (4 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.316Z"
         }
       ]
     }
