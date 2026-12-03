@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1431,
+      "next_id": 1432,
       "links": [
         {
           "id": 1,
@@ -14304,6 +14304,16 @@
           "title": "Accountant ( English Language is mandatory)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:37.945Z"
+        },
+        {
+          "id": 1431,
+          "code": "1431",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cIKySMhyQM-heavy-truck-driver",
+          "url_hash": "848826450f5b824460089711e379c6e353df7ee889207c5b551e54cd0c861f9c",
+          "title": "Heavy Truck Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:38.053Z"
         }
       ]
     }
