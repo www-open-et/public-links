@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1106,
+      "next_id": 1107,
       "links": [
         {
           "id": 1,
@@ -11054,6 +11054,16 @@
           "title": "Senior Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:05.419Z"
+        },
+        {
+          "id": 1106,
+          "code": "1106",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Q76hsNeAIU-finance-manager",
+          "url_hash": "e139b3382a21646b98a35eb4083494b4c59a4c2a8abfd5d02f03bef43f6e21a0",
+          "title": "FINANCE MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:05.503Z"
         }
       ]
     }
