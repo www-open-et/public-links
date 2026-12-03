@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1260,
+      "next_id": 1261,
       "links": [
         {
           "id": 1,
@@ -12594,6 +12594,16 @@
           "title": "Animal Feed Area sales coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:20.128Z"
+        },
+        {
+          "id": 1260,
+          "code": "1260",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/W8eqPXwz9F-regional-immunization-his-specialist-consultant",
+          "url_hash": "e5d093cf36825a88b8ca9f6bd16e36cb158029bc88fe7fc166ae9101b23f7c2c",
+          "title": "Regional Immunization HIS specialist – Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:20.238Z"
         }
       ]
     }
