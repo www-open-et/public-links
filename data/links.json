@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 465,
+      "next_id": 466,
       "links": [
         {
           "id": 1,
@@ -4644,6 +4644,16 @@
           "title": "Senior Auto Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.037Z"
+        },
+        {
+          "id": 465,
+          "code": "0465",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0zsl9o1n7U-senior-expert-finance-and-accounts",
+          "url_hash": "bdae2ffdb0adbf97db16d4a7ac1388140867675c11cef024a3cd4d5df1238309",
+          "title": "SENIOR EXPERT FINANCE AND ACCOUNTS",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.090Z"
         }
       ]
     }
