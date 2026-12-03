@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 881,
+      "next_id": 882,
       "links": [
         {
           "id": 1,
@@ -8804,6 +8804,16 @@
           "title": "REINTEGRATION OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:46.223Z"
+        },
+        {
+          "id": 881,
+          "code": "0881",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/H2LbFojezJ-clinical-program-coordinator",
+          "url_hash": "52d3899c3baac690d94f5e2fa7628b0c7b0bd437ff4c0767e0675ba61f0014ff",
+          "title": "Clinical Program Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:46.306Z"
         }
       ]
     }
