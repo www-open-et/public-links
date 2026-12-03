@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1029,
+      "next_id": 1030,
       "links": [
         {
           "id": 1,
@@ -10284,6 +10284,16 @@
           "title": "Merchandizing Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:58.580Z"
+        },
+        {
+          "id": 1029,
+          "code": "1029",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MtXeaPIsww-sales-consultant",
+          "url_hash": "974e66b85d344b9d5f21b84ed741bf49d6cbccd74d8754e7d614f8255eecf853",
+          "title": "Sales Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:58.666Z"
         }
       ]
     }
