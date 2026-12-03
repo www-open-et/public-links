@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2340,
+      "next_id": 2341,
       "links": [
         {
           "id": 1,
@@ -23394,6 +23394,16 @@
           "title": "Women Protection and Empowerment (WPE) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:39.001Z"
+        },
+        {
+          "id": 2340,
+          "code": "2340",
+          "business": "kbjobs",
+          "url": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Women-Protection-and-Empowerment-Officer_JR00005873",
+          "url_hash": "e3aaf4f477ce345c30ab270402a97c8547f53c9992748520d0a5dc1d8d5fdf7b",
+          "title": "Women Protection and Empowerment (WPE) Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:39.161Z"
         }
       ]
     }
