@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 90,
+      "next_id": 91,
       "links": [
         {
           "id": 1,
@@ -894,6 +894,16 @@
           "title": "Invitation for Consultancy Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:01.640Z"
+        },
+        {
+          "id": 90,
+          "code": "0090",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/document/d/1ZMgYVu9JaAF1WqQGj_7pBVUZv0Amkklj/edit?usp=sharing&ouid=100196715550210544788&rtpof=true&sd=true",
+          "url_hash": "baa3a9fb8431e6ba98629f0351edb7a5a463d5e0ae9db5b1d2ded58699553a7e",
+          "title": "Call for freelance consultants to write business plans for seed multipliers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:01.677Z"
         }
       ]
     }
