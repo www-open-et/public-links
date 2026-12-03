@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1328,
+      "next_id": 1329,
       "links": [
         {
           "id": 1,
@@ -13274,6 +13274,16 @@
           "title": "Receptionist – 3 Positions (for Kazanchis and Kilinto IPDC Branches)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:26.970Z"
+        },
+        {
+          "id": 1328,
+          "code": "1328",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Yiy6M8yKLF-tsehai-young-leaders-fellowship-paid",
+          "url_hash": "36918cdc413536cdd8e2cca4b9db89abbca69879dd0909bf52331d545535e754",
+          "title": "Tsehai Young Leaders Fellowship — Paid",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:27.062Z"
         }
       ]
     }
