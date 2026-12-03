@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 992,
+      "next_id": 993,
       "links": [
         {
           "id": 1,
@@ -9914,6 +9914,16 @@
           "title": "Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:55.560Z"
+        },
+        {
+          "id": 992,
+          "code": "0992",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LEbFxiu1WT-store-keeper",
+          "url_hash": "2d83f50d11dfa3605fdd0d23ab2300086a74d47f5ef9b35b05e2fd2a77dd8c57",
+          "title": "Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:55.640Z"
         }
       ]
     }
