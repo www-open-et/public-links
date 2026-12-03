@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 484,
+      "next_id": 485,
       "links": [
         {
           "id": 1,
@@ -4834,6 +4834,16 @@
           "title": "Cluster Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:19.080Z"
+        },
+        {
+          "id": 484,
+          "code": "0484",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1jfKyrsDDD-marketing-manager",
+          "url_hash": "22058b6285fc7d0d58e1acb8d77f0251daf22c6a6d5fa548e409a69b68e35d6c",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:19.144Z"
         }
       ]
     }
