@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2060,
+      "next_id": 2061,
       "links": [
         {
           "id": 1,
@@ -20594,6 +20594,16 @@
           "title": "Human Resource  Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:59.317Z"
+        },
+        {
+          "id": 2060,
+          "code": "2060",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ydOXzUWNjo-deputy-operations-manager",
+          "url_hash": "b43c378dc73279a7c7c2f6531cc9c668dcb8f197c0fc31fa798a01bb3468f31e",
+          "title": "Deputy Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:59.444Z"
         }
       ]
     }
