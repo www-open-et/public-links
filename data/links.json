@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2094,
+      "next_id": 2095,
       "links": [
         {
           "id": 1,
@@ -20934,6 +20934,16 @@
           "title": "Fleet Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:04.025Z"
+        },
+        {
+          "id": 2094,
+          "code": "2094",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zaTFPE6xh1-junior-real-estate-sales-agent",
+          "url_hash": "19c5b424a6c44802fad99fb47065a52aeda300483d610520ddd628e789024a1b",
+          "title": "Junior Real Estate Sales Agent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:04.163Z"
         }
       ]
     }
