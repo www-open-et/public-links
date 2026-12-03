@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1416,
+      "next_id": 1417,
       "links": [
         {
           "id": 1,
@@ -14154,6 +14154,16 @@
           "title": "Social worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:36.328Z"
+        },
+        {
+          "id": 1416,
+          "code": "1416",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/brpbRDKdph-auditor",
+          "url_hash": "28ca01ce8ea37ebb2bdb463f4fcc4cc1c9d7f07055a184e03de60e4ccaa9270a",
+          "title": "Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:36.430Z"
         }
       ]
     }
