@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1846,
+      "next_id": 1847,
       "links": [
         {
           "id": 1,
@@ -18454,6 +18454,16 @@
           "title": "Accountant – ERP/POS System Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:27.923Z"
+        },
+        {
+          "id": 1846,
+          "code": "1846",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qvaF6zXbOv-accountant",
+          "url_hash": "f529cb045fed4f6cda91d6b1ce440ff56c0839e8dc024d9648ec4d34d1d96273",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:28.049Z"
         }
       ]
     }
