@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2279,
+      "next_id": 2280,
       "links": [
         {
           "id": 1,
@@ -22784,6 +22784,16 @@
           "title": "Junior mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:30.113Z"
+        },
+        {
+          "id": 2279,
+          "code": "2279",
+          "business": "kbjobs",
+          "url": "https://nibcandyplc.sharepoint.com/sites/HRM/_layouts/15/onedrive.aspx?p=26&s=aHR0cHM6Ly9uaWJjYW5keXBsYy5zaGFyZXBvaW50LmNvbS86Zjovcy9IUk0vSWdCbUdrT1p1azY3VEw1OVowbllxNW1hQVlEOUlIOGhYb2FBZWtUQ1dGRTFXUDg",
+          "url_hash": "7516d089c0f66bc6d6b8a78128ac448036be625f32c79dbac75169580ffe6c45",
+          "title": "Production Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:30.246Z"
         }
       ]
     }
