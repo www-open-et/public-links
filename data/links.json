@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1534,
+      "next_id": 1535,
       "links": [
         {
           "id": 1,
@@ -15334,6 +15334,16 @@
           "title": "Occupational Therapy Internship – Addis Guzo",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:49.539Z"
+        },
+        {
+          "id": 1534,
+          "code": "1534",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/g837ndfrHe-senior-cost-accountant",
+          "url_hash": "30d386f778d10b746b97c981098779cab8178a032fc4578516f94d6db05f6a30",
+          "title": "Senior Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:49.659Z"
         }
       ]
     }
