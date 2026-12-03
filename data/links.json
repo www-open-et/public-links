@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 123,
+      "next_id": 124,
       "links": [
         {
           "id": 1,
@@ -1224,6 +1224,16 @@
           "title": "Digital Marketing and Social Media Management Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.869Z"
+        },
+        {
+          "id": 123,
+          "code": "0123",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSde5HrxWpw6zO63I2mCmSfFPH5CYgMkD9Ita1H3JqNfBProlw/viewform?usp=publish-editor",
+          "url_hash": "63ee57c880ae339afdcd439514c1a202bd34de71ff521662620451e30df79465",
+          "title": "Digital Marketing and Social Media Management Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.902Z"
         }
       ]
     }
