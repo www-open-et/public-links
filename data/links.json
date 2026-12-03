@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 160,
+      "next_id": 161,
       "links": [
         {
           "id": 1,
@@ -1594,6 +1594,16 @@
           "title": "Director, Youth Development, Volunteers, and Members",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.194Z"
+        },
+        {
+          "id": 160,
+          "code": "0160",
+          "business": "kbjobs",
+          "url": "https://egjd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/STEP/jobs",
+          "url_hash": "08fc9313fda4b69ce7a39b8371f5b29ac668c23cd0c00290cfc55a1bb971f781",
+          "title": "Lead – Corporate Secretariat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.231Z"
         }
       ]
     }
