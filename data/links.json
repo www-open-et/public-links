@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 225,
+      "next_id": 226,
       "links": [
         {
           "id": 1,
@@ -2244,6 +2244,16 @@
           "title": "CBE Job Vacancy – Vice President – IS Project Management Office (VP – IS PMO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.766Z"
+        },
+        {
+          "id": 225,
+          "code": "0225",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/cbetu-admin-and-finance-job-vacancies-2026-2-positions-3319f321",
+          "url_hash": "4f6a3ad67f27ec36e1827cf17b16e1ebf075f5554cf3bf2004ef61fea5371fce",
+          "title": "CBETU Admin and Finance Job Vacancies 2026 – 2 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.806Z"
         }
       ]
     }
