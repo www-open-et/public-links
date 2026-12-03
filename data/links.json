@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 40,
+      "next_id": 41,
       "links": [
         {
           "id": 1,
@@ -394,6 +394,16 @@
           "title": "Project Officer - Future4Binti project - Countering Harmful Practices",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.047Z"
+        },
+        {
+          "id": 40,
+          "code": "0040",
+          "business": "kbjobs",
+          "url": "https://career55.sapsf.eu/portalcareer?company=dashenbank&career%5fns=job%5flisting%5fsummary&navBarLevel=JOB%5fSEARCH&_s.crb=YUjivuFrotkJNu1w1lOU1W9ZD5sbPcGXCbe6pZpRxx8%3d",
+          "url_hash": "75623e4598c7b8e25f5ba12fd8b2ec1f33ad10b4721eccc4b707a625f8c96ccb",
+          "title": "IT Infrastructure & Cyber Security Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.073Z"
         }
       ]
     }
