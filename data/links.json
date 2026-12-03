@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 22,
+      "next_id": 23,
       "links": [
         {
           "id": 1,
@@ -214,6 +214,16 @@
           "title": "Quantity Surveyor (Tender & Estimation)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.566Z"
+        },
+        {
+          "id": 22,
+          "code": "0022",
+          "business": "kbjobs",
+          "url": "https://ats.ethiojobs.net/",
+          "url_hash": "d5bc8518b5dbb41cb20fc57c7a110b6282e9029d88facb2b8a6a0f8fefe11c91",
+          "title": "Laboratory Equipment and Commodities Procurement Liaison Officer(CDC)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.591Z"
         }
       ]
     }
