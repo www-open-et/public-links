@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1808,
+      "next_id": 1809,
       "links": [
         {
           "id": 1,
@@ -18074,6 +18074,16 @@
           "title": "Junior Sales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:22.954Z"
+        },
+        {
+          "id": 1808,
+          "code": "1808",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pXdgn38Zni-e-exam-prep-city-manager",
+          "url_hash": "13718ace2ad6f9ce7ecabb3ae6bd4112b7492cffd8998b5d0458ab2b96f4cf2a",
+          "title": "E-EXAM PREP CITY MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:23.092Z"
         }
       ]
     }
