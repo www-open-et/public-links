@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1421,
+      "next_id": 1422,
       "links": [
         {
           "id": 1,
@@ -14204,6 +14204,16 @@
           "title": "ምርት ሱፐርቫይዘር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:36.874Z"
+        },
+        {
+          "id": 1421,
+          "code": "1421",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/c2QMFkzCX8-camera-operator-video-editor-and-social-media-specialist",
+          "url_hash": "5e917d43c5c17a08100b575ad0aa3d62e066e6fcbc7b7d630c097aadddde16a0",
+          "title": "Camera Operator, Video Editor and Social Media Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:36.989Z"
         }
       ]
     }
