@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 747,
+      "next_id": 748,
       "links": [
         {
           "id": 1,
@@ -7464,6 +7464,16 @@
           "title": "Foreman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:36.038Z"
+        },
+        {
+          "id": 747,
+          "code": "0747",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/C5ORYtUUNa-junior-construction-site-supervisor-re-advertised",
+          "url_hash": "2af346a94e323e7249313df327c90e371f8e36c62283cefb72eef2957e15b1ac",
+          "title": "Junior Construction Site Supervisor (Re-advertised)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:36.100Z"
         }
       ]
     }
