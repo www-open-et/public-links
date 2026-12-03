@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1750,
+      "next_id": 1751,
       "links": [
         {
           "id": 1,
@@ -17494,6 +17494,16 @@
           "title": "Administrative Assistant (Male Chinese-Speaking Applicants Only)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:15.774Z"
+        },
+        {
+          "id": 1750,
+          "code": "1750",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nIlRMPpUJT-clinical-community-outreach-worker",
+          "url_hash": "cd0a6795bf8a185c2100108b7738e18818c7a4ba6beaf61439f64411a71d5ca8",
+          "title": "Clinical Community Outreach Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:15.887Z"
         }
       ]
     }
