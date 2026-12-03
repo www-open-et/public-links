@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 329,
+      "next_id": 330,
       "links": [
         {
           "id": 1,
@@ -3284,6 +3284,16 @@
           "title": "Livelihood Project Officer - 2 positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.262Z"
+        },
+        {
+          "id": 329,
+          "code": "0329",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/location-finance-coordinator-arba-minch-a08cd32a",
+          "url_hash": "1acc020a4cc32a3582a26ea86aa90b9fe73289f9733852015d0ff5da3ac8219f",
+          "title": "Finance Coordinator (Arba Minch)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.301Z"
         }
       ]
     }
