@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1599,
+      "next_id": 1600,
       "links": [
         {
           "id": 1,
@@ -15984,6 +15984,16 @@
           "title": "Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:57.152Z"
+        },
+        {
+          "id": 1599,
+          "code": "1599",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iUDQHLzOrN-line-process-engineer",
+          "url_hash": "13efc81146d715ce06571e4ef24aca4c44163560dd790f985e7acaca87402b1f",
+          "title": "Line Process Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:57.279Z"
         }
       ]
     }
