@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 519,
+      "next_id": 520,
       "links": [
         {
           "id": 1,
@@ -5184,6 +5184,16 @@
           "title": "Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:21.116Z"
+        },
+        {
+          "id": 519,
+          "code": "0519",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3DCI4vTHnG-manager-facility-management-general-service",
+          "url_hash": "779d4fc0aa4d0ea6ab9028bfe3ee24da95b7c918cba2c3081c64ca295cead3f9",
+          "title": "Manager, Facility Management & General Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:21.171Z"
         }
       ]
     }
