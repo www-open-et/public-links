@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 802,
+      "next_id": 803,
       "links": [
         {
           "id": 1,
@@ -8014,6 +8014,16 @@
           "title": "Executive Assistant & Management Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:40.115Z"
+        },
+        {
+          "id": 802,
+          "code": "0802",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EB3vDP50QI-secretary-admin-assistant",
+          "url_hash": "412ca1cacfff14cf4f4c85ce1da321f8ec15f39b0e6dc9ab1052fe273cda27e7",
+          "title": "Secretary / Admin Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:40.186Z"
         }
       ]
     }
