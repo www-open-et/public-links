@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1477,
+      "next_id": 1478,
       "links": [
         {
           "id": 1,
@@ -14764,6 +14764,16 @@
           "title": "Medical Laboratory Instructor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:43.073Z"
+        },
+        {
+          "id": 1477,
+          "code": "1477",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/doCVHInMA2-social-media-intern",
+          "url_hash": "b9adc5c89ec370c27c2f3c24ef99e3ba31d8ffe23c7c523a2ab8b02cc8c8a277",
+          "title": "Social Media Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:43.185Z"
         }
       ]
     }
