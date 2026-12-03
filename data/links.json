@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 923,
+      "next_id": 924,
       "links": [
         {
           "id": 1,
@@ -9224,6 +9224,16 @@
           "title": "External Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:49.843Z"
+        },
+        {
+          "id": 923,
+          "code": "0923",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IfrVyaRo8r-cleaning-department-head",
+          "url_hash": "d02b536bae5018510e33d5654b3fe63c75d5b680715d9201f7325f5e6ce3fbb9",
+          "title": "Cleaning Department Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:49.986Z"
         }
       ]
     }
