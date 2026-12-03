@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1030,
+      "next_id": 1031,
       "links": [
         {
           "id": 1,
@@ -10294,6 +10294,16 @@
           "title": "Sales Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:58.666Z"
+        },
+        {
+          "id": 1030,
+          "code": "1030",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MuOXhfzgEO-it-applications-data-quality-auditor",
+          "url_hash": "3f7e93cd9dcf2892147d3c4e8102aff5fcb9cf9de132dae1d72099cde6df1ed1",
+          "title": "IT Applications & Data Quality Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:58.755Z"
         }
       ]
     }
