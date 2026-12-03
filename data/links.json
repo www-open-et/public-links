@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1759,
+      "next_id": 1760,
       "links": [
         {
           "id": 1,
@@ -17584,6 +17584,16 @@
           "title": "Monitoring and Evaluation Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:16.847Z"
+        },
+        {
+          "id": 1759,
+          "code": "1759",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ntCteJEQmx-medical-officer",
+          "url_hash": "202b82fd73cdba1be47a49258811ae0f93d8da3707ca2e299a8166626fba8e32",
+          "title": "Medical Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:16.961Z"
         }
       ]
     }
