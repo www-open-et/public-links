@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1460,
+      "next_id": 1461,
       "links": [
         {
           "id": 1,
@@ -14594,6 +14594,16 @@
           "title": "KK PLC is looking to recruit an experienced, energetic, and committed Deputy General Manager-Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:41.202Z"
+        },
+        {
+          "id": 1460,
+          "code": "1460",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dFhS0fpNdD-amharic-teacher",
+          "url_hash": "25ba01d9d6ccc73f661c5d888855f797cb8dbe5dfe15214b9b0c09f2ccb0a2bf",
+          "title": "Amharic Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:41.315Z"
         }
       ]
     }
