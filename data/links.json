@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 984,
+      "next_id": 985,
       "links": [
         {
           "id": 1,
@@ -9834,6 +9834,16 @@
           "title": "RMNCH Officer-Oromia, Contract",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:54.903Z"
+        },
+        {
+          "id": 984,
+          "code": "0984",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KwkCKALPmu-it-help-desk",
+          "url_hash": "c0151d2376082cbcfeb448c49b767f707e48b52f5421e89d390e4313f35a120c",
+          "title": "IT Help Desk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:54.996Z"
         }
       ]
     }
