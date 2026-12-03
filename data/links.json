@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2291,
+      "next_id": 2292,
       "links": [
         {
           "id": 1,
@@ -22904,6 +22904,16 @@
           "title": "CPiE and GBV Case Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:31.881Z"
+        },
+        {
+          "id": 2291,
+          "code": "2291",
+          "business": "kbjobs",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55236&company=PlanInt",
+          "url_hash": "bf0fa6a96fb1d3b2b73f515e5d6aa5f1b5a22028d6b0ef363c08ec740fae1276",
+          "title": "Project Officer - Future4Binti project - Countering Harmful Practices",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:32.015Z"
         }
       ]
     }
