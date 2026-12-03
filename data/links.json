@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1128,
+      "next_id": 1129,
       "links": [
         {
           "id": 1,
@@ -11274,6 +11274,16 @@
           "title": "Senior Internal Auditor - for Adama Banking Center",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:07.345Z"
+        },
+        {
+          "id": 1128,
+          "code": "1128",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/R2ylHZxGoa-misit-senior-officer",
+          "url_hash": "358f7e1bb0991940d19458a141e4431eee12ba8e51bbb9e56a821c2e8a07ccf2",
+          "title": "MIS/IT Senior Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:07.430Z"
         }
       ]
     }
