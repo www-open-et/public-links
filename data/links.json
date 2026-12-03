@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 472,
+      "next_id": 473,
       "links": [
         {
           "id": 1,
@@ -4714,6 +4714,16 @@
           "title": "Senior Accountant (Wholesale & Commercial Operations)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.440Z"
+        },
+        {
+          "id": 472,
+          "code": "0472",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1DlK0D2LoO-digital-energy-data-center-engineer",
+          "url_hash": "fd6f42353cce654cec7b8c8c71c2e57f036f198704f4502cce93cb27333ccd1c",
+          "title": "DIGITAL ENERGY (DATA CENTER) ENGINEER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.493Z"
         }
       ]
     }
