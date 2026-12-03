@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1506,
+      "next_id": 1507,
       "links": [
         {
           "id": 1,
@@ -15054,6 +15054,16 @@
           "title": "Field Office Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:46.407Z"
+        },
+        {
+          "id": 1506,
+          "code": "1506",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/f12FMcqhjv-supervisors",
+          "url_hash": "13d54133526c4c392bf92bf0f996b7ae06c25cf36ea4dbfffe0cd773f39d5fad",
+          "title": "Supervisors",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:46.528Z"
         }
       ]
     }
