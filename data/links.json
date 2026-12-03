@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1774,
+      "next_id": 1775,
       "links": [
         {
           "id": 1,
@@ -17734,6 +17734,16 @@
           "title": "Power BI & Data Analytics Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:18.630Z"
+        },
+        {
+          "id": 1774,
+          "code": "1774",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oTRfDDdOp8-office-engineer-assega-construction",
+          "url_hash": "dbaa867421bf855bd749d04838a1abf8f5799be1d5b78d8cdab6d9edd6d06ee0",
+          "title": "Office Engineer - ASSEGA Construction",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:18.770Z"
         }
       ]
     }
