@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 773,
+      "next_id": 774,
       "links": [
         {
           "id": 1,
@@ -7724,6 +7724,16 @@
           "title": "Administrative Assistant-Semera-105/2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:37.901Z"
+        },
+        {
+          "id": 773,
+          "code": "0773",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DBRI7XG1ew-site-foreman-building-construction",
+          "url_hash": "b6830f47dff81db74bf91bce825ab495f6b625708dce2712b1abb6a90502e1ff",
+          "title": "Site Foreman – Building Construction",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:37.976Z"
         }
       ]
     }
