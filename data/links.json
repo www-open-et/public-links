@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 6,
+      "next_id": 7,
       "links": [
         {
           "id": 1,
@@ -54,6 +54,16 @@
           "title": "Addis Ababa City Administration ITDB – 46 Job Opportunities",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.226Z"
+        },
+        {
+          "id": 6,
+          "code": "0006",
+          "business": "kbjobs",
+          "url": "http://www.arc-africa.org/",
+          "url_hash": "9af70cbb5e8baf4f26bd1fcfd9937c3a75e3ba9055711f97eb3dc33155e2fe61",
+          "title": "Project Officers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.245Z"
         }
       ]
     }
