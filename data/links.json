@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1280,
+      "next_id": 1281,
       "links": [
         {
           "id": 1,
@@ -12794,6 +12794,16 @@
           "title": "TSFP Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:22.166Z"
+        },
+        {
+          "id": 1280,
+          "code": "1280",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WjhuwvgHoQ-finance-analyst",
+          "url_hash": "524ff1fc3cafc18346854409408d2aca1c13b88c8ad1d2fd7b240e076cafaebc",
+          "title": "Finance Analyst",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:22.273Z"
         }
       ]
     }
