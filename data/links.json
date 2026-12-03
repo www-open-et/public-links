@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 926,
+      "next_id": 927,
       "links": [
         {
           "id": 1,
@@ -9254,6 +9254,16 @@
           "title": "Planning and Monitoring Evaluation Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:50.248Z"
+        },
+        {
+          "id": 926,
+          "code": "0926",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IlWWVjzlRP-secretary",
+          "url_hash": "acb1bef921d9aabe06e18f3bd536659c1972b6dca799df16ff01495bb73f645c",
+          "title": "Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:50.390Z"
         }
       ]
     }
