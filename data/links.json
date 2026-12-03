@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1146,
+      "next_id": 1147,
       "links": [
         {
           "id": 1,
@@ -11454,6 +11454,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:08.977Z"
+        },
+        {
+          "id": 1146,
+          "code": "1146",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ro0b2sJQgF-supply-chain-and-logistics-manager",
+          "url_hash": "d8c5f6139c04f43ce883bdfe4d2ffe9f1bbbc426ff7ce4635ba2c4c5b6eeabc8",
+          "title": "Supply Chain and Logistics Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:09.064Z"
         }
       ]
     }
