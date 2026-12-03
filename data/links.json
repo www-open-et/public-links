@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 414,
+      "next_id": 415,
       "links": [
         {
           "id": 1,
@@ -4134,6 +4134,16 @@
           "title": "Standard Insurance 6 Job Vacancies – November 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:15.303Z"
+        },
+        {
+          "id": 414,
+          "code": "0414",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/store-keeper-176ab70f",
+          "url_hash": "4ccffc0ef8527b7ac025ab580a37869b3db94727c221f9978088c390e55a1e07",
+          "title": "Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:15.352Z"
         }
       ]
     }
