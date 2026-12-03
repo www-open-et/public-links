@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1837,
+      "next_id": 1838,
       "links": [
         {
           "id": 1,
@@ -18364,6 +18364,16 @@
           "title": "General Maintenance Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:26.731Z"
+        },
+        {
+          "id": 1837,
+          "code": "1837",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qevDQj99Tm-market-system-development-advisor",
+          "url_hash": "cfb569092656a4de3ec7b46fd0fff696304d4312dfeaf0f7bf2c8f33388617c8",
+          "title": "Market System Development Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:26.853Z"
         }
       ]
     }
