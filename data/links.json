@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2311,
+      "next_id": 2312,
       "links": [
         {
           "id": 1,
@@ -23104,6 +23104,16 @@
           "title": "Multiple Banking, Legal, Risk, Audit and IT Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:34.732Z"
+        },
+        {
+          "id": 2311,
+          "code": "2311",
+          "business": "kbjobs",
+          "url": "https://sira.hst-et.com/en/job-seeker",
+          "url_hash": "5b4ac7a3e4a5c3a2a8c041ed56183693f3492d5e727cf6260129f44effb4f42b",
+          "title": "KK PLC is looking to recruit an experienced, energetic, and committed Deputy General Manager-Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:34.867Z"
         }
       ]
     }
