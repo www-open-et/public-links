@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 264,
+      "next_id": 265,
       "links": [
         {
           "id": 1,
@@ -2634,6 +2634,16 @@
           "title": "Engineering and Technical Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.398Z"
+        },
+        {
+          "id": 264,
+          "code": "0264",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/engineering-corporation-of-oromia-job-vacancies-2026-5-positions-11-vacancies-7129867b",
+          "url_hash": "dc46611c900415b0b6446176ff33a2cd66d1aa06c2a4e54927b67970df9c8624",
+          "title": "Engineering Corporation of Oromia Job Vacancies 2026 (5 Positions – 11 Vacancies)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.436Z"
         }
       ]
     }
