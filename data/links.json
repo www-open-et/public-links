@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1307,
+      "next_id": 1308,
       "links": [
         {
           "id": 1,
@@ -13064,6 +13064,16 @@
           "title": "Data Collector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:24.840Z"
+        },
+        {
+          "id": 1307,
+          "code": "1307",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XwzrdJJiRn-production-supervisor",
+          "url_hash": "17002128cc4d684d4fae6c5e2b5587f57906e42a9afd7ddda6be074cdd94dd24",
+          "title": "Production Supervisor - Great Abyssinia Plc.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:24.934Z"
         }
       ]
     }
