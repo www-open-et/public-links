@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 654,
+      "next_id": 655,
       "links": [
         {
           "id": 1,
@@ -6534,6 +6534,16 @@
           "title": "Office Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:29.654Z"
+        },
+        {
+          "id": 654,
+          "code": "0654",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8Poqdyv2uY-women-protection-and-empowerment-and-child-protection-assistant",
+          "url_hash": "e7302a15d6280e4777ab8ab5685ad6916006fe4e1d549e33c4ef21340b0e8105",
+          "title": "Women Protection and Empowerment and Child Protection Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:29.714Z"
         }
       ]
     }
