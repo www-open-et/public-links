@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2412,
+      "next_id": 2413,
       "links": [
         {
           "id": 1,
@@ -24114,6 +24114,16 @@
           "title": "Office Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:51.594Z"
+        },
+        {
+          "id": 2412,
+          "code": "2412",
+          "business": "kbjobs",
+          "url": "https://www.padethiopia.org/",
+          "url_hash": "3d389ab05902a4a16cbe9efc0953dbc12941935d4cfffc8cfc5513d3aec82629",
+          "title": "Project Logistics, Administration & Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:51.745Z"
         }
       ]
     }
