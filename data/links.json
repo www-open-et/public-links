@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2287,
+      "next_id": 2288,
       "links": [
         {
           "id": 1,
@@ -22864,6 +22864,16 @@
           "title": "Intern (HR, Procurement, Program Support, and IT)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:31.242Z"
+        },
+        {
+          "id": 2287,
+          "code": "2287",
+          "business": "kbjobs",
+          "url": "https://papda.odoo.com/jobs/it-intern-346",
+          "url_hash": "5dce12d3e341f319dac8cf2984a2b648f0b05596039ed8c17872803700231a3e",
+          "title": "Intern (HR, Procurement, Program Support, and IT)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:31.404Z"
         }
       ]
     }
