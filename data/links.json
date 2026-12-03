@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1498,
+      "next_id": 1499,
       "links": [
         {
           "id": 1,
@@ -14974,6 +14974,16 @@
           "title": "CALL FOR PAPERS:  From Representation to Influence: Advancing Women’s Leadership and Decision-Making",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:45.418Z"
+        },
+        {
+          "id": 1498,
+          "code": "1498",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ehLyhlqKV4-civil-engineer",
+          "url_hash": "4774afdcebb130ada71c48ed9b27b10c019c73bcce9eff17a0cff5e42837afae",
+          "title": "Civil Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:45.534Z"
         }
       ]
     }
