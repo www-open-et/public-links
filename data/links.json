@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1347,
+      "next_id": 1348,
       "links": [
         {
           "id": 1,
@@ -13464,6 +13464,16 @@
           "title": "Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:28.937Z"
+        },
+        {
+          "id": 1347,
+          "code": "1347",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZRsat6gCZb-foreman",
+          "url_hash": "790ba615e24d7396729997ea153284c2fe3a7fe758aa53880c2d671bdc190e76",
+          "title": "Foreman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:29.041Z"
         }
       ]
     }
