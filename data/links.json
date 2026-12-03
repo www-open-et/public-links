@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1970,
+      "next_id": 1971,
       "links": [
         {
           "id": 1,
@@ -19694,6 +19694,16 @@
           "title": "Sales Account Manager & Customer Experience Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:44.225Z"
+        },
+        {
+          "id": 1970,
+          "code": "1970",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vbiALRMe1Y-operations-manager",
+          "url_hash": "8c788e446c74aca22ba331e3115d91e47f7c16a93528c9a19ff1a8b8e29ed1cc",
+          "title": "Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:44.354Z"
         }
       ]
     }
