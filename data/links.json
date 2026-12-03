@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 692,
+      "next_id": 693,
       "links": [
         {
           "id": 1,
@@ -6914,6 +6914,16 @@
           "title": "Junior HR Officers – 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:32.162Z"
+        },
+        {
+          "id": 692,
+          "code": "0692",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9m4xiTg73K-fcsp-officer-jinka",
+          "url_hash": "a28d382dc7ee59b18b32210b44228de2747cf44911aecbd39bb3fd9750c46b1f",
+          "title": "FCSP Officer, Child Protection (Jinka)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:32.223Z"
         }
       ]
     }
