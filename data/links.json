@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2215,
+      "next_id": 2216,
       "links": [
         {
           "id": 1,
@@ -22144,6 +22144,16 @@
           "title": "DevOps Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:20.862Z"
+        },
+        {
+          "id": 2215,
+          "code": "2215",
+          "business": "kbjobs",
+          "url": "https://forms.gle/wFRUJFTAiJiC8M3s5",
+          "url_hash": "3668960a5b622260085b6b96506dd8d99c4167a46f0f6fbdff87fe376ad11f6f",
+          "title": "Branch Manager I Dessie Branch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:21.000Z"
         }
       ]
     }
