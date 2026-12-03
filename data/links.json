@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1840,
+      "next_id": 1841,
       "links": [
         {
           "id": 1,
@@ -18394,6 +18394,16 @@
           "title": "General Service Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:27.128Z"
+        },
+        {
+          "id": 1840,
+          "code": "1840",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qoslDnX2kK-senior-solar-water-pump-specialists",
+          "url_hash": "4d22dc245d527d610402dffe97f62863e8bc9f3b71e4a0d85fbcf53f78947875",
+          "title": "Senior Solar Water Pump Specialists",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:27.258Z"
         }
       ]
     }
