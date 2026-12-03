@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 754,
+      "next_id": 755,
       "links": [
         {
           "id": 1,
@@ -7534,6 +7534,16 @@
           "title": "Senior Cost Accountant ( Re-advert)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:36.549Z"
+        },
+        {
+          "id": 754,
+          "code": "0754",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CEa5r6PmbH-assistant-brand-manager-home-care-third-party-hire",
+          "url_hash": "f115ee8f42719864f1e2d3c39b63293aefcf220b5ce2e9703622fc0d1c5e9c11",
+          "title": "Assistant Brand Manager - Home Care, Third-Party Hire",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:36.637Z"
         }
       ]
     }
