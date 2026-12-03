@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 478,
+      "next_id": 479,
       "links": [
         {
           "id": 1,
@@ -4774,6 +4774,16 @@
           "title": "Bid Announcement of External Audit Firms(Re-Advertisement)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.760Z"
+        },
+        {
+          "id": 478,
+          "code": "0478",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1LYGhheZX7-invitation-to-bidre-advertisement-for-the-supply-of-sixteen-16-heavy-duty-walking-foot-leather-sewing-machine",
+          "url_hash": "06f9a527444ba51becb1adda51c0f764e293b91f7563b4be23bd0556f9c658cf",
+          "title": "Invitation to BID(Re-advertisement) for the Supply of Sixteen (16) Heavy-Duty Walking Foot Leather S",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.816Z"
         }
       ]
     }
