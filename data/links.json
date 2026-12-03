@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 549,
+      "next_id": 550,
       "links": [
         {
           "id": 1,
@@ -5484,6 +5484,16 @@
           "title": "CPiE and GBV Case Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:22.932Z"
+        },
+        {
+          "id": 549,
+          "code": "0549",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4GW0ACKHvE-mental-health-psychosocial-support-services-officer",
+          "url_hash": "473da4447bbba041e4bbba7a0c5160fb2e96c9631027aca9afa23c29a2e5c26b",
+          "title": "Mental Health Psychosocial Support Services Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:22.997Z"
         }
       ]
     }
