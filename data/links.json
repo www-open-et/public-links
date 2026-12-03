@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 954,
+      "next_id": 955,
       "links": [
         {
           "id": 1,
@@ -9534,6 +9534,16 @@
           "title": "IT & Training Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:52.527Z"
+        },
+        {
+          "id": 954,
+          "code": "0954",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JvCAF9D73V-talent-acquisition-specialist",
+          "url_hash": "443f4af52de7a43287bbcc4a325c01cf7875f1688ad1c4c596c75ec61573490c",
+          "title": "Talent Acquisition Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:52.605Z"
         }
       ]
     }
