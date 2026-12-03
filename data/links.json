@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1161,
+      "next_id": 1162,
       "links": [
         {
           "id": 1,
@@ -11604,6 +11604,16 @@
           "title": "GRANT AND FINANCE SPECIALIST",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:10.387Z"
+        },
+        {
+          "id": 1161,
+          "code": "1161",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SS0vuAQ6St-junior-electrician-sebeta",
+          "url_hash": "82ec6462a721b29c61993d4ddc3a530f89b821a8c4bbdc545f705467bce9b113",
+          "title": "Junior Electrician - Sebeta",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:10.482Z"
         }
       ]
     }
