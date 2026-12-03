@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 650,
+      "next_id": 651,
       "links": [
         {
           "id": 1,
@@ -6494,6 +6494,16 @@
           "title": "MEP Coordinator-Mechanical",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:29.395Z"
+        },
+        {
+          "id": 650,
+          "code": "0650",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8ELhNR06Wc-deputy-general-manager-operations-technical",
+          "url_hash": "62579d2e5008d644d360ced150a2961122168b4bdc1099c4bf962c662316228b",
+          "title": "Deputy General Manager, Operations & Technical",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:29.457Z"
         }
       ]
     }
