@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1681,
+      "next_id": 1682,
       "links": [
         {
           "id": 1,
@@ -16804,6 +16804,16 @@
           "title": "Associate Consultant/ Junior Analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:07.558Z"
+        },
+        {
+          "id": 1681,
+          "code": "1681",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/l9GaKAnBAF-accountant-and-finance",
+          "url_hash": "995e76de47158cfb3422f299a4fb7abd6ca758142feb02b44c6bb2012a3d0584",
+          "title": "Accountant and Finance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:07.676Z"
         }
       ]
     }
