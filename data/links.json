@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1494,
+      "next_id": 1495,
       "links": [
         {
           "id": 1,
@@ -14934,6 +14934,16 @@
           "title": "Enterprise Risk Management Service Manage",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:44.973Z"
+        },
+        {
+          "id": 1494,
+          "code": "1494",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/eQYM6AmCI3-community-lead",
+          "url_hash": "418aa828438970afb9e166f1cae0ee8250b1767f2119f349f4c6795394a1db6d",
+          "title": "Community Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:45.083Z"
         }
       ]
     }
