@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1320,
+      "next_id": 1321,
       "links": [
         {
           "id": 1,
@@ -13194,6 +13194,16 @@
           "title": "PROCUREMENT REFERENCE NUMBER: WVIE/SCM/0025/27 Invitation to Bid for Provision of endline evaluation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:26.123Z"
+        },
+        {
+          "id": 1320,
+          "code": "1320",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YR2NQHJjZ1-tor-consultancy-service-for-the-evaluation-of-the-facility-based-and-outreach-public-health-project",
+          "url_hash": "89c1ddbec65cc8e606286158550bf3aa4a89a39b2db3cbcf28aa350690a82ea6",
+          "title": "(TOR) Consultancy Service for the Evaluation of the Facility-Based and Outreach Public Health Projec",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:26.215Z"
         }
       ]
     }
