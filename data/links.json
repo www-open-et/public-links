@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1076,
+      "next_id": 1077,
       "links": [
         {
           "id": 1,
@@ -10754,6 +10754,16 @@
           "title": "Deputy Chief of Party / Technical Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:02.879Z"
+        },
+        {
+          "id": 1076,
+          "code": "1076",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ot8KQNU2Pj-mathematics-teacher",
+          "url_hash": "d4cbb231c0176a040f0aabfaf76be5c406e7109cd7a4445fa3b795cf3d5bdf3b",
+          "title": "Mathematics Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:02.974Z"
         }
       ]
     }
