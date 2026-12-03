@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1805,
+      "next_id": 1806,
       "links": [
         {
           "id": 1,
@@ -18044,6 +18044,16 @@
           "title": "Heavy Truck Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:22.577Z"
+        },
+        {
+          "id": 1805,
+          "code": "1805",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pTByDzz8zj-sanitary-engineer",
+          "url_hash": "06a28c19ac8de92ca35c7726f67d677bc375004399c746280b9ecf98b2c382ec",
+          "title": "Sanitary Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:22.705Z"
         }
       ]
     }
