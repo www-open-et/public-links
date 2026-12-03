@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2088,
+      "next_id": 2089,
       "links": [
         {
           "id": 1,
@@ -20874,6 +20874,16 @@
           "title": "Furnas Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:03.187Z"
+        },
+        {
+          "id": 2088,
+          "code": "2088",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zOr3iPhPWD-workshop-body-repair",
+          "url_hash": "83c13a4fae265d0722c9dc7d92a10b0d5adf882e72894efad9a7d978cc7aea2e",
+          "title": "Workshop Body Repair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:03.326Z"
         }
       ]
     }
