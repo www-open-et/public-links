@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1565,
+      "next_id": 1566,
       "links": [
         {
           "id": 1,
@@ -15644,6 +15644,16 @@
           "title": "Software Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:53.107Z"
+        },
+        {
+          "id": 1565,
+          "code": "1565",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hAMhqZbejr-property-adminstration-head",
+          "url_hash": "3b7d04af39f01500369dc982043085f1acd57253711447b2e3fb78db1d775ed1",
+          "title": "Property Adminstration Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:53.247Z"
         }
       ]
     }
