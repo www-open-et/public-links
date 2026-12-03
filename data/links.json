@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 60,
+      "next_id": 61,
       "links": [
         {
           "id": 1,
@@ -594,6 +594,16 @@
           "title": "Project Driver (Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.679Z"
+        },
+        {
+          "id": 60,
+          "code": "0060",
+          "business": "kbjobs",
+          "url": "https://careers-sos-kd.icims.com/jobs/2925/finance-coordinator-%28arba-minch%29/job",
+          "url_hash": "ef139bbdae4b01fc25bbda8830164e78f7796057dcf5141edd2643432f706e12",
+          "title": "Location Finance Coordinator (Arba Minch)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.709Z"
         }
       ]
     }
