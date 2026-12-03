@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 799,
+      "next_id": 800,
       "links": [
         {
           "id": 1,
@@ -7984,6 +7984,16 @@
           "title": "Architectural Technologist & Visualizer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:39.895Z"
+        },
+        {
+          "id": 799,
+          "code": "0799",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/E8T6RYDwrW-commercial-contracts-collections-manager",
+          "url_hash": "288505adfd6a5b2bff7e8af4ecc6a3028de6c76071c3cb603438ca2adf6ee5c0",
+          "title": "Commercial, Contracts & Collections Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:39.970Z"
         }
       ]
     }
