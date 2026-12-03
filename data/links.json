@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2236,
+      "next_id": 2237,
       "links": [
         {
           "id": 1,
@@ -22354,6 +22354,16 @@
           "title": "IT Support Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:23.867Z"
+        },
+        {
+          "id": 2236,
+          "code": "2236",
+          "business": "kbjobs",
+          "url": "https://hrmis.holland-dairy.com/jobs/quality-assurance-lead-322",
+          "url_hash": "2ac24c640f6949ea8e0ab8977ea93e36dbc532a9551bf01ca027f8731654e2b2",
+          "title": "Quality Assurance Lead (Bishoftu)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:24.008Z"
         }
       ]
     }
