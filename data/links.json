@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1643,
+      "next_id": 1644,
       "links": [
         {
           "id": 1,
@@ -16424,6 +16424,16 @@
           "title": "Consultancy Services for Organizational Structure Review, Manuals & System Development and Certifica",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:02.860Z"
+        },
+        {
+          "id": 1643,
+          "code": "1643",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jgNR1DQL8t-transport-operations-manager",
+          "url_hash": "8efdbc39ae08912fc49017ad5dce3d2a5fde9e1d31d97244cbf1559c6db4be3d",
+          "title": "Transport Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:02.988Z"
         }
       ]
     }
