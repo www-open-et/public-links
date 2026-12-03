@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 147,
+      "next_id": 148,
       "links": [
         {
           "id": 1,
@@ -1464,6 +1464,16 @@
           "title": "Human Resources Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.722Z"
+        },
+        {
+          "id": 147,
+          "code": "0147",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfq6daGa2TM315_2uSUzxvcJXAywgVL96BpT2_x8ieogOjgaA/viewform?usp=header",
+          "url_hash": "c826fd6e6f5de5941f19bf1aef55f0c99bc2dcbdf1091ce7aba3d7111ad1c892",
+          "title": "Import and Export Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.756Z"
         }
       ]
     }
