@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1926,
+      "next_id": 1927,
       "links": [
         {
           "id": 1,
@@ -19254,6 +19254,16 @@
           "title": "Senior Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:38.365Z"
+        },
+        {
+          "id": 1926,
+          "code": "1926",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tsQINTt8Ih-brand-manager",
+          "url_hash": "08f616a06e9849bcb9e20aa0c9244d2396002b397381aaf62a9e89fa8ceb2d20",
+          "title": "Brand Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:38.498Z"
         }
       ]
     }
