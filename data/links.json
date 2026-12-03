@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1725,
+      "next_id": 1726,
       "links": [
         {
           "id": 1,
@@ -17244,6 +17244,16 @@
           "title": "Exploration Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:12.817Z"
+        },
+        {
+          "id": 1725,
+          "code": "1725",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mWNZlj07KT-human-rights-officer",
+          "url_hash": "a51aef4deeb15ded44924905369317f45bc00c7362ec619ec5850265320c6cb9",
+          "title": "Human Rights Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:12.930Z"
         }
       ]
     }
