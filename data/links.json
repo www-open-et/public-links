@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2301,
+      "next_id": 2302,
       "links": [
         {
           "id": 1,
@@ -23004,6 +23004,16 @@
           "title": "Emergency Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:33.320Z"
+        },
+        {
+          "id": 2301,
+          "code": "2301",
+          "business": "kbjobs",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55267&company=PlanInt",
+          "url_hash": "2aaf85dc2a75c76f89970711f8e239c837e5f468a39f5c38f16122e947b8cd3c",
+          "title": "Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:33.460Z"
         }
       ]
     }
