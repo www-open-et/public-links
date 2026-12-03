@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1839,
+      "next_id": 1840,
       "links": [
         {
           "id": 1,
@@ -18384,6 +18384,16 @@
           "title": "Head Nurse for (AICU, Medical , Pediatrics ,NICU and Surgical Support Service)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:26.993Z"
+        },
+        {
+          "id": 1839,
+          "code": "1839",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qfUBR7Bl66-general-service-officer",
+          "url_hash": "2a3c22aceb6be176a26241765457e11c4d5bf42c3fae02c302e8df9b5dc4a52e",
+          "title": "General Service Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:27.128Z"
         }
       ]
     }
