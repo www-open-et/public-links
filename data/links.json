@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1252,
+      "next_id": 1253,
       "links": [
         {
           "id": 1,
@@ -12514,6 +12514,16 @@
           "title": "Brace Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:19.310Z"
+        },
+        {
+          "id": 1252,
+          "code": "1252",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VpjQqOl8xP-tor-enterprise-resource-planning-erp-digital-infrastructure-transformation-project",
+          "url_hash": "bb80920927fd718c6fde1cd1f3652644f1684c22531e8a394b5a33a246477728",
+          "title": "TOR: Enterprise Resource Planning (ERP) & Digital Infrastructure Transformation Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:19.411Z"
         }
       ]
     }
