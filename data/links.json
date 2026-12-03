@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 917,
+      "next_id": 918,
       "links": [
         {
           "id": 1,
@@ -9164,6 +9164,16 @@
           "title": "Project Associate Media Development",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:49.067Z"
+        },
+        {
+          "id": 917,
+          "code": "0917",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IVVv33rgUL-store-keeper",
+          "url_hash": "f7aec93db46b77dd0a337181cae3108876946f3e3bc63b674481f3c766f60c08",
+          "title": "Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:49.182Z"
         }
       ]
     }
