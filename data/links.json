@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 128,
+      "next_id": 129,
       "links": [
         {
           "id": 1,
@@ -1274,6 +1274,16 @@
           "title": "Senior IT Security Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.038Z"
+        },
+        {
+          "id": 128,
+          "code": "0128",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtcE0dgEXYqbs3YVU-xDe6JaLqnsY5YHXnSEqKikR3uGiHLQ/viewform?usp=header",
+          "url_hash": "b2f7258245e58e967f77759e220c7da3bc89bc2fc4e805fc64edb57df0fe9f6e",
+          "title": "Procurement & Supply Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.071Z"
         }
       ]
     }
