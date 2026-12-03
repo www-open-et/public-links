@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1943,
+      "next_id": 1944,
       "links": [
         {
           "id": 1,
@@ -19424,6 +19424,16 @@
           "title": "CUSTOMER SERVICE OFFICER I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:40.658Z"
+        },
+        {
+          "id": 1943,
+          "code": "1943",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ufEKOOQyRV-english-language-arts-ela-lead-teacher",
+          "url_hash": "96dff52ed92bc7d0a936bdc0cddc04b76cc7c8ed474fced493269f73bf690925",
+          "title": "English Language Arts (ELA) Lead Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:40.792Z"
         }
       ]
     }
