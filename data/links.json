@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1670,
+      "next_id": 1671,
       "links": [
         {
           "id": 1,
@@ -16694,6 +16694,16 @@
           "title": "Migration/Protection Officer – Border Security Programme",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:06.241Z"
+        },
+        {
+          "id": 1670,
+          "code": "1670",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kjcDhhnOUu-sheeter-machine-operator",
+          "url_hash": "ce14fc00a0934503f09d01370295dd78173873ff8228194d021fc15b981e7242",
+          "title": "Sheeter Machine Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:06.352Z"
         }
       ]
     }
