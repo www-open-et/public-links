@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 179,
+      "next_id": 180,
       "links": [
         {
           "id": 1,
@@ -1784,6 +1784,16 @@
           "title": "HEAD OF FINANCE & STRATEGIC FINANCIAL MANAGEMENT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.930Z"
+        },
+        {
+          "id": 179,
+          "code": "0179",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/",
+          "url_hash": "78a5069c327969260ce71bece2a772e35fb974809049d41943364a13fe965325",
+          "title": "Walia Steel Industry Job Vacancies 2026 – 9 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.968Z"
         }
       ]
     }
