@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1655,
+      "next_id": 1656,
       "links": [
         {
           "id": 1,
@@ -16544,6 +16544,16 @@
           "title": "Copywriting & Script Development",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:04.440Z"
+        },
+        {
+          "id": 1655,
+          "code": "1655",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/k8ucY15rJf-senior-procurement-officer",
+          "url_hash": "8117a6190d0ab25b065d2beff60d1b59dcf454b489d57d758a8c13001eb66751",
+          "title": "Senior Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:04.547Z"
         }
       ]
     }
