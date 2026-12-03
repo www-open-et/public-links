@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1138,
+      "next_id": 1139,
       "links": [
         {
           "id": 1,
@@ -11374,6 +11374,16 @@
           "title": "Senior Operating Room (OR) Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:08.242Z"
+        },
+        {
+          "id": 1138,
+          "code": "1138",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ReXAc4pU6D-program-assistant",
+          "url_hash": "433377bed9a7f5be4ece660636279bb174400b3a4b149dbf888572679a10daab",
+          "title": "Program Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:08.335Z"
         }
       ]
     }
