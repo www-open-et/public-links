@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1319,
+      "next_id": 1320,
       "links": [
         {
           "id": 1,
@@ -13184,6 +13184,16 @@
           "title": "Monitoring & Evaluation officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:26.020Z"
+        },
+        {
+          "id": 1319,
+          "code": "1319",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YPBKvxwuUw-procurement-reference-number-wviescm002527-invitation-to-bid-for-provision-of-endline-evaluation-for-resilience-increased-for-small-holder-farmers-in-ethiopia-rise-project",
+          "url_hash": "2ad372d2bb8291000609af2855a5669a261928724a3a828690bf5afc9314d050",
+          "title": "PROCUREMENT REFERENCE NUMBER: WVIE/SCM/0025/27 Invitation to Bid for Provision of endline evaluation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:26.123Z"
         }
       ]
     }
