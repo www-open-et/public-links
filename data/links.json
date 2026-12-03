@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1642,
+      "next_id": 1643,
       "links": [
         {
           "id": 1,
@@ -16414,6 +16414,16 @@
           "title": "Sales Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:02.714Z"
+        },
+        {
+          "id": 1642,
+          "code": "1642",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jfQRqiLRZ6-consultancy-services-for-organizational-structure-review-manuals-system-development-and-certification-process-mf",
+          "url_hash": "17bead04f4206efa2ba82963016b94f3c2cf0cd44a79cd8a30ba7bffd51cc6b8",
+          "title": "Consultancy Services for Organizational Structure Review, Manuals & System Development and Certifica",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:02.860Z"
         }
       ]
     }
