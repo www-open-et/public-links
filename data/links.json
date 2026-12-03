@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1414,
+      "next_id": 1415,
       "links": [
         {
           "id": 1,
@@ -14134,6 +14134,16 @@
           "title": "Chinese Interpreter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:36.083Z"
+        },
+        {
+          "id": 1414,
+          "code": "1414",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bo7eCCV10u-ict-manager",
+          "url_hash": "ae068071fbd290af7609a867db5da78f564f04b4116e1597c79f7bd16fbe8d4d",
+          "title": "ICT Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:36.201Z"
         }
       ]
     }
