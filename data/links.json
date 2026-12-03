@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2025,
+      "next_id": 2026,
       "links": [
         {
           "id": 1,
@@ -20244,6 +20244,16 @@
           "title": "Saleswoman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:52.222Z"
+        },
+        {
+          "id": 2025,
+          "code": "2025",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xIT88f0ItR-admin-and-finance-officer",
+          "url_hash": "bcc075dc1186da5d5eb838a8c2474ab264f2347f44e16d559a39d6f4ebcb4d3e",
+          "title": "Admin and Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:52.397Z"
         }
       ]
     }
