@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1666,
+      "next_id": 1667,
       "links": [
         {
           "id": 1,
@@ -16654,6 +16654,16 @@
           "title": "Sales Representative – Medical Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:05.745Z"
+        },
+        {
+          "id": 1666,
+          "code": "1666",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kUBcSLMtS1-senior-accountant",
+          "url_hash": "694f36a411b476828c31819114db58d9d09f993fc2b3086244779cfa76c5a073",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:05.878Z"
         }
       ]
     }
