@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2201,
+      "next_id": 2202,
       "links": [
         {
           "id": 1,
@@ -22004,6 +22004,16 @@
           "title": "Nutrition Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:18.785Z"
+        },
+        {
+          "id": 2201,
+          "code": "2201",
+          "business": "kbjobs",
+          "url": "https://forms.gle/ppx3P9BZCU4QmcHH7",
+          "url_hash": "bd000f21845eec797473f130013d453e015386b6ee9a0b9215ec40d94729218b",
+          "title": "Manager, District Business",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:18.929Z"
         }
       ]
     }
