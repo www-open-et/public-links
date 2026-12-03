@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1200,
+      "next_id": 1201,
       "links": [
         {
           "id": 1,
@@ -11994,6 +11994,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:14.190Z"
+        },
+        {
+          "id": 1200,
+          "code": "1200",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TyjaMCujtb-mechanical-engineer",
+          "url_hash": "d64e05c104ccf3211a2a5f4cbb1d9b34b614c938cc45b1e2280f89bfd040b363",
+          "title": "Mechanical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:14.304Z"
         }
       ]
     }
