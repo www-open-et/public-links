@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1151,
+      "next_id": 1152,
       "links": [
         {
           "id": 1,
@@ -11504,6 +11504,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:09.420Z"
+        },
+        {
+          "id": 1151,
+          "code": "1151",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RxPt5ciV4I-receptionist",
+          "url_hash": "405e7ba5aeb58f3a8aec6cb0b2127d3141799d1234b9cbd751a0ad5fcd8a2e1a",
+          "title": "Receptionist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:09.552Z"
         }
       ]
     }
