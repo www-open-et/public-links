@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 906,
+      "next_id": 907,
       "links": [
         {
           "id": 1,
@@ -9054,6 +9054,16 @@
           "title": "Senior welder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:48.145Z"
+        },
+        {
+          "id": 906,
+          "code": "0906",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HzGxzv3IhQ-senior-devops-engineer",
+          "url_hash": "20656ffa16a8241bca074a9b3c05ebac472ee90a5333839ceadf0df91872ce56",
+          "title": "Senior DevOps Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:48.228Z"
         }
       ]
     }
