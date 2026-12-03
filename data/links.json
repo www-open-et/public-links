@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1875,
+      "next_id": 1876,
       "links": [
         {
           "id": 1,
@@ -18744,6 +18744,16 @@
           "title": "Re-Advertisement Project Facilitation Officer-Training and Workforce Development",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:31.636Z"
+        },
+        {
+          "id": 1875,
+          "code": "1875",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rnTCTFYpvF-route-planning-officer",
+          "url_hash": "4330b6744bf07efea02fb059712da5c119e302f088dbb9f23700e0626a980b02",
+          "title": "Route Planning Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:31.763Z"
         }
       ]
     }
