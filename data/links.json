@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 497,
+      "next_id": 498,
       "links": [
         {
           "id": 1,
@@ -4964,6 +4964,16 @@
           "title": "የቴክኒክና ጥገና ባለሙያ እና የማርከቲንግ ባለሙያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:19.850Z"
+        },
+        {
+          "id": 497,
+          "code": "0497",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2IbIl5y3of-social-media-management-experts",
+          "url_hash": "703239527f791f0619571e7f233fed1e847d6e59d84353a963703086a11f909a",
+          "title": "Social Media management Experts",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:19.910Z"
         }
       ]
     }
