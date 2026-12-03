@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 48,
+      "next_id": 49,
       "links": [
         {
           "id": 1,
@@ -474,6 +474,16 @@
           "title": "Senior Service Quality Officer for Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.309Z"
+        },
+        {
+          "id": 48,
+          "code": "0048",
+          "business": "kbjobs",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2514&company=dashenbank",
+          "url_hash": "e0c9e35dfca08dbfd275eb6a2ed6542952b18fb643857c9b7b3a4dd50eec66cc",
+          "title": "Principal System Administration Officer for Head Office, Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.338Z"
         }
       ]
     }
