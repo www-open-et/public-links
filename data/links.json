@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2405,
+      "next_id": 2406,
       "links": [
         {
           "id": 1,
@@ -24044,6 +24044,16 @@
           "title": "Program Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:50.446Z"
+        },
+        {
+          "id": 2405,
+          "code": "2405",
+          "business": "kbjobs",
+          "url": "https://www.ilri.org/research/facilities/ilri-genebank",
+          "url_hash": "b2cbbef5f1e71cbbf94a2b77f471f3c4d0916c77f56edebb91213164440e6292",
+          "title": "MSc Graduate Fellow - Genetic diversity forage spp collections (Four Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:50.636Z"
         }
       ]
     }
