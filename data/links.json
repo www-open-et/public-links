@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 111,
+      "next_id": 112,
       "links": [
         {
           "id": 1,
@@ -1104,6 +1104,16 @@
           "title": "Senior Laboratory Technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.429Z"
+        },
+        {
+          "id": 111,
+          "code": "0111",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdGa7dDPM-aABF4855IGKauNZzWpqtCyn58hwuMQuU1JG-Bhw/viewform",
+          "url_hash": "3161a8ef4d1f6a6a02954a2576be53dc0e93ab9f778ee720e3e3fc9906110606",
+          "title": "Human Resources Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.467Z"
         }
       ]
     }
