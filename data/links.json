@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2134,
+      "next_id": 2135,
       "links": [
         {
           "id": 1,
@@ -21334,6 +21334,16 @@
           "title": "PROCUREMENT REFERENCE NUMBER: WVIE/SCM/0025/27 Invitation to Bid for Provision of endline evaluation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:09.438Z"
+        },
+        {
+          "id": 2134,
+          "code": "2134",
+          "business": "kbjobs",
+          "url": "https://forms.cloud.microsoft/r/rNXF8uUrZA",
+          "url_hash": "26526d6a9b01127e5302200181f382bcbcaaf338e642639b95a3870d69effa06",
+          "title": "Medical Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:09.559Z"
         }
       ]
     }
