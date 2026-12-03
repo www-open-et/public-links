@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1432,
+      "next_id": 1433,
       "links": [
         {
           "id": 1,
@@ -14314,6 +14314,16 @@
           "title": "Heavy Truck Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:38.053Z"
+        },
+        {
+          "id": 1432,
+          "code": "1432",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cJ0qUgSAux-best-paint-industry-general-manager",
+          "url_hash": "4434c692457779952f9133f07c6e4a6146db613e723d2d3338689ea78f38c715",
+          "title": "Best Paint Industry General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:38.165Z"
         }
       ]
     }
