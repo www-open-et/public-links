@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 686,
+      "next_id": 687,
       "links": [
         {
           "id": 1,
@@ -6854,6 +6854,16 @@
           "title": "Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:31.735Z"
+        },
+        {
+          "id": 686,
+          "code": "0686",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9WCyGEFbPJ-terms-of-reference-for-regional-manager-south-ethiopia",
+          "url_hash": "dd23ea8115c2fc881a5a41acce0de9791c2a6576e9d64b7865fd6cfbe2fed50f",
+          "title": "Terms of reference for Regional Manager – South Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:31.806Z"
         }
       ]
     }
