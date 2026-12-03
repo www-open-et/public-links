@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1677,
+      "next_id": 1678,
       "links": [
         {
           "id": 1,
@@ -16764,6 +16764,16 @@
           "title": "Ticket Sales Agent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:07.086Z"
+        },
+        {
+          "id": 1677,
+          "code": "1677",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kyeDpsl0MK-senior-attorney-for-definite-period-of-one-year",
+          "url_hash": "ee65b9240932042a7f6d71038cbb5f3b4277f4d2b425794f075a4f78ed718924",
+          "title": "Senior Attorney (for Definite period of One Year)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:07.209Z"
         }
       ]
     }
