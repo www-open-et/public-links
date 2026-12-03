@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 320,
+      "next_id": 321,
       "links": [
         {
           "id": 1,
@@ -3194,6 +3194,16 @@
           "title": "Junior Occupational Therapist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.851Z"
+        },
+        {
+          "id": 320,
+          "code": "0320",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/junior-sales-officer-caf504c5",
+          "url_hash": "1be0cd89cbaf78f1b06b41720c9dceeffecc7fee75f4904305cee08f7611cf97",
+          "title": "Junior Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.897Z"
         }
       ]
     }
