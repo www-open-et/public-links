@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 52,
+      "next_id": 53,
       "links": [
         {
           "id": 1,
@@ -514,6 +514,16 @@
           "title": "Warehouse Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.433Z"
+        },
+        {
+          "id": 52,
+          "code": "0052",
+          "business": "kbjobs",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2542&company=dashenbank",
+          "url_hash": "7553b5a803579626beeeda8ac8be952321f6c52375ffee6f336ce0d0beecb620",
+          "title": "Vendor Management Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.464Z"
         }
       ]
     }
