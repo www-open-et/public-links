@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 882,
+      "next_id": 883,
       "links": [
         {
           "id": 1,
@@ -8814,6 +8814,16 @@
           "title": "Clinical Program Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:46.306Z"
+        },
+        {
+          "id": 882,
+          "code": "0882",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/H6ZkoPlZX1-head-of-investment-and-advisory",
+          "url_hash": "42ee5e2a73a473dc59120ba841d3cebdf5573b5168b6c635c02604661a177d94",
+          "title": "Head of Investment and Advisory",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:46.382Z"
         }
       ]
     }
