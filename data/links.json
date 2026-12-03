@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2337,
+      "next_id": 2338,
       "links": [
         {
           "id": 1,
@@ -23364,6 +23364,16 @@
           "title": "IT Help Desk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:38.564Z"
+        },
+        {
+          "id": 2337,
+          "code": "2337",
+          "business": "kbjobs",
+          "url": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Addis-Ababa-Ethiopia/Business-Development-Coordinator_JR00005911",
+          "url_hash": "129e67a40372f708cba9cca2389797ec5b716a7856902bf257c10b55a7b1c827",
+          "title": "Business Development Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:38.704Z"
         }
       ]
     }
