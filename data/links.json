@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1783,
+      "next_id": 1784,
       "links": [
         {
           "id": 1,
@@ -17824,6 +17824,16 @@
           "title": "Senior Operation Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:19.798Z"
+        },
+        {
+          "id": 1783,
+          "code": "1783",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oftCP7E1gm-senior-safty-engineer",
+          "url_hash": "2718934559d601ca5af4a727a40e6c070bc32d2591c2f087eb40023c9044e6e5",
+          "title": "Senior Safty Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:19.913Z"
         }
       ]
     }
