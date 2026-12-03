@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 656,
+      "next_id": 657,
       "links": [
         {
           "id": 1,
@@ -6554,6 +6554,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:29.781Z"
+        },
+        {
+          "id": 656,
+          "code": "0656",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8ZS3L8T6vy-ceo-office-assistant",
+          "url_hash": "a13004b2f6d4d12cd04c02ab7e6d2bbcf316e1639e58e15a1870120d89a9d9e3",
+          "title": "CEO Office Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:29.845Z"
         }
       ]
     }
