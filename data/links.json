@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 524,
+      "next_id": 525,
       "links": [
         {
           "id": 1,
@@ -5234,6 +5234,16 @@
           "title": "Business Development & Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:21.419Z"
+        },
+        {
+          "id": 524,
+          "code": "0524",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3Plc3y02Tw-finance-and-administration-manager",
+          "url_hash": "776f7cac1ec3550a0db16be8052f11e8708687298f9af7a05b5897d10f21da59",
+          "title": "FINANCE AND ADMINISTRATION MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:21.476Z"
         }
       ]
     }
