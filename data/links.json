@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 828,
+      "next_id": 829,
       "links": [
         {
           "id": 1,
@@ -8274,6 +8274,16 @@
           "title": "Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:42.080Z"
+        },
+        {
+          "id": 828,
+          "code": "0828",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FFJ6F7XNfR-finance-officer",
+          "url_hash": "923353b984908107b33b4de6dd1259f566e313eb7ffe690afc9d54f6c315cbf7",
+          "title": "Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:42.162Z"
         }
       ]
     }
