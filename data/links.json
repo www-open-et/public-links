@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 571,
+      "next_id": 572,
       "links": [
         {
           "id": 1,
@@ -5704,6 +5704,16 @@
           "title": "Production Manager/Operation Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:24.270Z"
+        },
+        {
+          "id": 571,
+          "code": "0571",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/57YsagoCYl-communications-lead-iwork-programme",
+          "url_hash": "aed53141173ae2b1637dca42bd28217c6b0cba2cebc86ee8dbde1670a976c5d8",
+          "title": "Communications Lead - iWork Programme",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.336Z"
         }
       ]
     }
