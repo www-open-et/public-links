@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 107,
+      "next_id": 108,
       "links": [
         {
           "id": 1,
@@ -1064,6 +1064,16 @@
           "title": "Junior Operator (Hawassa)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.285Z"
+        },
+        {
+          "id": 107,
+          "code": "0107",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSclWvGT3zg_oFkLNf27NTmQydE-lKxW9EEDW2BAFNm5ZrzXug/viewform?usp=header",
+          "url_hash": "b4defe4d6ba63477ba64dcd7335573a30c0878a94139f503aef2be39fa2f7d13",
+          "title": "General Service Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.317Z"
         }
       ]
     }
