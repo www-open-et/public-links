@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1325,
+      "next_id": 1326,
       "links": [
         {
           "id": 1,
@@ -13244,6 +13244,16 @@
           "title": "Sr. Machinery Sales Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:26.659Z"
+        },
+        {
+          "id": 1325,
+          "code": "1325",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YiIKFYS7Tn-purchaser",
+          "url_hash": "c9ec6327c406d2d93dc5d490ef9a1619107068d3bd7820dd1b6442441a199cb7",
+          "title": "Purchaser",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:26.763Z"
         }
       ]
     }
