@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1982,
+      "next_id": 1983,
       "links": [
         {
           "id": 1,
@@ -19814,6 +19814,16 @@
           "title": "HST Consulting is looking for experienced, energetic, and committed Recruitment Platform Marketing a",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:45.912Z"
+        },
+        {
+          "id": 1982,
+          "code": "1982",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vzPdPD9eN2-procurement-and-supply-division-head",
+          "url_hash": "62dab5b20517aecf77c1759299db71460999cc364a6b55b6c3cf8a21b7396a77",
+          "title": "Procurement and Supply Division Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:46.071Z"
         }
       ]
     }
