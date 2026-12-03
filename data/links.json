@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1891,
+      "next_id": 1892,
       "links": [
         {
           "id": 1,
@@ -18904,6 +18904,16 @@
           "title": "Commercial Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:33.733Z"
+        },
+        {
+          "id": 1891,
+          "code": "1891",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sPpCFd3jp9-human-resource-officer",
+          "url_hash": "f7a468b1dbdd88f48333103786e706e17d6ffdd8c8400c36f53cc216d2cd332f",
+          "title": "Human Resource officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:33.888Z"
         }
       ]
     }
