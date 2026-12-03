@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1353,
+      "next_id": 1354,
       "links": [
         {
           "id": 1,
@@ -13524,6 +13524,16 @@
           "title": "Principal, Institutional Banking  Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:29.539Z"
+        },
+        {
+          "id": 1353,
+          "code": "1353",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZYdg9zdVCr-senior-business-development-and-planning-officer",
+          "url_hash": "74c38499c9f842a87237310fa4448d02f451e14de4311c581932e6575801200f",
+          "title": "Senior Business Development and Planning Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:29.636Z"
         }
       ]
     }
