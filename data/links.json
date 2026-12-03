@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 302,
+      "next_id": 303,
       "links": [
         {
           "id": 1,
@@ -3014,6 +3014,16 @@
           "title": "Insurance Underwriting, Branch Management and Human Capital Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:10.075Z"
+        },
+        {
+          "id": 302,
+          "code": "0302",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/issuing-solutions-intern-e834e361",
+          "url_hash": "de02d9ed6ccb98f1071d718ad5f21e0e57674d0e0f34f29edeea180fb4932d38",
+          "title": "Issuing Solutions Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:10.121Z"
         }
       ]
     }
