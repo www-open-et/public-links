@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2319,
+      "next_id": 2320,
       "links": [
         {
           "id": 1,
@@ -23184,6 +23184,16 @@
           "title": "Accountant and Sales Officer Jobs at DSA – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:35.886Z"
+        },
+        {
+          "id": 2319,
+          "code": "2319",
+          "business": "kbjobs",
+          "url": "https://t.me/Hrteam123",
+          "url_hash": "f4587acd786974e752766204f82a02f21de770b7e9ebcf87dc75cebc1ace94a6",
+          "title": "Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:36.037Z"
         }
       ]
     }
