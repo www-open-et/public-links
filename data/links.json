@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1365,
+      "next_id": 1366,
       "links": [
         {
           "id": 1,
@@ -13644,6 +13644,16 @@
           "title": "Mechanical and Maintenance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:30.789Z"
+        },
+        {
+          "id": 1365,
+          "code": "1365",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZuB0ka1raN-graduate-trainee-program-local-commerce",
+          "url_hash": "4b9a675836e02864925ba9f68a9f4fbc1a684d750d7fc2f0ea05b5a403755655",
+          "title": "Graduate Trainee Program (Local) – Commerce",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:30.909Z"
         }
       ]
     }
