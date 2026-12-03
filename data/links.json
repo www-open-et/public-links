@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1622,
+      "next_id": 1623,
       "links": [
         {
           "id": 1,
@@ -16214,6 +16214,16 @@
           "title": "Senior Chemist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:59.901Z"
+        },
+        {
+          "id": 1622,
+          "code": "1622",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/j2XdDNxzkz-it-supervisor",
+          "url_hash": "db37cbb73e34edb75e1cb36d9391d4af20178dd92b6f22f62f2a9497653778aa",
+          "title": "IT Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:00.007Z"
         }
       ]
     }
