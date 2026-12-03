@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2270,
+      "next_id": 2271,
       "links": [
         {
           "id": 1,
@@ -22694,6 +22694,16 @@
           "title": "Deputy Project Manager – Horti-LIFE Green Growth Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:28.801Z"
+        },
+        {
+          "id": 2270,
+          "code": "2270",
+          "business": "kbjobs",
+          "url": "https://jobs.smartrecruiters.com/SNV/744000162752279-marketing-and-communications-assistant-horti-life-green-growth-project?oga=true",
+          "url_hash": "07b3b516164fdc9dbf9dc337cbd24b58f14d3e0381a01d188aa2044d6f682911",
+          "title": "Marketing and Communications Assistant – Horti-LIFE Green Growth Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:28.940Z"
         }
       ]
     }
