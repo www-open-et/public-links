@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1311,
+      "next_id": 1312,
       "links": [
         {
           "id": 1,
@@ -13104,6 +13104,16 @@
           "title": "Project Health Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:25.216Z"
+        },
+        {
+          "id": 1311,
+          "code": "1311",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Y7n2wQJGyg-credit-risk-and-portfolio-manager",
+          "url_hash": "667a327acbeb414fee60864678c86db5b99f9e18b2c1501458ee79a21f28cdbb",
+          "title": "Credit Risk and Portfolio Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:25.311Z"
         }
       ]
     }
