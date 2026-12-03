@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1293,
+      "next_id": 1294,
       "links": [
         {
           "id": 1,
@@ -12924,6 +12924,16 @@
           "title": "Administrative Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:23.495Z"
+        },
+        {
+          "id": 1293,
+          "code": "1293",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XOzdvsdFad-senior-food-safety-quality-assurance-supervisor",
+          "url_hash": "e837e707c0179f53f03c98ad5438da827f9efc99645ce543378481b5a5e10e61",
+          "title": "Senior Food Safety & Quality Assurance Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:23.600Z"
         }
       ]
     }
