@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2077,
+      "next_id": 2078,
       "links": [
         {
           "id": 1,
@@ -20764,6 +20764,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:01.673Z"
+        },
+        {
+          "id": 2077,
+          "code": "2077",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/z68biDUMmJ-senior-accountant",
+          "url_hash": "1aa329759cf2e7ddae5d89f56a58434d28d9b1923200c5cb0f911e5bbc357308",
+          "title": "SENIOR ACCOUNTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:01.820Z"
         }
       ]
     }
