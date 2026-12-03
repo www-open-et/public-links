@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1391,
+      "next_id": 1392,
       "links": [
         {
           "id": 1,
@@ -13904,6 +13904,16 @@
           "title": "Human Resources Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:33.570Z"
+        },
+        {
+          "id": 1391,
+          "code": "1391",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/b8Yxr5eZz4-regional-sales-manager-west",
+          "url_hash": "0e510947ec4e98e3122dbf27e8c384d6f10239df2b4420daf9c6185b228631c4",
+          "title": "Regional Sales Manager (West)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:33.672Z"
         }
       ]
     }
