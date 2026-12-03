@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2212,
+      "next_id": 2213,
       "links": [
         {
           "id": 1,
@@ -22114,6 +22114,16 @@
           "title": "Tsehai Young Leaders Fellowship — Paid",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:20.365Z"
+        },
+        {
+          "id": 2212,
+          "code": "2212",
+          "business": "kbjobs",
+          "url": "https://forms.gle/v1VM3KYsc52ee5KP6",
+          "url_hash": "f2db82412cc88c5d1beedf6d7ec443bee2bb3f625a5fb2eb2374bc2b73a1b7c9",
+          "title": "Clinical Nurse Department: Health & Nutrition",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:20.527Z"
         }
       ]
     }
