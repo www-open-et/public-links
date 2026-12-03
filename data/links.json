@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 522,
+      "next_id": 523,
       "links": [
         {
           "id": 1,
@@ -5214,6 +5214,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:21.290Z"
+        },
+        {
+          "id": 522,
+          "code": "0522",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3IAsyMurit-senior-project-accountant",
+          "url_hash": "6acdaff00d3f8d6b62a07ec134f46f98d4af5004a9748d0b9ce5b3b15cdd8eb9",
+          "title": "Senior Project Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:21.347Z"
         }
       ]
     }
