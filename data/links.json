@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 480,
+      "next_id": 481,
       "links": [
         {
           "id": 1,
@@ -4794,6 +4794,16 @@
           "title": "Storekeeper / Warehouse Manager – Pharmaceutical",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.869Z"
+        },
+        {
+          "id": 480,
+          "code": "0480",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1WGOJqIiCz-rolling-mill-control-room-operator",
+          "url_hash": "c8eef3c90bccda010ae3b84534c40b88eaec8d1b2ba92a167d5639fd580182ab",
+          "title": "Rolling Mill Control Room Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.920Z"
         }
       ]
     }
