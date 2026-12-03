@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2304,
+      "next_id": 2305,
       "links": [
         {
           "id": 1,
@@ -23034,6 +23034,16 @@
           "title": "WASH, Sanitation, Hygiene and MERL Roster Positions in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:33.745Z"
+        },
+        {
+          "id": 2304,
+          "code": "2304",
+          "business": "kbjobs",
+          "url": "https://rammisbank.et/jobs",
+          "url_hash": "49f1d9c12a38f85c8e93558d95638fe3c4689b375289c90b2bce6c384553353b",
+          "title": "Rammis Bank Job Vacancy 2026 – 10 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:33.885Z"
         }
       ]
     }
