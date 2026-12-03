@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2014,
+      "next_id": 2015,
       "links": [
         {
           "id": 1,
@@ -20134,6 +20134,16 @@
           "title": "Branch Laon Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:50.611Z"
+        },
+        {
+          "id": 2014,
+          "code": "2014",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/x8xc1tVhxS-freight-price-evaluator",
+          "url_hash": "7b71b3eeabce10b4b4cd64167b92c3dbd4a04b263cbd7685e2129532f77f6793",
+          "title": "Freight Price Evaluator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:50.749Z"
         }
       ]
     }
