@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 144,
+      "next_id": 145,
       "links": [
         {
           "id": 1,
@@ -1434,6 +1434,16 @@
           "title": "GBV OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:03.621Z"
+        },
+        {
+          "id": 144,
+          "code": "0144",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfbtLCCDmkemsRPZh53k2zI7RP7vIytO86dl3JD5YocuVwBvQ/viewform",
+          "url_hash": "a1b4389015188c6594fb1f1453dbdd46c9c4f332c2209ec5eeb97e7be2c8b41b",
+          "title": "IT, Technology and Software Engineering Jobs – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:03.655Z"
         }
       ]
     }
