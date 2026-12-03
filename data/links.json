@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 757,
+      "next_id": 758,
       "links": [
         {
           "id": 1,
@@ -7564,6 +7564,16 @@
           "title": "Senior Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:36.785Z"
+        },
+        {
+          "id": 757,
+          "code": "0757",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CJOhgdU7fQ-head-quality-management-clinical-governance-hqmcg",
+          "url_hash": "e44910cc107b520b39a8a1c9b9dd70767e58fc38c12bfcf3617aa912ea717c77",
+          "title": "Head, Quality Management & Clinical Governance (HQM&CG",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:36.848Z"
         }
       ]
     }
