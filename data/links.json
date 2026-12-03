@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 56,
+      "next_id": 57,
       "links": [
         {
           "id": 1,
@@ -554,6 +554,16 @@
           "title": "IT Applications & Data Quality Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:00.556Z"
+        },
+        {
+          "id": 56,
+          "code": "0056",
+          "business": "kbjobs",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2571&company=dashenbank",
+          "url_hash": "af82d7f1791e7583a2fcbfe38f49409b4c8c25e3a8bffda7381d6395aabc7555",
+          "title": "IT Infrastructure & Cyber Security Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:00.586Z"
         }
       ]
     }
