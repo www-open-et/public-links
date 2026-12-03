@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 613,
+      "next_id": 614,
       "links": [
         {
           "id": 1,
@@ -6124,6 +6124,16 @@
           "title": "Chief Holding Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:26.963Z"
+        },
+        {
+          "id": 613,
+          "code": "0613",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6olmdY03E7-marketing-manager",
+          "url_hash": "418b862088dd0e3de4adda5046778ee13693e486ec54ce3257b06c617941cc39",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:27.023Z"
         }
       ]
     }
