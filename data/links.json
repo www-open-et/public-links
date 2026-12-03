@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 37,
+      "next_id": 38,
       "links": [
         {
           "id": 1,
@@ -364,6 +364,16 @@
           "title": "PIN Multiple Job Vacancies in Ethiopia 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.964Z"
+        },
+        {
+          "id": 37,
+          "code": "0037",
+          "business": "kbjobs",
+          "url": "https://career.peopleinneed.net/?pos=1232until",
+          "url_hash": "0ccc552ec0ccc96416c3317f6841f1bf2b57fc71f9a81cb35b2cb698e91c20ed",
+          "title": "Finance Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.989Z"
         }
       ]
     }
