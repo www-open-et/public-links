@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 112,
+      "next_id": 113,
       "links": [
         {
           "id": 1,
@@ -1114,6 +1114,16 @@
           "title": "Human Resources Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.467Z"
+        },
+        {
+          "id": 112,
+          "code": "0112",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdGa7dDPM-aABF4855IGKauNZzWpqtCyn58hwuMQuU1JG-Bhw/viewform?usp=publish-editor",
+          "url_hash": "be23796fa1fc504b65875fb840e0e775b7be35557d08cf81b54ddcb09ad585d6",
+          "title": "Human Resources Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.506Z"
         }
       ]
     }
