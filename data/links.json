@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1692,
+      "next_id": 1693,
       "links": [
         {
           "id": 1,
@@ -16914,6 +16914,16 @@
           "title": "MARKETING MANAGER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:08.899Z"
+        },
+        {
+          "id": 1692,
+          "code": "1692",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lJQnY9Xc90-coffee-cupper",
+          "url_hash": "a2acf7743f2453eb1fd0e1bfff8e36b3ca845c5af1ea29f626e0f776724c31cd",
+          "title": "Coffee Cupper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:09.022Z"
         }
       ]
     }
