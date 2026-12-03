@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 850,
+      "next_id": 851,
       "links": [
         {
           "id": 1,
@@ -8494,6 +8494,16 @@
           "title": "Specialist: Customer Care & Support",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:43.833Z"
+        },
+        {
+          "id": 850,
+          "code": "0850",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ft4bXiyg1q-export-cost-accountant",
+          "url_hash": "a945ee0c60fcfdda5543ae175ddb7ab7594248f355b962ffbcf1ef9fd58ad4c1",
+          "title": "Export Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:43.908Z"
         }
       ]
     }
