@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1601,
+      "next_id": 1602,
       "links": [
         {
           "id": 1,
@@ -16004,6 +16004,16 @@
           "title": "Coffee Export Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:57.391Z"
+        },
+        {
+          "id": 1601,
+          "code": "1601",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iXlv42TgDA-junior-accountant",
+          "url_hash": "448063ee30959111a0df57097c7d5086b0f271619d5a61db36cad42cbdbc3e1b",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:57.510Z"
         }
       ]
     }
