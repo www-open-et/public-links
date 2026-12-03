@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1974,
+      "next_id": 1975,
       "links": [
         {
           "id": 1,
@@ -19734,6 +19734,16 @@
           "title": "Plumber",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:44.788Z"
+        },
+        {
+          "id": 1974,
+          "code": "1974",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/voAbcUSAmS-junior-sales-representative",
+          "url_hash": "f3d703e16eebda4ba75ad53e674b29db6e9fe09067ebecb3d68837b5c74d6cbe",
+          "title": "Junior Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:44.922Z"
         }
       ]
     }
