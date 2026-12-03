@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 501,
+      "next_id": 502,
       "links": [
         {
           "id": 1,
@@ -5004,6 +5004,16 @@
           "title": "Granite Quarry Operations & General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:20.094Z"
+        },
+        {
+          "id": 501,
+          "code": "0501",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2Q6MRgMP4V-admin-hr-secretary",
+          "url_hash": "ddaf3d5397f3672d9a3d466d0410b98dd7678006d3524a9d6071775b03eaff14",
+          "title": "Admin & HR Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:20.154Z"
         }
       ]
     }
