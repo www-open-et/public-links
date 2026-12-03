@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 847,
+      "next_id": 848,
       "links": [
         {
           "id": 1,
@@ -8464,6 +8464,16 @@
           "title": "Medical laboratory technician (Zebidar)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:43.606Z"
+        },
+        {
+          "id": 847,
+          "code": "0847",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Fkjdit7cap-senior-research-officer",
+          "url_hash": "fb57eec193105eeba71d473f0917313d0942b6ba20c429dbd7365c0d12860f03",
+          "title": "Senior Research Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:43.687Z"
         }
       ]
     }
