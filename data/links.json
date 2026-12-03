@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1003,
+      "next_id": 1004,
       "links": [
         {
           "id": 1,
@@ -10024,6 +10024,16 @@
           "title": "Marketing  & Sales Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:56.463Z"
+        },
+        {
+          "id": 1003,
+          "code": "1003",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LeebD7mJMH-productive-use-and-livelihood-advisor",
+          "url_hash": "74e991120062cf8facf9a742b1359626ff94ba9b96deae127121cf466742c170",
+          "title": "Productive Use and Livelihood Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:56.551Z"
         }
       ]
     }
