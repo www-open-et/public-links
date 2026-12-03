@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2058,
+      "next_id": 2059,
       "links": [
         {
           "id": 1,
@@ -20574,6 +20574,16 @@
           "title": "Manager, District Business",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:59.048Z"
+        },
+        {
+          "id": 2058,
+          "code": "2058",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yYk9dYXdVH-executive-assistant-to-the-group-ceo",
+          "url_hash": "f20e726fa4c2f9bf41d6947c6dbd10eaa4b1a223f5e9d10075d8deca48885002",
+          "title": "Executive Assistant to the Group CEO",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:59.175Z"
         }
       ]
     }
