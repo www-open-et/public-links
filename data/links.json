@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2250,
+      "next_id": 2251,
       "links": [
         {
           "id": 1,
@@ -22494,6 +22494,16 @@
           "title": "Communications Lead - iWork Programme",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:25.884Z"
+        },
+        {
+          "id": 2250,
+          "code": "2250",
+          "business": "kbjobs",
+          "url": "https://internal-sos-kd.icims.com/jobs/2960/general-manager-%e2%80%93-social-business/job",
+          "url_hash": "3621b630b3c2489db90155420f769c3d00823e917ccd3c71b8ae92edc2a7f51c",
+          "title": "General Manager -Social Business",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:26.008Z"
         }
       ]
     }
