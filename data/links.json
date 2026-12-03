@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1762,
+      "next_id": 1763,
       "links": [
         {
           "id": 1,
@@ -17614,6 +17614,16 @@
           "title": "Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:17.199Z"
+        },
+        {
+          "id": 1762,
+          "code": "1762",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/o1R2stdJ0V-senior-security-and-compliance-officer",
+          "url_hash": "c0a72f9fac2f4a903341ff3cdb1cc9edac3bd69aadca1cd897b4963b8c598b15",
+          "title": "Senior Security and Compliance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:17.325Z"
         }
       ]
     }
