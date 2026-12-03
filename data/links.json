@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1996,
+      "next_id": 1997,
       "links": [
         {
           "id": 1,
@@ -19954,6 +19954,16 @@
           "title": "Content Creator and Social Media Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:47.880Z"
+        },
+        {
+          "id": 1996,
+          "code": "1996",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wPy5qsswi0-executive-secretary-to-the-ceo",
+          "url_hash": "2f88f6f9b7188e4a2155f7e70cfe48445ec13b5822e040028988caa024e3df0e",
+          "title": "Executive Secretary to the CEO",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:48.026Z"
         }
       ]
     }
