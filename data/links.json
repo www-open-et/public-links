@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1040,
+      "next_id": 1041,
       "links": [
         {
           "id": 1,
@@ -10394,6 +10394,16 @@
           "title": "General Manager-– Kerchanshe Equipment/ Construction Machineries Department",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:59.519Z"
+        },
+        {
+          "id": 1040,
+          "code": "1040",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NLluMsQNVo-accountant",
+          "url_hash": "1fb6331a99ba0a5b2fcdc9f4520867637d7cd9c21235b148994284fde91af2df",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:59.610Z"
         }
       ]
     }
