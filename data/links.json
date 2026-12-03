@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1617,
+      "next_id": 1618,
       "links": [
         {
           "id": 1,
@@ -16164,6 +16164,16 @@
           "title": "Driver/Work as an office transport service driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:59.299Z"
+        },
+        {
+          "id": 1617,
+          "code": "1617",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/isyWo0f13l-account-developer",
+          "url_hash": "00daac8db93e979d4b1bda9c248ca87d4cc3565615f10984de341e794dac215d",
+          "title": "Account Developer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:59.431Z"
         }
       ]
     }
