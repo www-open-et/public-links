@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1366,
+      "next_id": 1367,
       "links": [
         {
           "id": 1,
@@ -13654,6 +13654,16 @@
           "title": "Graduate Trainee Program (Local) – Commerce",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:30.909Z"
+        },
+        {
+          "id": 1366,
+          "code": "1366",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Zus11nlhxo-junior-operator-hawassa",
+          "url_hash": "2b401abd1b631247b915b747fab3eb4fec21547d648fdb526e35b3baac9fbf34",
+          "title": "Junior Operator (Hawassa)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:31.012Z"
         }
       ]
     }
