@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1593,
+      "next_id": 1594,
       "links": [
         {
           "id": 1,
@@ -15924,6 +15924,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:56.451Z"
+        },
+        {
+          "id": 1593,
+          "code": "1593",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iDBb40KgaA-intern-consultant",
+          "url_hash": "17f93c13cff56b1021ccaf7daa3bc248155d2000081e88c0ba5763428abbf308",
+          "title": "Intern Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:56.575Z"
         }
       ]
     }
