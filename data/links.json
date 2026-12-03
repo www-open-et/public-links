@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1118,
+      "next_id": 1119,
       "links": [
         {
           "id": 1,
@@ -11174,6 +11174,16 @@
           "title": "Roller operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:06.493Z"
+        },
+        {
+          "id": 1118,
+          "code": "1118",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QdApxQpPOv-regional-capacity-building-advisor",
+          "url_hash": "7561705a9386840395e4af8d4183c9e77a3b9538aaeaccb4d37e38f111f0b8c3",
+          "title": "Regional Capacity Building Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:06.581Z"
         }
       ]
     }
