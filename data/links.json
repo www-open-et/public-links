@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 287,
+      "next_id": 288,
       "links": [
         {
           "id": 1,
@@ -2864,6 +2864,16 @@
           "title": "Graduate Internship Program",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:09.410Z"
+        },
+        {
+          "id": 287,
+          "code": "0287",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/graduate-product-advocacy-sales-associate-2e1ee5c1",
+          "url_hash": "8ab991c9c5f2a22a81275b0f5d4a933af6d7283a052f527940b1ace872ed584b",
+          "title": "Graduate Product Advocacy & Sales Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:09.453Z"
         }
       ]
     }
