@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1160,
+      "next_id": 1161,
       "links": [
         {
           "id": 1,
@@ -11594,6 +11594,16 @@
           "title": "Junior Contract Administration Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:10.283Z"
+        },
+        {
+          "id": 1160,
+          "code": "1160",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SQLA79HlIz-grant-and-finance-specialist",
+          "url_hash": "56d8f8ef122f05e6cb522e575e979310e5cb046095e86cf2f0cdd1465792f862",
+          "title": "GRANT AND FINANCE SPECIALIST",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:10.387Z"
         }
       ]
     }
