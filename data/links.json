@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1361,
+      "next_id": 1362,
       "links": [
         {
           "id": 1,
@@ -13604,6 +13604,16 @@
           "title": "Bid Notice Installation of a Battery-operated Power System",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:30.388Z"
+        },
+        {
+          "id": 1361,
+          "code": "1361",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZmgBhJ8Mck-cupper",
+          "url_hash": "d1171e68c89fe6808e8a22d719dfc22cd2c4dd46071c490dc8b2b2161b094bff",
+          "title": "Cupper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:30.492Z"
         }
       ]
     }
