@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1374,
+      "next_id": 1375,
       "links": [
         {
           "id": 1,
@@ -13734,6 +13734,16 @@
           "title": "Marketing officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:31.769Z"
+        },
+        {
+          "id": 1374,
+          "code": "1374",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/a5ZbyVX5og-mid-level-devops-engineer",
+          "url_hash": "fd87ed35ef7d2e4c8ff16bf6118ab020546f5e168201573c8dd5e611d489d3b8",
+          "title": "Mid-Level DevOps Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:31.885Z"
         }
       ]
     }
