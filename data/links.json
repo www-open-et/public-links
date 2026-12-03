@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 921,
+      "next_id": 922,
       "links": [
         {
           "id": 1,
@@ -9204,6 +9204,16 @@
           "title": "Cylinder machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:49.579Z"
+        },
+        {
+          "id": 921,
+          "code": "0921",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IfCXXeKwDv-marketing-management-lecturer",
+          "url_hash": "e879935175007339b28352c53d8792d2e21f478ebed8d3bfbf7740493e7bd946",
+          "title": "Marketing Management Lecturer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:49.732Z"
         }
       ]
     }
