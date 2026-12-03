@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2419,
+      "next_id": 2420,
       "links": [
         {
           "id": 1,
@@ -24184,6 +24184,16 @@
           "title": "Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:52.763Z"
+        },
+        {
+          "id": 2419,
+          "code": "2419",
+          "business": "kbjobs",
+          "url": "https://www.standby.me/",
+          "url_hash": "b717334ec0ff0c0950db7219851145fa5c90bc51723164509de32cf312a11d28",
+          "title": "General Service Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:52.913Z"
         }
       ]
     }
