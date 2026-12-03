@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 910,
+      "next_id": 911,
       "links": [
         {
           "id": 1,
@@ -9094,6 +9094,16 @@
           "title": "Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:48.454Z"
+        },
+        {
+          "id": 910,
+          "code": "0910",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/I4qGdGSdrh-program-officer",
+          "url_hash": "c7b55a2ffe0f85875e73b320f09f1015ab9c40b2de4d3d240f64cbb9f7e5a1fe",
+          "title": "Program Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:48.542Z"
         }
       ]
     }
