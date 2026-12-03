@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 892,
+      "next_id": 893,
       "links": [
         {
           "id": 1,
@@ -8914,6 +8914,16 @@
           "title": "Project Livelihood Officer (Kebribeyah)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:47.048Z"
+        },
+        {
+          "id": 892,
+          "code": "0892",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HTdCXpWJzU-senior-procurement-officer-foreign-procurement",
+          "url_hash": "d10d0c92bdf9f3ca4e152c9463276dcae4cb4f2005eaeaa189b354fa9018115f",
+          "title": "Senior Procurement Officer – Foreign Procurement",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:47.126Z"
         }
       ]
     }
