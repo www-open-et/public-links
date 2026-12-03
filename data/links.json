@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 120,
+      "next_id": 121,
       "links": [
         {
           "id": 1,
@@ -1194,6 +1194,16 @@
           "title": "Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:02.769Z"
+        },
+        {
+          "id": 120,
+          "code": "0120",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSd_oGkeN8GROgWO8M71LEx_d07fHQt-Ex5humCO1rKOJVuYaA/viewform",
+          "url_hash": "64badc8325473657e421ed04410a65a9c841877f794c466c08529a44e9550b9b",
+          "title": "Data Analyst/Research Assistance in Economics and Financing of Food Systems Policy in Africa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:02.804Z"
         }
       ]
     }
