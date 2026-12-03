@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2369,
+      "next_id": 2370,
       "links": [
         {
           "id": 1,
@@ -23684,6 +23684,16 @@
           "title": "Sponsorship System & Data Management Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:43.509Z"
+        },
+        {
+          "id": 2369,
+          "code": "2369",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Tigray-Region-Ethiopia/Community-Nutrition-Promotor_JR53816",
+          "url_hash": "b116b5115e6a6591199260522bd88ecdfb2f773241bc78aa8a40fc9187931c54",
+          "title": "Community Nutrition Promotor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:43.686Z"
         }
       ]
     }
