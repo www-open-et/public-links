@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1863,
+      "next_id": 1864,
       "links": [
         {
           "id": 1,
@@ -18624,6 +18624,16 @@
           "title": "Driver I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:30.096Z"
+        },
+        {
+          "id": 1863,
+          "code": "1863",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rSbSo7q6fS-information-managment-specialist",
+          "url_hash": "cc5555226074a156bc4b9ab484917c5a0cf1658ded1c4354efda4b5909453275",
+          "title": "Information Managment Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:30.222Z"
         }
       ]
     }
