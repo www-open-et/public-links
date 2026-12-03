@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 343,
+      "next_id": 344,
       "links": [
         {
           "id": 1,
@@ -3424,6 +3424,16 @@
           "title": "MSc Graduate Fellow - Genetic diversity forage spp collections (Four Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.865Z"
+        },
+        {
+          "id": 343,
+          "code": "0343",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/multi-sectoral-coordinator-district-level-1-492de460",
+          "url_hash": "b8327b22dcb93b6c60487e4a0253dbc0ac3417dbcf7ea0972a8d23e1f8f9155f",
+          "title": "Multi-Sectoral Coordinator, District Level 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.910Z"
         }
       ]
     }
