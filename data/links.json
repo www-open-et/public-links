@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1668,
+      "next_id": 1669,
       "links": [
         {
           "id": 1,
@@ -16674,6 +16674,16 @@
           "title": "Community Engagement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:05.994Z"
+        },
+        {
+          "id": 1668,
+          "code": "1668",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kY5ZVuJqYr-sales-officer",
+          "url_hash": "f65b0f21caf17e937e9c4f251e48f51137f02e5c625e4653eb0f9d51b4a31964",
+          "title": "Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:06.110Z"
         }
       ]
     }
