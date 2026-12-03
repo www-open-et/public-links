@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2362,
+      "next_id": 2363,
       "links": [
         {
           "id": 1,
@@ -23614,6 +23614,16 @@
           "title": "Health Systems Strengthening Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:42.434Z"
+        },
+        {
+          "id": 2362,
+          "code": "2362",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Addis-Ababa-Ethiopia/MNCH-N-Lead_JR53872",
+          "url_hash": "34f6d818ed574dd7dbd574a4a67abb66c30e468f48c385e24625e3d986996ada",
+          "title": "MNCH+N Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:42.585Z"
         }
       ]
     }
