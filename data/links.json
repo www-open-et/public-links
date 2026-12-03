@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1621,
+      "next_id": 1622,
       "links": [
         {
           "id": 1,
@@ -16204,6 +16204,16 @@
           "title": "Light Vehicle Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:59.792Z"
+        },
+        {
+          "id": 1621,
+          "code": "1621",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/izc5YgMBEc-senior-chemist",
+          "url_hash": "f279ca9ecb0a4157cb5798ada0d091280802f1369ba5c21fe632cdce74875b8d",
+          "title": "Senior Chemist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:59.901Z"
         }
       ]
     }
