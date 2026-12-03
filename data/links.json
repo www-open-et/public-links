@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 241,
+      "next_id": 242,
       "links": [
         {
           "id": 1,
@@ -2404,6 +2404,16 @@
           "title": "Dashen Bank Job Vacancies 2026 – 4 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.432Z"
+        },
+        {
+          "id": 241,
+          "code": "0241",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/data-collector-33b365f9",
+          "url_hash": "2342ddb378e8a70d8d88755092bf1454fc715d669983d5c35ada86a6a59f43a7",
+          "title": "Data Collector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.473Z"
         }
       ]
     }
