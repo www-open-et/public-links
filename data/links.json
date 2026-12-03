@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 948,
+      "next_id": 949,
       "links": [
         {
           "id": 1,
@@ -9474,6 +9474,16 @@
           "title": "Multi-Sectoral Coordinator, District Level 1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:52.077Z"
+        },
+        {
+          "id": 948,
+          "code": "0948",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Jj8XKYNAQY-auxiliary-machine-operatorsmechanics",
+          "url_hash": "7a1d6b1bd7260d97da13e5c97adc42721c41995e0eb5bb4af0748b43902ba447",
+          "title": "Auxiliary machine Operators/Mechanics",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:52.151Z"
         }
       ]
     }
