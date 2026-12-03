@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 888,
+      "next_id": 889,
       "links": [
         {
           "id": 1,
@@ -8874,6 +8874,16 @@
           "title": "HR Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:46.765Z"
+        },
+        {
+          "id": 888,
+          "code": "0888",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HLji2l27cl-data-encoder",
+          "url_hash": "5d338481f0e2c717d55d94c0d371bdf944bdbd5d8883a514eff933ba8340fa79",
+          "title": "Data Encoder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:46.829Z"
         }
       ]
     }
