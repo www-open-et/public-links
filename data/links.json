@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1574,
+      "next_id": 1575,
       "links": [
         {
           "id": 1,
@@ -15734,6 +15734,16 @@
           "title": "Project Officers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:54.209Z"
+        },
+        {
+          "id": 1574,
+          "code": "1574",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hY8pSvtfxO-director-of-child-care",
+          "url_hash": "daae6a68c4e73108fae1ddacdc3e7575ec31401798bd47d6cd9375720f43e93a",
+          "title": "Director of Child Care",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:54.324Z"
         }
       ]
     }
