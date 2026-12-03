@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1375,
+      "next_id": 1376,
       "links": [
         {
           "id": 1,
@@ -13744,6 +13744,16 @@
           "title": "Mid-Level DevOps Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:31.885Z"
+        },
+        {
+          "id": 1375,
+          "code": "1375",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/a9fTRLjAsF-software-engineer",
+          "url_hash": "dcf39b2e42337a6ac7bf53b8f68987289e4636260d223c100f87499e56090caf",
+          "title": "Software Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:31.983Z"
         }
       ]
     }
