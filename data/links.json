@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1240,
+      "next_id": 1241,
       "links": [
         {
           "id": 1,
@@ -12394,6 +12394,16 @@
           "title": "Senior Excavator Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:18.098Z"
+        },
+        {
+          "id": 1240,
+          "code": "1240",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VOnmqs4JDv-lead-ehs-head-on-behalf-of-our-clients",
+          "url_hash": "9085ed3f1cab7b0469bb6b43a3f1d9aa0e6b52ca54c991cb1024ab83c918839a",
+          "title": "Lead EHS Head- On behalf of our Clients",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:18.207Z"
         }
       ]
     }
