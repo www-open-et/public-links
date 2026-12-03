@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2007,
+      "next_id": 2008,
       "links": [
         {
           "id": 1,
@@ -20064,6 +20064,16 @@
           "title": "HSE Engineer (Health, Safety & Environment)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:49.478Z"
+        },
+        {
+          "id": 2007,
+          "code": "2007",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wsLCE0OtAt-procurement-team-leader",
+          "url_hash": "7bb89dd77daee877b56b3a7b15778bfbc9ce0a05e3d39eb2e6391d0e67b23bec",
+          "title": "Procurement Team leader",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:49.634Z"
         }
       ]
     }
