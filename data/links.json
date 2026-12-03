@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1387,
+      "next_id": 1388,
       "links": [
         {
           "id": 1,
@@ -13864,6 +13864,16 @@
           "title": "Finishing General foreman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:33.121Z"
+        },
+        {
+          "id": 1387,
+          "code": "1387",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/b1RvcTj773-insurance-safety-and-compliance-head",
+          "url_hash": "10e5790c00111fdf5c5739f697f5e6794c573dd26b8591653d6228153d1a4711",
+          "title": "Insurance, Safety and Compliance Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:33.224Z"
         }
       ]
     }
