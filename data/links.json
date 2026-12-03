@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2227,
+      "next_id": 2228,
       "links": [
         {
           "id": 1,
@@ -22264,6 +22264,16 @@
           "title": "Dashen Bank Job Vacancies 2026 – 3 Specialist Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:22.574Z"
+        },
+        {
+          "id": 2227,
+          "code": "2227",
+          "business": "kbjobs",
+          "url": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+          "url_hash": "a1295b976d3779743cd793459c9be8eb97140b95c196fdcaa265e664c686488e",
+          "title": "Senior Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:22.707Z"
         }
       ]
     }
