@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 431,
+      "next_id": 432,
       "links": [
         {
           "id": 1,
@@ -4304,6 +4304,16 @@
           "title": "Walia Steel Industry Job Vacancies 2026 – 9 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:16.172Z"
+        },
+        {
+          "id": 431,
+          "code": "0431",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/wash-sanitation-hygiene-and-merl-roster-positions-in-ethiopia-d78e83c9",
+          "url_hash": "b82b9b8a3707baee6ba9cb740f69fa8d168440db7e622c852200c81d10042bd9",
+          "title": "WASH, Sanitation, Hygiene and MERL Roster Positions in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:16.232Z"
         }
       ]
     }
