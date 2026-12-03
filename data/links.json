@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1516,
+      "next_id": 1517,
       "links": [
         {
           "id": 1,
@@ -15154,6 +15154,16 @@
           "title": "National immunization HIS advisor (consultant)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:47.540Z"
+        },
+        {
+          "id": 1516,
+          "code": "1516",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fNZWr4Av86-salesperson",
+          "url_hash": "571cd6a90431d2c5ac58bb14a2c95e292cb7b3aa5a2c11d8edd5db32a13f690a",
+          "title": "Salesperson",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:47.650Z"
         }
       ]
     }
