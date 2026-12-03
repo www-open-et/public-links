@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1212,
+      "next_id": 1213,
       "links": [
         {
           "id": 1,
@@ -12114,6 +12114,16 @@
           "title": "Natural Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:15.346Z"
+        },
+        {
+          "id": 1212,
+          "code": "1212",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UYuovwEULt-finance-intern",
+          "url_hash": "3aa1e87ecfea3f26c383ac0352e7094d39ce192e5bfca3e6ac08c7ae2aa2c25e",
+          "title": "Finance Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:15.445Z"
         }
       ]
     }
