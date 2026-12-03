@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2326,
+      "next_id": 2327,
       "links": [
         {
           "id": 1,
@@ -23254,6 +23254,16 @@
           "title": "Trainee Quality Control and Assurance Chemist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:36.962Z"
+        },
+        {
+          "id": 2326,
+          "code": "2326",
+          "business": "kbjobs",
+          "url": "https://t.me/championcustomerservice",
+          "url_hash": "b863f2aa0f793cff60868903cdeaed7e4dd74237b4744d206df19a3660868022",
+          "title": "Senior Real Estate Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:37.083Z"
         }
       ]
     }
