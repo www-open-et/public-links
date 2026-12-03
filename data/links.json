@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1620,
+      "next_id": 1621,
       "links": [
         {
           "id": 1,
@@ -16194,6 +16194,16 @@
           "title": "Terms of Reference: Study on Special Voting Arrangements and Disability-Inclusive Electoral Particip",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:59.673Z"
+        },
+        {
+          "id": 1620,
+          "code": "1620",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ivlNDS9siX-light-vehicle-driver",
+          "url_hash": "cd766c01852656f30b6c526165456deb4531c7a2b97dc7e2c1bdf2b7d9b62450",
+          "title": "Light Vehicle Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:59.792Z"
         }
       ]
     }
