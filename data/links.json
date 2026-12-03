@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 809,
+      "next_id": 810,
       "links": [
         {
           "id": 1,
@@ -8084,6 +8084,16 @@
           "title": "SAFETY AND SECURITY ASSISTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:40.643Z"
+        },
+        {
+          "id": 809,
+          "code": "0809",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ELqr723EIq-call-for-freelance-consultants-to-write-business-plans-for-seed-multipliers",
+          "url_hash": "991991388d24daf0562271ecff444cf13ad5d4c7ff97e4fc4a8d35433ebefc84",
+          "title": "Call for freelance consultants to write business plans for seed multipliers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:40.710Z"
         }
       ]
     }
