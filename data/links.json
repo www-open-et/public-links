@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 450,
+      "next_id": 451,
       "links": [
         {
           "id": 1,
@@ -4494,6 +4494,16 @@
           "title": "Senior mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:17.192Z"
+        },
+        {
+          "id": 450,
+          "code": "0450",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0SowvOFQAD-data-analyst",
+          "url_hash": "b526d44c15368b62687a9c2298414239364481d23a66c2864a02b45d494c0d55",
+          "title": "Data Analyst",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:17.242Z"
         }
       ]
     }
