@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1371,
+      "next_id": 1372,
       "links": [
         {
           "id": 1,
@@ -13704,6 +13704,16 @@
           "title": "Foreign Affairs Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:31.450Z"
+        },
+        {
+          "id": 1371,
+          "code": "1371",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/a3dNUGoGVE-qualitative-interviewer-and-analyst",
+          "url_hash": "a73591a817c0026eacb5de60acb54b7ae6455eaa485084a3cdb8459d8eb3d091",
+          "title": "Qualitative interviewer and analyst",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:31.551Z"
         }
       ]
     }
