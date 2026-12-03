@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1679,
+      "next_id": 1680,
       "links": [
         {
           "id": 1,
@@ -16784,6 +16784,16 @@
           "title": "HIV/TB Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:07.335Z"
+        },
+        {
+          "id": 1679,
+          "code": "1679",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/l4aH6UrAGj-sales-officer",
+          "url_hash": "4bd64fa7106d825c33d50d3ab4f3950b59c953b4b08f2e1b1e2f2ca448bafc73",
+          "title": "Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:07.446Z"
         }
       ]
     }
