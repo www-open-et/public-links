@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1721,
+      "next_id": 1722,
       "links": [
         {
           "id": 1,
@@ -17204,6 +17204,16 @@
           "title": "Finance and Economy Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:12.307Z"
+        },
+        {
+          "id": 1721,
+          "code": "1721",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mR6E0IZhCp-senior-store-keeper",
+          "url_hash": "29242fbfd0ae99c891bd2ef2d04d097fc231704638cca87288614431691e5625",
+          "title": "Senior Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:12.424Z"
         }
       ]
     }
