@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 661,
+      "next_id": 662,
       "links": [
         {
           "id": 1,
@@ -6604,6 +6604,16 @@
           "title": "Site Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:30.105Z"
+        },
+        {
+          "id": 661,
+          "code": "0661",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8fQ2Wx5vPe-electrical-engineer",
+          "url_hash": "2dd54255ae9b02bee914a70628f664dfb34c15b21e3bed0d46f57a95eec6888a",
+          "title": "Electrical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:30.163Z"
         }
       ]
     }
