@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1025,
+      "next_id": 1026,
       "links": [
         {
           "id": 1,
@@ -10244,6 +10244,16 @@
           "title": "Office Engineering Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:58.253Z"
+        },
+        {
+          "id": 1025,
+          "code": "1025",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MoM1MGrGia-education-in-emergency-officer",
+          "url_hash": "108a024ce568dc7ce9d405d286da423cdc51402e473cb10f71320e2205a9edae",
+          "title": "Education in Emergency Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:58.341Z"
         }
       ]
     }
