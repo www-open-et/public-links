@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1803,
+      "next_id": 1804,
       "links": [
         {
           "id": 1,
@@ -18024,6 +18024,16 @@
           "title": "Branch manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:22.311Z"
+        },
+        {
+          "id": 1803,
+          "code": "1803",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pQQu0bG4iL-logistics-finance-and-admin-officer",
+          "url_hash": "a402dd892f651232869cb9f7269502df1834e04faef7755d0554863689f0f3e9",
+          "title": "Logistics Finance and Admin Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:22.459Z"
         }
       ]
     }
