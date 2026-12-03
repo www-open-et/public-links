@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1358,
+      "next_id": 1359,
       "links": [
         {
           "id": 1,
@@ -13574,6 +13574,16 @@
           "title": "Senior Financing Follow-up and Work-out Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:30.036Z"
+        },
+        {
+          "id": 1358,
+          "code": "1358",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZdMC8dp8DR-area-manager",
+          "url_hash": "b73304f5dc4f2f92c4541e0580436a4e84ce5d7746a967cf0ceb6fad47697dab",
+          "title": "Area Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:30.148Z"
         }
       ]
     }
