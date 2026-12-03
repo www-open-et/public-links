@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1687,
+      "next_id": 1688,
       "links": [
         {
           "id": 1,
@@ -16864,6 +16864,16 @@
           "title": "KP friendly clinic Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:08.264Z"
+        },
+        {
+          "id": 1687,
+          "code": "1687",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lDKE8JVzyl-sales-representative-equipment-and-machinery",
+          "url_hash": "4ba91f51f0c05a06e89acff648d1004e977411d871848652dc9dd41d025336f6",
+          "title": "Sales Representative /Equipment and Machinery/",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:08.396Z"
         }
       ]
     }
