@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 604,
+      "next_id": 605,
       "links": [
         {
           "id": 1,
@@ -6034,6 +6034,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:26.367Z"
+        },
+        {
+          "id": 604,
+          "code": "0604",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6W5xEcATPO-marketing-catering-coordinator",
+          "url_hash": "1456e51ca5a7ee5c15b390f38a92e40a74dee3ee8b07a1fa8208cddb08672073",
+          "title": "Marketing & Catering Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:26.444Z"
         }
       ]
     }
