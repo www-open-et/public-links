@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1079,
+      "next_id": 1080,
       "links": [
         {
           "id": 1,
@@ -10784,6 +10784,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:03.149Z"
+        },
+        {
+          "id": 1079,
+          "code": "1079",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ox7F0T3qqm-finance-intern-nunhems-ethiopia-plc",
+          "url_hash": "a3499e8d63fe73bf7658c229f40096a86f495e7643d15c21899b26c57709ed98",
+          "title": "Finance Intern - Nunhems Ethiopia Plc",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:03.236Z"
         }
       ]
     }
