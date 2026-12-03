@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 248,
+      "next_id": 249,
       "links": [
         {
           "id": 1,
@@ -2474,6 +2474,16 @@
           "title": "Digital Learning Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.708Z"
+        },
+        {
+          "id": 248,
+          "code": "0248",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/digital-marketing-income-generating-activities-human-resources-officer-job-vacancies-b2f0779c",
+          "url_hash": "fd886d206eba54dd6f4f1c5c4fbff140456cfa6953d2cc237cecb92ab46097f2",
+          "title": "Digital Marketing, Income Generating Activities & Human Resources Officer Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.748Z"
         }
       ]
     }
