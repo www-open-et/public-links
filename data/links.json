@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 74,
+      "next_id": 75,
       "links": [
         {
           "id": 1,
@@ -734,6 +734,16 @@
           "title": "Ethio Tebib General Hospital Job Vacancies 2026 (12 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:01.117Z"
+        },
+        {
+          "id": 74,
+          "code": "0074",
+          "business": "kbjobs",
+          "url": "https://careers.smartrecruiters.com/Deloitte6/east-africa",
+          "url_hash": "d35d24f455aceee7c16172d64781ed56f985834195e5c60c505630cbf522572b",
+          "title": "Administrative Support",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:01.147Z"
         }
       ]
     }
