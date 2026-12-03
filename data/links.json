@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 93,
+      "next_id": 94,
       "links": [
         {
           "id": 1,
@@ -924,6 +924,16 @@
           "title": "Project Technical Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:01.751Z"
+        },
+        {
+          "id": 93,
+          "code": "0093",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/document/d/1pwDt_hpEmXi33FT2fBUc7H5jr10NZIZf3xaH6LFGvEQ/edit?usp=sharing",
+          "url_hash": "0ee82c46415140df938e2ee229209694b1fb2c5090ceecff192bce845b33b108",
+          "title": "Consultancy Service for Gender Mainstreaming Training Facilitation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:01.785Z"
         }
       ]
     }
