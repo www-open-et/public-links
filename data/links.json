@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1518,
+      "next_id": 1519,
       "links": [
         {
           "id": 1,
@@ -15174,6 +15174,16 @@
           "title": "Monitoring Evaluation, Accountability and Learning (MEAL) Supervisor.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:47.756Z"
+        },
+        {
+          "id": 1518,
+          "code": "1518",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fPnNWN0waj-project-coordinator-kebribeyah",
+          "url_hash": "c993987825a6eae88add43ad174c569ac55e42006d78083783119c08102a3d5c",
+          "title": "Project Coordinator (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:47.874Z"
         }
       ]
     }
