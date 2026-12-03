@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2079,
+      "next_id": 2080,
       "links": [
         {
           "id": 1,
@@ -20784,6 +20784,16 @@
           "title": "Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:01.968Z"
+        },
+        {
+          "id": 2079,
+          "code": "2079",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zBaT7NyTvg-store-keeper-i",
+          "url_hash": "b25a811f7fd602000bbcbdbbc114ed7e33dcdf1aa0f8bc09a7da8f25110114a9",
+          "title": "Store Keeper I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:02.090Z"
         }
       ]
     }
