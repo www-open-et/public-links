@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1752,
+      "next_id": 1753,
       "links": [
         {
           "id": 1,
@@ -17514,6 +17514,16 @@
           "title": "Machinist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:16.005Z"
+        },
+        {
+          "id": 1752,
+          "code": "1752",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nXqkIPaYsk-project-finance-and-administration-officer",
+          "url_hash": "a05a9374edfed8f94bc3e2ac69b4fc381168c7f87c017e1cd7fc2a86fd174adc",
+          "title": "Project Finance and Administration Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:16.117Z"
         }
       ]
     }
