@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 998,
+      "next_id": 999,
       "links": [
         {
           "id": 1,
@@ -9974,6 +9974,16 @@
           "title": "Invitation for Bids-Printing of Training Bulletins and Toolkits",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:56.044Z"
+        },
+        {
+          "id": 998,
+          "code": "0998",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LPoVO0gIYY-school-director",
+          "url_hash": "8a682aaf6037a99209cf5c62159b4b639494bc7b1ef9357dee3039906425b49c",
+          "title": "School Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:56.121Z"
         }
       ]
     }
