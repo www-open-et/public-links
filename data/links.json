@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1552,
+      "next_id": 1553,
       "links": [
         {
           "id": 1,
@@ -15514,6 +15514,16 @@
           "title": "Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:51.582Z"
+        },
+        {
+          "id": 1552,
+          "code": "1552",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/grRThCrAsG-iycf-e-officer",
+          "url_hash": "7cf48cc8782e37ab6eec52d964a061714dee9c8e98b61667580ab2b13f21657b",
+          "title": "IYCF-E Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:51.704Z"
         }
       ]
     }
