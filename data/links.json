@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1829,
+      "next_id": 1830,
       "links": [
         {
           "id": 1,
@@ -18284,6 +18284,16 @@
           "title": "Pre-Recorded Video Teachers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:25.724Z"
+        },
+        {
+          "id": 1829,
+          "code": "1829",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qMCgkk0UsA-sewing-supervisor",
+          "url_hash": "1a564fc5c02549c0de58331502f9188283b8230dbcd8109fce6b7c031229f96c",
+          "title": "Sewing Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:25.854Z"
         }
       ]
     }
