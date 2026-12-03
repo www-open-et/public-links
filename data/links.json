@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1524,
+      "next_id": 1525,
       "links": [
         {
           "id": 1,
@@ -15234,6 +15234,16 @@
           "title": "Senior Crane Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:48.414Z"
+        },
+        {
+          "id": 1524,
+          "code": "1524",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/frL58YXoTr-coffee-processing-factory-shift-coordinator",
+          "url_hash": "85b775ea7bf3ad0e7706a92797125b2ae8d5f8d398ca6757e1ad9b321756b439",
+          "title": "Coffee Processing Factory Shift Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:48.528Z"
         }
       ]
     }
