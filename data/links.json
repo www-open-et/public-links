@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 17,
+      "next_id": 18,
       "links": [
         {
           "id": 1,
@@ -164,6 +164,16 @@
           "title": "Clinical Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.447Z"
+        },
+        {
+          "id": 17,
+          "code": "0017",
+          "business": "kbjobs",
+          "url": "https://ahaduacademy.com/course_page_visitor/project-management-foundation-an-organizational-perspective/",
+          "url_hash": "2e513672429cfcead84439fb11a09829981edfe278db6bb6a6ba62ac5c9cba7b",
+          "title": "Haramaya University Project Management Foundation Online Short Course",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.469Z"
         }
       ]
     }
