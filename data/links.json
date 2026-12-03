@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 942,
+      "next_id": 943,
       "links": [
         {
           "id": 1,
@@ -9414,6 +9414,16 @@
           "title": "General foreman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:51.621Z"
+        },
+        {
+          "id": 942,
+          "code": "0942",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JGvIRh4zgl-thermo-mechanical-treatment-tmt-operator",
+          "url_hash": "4f768457c6e8b131d7df24781bf3b513c39170cc65d06eaa030f86470aaa92f2",
+          "title": "Thermo Mechanical treatment (TMT) Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:51.688Z"
         }
       ]
     }
