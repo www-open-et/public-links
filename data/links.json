@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1000,
+      "next_id": 1001,
       "links": [
         {
           "id": 1,
@@ -9994,6 +9994,16 @@
           "title": "Graduate Product Advocacy & Sales Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:56.202Z"
+        },
+        {
+          "id": 1000,
+          "code": "1000",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LWw0XBlz9T-project-livelihood-officer-abbiy-addi",
+          "url_hash": "abb60f4982d7ea8aec66bd45cae1284d3b7b8b28e8c09cbf55309899537d9c5a",
+          "title": "Project Livelihood Officer (Abbiy Addi)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:56.279Z"
         }
       ]
     }
