@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 929,
+      "next_id": 930,
       "links": [
         {
           "id": 1,
@@ -9284,6 +9284,16 @@
           "title": "Human Resources Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:50.606Z"
+        },
+        {
+          "id": 929,
+          "code": "0929",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IuqMjoMXeA-hiv-services-director",
+          "url_hash": "981deaf6c1b906b7b7d7974827cdfa4bfcc7a4d9f61729f85f401959532bc1b8",
+          "title": "HIV Services Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:50.696Z"
         }
       ]
     }
