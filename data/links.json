@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 715,
+      "next_id": 716,
       "links": [
         {
           "id": 1,
@@ -7144,6 +7144,16 @@
           "title": "Bar manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:33.818Z"
+        },
+        {
+          "id": 715,
+          "code": "0715",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/AT5wmXsSTv-construction-engineer",
+          "url_hash": "27201f522e74781f56558844c2cbf887af5e4ddf42303d126283bb1b3855d261",
+          "title": "Construction Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:33.886Z"
         }
       ]
     }
