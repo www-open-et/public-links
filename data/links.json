@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 349,
+      "next_id": 350,
       "links": [
         {
           "id": 1,
@@ -3484,6 +3484,16 @@
           "title": "Nile Insurance Job Vacancy 2026 – 10 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.131Z"
+        },
+        {
+          "id": 349,
+          "code": "0349",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/noah-microfinance-9-job-vacancies-c898f775",
+          "url_hash": "95f517c31d2b8063092b2037c967c4ad93bbc0bbca563b7d4b2bdf51a4f87c64",
+          "title": "Noah Microfinance 9 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.171Z"
         }
       ]
     }
