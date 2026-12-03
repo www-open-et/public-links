@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1700,
+      "next_id": 1701,
       "links": [
         {
           "id": 1,
@@ -16994,6 +16994,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:09.846Z"
+        },
+        {
+          "id": 1700,
+          "code": "1700",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lVUgP7NAMx-junior-accountant",
+          "url_hash": "f3905d5900c8bbb2d20f48513a5a427966f525eeeb2e442c8c9c93c94ad444c9",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:09.960Z"
         }
       ]
     }
