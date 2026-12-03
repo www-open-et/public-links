@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1281,
+      "next_id": 1282,
       "links": [
         {
           "id": 1,
@@ -12804,6 +12804,16 @@
           "title": "Finance Analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:22.273Z"
+        },
+        {
+          "id": 1281,
+          "code": "1281",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Wlf9pfDb5E-junior-secretary",
+          "url_hash": "e01759b7bef75cf80b638a619d93eeea0f346f956146ef2dc32844214ba32604",
+          "title": "Junior Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:22.373Z"
         }
       ]
     }
