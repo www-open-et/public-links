@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1521,
+      "next_id": 1522,
       "links": [
         {
           "id": 1,
@@ -15204,6 +15204,16 @@
           "title": "Banking Business Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:48.090Z"
+        },
+        {
+          "id": 1521,
+          "code": "1521",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fX7rPE4eRn-monitoring-evaluation-accountability-and-learning-officer-bsp",
+          "url_hash": "493430211b52be62bd198d8e54a79b21f625907bce1f53cf24cb0f7bb7a45ff3",
+          "title": "Monitoring, Evaluation, Accountability and Learning Officer- BSP",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:48.197Z"
         }
       ]
     }
