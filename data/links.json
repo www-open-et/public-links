@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2321,
+      "next_id": 2322,
       "links": [
         {
           "id": 1,
@@ -23204,6 +23204,16 @@
           "title": "Junior Real Estate Sales Agent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:36.188Z"
+        },
+        {
+          "id": 2321,
+          "code": "2321",
+          "business": "kbjobs",
+          "url": "https://t.me/MoHCareerOpportu",
+          "url_hash": "eae36161beeccf0d07bef75628c2ec70f6cdf8948ab3b75d5317510694f41e76",
+          "title": "Special Advisor for Human Resources for Health",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:36.335Z"
         }
       ]
     }
