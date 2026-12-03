@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1230,
+      "next_id": 1231,
       "links": [
         {
           "id": 1,
@@ -12294,6 +12294,16 @@
           "title": "Senior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:17.112Z"
+        },
+        {
+          "id": 1230,
+          "code": "1230",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/V7gO9ZS4sy-general-ledger-payroll-tax-and-compliance-accountant",
+          "url_hash": "9feb3ab9bc7fe6e9483d71086f8348bf11ead76a4222ca67548b521dd81922fe",
+          "title": "General Ledger, Payroll, Tax and Compliance Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:17.224Z"
         }
       ]
     }
