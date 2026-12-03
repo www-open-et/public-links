@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1600,
+      "next_id": 1601,
       "links": [
         {
           "id": 1,
@@ -15994,6 +15994,16 @@
           "title": "Line Process Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:57.279Z"
+        },
+        {
+          "id": 1600,
+          "code": "1600",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iVU4qbwY02-coffee-export-manager",
+          "url_hash": "3346b798ab798b1027ea0a32352d7566e33ef863059c208373d1d430a908306d",
+          "title": "Coffee Export Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:57.391Z"
         }
       ]
     }
