@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1082,
+      "next_id": 1083,
       "links": [
         {
           "id": 1,
@@ -10814,6 +10814,16 @@
           "title": "Marketing Team Leader",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:03.436Z"
+        },
+        {
+          "id": 1082,
+          "code": "1082",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/P2a1M0PSKW-hr-business-partner-batu",
+          "url_hash": "8304543c2e621a17b58e20a4d02b6ce2b55578b45d925c8fc795f5a5873a7ccc",
+          "title": "HR Business Partner (Batu)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:03.522Z"
         }
       ]
     }
