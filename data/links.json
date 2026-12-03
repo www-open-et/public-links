@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1558,
+      "next_id": 1559,
       "links": [
         {
           "id": 1,
@@ -15574,6 +15574,16 @@
           "title": "Auto Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:52.290Z"
+        },
+        {
+          "id": 1558,
+          "code": "1558",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gymZd4rF3M-fleet-supervisor",
+          "url_hash": "f1a7aeca8bab00306c59c9ea5b57f0bd72439e54d6f871bbe538ca1ada2daf08",
+          "title": "Fleet supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:52.407Z"
         }
       ]
     }
