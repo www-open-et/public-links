@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 662,
+      "next_id": 663,
       "links": [
         {
           "id": 1,
@@ -6614,6 +6614,16 @@
           "title": "Electrical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:30.163Z"
+        },
+        {
+          "id": 662,
+          "code": "0662",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8iG7lJ9Ogu-call-for-consultancy-service-for-outsourcing-data-encoding-support-for-snv-in-ethiopia-rayee-ii-programme",
+          "url_hash": "c00da315afd31dfbde6c484b18fd3543a4ac2d4e2daa66d3080139b1a56e23a5",
+          "title": "Call for Consultancy Service for Outsourcing Data Encoding Support  for SNV in Ethiopia - RAYEE II P",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:30.233Z"
         }
       ]
     }
