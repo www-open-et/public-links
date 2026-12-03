@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1051,
+      "next_id": 1052,
       "links": [
         {
           "id": 1,
@@ -10504,6 +10504,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:00.473Z"
+        },
+        {
+          "id": 1051,
+          "code": "1051",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NoAtV5WIVk-junior-nurse",
+          "url_hash": "2728c958d6c6eb5a7b594401880096553fbc4b7408890bc4180141d081c8b2a8",
+          "title": "Junior Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:00.550Z"
         }
       ]
     }
