@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 877,
+      "next_id": 878,
       "links": [
         {
           "id": 1,
@@ -8764,6 +8764,16 @@
           "title": "Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:45.934Z"
+        },
+        {
+          "id": 877,
+          "code": "0877",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GvwbnQ5vp4-human-rights-officer-disabilities-and-older-person-rights",
+          "url_hash": "15cfb7feb38e9719ac0a7ab49d7cfc5fc7701f8d0264aeaffa5891f5e9659839",
+          "title": "Human Rights Officer, Disabilities and Older Person Rights",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:46.010Z"
         }
       ]
     }
