@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1227,
+      "next_id": 1228,
       "links": [
         {
           "id": 1,
@@ -12264,6 +12264,16 @@
           "title": "Customer service officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:16.823Z"
+        },
+        {
+          "id": 1227,
+          "code": "1227",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/V0nL9VwGl5-heavy-truck-driver",
+          "url_hash": "667f8ecd445d2551f0189be39a54e0945955b480b283f418b716e3aec4e182c1",
+          "title": "Heavy Truck Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:16.920Z"
         }
       ]
     }
