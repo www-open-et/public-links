@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 868,
+      "next_id": 869,
       "links": [
         {
           "id": 1,
@@ -8674,6 +8674,16 @@
           "title": "Coffee export and documentation specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:45.229Z"
+        },
+        {
+          "id": 868,
+          "code": "0868",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GdfAJkjilD-senior-accountant",
+          "url_hash": "3eabb5cac09e438bb3b41e6697270e6058af4dcd5eaca63cecf14e4c50b4f502",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:45.306Z"
         }
       ]
     }
