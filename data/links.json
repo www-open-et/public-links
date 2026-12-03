@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 471,
+      "next_id": 472,
       "links": [
         {
           "id": 1,
@@ -4704,6 +4704,16 @@
           "title": "Branch Laon Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:18.380Z"
+        },
+        {
+          "id": 471,
+          "code": "0471",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1AnIS4OmAi-senior-accountant-wholesale-commercial-operations",
+          "url_hash": "0c1013851713eb1785b22ce43dc45ad74717bc161c95d9b332c96e5c3fafa83a",
+          "title": "Senior Accountant (Wholesale & Commercial Operations)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:18.440Z"
         }
       ]
     }
