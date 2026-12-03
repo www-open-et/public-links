@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1278,
+      "next_id": 1279,
       "links": [
         {
           "id": 1,
@@ -12774,6 +12774,16 @@
           "title": "Senior Welder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:21.989Z"
+        },
+        {
+          "id": 1278,
+          "code": "1278",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Whr5E2sCEp-accountant",
+          "url_hash": "06e0f58a5c7c0f44a61b889599d2c2683f9a9b7e3e16b3e07d130b2b5e2e985d",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:22.070Z"
         }
       ]
     }
