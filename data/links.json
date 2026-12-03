@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 681,
+      "next_id": 682,
       "links": [
         {
           "id": 1,
@@ -6804,6 +6804,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:31.387Z"
+        },
+        {
+          "id": 681,
+          "code": "0681",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9G0mZKONtC-data-encoder",
+          "url_hash": "920898d9eff3df755b5f3b229a3a76fb4bca52ccd806a9b33af4b7c6f2e542f5",
+          "title": "Data Encoder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:31.451Z"
         }
       ]
     }
