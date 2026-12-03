@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1144,
+      "next_id": 1145,
       "links": [
         {
           "id": 1,
@@ -11434,6 +11434,16 @@
           "title": "Senior Human Resource Officer/HR Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:08.799Z"
+        },
+        {
+          "id": 1144,
+          "code": "1144",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Rjx6D03p1k-area-manager",
+          "url_hash": "e0675bcaaa9813b5ffab2b6c006930ea9f3938718593c995774ca58f9197d82e",
+          "title": "Area Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:08.887Z"
         }
       ]
     }
