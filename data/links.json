@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2016,
+      "next_id": 2017,
       "links": [
         {
           "id": 1,
@@ -20154,6 +20154,16 @@
           "title": "Regional Immunization HIS specialist – Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:50.899Z"
+        },
+        {
+          "id": 2016,
+          "code": "2016",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xABw8p7Q3I-senior-critical-care-nurse",
+          "url_hash": "5283233fde9dd37b85968224e57edd51c6452871fb619ebd592a1b2b1288aad8",
+          "title": "Senior Critical Care Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:51.048Z"
         }
       ]
     }
