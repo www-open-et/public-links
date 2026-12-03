@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 887,
+      "next_id": 888,
       "links": [
         {
           "id": 1,
@@ -8864,6 +8864,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:46.688Z"
+        },
+        {
+          "id": 887,
+          "code": "0887",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HE0CEXTZHs-hr-assistant",
+          "url_hash": "5d7432b709ecc7ed516a556602e98accc037c6a789fa86add4f8e84ab9f988fe",
+          "title": "HR Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:46.765Z"
         }
       ]
     }
