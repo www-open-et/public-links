@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1326,
+      "next_id": 1327,
       "links": [
         {
           "id": 1,
@@ -13254,6 +13254,16 @@
           "title": "Purchaser",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:26.763Z"
+        },
+        {
+          "id": 1326,
+          "code": "1326",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YiOD2HlCwC-english-language-learner-ell-support-teacher",
+          "url_hash": "dcdd575979c1083a692a7d9e64b606ab3ef047702fedfad85d5e8262a00100d5",
+          "title": "English Language Learner (ELL) Support Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:26.868Z"
         }
       ]
     }
