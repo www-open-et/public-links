@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 678,
+      "next_id": 679,
       "links": [
         {
           "id": 1,
@@ -6774,6 +6774,16 @@
           "title": "Branch Laon Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:31.192Z"
+        },
+        {
+          "id": 678,
+          "code": "0678",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9ESMssEbAr-safety-and-security-assistant",
+          "url_hash": "7caa18fabefacc5f2a97b5b3e6efb480e62e444d36802e18cdfc0013022c79e6",
+          "title": "SAFETY AND SECURITY ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:31.252Z"
         }
       ]
     }
