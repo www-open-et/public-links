@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1342,
+      "next_id": 1343,
       "links": [
         {
           "id": 1,
@@ -13414,6 +13414,16 @@
           "title": "Import Documentation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:28.392Z"
+        },
+        {
+          "id": 1342,
+          "code": "1342",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZFJo60dECK-executive-secretary",
+          "url_hash": "dbf9f316c4aa245179e039a1b0f4b8416fa6950100277756bcf8601b46199699",
+          "title": "Executive Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:28.500Z"
         }
       ]
     }
