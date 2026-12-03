@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1420,
+      "next_id": 1421,
       "links": [
         {
           "id": 1,
@@ -14194,6 +14194,16 @@
           "title": "English Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:36.770Z"
+        },
+        {
+          "id": 1420,
+          "code": "1420",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/c0XGdpFZhN-",
+          "url_hash": "9b6b6e24c8d6eab71ec06486f77a6138ab25cb8ddb3ac6a15ccd21f02c17938e",
+          "title": "ምርት ሱፐርቫይዘር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:36.874Z"
         }
       ]
     }
