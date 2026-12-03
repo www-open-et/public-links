@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1503,
+      "next_id": 1504,
       "links": [
         {
           "id": 1,
@@ -15024,6 +15024,16 @@
           "title": "Sales Supervisor (Addis Ababa)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:46.041Z"
+        },
+        {
+          "id": 1503,
+          "code": "1503",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/euZbPhpuv7-inventory-controller",
+          "url_hash": "5ebe931d022772dd34555c8f4ac6eda9d0da2f756d15417a3f721fc1d0e33ffc",
+          "title": "Inventory Controller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:46.150Z"
         }
       ]
     }
