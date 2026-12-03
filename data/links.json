@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 805,
+      "next_id": 806,
       "links": [
         {
           "id": 1,
@@ -8044,6 +8044,16 @@
           "title": "General Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:40.324Z"
+        },
+        {
+          "id": 805,
+          "code": "0805",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EDhm6thQ8y-driver",
+          "url_hash": "0793c21c72d6f6d5f7ae671d05f82a6d38f1264aef964ac0f7dcb89e80e56a73",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:40.401Z"
         }
       ]
     }
