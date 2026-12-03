@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2085,
+      "next_id": 2086,
       "links": [
         {
           "id": 1,
@@ -20844,6 +20844,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:02.769Z"
+        },
+        {
+          "id": 2085,
+          "code": "2085",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zKsiwinIlv-associate-procurement",
+          "url_hash": "41705a224d20fdbdca256a74a5a30f403eed52773b0fd778f4dd9b8ff2f9ce6b",
+          "title": "Associate, Procurement",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:02.911Z"
         }
       ]
     }
