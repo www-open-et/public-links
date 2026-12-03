@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 401,
+      "next_id": 402,
       "links": [
         {
           "id": 1,
@@ -4004,6 +4004,16 @@
           "title": "Sales Trainee",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:14.656Z"
+        },
+        {
+          "id": 401,
+          "code": "0401",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/salesperson-sales-supervisor-and-area-sales-manager-vacancies-in-ethiopia-2026-42120809",
+          "url_hash": "b7c436e8ecf3a3cbb175907db4f7cf0940d7acad86fd8c8e2380804c42083797",
+          "title": "Salesperson, Sales Supervisor and Area Sales Manager Vacancies in Ethiopia – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:14.708Z"
         }
       ]
     }
