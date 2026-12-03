@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1788,
+      "next_id": 1789,
       "links": [
         {
           "id": 1,
@@ -17874,6 +17874,16 @@
           "title": "Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:20.434Z"
+        },
+        {
+          "id": 1788,
+          "code": "1788",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/onCauC8cKl-call-for-tender-annual-auditing-services-for-nabu-ethiopia",
+          "url_hash": "673b831134c2a109c8f3b6b04cb01f744abf3bf671ab38a26242ea776098ac4e",
+          "title": "Call for Tender  Annual Auditing Services for NABU Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:20.551Z"
         }
       ]
     }
