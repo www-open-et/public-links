@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1876,
+      "next_id": 1877,
       "links": [
         {
           "id": 1,
@@ -18754,6 +18754,16 @@
           "title": "Route Planning Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:31.763Z"
+        },
+        {
+          "id": 1876,
+          "code": "1876",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ro0uQtNGvn-civil-engineer-qa-qc-engineer",
+          "url_hash": "e4fddad73a4a7f122a713ef7f4c8e2a9b0b3f470a10178baf204f278c94897a1",
+          "title": "Civil Engineer (QA-QC Engineer)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:31.882Z"
         }
       ]
     }
