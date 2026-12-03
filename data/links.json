@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1604,
+      "next_id": 1605,
       "links": [
         {
           "id": 1,
@@ -16034,6 +16034,16 @@
           "title": "Senior Banking Business Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:57.762Z"
+        },
+        {
+          "id": 1604,
+          "code": "1604",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iZFiFP01EX-senior-whole-sales-pharmaticical",
+          "url_hash": "78054bbc078fc0f9d9ec63aeca71b3433c0e901a06581274cc88e9ced5000fc3",
+          "title": "Senior  whole sales   (Pharmaticical )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:57.884Z"
         }
       ]
     }
