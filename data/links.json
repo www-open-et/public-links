@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 176,
+      "next_id": 177,
       "links": [
         {
           "id": 1,
@@ -1754,6 +1754,16 @@
           "title": "Store Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:04.813Z"
+        },
+        {
+          "id": 176,
+          "code": "0176",
+          "business": "kbjobs",
+          "url": "https://erp.orointbank.com.et/jobs",
+          "url_hash": "17a359fe47e679a6c7bd11100c74d82c01e48f912d7fb19f26a7643c9b24210b",
+          "title": "Oromia Bank S.C. Job Vacancies 2026 (5 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:04.851Z"
         }
       ]
     }
