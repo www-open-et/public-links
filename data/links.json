@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 27,
+      "next_id": 28,
       "links": [
         {
           "id": 1,
@@ -264,6 +264,16 @@
           "title": "Junior mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:45:59.694Z"
+        },
+        {
+          "id": 27,
+          "code": "0027",
+          "business": "kbjobs",
+          "url": "https://bit.ly/487RhnZ",
+          "url_hash": "d431468c602aa49e56d08e80993a9e777aa672e9ac63d6814c3af1a4325db243",
+          "title": "Machine Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:45:59.721Z"
         }
       ]
     }
