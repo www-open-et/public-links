@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 353,
+      "next_id": 354,
       "links": [
         {
           "id": 1,
@@ -3524,6 +3524,16 @@
           "title": "Occupational Therapy Internship",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.302Z"
+        },
+        {
+          "id": 353,
+          "code": "0353",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/office-engineer-fcbab191",
+          "url_hash": "4c67cc57d1afa41fb4590a807c5fbc1a98e43153b87a51591562a0e66ba27e16",
+          "title": "Office Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.363Z"
         }
       ]
     }
