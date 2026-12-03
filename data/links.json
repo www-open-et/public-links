@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 258,
+      "next_id": 259,
       "links": [
         {
           "id": 1,
@@ -2574,6 +2574,16 @@
           "title": "EKT Trade and Investment Fresh Graduate Jobs 2026 – 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.151Z"
+        },
+        {
+          "id": 258,
+          "code": "0258",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/el-hadar-engineering-34-job-vacancies-d1c1a3ea",
+          "url_hash": "f73144fe2397f891927c539a8c18a1a09056a7038b55b7c4171c58335daf1353",
+          "title": "EL-HADAR Engineering – 34 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.192Z"
         }
       ]
     }
