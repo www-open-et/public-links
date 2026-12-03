@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 339,
+      "next_id": 340,
       "links": [
         {
           "id": 1,
@@ -3384,6 +3384,16 @@
           "title": "Medical, Pharmaceutical, Accounting and IT Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.689Z"
+        },
+        {
+          "id": 339,
+          "code": "0339",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/mental-health-and-psycho-social-support-officer-a814b414",
+          "url_hash": "dc5cc8e8d8e3ec259c566643c4bcaa135d5577c5da4884c63f7f1fdd9bf6e9b3",
+          "title": "Mental Health and Psycho Social Support Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.735Z"
         }
       ]
     }
