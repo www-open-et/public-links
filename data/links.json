@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 719,
+      "next_id": 720,
       "links": [
         {
           "id": 1,
@@ -7184,6 +7184,16 @@
           "title": "Junior Researcher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:34.102Z"
+        },
+        {
+          "id": 719,
+          "code": "0719",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ag7Ihu7R7y-digital-marketing-and-social-media-management-officer",
+          "url_hash": "be4065caa68487574014273f1246eba8e9219aedd5970bad799e1117d7001a1a",
+          "title": "Digital Marketing and Social Media Management Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:34.170Z"
         }
       ]
     }
