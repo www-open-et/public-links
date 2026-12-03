@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1439,
+      "next_id": 1440,
       "links": [
         {
           "id": 1,
@@ -14384,6 +14384,16 @@
           "title": "General Forman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:38.827Z"
+        },
+        {
+          "id": 1439,
+          "code": "1439",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cV6uCDca28-hr-officer-general-services",
+          "url_hash": "4fa690c06377562d9b644058a362c5cc228e1eee874f17ef11feba828b8de855",
+          "title": "HR Officer & General Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:38.937Z"
         }
       ]
     }
