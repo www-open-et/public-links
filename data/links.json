@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 958,
+      "next_id": 959,
       "links": [
         {
           "id": 1,
@@ -9574,6 +9574,16 @@
           "title": "Social Media Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:52.835Z"
+        },
+        {
+          "id": 958,
+          "code": "0958",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JyH9QJsWEk-business-information-systems-bis-officer-erppos-administration-support",
+          "url_hash": "712629c7e3a6d2a9057d6d40f31c1ba61a9e28f81f2cdff32d3e347e6a31da3e",
+          "title": "Business Information Systems (BIS) Officer – ERP/POS Administration & Support",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:52.910Z"
         }
       ]
     }
