@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1924,
+      "next_id": 1925,
       "links": [
         {
           "id": 1,
@@ -19234,6 +19234,16 @@
           "title": "Community Safety and Wellbeing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:38.107Z"
+        },
+        {
+          "id": 1924,
+          "code": "1924",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tjPQATBElY-senior-product-development-expert-retail-msme",
+          "url_hash": "4d2e9cd9cc3f25db681ebe2aa03017efe92361ee9f3c91ba01ceb0a1c1efee64",
+          "title": "Senior Product Development Expert - Retail & MSME",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:38.236Z"
         }
       ]
     }
