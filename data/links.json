@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1461,
+      "next_id": 1462,
       "links": [
         {
           "id": 1,
@@ -14604,6 +14604,16 @@
           "title": "Amharic Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:41.315Z"
+        },
+        {
+          "id": 1461,
+          "code": "1461",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dFntivtQkt-web-design-and-development-ict",
+          "url_hash": "f659b099d69051996d82a46ed724e1d281e3655869f7aad0ad7f10aa843fc5f8",
+          "title": "Web design and Development, ICT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:41.417Z"
         }
       ]
     }
