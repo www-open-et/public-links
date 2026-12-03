@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1880,
+      "next_id": 1881,
       "links": [
         {
           "id": 1,
@@ -18794,6 +18794,16 @@
           "title": "Senior Compliance Officer Re- Advertised",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:48:32.259Z"
+        },
+        {
+          "id": 1880,
+          "code": "1880",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/s0VVyGLrav-human-resources-and-operations-manager",
+          "url_hash": "ef9b465826d42da00997f0b97efeec9866e8f5360971656d50e234301ab34281",
+          "title": "Human Resources and Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:48:32.405Z"
         }
       ]
     }
