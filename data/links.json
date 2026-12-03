@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1048,
+      "next_id": 1049,
       "links": [
         {
           "id": 1,
@@ -10474,6 +10474,16 @@
           "title": "IYCF Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:00.211Z"
+        },
+        {
+          "id": 1048,
+          "code": "1048",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NkVZK94iof-obs-gynecologist",
+          "url_hash": "50e06b9d209e8f812dc468eaa259515655aa37fe68a58cccf31da8e487581a3d",
+          "title": "Obs. Gynecologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:00.297Z"
         }
       ]
     }
