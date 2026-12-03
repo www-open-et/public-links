@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 605,
+      "next_id": 606,
       "links": [
         {
           "id": 1,
@@ -6044,6 +6044,16 @@
           "title": "Marketing & Catering Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:26.444Z"
+        },
+        {
+          "id": 605,
+          "code": "0605",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6aqfYxqbDK-chief-mechanic",
+          "url_hash": "f1acc79ba1b475b4c35419d83bb72a6e32fd15f1cd33a3077dad766223e8e2bd",
+          "title": "Chief Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:26.504Z"
         }
       ]
     }
