@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 707,
+      "next_id": 708,
       "links": [
         {
           "id": 1,
@@ -7064,6 +7064,16 @@
           "title": "Location Finance Coordinator (Arba Minch)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:33.191Z"
+        },
+        {
+          "id": 707,
+          "code": "0707",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ACuHNkRkHA-finance-and-administration-officer-female-candidates-only",
+          "url_hash": "ece3c88dac380b94b24e3929a06b04c1c852d8212eb148f1700265767bf0bfdd",
+          "title": "Finance and Administration Officer (Female Candidates only)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:33.263Z"
         }
       ]
     }
