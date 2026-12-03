@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 924,
+      "next_id": 925,
       "links": [
         {
           "id": 1,
@@ -9234,6 +9234,16 @@
           "title": "Cleaning Department Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:49.986Z"
+        },
+        {
+          "id": 924,
+          "code": "0924",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IiXn9NEPUD-senior-electro-mechanical-engineer",
+          "url_hash": "d5078a5ec2aec4c8e11e7a938037d58714c81a59af26ce01072b0c9e928a98a7",
+          "title": "Senior Electro Mechanical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:50.092Z"
         }
       ]
     }
