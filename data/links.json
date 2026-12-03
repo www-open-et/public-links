@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1191,
+      "next_id": 1192,
       "links": [
         {
           "id": 1,
@@ -11904,6 +11904,16 @@
           "title": "ንብረት ተቆጣጣሪ (Storekeeper)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:13.304Z"
+        },
+        {
+          "id": 1191,
+          "code": "1191",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Tb36P8aKC0-branch-manager",
+          "url_hash": "c69c88de9a99b34deb867d8aff6bf4bf85763ce90279292d9f23612f16c387e0",
+          "title": "Branch Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:13.392Z"
         }
       ]
     }
