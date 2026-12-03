@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1615,
+      "next_id": 1616,
       "links": [
         {
           "id": 1,
@@ -16144,6 +16144,16 @@
           "title": "Regional Immunization HIS specialist – Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:59.067Z"
+        },
+        {
+          "id": 1615,
+          "code": "1615",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iqpNE6mxID-community-facilitator-social-worker-2-positions",
+          "url_hash": "7c588a79702cd0ea9b8b0227a81c8d81192dae2b1f52ebdd93428278ecacb100",
+          "title": "Community Facilitator / Social Worker (2 positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:59.184Z"
         }
       ]
     }
