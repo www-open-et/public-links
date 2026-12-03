@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1400,
+      "next_id": 1401,
       "links": [
         {
           "id": 1,
@@ -13994,6 +13994,16 @@
           "title": "Senior Manager, Finance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:34.537Z"
+        },
+        {
+          "id": 1400,
+          "code": "1400",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bDS4kJW4RZ-coordinator-grants-contract-and-compliance",
+          "url_hash": "e3cb52e6185005d175459f96b223370f7e5e36b44dc8b0e535d062220d0821f9",
+          "title": "Coordinator, Grants, Contract and Compliance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:34.634Z"
         }
       ]
     }
