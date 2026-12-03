@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 689,
+      "next_id": 690,
       "links": [
         {
           "id": 1,
@@ -6884,6 +6884,16 @@
           "title": "Manager, Software Development and Integration Division",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:31.944Z"
+        },
+        {
+          "id": 689,
+          "code": "0689",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9ZnnMEcGgh-up-country-sales-manager",
+          "url_hash": "85707c54adfc2ede5fccfd90e90fc1cec028c914eb68ee1d2663fd1f75c135c5",
+          "title": "Up Country Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:32.007Z"
         }
       ]
     }
