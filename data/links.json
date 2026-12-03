@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 255,
+      "next_id": 256,
       "links": [
         {
           "id": 1,
@@ -2544,6 +2544,16 @@
           "title": "Economic Affairs Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:08.014Z"
+        },
+        {
+          "id": 255,
+          "code": "0255",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ecwc-9-job-vacancies-d128dee6",
+          "url_hash": "e7a630656e7d0c841abaf396ee0217584ca547251c4269c0938d55a1eccb720f",
+          "title": "ECWC - 9 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:08.065Z"
         }
       ]
     }
