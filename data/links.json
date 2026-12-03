@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2196,
+      "next_id": 2197,
       "links": [
         {
           "id": 1,
@@ -21954,6 +21954,16 @@
           "title": "Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:18.036Z"
+        },
+        {
+          "id": 2196,
+          "code": "2196",
+          "business": "kbjobs",
+          "url": "https://forms.gle/kbxg3Cyuz6Jdv1fMA",
+          "url_hash": "f6a76da7a4b28e77d19644ee73b5043ca288d5ed27fc63164bff80f48fe73de1",
+          "title": "Category  Brand Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:18.211Z"
         }
       ]
     }
