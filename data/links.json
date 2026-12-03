@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 333,
+      "next_id": 334,
       "links": [
         {
           "id": 1,
@@ -3324,6 +3324,16 @@
           "title": "Logistics & Procurement Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:11.422Z"
+        },
+        {
+          "id": 333,
+          "code": "0333",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/maf-business-group-job-vacancies-2026-11-positions-d63fde44",
+          "url_hash": "9f34f5aa1113c46b577f5cd21680fe62edd26ca7ff419265e01dd4e2f2c3b636",
+          "title": "MAF Business Group Job Vacancies 2026 (11 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:11.462Z"
         }
       ]
     }
