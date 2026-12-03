@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 546,
+      "next_id": 547,
       "links": [
         {
           "id": 1,
@@ -5454,6 +5454,16 @@
           "title": "Junior Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:22.760Z"
+        },
+        {
+          "id": 546,
+          "code": "0546",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4E6bhRBqvo-devops-engineer",
+          "url_hash": "4d98e2ab130154a29744fd88824cc9224b38e0b579e3153eba54a3f1363e60d9",
+          "title": "DevOps Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:22.820Z"
         }
       ]
     }
