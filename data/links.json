@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2072,
+      "next_id": 2073,
       "links": [
         {
           "id": 1,
@@ -20714,6 +20714,16 @@
           "title": "Project Coordinator – HRH Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:00.926Z"
+        },
+        {
+          "id": 2072,
+          "code": "2072",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/z1hkan4Sx4-chief-technology-officer-cto",
+          "url_hash": "76ef870bbf415b1401bc1fde8c87cc1e200a595e3c94ce8c854e98f667000572",
+          "title": "Chief Technology Officer (CTO)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:01.074Z"
         }
       ]
     }
