@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 740,
+      "next_id": 741,
       "links": [
         {
           "id": 1,
@@ -7394,6 +7394,16 @@
           "title": "Principal Attorney (Credit Department)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:35.537Z"
+        },
+        {
+          "id": 740,
+          "code": "0740",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/BngE2c4f72-senior-integration-developer",
+          "url_hash": "af2eda29954e1c2e589ab394e0e6375671aa4e93e13693312778c9b5f2da1df2",
+          "title": "Senior Integration Developer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:35.602Z"
         }
       ]
     }
