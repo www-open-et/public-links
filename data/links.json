@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1219,
+      "next_id": 1220,
       "links": [
         {
           "id": 1,
@@ -12184,6 +12184,16 @@
           "title": "Mechanical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:16.052Z"
+        },
+        {
+          "id": 1219,
+          "code": "1219",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UgTtYjZRMS-research-fellow-postdoctoral-fellow-on-food-system-metrics-data-analytics",
+          "url_hash": "17cd401b3c2b187c31ddeb1885d814bd7e59e28b85b747f85d6559950a275492",
+          "title": "Research Fellow Postdoctoral Fellow on Food System Metrics & Data Analytics",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:16.135Z"
         }
       ]
     }
