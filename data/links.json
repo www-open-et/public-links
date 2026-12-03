@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1173,
+      "next_id": 1174,
       "links": [
         {
           "id": 1,
@@ -11724,6 +11724,16 @@
           "title": "Telegram & Social Media Operations Specialist -Re-Advertised Vacancy",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:11.513Z"
+        },
+        {
+          "id": 1173,
+          "code": "1173",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SvTEZ7qKt8-equipment-administration-division-head",
+          "url_hash": "0f4a030bd836780f4a3df74c86b4083c86545c1ad9fd833e7e429c692d270cdf",
+          "title": "Equipment Administration Division Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:11.615Z"
         }
       ]
     }
