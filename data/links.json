@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 572,
+      "next_id": 573,
       "links": [
         {
           "id": 1,
@@ -5714,6 +5714,16 @@
           "title": "Communications Lead - iWork Programme",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:24.336Z"
+        },
+        {
+          "id": 572,
+          "code": "0572",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5GiOD5MKMW-janitor",
+          "url_hash": "5e1e510b3e91a65690e69af76a8462dbe24783d2b0da1c59489fe8e500e37ba1",
+          "title": "Janitor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:24.404Z"
         }
       ]
     }
