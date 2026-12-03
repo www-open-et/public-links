@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1301,
+      "next_id": 1302,
       "links": [
         {
           "id": 1,
@@ -13004,6 +13004,16 @@
           "title": "Senior Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:24.292Z"
+        },
+        {
+          "id": 1301,
+          "code": "1301",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Xkat2j2FJE-food-court-supervisor",
+          "url_hash": "dc133dfd03b46d1681fb1d5bd0a912bd3ea8c13bfb4fae1348f3db535a0df38c",
+          "title": "Food Court Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:24.387Z"
         }
       ]
     }
