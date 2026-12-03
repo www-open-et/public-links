@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 987,
+      "next_id": 988,
       "links": [
         {
           "id": 1,
@@ -9864,6 +9864,16 @@
           "title": "Quality control officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:55.157Z"
+        },
+        {
+          "id": 987,
+          "code": "0987",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/L3YHiJT2bV-project-officer",
+          "url_hash": "17cf1b14a63c2f0f492dc7a41f5984badb28b2d43e3d801192f4aa449775c322",
+          "title": "Project Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:55.240Z"
         }
       ]
     }
