@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1098,
+      "next_id": 1099,
       "links": [
         {
           "id": 1,
@@ -10974,6 +10974,16 @@
           "title": "Security Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:04.735Z"
+        },
+        {
+          "id": 1098,
+          "code": "1098",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Pl789v7LaN-gbv-officer",
+          "url_hash": "df6f4a6662719fe6284d9de8cd8ab254b76e9b3556228a4f54e53847797410f6",
+          "title": "GBV OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:04.818Z"
         }
       ]
     }
