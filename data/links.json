@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 1166,
+      "next_id": 1167,
       "links": [
         {
           "id": 1,
@@ -11654,6 +11654,16 @@
           "title": "Medical Radiology Technology",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:47:10.829Z"
+        },
+        {
+          "id": 1166,
+          "code": "1166",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Se5SQBFVTd-electro-mechanical-technician-assega-construction",
+          "url_hash": "127a9cf4112d2ecadf7247f47f7430722aafd46036346fb537a9c9cf55540fd3",
+          "title": "Electro-Mechanical Technician - ASSEGA Construction",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:47:10.914Z"
         }
       ]
     }
