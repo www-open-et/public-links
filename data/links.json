@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 663,
+      "next_id": 664,
       "links": [
         {
           "id": 1,
@@ -6624,6 +6624,16 @@
           "title": "Call for Consultancy Service for Outsourcing Data Encoding Support  for SNV in Ethiopia - RAYEE II P",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:30.233Z"
+        },
+        {
+          "id": 663,
+          "code": "0663",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8j6ZPl23eE-data-clerk",
+          "url_hash": "32aad767edc89fcaee8df6b66abc87fb86296fc92d4b5de209bc005f2510e33f",
+          "title": "Data Clerk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:30.295Z"
         }
       ]
     }
