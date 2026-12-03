@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2379,
+      "next_id": 2380,
       "links": [
         {
           "id": 1,
@@ -23784,6 +23784,16 @@
           "title": "Senior Agricultural Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:45.096Z"
+        },
+        {
+          "id": 2379,
+          "code": "2379",
+          "business": "kbjobs",
+          "url": "https://www.alliance2015.org/",
+          "url_hash": "83f0b841e5ddaf5645794e186e7d498240bced53d12b07926b5232700428fb19",
+          "title": "Finance and Economy Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:49:45.281Z"
         }
       ]
     }
