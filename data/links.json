@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 347,
+      "next_id": 348,
       "links": [
         {
           "id": 1,
@@ -3464,6 +3464,16 @@
           "title": "National Aviation College Job Vacancy 2026 – 11 Academic Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:12.042Z"
+        },
+        {
+          "id": 347,
+          "code": "0347",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/natural-resource-officer-d36ab6f6",
+          "url_hash": "aaae01a86880210aa72fbc25463769605c5bce596c2a8748d1cbafdaa9013a47",
+          "title": "Natural Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:12.084Z"
         }
       ]
     }
