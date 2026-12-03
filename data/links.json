@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 239,
+      "next_id": 240,
       "links": [
         {
           "id": 1,
@@ -2384,6 +2384,16 @@
           "title": "Dashen Bank Job Vacancies 2026 | 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:07.354Z"
+        },
+        {
+          "id": 239,
+          "code": "0239",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/dashen-bank-job-vacancies-2026-3-specialist-positions-5d397b83",
+          "url_hash": "143b0b45d276fde633477bce649c34bd05950e3408971917156eb8d07b1037d2",
+          "title": "Dashen Bank Job Vacancies 2026 – 3 Specialist Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:07.393Z"
         }
       ]
     }
