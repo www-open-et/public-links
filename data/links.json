@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 211,
+      "next_id": 212,
       "links": [
         {
           "id": 1,
@@ -2104,6 +2104,16 @@
           "title": "Ayat Share Company 5 Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:46:06.182Z"
+        },
+        {
+          "id": 211,
+          "code": "0211",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/az-plc-job-vacancies-2026-8-positions-7e0c0bcb",
+          "url_hash": "6df249f569e7efbfabf4e7639b8168d84e4268192e4ae172e81498284042762a",
+          "title": "AZ PLC Job Vacancies 2026 – 8 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-03T09:46:06.227Z"
         }
       ]
     }
