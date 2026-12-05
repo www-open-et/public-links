@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2571,
+      "next_id": 2572,
       "links": [
         {
           "id": 1,
@@ -25704,6 +25704,16 @@
           "title": "Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:08.065Z"
+        },
+        {
+          "id": 2571,
+          "code": "2571",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xowpsD8KYZ-material-supply-coordinator",
+          "url_hash": "4d477ac93fb76a2a8cc406990d8efa3fbf2fb9b7dbff48b9dc1786b34c75af49",
+          "title": "Material Supply Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:08.230Z"
         }
       ]
     }
