@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2479,
+      "next_id": 2480,
       "links": [
         {
           "id": 1,
@@ -24784,6 +24784,16 @@
           "title": "IT & Network Support Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:54.066Z"
+        },
+        {
+          "id": 2479,
+          "code": "2479",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/lead-economist-e6af9c5d",
+          "url_hash": "b040a2ad73ff61023c33b4f5c9565b68890454483bc31139b7856effc7d2e7f8",
+          "title": "Lead Economist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:54.248Z"
         }
       ]
     }
