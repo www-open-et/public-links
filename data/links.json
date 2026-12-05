@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2536,
+      "next_id": 2537,
       "links": [
         {
           "id": 1,
@@ -25354,6 +25354,16 @@
           "title": "Office Manager/ Executive Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:02.598Z"
+        },
+        {
+          "id": 2536,
+          "code": "2536",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NqebA3Palu-accountant-accounts-payable",
+          "url_hash": "9a77d65e3af05519ec1256e2c1eb4e3802cb53e07bf19116eb3dcf435015ad3c",
+          "title": "Accountant: Accounts Payable",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:02.745Z"
         }
       ]
     }
