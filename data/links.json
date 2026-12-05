@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2568,
+      "next_id": 2569,
       "links": [
         {
           "id": 1,
@@ -25674,6 +25674,16 @@
           "title": "Junior Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:07.601Z"
+        },
+        {
+          "id": 2568,
+          "code": "2568",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qkyMAwLmVb-senior-auditor",
+          "url_hash": "0e5fe1b967d535e4c6f42c9f58b3a6a9ea1b0f4ff3a3cbc5fa2a620546b90df1",
+          "title": "SENIOR AUDITOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:07.759Z"
         }
       ]
     }
