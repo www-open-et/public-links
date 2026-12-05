@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2645,
+      "next_id": 2646,
       "links": [
         {
           "id": 1,
@@ -26444,6 +26444,16 @@
           "title": "Junior HR Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T14:07:40.750Z"
+        },
+        {
+          "id": 2645,
+          "code": "2645",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pwRzCwlwnD-cupper",
+          "url_hash": "2fea894af4526a3e2365d27b25f14e3a14b61ea8f2a00fdc35826429e9ed088a",
+          "title": "Cupper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T14:07:40.870Z"
         }
       ]
     }
