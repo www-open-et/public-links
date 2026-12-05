@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2494,
+      "next_id": 2495,
       "links": [
         {
           "id": 1,
@@ -24934,6 +24934,16 @@
           "title": "Senior Protection Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:56.237Z"
+        },
+        {
+          "id": 2494,
+          "code": "2494",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-strategic-sourcing-analyst-c11ea2e2",
+          "url_hash": "af17f69b2dbb307e53d33935ae316045695d4b496dbbe0e7df548e64e24160c5",
+          "title": "Senior Strategic Sourcing Analyst",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:56.384Z"
         }
       ]
     }
