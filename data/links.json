@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2480,
+      "next_id": 2481,
       "links": [
         {
           "id": 1,
@@ -24794,6 +24794,16 @@
           "title": "Lead Economist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:54.248Z"
+        },
+        {
+          "id": 2480,
+          "code": "2480",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/manager-regional-interest-free-banking-5889295b",
+          "url_hash": "4fb82757674724b22d20e032bd0b5fb034c63fbd1be7a5cc184150061bd20898",
+          "title": "Manager – Regional Interest Free Banking",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:54.398Z"
         }
       ]
     }
