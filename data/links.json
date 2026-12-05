@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2655,
+      "next_id": 2656,
       "links": [
         {
           "id": 1,
@@ -26544,6 +26544,16 @@
           "title": "Junior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T16:21:15.201Z"
+        },
+        {
+          "id": 2655,
+          "code": "2655",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FFlRuZMSUB-fixed-asset-equity-accountant",
+          "url_hash": "6985530a72116309edf6060be31913aa45de3b9d71fd3304e7668e0dc3c7d184",
+          "title": "Fixed Asset & Equity Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T16:21:15.312Z"
         }
       ]
     }
