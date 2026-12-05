@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2505,
+      "next_id": 2506,
       "links": [
         {
           "id": 1,
@@ -25044,6 +25044,16 @@
           "title": "External Utilities Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:57.864Z"
+        },
+        {
+          "id": 2505,
+          "code": "2505",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/35O5nhgQ7D-senior-welder",
+          "url_hash": "75164d1cc47bd09121d0e5b0261aa5bc2ccf5cb02ce93c181304ac9434c28042",
+          "title": "Senior welder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:58.034Z"
         }
       ]
     }
