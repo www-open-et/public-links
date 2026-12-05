@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2590,
+      "next_id": 2591,
       "links": [
         {
           "id": 1,
@@ -25894,6 +25894,16 @@
           "title": "Radiographer-Mobile Van",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:11.274Z"
+        },
+        {
+          "id": 2590,
+          "code": "2590",
+          "business": "kbjobs",
+          "url": "https://play.google.com/store/apps/details?id=io.circuscompany.dodoong",
+          "url_hash": "4fb8101e928f99541b6445ae2af453141bb8f73766a0ae0612c2e91e8ba42b44",
+          "title": "Global Marketing & Sales (AI-run team)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:11.475Z"
         }
       ]
     }
