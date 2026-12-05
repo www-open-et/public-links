@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2561,
+      "next_id": 2562,
       "links": [
         {
           "id": 1,
@@ -25604,6 +25604,16 @@
           "title": "Senior API Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:06.409Z"
+        },
+        {
+          "id": 2561,
+          "code": "2561",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/o2JO4Q8s1f-laboratory-technician-mobile-van",
+          "url_hash": "a47ac35975876f6b0cdb1f788ce4c085b5077b5c5e174909f735e9c2909d0a54",
+          "title": "Laboratory Technician-Mobile Van",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:06.559Z"
         }
       ]
     }
