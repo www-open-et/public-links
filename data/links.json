@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2661,
+      "next_id": 2662,
       "links": [
         {
           "id": 1,
@@ -26604,6 +26604,16 @@
           "title": "WASH Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T17:31:28.359Z"
+        },
+        {
+          "id": 2661,
+          "code": "2661",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kC3eVG2Slt-senior-procurement-officer-local-international",
+          "url_hash": "f7bfc0707961f6500870f670daf13e3f28a729085f813ea995b3664ca7a2bbe1",
+          "title": "Senior Procurement Officer ( Local & International )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T17:31:28.469Z"
         }
       ]
     }
