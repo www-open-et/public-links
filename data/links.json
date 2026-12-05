@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2595,
+      "next_id": 2596,
       "links": [
         {
           "id": 1,
@@ -25944,6 +25944,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:12.193Z"
+        },
+        {
+          "id": 2595,
+          "code": "2595",
+          "business": "kbjobs",
+          "url": "https://ssaktane.com/",
+          "url_hash": "128e2c5a1c36dd8732ea7673dd87df0c477d053f512fbaae681d803768c523a8",
+          "title": "Global Marketing & Sales (AI-run team)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:12.349Z"
         }
       ]
     }
