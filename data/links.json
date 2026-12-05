@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2646,
+      "next_id": 2647,
       "links": [
         {
           "id": 1,
@@ -26454,6 +26454,16 @@
           "title": "Cupper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T14:07:40.870Z"
+        },
+        {
+          "id": 2646,
+          "code": "2646",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wTpDAomJvX-roasted-coffee-sales-person",
+          "url_hash": "a36abb06771d1a73df5a7c1a4af87e216c50389765d9383da4277f550cb16e7b",
+          "title": "Roasted Coffee Sales Person",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T14:07:40.981Z"
         }
       ]
     }
