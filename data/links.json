@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2581,
+      "next_id": 2582,
       "links": [
         {
           "id": 1,
@@ -25804,6 +25804,16 @@
           "title": "Accountant: Accounts Payable",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:09.807Z"
+        },
+        {
+          "id": 2581,
+          "code": "2581",
+          "business": "kbjobs",
+          "url": "https://icsc.un.org/Home/SalaryScales",
+          "url_hash": "9d6838ac1122264164f54d33a4a8f79557dd0a28e215fa99e24750fd6e1e59cf",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:09.962Z"
         }
       ]
     }
