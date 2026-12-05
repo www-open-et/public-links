@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2440,
+      "next_id": 2441,
       "links": [
         {
           "id": 1,
@@ -24394,6 +24394,16 @@
           "title": "Accountant - SSA Cluster 2",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:48.260Z"
+        },
+        {
+          "id": 2440,
+          "code": "2440",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/administrative-associate-b70135c2",
+          "url_hash": "8bec6ceac0f1aa00d1edf936994a7ab1826790ccf7f0ae88011b2f752105b7f2",
+          "title": "Administrative Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:48.410Z"
         }
       ]
     }
