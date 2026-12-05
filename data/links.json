@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2428,
+      "next_id": 2429,
       "links": [
         {
           "id": 1,
@@ -24274,6 +24274,16 @@
           "title": "Laboratory Technician-Mobile Van",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:46.426Z"
+        },
+        {
+          "id": 2428,
+          "code": "2428",
+          "business": "kbjobs",
+          "url": "http://oas.reachet.org.et/job-application?uuid=7e9d89f6-bf65-4161-8d3d-51d9276879eb",
+          "url_hash": "4fd0fcd4b8dce0a670314ebd5acfd0a66c0697a90e3c10f162e6228d0df3ebbf",
+          "title": "Senior TB Prevention Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:46.564Z"
         }
       ]
     }
