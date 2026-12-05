@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2567,
+      "next_id": 2568,
       "links": [
         {
           "id": 1,
@@ -25664,6 +25664,16 @@
           "title": "Senior Mobile Developer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:07.442Z"
+        },
+        {
+          "id": 2567,
+          "code": "2567",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qBFPlieNfd-junior-electrician",
+          "url_hash": "0653164dd86c783a01e872626501a10716c049c9d57dcf345fb363f575ffd78e",
+          "title": "Junior Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:07.601Z"
         }
       ]
     }
