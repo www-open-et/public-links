@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2580,
+      "next_id": 2581,
       "links": [
         {
           "id": 1,
@@ -25794,6 +25794,16 @@
           "title": "Tax and Statutory Payments Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:09.655Z"
+        },
+        {
+          "id": 2580,
+          "code": "2580",
+          "business": "kbjobs",
+          "url": "https://https//ccba.erecruit.co/candidateapp/Jobs/View/CCB261205-2",
+          "url_hash": "4377a7509e7641ffbd479925c101dc1045527ae45e1380934f59469683ca45a0",
+          "title": "Accountant: Accounts Payable",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:09.807Z"
         }
       ]
     }
