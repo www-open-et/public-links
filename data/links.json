@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2490,
+      "next_id": 2491,
       "links": [
         {
           "id": 1,
@@ -24894,6 +24894,16 @@
           "title": "Senior Digital Health Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:55.675Z"
+        },
+        {
+          "id": 2490,
+          "code": "2490",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-field-assistant-5fdbe05f",
+          "url_hash": "a28b55c14186b0cc9b5073e10913cccb5af7e1fbbdb19cdfa0e964d019318707",
+          "title": "Senior Field Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:55.819Z"
         }
       ]
     }
