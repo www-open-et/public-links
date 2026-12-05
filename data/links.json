@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2465,
+      "next_id": 2466,
       "links": [
         {
           "id": 1,
@@ -24644,6 +24644,16 @@
           "title": "Enterprise Partner Manager ( Internal/External)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:51.922Z"
+        },
+        {
+          "id": 2465,
+          "code": "2465",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/field-associate-5e45109c",
+          "url_hash": "59c6be4a09f5b63ec5685a55698fc0a8bc5133997bea860fc84a329d1bad1ee9",
+          "title": "Field Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:52.067Z"
         }
       ]
     }
