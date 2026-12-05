@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2503,
+      "next_id": 2504,
       "links": [
         {
           "id": 1,
@@ -25024,6 +25024,16 @@
           "title": "senior Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:57.579Z"
+        },
+        {
+          "id": 2503,
+          "code": "2503",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2RfPq4g6j8-stock-controller",
+          "url_hash": "1571f8151242115233c15a619751c22a328b0346659989031ea7a7892f96568a",
+          "title": "Stock Controller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:57.716Z"
         }
       ]
     }
