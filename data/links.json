@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2652,
+      "next_id": 2653,
       "links": [
         {
           "id": 1,
@@ -26514,6 +26514,16 @@
           "title": "REQUEST FOR BIDS Procurement of Two (2) Electric Motorbikes for the RISE Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T15:13:11.569Z"
+        },
+        {
+          "id": 2652,
+          "code": "2652",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hNdjkJLPjy-procurement-of-office-furniture-ict-equipment-and-office-supplies-for-tigray-opds",
+          "url_hash": "14dd970e77e09443fade656597db488d4416e06980bdfcd8da7a3c40e0d31d9a",
+          "title": "Procurement of Office Furniture, ICT Equipment and Office Supplies for Tigray OPDs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T15:13:11.677Z"
         }
       ]
     }
