@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2607,
+      "next_id": 2608,
       "links": [
         {
           "id": 1,
@@ -26064,6 +26064,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:14.429Z"
+        },
+        {
+          "id": 2607,
+          "code": "2607",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3ajk32xkib-crm-customer-relationship-management-representative",
+          "url_hash": "69eed9c3af3d2e85c746f9a5f2214ea82cfb0138b9ae2a1e16dbdecb5f7aeaa8",
+          "title": "CRM (CUSTOMER RELATIONSHIP MANAGEMENT) REPRESENTATIVE",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:55:46.297Z"
         }
       ]
     }
