@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2511,
+      "next_id": 2512,
       "links": [
         {
           "id": 1,
@@ -25104,6 +25104,16 @@
           "title": "Monitoring Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:58.785Z"
+        },
+        {
+          "id": 2511,
+          "code": "2511",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6gQPP6BpJS-branch-manager-i",
+          "url_hash": "7ed389df622e44b6d825c4e8909d1779e67b40b9cd2b1e00e03c04d3eebbbd29",
+          "title": "BRANCH MANAGER I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:58.935Z"
         }
       ]
     }
