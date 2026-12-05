@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2644,
+      "next_id": 2645,
       "links": [
         {
           "id": 1,
@@ -26434,6 +26434,16 @@
           "title": "Chef",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T14:07:40.640Z"
+        },
+        {
+          "id": 2644,
+          "code": "2644",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/p2tPzHa6zV-junior-hr-officer",
+          "url_hash": "895c7d560602a83564751046802550d4b422fa6963357e27b955886476247a89",
+          "title": "Junior HR Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T14:07:40.750Z"
         }
       ]
     }
