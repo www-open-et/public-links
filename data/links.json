@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2516,
+      "next_id": 2517,
       "links": [
         {
           "id": 1,
@@ -25154,6 +25154,16 @@
           "title": "Admin Assistant – Project Zero",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:59.500Z"
+        },
+        {
+          "id": 2516,
+          "code": "2516",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8ahdiQGvxo-finance-human-resources-manager",
+          "url_hash": "16f6a766c9a58c115fa78efd00ec08d360c590c404541d21a3eeb2050ebd02c7",
+          "title": "FINANCE & HUMAN RESOURCES MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:59.648Z"
         }
       ]
     }
