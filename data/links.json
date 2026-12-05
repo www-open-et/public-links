@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2579,
+      "next_id": 2580,
       "links": [
         {
           "id": 1,
@@ -25784,6 +25784,16 @@
           "title": "Bank Trainee",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:09.497Z"
+        },
+        {
+          "id": 2579,
+          "code": "2579",
+          "business": "kbjobs",
+          "url": "https://forms.gle/ztrCQ26XVKByGNfK6",
+          "url_hash": "13cc18ae0e19e940885f79c259e31b8b9fa816369f093ef4aaf14b81c7cfe3b7",
+          "title": "Tax and Statutory Payments Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:09.655Z"
         }
       ]
     }
