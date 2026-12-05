@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2507,
+      "next_id": 2508,
       "links": [
         {
           "id": 1,
@@ -25064,6 +25064,16 @@
           "title": "Project Zero Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:58.191Z"
+        },
+        {
+          "id": 2507,
+          "code": "2507",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4GgO8D8w0O-human-resources-hr-officer",
+          "url_hash": "f1f4d0f54f4314fbd63651e6aca717c473c4f79e170df30497b0aa1a793d39c4",
+          "title": "Human Resources (HR) Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:58.350Z"
         }
       ]
     }
