@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2443,
+      "next_id": 2444,
       "links": [
         {
           "id": 1,
@@ -24424,6 +24424,16 @@
           "title": "Bank Trainee",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:48.746Z"
+        },
+        {
+          "id": 2443,
+          "code": "2443",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/bilal-microfinance-job-vacancy-2026-6-positions-d50a3475",
+          "url_hash": "e44269c811c29801b22eaa7a1322975caff4cec47b58bc426258b7f678325e43",
+          "title": "Bilal Microfinance Job Vacancy 2026 – 6 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:48.893Z"
         }
       ]
     }
