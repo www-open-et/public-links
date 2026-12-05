@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2495,
+      "next_id": 2496,
       "links": [
         {
           "id": 1,
@@ -24944,6 +24944,16 @@
           "title": "Senior Strategic Sourcing Analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:56.384Z"
+        },
+        {
+          "id": 2495,
+          "code": "2495",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/siinqee-bank-job-vacancy-2026-47-positions-54fcd740",
+          "url_hash": "e1e2a9f328c8d6487c8f6143bda9dad8648fe04066c4f377b3ab4a8bd24091f1",
+          "title": "Siinqee Bank Job Vacancy 2026 – 47 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:56.531Z"
         }
       ]
     }
