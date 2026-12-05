@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2512,
+      "next_id": 2513,
       "links": [
         {
           "id": 1,
@@ -25114,6 +25114,16 @@
           "title": "BRANCH MANAGER I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:58.935Z"
+        },
+        {
+          "id": 2512,
+          "code": "2512",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6hkuTH6isJ-bid-advertising",
+          "url_hash": "e7ca4719132bba6bec97ba9503ae18f389a1d0671efb35caeecad64fb7f2f21e",
+          "title": "Bid Advertising",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:59.069Z"
         }
       ]
     }
