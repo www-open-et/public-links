@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2431,
+      "next_id": 2432,
       "links": [
         {
           "id": 1,
@@ -24304,6 +24304,16 @@
           "title": "Radiographer-Mobile Van",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:46.832Z"
+        },
+        {
+          "id": 2431,
+          "code": "2431",
+          "business": "kbjobs",
+          "url": "https://app.cscom.io/",
+          "url_hash": "34e6a56b93c2ef50d3fdd9771cf3b913bc70324ab8966bc002830305e85ee7f4",
+          "title": "Global Marketing & Sales (AI-run team)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:46.978Z"
         }
       ]
     }
