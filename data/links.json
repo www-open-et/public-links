@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2531,
+      "next_id": 2532,
       "links": [
         {
           "id": 1,
@@ -25304,6 +25304,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:01.767Z"
+        },
+        {
+          "id": 2531,
+          "code": "2531",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KdzoVl3JXq-terms-of-reference-engagement-of-a-media-production-company",
+          "url_hash": "d70116974a464ae6df632dfa10d21f10b885622ed90d7001fcab79fef8a303df",
+          "title": "TERMS OF REFERENCE  Engagement of a Media Production Company",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:01.925Z"
         }
       ]
     }
