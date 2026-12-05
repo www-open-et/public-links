@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2620,
+      "next_id": 2621,
       "links": [
         {
           "id": 1,
@@ -26194,6 +26194,16 @@
           "title": "FCSP OFFICER, Economic Empowerment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T10:59:15.762Z"
+        },
+        {
+          "id": 2620,
+          "code": "2620",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FTDP41XYld-fcsp-coordinator-jimma",
+          "url_hash": "e366bccc8f970dea9363f2fa2d537847a36df6a0991b2fc6eac335c8c6877f45",
+          "title": "FCSP Coordinator (Jimma)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T10:59:15.934Z"
         }
       ]
     }
