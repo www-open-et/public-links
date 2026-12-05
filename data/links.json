@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2529,
+      "next_id": 2530,
       "links": [
         {
           "id": 1,
@@ -25284,6 +25284,16 @@
           "title": "Treasury Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:01.450Z"
+        },
+        {
+          "id": 2529,
+          "code": "2529",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/K3AP2SROlK-product-packer",
+          "url_hash": "4fdc2dadd9cf7c25a7d0b1ae0c2e31d2132fcdca154612d164dab0f6d66af30d",
+          "title": "Product packer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:01.600Z"
         }
       ]
     }
