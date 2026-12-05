@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2650,
+      "next_id": 2651,
       "links": [
         {
           "id": 1,
@@ -26494,6 +26494,16 @@
           "title": "ERSODA Audit Service LLP – 6 Junior Auditor / Audit Trainee Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T15:13:11.347Z"
+        },
+        {
+          "id": 2650,
+          "code": "2650",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/teacher-bs-school-group-plc-school-of-americana-9acb0494",
+          "url_hash": "cea264a865ecdd40a0172e5e81366853804de54ff8fcca154f5d487680973b08",
+          "title": "Teacher – BS School Group PLC (School of Americana)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T15:13:11.457Z"
         }
       ]
     }
