@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2499,
+      "next_id": 2500,
       "links": [
         {
           "id": 1,
@@ -24984,6 +24984,16 @@
           "title": "Zemen Insurance S.C Job Vacancy 2026 – 3 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:56.965Z"
+        },
+        {
+          "id": 2499,
+          "code": "2499",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0YxCHpHt7t-grants-manager",
+          "url_hash": "e112e703ecf30ccfa98a6ad54930ae2a678756bae8525e4ec2f1ac46f25c1c5c",
+          "title": "Grants Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:57.110Z"
         }
       ]
     }
