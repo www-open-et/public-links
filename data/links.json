@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2662,
+      "next_id": 2663,
       "links": [
         {
           "id": 1,
@@ -26614,6 +26614,16 @@
           "title": "Senior Procurement Officer ( Local & International )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T17:31:28.469Z"
+        },
+        {
+          "id": 2662,
+          "code": "2662",
+          "business": "kbjobs",
+          "url": "https://mycareersethiopia.samaritan.org/",
+          "url_hash": "57a09882b579155677aa95aaf75cef573a7a5bb521c653ef10bdc719fcda8265",
+          "title": "WASH Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T17:31:28.586Z"
         }
       ]
     }
