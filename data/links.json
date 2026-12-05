@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2464,
+      "next_id": 2465,
       "links": [
         {
           "id": 1,
@@ -24634,6 +24634,16 @@
           "title": "Education Coordinator - Sekota",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:51.785Z"
+        },
+        {
+          "id": 2464,
+          "code": "2464",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/enterprise-partner-manager-internal-external-50a55e5b",
+          "url_hash": "d6681f16e3a9bbc40ae0bce15bfc43d402bc748ab3f69093249a4f53b3ebaa89",
+          "title": "Enterprise Partner Manager ( Internal/External)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:51.922Z"
         }
       ]
     }
