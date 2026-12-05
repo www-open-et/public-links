@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2642,
+      "next_id": 2643,
       "links": [
         {
           "id": 1,
@@ -26414,6 +26414,16 @@
           "title": "Sales and Office Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T14:07:40.379Z"
+        },
+        {
+          "id": 2642,
+          "code": "2642",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gu0w4IwmaG-sales-person",
+          "url_hash": "e633edcf7e0b7e203a087a8c1afbdc58a607793b55e8f18fcc82933a79656385",
+          "title": "Sales Person",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T14:07:40.530Z"
         }
       ]
     }
