@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2597,
+      "next_id": 2598,
       "links": [
         {
           "id": 1,
@@ -25964,6 +25964,16 @@
           "title": "Druggist/Store Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:12.611Z"
+        },
+        {
+          "id": 2597,
+          "code": "2597",
+          "business": "kbjobs",
+          "url": "https://t.me/awash_yango",
+          "url_hash": "0b5aeaf70708c271d3c8099dc9294a8dcd8bc90c59adc56ea3c4011d640b0956",
+          "title": "SENIOR ACCOUNTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:12.780Z"
         }
       ]
     }
