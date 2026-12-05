@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2659,
+      "next_id": 2660,
       "links": [
         {
           "id": 1,
@@ -26584,6 +26584,16 @@
           "title": "WASH Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T17:31:28.133Z"
+        },
+        {
+          "id": 2659,
+          "code": "2659",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KT4WbTmMW6-project-officer",
+          "url_hash": "826142a3bdadb6acbbb45c29c4578c5418ab553508f2f3405d89436ca238a773",
+          "title": "Project Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T17:31:28.242Z"
         }
       ]
     }
