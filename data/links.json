@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2442,
+      "next_id": 2443,
       "links": [
         {
           "id": 1,
@@ -24414,6 +24414,16 @@
           "title": "Assistant Reporting Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:48.552Z"
+        },
+        {
+          "id": 2442,
+          "code": "2442",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/bank-trainee-fa7b0d24",
+          "url_hash": "568a5ae19d45447038a064d2ca18cc708b8eb604d96f2c963d8a487edb546aac",
+          "title": "Bank Trainee",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:48.746Z"
         }
       ]
     }
