@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2654,
+      "next_id": 2655,
       "links": [
         {
           "id": 1,
@@ -26534,6 +26534,16 @@
           "title": "Junior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T16:21:15.085Z"
+        },
+        {
+          "id": 2654,
+          "code": "2654",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf12jttcvz-gH--6u4S5nEYSV2mwbq3eChm9SKOm1qVutLn7w/viewform?usp=publish-editor",
+          "url_hash": "a9f422d17e605fbac7af7002feeef354572b12e9bb9953b91f06b3ad707292e2",
+          "title": "Junior Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T16:21:15.201Z"
         }
       ]
     }
