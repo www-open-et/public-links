@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2487,
+      "next_id": 2488,
       "links": [
         {
           "id": 1,
@@ -24864,6 +24864,16 @@
           "title": "Public Health Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:55.248Z"
+        },
+        {
+          "id": 2487,
+          "code": "2487",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/sales-engineer-field-and-online-sales-69ea4cfd",
+          "url_hash": "27ced481c4081e83376e61edb059cab38349bb128cf2628dbaa8b53368a59835",
+          "title": "Sales Engineer (Field and Online Sales)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:55.388Z"
         }
       ]
     }
