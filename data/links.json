@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2501,
+      "next_id": 2502,
       "links": [
         {
           "id": 1,
@@ -25004,6 +25004,16 @@
           "title": "Senior Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:57.262Z"
+        },
+        {
+          "id": 2501,
+          "code": "2501",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1x0CtTrcwC-senior-mechanic",
+          "url_hash": "9868c7b46f0dad54cdc3fdc71337dfef6844c5122ccc52151141a3c2ba5a5ba5",
+          "title": "Senior Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:57.414Z"
         }
       ]
     }
