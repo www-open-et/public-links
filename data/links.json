@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2486,
+      "next_id": 2487,
       "links": [
         {
           "id": 1,
@@ -24854,6 +24854,16 @@
           "title": "Protection Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:55.103Z"
+        },
+        {
+          "id": 2486,
+          "code": "2486",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/public-health-associate-79d2a4cf",
+          "url_hash": "a14e8d214af2d2e55383e630655f10a5f805531a2893a34f8b20b1c238a0d2fc",
+          "title": "Public Health Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:55.248Z"
         }
       ]
     }
