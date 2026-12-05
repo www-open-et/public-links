@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2533,
+      "next_id": 2534,
       "links": [
         {
           "id": 1,
@@ -25324,6 +25324,16 @@
           "title": "Sales Manager-Agricultural Machinery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:02.102Z"
+        },
+        {
+          "id": 2533,
+          "code": "2533",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LIxvn8tUAx-partner-performance-manager",
+          "url_hash": "904a0f6c1491f407e71bb1c958982495b559adeaab5ab2e9e4a281017817c9a3",
+          "title": "Partner Performance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:02.275Z"
         }
       ]
     }
