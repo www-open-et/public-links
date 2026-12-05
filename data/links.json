@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2577,
+      "next_id": 2578,
       "links": [
         {
           "id": 1,
@@ -25764,6 +25764,16 @@
           "title": "Senior Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:09.154Z"
+        },
+        {
+          "id": 2577,
+          "code": "2577",
+          "business": "kbjobs",
+          "url": "https://forms.gle/i4JHraFtpMzf9h419",
+          "url_hash": "79db54b4c14846b4b9c10cfc4a69864a5f4a99c481687658600657d1468db711",
+          "title": "Manager, Enterprise Solutions and Applications",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:09.332Z"
         }
       ]
     }
