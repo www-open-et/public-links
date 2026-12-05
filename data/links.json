@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2448,
+      "next_id": 2449,
       "links": [
         {
           "id": 1,
@@ -24474,6 +24474,16 @@
           "title": "Director, Product Development/Management",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:49.498Z"
+        },
+        {
+          "id": 2448,
+          "code": "2448",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/driver-09683f34",
+          "url_hash": "3bc208b6612a2b28bafc4d584e521d93e9f83906e0b1d982065b4a36f02aac79",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:49.634Z"
         }
       ]
     }
