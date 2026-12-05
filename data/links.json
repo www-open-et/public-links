@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2667,
+      "next_id": 2668,
       "links": [
         {
           "id": 1,
@@ -26664,6 +26664,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T18:31:29.457Z"
+        },
+        {
+          "id": 2667,
+          "code": "2667",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/BzwyZnwSRw-medical-data-officer",
+          "url_hash": "52ea0b27d86afcd61a42a07d47435525448948ba7c0be8fc3c14a5d789d91a56",
+          "title": "Medical Data Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T18:31:29.567Z"
         }
       ]
     }
