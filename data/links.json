@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2466,
+      "next_id": 2467,
       "links": [
         {
           "id": 1,
@@ -24654,6 +24654,16 @@
           "title": "Field Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:52.067Z"
+        },
+        {
+          "id": 2466,
+          "code": "2466",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/field-associate-de5141c4",
+          "url_hash": "a7915a4de81b88d3e15180b0d20588d596964611651e045e9d218f2e850d108c",
+          "title": "Field Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:52.224Z"
         }
       ]
     }
