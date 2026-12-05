@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2488,
+      "next_id": 2489,
       "links": [
         {
           "id": 1,
@@ -24874,6 +24874,16 @@
           "title": "Sales Engineer (Field and Online Sales)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:55.388Z"
+        },
+        {
+          "id": 2488,
+          "code": "2488",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/sales-manager-ethiopia-757369c4",
+          "url_hash": "48b37bd7120b893af0cd00c51e96cf72aa701fff6def0d97d454fdc8a5fb65a5",
+          "title": "Sales Manager - Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:55.522Z"
         }
       ]
     }
