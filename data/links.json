@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2643,
+      "next_id": 2644,
       "links": [
         {
           "id": 1,
@@ -26424,6 +26424,16 @@
           "title": "Sales Person",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T14:07:40.530Z"
+        },
+        {
+          "id": 2643,
+          "code": "2643",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mHXhqhheSs-chef",
+          "url_hash": "67856639ec46f7526424680acad5ba438a66ee9c0117f3f00e336bd648004d4e",
+          "title": "Chef",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T14:07:40.640Z"
         }
       ]
     }
