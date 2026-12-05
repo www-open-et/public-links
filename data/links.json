@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2515,
+      "next_id": 2516,
       "links": [
         {
           "id": 1,
@@ -25144,6 +25144,16 @@
           "title": "Senior Laboratory Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:59.364Z"
+        },
+        {
+          "id": 2515,
+          "code": "2515",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/89YbbPZhEz-admin-assistant-project-zero",
+          "url_hash": "b7f7c36d3b3f08de1507515208bdbcb8e1423653aa5eb6dcf55860c0a26b1d60",
+          "title": "Admin Assistant – Project Zero",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:59.500Z"
         }
       ]
     }
