@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2559,
+      "next_id": 2560,
       "links": [
         {
           "id": 1,
@@ -25584,6 +25584,16 @@
           "title": "JUNIOR AUDITOR / AUDIT TRAINEE",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:06.111Z"
+        },
+        {
+          "id": 2559,
+          "code": "2559",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hrfKJ6qUSp-senior-finance-expertofficer",
+          "url_hash": "a6604b2023a29a79bc28c9619decf59632d7a62095d066fc6407759e8df00617",
+          "title": "Senior Finance Expert/Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:06.263Z"
         }
       ]
     }
