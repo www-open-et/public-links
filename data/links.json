@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2518,
+      "next_id": 2519,
       "links": [
         {
           "id": 1,
@@ -25174,6 +25174,16 @@
           "title": "Help Desk Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:59.797Z"
+        },
+        {
+          "id": 2518,
+          "code": "2518",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8r1IU6EBv8-audit-manager",
+          "url_hash": "88902570f0640bd715b13ca286f678bbaf8183e1181a8c50855584d8167260b4",
+          "title": "AUDIT MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:59.979Z"
         }
       ]
     }
