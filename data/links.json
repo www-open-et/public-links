@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2441,
+      "next_id": 2442,
       "links": [
         {
           "id": 1,
@@ -24404,6 +24404,16 @@
           "title": "Administrative Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:48.410Z"
+        },
+        {
+          "id": 2441,
+          "code": "2441",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/assistant-reporting-officer-b1b5486a",
+          "url_hash": "c741ff6954648efdb53b92e15e1c0023230c54ef696d27e70cbfc596df55fb59",
+          "title": "Assistant Reporting Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:48.552Z"
         }
       ]
     }
