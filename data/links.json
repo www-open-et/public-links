@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2426,
+      "next_id": 2427,
       "links": [
         {
           "id": 1,
@@ -24254,6 +24254,16 @@
           "title": "Logistics Officer (Workshop & Spare Parts Store Manager), CST 1, Adama, Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-03T09:49:53.881Z"
+        },
+        {
+          "id": 2426,
+          "code": "2426",
+          "business": "kbjobs",
+          "url": "http://oas.reachet.org.et/job-application?uuid=3ad289d9-7150-46a5-b4d0-cfb86e14010b",
+          "url_hash": "923acbc1a7c975d4383345d15d2a43095a006418aea14e2f84f0fb8d4b796915",
+          "title": "Urban TB Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:46.237Z"
         }
       ]
     }
