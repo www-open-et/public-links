@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2478,
+      "next_id": 2479,
       "links": [
         {
           "id": 1,
@@ -24774,6 +24774,16 @@
           "title": "Intern - QC Chemist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:53.888Z"
+        },
+        {
+          "id": 2478,
+          "code": "2478",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/it-network-support-intern-425f4ca8",
+          "url_hash": "ad0b6fa89937d47399fd347da565320f7908acce365a847ffab0c5590c46c1b2",
+          "title": "IT & Network Support Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:54.066Z"
         }
       ]
     }
