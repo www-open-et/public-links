@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2562,
+      "next_id": 2563,
       "links": [
         {
           "id": 1,
@@ -25614,6 +25614,16 @@
           "title": "Laboratory Technician-Mobile Van",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:06.559Z"
+        },
+        {
+          "id": 2562,
+          "code": "2562",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oAkS329TSf-accounts-receivable-senior-accountant",
+          "url_hash": "5b00afdd5697faf4a14942dd529cc488921106bbc27b75a0687f9046bf95674c",
+          "title": "Accounts Receivable Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:06.711Z"
         }
       ]
     }
