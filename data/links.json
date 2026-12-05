@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2473,
+      "next_id": 2474,
       "links": [
         {
           "id": 1,
@@ -24724,6 +24724,16 @@
           "title": "Graduate Management Trainee – Hawassa, Adama & Jimma",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:53.147Z"
+        },
+        {
+          "id": 2473,
+          "code": "2473",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/hibret-bank-7-job-vacancies-december-2026-9dbc128f",
+          "url_hash": "c4490717195fe397cd5e0262f45aed7c7cf05c34a54b033fb0459607fbc7de69",
+          "title": "Hibret Bank. – 7 Job Vacancies | December 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:53.305Z"
         }
       ]
     }
