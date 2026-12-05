@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2601,
+      "next_id": 2602,
       "links": [
         {
           "id": 1,
@@ -26004,6 +26004,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:13.298Z"
+        },
+        {
+          "id": 2601,
+          "code": "2601",
+          "business": "kbjobs",
+          "url": "https://www.ilri.org/index.php/research/themes/health",
+          "url_hash": "00bac7c35e9565b4ede64add1c69a8635eb6316f3a2f4e62fbf34be5a670cb6a",
+          "title": "ILRI MSc. Graduate Fellowship: Restoration of Livestock Services in Conflict and Drought Affected Ar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:13.587Z"
         }
       ]
     }
