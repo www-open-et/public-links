@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2552,
+      "next_id": 2553,
       "links": [
         {
           "id": 1,
@@ -25514,6 +25514,16 @@
           "title": "Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:04.948Z"
+        },
+        {
+          "id": 2552,
+          "code": "2552",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bv4WaZ3Z2l-senior-campaign-officer",
+          "url_hash": "1a3a8a316a3cb7d6a8ce1a46eaabb84bdda52a6c320016eba03860bf1105acff",
+          "title": "Senior Campaign Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:05.091Z"
         }
       ]
     }
