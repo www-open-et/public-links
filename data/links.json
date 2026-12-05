@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2614,
+      "next_id": 2615,
       "links": [
         {
           "id": 1,
@@ -26134,6 +26134,16 @@
           "title": "Insurance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T09:56:05.492Z"
+        },
+        {
+          "id": 2614,
+          "code": "2614",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OXtYWNE5WE-project-manager-national-id-program-nidp",
+          "url_hash": "7b334bf53cb858115ae5dad2bffb7a4c781627185783d2d9aa24dbb9a2d9b7d5",
+          "title": "Project Manager – National ID Program (NIDP)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T09:56:05.599Z"
         }
       ]
     }
