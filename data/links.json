@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2584,
+      "next_id": 2585,
       "links": [
         {
           "id": 1,
@@ -25834,6 +25834,16 @@
           "title": "Manager – Regional Interest Free Banking",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:10.255Z"
+        },
+        {
+          "id": 2584,
+          "code": "2584",
+          "business": "kbjobs",
+          "url": "https://mbti.quiga.io/",
+          "url_hash": "ff53fea528a1ab2434fa79e318849cbd520a39dc181d5a242919420b86b966e8",
+          "title": "Global Marketing & Sales (AI-run team)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:10.414Z"
         }
       ]
     }
