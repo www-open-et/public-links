@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2546,
+      "next_id": 2547,
       "links": [
         {
           "id": 1,
@@ -25454,6 +25454,16 @@
           "title": "Factory Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:04.064Z"
+        },
+        {
+          "id": 2546,
+          "code": "2546",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XCkDXjvcr0-head-of-finance-and-property-administration-department",
+          "url_hash": "188450b5ec293e8b813ccbc7e88e5e65edf4c074f5979267c7b7db58b07ff1d6",
+          "title": "Head of Finance and Property Administration Department",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:04.222Z"
         }
       ]
     }
