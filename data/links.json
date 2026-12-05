@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2604,
+      "next_id": 2605,
       "links": [
         {
           "id": 1,
@@ -26034,6 +26034,16 @@
           "title": "Hub HRH Development and Regulation Advisor (Jigjiga and Bahir Dar)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:13.896Z"
+        },
+        {
+          "id": 2604,
+          "code": "2604",
+          "business": "kbjobs",
+          "url": "https://www.worldbank.org/en/who-we-are/ibrd",
+          "url_hash": "62fde12fc56374b1de000547c5a98a02bf1cd3d30e581f7db5fa8f2929869d12",
+          "title": "Lead Economist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:14.101Z"
         }
       ]
     }
