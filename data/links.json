@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2668,
+      "next_id": 2669,
       "links": [
         {
           "id": 1,
@@ -26674,6 +26674,16 @@
           "title": "Medical Data Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T18:31:29.567Z"
+        },
+        {
+          "id": 2668,
+          "code": "2668",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NH9MehJQET-outbound-warehouse-division-head",
+          "url_hash": "fe626e7ace67547614d972cd52ec2becc5cbe1fd64623be4198c5703eb362ebc",
+          "title": "Outbound Warehouse Division Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T18:31:29.686Z"
         }
       ]
     }
