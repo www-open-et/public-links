@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2539,
+      "next_id": 2540,
       "links": [
         {
           "id": 1,
@@ -25384,6 +25384,16 @@
           "title": "welder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:03.061Z"
+        },
+        {
+          "id": 2539,
+          "code": "2539",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Q92fMqgkv9-senior-banking-business-officer",
+          "url_hash": "33f851f2b89847e7234153d2406fa4bb3fd934afbf3e6306cc58d6eb40da6f5a",
+          "title": "SENIOR BANKING BUSINESS OFFICER (Re-Advertised)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:03.213Z"
         }
       ]
     }
