@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2530,
+      "next_id": 2531,
       "links": [
         {
           "id": 1,
@@ -25294,6 +25294,16 @@
           "title": "Product packer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:01.600Z"
+        },
+        {
+          "id": 2530,
+          "code": "2530",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KIHDLWleWj-accountant",
+          "url_hash": "bedad096e8a3bf9aaa3be32f881105d4749767c07fca0c8592c310b99561d250",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:01.767Z"
         }
       ]
     }
