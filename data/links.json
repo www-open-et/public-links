@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2435,
+      "next_id": 2436,
       "links": [
         {
           "id": 1,
@@ -24344,6 +24344,16 @@
           "title": "TERMS OF REFERENCE  Call for media institution /media production agencies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:47.445Z"
+        },
+        {
+          "id": 2435,
+          "code": "2435",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScle7knz229nZLJgHsujtcnXzL8kgnj6GmiQFrLY3PRYkocPA/viewform?usp=sharing&ouid=110163270783689622274",
+          "url_hash": "bf607c506d4f38e9ec89ef6beb9831b9476093872447ef6fb72e0833cd0a4220",
+          "title": "Head of Finance and Property Administration Department",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:47.640Z"
         }
       ]
     }
