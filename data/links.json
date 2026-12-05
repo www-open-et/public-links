@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2500,
+      "next_id": 2501,
       "links": [
         {
           "id": 1,
@@ -24994,6 +24994,16 @@
           "title": "Grants Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:57.110Z"
+        },
+        {
+          "id": 2500,
+          "code": "2500",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1GEKTtVWgV-senior-electrician",
+          "url_hash": "af55ed23f48082d5b461e971713b7a85403f86f7db095f67fd1e2b5f52047f84",
+          "title": "Senior Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:57.262Z"
         }
       ]
     }
