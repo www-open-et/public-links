@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2474,
+      "next_id": 2475,
       "links": [
         {
           "id": 1,
@@ -24734,6 +24734,16 @@
           "title": "Hibret Bank. – 7 Job Vacancies | December 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:53.305Z"
+        },
+        {
+          "id": 2474,
+          "code": "2474",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/hub-hrh-development-and-regulation-advisor-jigjiga-and-bahir-dar-7dbe596c",
+          "url_hash": "b4a70c9f735f1a64cdaf6059fff9cc7ad52e386e05e9acdf4157dc8937a8d378",
+          "title": "Hub HRH Development and Regulation Advisor (Jigjiga and Bahir Dar)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:53.456Z"
         }
       ]
     }
