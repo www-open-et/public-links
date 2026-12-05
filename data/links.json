@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2477,
+      "next_id": 2478,
       "links": [
         {
           "id": 1,
@@ -24764,6 +24764,16 @@
           "title": "Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:53.743Z"
+        },
+        {
+          "id": 2477,
+          "code": "2477",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/intern-qc-chemist-d2424c5d",
+          "url_hash": "74017536c362ef959d120bae9f697cc58acf1ade184ad885dc02c1efaadca983",
+          "title": "Intern - QC Chemist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:53.888Z"
         }
       ]
     }
