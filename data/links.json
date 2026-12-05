@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2593,
+      "next_id": 2594,
       "links": [
         {
           "id": 1,
@@ -25924,6 +25924,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:11.847Z"
+        },
+        {
+          "id": 2593,
+          "code": "2593",
+          "business": "kbjobs",
+          "url": "https://quiga.io/",
+          "url_hash": "76e5aa79fcd3a27b4b0bd12bc6ef663bcf65bf640d8e10f65abb7e0df7cb4ab5",
+          "title": "Global Marketing & Sales (AI-run team)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:12.001Z"
         }
       ]
     }
