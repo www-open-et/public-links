@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2446,
+      "next_id": 2447,
       "links": [
         {
           "id": 1,
@@ -24454,6 +24454,16 @@
           "title": "CBE Job Vacancy in Ethiopia – Multiple Fresh Graduates for National ID Registration Officer Position",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:49.204Z"
+        },
+        {
+          "id": 2446,
+          "code": "2446",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/coca-cola-beverages-africa-east-africa-bottling-s-c-4-job-vacancies-december-2026-b96d8bff",
+          "url_hash": "d8884c9f60113cab2a07aa788d31ef06a245579e168006ea5b7703f880196c05",
+          "title": "Coca-Cola Beverages Africa (East Africa Bottling S.C.) – 4 Job Vacancies | December 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:49.352Z"
         }
       ]
     }
