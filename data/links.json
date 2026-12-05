@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2427,
+      "next_id": 2428,
       "links": [
         {
           "id": 1,
@@ -24264,6 +24264,16 @@
           "title": "Urban TB Field Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:46.237Z"
+        },
+        {
+          "id": 2427,
+          "code": "2427",
+          "business": "kbjobs",
+          "url": "http://oas.reachet.org.et/job-application?uuid=4a413736-f1d4-44c2-bb4b-bbd6e03e9f78",
+          "url_hash": "87e5c4a8fe948dd6833e730fe1689757b0b6e511fd1a6ebd27f2a91ba3e0b227",
+          "title": "Laboratory Technician-Mobile Van",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:46.426Z"
         }
       ]
     }
