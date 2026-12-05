@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2576,
+      "next_id": 2577,
       "links": [
         {
           "id": 1,
@@ -25754,6 +25754,16 @@
           "title": "Sales Manager-Agricultural Machinery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:08.985Z"
+        },
+        {
+          "id": 2576,
+          "code": "2576",
+          "business": "kbjobs",
+          "url": "https://forms.gle/QBJLSWnkthvHGxnP9",
+          "url_hash": "076e46d62fa38edb4be0ebf8e43548d21c257e24429bef00d3203970bea6d659",
+          "title": "Senior Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:09.154Z"
         }
       ]
     }
