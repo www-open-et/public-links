@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2574,
+      "next_id": 2575,
       "links": [
         {
           "id": 1,
@@ -25734,6 +25734,16 @@
           "title": "Crane operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:08.569Z"
+        },
+        {
+          "id": 2574,
+          "code": "2574",
+          "business": "kbjobs",
+          "url": "https://forms.gle/M8syLF8TCjou4DCC6",
+          "url_hash": "c904e80402b95c98ae8a5a47500d893ee9763854cdc952e73aaaf7eed89e2f36",
+          "title": "Zemen Insurance S.C Job Vacancy 2026 – 3 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:08.783Z"
         }
       ]
     }
