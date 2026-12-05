@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2585,
+      "next_id": 2586,
       "links": [
         {
           "id": 1,
@@ -25844,6 +25844,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:10.414Z"
+        },
+        {
+          "id": 2585,
+          "code": "2585",
+          "business": "kbjobs",
+          "url": "https://oas.reachet.org.et/job-application?uuid=3ad289d9-7150-46a5-b4d0-cfb86e14010b",
+          "url_hash": "5cb65b454c6cf38e60d2468b45b24ba0920f5ca999fdd2bfccff9bfb3fe74444",
+          "title": "Urban TB Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:10.591Z"
         }
       ]
     }
