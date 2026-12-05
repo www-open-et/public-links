@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2641,
+      "next_id": 2642,
       "links": [
         {
           "id": 1,
@@ -26404,6 +26404,16 @@
           "title": "Senior Auto Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T14:07:40.264Z"
+        },
+        {
+          "id": 2641,
+          "code": "2641",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XvNVqNwvLp-sales-and-office-assistant",
+          "url_hash": "69ec8b2ab4681d37ae774253b3ae1c4110a6e820656f02430c4e32126598f8c3",
+          "title": "Sales and Office Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T14:07:40.379Z"
         }
       ]
     }
