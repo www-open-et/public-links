@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2578,
+      "next_id": 2579,
       "links": [
         {
           "id": 1,
@@ -25774,6 +25774,16 @@
           "title": "Manager, Enterprise Solutions and Applications",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:09.332Z"
+        },
+        {
+          "id": 2578,
+          "code": "2578",
+          "business": "kbjobs",
+          "url": "https://forms.gle/jJf2WZoME7GTJyA1A",
+          "url_hash": "0ba2c79c139587f57f5d5dcb3c413ad9d301613f06922121530fcf577516136d",
+          "title": "Bank Trainee",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:09.497Z"
         }
       ]
     }
