@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2613,
+      "next_id": 2614,
       "links": [
         {
           "id": 1,
@@ -26124,6 +26124,16 @@
           "title": "Market Activation Lead (Fresh Graduate)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T09:56:05.385Z"
+        },
+        {
+          "id": 2613,
+          "code": "2613",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FCyVLFU1aJ-insurance-officer",
+          "url_hash": "f919ba36ae2e129e5aa793534f41ef4b084d05522daf017d5bbc915754ac03d8",
+          "title": "Insurance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T09:56:05.492Z"
         }
       ]
     }
