@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2592,
+      "next_id": 2593,
       "links": [
         {
           "id": 1,
@@ -25914,6 +25914,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:11.664Z"
+        },
+        {
+          "id": 2592,
+          "code": "2592",
+          "business": "kbjobs",
+          "url": "https://play.wagzak.io/",
+          "url_hash": "4475fbc2f54f824d0d070eda69e8805fcb4630233e3398f842260f0323cc3748",
+          "title": "Global Marketing & Sales (AI-run team)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:11.847Z"
         }
       ]
     }
