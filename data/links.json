@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2534,
+      "next_id": 2535,
       "links": [
         {
           "id": 1,
@@ -25334,6 +25334,16 @@
           "title": "Partner Performance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:02.275Z"
+        },
+        {
+          "id": 2534,
+          "code": "2534",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LNYC2k3IWt-senior-marketing-officer",
+          "url_hash": "a83ed11d5d5e0f7d742b3886eededef3aad0b91b85820756093ee8ef86dbe9c1",
+          "title": "Senior Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:02.429Z"
         }
       ]
     }
