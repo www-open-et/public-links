@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2439,
+      "next_id": 2440,
       "links": [
         {
           "id": 1,
@@ -24384,6 +24384,16 @@
           "title": "3 Job Vacancies at Global Bank – December 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:48.114Z"
+        },
+        {
+          "id": 2439,
+          "code": "2439",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/accountant-ssa-cluster-2-f36ca0bb",
+          "url_hash": "7296a6bfa0cc64e2f7f57365a57b79a67f2ddcd19017de9ea75ed7bc9c84a0d0",
+          "title": "Accountant - SSA Cluster 2",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:48.260Z"
         }
       ]
     }
