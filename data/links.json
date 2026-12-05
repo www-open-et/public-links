@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2537,
+      "next_id": 2538,
       "links": [
         {
           "id": 1,
@@ -25364,6 +25364,16 @@
           "title": "Accountant: Accounts Payable",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:02.745Z"
+        },
+        {
+          "id": 2537,
+          "code": "2537",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OXqkUpHZo6-teacher",
+          "url_hash": "bbf9f378e9979990de3ab494fe4725c563f85416f0f8758e3610eb5dbb15b3bd",
+          "title": "Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:02.906Z"
         }
       ]
     }
