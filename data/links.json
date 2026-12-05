@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2629,
+      "next_id": 2630,
       "links": [
         {
           "id": 1,
@@ -26284,6 +26284,16 @@
           "title": "FCSP Officer, Gender and Social Norm",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T12:07:51.900Z"
+        },
+        {
+          "id": 2629,
+          "code": "2629",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZdvJH9Tb7O-logistics-office",
+          "url_hash": "11c94cd0c3ee0a31d397add0b1167dec03f4f5e1b6ef0435d14672f88facd6a2",
+          "title": "Logistics Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T13:11:46.899Z"
         }
       ]
     }
