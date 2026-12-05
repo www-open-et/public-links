@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2509,
+      "next_id": 2510,
       "links": [
         {
           "id": 1,
@@ -25084,6 +25084,16 @@
           "title": "SENIOR ACCOUNTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:58.491Z"
+        },
+        {
+          "id": 2509,
+          "code": "2509",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4pZBzk60BV-senior-cost-and-budget-accountant",
+          "url_hash": "6cc224f6dd5261ccd3269054b6d708198f8b7839df8bc73c7581ba4648b288af",
+          "title": "Senior Cost and Budget Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:58.635Z"
         }
       ]
     }
