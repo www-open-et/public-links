@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2609,
+      "next_id": 2610,
       "links": [
         {
           "id": 1,
@@ -26084,6 +26084,16 @@
           "title": "Regulatory Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:55:46.405Z"
+        },
+        {
+          "id": 2609,
+          "code": "2609",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dhB5W65gh6-hr-officer",
+          "url_hash": "ec7442384c9815beff11dba0c2da07b7875997f4517c7cc5d0f728c79f26dc9b",
+          "title": "HR Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:55:46.514Z"
         }
       ]
     }
