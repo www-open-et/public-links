@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2513,
+      "next_id": 2514,
       "links": [
         {
           "id": 1,
@@ -25124,6 +25124,16 @@
           "title": "Bid Advertising",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:59.069Z"
+        },
+        {
+          "id": 2513,
+          "code": "2513",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/73DTUmzfbF-junior-slitting-machine-operator",
+          "url_hash": "3e00150bb2ea68e5b13f440bbac276d5a7b1e49aeb14537115aef2a802feaf37",
+          "title": "Junior slitting machine  Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:59.211Z"
         }
       ]
     }
