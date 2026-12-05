@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2666,
+      "next_id": 2667,
       "links": [
         {
           "id": 1,
@@ -26654,6 +26654,16 @@
           "title": "Warehouse Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T18:31:29.336Z"
+        },
+        {
+          "id": 2666,
+          "code": "2666",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7cfnMV70Uw-project-coordinator",
+          "url_hash": "1656dc161d39dcaf4784443c1043dd3a63d0383c235d2d177feb64d823698611",
+          "title": "Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T18:31:29.457Z"
         }
       ]
     }
