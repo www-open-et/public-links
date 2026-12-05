@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2525,
+      "next_id": 2526,
       "links": [
         {
           "id": 1,
@@ -25244,6 +25244,16 @@
           "title": "ACCOUNTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:00.874Z"
+        },
+        {
+          "id": 2525,
+          "code": "2525",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HlKh9e0muL-junior-laboratory-technician",
+          "url_hash": "365018043d2c58d773c2fc912101dc3ed522d789230f2432b9670665ece6aa71",
+          "title": "Junior Laboratory Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:01.027Z"
         }
       ]
     }
