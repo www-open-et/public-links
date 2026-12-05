@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2563,
+      "next_id": 2564,
       "links": [
         {
           "id": 1,
@@ -25624,6 +25624,16 @@
           "title": "Accounts Receivable Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:06.711Z"
+        },
+        {
+          "id": 2563,
+          "code": "2563",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oCYhJzfMWW-manager-enterprise-solutions-and-applications",
+          "url_hash": "c725b5cd927afc39eff2040f3f26380391454e0d0f0be326d544c9eb9e4853f2",
+          "title": "Manager, Enterprise Solutions and Applications",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:06.915Z"
         }
       ]
     }
