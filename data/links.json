@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2470,
+      "next_id": 2471,
       "links": [
         {
           "id": 1,
@@ -24694,6 +24694,16 @@
           "title": "Gift Business Group Job Vacancy 2026 – 40 Trainee Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:52.677Z"
+        },
+        {
+          "id": 2470,
+          "code": "2470",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/global-marketing-sales-ai-run-team-d221188a",
+          "url_hash": "a44ec5933a672db6aac819d1dd03ee23bbe42a4ab6523dc1b77966e147fe573b",
+          "title": "Global Marketing & Sales (AI-run team)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:52.826Z"
         }
       ]
     }
