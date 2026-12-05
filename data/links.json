@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2558,
+      "next_id": 2559,
       "links": [
         {
           "id": 1,
@@ -25574,6 +25574,16 @@
           "title": "Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:05.953Z"
+        },
+        {
+          "id": 2558,
+          "code": "2558",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hQrVsElRUO-junior-auditor-audit-trainee",
+          "url_hash": "03f1a58395d51e72f9ac3556ccab1bb993a50a345e1deb8877c39280bddaa178",
+          "title": "JUNIOR AUDITOR / AUDIT TRAINEE",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:06.111Z"
         }
       ]
     }
