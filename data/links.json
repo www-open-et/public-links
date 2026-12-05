@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2492,
+      "next_id": 2493,
       "links": [
         {
           "id": 1,
@@ -24914,6 +24914,16 @@
           "title": "Senior Field Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:55.968Z"
+        },
+        {
+          "id": 2492,
+          "code": "2492",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-it-associate-6d056ec7",
+          "url_hash": "46d1140b3bcc1560ef7f8f4b7279e5a449b63dd3bf1d9d164142ecedf79ffa41",
+          "title": "Senior IT Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:56.103Z"
         }
       ]
     }
