@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2633,
+      "next_id": 2634,
       "links": [
         {
           "id": 1,
@@ -26324,6 +26324,16 @@
           "title": "HSEQ Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T14:07:39.347Z"
+        },
+        {
+          "id": 2633,
+          "code": "2633",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/lucy-insurance-s-c-4-job-vacancies-december-2026-cb11343e",
+          "url_hash": "460b888c0e0ccaa79f53204734f4c3b8a83d0a3496cabc974f4924d25fd151cf",
+          "title": "Lucy Insurance S.C. – 4 Job Vacancies (December 2026)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T14:07:39.456Z"
         }
       ]
     }
