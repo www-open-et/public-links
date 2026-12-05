@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2463,
+      "next_id": 2464,
       "links": [
         {
           "id": 1,
@@ -24624,6 +24624,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:51.629Z"
+        },
+        {
+          "id": 2463,
+          "code": "2463",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/education-coordinator-sekota-32aaad22",
+          "url_hash": "7603affe0bb25d49aaa1c40d365b782da9fe41f1d4e8696bdc3fbb23b7ff566e",
+          "title": "Education Coordinator - Sekota",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:51.785Z"
         }
       ]
     }
