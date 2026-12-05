@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2569,
+      "next_id": 2570,
       "links": [
         {
           "id": 1,
@@ -25684,6 +25684,16 @@
           "title": "SENIOR AUDITOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:07.759Z"
+        },
+        {
+          "id": 2569,
+          "code": "2569",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sLLKm2QON2-senior-accountant",
+          "url_hash": "964ea36220548a6c55179581bde4c8c06775a26225004fa47eaff216fd8228fa",
+          "title": "SENIOR ACCOUNTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:07.914Z"
         }
       ]
     }
