@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2504,
+      "next_id": 2505,
       "links": [
         {
           "id": 1,
@@ -25034,6 +25034,16 @@
           "title": "Stock Controller",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:57.716Z"
+        },
+        {
+          "id": 2504,
+          "code": "2504",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2niQ8umRH2-external-utilities-engineer",
+          "url_hash": "46d39dda14026699e6204d936ba8e6c0f7b2d7c9b71edbc263fe148f8cb2d67c",
+          "title": "External Utilities Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:57.864Z"
         }
       ]
     }
