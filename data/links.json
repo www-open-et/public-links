@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2631,
+      "next_id": 2632,
       "links": [
         {
           "id": 1,
@@ -26304,6 +26304,16 @@
           "title": "BGI Ethiopia – 6 Job Vacancies (December 2026)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T14:07:39.124Z"
+        },
+        {
+          "id": 2631,
+          "code": "2631",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/bunna-insurance-s-c-4-job-vacancies-december-2026-3502bd30",
+          "url_hash": "98a67adf88ef05a5019557c3716669a58c2e9bd9c4e5b4c0f0a849dc45a56c5f",
+          "title": "Bunna Insurance S.C. – 4 Job Vacancies (December 2026)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T14:07:39.236Z"
         }
       ]
     }
