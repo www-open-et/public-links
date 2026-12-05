@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2671,
+      "next_id": 2672,
       "links": [
         {
           "id": 1,
@@ -26704,6 +26704,16 @@
           "title": "Medical Data Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T18:31:29.916Z"
+        },
+        {
+          "id": 2671,
+          "code": "2671",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jRcvBVy05C-medical-data-officer",
+          "url_hash": "b50a2f9bdf54b4bb6189a20244b0ddd6dea926e35371b5215d4d774bc86f51b4",
+          "title": "Medical Data Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T18:31:30.028Z"
         }
       ]
     }
