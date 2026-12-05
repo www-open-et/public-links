@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2527,
+      "next_id": 2528,
       "links": [
         {
           "id": 1,
@@ -25264,6 +25264,16 @@
           "title": "Property Management Section Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:01.181Z"
+        },
+        {
+          "id": 2527,
+          "code": "2527",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JoyZSx80F8-front-office-supervisor",
+          "url_hash": "143635a103138b295cf7892c9425dbb42756eece38dc808b41b597bf2a15fe08",
+          "title": "Front Office Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:01.317Z"
         }
       ]
     }
