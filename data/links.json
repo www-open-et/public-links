@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2608,
+      "next_id": 2609,
       "links": [
         {
           "id": 1,
@@ -26074,6 +26074,16 @@
           "title": "CRM (CUSTOMER RELATIONSHIP MANAGEMENT) REPRESENTATIVE",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:55:46.297Z"
+        },
+        {
+          "id": 2608,
+          "code": "2608",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/93izsXt6Kp-regulatory-officer",
+          "url_hash": "947f9b647c252f3ef92a1e5cbe7d97326ade2c0b376b684bc87db97f57711679",
+          "title": "Regulatory Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:55:46.405Z"
         }
       ]
     }
