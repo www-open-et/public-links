@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2544,
+      "next_id": 2545,
       "links": [
         {
           "id": 1,
@@ -25434,6 +25434,16 @@
           "title": "Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:03.771Z"
+        },
+        {
+          "id": 2544,
+          "code": "2544",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TTfN1Fu60F-senior-marketing-officer",
+          "url_hash": "eaf47033ed530d493f3d11e2f178e59ba0aeb0dc1a717707497023e73cde38fc",
+          "title": "Senior Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:03.912Z"
         }
       ]
     }
