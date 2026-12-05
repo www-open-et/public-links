@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2468,
+      "next_id": 2469,
       "links": [
         {
           "id": 1,
@@ -24674,6 +24674,16 @@
           "title": "Field Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:52.368Z"
+        },
+        {
+          "id": 2468,
+          "code": "2468",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/finance-officer-rise-50fad569",
+          "url_hash": "5140b8c5cee0cd62730f2256ec2b71624414800225c4837d7c01226c7a0bb253",
+          "title": "Finance Officer (RISE)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:52.536Z"
         }
       ]
     }
