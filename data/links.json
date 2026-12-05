@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2483,
+      "next_id": 2484,
       "links": [
         {
           "id": 1,
@@ -24824,6 +24824,16 @@
           "title": "Praxis International – 13 Job Vacancies | December 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:54.693Z"
+        },
+        {
+          "id": 2483,
+          "code": "2483",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/protection-associate-35378476",
+          "url_hash": "1ce70565156f7e50078868ac9bcdf27fa4a323e8b7cc682f77883ee1d2eb4ba7",
+          "title": "Protection Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:54.837Z"
         }
       ]
     }
