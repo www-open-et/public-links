@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2514,
+      "next_id": 2515,
       "links": [
         {
           "id": 1,
@@ -25134,6 +25134,16 @@
           "title": "Junior slitting machine  Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:59.211Z"
+        },
+        {
+          "id": 2514,
+          "code": "2514",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7ceSgNlxUc-senior-laboratory-technician",
+          "url_hash": "e867d1bdf3132cad05cdb3805acac6012c8332c29241d7d80c36bec9c37da7ee",
+          "title": "Senior Laboratory Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:59.364Z"
         }
       ]
     }
