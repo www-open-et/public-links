@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2528,
+      "next_id": 2529,
       "links": [
         {
           "id": 1,
@@ -25274,6 +25274,16 @@
           "title": "Front Office Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:01.317Z"
+        },
+        {
+          "id": 2528,
+          "code": "2528",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/K0q1lj3p5j-treasury-officer",
+          "url_hash": "dfd631f1a9b3e1e02dcbbdc06939569bcb1394e88d28b2876a27c810c16b2382",
+          "title": "Treasury Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:01.450Z"
         }
       ]
     }
