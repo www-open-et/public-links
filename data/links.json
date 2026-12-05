@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2506,
+      "next_id": 2507,
       "links": [
         {
           "id": 1,
@@ -25054,6 +25054,16 @@
           "title": "Senior welder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:58.034Z"
+        },
+        {
+          "id": 2506,
+          "code": "2506",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3QIpK8RsTu-project-zero-officer",
+          "url_hash": "062868a90bdeaeaf41e1ba31c68482a16e58b8c0b54e33be367f4fd3711cd082",
+          "title": "Project Zero Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:58.191Z"
         }
       ]
     }
