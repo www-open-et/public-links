@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2635,
+      "next_id": 2636,
       "links": [
         {
           "id": 1,
@@ -26344,6 +26344,16 @@
           "title": "Rope Technology PLC – 10 Amharic-Speaking Outbound Call Agent Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T14:07:39.581Z"
+        },
+        {
+          "id": 2635,
+          "code": "2635",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/visionfund-microfinance-institution-4-job-vacancies-december-2026-2648af11",
+          "url_hash": "a079512605e025ed207a5545141800c32fad5c25732d0d0e11f5157bbc9cd468",
+          "title": "VisionFund MicroFinance Institution – 4 Job Vacancies (December 2026)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T14:07:39.691Z"
         }
       ]
     }
