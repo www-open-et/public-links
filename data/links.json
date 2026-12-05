@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2475,
+      "next_id": 2476,
       "links": [
         {
           "id": 1,
@@ -24744,6 +24744,16 @@
           "title": "Hub HRH Development and Regulation Advisor (Jigjiga and Bahir Dar)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:53.456Z"
+        },
+        {
+          "id": 2475,
+          "code": "2475",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ilri-msc-graduate-fellowship-restoration-of-livestock-services-in-conflict-and-drought-affected-areas-of-ethiopia-restore-588fe11c",
+          "url_hash": "a3fbaa16b802bf2187a27555f5b206dbf0d1bc6005ceaeddf4f73ef1d78937a0",
+          "title": "ILRI MSc. Graduate Fellowship: Restoration of Livestock Services in Conflict and Drought Affected Ar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:53.603Z"
         }
       ]
     }
