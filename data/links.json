@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2497,
+      "next_id": 2498,
       "links": [
         {
           "id": 1,
@@ -24964,6 +24964,16 @@
           "title": "WASH Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:56.666Z"
+        },
+        {
+          "id": 2497,
+          "code": "2497",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/yegna-microfinance-institution-job-vacancies-2026-4-positions-3bea418e",
+          "url_hash": "eea6ea52f7948ee31e66a05e115070850dd51e403e80586f0ee956f68a8ab223",
+          "title": "Yegna Microfinance Institution Job Vacancies 2026 (4 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:56.811Z"
         }
       ]
     }
