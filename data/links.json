@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2623,
+      "next_id": 2624,
       "links": [
         {
           "id": 1,
@@ -26224,6 +26224,16 @@
           "title": "HSEQ Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T10:59:16.264Z"
+        },
+        {
+          "id": 2623,
+          "code": "2623",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ssCyGP3aCp-accountant",
+          "url_hash": "e07462b795e85d0b1b068ac30d82f985af0bfe29e477ed993c68efb000b2273e",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T10:59:16.450Z"
         }
       ]
     }
