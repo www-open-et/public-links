@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2638,
+      "next_id": 2639,
       "links": [
         {
           "id": 1,
@@ -26374,6 +26374,16 @@
           "title": "Auto Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T14:07:39.921Z"
+        },
+        {
+          "id": 2638,
+          "code": "2638",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/D9qQVUwdhA-upcountry-sales-representative",
+          "url_hash": "b93f2fdf0884d12fe07c267bbb5b53736bb50ca1bb29e669e35fbab850d98904",
+          "title": "Upcountry Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T14:07:40.046Z"
         }
       ]
     }
