@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2508,
+      "next_id": 2509,
       "links": [
         {
           "id": 1,
@@ -25074,6 +25074,16 @@
           "title": "Human Resources (HR) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:58.350Z"
+        },
+        {
+          "id": 2508,
+          "code": "2508",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4aqZKZwycJ-senior-accountant",
+          "url_hash": "32c975b95c8652e8a2627e0712edc59f1b30273517b27451bc13ad2bc5d7d4c9",
+          "title": "SENIOR ACCOUNTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:58.491Z"
         }
       ]
     }
