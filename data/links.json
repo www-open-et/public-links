@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2560,
+      "next_id": 2561,
       "links": [
         {
           "id": 1,
@@ -25594,6 +25594,16 @@
           "title": "Senior Finance Expert/Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:06.263Z"
+        },
+        {
+          "id": 2560,
+          "code": "2560",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jmNZp7F2GK-senior-api-engineer",
+          "url_hash": "066e8f95a8f219841e93a83d3b6b02c4e5b088b53d5f9effc35e2f0d328d1862",
+          "title": "Senior API Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:06.409Z"
         }
       ]
     }
