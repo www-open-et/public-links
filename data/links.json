@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2520,
+      "next_id": 2521,
       "links": [
         {
           "id": 1,
@@ -25194,6 +25194,16 @@
           "title": "BANKING BUSINESS OFFICER I (Re-advertised)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:00.141Z"
+        },
+        {
+          "id": 2520,
+          "code": "2520",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9phYAKbkx8-urban-tb-field-officer",
+          "url_hash": "e8167f83be74ee55bc9cbb05431c0982d6248b0aa9deb84e9196c5ecc08ba63b",
+          "title": "Urban TB Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:00.292Z"
         }
       ]
     }
