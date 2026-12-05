@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2469,
+      "next_id": 2470,
       "links": [
         {
           "id": 1,
@@ -24684,6 +24684,16 @@
           "title": "Finance Officer (RISE)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:52.536Z"
+        },
+        {
+          "id": 2469,
+          "code": "2469",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/gift-business-group-job-vacancy-2026-40-trainee-positions-4993ad1a",
+          "url_hash": "7a33d76a5fcc6ba2b0772686e6ceb7b1e29c0648ac90f52b191ca52f7b73c7ac",
+          "title": "Gift Business Group Job Vacancy 2026 – 40 Trainee Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:52.677Z"
         }
       ]
     }
