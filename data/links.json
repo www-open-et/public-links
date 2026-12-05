@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2476,
+      "next_id": 2477,
       "links": [
         {
           "id": 1,
@@ -24754,6 +24754,16 @@
           "title": "ILRI MSc. Graduate Fellowship: Restoration of Livestock Services in Conflict and Drought Affected Ar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:53.603Z"
+        },
+        {
+          "id": 2476,
+          "code": "2476",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/intern-d915e635",
+          "url_hash": "b9936a3fa987a16b510e558d214659b99dcfd3fd005d8e058965648a69ce5f30",
+          "title": "Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:53.743Z"
         }
       ]
     }
