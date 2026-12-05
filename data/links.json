@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2502,
+      "next_id": 2503,
       "links": [
         {
           "id": 1,
@@ -25014,6 +25014,16 @@
           "title": "Senior Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:57.414Z"
+        },
+        {
+          "id": 2502,
+          "code": "2502",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/21oWdoxeio-senior-nurse",
+          "url_hash": "ab881513c24a9d76ba2e0ee351b7b7398e8529946a63fea1e82183f64f7ff2d6",
+          "title": "senior Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:57.579Z"
         }
       ]
     }
