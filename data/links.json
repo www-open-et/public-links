@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2434,
+      "next_id": 2435,
       "links": [
         {
           "id": 1,
@@ -24334,6 +24334,16 @@
           "title": "TERMS OF REFERENCE  Engagement of a Media Production Company",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:47.303Z"
+        },
+        {
+          "id": 2434,
+          "code": "2434",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/document/d/1AN_81ROVvmM4Tfqq3xw5hDg00wvxT8xC/edit?usp=sharing&ouid=112871499205828425147&rtpof=true&sd=true",
+          "url_hash": "959669534e0cfa176c72f1dda2ca17065e7b3e809bd4c0e12a771387676dee46",
+          "title": "TERMS OF REFERENCE  Call for media institution /media production agencies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:47.445Z"
         }
       ]
     }
