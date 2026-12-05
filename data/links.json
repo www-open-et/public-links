@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2472,
+      "next_id": 2473,
       "links": [
         {
           "id": 1,
@@ -24714,6 +24714,16 @@
           "title": "Government Liaison Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:52.973Z"
+        },
+        {
+          "id": 2472,
+          "code": "2472",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/graduate-management-trainee-hawassa-adama-jimma-a12468b4",
+          "url_hash": "4d5dad920ea62968062e450048d62eebf8cf9d8db61846f4086df969c4ce2c14",
+          "title": "Graduate Management Trainee – Hawassa, Adama & Jimma",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:53.147Z"
         }
       ]
     }
