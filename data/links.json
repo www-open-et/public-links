@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2496,
+      "next_id": 2497,
       "links": [
         {
           "id": 1,
@@ -24954,6 +24954,16 @@
           "title": "Siinqee Bank Job Vacancy 2026 – 47 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:56.531Z"
+        },
+        {
+          "id": 2496,
+          "code": "2496",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/wash-associate-ebb05c9e",
+          "url_hash": "74c0eb4309517e28595119746afe43fee122ad3459290b6e545d8430b4a6c83e",
+          "title": "WASH Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:56.666Z"
         }
       ]
     }
