@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2429,
+      "next_id": 2430,
       "links": [
         {
           "id": 1,
@@ -24284,6 +24284,16 @@
           "title": "Senior TB Prevention Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:46.564Z"
+        },
+        {
+          "id": 2429,
+          "code": "2429",
+          "business": "kbjobs",
+          "url": "http://oas.reachet.org.et/job-application?uuid=bdb499ff-bfe0-4e4d-9e96-68863c97b84d",
+          "url_hash": "5b22a77305701627672e963e4bd6578f7d5c1c5ff69b6f1ee49c965db9ca5a8f",
+          "title": "Partner Performance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:46.699Z"
         }
       ]
     }
