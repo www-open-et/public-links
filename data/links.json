@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2669,
+      "next_id": 2670,
       "links": [
         {
           "id": 1,
@@ -26684,6 +26684,16 @@
           "title": "Outbound Warehouse Division Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T18:31:29.686Z"
+        },
+        {
+          "id": 2669,
+          "code": "2669",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QaJsw6hmBI-warehouse-assistant",
+          "url_hash": "da81ec2c3efb3610758e8baea1b2f5994fb2eebaf6a339df258869ceb058bb6b",
+          "title": "Warehouse Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T18:31:29.797Z"
         }
       ]
     }
