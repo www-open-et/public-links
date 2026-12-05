@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2589,
+      "next_id": 2590,
       "links": [
         {
           "id": 1,
@@ -25884,6 +25884,16 @@
           "title": "Partner Performance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:11.080Z"
+        },
+        {
+          "id": 2589,
+          "code": "2589",
+          "business": "kbjobs",
+          "url": "https://oas.reachet.org.et/job-application?uuid=fdd25054-7a3e-4c6c-89c6-c3c0b0761c03",
+          "url_hash": "6b221498d09df57f64eba9b0e82066237602b7c7e7c7c8b42e07f601ce644bf9",
+          "title": "Radiographer-Mobile Van",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:11.274Z"
         }
       ]
     }
