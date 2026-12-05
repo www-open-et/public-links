@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2624,
+      "next_id": 2625,
       "links": [
         {
           "id": 1,
@@ -26234,6 +26234,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T10:59:16.450Z"
+        },
+        {
+          "id": 2624,
+          "code": "2624",
+          "business": "kbjobs",
+          "url": "https://jotun.wd3.myworkdayjobs.com/Jotun_careers/job/Adama/HSEQ-Specialist_R10716",
+          "url_hash": "9a0c5af8e2e8769e4151cd7410f3b48d0a3fb52d99bb33163ea20158d562f480",
+          "title": "HSEQ Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T10:59:16.612Z"
         }
       ]
     }
