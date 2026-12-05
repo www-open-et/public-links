@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2535,
+      "next_id": 2536,
       "links": [
         {
           "id": 1,
@@ -25344,6 +25344,16 @@
           "title": "Senior Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:07:02.429Z"
+        },
+        {
+          "id": 2535,
+          "code": "2535",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Lvi5C3pUWr-office-manager-executive-secretary",
+          "url_hash": "19e6417a3a1d3b8cd90abc6688893972eb2a98aad1c61f9db8d75841f917a9cc",
+          "title": "Office Manager/ Executive Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:07:02.598Z"
         }
       ]
     }
