@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2471,
+      "next_id": 2472,
       "links": [
         {
           "id": 1,
@@ -24704,6 +24704,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:52.826Z"
+        },
+        {
+          "id": 2471,
+          "code": "2471",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/government-liaison-associate-25d68c97",
+          "url_hash": "50434f5084c183fdc75b59ba9ce8bb89c1357dd3fb8fb66d8c46bb4451fbbae1",
+          "title": "Government Liaison Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:52.973Z"
         }
       ]
     }
