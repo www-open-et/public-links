@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2461,
+      "next_id": 2462,
       "links": [
         {
           "id": 1,
@@ -24604,6 +24604,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:51.345Z"
+        },
+        {
+          "id": 2461,
+          "code": "2461",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/driver-f6eae2e6",
+          "url_hash": "540031c8af97a57549e039ac1d5b1bd349a57d7fc3f0e244306f67680905685a",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:51.487Z"
         }
       ]
     }
