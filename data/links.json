@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2482,
+      "next_id": 2483,
       "links": [
         {
           "id": 1,
@@ -24814,6 +24814,16 @@
           "title": "Oromia Bank Job Vacancy 2026 – 4 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T08:06:54.543Z"
+        },
+        {
+          "id": 2482,
+          "code": "2482",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/praxis-international-13-job-vacancies-december-2026-dddfc3ab",
+          "url_hash": "da88c129bcd5ea245f931a0ca3d32f88f9203520a56bc14e8273b2263c6607d5",
+          "title": "Praxis International – 13 Job Vacancies | December 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-05T08:06:54.693Z"
         }
       ]
     }
