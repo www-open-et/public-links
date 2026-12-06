@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2688,
+      "next_id": 2689,
       "links": [
         {
           "id": 1,
@@ -26874,6 +26874,16 @@
           "title": "Call Center Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T14:55:28.750Z"
+        },
+        {
+          "id": 2688,
+          "code": "2688",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/digicom-intelligent-system-plc-job-vacancy-2026-352d1574",
+          "url_hash": "a422fbc27796db287bad6984d33c80c9bc64e8f3c47cef7fbd2de6b8ca7114b8",
+          "title": "Digicom Intelligent System PLC Job Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T14:55:28.869Z"
         }
       ]
     }
