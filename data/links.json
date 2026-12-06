@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2682,
+      "next_id": 2683,
       "links": [
         {
           "id": 1,
@@ -26814,6 +26814,16 @@
           "title": "Senior Credit Analyst Officer-Internal/External",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T09:37:18.034Z"
+        },
+        {
+          "id": 2682,
+          "code": "2682",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KjZ23UlFGz-environmental-compliance-leather-processing-specialist",
+          "url_hash": "c65d0b829c18296f85cda4c16c9692480b25fb1f89991cf34aa39dff1b157b95",
+          "title": "Environmental Compliance / Leather Processing Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T09:37:18.154Z"
         }
       ]
     }
