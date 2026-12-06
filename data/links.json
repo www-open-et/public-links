@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2678,
+      "next_id": 2679,
       "links": [
         {
           "id": 1,
@@ -26774,6 +26774,16 @@
           "title": "Cashier / Data Encoder/ የምድር ሚዛን Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T02:01:16.051Z"
+        },
+        {
+          "id": 2678,
+          "code": "2678",
+          "business": "kbjobs",
+          "url": "https://forms.gle/ugjCtVSmAAPwMgQC7",
+          "url_hash": "8723c598cb1385f41b048cc2b09cd3e5e7bdd89cf807e604830d64c54d8f4fc4",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T02:01:16.160Z"
         }
       ]
     }
