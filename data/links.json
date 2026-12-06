@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2677,
+      "next_id": 2678,
       "links": [
         {
           "id": 1,
@@ -26764,6 +26764,16 @@
           "title": "Cashier / Data Encoder/ የምድር ሚዛን Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T02:01:15.945Z"
+        },
+        {
+          "id": 2677,
+          "code": "2677",
+          "business": "kbjobs",
+          "url": "https://forms.gle/a1V36PUDFx2atRZh6",
+          "url_hash": "2f0354c81f4105581ead7e557b82a886999bc04b1d6d52a91aec50e3f382f364",
+          "title": "Cashier / Data Encoder/ የምድር ሚዛን Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T02:01:16.051Z"
         }
       ]
     }
