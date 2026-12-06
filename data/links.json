@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2681,
+      "next_id": 2682,
       "links": [
         {
           "id": 1,
@@ -26804,6 +26804,16 @@
           "title": "Trade Policy and Market Access Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T09:37:17.916Z"
+        },
+        {
+          "id": 2681,
+          "code": "2681",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/AQpmINayXX-senior-credit-analyst-officer-internalexternal",
+          "url_hash": "a10da9b43ad69501e0ced19196ac939460060e3279c8a4e8241dc2bb0b5ff11c",
+          "title": "Senior Credit Analyst Officer-Internal/External",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T09:37:18.034Z"
         }
       ]
     }
