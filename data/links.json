@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2683,
+      "next_id": 2684,
       "links": [
         {
           "id": 1,
@@ -26824,6 +26824,16 @@
           "title": "Environmental Compliance / Leather Processing Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T09:37:18.154Z"
+        },
+        {
+          "id": 2683,
+          "code": "2683",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WGdiNf49ZQ-leather-and-footwear-value-chain-specialist-priority",
+          "url_hash": "826b7031ddcd7f17b04092da2862d43cc0043c0fdc891417daf89fac7607c2c1",
+          "title": "Leather and Footwear Value Chain Specialist (priority)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T09:37:18.263Z"
         }
       ]
     }
