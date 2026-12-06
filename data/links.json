@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2676,
+      "next_id": 2677,
       "links": [
         {
           "id": 1,
@@ -26754,6 +26754,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T02:01:15.835Z"
+        },
+        {
+          "id": 2676,
+          "code": "2676",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uBySK4r01j-cashier-data-encoder",
+          "url_hash": "9e7c3c25fd81885bd5eb3625b638925bfd0ddc5d2bfb0e8b7f276ad1b34a0666",
+          "title": "Cashier / Data Encoder/ የምድር ሚዛን Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T02:01:15.945Z"
         }
       ]
     }
