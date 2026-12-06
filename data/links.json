@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2696,
+      "next_id": 2697,
       "links": [
         {
           "id": 1,
@@ -26954,6 +26954,16 @@
           "title": "Monitoring, Evaluation and Learning (MEL) Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T18:13:25.513Z"
+        },
+        {
+          "id": 2696,
+          "code": "2696",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xsTM1tuOZQ-virtual-assistant-13k-70k-monthly-etb-addis-global-bpo-partners",
+          "url_hash": "364a054f66f149211502d5fd15d71e2f605eef8c422207c54c553a91904e132b",
+          "title": "Virtual Assistant - (13K-70K+ Monthly ETB) Addis Global BPO Partners",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T18:13:25.627Z"
         }
       ]
     }
