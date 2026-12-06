@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2673,
+      "next_id": 2674,
       "links": [
         {
           "id": 1,
@@ -26724,6 +26724,16 @@
           "title": "Education and Child Protection Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-05T18:31:30.137Z"
+        },
+        {
+          "id": 2673,
+          "code": "2673",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/71OMe7R8oz-driver",
+          "url_hash": "0995abea7b2bfdc28ad7a89645a94440c3a7862e152e7f9eee837fd4899e20e6",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T01:01:13.383Z"
         }
       ]
     }
