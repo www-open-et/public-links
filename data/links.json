@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2686,
+      "next_id": 2687,
       "links": [
         {
           "id": 1,
@@ -26854,6 +26854,16 @@
           "title": "Ethio Tebib General Hospital – 8 Job Vacancies | December 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T14:55:28.526Z"
+        },
+        {
+          "id": 2686,
+          "code": "2686",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/213-job-vacancies-in-sales-human-resources-coffee-and-automotive-fields-a836df65",
+          "url_hash": "ac4d0e0bcb396941158b47fe66464e5a184dae1d897bdf25e4d3ce56651f4422",
+          "title": "213+ Job Vacancies in Sales, Human Resources, Coffee and Automotive Fields",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T14:55:28.638Z"
         }
       ]
     }
