@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2679,
+      "next_id": 2680,
       "links": [
         {
           "id": 1,
@@ -26784,6 +26784,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T02:01:16.160Z"
+        },
+        {
+          "id": 2679,
+          "code": "2679",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2fHuxAHdaj-industrial-field-researchers",
+          "url_hash": "edc88d9a369e0572400927f4f582cff066603a11c47f5cb26d12bc1f75dc8722",
+          "title": "Industrial Field Researchers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T09:37:17.807Z"
         }
       ]
     }
