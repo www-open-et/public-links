@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2689,
+      "next_id": 2690,
       "links": [
         {
           "id": 1,
@@ -26884,6 +26884,16 @@
           "title": "Digicom Intelligent System PLC Job Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T14:55:28.869Z"
+        },
+        {
+          "id": 2689,
+          "code": "2689",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ethio-tebib-general-hospital-8-job-vacancies-december-2026-06b88d3c",
+          "url_hash": "eec1c31f4d673be5ebc59a2fbd22399594c3ec9d26729cf14e843af4f6edf4af",
+          "title": "Ethio Tebib General Hospital – 8 Job Vacancies | December 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T14:55:28.979Z"
         }
       ]
     }
