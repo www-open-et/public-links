@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2695,
+      "next_id": 2696,
       "links": [
         {
           "id": 1,
@@ -26944,6 +26944,16 @@
           "title": "Finance and Administration Officer (FAO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T18:13:25.385Z"
+        },
+        {
+          "id": 2695,
+          "code": "2695",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/feGm1Padnk-monitoring-evaluation-and-learning-mel-lead",
+          "url_hash": "1a7d50c0bfd28ee2d5b8453a5b1efdad5a527ef48d5b7edc609f7f72e1983337",
+          "title": "Monitoring, Evaluation and Learning (MEL) Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T18:13:25.513Z"
         }
       ]
     }
