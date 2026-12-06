@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2674,
+      "next_id": 2675,
       "links": [
         {
           "id": 1,
@@ -26734,6 +26734,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T01:01:13.383Z"
+        },
+        {
+          "id": 2674,
+          "code": "2674",
+          "business": "kbjobs",
+          "url": "https://forms.gle/J95P8zKod29fW9ot5",
+          "url_hash": "782bc60fab809e159f5c2fc8c0dbd76b723fd09fc65485c888328cf76aa4d64b",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-06T01:01:13.497Z"
         }
       ]
     }
