@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2725,
+      "next_id": 2726,
       "links": [
         {
           "id": 1,
@@ -27244,6 +27244,16 @@
           "title": "Enat Bank S.C Job Vacancy 2026 – 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T08:05:49.322Z"
+        },
+        {
+          "id": 2725,
+          "code": "2725",
+          "business": "kbjobs",
+          "url": "https://form.jotform.com/263364110427046",
+          "url_hash": "79f37d1e6886d72d730ba8c0be09064804707a0b3c11f1b6086156bde1f6c502",
+          "title": "Cashier and Finance Clerk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T08:05:49.435Z"
         }
       ]
     }
