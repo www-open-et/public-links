@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2781,
+      "next_id": 2782,
       "links": [
         {
           "id": 1,
@@ -27804,6 +27804,16 @@
           "title": "BID ANNOUNCEMENT Supply of Postpartum Bleeding Training Simulators",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T12:26:52.918Z"
+        },
+        {
+          "id": 2781,
+          "code": "2781",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gzID3HGHbZ-vehicle-insurance-office-liaison-officer",
+          "url_hash": "07eeeb9f1cc44125b895981649b0cfffe222a3db14ccbeba947422e2625bd37c",
+          "title": "Vehicle Insurance & Office Liaison Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T12:26:53.034Z"
         }
       ]
     }
