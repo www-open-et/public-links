@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2832,
+      "next_id": 2833,
       "links": [
         {
           "id": 1,
@@ -28314,6 +28314,16 @@
           "title": "FCS Project Coordinator -Harar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:57.391Z"
+        },
+        {
+          "id": 2832,
+          "code": "2832",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeNDhzXwa5DwJDH-WkJgiAx3MPEB_EPoKgAhV6tI7TkWGRAXg/viewform",
+          "url_hash": "20f1818665a44d9398023a7b35d5ff79ef31514f0556daff06494f359afd0261",
+          "title": "Customer Relation Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T15:48:26.320Z"
         }
       ]
     }
