@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2821,
+      "next_id": 2822,
       "links": [
         {
           "id": 1,
@@ -28204,6 +28204,16 @@
           "title": "CSO III- Cash (For Wolkite Banking Center)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:56.028Z"
+        },
+        {
+          "id": 2821,
+          "code": "2821",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kK7FhJDlFj-full-goods-storekeeper",
+          "url_hash": "cac9d0defede832446c3ac5638d81c081ecff1b61d1d914979f7b31e9f8b931d",
+          "title": "Full Goods Storekeeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:56.147Z"
         }
       ]
     }
