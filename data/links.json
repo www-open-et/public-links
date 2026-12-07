@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2830,
+      "next_id": 2831,
       "links": [
         {
           "id": 1,
@@ -28294,6 +28294,16 @@
           "title": "Project Livelihood Officer-Harar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:57.152Z"
+        },
+        {
+          "id": 2830,
+          "code": "2830",
+          "business": "kbjobs",
+          "url": "https://internal-sos-kd.icims.com/jobs/3324/accountant/job",
+          "url_hash": "b123876c5d402a3ff28ef5d280af7e77f2616073b18dfa808cc752e3369cdb16",
+          "title": "Project Accountant-Harar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:57.273Z"
         }
       ]
     }
