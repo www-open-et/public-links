@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2847,
+      "next_id": 2848,
       "links": [
         {
           "id": 1,
@@ -28464,6 +28464,16 @@
           "title": "WASH Technical Lead - HIBRET Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T16:47:49.187Z"
+        },
+        {
+          "id": 2847,
+          "code": "2847",
+          "business": "kbjobs",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55443&company=PlanInt",
+          "url_hash": "428c9a5e05a265620cd4de5451b1f9a0f72d0312a68f9723a7814818125174bc",
+          "title": "WASH Technical Lead - HIBRET Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T16:47:49.308Z"
         }
       ]
     }
