@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2809,
+      "next_id": 2810,
       "links": [
         {
           "id": 1,
@@ -28084,6 +28084,16 @@
           "title": "Project Accountant-Harar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:54.588Z"
+        },
+        {
+          "id": 2809,
+          "code": "2809",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KaWuU7zlUs-deputy-banking-center-manager-ii-for-wolkite-banking-center",
+          "url_hash": "15d1c168f59b2fbbcc437164ea744cafcff2c58121f8e204e9a121c4b33bd885",
+          "title": "Deputy Banking Center Manager II (For Wolkite Banking Center)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:54.705Z"
         }
       ]
     }
