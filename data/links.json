@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2714,
+      "next_id": 2715,
       "links": [
         {
           "id": 1,
@@ -27134,6 +27134,16 @@
           "title": "Enat Bank S.C Job Vacancy 2026 – 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T08:05:47.999Z"
+        },
+        {
+          "id": 2714,
+          "code": "2714",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/goh-betoch-bank-job-vacancy-2026-6-positions-5ec69a58",
+          "url_hash": "daad118a61e91a3b193e0ea2b688a9b10d47fe2f88476fd7e5d7006a06ceb082",
+          "title": "Goh Betoch Bank Job Vacancy 2026 – 6 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T08:05:48.120Z"
         }
       ]
     }
