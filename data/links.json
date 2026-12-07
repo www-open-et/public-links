@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2769,
+      "next_id": 2770,
       "links": [
         {
           "id": 1,
@@ -27684,6 +27684,16 @@
           "title": "Safety Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T11:26:49.049Z"
+        },
+        {
+          "id": 2769,
+          "code": "2769",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Jijiga/MPCA-Officer_JR54448-1",
+          "url_hash": "642ed808631f627d53fad2bec3a03e430e9e41f34eb15b7c572c43313cc452f8",
+          "title": "MPCA Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T11:26:49.164Z"
         }
       ]
     }
