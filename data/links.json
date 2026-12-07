@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2816,
+      "next_id": 2817,
       "links": [
         {
           "id": 1,
@@ -28154,6 +28154,16 @@
           "title": "WASH Construction Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:55.421Z"
+        },
+        {
+          "id": 2816,
+          "code": "2816",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Y1VBA8nGuB-it-officer",
+          "url_hash": "dab1972fca654fb36ac363bc71117bd1800399760ef1c1bb943728a30775c4d3",
+          "title": "IT Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:55.540Z"
         }
       ]
     }
