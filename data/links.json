@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2822,
+      "next_id": 2823,
       "links": [
         {
           "id": 1,
@@ -28214,6 +28214,16 @@
           "title": "Full Goods Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:56.147Z"
+        },
+        {
+          "id": 2822,
+          "code": "2822",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/q8MmYGBHhr-fcs-project-coordinator-harar",
+          "url_hash": "eff8e62e4e193fc0a3fbd15019294598cc7c5969b1ab977e213e7264c47b6812",
+          "title": "FCS Project Coordinator -Harar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:56.265Z"
         }
       ]
     }
