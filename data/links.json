@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2704,
+      "next_id": 2705,
       "links": [
         {
           "id": 1,
@@ -27034,6 +27034,16 @@
           "title": "Senior Planning, Monitoring & Performance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T07:05:01.236Z"
+        },
+        {
+          "id": 2704,
+          "code": "2704",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4h9X89xoKi-planning-and-monitoring-expert",
+          "url_hash": "1ece34e764b60efc6ffef0c276f9ccbaa2d8f0d3fc2c692b1657bc3a734feeda",
+          "title": "Planning and Monitoring Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T07:05:01.359Z"
         }
       ]
     }
