@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2742,
+      "next_id": 2743,
       "links": [
         {
           "id": 1,
@@ -27414,6 +27414,16 @@
           "title": "Construction Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T09:51:54.993Z"
+        },
+        {
+          "id": 2742,
+          "code": "2742",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rMTkuhk76P-site-engineer",
+          "url_hash": "131f951d144681ae015b313410a11b976b2357484418de601f8fa449526b270b",
+          "title": "Site Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T09:51:55.108Z"
         }
       ]
     }
