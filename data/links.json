@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2833,
+      "next_id": 2834,
       "links": [
         {
           "id": 1,
@@ -28324,6 +28324,16 @@
           "title": "Customer Relation Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T15:48:26.320Z"
+        },
+        {
+          "id": 2833,
+          "code": "2833",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeNDhzXwa5DwJDH-WkJgiAx3MPEB_EPoKgAhV6tI7TkWGRAXg/viewform?usp=dialog",
+          "url_hash": "909d671ebdc221706f7a1e511d072f6ba00d401d7f8bf8e2add55a07ab52eabb",
+          "title": "Customer Relation Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T15:48:26.438Z"
         }
       ]
     }
