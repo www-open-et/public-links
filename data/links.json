@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2797,
+      "next_id": 2798,
       "links": [
         {
           "id": 1,
@@ -27964,6 +27964,16 @@
           "title": "Pump Test Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T13:37:21.485Z"
+        },
+        {
+          "id": 2797,
+          "code": "2797",
+          "business": "kbjobs",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55436&company=PlanInt",
+          "url_hash": "6a2170f7d72fa955a552283fe7a231d253727770a906dede718adebc9b0b16e9",
+          "title": "Pump Test Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T13:37:21.602Z"
         }
       ]
     }
