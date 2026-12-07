@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2814,
+      "next_id": 2815,
       "links": [
         {
           "id": 1,
@@ -28134,6 +28134,16 @@
           "title": "Senior Anesthesiologist – Head of Anesthesia Department",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:55.179Z"
+        },
+        {
+          "id": 2814,
+          "code": "2814",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WTiTMf3gPU-customer-service-officer-i-for-wolkite-banking-center",
+          "url_hash": "018ee7e88b42f44350edfc597930b212799a41612027277f7538f5967d1ca707",
+          "title": "Customer Service Officer – I (For Wolkite Banking Center)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:55.297Z"
         }
       ]
     }
