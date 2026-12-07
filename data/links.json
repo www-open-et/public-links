@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2699,
+      "next_id": 2700,
       "links": [
         {
           "id": 1,
@@ -26984,6 +26984,16 @@
           "title": "Production Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T05:54:18.618Z"
+        },
+        {
+          "id": 2699,
+          "code": "2699",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ebXPLT959L-accountant",
+          "url_hash": "59e03149be4bb53c80671873baec76aa24dd9e1bce5b0ca3b869a4cff8994785",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T05:54:18.732Z"
         }
       ]
     }
