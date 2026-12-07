@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2735,
+      "next_id": 2736,
       "links": [
         {
           "id": 1,
@@ -27344,6 +27344,16 @@
           "title": "Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T09:51:53.905Z"
+        },
+        {
+          "id": 2735,
+          "code": "2735",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7dpOCLVtLE-recruitment-of-three-3-regional-csocbo-capacity-strengthening-trainerscoaches",
+          "url_hash": "719cb4b60423e7686f88d82875464c5cfee9139de06947917d36a093e77fba15",
+          "title": "Recruitment of Three (3) Regional CSO/CBO Capacity Strengthening Trainers/Coaches",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T09:51:54.025Z"
         }
       ]
     }
