@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2757,
+      "next_id": 2758,
       "links": [
         {
           "id": 1,
@@ -27564,6 +27564,16 @@
           "title": "OVC Service Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T10:16:26.672Z"
+        },
+        {
+          "id": 2757,
+          "code": "2757",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uO4uYvGC6S-project-accountant",
+          "url_hash": "922e4ed09d6806f665cad9acd4b871110b201d646081b20a61fbefa8a90ab059",
+          "title": "Project Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T10:16:26.788Z"
         }
       ]
     }
