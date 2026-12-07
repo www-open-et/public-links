@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2842,
+      "next_id": 2843,
       "links": [
         {
           "id": 1,
@@ -28414,6 +28414,16 @@
           "title": "Project Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T16:47:48.587Z"
+        },
+        {
+          "id": 2842,
+          "code": "2842",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/project-officer-telemt-wereda-project-62155679",
+          "url_hash": "7561870ca0cd34f79054fbc7c3df94a942e36984b75d90becd2cf5a46d359099",
+          "title": "Project Officer, Telemt Wereda Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T16:47:48.710Z"
         }
       ]
     }
