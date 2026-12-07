@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2728,
+      "next_id": 2729,
       "links": [
         {
           "id": 1,
@@ -27274,6 +27274,16 @@
           "title": "Berhan Bank S.C Job Vacancy 2026 – 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T08:05:49.669Z"
+        },
+        {
+          "id": 2728,
+          "code": "2728",
+          "business": "kbjobs",
+          "url": "https://www.greensceneethiopia.com/",
+          "url_hash": "c5dead4720e18037711198bfb21d7a0ceb2e11e24fc8ba13bef3afc463c841ae",
+          "title": "Project Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T08:05:49.781Z"
         }
       ]
     }
