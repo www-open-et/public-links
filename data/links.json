@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2767,
+      "next_id": 2768,
       "links": [
         {
           "id": 1,
@@ -27664,6 +27664,16 @@
           "title": "FINANCE AND HR MANAGER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T11:26:48.811Z"
+        },
+        {
+          "id": 2767,
+          "code": "2767",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/c7XbEzgmAz-mpca-officer",
+          "url_hash": "028c4bf5cc501513d0afe4c79c2779e07649f579ac7b1fb1fcc0f29299187fe1",
+          "title": "MPCA Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T11:26:48.927Z"
         }
       ]
     }
