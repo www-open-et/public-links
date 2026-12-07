@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2813,
+      "next_id": 2814,
       "links": [
         {
           "id": 1,
@@ -28124,6 +28124,16 @@
           "title": "CALL FOR PROPOSALS",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:55.054Z"
+        },
+        {
+          "id": 2813,
+          "code": "2813",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UONnkD8fAr-senior-anesthesiologist-head-of-anesthesia-department",
+          "url_hash": "025cfa8beb20eada652f3ce9bbe17b10599d6e1c562108371a272f8503aabe15",
+          "title": "Senior Anesthesiologist – Head of Anesthesia Department",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:55.179Z"
         }
       ]
     }
