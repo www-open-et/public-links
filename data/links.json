@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2764,
+      "next_id": 2765,
       "links": [
         {
           "id": 1,
@@ -27634,6 +27634,16 @@
           "title": "Technical Manager for EV Workshop",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T11:26:48.441Z"
+        },
+        {
+          "id": 2764,
+          "code": "2764",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8KG5lg4tqJ-production-manager",
+          "url_hash": "1a43f04e0940deef9a20f874d013514c2c443aab5a89fc841e7fda6987d20163",
+          "title": "Production Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T11:26:48.566Z"
         }
       ]
     }
