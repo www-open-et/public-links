@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2776,
+      "next_id": 2777,
       "links": [
         {
           "id": 1,
@@ -27754,6 +27754,16 @@
           "title": "Key Accounts Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T12:26:52.311Z"
+        },
+        {
+          "id": 2776,
+          "code": "2776",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Cw5IE6bAcI-sales-head",
+          "url_hash": "001510eda6ab75842aad192a5899ceb3c3d1f422820ac0bf6f3cbf390b105879",
+          "title": "Sales Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T12:26:52.426Z"
         }
       ]
     }
