@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2762,
+      "next_id": 2763,
       "links": [
         {
           "id": 1,
@@ -27614,6 +27614,16 @@
           "title": "Finance Officer (Temenos T24/Transact, Techno-Functional)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T10:16:27.266Z"
+        },
+        {
+          "id": 2762,
+          "code": "2762",
+          "business": "kbjobs",
+          "url": "https://forms.gle/XQAKnchMHno6EiTs5",
+          "url_hash": "b27696cd9a51c5e7e15dbc1d8361f4d6640c44357d5c863a3863c15a771ea75b",
+          "title": "Retail and Credit Officer (Temenos T24/Transact, Techno-Functional)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T10:16:27.386Z"
         }
       ]
     }
