@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2817,
+      "next_id": 2818,
       "links": [
         {
           "id": 1,
@@ -28164,6 +28164,16 @@
           "title": "IT Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:55.540Z"
+        },
+        {
+          "id": 2817,
+          "code": "2817",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZLNaxdmmhr-project-officer",
+          "url_hash": "910f6db90b4eff77fd616720ac0a94feee8ee2e1741cfb4b3f73be8c1c46536a",
+          "title": "Project Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:55.658Z"
         }
       ]
     }
