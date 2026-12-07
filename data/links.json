@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2774,
+      "next_id": 2775,
       "links": [
         {
           "id": 1,
@@ -27734,6 +27734,16 @@
           "title": "Senior Chemist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T12:26:52.073Z"
+        },
+        {
+          "id": 2774,
+          "code": "2774",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/08v1qIhzBU-project-officer-telemt-wereda-project",
+          "url_hash": "e9d7328a00eefa0d64b26ad859d99c545d5daeb7dbf20c00dc1451630547eff5",
+          "title": "Project Officer, Telemt Wereda Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T12:26:52.187Z"
         }
       ]
     }
