@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2784,
+      "next_id": 2785,
       "links": [
         {
           "id": 1,
@@ -27834,6 +27834,16 @@
           "title": "Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T12:26:53.274Z"
+        },
+        {
+          "id": 2784,
+          "code": "2784",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/saIME9IvfL-junior-accountant",
+          "url_hash": "4a3d8ea6524e829fe4f5ecb6dedfef52b6e7da2f75f19405c49a6d446c36ca71",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T12:26:53.391Z"
         }
       ]
     }
