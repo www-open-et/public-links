@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2709,
+      "next_id": 2710,
       "links": [
         {
           "id": 1,
@@ -27084,6 +27084,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T07:05:01.851Z"
+        },
+        {
+          "id": 2709,
+          "code": "2709",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fVQnWIdaHB-sales-and-marketing-head",
+          "url_hash": "1ef1dce8f4abcd8dd869fdd3329cdf544ab25b9f5084b648e6886232498c6872",
+          "title": "Sales and Marketing Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T07:05:01.964Z"
         }
       ]
     }
