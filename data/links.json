@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2818,
+      "next_id": 2819,
       "links": [
         {
           "id": 1,
@@ -28174,6 +28174,16 @@
           "title": "Project Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:55.658Z"
+        },
+        {
+          "id": 2818,
+          "code": "2818",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/a8rRiJq32S-meal-coordinator",
+          "url_hash": "8f8ffb24653770518e21173267cd2fc3657c32e4a995774d5e5e13169f501962",
+          "title": "MEAL Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:55.774Z"
         }
       ]
     }
