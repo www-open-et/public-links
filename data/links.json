@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2773,
+      "next_id": 2774,
       "links": [
         {
           "id": 1,
@@ -27724,6 +27724,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T12:26:51.965Z"
+        },
+        {
+          "id": 2773,
+          "code": "2773",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/07gBGL3qfu-senior-chemist",
+          "url_hash": "83d07e0f6aa1f8ee674b1797c97464350a1318b3c4b4d3f0d76be965d9f86814",
+          "title": "Senior Chemist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T12:26:52.073Z"
         }
       ]
     }
