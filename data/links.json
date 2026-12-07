@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2836,
+      "next_id": 2837,
       "links": [
         {
           "id": 1,
@@ -28354,6 +28354,16 @@
           "title": "Customer Relation Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T15:48:26.680Z"
+        },
+        {
+          "id": 2836,
+          "code": "2836",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/fcsp-coordinator-2c3ebef4",
+          "url_hash": "c5063a8be569d2c1b3e14e618327e07f63526b73048322d204c69af695195301",
+          "title": "FCSP Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T16:47:47.970Z"
         }
       ]
     }
