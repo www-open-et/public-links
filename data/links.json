@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2777,
+      "next_id": 2778,
       "links": [
         {
           "id": 1,
@@ -27764,6 +27764,16 @@
           "title": "Sales Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T12:26:52.426Z"
+        },
+        {
+          "id": 2777,
+          "code": "2777",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DyMmFS6O5H-administrative-assistant",
+          "url_hash": "02b1952521f694076b30b34ce1eb95f23194d1e05a980e41bb47c341b5fb1601",
+          "title": "Administrative Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T12:26:52.550Z"
         }
       ]
     }
