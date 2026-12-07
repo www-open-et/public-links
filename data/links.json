@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2798,
+      "next_id": 2799,
       "links": [
         {
           "id": 1,
@@ -27974,6 +27974,16 @@
           "title": "Pump Test Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T13:37:21.602Z"
+        },
+        {
+          "id": 2798,
+          "code": "2798",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScL2ngO132ZxjKyo61vcObgA6EI5gkUtgMrVKo0JwjSjabTmw/viewform",
+          "url_hash": "5ef66183d91c89f0049c8e7fde00bf892290bc97b89f890cdfe7217d3dc6153b",
+          "title": "IT Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:53.348Z"
         }
       ]
     }
