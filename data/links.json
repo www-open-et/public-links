@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2808,
+      "next_id": 2809,
       "links": [
         {
           "id": 1,
@@ -28074,6 +28074,16 @@
           "title": "CSO III – Accounts (For Wolkite Banking Center)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:54.471Z"
+        },
+        {
+          "id": 2808,
+          "code": "2808",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/J0K6V4dHmO-project-accountant-harar",
+          "url_hash": "2346141911b6afed9b11df7fad64d7aa91e2e14047da6a908018c28bb4bed713",
+          "title": "Project Accountant-Harar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:54.588Z"
         }
       ]
     }
