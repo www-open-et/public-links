@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2779,
+      "next_id": 2780,
       "links": [
         {
           "id": 1,
@@ -27784,6 +27784,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T12:26:52.670Z"
+        },
+        {
+          "id": 2779,
+          "code": "2779",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/b5E0Hfyr8J-junior-finance-officer",
+          "url_hash": "3445906fcb99896f4a3315bb192d893c9917dbb6b934ab41de106317f81bf2e7",
+          "title": "Junior Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T12:26:52.795Z"
         }
       ]
     }
