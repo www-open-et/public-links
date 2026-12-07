@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2765,
+      "next_id": 2766,
       "links": [
         {
           "id": 1,
@@ -27644,6 +27644,16 @@
           "title": "Production Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T11:26:48.566Z"
+        },
+        {
+          "id": 2765,
+          "code": "2765",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Lbbhm9nXKC-plant-manager",
+          "url_hash": "bb86b72aca1f7f83819f7cc597ce16cce25976636359f1804787db9bfd6daa1e",
+          "title": "Plant Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T11:26:48.680Z"
         }
       ]
     }
