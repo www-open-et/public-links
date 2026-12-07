@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2759,
+      "next_id": 2760,
       "links": [
         {
           "id": 1,
@@ -27584,6 +27584,16 @@
           "title": "Finance Officer (Temenos T24/Transact, Techno-Functional)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T10:16:26.903Z"
+        },
+        {
+          "id": 2759,
+          "code": "2759",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zuZSJr9EYo-hts-specialist",
+          "url_hash": "d424a219ca077163396819c63bec00447b86b9be596bf1c35a8f95425cc3cef1",
+          "title": "HTS Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T10:16:27.017Z"
         }
       ]
     }
