@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2760,
+      "next_id": 2761,
       "links": [
         {
           "id": 1,
@@ -27594,6 +27594,16 @@
           "title": "HTS Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T10:16:27.017Z"
+        },
+        {
+          "id": 2760,
+          "code": "2760",
+          "business": "kbjobs",
+          "url": "https://forms.gle/LH1RQzdLEUYd8pVn6",
+          "url_hash": "ccf11543071543ca5cc184f94685f6e5f26c9d9f990a6d67f039c841cdd611dc",
+          "title": "Machine Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T10:16:27.142Z"
         }
       ]
     }
