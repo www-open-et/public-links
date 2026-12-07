@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2838,
+      "next_id": 2839,
       "links": [
         {
           "id": 1,
@@ -28374,6 +28374,16 @@
           "title": "FCSP Officer, Economic Empowerment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T16:47:48.090Z"
+        },
+        {
+          "id": 2838,
+          "code": "2838",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/fcsp-officer-gender-and-social-norm-449ed1e6",
+          "url_hash": "58c6dc60a36467a930260cf815fa04f2e374000c46b54325b990e5b3bb28aa6e",
+          "title": "FCSP Officer, Gender and Social Norm",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T16:47:48.209Z"
         }
       ]
     }
