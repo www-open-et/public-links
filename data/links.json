@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2723,
+      "next_id": 2724,
       "links": [
         {
           "id": 1,
@@ -27224,6 +27224,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T08:05:49.073Z"
+        },
+        {
+          "id": 2723,
+          "code": "2723",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nINwqe7a1F-general-manager",
+          "url_hash": "2b53700ab3f332edf15adc3d0cac93a6b1bd82338f6b3dbd0be551847ae56644",
+          "title": "General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T08:05:49.191Z"
         }
       ]
     }
