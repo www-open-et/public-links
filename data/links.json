@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2707,
+      "next_id": 2708,
       "links": [
         {
           "id": 1,
@@ -27064,6 +27064,16 @@
           "title": "Quality Assurance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T07:05:01.601Z"
+        },
+        {
+          "id": 2707,
+          "code": "2707",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YeZuVPiwDX-boiler-operator",
+          "url_hash": "d4c962f5b2add3e32f3ccd8a9ecffd3d92c0c3ce3bc3a1797f2fabdc1d60c6f0",
+          "title": "Boiler Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T07:05:01.723Z"
         }
       ]
     }
