@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2752,
+      "next_id": 2753,
       "links": [
         {
           "id": 1,
@@ -27514,6 +27514,16 @@
           "title": "M&E Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T10:16:26.083Z"
+        },
+        {
+          "id": 2752,
+          "code": "2752",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JfethhnXxh-manager-finance",
+          "url_hash": "428a15dacdf52e2067dbd7a2249909b4c1d068fc63b344b96fb0bf123f80fb56",
+          "title": "Manager, Finance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T10:16:26.197Z"
         }
       ]
     }
