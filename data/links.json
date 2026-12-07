@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2720,
+      "next_id": 2721,
       "links": [
         {
           "id": 1,
@@ -27194,6 +27194,16 @@
           "title": "Director, Youth Development, Volunteers, and Members",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T08:05:48.727Z"
+        },
+        {
+          "id": 2720,
+          "code": "2720",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bKJdxfEQ46-cashier-and-finance-clerk",
+          "url_hash": "b31df6a1c41de2e262452a17c006942ac51cfef9cee13f44c7ccf91aa6e14f15",
+          "title": "Cashier and Finance Clerk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T08:05:48.848Z"
         }
       ]
     }
