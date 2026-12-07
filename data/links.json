@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2845,
+      "next_id": 2846,
       "links": [
         {
           "id": 1,
@@ -28444,6 +28444,16 @@
           "title": "Zemen Bank Job Vacancy 2026 – 5 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T16:47:48.949Z"
+        },
+        {
+          "id": 2845,
+          "code": "2845",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ofi7JXoqwV-wash-technical-lead-hibret-project",
+          "url_hash": "4844ef5cfe5ad417559afa5e4bb33ca6c556e1cdbcee38c35ccd7d8e14a637f2",
+          "title": "WASH Technical Lead - HIBRET Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T16:47:49.068Z"
         }
       ]
     }
