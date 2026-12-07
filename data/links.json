@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2743,
+      "next_id": 2744,
       "links": [
         {
           "id": 1,
@@ -27424,6 +27424,16 @@
           "title": "Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T09:51:55.108Z"
+        },
+        {
+          "id": 2743,
+          "code": "2743",
+          "business": "kbjobs",
+          "url": "https://hcm55.sapsf.eu/sf/careers/jobsearch?bplte_company=dashenbank&_s.crb=NeN0n5BXkPYHsM9gQF5etMpzRkTZ5K0qtM4rrZdjz%252fg%253d",
+          "url_hash": "bb9353eb9365e78105c992b62f5b0c8fd455c58c73798c9a1564e39e21133079",
+          "title": "Cash Service Attendant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T09:51:55.393Z"
         }
       ]
     }
