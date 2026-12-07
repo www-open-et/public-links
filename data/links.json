@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2772,
+      "next_id": 2773,
       "links": [
         {
           "id": 1,
@@ -27714,6 +27714,16 @@
           "title": "Project Officer, Telemt Wereda Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T12:26:51.848Z"
+        },
+        {
+          "id": 2772,
+          "code": "2772",
+          "business": "kbjobs",
+          "url": "https://erp.wanzalogistics.com/jobs/apply/junior-accountant-1150",
+          "url_hash": "c190f5b07b9bb0148f3d5abd4bb76245412316cf7059d35dba63677888edc818",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T12:26:51.965Z"
         }
       ]
     }
