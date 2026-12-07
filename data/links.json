@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2819,
+      "next_id": 2820,
       "links": [
         {
           "id": 1,
@@ -28184,6 +28184,16 @@
           "title": "MEAL Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:55.774Z"
+        },
+        {
+          "id": 2819,
+          "code": "2819",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/buwSirH5Xv-emergency-critical-care-specialist",
+          "url_hash": "eab8bc4808ffc4875c0740bcdfb3bf11ea687cabf659423f1d89b66d1b2ac41b",
+          "title": "Emergency & Critical Care Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:55.900Z"
         }
       ]
     }
