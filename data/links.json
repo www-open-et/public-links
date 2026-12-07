@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2697,
+      "next_id": 2698,
       "links": [
         {
           "id": 1,
@@ -26964,6 +26964,16 @@
           "title": "Virtual Assistant - (13K-70K+ Monthly ETB) Addis Global BPO Partners",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-06T18:13:25.627Z"
+        },
+        {
+          "id": 2697,
+          "code": "2697",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9COxBURwXj-finance-and-administration-head",
+          "url_hash": "e8e33573f8ba894b422c441f3916e2ca0f38efc513a211627b5d9b1f49384ec0",
+          "title": "Finance and Administration Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T05:54:18.493Z"
         }
       ]
     }
