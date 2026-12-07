@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2780,
+      "next_id": 2781,
       "links": [
         {
           "id": 1,
@@ -27794,6 +27794,16 @@
           "title": "Junior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T12:26:52.795Z"
+        },
+        {
+          "id": 2780,
+          "code": "2780",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gWctElPoXT-bid-announcement-supply-of-postpartum-bleeding-training-simulators",
+          "url_hash": "4ac198537cf25fe3760a2f6afb043495a0e9da7cad06e6d0728b725a05b7f544",
+          "title": "BID ANNOUNCEMENT Supply of Postpartum Bleeding Training Simulators",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T12:26:52.918Z"
         }
       ]
     }
