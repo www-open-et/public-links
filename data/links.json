@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2810,
+      "next_id": 2811,
       "links": [
         {
           "id": 1,
@@ -28094,6 +28094,16 @@
           "title": "Deputy Banking Center Manager II (For Wolkite Banking Center)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:54.705Z"
+        },
+        {
+          "id": 2810,
+          "code": "2810",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QP0aFisYja-call-for-proposals-external-audit-services",
+          "url_hash": "8d9384cf52c0e786c31885c32ab8d67eec494f8cc6da3e3714730ff576cb6bd6",
+          "title": "Call for Proposals – External Audit Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:54.824Z"
         }
       ]
     }
