@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2827,
+      "next_id": 2828,
       "links": [
         {
           "id": 1,
@@ -28264,6 +28264,16 @@
           "title": "IT Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:56.752Z"
+        },
+        {
+          "id": 2827,
+          "code": "2827",
+          "business": "kbjobs",
+          "url": "https://forms.gle/kmGoBKqDcHTk39N39",
+          "url_hash": "7a9be5369d05ec929b2572f2a719e0ac405d2fa3f3d31fad7e7911e7c978c5a7",
+          "title": "Pre-Service Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:56.870Z"
         }
       ]
     }
