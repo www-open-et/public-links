@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2807,
+      "next_id": 2808,
       "links": [
         {
           "id": 1,
@@ -28064,6 +28064,16 @@
           "title": "Banking Center Manager, Grade C (Wolkite Town)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:54.351Z"
+        },
+        {
+          "id": 2807,
+          "code": "2807",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ie4kImKDo1-cso-iii-accounts-for-wolkite-banking-center",
+          "url_hash": "8a61a96ee4a9f87addaeca91519c2a78e5e5f59eac823ad2c7b9ee18de7b4a48",
+          "title": "CSO III – Accounts (For Wolkite Banking Center)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:54.471Z"
         }
       ]
     }
