@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2703,
+      "next_id": 2704,
       "links": [
         {
           "id": 1,
@@ -27024,6 +27024,16 @@
           "title": "Laboratory Technician & Production Quality Control Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T07:05:01.116Z"
+        },
+        {
+          "id": 2703,
+          "code": "2703",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3dZSC2vd2q-senior-planning-monitoring-performance-officer",
+          "url_hash": "161438a22cfa8cb7ff88ddc3b641d3bf81b4b6f94f4daab2421fd220afc43e1f",
+          "title": "Senior Planning, Monitoring & Performance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T07:05:01.236Z"
         }
       ]
     }
