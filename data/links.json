@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2724,
+      "next_id": 2725,
       "links": [
         {
           "id": 1,
@@ -27234,6 +27234,16 @@
           "title": "General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T08:05:49.191Z"
+        },
+        {
+          "id": 2724,
+          "code": "2724",
+          "business": "kbjobs",
+          "url": "https://evacancy.enatbanksc.com/#/vacancy",
+          "url_hash": "2c9d8a41d7a610fa2b64890edc2c1858aaa3e3a2adcb94362b4f28282bfb2fa4",
+          "title": "Enat Bank S.C Job Vacancy 2026 – 2 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T08:05:49.322Z"
         }
       ]
     }
