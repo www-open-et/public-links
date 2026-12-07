@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2761,
+      "next_id": 2762,
       "links": [
         {
           "id": 1,
@@ -27604,6 +27604,16 @@
           "title": "Machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T10:16:27.142Z"
+        },
+        {
+          "id": 2761,
+          "code": "2761",
+          "business": "kbjobs",
+          "url": "https://forms.gle/WicyZTj2qdskQd97A",
+          "url_hash": "245389af8d6fa9ced1937459e5710dc6f5c0a3da7994605d003dcc3f38eaa919",
+          "title": "Finance Officer (Temenos T24/Transact, Techno-Functional)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T10:16:27.266Z"
         }
       ]
     }
