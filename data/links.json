@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2825,
+      "next_id": 2826,
       "links": [
         {
           "id": 1,
@@ -28244,6 +28244,16 @@
           "title": "Project MEAL Officer -Harar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:56.502Z"
+        },
+        {
+          "id": 2825,
+          "code": "2825",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sfunATVFkQ-pre-service-project-coordinator",
+          "url_hash": "35f59780bef086fd4847d503ec4b564445aef1c57597cd07a30b2f90607d2eff",
+          "title": "Pre-Service Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:56.633Z"
         }
       ]
     }
