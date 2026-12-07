@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2744,
+      "next_id": 2745,
       "links": [
         {
           "id": 1,
@@ -27434,6 +27434,16 @@
           "title": "Cash Service Attendant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T09:51:55.393Z"
+        },
+        {
+          "id": 2744,
+          "code": "2744",
+          "business": "kbjobs",
+          "url": "https://www.excessconsult.com/",
+          "url_hash": "d30e93c19aa2f1e69d231d12d7b311759672dddd537323f825173c71b17fd4b5",
+          "title": "Admin assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T09:51:55.544Z"
         }
       ]
     }
