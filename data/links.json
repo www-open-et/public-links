@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2750,
+      "next_id": 2751,
       "links": [
         {
           "id": 1,
@@ -27494,6 +27494,16 @@
           "title": "Machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T10:16:25.837Z"
+        },
+        {
+          "id": 2750,
+          "code": "2750",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CsEhv0ZJme-project-engineer",
+          "url_hash": "a80fb4e58cbcb5b49e1c4562c6bee014baf9ba7212852d8a6419becc1432a520",
+          "title": "Project Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T10:16:25.962Z"
         }
       ]
     }
