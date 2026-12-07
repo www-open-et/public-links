@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2824,
+      "next_id": 2825,
       "links": [
         {
           "id": 1,
@@ -28234,6 +28234,16 @@
           "title": "Sanitation and Hygiene Promoter (Ethiopia)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:56.384Z"
+        },
+        {
+          "id": 2824,
+          "code": "2824",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sZSawfaFug-fcs-project-coordinator-harar",
+          "url_hash": "7bfa7c90ebdb64efa2963424956193849cfc6f1d9b71acb007b7fc01abc9f983",
+          "title": "Project MEAL Officer -Harar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:56.502Z"
         }
       ]
     }
