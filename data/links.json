@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2730,
+      "next_id": 2731,
       "links": [
         {
           "id": 1,
@@ -27294,6 +27294,16 @@
           "title": "Cash Service Attendant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T09:51:53.065Z"
+        },
+        {
+          "id": 2730,
+          "code": "2730",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/cash-service-attendant-1d28fa58",
+          "url_hash": "3a35a41b25b882797a79e2d842a9e3adbb257411c6dd38914884656637c002ee",
+          "title": "Cash Service Attendant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T09:51:53.261Z"
         }
       ]
     }
