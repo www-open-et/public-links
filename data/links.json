@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2740,
+      "next_id": 2741,
       "links": [
         {
           "id": 1,
@@ -27394,6 +27394,16 @@
           "title": "Senior Shoring and Post-Tensioning (PT) Design Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T09:51:54.730Z"
+        },
+        {
+          "id": 2740,
+          "code": "2740",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ntdjYprtcN-admin-assistant",
+          "url_hash": "7900be29434f918b4f3d438f05a619ecf0def91c3994c3f1164e7eecedfcce56",
+          "title": "Admin assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T09:51:54.880Z"
         }
       ]
     }
