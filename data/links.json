@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2837,
+      "next_id": 2838,
       "links": [
         {
           "id": 1,
@@ -28364,6 +28364,16 @@
           "title": "FCSP Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T16:47:47.970Z"
+        },
+        {
+          "id": 2837,
+          "code": "2837",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/fcsp-officer-economic-empowerment-f5e2ef2e",
+          "url_hash": "6938b0697835ad08bc76a2cf2e634b9b6d7f3bb637727ca1c62d6dc1e6f5ba9d",
+          "title": "FCSP Officer, Economic Empowerment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T16:47:48.090Z"
         }
       ]
     }
