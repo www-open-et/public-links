@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2736,
+      "next_id": 2737,
       "links": [
         {
           "id": 1,
@@ -27354,6 +27354,16 @@
           "title": "Recruitment of Three (3) Regional CSO/CBO Capacity Strengthening Trainers/Coaches",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T09:51:54.025Z"
+        },
+        {
+          "id": 2736,
+          "code": "2736",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Fl5Omxghgt-data-analysis-reporting-officer",
+          "url_hash": "d5ca2579f5ec25a33f56a0ff012e1018f8df16dc8b3a76ab42d49c3e6dff1340",
+          "title": "Data Analysis & Reporting Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T09:51:54.185Z"
         }
       ]
     }
