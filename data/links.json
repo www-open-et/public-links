@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2754,
+      "next_id": 2755,
       "links": [
         {
           "id": 1,
@@ -27534,6 +27534,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T10:16:26.312Z"
+        },
+        {
+          "id": 2754,
+          "code": "2754",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jxBaTXWqdz-retail-and-credit-officer-temenos-t24transact-techno-functional",
+          "url_hash": "d04ab893f1dc22988b948b5a385d8a71e3c85629803a8dbf6a77a98128aea2b7",
+          "title": "Retail and Credit Officer (Temenos T24/Transact, Techno-Functional)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T10:16:26.434Z"
         }
       ]
     }
