@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2791,
+      "next_id": 2792,
       "links": [
         {
           "id": 1,
@@ -27904,6 +27904,16 @@
           "title": "Nurse Professional",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T13:37:20.757Z"
+        },
+        {
+          "id": 2791,
+          "code": "2791",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/myliImApcX-data-collectors-national-diagnostic-laboratory-capacity-assessment",
+          "url_hash": "386fcc1f5e9246d3e7ac5cd2be2b57e398cd217a01ec58926aac20f88a9c1c5d",
+          "title": "Data Collectors- National Diagnostic laboratory Capacity Assessment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T13:37:20.889Z"
         }
       ]
     }
