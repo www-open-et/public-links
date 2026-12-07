@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2726,
+      "next_id": 2727,
       "links": [
         {
           "id": 1,
@@ -27254,6 +27254,16 @@
           "title": "Cashier and Finance Clerk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T08:05:49.435Z"
+        },
+        {
+          "id": 2726,
+          "code": "2726",
+          "business": "kbjobs",
+          "url": "https://form.jotform.com/263364321319050",
+          "url_hash": "f9957a35d055139e2c6b7d4adec9da1c6881fb85c7569604bb420fc0841f3433",
+          "title": "Project Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T08:05:49.555Z"
         }
       ]
     }
