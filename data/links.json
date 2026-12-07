@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2820,
+      "next_id": 2821,
       "links": [
         {
           "id": 1,
@@ -28194,6 +28194,16 @@
           "title": "Emergency & Critical Care Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:55.900Z"
+        },
+        {
+          "id": 2820,
+          "code": "2820",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cu5jRU6w9X-cso-iii-cash-for-wolkite-banking-center",
+          "url_hash": "8fc0fe3357041592b1b2e595f49ba0bc5b2430c28117155692edeede43d8c4e9",
+          "title": "CSO III- Cash (For Wolkite Banking Center)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:56.028Z"
         }
       ]
     }
