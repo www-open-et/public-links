@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2711,
+      "next_id": 2712,
       "links": [
         {
           "id": 1,
@@ -27104,6 +27104,16 @@
           "title": "Senior Planning, Monitoring, and Evaluation Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T07:05:02.068Z"
+        },
+        {
+          "id": 2711,
+          "code": "2711",
+          "business": "kbjobs",
+          "url": "https://erp.redcrosseth.org/job-opening?opening=director-volunteerism-membership-and-youth-development-department",
+          "url_hash": "b45c775f08f7df72ceeed84a336516f39a9578b7673b1de573a81c8dd0847e65",
+          "title": "Director, Youth Development, Volunteers, and Members",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T08:05:47.762Z"
         }
       ]
     }
