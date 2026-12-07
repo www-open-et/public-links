@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2788,
+      "next_id": 2789,
       "links": [
         {
           "id": 1,
@@ -27874,6 +27874,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T13:37:20.401Z"
+        },
+        {
+          "id": 2788,
+          "code": "2788",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/BVzZfnKc13-sales-and-marketing-officer",
+          "url_hash": "d4dc35bfbfca668915b09f0284d2bd68323a092c6cdd2242fe5fca63c503c137",
+          "title": "Sales and Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T13:37:20.514Z"
         }
       ]
     }
