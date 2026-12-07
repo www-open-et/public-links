@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2812,
+      "next_id": 2813,
       "links": [
         {
           "id": 1,
@@ -28114,6 +28114,16 @@
           "title": "Project Livelihood Officer-Harar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:54.941Z"
+        },
+        {
+          "id": 2812,
+          "code": "2812",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UKw1kgy3da-call-for-proposals",
+          "url_hash": "2045daa37ed1c92aec0196bcf2a62043567ca8fea51fd98391e6152438dd749c",
+          "title": "CALL FOR PROPOSALS",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:55.054Z"
         }
       ]
     }
