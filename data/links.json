@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2835,
+      "next_id": 2836,
       "links": [
         {
           "id": 1,
@@ -28344,6 +28344,16 @@
           "title": "Junior Sales & Tender Pharmacist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T15:48:26.560Z"
+        },
+        {
+          "id": 2835,
+          "code": "2835",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DfGxt4m7B5-customer-relation-officer-i",
+          "url_hash": "00990ca98fb621108dca545e68d775f95e5579d6781cec11283a8031d532fb22",
+          "title": "Customer Relation Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T15:48:26.680Z"
         }
       ]
     }
