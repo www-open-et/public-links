@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2747,
+      "next_id": 2748,
       "links": [
         {
           "id": 1,
@@ -27464,6 +27464,16 @@
           "title": "GEDSI Assessment and Development of a GEDSI Action Plan,                  Bid Number (072/26/SNV)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T10:16:25.484Z"
+        },
+        {
+          "id": 2747,
+          "code": "2747",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/banking-and-engineering-jobs-in-jijiga-2-positions-5fd86728",
+          "url_hash": "2e85e74963b0df3ec31a8136e3e763822d7c89ed5152e861e6ea0d530db460ff",
+          "title": "Banking and Engineering Jobs in Jijiga – 2 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T10:16:25.602Z"
         }
       ]
     }
