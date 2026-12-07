@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2712,
+      "next_id": 2713,
       "links": [
         {
           "id": 1,
@@ -27114,6 +27114,16 @@
           "title": "Director, Youth Development, Volunteers, and Members",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T08:05:47.762Z"
+        },
+        {
+          "id": 2712,
+          "code": "2712",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/berhan-bank-s-c-job-vacancy-2026-2-positions-dfb323a8",
+          "url_hash": "3c1b7f674e1fab18497a51355563c89c52d3794aa0c0826d844d51851f6836f5",
+          "title": "Berhan Bank S.C Job Vacancy 2026 – 2 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T08:05:47.885Z"
         }
       ]
     }
