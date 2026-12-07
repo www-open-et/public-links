@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2843,
+      "next_id": 2844,
       "links": [
         {
           "id": 1,
@@ -28424,6 +28424,16 @@
           "title": "Project Officer, Telemt Wereda Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T16:47:48.710Z"
+        },
+        {
+          "id": 2843,
+          "code": "2843",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/srhr-officer-0eb54dd4",
+          "url_hash": "f486d4f2ed5c9042d07929b94cb3ac1d075ebc215e45eb32f3a37efa9e7a85dc",
+          "title": "SRHR Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T16:47:48.829Z"
         }
       ]
     }
