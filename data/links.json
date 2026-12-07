@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2802,
+      "next_id": 2803,
       "links": [
         {
           "id": 1,
@@ -28014,6 +28014,16 @@
           "title": "Banking Center Manager, Grade C (Wolkite Town)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:53.744Z"
+        },
+        {
+          "id": 2802,
+          "code": "2802",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0audh6gaup-community-health-coordinator",
+          "url_hash": "7bbb477ffc3055b6046316c1b964ac10744258167228409e01f45bd1868635a1",
+          "title": "Community Health Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:53.870Z"
         }
       ]
     }
