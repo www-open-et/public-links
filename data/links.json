@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2766,
+      "next_id": 2767,
       "links": [
         {
           "id": 1,
@@ -27654,6 +27654,16 @@
           "title": "Plant Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T11:26:48.680Z"
+        },
+        {
+          "id": 2766,
+          "code": "2766",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bSdlF3u2Lm-finance-and-hr-manager",
+          "url_hash": "248e6ef872d77e81b0235534af9d3043e70ea86ec773d9e79eeaca5a3af88063",
+          "title": "FINANCE AND HR MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T11:26:48.811Z"
         }
       ]
     }
