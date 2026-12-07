@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2794,
+      "next_id": 2795,
       "links": [
         {
           "id": 1,
@@ -27934,6 +27934,16 @@
           "title": "Junior Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T13:37:21.135Z"
+        },
+        {
+          "id": 2794,
+          "code": "2794",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xm9Z6jcTdY-pump-test-technician",
+          "url_hash": "272d7ff051cbde07fe41e659d8277a53ceff9633fd4519a7604af8234da064ff",
+          "title": "Pump Test Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T13:37:21.252Z"
         }
       ]
     }
