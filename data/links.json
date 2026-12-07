@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2746,
+      "next_id": 2747,
       "links": [
         {
           "id": 1,
@@ -27454,6 +27454,16 @@
           "title": "Livestock Productivity Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T10:16:25.332Z"
+        },
+        {
+          "id": 2746,
+          "code": "2746",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/document/d/1Crdi6P7XpN7P6wOTQrMqMAW3NHtvSCWp/edit?usp=sharing&ouid=110887480410632260964&rtpof=true&sd=true",
+          "url_hash": "8f0b0a4d7ab6b47bd9767180da84849a72d6f28edac22b2d888895ee77e39e66",
+          "title": "GEDSI Assessment and Development of a GEDSI Action Plan,                  Bid Number (072/26/SNV)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T10:16:25.484Z"
         }
       ]
     }
