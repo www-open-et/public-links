@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2705,
+      "next_id": 2706,
       "links": [
         {
           "id": 1,
@@ -27044,6 +27044,16 @@
           "title": "Planning and Monitoring Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T07:05:01.359Z"
+        },
+        {
+          "id": 2705,
+          "code": "2705",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/66M14eB8VR-logistics-officer",
+          "url_hash": "f230a5ffb69b3f6ab177ab55580d886caad1288817b2ee7350a0abec310da057",
+          "title": "Logistics Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T07:05:01.481Z"
         }
       ]
     }
