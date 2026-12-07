@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2803,
+      "next_id": 2804,
       "links": [
         {
           "id": 1,
@@ -28024,6 +28024,16 @@
           "title": "Community Health Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T14:36:53.870Z"
+        },
+        {
+          "id": 2803,
+          "code": "2803",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/34T286tI0G-driver",
+          "url_hash": "9797df7b4148618a0efd7361a2fd6e88fcb5002fac98e100551ae732d4f29b0c",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T14:36:53.986Z"
         }
       ]
     }
