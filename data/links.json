@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2701,
+      "next_id": 2702,
       "links": [
         {
           "id": 1,
@@ -27004,6 +27004,16 @@
           "title": "Senior Mechanical Engineer – Product Development",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T05:54:18.853Z"
+        },
+        {
+          "id": 2701,
+          "code": "2701",
+          "business": "kbjobs",
+          "url": "https://ecogreen.et/",
+          "url_hash": "ae5285a0a315f0bd493e94524f16355b10fff874f018a5754b3520094d862d9a",
+          "title": "Laboratory Technician & Production Quality Control Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T07:05:00.933Z"
         }
       ]
     }
