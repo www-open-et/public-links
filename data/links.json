@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2775,
+      "next_id": 2776,
       "links": [
         {
           "id": 1,
@@ -27744,6 +27744,16 @@
           "title": "Project Officer, Telemt Wereda Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T12:26:52.187Z"
+        },
+        {
+          "id": 2775,
+          "code": "2775",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CFt3BWruFk-key-accounts-representative",
+          "url_hash": "98068c881e996e102e03ca34f3edbcf789e487c609c0edbafbcd567e0572ac61",
+          "title": "Key Accounts Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T12:26:52.311Z"
         }
       ]
     }
