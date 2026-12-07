@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2718,
+      "next_id": 2719,
       "links": [
         {
           "id": 1,
@@ -27174,6 +27174,16 @@
           "title": "HR and Property Administration Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T08:05:48.489Z"
+        },
+        {
+          "id": 2718,
+          "code": "2718",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MPiLCPbqmQ-marketing-manager-dairy-consumer-products",
+          "url_hash": "13fe71904709e248172bce34f48ffb93977dd2172b8a06c06a06d137a8330f97",
+          "title": "Marketing Manager – Dairy & Consumer Products",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-07T08:05:48.605Z"
         }
       ]
     }
