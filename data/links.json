@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3033,
+      "next_id": 3034,
       "links": [
         {
           "id": 1,
@@ -30324,6 +30324,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:03.479Z"
+        },
+        {
+          "id": 3033,
+          "code": "3033",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xZMt9xmlsw-sales-officer",
+          "url_hash": "99f8b359fe71ea73e46728d4b0e94eb9f50a8aafac8b5235eb2cc69d34c15453",
+          "title": "Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:03.710Z"
         }
       ]
     }
