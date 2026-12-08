@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2907,
+      "next_id": 2908,
       "links": [
         {
           "id": 1,
@@ -29064,6 +29064,16 @@
           "title": "Senior Accountant & Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:00.713Z"
+        },
+        {
+          "id": 2907,
+          "code": "2907",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KGQEBO4Qgj-integrated-pest-management-ipm-scout-manager",
+          "url_hash": "2aacdd401f324c50796e536598273955eba7b5bca7e45ce4d423c1e9fb5cc20d",
+          "title": "Integrated Pest Management (IPM) scout manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:00.959Z"
         }
       ]
     }
