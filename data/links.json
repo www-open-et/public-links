@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3019,
+      "next_id": 3020,
       "links": [
         {
           "id": 1,
@@ -30184,6 +30184,16 @@
           "title": "Software Pre-Sales Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:59.903Z"
+        },
+        {
+          "id": 3019,
+          "code": "3019",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/aoRkopUmWf-junior-mechanical-engineer",
+          "url_hash": "b84bd81739fe25a14ecab4035fb2136e684d5c5da727003cd138bb9cd18e2d4f",
+          "title": "Junior Mechanical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:00.129Z"
         }
       ]
     }
