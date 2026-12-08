@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2942,
+      "next_id": 2943,
       "links": [
         {
           "id": 1,
@@ -29414,6 +29414,16 @@
           "title": "Junior Warehouse Admin",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:08.791Z"
+        },
+        {
+          "id": 2942,
+          "code": "2942",
+          "business": "kbjobs",
+          "url": "https://t.me/Bedrockengi",
+          "url_hash": "615dbfd43c5001b7826e6ea1c3d3ba77fce48ab01fd06a27827ef89b2d2289ac",
+          "title": "General Forman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:09.227Z"
         }
       ]
     }
