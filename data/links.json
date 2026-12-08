@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2970,
+      "next_id": 2971,
       "links": [
         {
           "id": 1,
@@ -29694,6 +29694,16 @@
           "title": "Main Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T10:49:15.376Z"
+        },
+        {
+          "id": 2970,
+          "code": "2970",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ethiopian-skylight-hotel-job-vacancy-2026-2-vacant-positions-9a8d8479",
+          "url_hash": "75b6e33b42e2100c24c138171dc07c0ecfd6c4470a916c0037de58dc81a3df5b",
+          "title": "Ethiopian Skylight Hotel Job Vacancy 2026 - 2 Vacant Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T11:48:24.057Z"
         }
       ]
     }
