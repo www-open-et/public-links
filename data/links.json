@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3029,
+      "next_id": 3030,
       "links": [
         {
           "id": 1,
@@ -30284,6 +30284,16 @@
           "title": "Junior Materials and Production Planner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:02.354Z"
+        },
+        {
+          "id": 3029,
+          "code": "3029",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rGTaf6Crjr-accountant-3-5-years-2-positions",
+          "url_hash": "4e2902e596c1d977cc6357af4868bed13a5c856d0ce684b42ece2fd2a45c8399",
+          "title": ". Accountant (3-5 years) – 2 positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:02.655Z"
         }
       ]
     }
