@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2937,
+      "next_id": 2938,
       "links": [
         {
           "id": 1,
@@ -29364,6 +29364,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:07.637Z"
+        },
+        {
+          "id": 2937,
+          "code": "2937",
+          "business": "kbjobs",
+          "url": "https://forms.gle/cMz7NXid9junb6RA9",
+          "url_hash": "a618340cad8226d69eac4fdd40be1b436a6867e831a5d282c0259df3f4f888d5",
+          "title": "Office Manager / Technical Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:07.869Z"
         }
       ]
     }
