@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2894,
+      "next_id": 2895,
       "links": [
         {
           "id": 1,
@@ -28934,6 +28934,16 @@
           "title": "Senior Legal Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T07:25:41.714Z"
+        },
+        {
+          "id": 2894,
+          "code": "2894",
+          "business": "kbjobs",
+          "url": "https://forms.gle/Ms2FseQiHj1rnF6J6",
+          "url_hash": "80ad7320d5fa3e62db3b9a85ffee7ed9024a0847ee89b29302703d1b92cae442",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T07:25:41.843Z"
         }
       ]
     }
