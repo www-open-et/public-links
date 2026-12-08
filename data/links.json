@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3002,
+      "next_id": 3003,
       "links": [
         {
           "id": 1,
@@ -30014,6 +30014,16 @@
           "title": "Junior Electrical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:55.437Z"
+        },
+        {
+          "id": 3002,
+          "code": "3002",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7JXrPlLYqe-auto-electrician",
+          "url_hash": "5702bb6ad3c035affa7a7a50cded456eb19cb4a5f97bb851118a001e3ce29ea0",
+          "title": "Auto Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:55.750Z"
         }
       ]
     }
