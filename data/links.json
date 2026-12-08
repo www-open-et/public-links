@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3013,
+      "next_id": 3014,
       "links": [
         {
           "id": 1,
@@ -30124,6 +30124,16 @@
           "title": "Contact Office Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:58.348Z"
+        },
+        {
+          "id": 3013,
+          "code": "3013",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/REr4Zakj3K-safety-officer",
+          "url_hash": "f5e1675a45f877e4645ecad86fae5f07bd31241a8bbee694fd38342f04a98328",
+          "title": "Safety Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:58.592Z"
         }
       ]
     }
