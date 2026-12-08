@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2889,
+      "next_id": 2890,
       "links": [
         {
           "id": 1,
@@ -28884,6 +28884,16 @@
           "title": "ToR for capacity strengthening training focusing on Human Rights–Based Project development for CSOs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T07:25:41.087Z"
+        },
+        {
+          "id": 2889,
+          "code": "2889",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iaapyEY0mA-electric-and",
+          "url_hash": "f44b2ffe8262278c230f2b3d96dc2be51acb8c20a1a29aa61267a701662f056f",
+          "title": "Electric and ማኑዋል ባጃጅ መገጣጠም ሙያ ያለው መካኒክ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T07:25:41.213Z"
         }
       ]
     }
