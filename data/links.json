@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2936,
+      "next_id": 2937,
       "links": [
         {
           "id": 1,
@@ -29354,6 +29354,16 @@
           "title": "Senior Electrical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:07.363Z"
+        },
+        {
+          "id": 2936,
+          "code": "2936",
+          "business": "kbjobs",
+          "url": "https://forms.gle/ZszKsyRQxUrKyj8B6",
+          "url_hash": "ec08d47b1645434f70be968bf457e5cb9931d5caf0da49852b6c66f2e2e9c8c1",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:07.637Z"
         }
       ]
     }
