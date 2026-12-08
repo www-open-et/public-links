@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2999,
+      "next_id": 3000,
       "links": [
         {
           "id": 1,
@@ -29984,6 +29984,16 @@
           "title": "Senior Human Rights Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T12:52:48.601Z"
+        },
+        {
+          "id": 2999,
+          "code": "2999",
+          "business": "kbjobs",
+          "url": "https://hris.ehrc.org/Vacancies/VacancyDetails/e9ee2824-dc75-461a-b75d-36afd45445d3",
+          "url_hash": "421a9c801d79dcfcee1200b38bef622ca66a809f5225c0163e6eb91af914e690",
+          "title": "Human Rights Officer, Early warning & Risk Management",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T12:52:48.727Z"
         }
       ]
     }
