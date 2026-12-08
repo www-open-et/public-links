@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2888,
+      "next_id": 2889,
       "links": [
         {
           "id": 1,
@@ -28874,6 +28874,16 @@
           "title": "Senior Laboratory Equipment Maintenance Engineer & Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T07:25:40.973Z"
+        },
+        {
+          "id": 2888,
+          "code": "2888",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/e0apBNT8IL-tor-for-capacity-strengthening-training-focusing-on-human-rights-based-project-development-for-csos",
+          "url_hash": "4ae6cd8e6d0d496547f20f33beb45eb59941f000049d364d66d5e9fff08417ce",
+          "title": "ToR for capacity strengthening training focusing on Human Rights–Based Project development for CSOs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T07:25:41.087Z"
         }
       ]
     }
