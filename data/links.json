@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2871,
+      "next_id": 2872,
       "links": [
         {
           "id": 1,
@@ -28704,6 +28704,16 @@
           "title": "Deputy General Manager for Construction",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:58.917Z"
+        },
+        {
+          "id": 2871,
+          "code": "2871",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YfE2qey4q6-senior-software-engineer-re-advertised",
+          "url_hash": "faa7f6e8cc845eb5857dce4c81c208cabbd7e375349939a18c1363c5a5c30bef",
+          "title": "Senior Software Engineer (Re-advertised)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:59.035Z"
         }
       ]
     }
