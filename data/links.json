@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3014,
+      "next_id": 3015,
       "links": [
         {
           "id": 1,
@@ -30134,6 +30134,16 @@
           "title": "Safety Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:58.592Z"
+        },
+        {
+          "id": 3014,
+          "code": "3014",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TVwCqJD1zf-human-resource-officer",
+          "url_hash": "a5f39b82532364525674a113887219200201ab6860f488becadbea8041ed2f35",
+          "title": "Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:58.820Z"
         }
       ]
     }
