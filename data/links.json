@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2980,
+      "next_id": 2981,
       "links": [
         {
           "id": 1,
@@ -29794,6 +29794,16 @@
           "title": "Microbiologist (Bishoftu)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T11:48:25.198Z"
+        },
+        {
+          "id": 2980,
+          "code": "2980",
+          "business": "kbjobs",
+          "url": "https://forms.gle/uQG2V2Cjsybi2uYE6",
+          "url_hash": "0fe944cb5ddeba7752b0734c3e8894bf74491ef44c27741424102fde6f5aee5d",
+          "title": "Fixed Asset Management Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T11:48:25.333Z"
         }
       ]
     }
