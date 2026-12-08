@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2883,
+      "next_id": 2884,
       "links": [
         {
           "id": 1,
@@ -28824,6 +28824,16 @@
           "title": "Regional Clinical Service Advisor - HIV Prevention, Care and Treatment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T07:25:40.358Z"
+        },
+        {
+          "id": 2883,
+          "code": "2883",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PY6gecgN4j-senior-legal-officer",
+          "url_hash": "748e3c43a0ade5e25915fb874b2e7629ed2078193e4658bdce2f80c92a7892ca",
+          "title": "Senior Legal Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T07:25:40.481Z"
         }
       ]
     }
