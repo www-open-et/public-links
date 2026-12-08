@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2858,
+      "next_id": 2859,
       "links": [
         {
           "id": 1,
@@ -28574,6 +28574,16 @@
           "title": "MEAL Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:57.335Z"
+        },
+        {
+          "id": 2858,
+          "code": "2858",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/request-for-information-and-us-4-000-scoping-grants-for-local-community-health-organizations-ae00a43a",
+          "url_hash": "db4134a36337b27f5e74bb889f68e33e24b6d32af3c13a8a516799fab846d4bb",
+          "title": "Request for Information and US$4,000 Scoping Grants for Local Community Health Organizations",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:57.452Z"
         }
       ]
     }
