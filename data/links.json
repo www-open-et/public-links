@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2944,
+      "next_id": 2945,
       "links": [
         {
           "id": 1,
@@ -29434,6 +29434,16 @@
           "title": "Business Development Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:09.465Z"
+        },
+        {
+          "id": 2944,
+          "code": "2944",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/00tVSLk7UN-procurement-officer",
+          "url_hash": "69a3022124b95a071c71ae2da93050bee5a57e230afdecd3b0942354c1e5dc33",
+          "title": "Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T09:46:54.369Z"
         }
       ]
     }
