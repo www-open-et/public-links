@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2923,
+      "next_id": 2924,
       "links": [
         {
           "id": 1,
@@ -29224,6 +29224,16 @@
           "title": "Jr.  Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:04.350Z"
+        },
+        {
+          "id": 2923,
+          "code": "2923",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/s66eawlafL-marketing-and-brand-lead",
+          "url_hash": "b5edaf776afa0b731b3c8788987fc2b052f476e3b4e13d1fe48f24dcb7c8c142",
+          "title": "Marketing and Brand Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:04.590Z"
         }
       ]
     }
