@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2877,
+      "next_id": 2878,
       "links": [
         {
           "id": 1,
@@ -28764,6 +28764,16 @@
           "title": "General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:59.660Z"
+        },
+        {
+          "id": 2877,
+          "code": "2877",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/za66t4J0wC-medical-doctor-team-lead",
+          "url_hash": "e0da23d95c7a295d2329e5fd5e063ba2d5dcc4d09dc4e271f171a47da93e75ca",
+          "title": "Medical Doctor & Team Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:59.785Z"
         }
       ]
     }
