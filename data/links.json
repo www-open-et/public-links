@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3032,
+      "next_id": 3033,
       "links": [
         {
           "id": 1,
@@ -30314,6 +30314,16 @@
           "title": "Senior Fleet Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:03.176Z"
+        },
+        {
+          "id": 3032,
+          "code": "3032",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vY4erzamdh-junior-accountant",
+          "url_hash": "14e04f8e99fdeffde5f4b5c455b13e9d4306063b1086f5df6f23c5c0287adf36",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:03.479Z"
         }
       ]
     }
