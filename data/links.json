@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2918,
+      "next_id": 2919,
       "links": [
         {
           "id": 1,
@@ -29174,6 +29174,16 @@
           "title": "Senior Structural Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:03.214Z"
+        },
+        {
+          "id": 2918,
+          "code": "2918",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ecZdpjY33B-senior-structural-engineer",
+          "url_hash": "3728a1cdf12009bde1a3dadfda49c8dc8e97538597cc95b75d15dbe00a591085",
+          "title": "Contract and Cost Administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:03.437Z"
         }
       ]
     }
