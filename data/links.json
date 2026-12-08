@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2958,
+      "next_id": 2959,
       "links": [
         {
           "id": 1,
@@ -29574,6 +29574,16 @@
           "title": "Roha Pack Job Vacancy 2026 – 5 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T10:49:13.833Z"
+        },
+        {
+          "id": 2958,
+          "code": "2958",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/top-beverage-industries-job-vacancy-junior-accountant-12-fresh-graduates-cc04b849",
+          "url_hash": "b58905ae20c2e397029f0dd724f0fd657e4dc4f9ea08a93d738d8f6609fe64a1",
+          "title": "Top Beverage Industries Job Vacancy – Junior Accountant (12 Fresh Graduates)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T10:49:13.971Z"
         }
       ]
     }
