@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3051,
+      "next_id": 3052,
       "links": [
         {
           "id": 1,
@@ -30504,6 +30504,16 @@
           "title": "Administrative Assistant and Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T17:10:18.450Z"
+        },
+        {
+          "id": 3051,
+          "code": "3051",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/communication-intern-7554c4d0",
+          "url_hash": "2baae7fe92cfa1a0acaaf61465060259afa7ef68ef317ebfee8a25e2ce6f1176",
+          "title": "Communication Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T17:10:18.591Z"
         }
       ]
     }
