@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3052,
+      "next_id": 3053,
       "links": [
         {
           "id": 1,
@@ -30514,6 +30514,16 @@
           "title": "Communication Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T17:10:18.591Z"
+        },
+        {
+          "id": 3052,
+          "code": "3052",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/fcs-project-coordinator-harar-d7ee587c",
+          "url_hash": "9f2b4936baef36c55b9cdc884117fdfac493dede5adf061c422389daff82a6d9",
+          "title": "FCS Project Coordinator-Harar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T17:10:18.731Z"
         }
       ]
     }
