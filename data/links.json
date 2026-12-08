@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3031,
+      "next_id": 3032,
       "links": [
         {
           "id": 1,
@@ -30304,6 +30304,16 @@
           "title": "Branch Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:02.957Z"
+        },
+        {
+          "id": 3031,
+          "code": "3031",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/v5ycIcBhes-senior-fleet-officer",
+          "url_hash": "8053dcce171cef4f19d5b3f969f3086b41e5ee2c26f96d67248632b8650ba189",
+          "title": "Senior Fleet Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:03.176Z"
         }
       ]
     }
