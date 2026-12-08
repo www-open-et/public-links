@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3021,
+      "next_id": 3022,
       "links": [
         {
           "id": 1,
@@ -30204,6 +30204,16 @@
           "title": "Advisor, Access to Finance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:00.387Z"
+        },
+        {
+          "id": 3021,
+          "code": "3021",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fHF6g4tnyf-project-associate",
+          "url_hash": "05c5c5a62a6933ebd56d0f4fbb47052b78d7ef6b50103f34317350f80be96072",
+          "title": "Project Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:00.625Z"
         }
       ]
     }
