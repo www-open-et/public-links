@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2912,
+      "next_id": 2913,
       "links": [
         {
           "id": 1,
@@ -29114,6 +29114,16 @@
           "title": "Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:01.857Z"
+        },
+        {
+          "id": 2912,
+          "code": "2912",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XCqc1sh06H-driver",
+          "url_hash": "f96c1ca806b6d2afca02f843523475b81de4cdb6c4a26d1d4f360669adf436b5",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:02.079Z"
         }
       ]
     }
