@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2939,
+      "next_id": 2940,
       "links": [
         {
           "id": 1,
@@ -29384,6 +29384,16 @@
           "title": "Architect",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:08.093Z"
+        },
+        {
+          "id": 2939,
+          "code": "2939",
+          "business": "kbjobs",
+          "url": "https://forms.gle/mbSdGT6bhxUjVx6KA",
+          "url_hash": "0a093dbab7e4584cb6702c90b16e42c069a30f4848d48b8249421a44484fc6af",
+          "title": "Senior Structural Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:08.333Z"
         }
       ]
     }
