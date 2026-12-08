@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2861,
+      "next_id": 2862,
       "links": [
         {
           "id": 1,
@@ -28604,6 +28604,16 @@
           "title": "Reception and call center",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:57.688Z"
+        },
+        {
+          "id": 2861,
+          "code": "2861",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7nyoniPfhj-warehouse-officer",
+          "url_hash": "0804a7eba12b2ed138470bc5cb02f1c3e1f1269f76aa020a5c619cd017a814b4",
+          "title": "Warehouse Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:57.812Z"
         }
       ]
     }
