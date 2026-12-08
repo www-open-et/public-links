@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3011,
+      "next_id": 3012,
       "links": [
         {
           "id": 1,
@@ -30104,6 +30104,16 @@
           "title": "Logistics and Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:57.894Z"
+        },
+        {
+          "id": 3011,
+          "code": "3011",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JKhc54oPlR-grade-4-branch-manager",
+          "url_hash": "5c366a558a1537559fa171119f5cfa5883587015db18af7a367480984bb781f0",
+          "title": "Grade 4 Branch Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:58.117Z"
         }
       ]
     }
