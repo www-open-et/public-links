@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3037,
+      "next_id": 3038,
       "links": [
         {
           "id": 1,
@@ -30364,6 +30364,16 @@
           "title": "Commercial Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:04.599Z"
+        },
+        {
+          "id": 3037,
+          "code": "3037",
+          "business": "kbjobs",
+          "url": "https://forms.gle/o2FcPiTZUL6bdTx79",
+          "url_hash": "da32811da3e87ee84c9c2cd389eb4e99792cd6a48135e599fd0cca7b02badd92",
+          "title": "Project Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:04.828Z"
         }
       ]
     }
