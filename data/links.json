@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2865,
+      "next_id": 2866,
       "links": [
         {
           "id": 1,
@@ -28644,6 +28644,16 @@
           "title": "Logistics & Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:58.174Z"
+        },
+        {
+          "id": 2865,
+          "code": "2865",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Dul4c857Ge-customer-service-officer-i-dilla",
+          "url_hash": "847e66e6f1d6a6d25e9e1b3a86ccef8e2047bbef7e2ab0fb47578ad347ab4f3f",
+          "title": "Customer Service Officer I Dilla",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:58.298Z"
         }
       ]
     }
