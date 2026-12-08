@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2903,
+      "next_id": 2904,
       "links": [
         {
           "id": 1,
@@ -29024,6 +29024,16 @@
           "title": "Civil / Structural Design Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:35:59.793Z"
+        },
+        {
+          "id": 2903,
+          "code": "2903",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9jAfWBeYdV-senior-electrical-engineer",
+          "url_hash": "f6c8cf02c3acbb9670557195471ab44adb58ed8a7f46f9cec96f2cbb27d110b0",
+          "title": "Senior Electrical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:00.022Z"
         }
       ]
     }
