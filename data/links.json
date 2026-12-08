@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2969,
+      "next_id": 2970,
       "links": [
         {
           "id": 1,
@@ -29684,6 +29684,16 @@
           "title": "Main Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T10:49:15.252Z"
+        },
+        {
+          "id": 2969,
+          "code": "2969",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yl32Jj9pPz-main-teacher",
+          "url_hash": "5a9fe79f555754eeaeefe14b5701806c3f29055fb267de8f047e658c0dfdbf58",
+          "title": "Main Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T10:49:15.376Z"
         }
       ]
     }
