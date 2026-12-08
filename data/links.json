@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2920,
+      "next_id": 2921,
       "links": [
         {
           "id": 1,
@@ -29194,6 +29194,16 @@
           "title": "Human Resource Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:03.679Z"
+        },
+        {
+          "id": 2920,
+          "code": "2920",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iPw8AGAZZW-office-manager-technical-assistant",
+          "url_hash": "aef1114fb1a3859af07653c8aa360be0ee4427296fc870b9c338bc6cbdeb8c26",
+          "title": "Office Manager / Technical Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:03.910Z"
         }
       ]
     }
