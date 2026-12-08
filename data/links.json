@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2956,
+      "next_id": 2957,
       "links": [
         {
           "id": 1,
@@ -29554,6 +29554,16 @@
           "title": "MPCA Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T10:49:13.570Z"
+        },
+        {
+          "id": 2956,
+          "code": "2956",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/nib-insurance-job-vacancy-2026-6-positions-c72523d5",
+          "url_hash": "5a1f068036c23d0671c9955b859f034edffc7d387fb94edcaa428ac6db1d8eb8",
+          "title": "Nib Insurance Job Vacancy 2026 – 6 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T10:49:13.711Z"
         }
       ]
     }
