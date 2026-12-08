@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2973,
+      "next_id": 2974,
       "links": [
         {
           "id": 1,
@@ -29724,6 +29724,16 @@
           "title": "Data Quality Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T11:48:24.316Z"
+        },
+        {
+          "id": 2973,
+          "code": "2973",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/B2FNjvENZm-fixed-asset-management-officer",
+          "url_hash": "703e3ecba78ff01a2a92fd11b47e126286fd5ec468a65dbd2af5c8f7c50c3e53",
+          "title": "Fixed Asset Management Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T11:48:24.440Z"
         }
       ]
     }
