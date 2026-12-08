@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3054,
+      "next_id": 3055,
       "links": [
         {
           "id": 1,
@@ -30534,6 +30534,16 @@
           "title": "MEAL Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T17:10:18.861Z"
+        },
+        {
+          "id": 3054,
+          "code": "3054",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/project-associate-3dcbb530",
+          "url_hash": "00c3e729da0c289576997ac202633e2b6a9418caa9be59e5d7a9e391e2e56be8",
+          "title": "Project Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T17:10:19.001Z"
         }
       ]
     }
