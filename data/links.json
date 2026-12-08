@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3049,
+      "next_id": 3050,
       "links": [
         {
           "id": 1,
@@ -30484,6 +30484,16 @@
           "title": "Project Manager - DANIDA",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T16:02:29.041Z"
+        },
+        {
+          "id": 3049,
+          "code": "3049",
+          "business": "kbjobs",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55453&company=PlanInt",
+          "url_hash": "b95484406f25f930cf8bda3f7aadb879eaf17ac001dfa254a5f66980527cf52c",
+          "title": "Project Manager - DANIDA",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T16:02:29.220Z"
         }
       ]
     }
