@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2853,
+      "next_id": 2854,
       "links": [
         {
           "id": 1,
@@ -28524,6 +28524,16 @@
           "title": "CHAI – 100+ Data Collectors – National Diagnostic Laboratory Capacity Assessment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:56.731Z"
+        },
+        {
+          "id": 2853,
+          "code": "2853",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/customer-relation-officer-i-3754b9ea",
+          "url_hash": "55139d26e16fda50b325144581051df3b971a0ca144e21308987543b9fabf9ac",
+          "title": "Customer Relation Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:56.859Z"
         }
       ]
     }
