@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2933,
+      "next_id": 2934,
       "links": [
         {
           "id": 1,
@@ -29324,6 +29324,16 @@
           "title": "Resident Engineer / Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:06.654Z"
+        },
+        {
+          "id": 2933,
+          "code": "2933",
+          "business": "kbjobs",
+          "url": "https://forms.gle/TxBQig8FjyCWKDcX8",
+          "url_hash": "511e0bd1d01d14813ebf42a7db2d85a6d7b0a403eb2bc8f9de56aa8fb5552aca",
+          "title": "Senior Sanitary Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:06.877Z"
         }
       ]
     }
