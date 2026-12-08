@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3006,
+      "next_id": 3007,
       "links": [
         {
           "id": 1,
@@ -30054,6 +30054,16 @@
           "title": "Machinist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:56.621Z"
+        },
+        {
+          "id": 3006,
+          "code": "3006",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/E94LlnwiKd-national-health-coordinator",
+          "url_hash": "90b668157e9599808ec218f8be9da64bfaafe6a3eff9fe1dd8b2b4a91d1ca0af",
+          "title": "National Health Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:56.855Z"
         }
       ]
     }
