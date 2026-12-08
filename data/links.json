@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2896,
+      "next_id": 2897,
       "links": [
         {
           "id": 1,
@@ -28954,6 +28954,16 @@
           "title": "Electric and ማኑዋል ባጃጅ መገጣጠም ሙያ ያለው መካኒክ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T07:25:42.001Z"
+        },
+        {
+          "id": 2896,
+          "code": "2896",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeCqcpa2DXbKePr_LsjE1i0ehBilUekHXeGdfwLG6S3AkdyzA/viewform",
+          "url_hash": "59db66d6efafcc8d80b272836831bb9327af16ec043a14a6714a21d34403f534",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:35:58.422Z"
         }
       ]
     }
