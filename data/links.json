@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2916,
+      "next_id": 2917,
       "links": [
         {
           "id": 1,
@@ -29154,6 +29154,16 @@
           "title": "Technical Sales Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:02.767Z"
+        },
+        {
+          "id": 2916,
+          "code": "2916",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dyrqQ5Sc7a-general-manager",
+          "url_hash": "c6638cb1fa8e68ec113bcb6bb26db15698e8b88f76fcd9a16c566d6f46aae94c",
+          "title": "General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:02.991Z"
         }
       ]
     }
