@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2985,
+      "next_id": 2986,
       "links": [
         {
           "id": 1,
@@ -29844,6 +29844,16 @@
           "title": "Communication Intern (Re-advertisement)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T12:52:46.777Z"
+        },
+        {
+          "id": 2985,
+          "code": "2985",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/66FtknWUWT-electrical-engineer",
+          "url_hash": "6021c79dc0f6a12e92dd3be77b96958ee39dd585ce31cd597dcacd87bb385d5e",
+          "title": "Electrical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T12:52:46.912Z"
         }
       ]
     }
