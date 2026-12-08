@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2869,
+      "next_id": 2870,
       "links": [
         {
           "id": 1,
@@ -28684,6 +28684,16 @@
           "title": "WASH Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:58.674Z"
+        },
+        {
+          "id": 2869,
+          "code": "2869",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UPb6liIbfs-warehouse-officer",
+          "url_hash": "7e65e1c016f790870ee535d20a19b279ec0939ca943252c7fe43cbdc8f73faf8",
+          "title": "Warehouse Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:58.797Z"
         }
       ]
     }
