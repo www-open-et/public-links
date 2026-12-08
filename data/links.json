@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3008,
+      "next_id": 3009,
       "links": [
         {
           "id": 1,
@@ -30074,6 +30074,16 @@
           "title": "Senior Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:57.169Z"
+        },
+        {
+          "id": 3008,
+          "code": "3008",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HgQ31SmSz8-commercial-director",
+          "url_hash": "f79d427cbe727a692349043ad245d14d6cbb6c939b8d34374ca41d5fc90b43ab",
+          "title": "Commercial Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:57.408Z"
         }
       ]
     }
