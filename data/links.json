@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3043,
+      "next_id": 3044,
       "links": [
         {
           "id": 1,
@@ -30424,6 +30424,16 @@
           "title": "Project Manager - DANIDA",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T16:02:28.195Z"
+        },
+        {
+          "id": 3043,
+          "code": "3043",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZOsO7suPPi-me-accountability-assistant",
+          "url_hash": "b18918a8ed5b6c478e31b7597e326f6f133634ae2ce85a83974e1c63f053c173",
+          "title": "M&E Accountability Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T16:02:28.333Z"
         }
       ]
     }
