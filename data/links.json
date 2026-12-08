@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2864,
+      "next_id": 2865,
       "links": [
         {
           "id": 1,
@@ -28634,6 +28634,16 @@
           "title": "Logistics and Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:58.050Z"
+        },
+        {
+          "id": 2864,
+          "code": "2864",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/D8UXcE1IHf-logistics-procurement-officer",
+          "url_hash": "ad37c52a3500f186e0bb6bc23fc9569d476e0dd87cc8867d85282d66932bdfff",
+          "title": "Logistics & Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:58.174Z"
         }
       ]
     }
