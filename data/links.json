@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2922,
+      "next_id": 2923,
       "links": [
         {
           "id": 1,
@@ -29214,6 +29214,16 @@
           "title": "Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:04.123Z"
+        },
+        {
+          "id": 2922,
+          "code": "2922",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/q9IwMsApzO-jr-accountant",
+          "url_hash": "672a82cf2440d585bc1484d973f766754009c213782c7e18d9b7e7521905ee01",
+          "title": "Jr.  Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:04.350Z"
         }
       ]
     }
