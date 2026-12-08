@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2886,
+      "next_id": 2887,
       "links": [
         {
           "id": 1,
@@ -28854,6 +28854,16 @@
           "title": "Head of General Accounting Department",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T07:25:40.726Z"
+        },
+        {
+          "id": 2886,
+          "code": "2886",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WEU5cPxGDZ-project-officer",
+          "url_hash": "581f99f164db3753f65e77a1ec6fe67048c72094441e669ecfbafe09a3e05b33",
+          "title": "Project Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T07:25:40.854Z"
         }
       ]
     }
