@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2860,
+      "next_id": 2861,
       "links": [
         {
           "id": 1,
@@ -28594,6 +28594,16 @@
           "title": "Sexual and Reproductive Health and Right (SRHR) Project Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:57.572Z"
+        },
+        {
+          "id": 2860,
+          "code": "2860",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7GIS8EscoB-reception-and-call-center",
+          "url_hash": "44a6f47cd6dc2e327a3186c532259cd6dc9cc79b2d781c7d7d3e6112df34a531",
+          "title": "Reception and call center",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:57.688Z"
         }
       ]
     }
