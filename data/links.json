@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2959,
+      "next_id": 2960,
       "links": [
         {
           "id": 1,
@@ -29584,6 +29584,16 @@
           "title": "Top Beverage Industries Job Vacancy – Junior Accountant (12 Fresh Graduates)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T10:49:13.971Z"
+        },
+        {
+          "id": 2959,
+          "code": "2959",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1734f3LvnV-structural-design-engineer",
+          "url_hash": "78d701ed0e3b9cf7eab3e1b17f6c06aba631195c76d48f2ba9e5509ab9b96431",
+          "title": "STRUCTURAL DESIGN ENGINEER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T10:49:14.082Z"
         }
       ]
     }
