@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3023,
+      "next_id": 3024,
       "links": [
         {
           "id": 1,
@@ -30224,6 +30224,16 @@
           "title": "Administrative Assistant and Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:00.858Z"
+        },
+        {
+          "id": 3023,
+          "code": "3023",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fXhMMZtZlc-grant-officer",
+          "url_hash": "26c9fda622b4de2e1e523ee1fa77b51ac826cd3815932a5054f5e428a00e60f4",
+          "title": "Grant Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:01.090Z"
         }
       ]
     }
