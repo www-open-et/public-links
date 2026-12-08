@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2885,
+      "next_id": 2886,
       "links": [
         {
           "id": 1,
@@ -28844,6 +28844,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T07:25:40.600Z"
+        },
+        {
+          "id": 2885,
+          "code": "2885",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WE2DiFcO0l-head-of-general-accounting-department",
+          "url_hash": "8c37543f61f27f941a3642a0b0811e019e6a8a1444d7677f9f9b859788a2a573",
+          "title": "Head of General Accounting Department",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T07:25:40.726Z"
         }
       ]
     }
