@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3050,
+      "next_id": 3051,
       "links": [
         {
           "id": 1,
@@ -30494,6 +30494,16 @@
           "title": "Project Manager - DANIDA",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T16:02:29.220Z"
+        },
+        {
+          "id": 3050,
+          "code": "3050",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/administrative-assistant-and-receptionist-537837ce",
+          "url_hash": "124c7733bca5bb9855734ea55e58bbf3f935c53aa90d4dd4b55099ca0a984e7e",
+          "title": "Administrative Assistant and Receptionist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T17:10:18.450Z"
         }
       ]
     }
