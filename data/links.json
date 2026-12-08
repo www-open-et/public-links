@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2940,
+      "next_id": 2941,
       "links": [
         {
           "id": 1,
@@ -29394,6 +29394,16 @@
           "title": "Senior Structural Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:08.333Z"
+        },
+        {
+          "id": 2940,
+          "code": "2940",
+          "business": "kbjobs",
+          "url": "https://forms.gle/oyfV7YSKipAH3Kjj8",
+          "url_hash": "f8af84ffea7d9045249b34114f2b1f9d1e8177b4cd575b9c0fe3027ab0c36627",
+          "title": "Resident Engineer / Site Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:08.568Z"
         }
       ]
     }
