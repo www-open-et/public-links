@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3024,
+      "next_id": 3025,
       "links": [
         {
           "id": 1,
@@ -30234,6 +30234,16 @@
           "title": "Grant Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:01.090Z"
+        },
+        {
+          "id": 3024,
+          "code": "3024",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ldVtXxsqfZ-area-sales-manager",
+          "url_hash": "f3f8769d5115963e2344e4ef1f985afcefb01a3c62efbfa01c620b2ca0452d91",
+          "title": "Area Sales Manager (For South West Ethiopia)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:01.418Z"
         }
       ]
     }
