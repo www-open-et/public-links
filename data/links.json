@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3027,
+      "next_id": 3028,
       "links": [
         {
           "id": 1,
@@ -30264,6 +30264,16 @@
           "title": "Senior Driver and General Service Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:01.881Z"
+        },
+        {
+          "id": 3027,
+          "code": "3027",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pAHEdYxHog-photography-videography-and-documentation-services",
+          "url_hash": "ed400ca4e343fb3aa18406aceab8e7d8eaf95b2548cad8a4b63adbb46b85663a",
+          "title": "Photography, Videography and Documentation Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:02.103Z"
         }
       ]
     }
