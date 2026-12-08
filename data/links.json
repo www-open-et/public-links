@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2914,
+      "next_id": 2915,
       "links": [
         {
           "id": 1,
@@ -29134,6 +29134,16 @@
           "title": "Scout Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:02.308Z"
+        },
+        {
+          "id": 2914,
+          "code": "2914",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cHy3qCPksV-junior-accountant",
+          "url_hash": "f9d99712a076ff7500c77df74dd90bb78300e3ac073d22e9efe101a60c407e84",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:02.532Z"
         }
       ]
     }
