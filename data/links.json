@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2875,
+      "next_id": 2876,
       "links": [
         {
           "id": 1,
@@ -28744,6 +28744,16 @@
           "title": "System Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:59.414Z"
+        },
+        {
+          "id": 2875,
+          "code": "2875",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pz1bGOf40H-ivf-nurse",
+          "url_hash": "2ab77a7e904e19c89018da3c66fa1e80954713106e9d8991b2e7affadea57df0",
+          "title": "IVF NURSE",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:59.541Z"
         }
       ]
     }
