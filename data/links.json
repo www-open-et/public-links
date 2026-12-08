@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3004,
+      "next_id": 3005,
       "links": [
         {
           "id": 1,
@@ -30034,6 +30034,16 @@
           "title": "Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:56.000Z"
+        },
+        {
+          "id": 3004,
+          "code": "3004",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CqgJfXwf0j-civil-construction-forman",
+          "url_hash": "2451ac885eb56c28cd3a32880aa0403e0bf99c91cf0be916fc59954be89f37ae",
+          "title": "Civil Works Forman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:56.377Z"
         }
       ]
     }
