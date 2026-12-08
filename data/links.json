@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2941,
+      "next_id": 2942,
       "links": [
         {
           "id": 1,
@@ -29404,6 +29404,16 @@
           "title": "Resident Engineer / Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:08.568Z"
+        },
+        {
+          "id": 2941,
+          "code": "2941",
+          "business": "kbjobs",
+          "url": "https://forms.gle/qNjp1Ks2UzqwLBRN6",
+          "url_hash": "a4bc2c8be691ab2ab74a9534305db8c290a42d274d81469959053c23fcdccd4c",
+          "title": "Junior Warehouse Admin",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:08.791Z"
         }
       ]
     }
