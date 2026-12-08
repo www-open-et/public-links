@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3009,
+      "next_id": 3010,
       "links": [
         {
           "id": 1,
@@ -30084,6 +30084,16 @@
           "title": "Commercial Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:57.408Z"
+        },
+        {
+          "id": 3009,
+          "code": "3009",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HtIjVqAI0U-sponsorship-assistance",
+          "url_hash": "2ffbfc91e75df10d1a9cff258b9d682cd81a13305bb900b27f270f6741b1c679",
+          "title": "Sponsorship  Assistance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:57.661Z"
         }
       ]
     }
