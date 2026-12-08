@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2930,
+      "next_id": 2931,
       "links": [
         {
           "id": 1,
@@ -29294,6 +29294,16 @@
           "title": "Call Center Operator & Sales Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:05.975Z"
+        },
+        {
+          "id": 2930,
+          "code": "2930",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ykn4xxT4C3-architect",
+          "url_hash": "c9d96f02c6d64cacdf0f6899efabcd30d4a50fa59b99723810dd38128d8dcc24",
+          "title": "Architect",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:06.186Z"
         }
       ]
     }
