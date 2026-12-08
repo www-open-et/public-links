@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2977,
+      "next_id": 2978,
       "links": [
         {
           "id": 1,
@@ -29764,6 +29764,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T11:48:24.830Z"
+        },
+        {
+          "id": 2977,
+          "code": "2977",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/g8suRm3MeE-sales-officer",
+          "url_hash": "9627cf04624bccb4de958a73773819b29d0a74c1de22ffe8607e5b91bc626bdc",
+          "title": "Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T11:48:24.956Z"
         }
       ]
     }
