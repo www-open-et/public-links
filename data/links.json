@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2895,
+      "next_id": 2896,
       "links": [
         {
           "id": 1,
@@ -28944,6 +28944,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T07:25:41.843Z"
+        },
+        {
+          "id": 2895,
+          "code": "2895",
+          "business": "kbjobs",
+          "url": "https://t.me/Flip_flip6",
+          "url_hash": "3d26d841114a8c3abe628832134950aae9f80355c3959836333ed0c1fbdaa372",
+          "title": "Electric and ማኑዋል ባጃጅ መገጣጠም ሙያ ያለው መካኒክ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T07:25:42.001Z"
         }
       ]
     }
