@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2913,
+      "next_id": 2914,
       "links": [
         {
           "id": 1,
@@ -29124,6 +29124,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:02.079Z"
+        },
+        {
+          "id": 2913,
+          "code": "2913",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZPRLrJIbEq-scout-manager",
+          "url_hash": "db20a5fee84bb25d74e694ea8312abb6d7d8487cd3ff1808640b019a77c1d569",
+          "title": "Scout Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:02.308Z"
         }
       ]
     }
