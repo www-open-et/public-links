@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2954,
+      "next_id": 2955,
       "links": [
         {
           "id": 1,
@@ -29534,6 +29534,16 @@
           "title": "Area Sales Manager - South Market",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T09:46:55.537Z"
+        },
+        {
+          "id": 2954,
+          "code": "2954",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/belayab-motors-12-job-vacancies-in-ethiopia-ffcee139",
+          "url_hash": "55e45d5c176d26c7c6e1bab40b395ff38d13378ac4a909db382a616fb2f5773b",
+          "title": "Belayab Motors – 12 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T10:49:13.443Z"
         }
       ]
     }
