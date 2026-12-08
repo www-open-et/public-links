@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3035,
+      "next_id": 3036,
       "links": [
         {
           "id": 1,
@@ -30344,6 +30344,16 @@
           "title": "Senior Materials and Production Planner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:03.941Z"
+        },
+        {
+          "id": 3035,
+          "code": "3035",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yJkxhY3jKs-senior-public-relation-expert",
+          "url_hash": "1f51738922165c24a54e468d3af0e4687f2007aac7a1d3c35396b1ea5388b28e",
+          "title": "Senior Public Relation Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:04.226Z"
         }
       ]
     }
