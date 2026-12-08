@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2910,
+      "next_id": 2911,
       "links": [
         {
           "id": 1,
@@ -29094,6 +29094,16 @@
           "title": "Online Customs Duty-Free Request Application and Approval Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:01.395Z"
+        },
+        {
+          "id": 2910,
+          "code": "2910",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Vf4KevbfaY-general-forman",
+          "url_hash": "2c1c9d625d552773dbb377f3677e86b27ba3c2de0d96752eae8fad85c9bcaba9",
+          "title": "General Forman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:01.623Z"
         }
       ]
     }
