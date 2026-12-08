@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2872,
+      "next_id": 2873,
       "links": [
         {
           "id": 1,
@@ -28714,6 +28714,16 @@
           "title": "Senior Software Engineer (Re-advertised)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:59.035Z"
+        },
+        {
+          "id": 2872,
+          "code": "2872",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hZP2S3uHVj-baseline-study-or-situation-analysis-on-the-effects-of-climate-change-conflict-and-idp-on-the-livelihoods-of-women-and-youths-in-addis-ababa-and-some-selected-regions-bid-ref-no-05826snv",
+          "url_hash": "a471908896ca72fc566c80248613f87cb5c83b907c8ed881d51291283b67d1c2",
+          "title": "Baseline Study or situation analysis on the Effects of Climate Change, Conflict, and IDP on the Live",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:59.162Z"
         }
       ]
     }
