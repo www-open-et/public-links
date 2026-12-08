@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2928,
+      "next_id": 2929,
       "links": [
         {
           "id": 1,
@@ -29274,6 +29274,16 @@
           "title": "Senior Sanitary Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:05.494Z"
+        },
+        {
+          "id": 2928,
+          "code": "2928",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vpON90h1GP-human-resource-assistant",
+          "url_hash": "91a4a3cb1f26285e58349003e8f41b01374882b904f483cc2daa79ab4550448c",
+          "title": "Human Resource Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:05.723Z"
         }
       ]
     }
