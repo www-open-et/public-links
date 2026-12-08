@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3038,
+      "next_id": 3039,
       "links": [
         {
           "id": 1,
@@ -30374,6 +30374,16 @@
           "title": "Project Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:04.828Z"
+        },
+        {
+          "id": 3038,
+          "code": "3038",
+          "business": "kbjobs",
+          "url": "https://jobs.worksimplehr.com/companies/belayab-motors-plc",
+          "url_hash": "ce2269f2679b067a3ca90ad6aeaaf3353b6f268f203439289a74dce916e3a5aa",
+          "title": "Belayab Motors PLC | Parts & Sales | After-Sales Service & Quality | Finance & Accounting | Purchasi",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:05.215Z"
         }
       ]
     }
