@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3028,
+      "next_id": 3029,
       "links": [
         {
           "id": 1,
@@ -30274,6 +30274,16 @@
           "title": "Photography, Videography and Documentation Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:02.103Z"
+        },
+        {
+          "id": 3028,
+          "code": "3028",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/r9kV7HsWeg-junior-materials-and-production-planner",
+          "url_hash": "f2cf70d03a4ef5606531c5f8465133d0cbd44c60906a788a823b16824cb6b19a",
+          "title": "Junior Materials and Production Planner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:02.354Z"
         }
       ]
     }
