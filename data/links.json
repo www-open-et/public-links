@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2890,
+      "next_id": 2891,
       "links": [
         {
           "id": 1,
@@ -28894,6 +28894,16 @@
           "title": "Electric and ማኑዋል ባጃጅ መገጣጠም ሙያ ያለው መካኒክ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T07:25:41.213Z"
+        },
+        {
+          "id": 2890,
+          "code": "2890",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kZVLwnovzm-service-vehicle-driver",
+          "url_hash": "feb3a1c2f071e9cd6536fea3e9c7d244f8513b401414029bba182017ee4fceac",
+          "title": "Service Vehicle Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T07:25:41.338Z"
         }
       ]
     }
