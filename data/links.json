@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2862,
+      "next_id": 2863,
       "links": [
         {
           "id": 1,
@@ -28614,6 +28614,16 @@
           "title": "Warehouse Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:57.812Z"
+        },
+        {
+          "id": 2862,
+          "code": "2862",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7vyKAY3T2S-clinical-nurse",
+          "url_hash": "3305ffcff5ecf5d42a213c0f45f67f326b63d1b20af913d6c64536fbd55dcc23",
+          "title": "Clinical Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:57.929Z"
         }
       ]
     }
