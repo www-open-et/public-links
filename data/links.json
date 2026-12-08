@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2891,
+      "next_id": 2892,
       "links": [
         {
           "id": 1,
@@ -28904,6 +28904,16 @@
           "title": "Service Vehicle Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T07:25:41.338Z"
+        },
+        {
+          "id": 2891,
+          "code": "2891",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pprfH2uvVY-senior-purchaser",
+          "url_hash": "50e64a11faa267a991639bf07d2b4c803586a7f9261ca93e6a9e0151da2a6456",
+          "title": "Senior Purchaser",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T07:25:41.465Z"
         }
       ]
     }
