@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3005,
+      "next_id": 3006,
       "links": [
         {
           "id": 1,
@@ -30044,6 +30044,16 @@
           "title": "Civil Works Forman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:56.377Z"
+        },
+        {
+          "id": 3005,
+          "code": "3005",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Cu69Z8ivZp-machinist",
+          "url_hash": "1e40c1ae5d76c7ae3294e6501fa2a293ea59544fef124210dbdd818f30e76fce",
+          "title": "Machinist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:56.621Z"
         }
       ]
     }
