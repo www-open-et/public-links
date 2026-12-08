@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2932,
+      "next_id": 2933,
       "links": [
         {
           "id": 1,
@@ -29314,6 +29314,16 @@
           "title": "Contract and Cost Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:06.428Z"
+        },
+        {
+          "id": 2932,
+          "code": "2932",
+          "business": "kbjobs",
+          "url": "https://forms.gle/Nb8Jivfuaw4DpHEH7",
+          "url_hash": "c428e3efd99df604e9ed635eb066c64fcc974741980af2defd301e20096b9afa",
+          "title": "Resident Engineer / Site Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:06.654Z"
         }
       ]
     }
