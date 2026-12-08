@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2882,
+      "next_id": 2883,
       "links": [
         {
           "id": 1,
@@ -28814,6 +28814,16 @@
           "title": "Greenhouse supervisor (Alstromeria)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T07:25:40.222Z"
+        },
+        {
+          "id": 2882,
+          "code": "2882",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JYQurPDQp7-regional-clinical-service-advisor-hiv-prevention-care-and-treatment",
+          "url_hash": "ad114316ca17fc0a2dde4297bff5880b434ffd68cb32c548c0cbfc945863be1b",
+          "title": "Regional Clinical Service Advisor - HIV Prevention, Care and Treatment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T07:25:40.358Z"
         }
       ]
     }
