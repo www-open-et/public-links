@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3026,
+      "next_id": 3027,
       "links": [
         {
           "id": 1,
@@ -30254,6 +30254,16 @@
           "title": "Adjuster",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:01.651Z"
+        },
+        {
+          "id": 3026,
+          "code": "3026",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mVgPyHCFGx-senior-driver-and-general-service-officer",
+          "url_hash": "f37752b8602c1c9c7ae540f958b3dfc20467377f703f90dffe55490184054280",
+          "title": "Senior Driver and General Service Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:01.881Z"
         }
       ]
     }
