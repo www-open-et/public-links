@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3053,
+      "next_id": 3054,
       "links": [
         {
           "id": 1,
@@ -30524,6 +30524,16 @@
           "title": "FCS Project Coordinator-Harar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T17:10:18.731Z"
+        },
+        {
+          "id": 3053,
+          "code": "3053",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/meal-officer-5a209627",
+          "url_hash": "f12a21c9bcde23f762649310f6e20329731a805c7d0806107f001ef6dd4feab3",
+          "title": "MEAL Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T17:10:18.861Z"
         }
       ]
     }
