@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3016,
+      "next_id": 3017,
       "links": [
         {
           "id": 1,
@@ -30154,6 +30154,16 @@
           "title": "Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:59.049Z"
+        },
+        {
+          "id": 3016,
+          "code": "3016",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UrFx2kymsO-belayab-motors-plc-parts-sales-after-sales-service-quality-finance-accounting-purchasing-logistics-trainee-entry-level",
+          "url_hash": "27262177d0127debfabe2aff088134e05ab538213b3397582e032030ff54e324",
+          "title": "Belayab Motors PLC | Parts & Sales | After-Sales Service & Quality | Finance & Accounting | Purchasi",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:59.280Z"
         }
       ]
     }
