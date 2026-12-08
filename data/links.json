@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2955,
+      "next_id": 2956,
       "links": [
         {
           "id": 1,
@@ -29544,6 +29544,16 @@
           "title": "Belayab Motors – 12 Job Vacancies in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T10:49:13.443Z"
+        },
+        {
+          "id": 2955,
+          "code": "2955",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/mpca-officer-bba365c9",
+          "url_hash": "1883ec8f44a480a57724a6cec6e9a2703a4fcd98dd19e6a8fcf9ac0daa39d18e",
+          "title": "MPCA Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T10:49:13.570Z"
         }
       ]
     }
