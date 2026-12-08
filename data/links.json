@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2981,
+      "next_id": 2982,
       "links": [
         {
           "id": 1,
@@ -29804,6 +29804,16 @@
           "title": "Fixed Asset Management Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T11:48:25.333Z"
+        },
+        {
+          "id": 2981,
+          "code": "2981",
+          "business": "kbjobs",
+          "url": "https://forms.gle/yYTtfWL63e3yMk2z5",
+          "url_hash": "794c13e88afbe925c60dd761bb80190bf815f4d38ebcd9b45707e676562f91dc",
+          "title": "Fixed Asset Management Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T11:48:25.461Z"
         }
       ]
     }
