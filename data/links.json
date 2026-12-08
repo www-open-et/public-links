@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3042,
+      "next_id": 3043,
       "links": [
         {
           "id": 1,
@@ -30414,6 +30414,16 @@
           "title": "Branch Business Manager I for Jimma District",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T16:02:28.065Z"
+        },
+        {
+          "id": 3042,
+          "code": "3042",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Hch2CVpOO5-project-manager-danida",
+          "url_hash": "bf02f8e77255307cbf450dd1cc8436994809d12ec08c2778f09a84fffb5f2cc2",
+          "title": "Project Manager - DANIDA",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T16:02:28.195Z"
         }
       ]
     }
