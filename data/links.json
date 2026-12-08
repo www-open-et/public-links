@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3039,
+      "next_id": 3040,
       "links": [
         {
           "id": 1,
@@ -30384,6 +30384,16 @@
           "title": "Belayab Motors PLC | Parts & Sales | After-Sales Service & Quality | Finance & Accounting | Purchasi",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:05.215Z"
+        },
+        {
+          "id": 3039,
+          "code": "3039",
+          "business": "kbjobs",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/?job=advisor-access-to-finance-125-2026-qep-ii-deb789cedaec",
+          "url_hash": "21cb7cee550b6686e1e2240da3bfc477854dd976335b9f0864d54809f2d9507d",
+          "title": "Advisor, Access to Finance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:05.770Z"
         }
       ]
     }
