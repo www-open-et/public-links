@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3018,
+      "next_id": 3019,
       "links": [
         {
           "id": 1,
@@ -30174,6 +30174,16 @@
           "title": "Sales Engineer – AMMANN Products",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:59.597Z"
+        },
+        {
+          "id": 3018,
+          "code": "3018",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/aMeP8NYXUX-software-pre-sales-engineer",
+          "url_hash": "9bab9ba3bf96af856a5e5a483ae6b4e71c4668a319b896898ccd4bb7b50d3593",
+          "title": "Software Pre-Sales Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:59.903Z"
         }
       ]
     }
