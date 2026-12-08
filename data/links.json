@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2935,
+      "next_id": 2936,
       "links": [
         {
           "id": 1,
@@ -29344,6 +29344,16 @@
           "title": "Online Customs Duty-Free Request Application and Approval Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:07.116Z"
+        },
+        {
+          "id": 2935,
+          "code": "2935",
+          "business": "kbjobs",
+          "url": "https://forms.gle/ZZU5TweTSPn5kZoWA",
+          "url_hash": "10b6eda9ea18087646eaffa20f56a1de75840573726c17d8396d722959ad0a95",
+          "title": "Senior Electrical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:07.363Z"
         }
       ]
     }
