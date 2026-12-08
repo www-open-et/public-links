@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2949,
+      "next_id": 2950,
       "links": [
         {
           "id": 1,
@@ -29484,6 +29484,16 @@
           "title": "Archivist I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T09:46:54.885Z"
+        },
+        {
+          "id": 2949,
+          "code": "2949",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vJe0flxxQj-intern-civil-engineer",
+          "url_hash": "43c10e62d846e02f5300decb837058b0d3dc301bc8fecb07fe33f52bf3934663",
+          "title": "Intern - Civil Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T09:46:55.015Z"
         }
       ]
     }
