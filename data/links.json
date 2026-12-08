@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3041,
+      "next_id": 3042,
       "links": [
         {
           "id": 1,
@@ -30404,6 +30404,16 @@
           "title": "Branch Business Manager I for Jimma District",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T16:02:27.934Z"
+        },
+        {
+          "id": 3041,
+          "code": "3041",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0JjE0mxHBJ-branch-business-manager-i-for-jimma-district",
+          "url_hash": "6141893350f5d3b25b6d8eafa609ab1b853af69ee7e74c5a44e44e4fd870fca2",
+          "title": "Branch Business Manager I for Jimma District",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T16:02:28.065Z"
         }
       ]
     }
