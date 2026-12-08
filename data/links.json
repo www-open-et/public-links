@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2963,
+      "next_id": 2964,
       "links": [
         {
           "id": 1,
@@ -29624,6 +29624,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T10:49:14.481Z"
+        },
+        {
+          "id": 2963,
+          "code": "2963",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LQ12SexNdQ-medical-doctor-team-lead",
+          "url_hash": "ec53cd0790e69b4c45b42de19a13db6d8b9e801006bb79b9a340ef8879357ecb",
+          "title": "Medical Doctor & Team Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T10:49:14.606Z"
         }
       ]
     }
