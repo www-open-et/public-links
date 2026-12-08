@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3046,
+      "next_id": 3047,
       "links": [
         {
           "id": 1,
@@ -30454,6 +30454,16 @@
           "title": "M&E Accountability Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T16:02:28.603Z"
+        },
+        {
+          "id": 3046,
+          "code": "3046",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tvgv6WMTpB-finance-officer",
+          "url_hash": "31d8863b64b4aa045b972a97bc9deddd770fe6b13d60de47a77aac123c944d8a",
+          "title": "Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T16:02:28.735Z"
         }
       ]
     }
