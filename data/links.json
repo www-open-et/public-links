@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2998,
+      "next_id": 2999,
       "links": [
         {
           "id": 1,
@@ -29974,6 +29974,16 @@
           "title": "Communication Intern (Re-advertisement)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T12:52:48.476Z"
+        },
+        {
+          "id": 2998,
+          "code": "2998",
+          "business": "kbjobs",
+          "url": "https://hris.ehrc.org/Vacancies/VacancyDetails/30e6e314-8c55-45bf-9588-4e5dbf26a128",
+          "url_hash": "d3e75ab6b3438b83a4c19600102a51fd118621c23904536b52e8789959f93259",
+          "title": "Senior Human Rights Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T12:52:48.601Z"
         }
       ]
     }
