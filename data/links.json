@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2849,
+      "next_id": 2850,
       "links": [
         {
           "id": 1,
@@ -28484,6 +28484,16 @@
           "title": "Request for Information and US$4,000 Scoping Grants for Local Community Health Organizations",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:56.172Z"
+        },
+        {
+          "id": 2849,
+          "code": "2849",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdy-23Q7XZNBlY-Ll11Tcy4qkS3HdRFQnTbfTFNJjBtxed2lg/viewform",
+          "url_hash": "7db55e8a8cddc271a254682fb28eecaa109ac5317acea3f0312f75958d190658",
+          "title": "Request for Information and US$4,000 Scoping Grants for Local Community Health Organizations",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:56.344Z"
         }
       ]
     }
