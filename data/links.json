@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3044,
+      "next_id": 3045,
       "links": [
         {
           "id": 1,
@@ -30434,6 +30434,16 @@
           "title": "M&E Accountability Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T16:02:28.333Z"
+        },
+        {
+          "id": 3044,
+          "code": "3044",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fkkPmsEFbr-medical-doctor-team-lead",
+          "url_hash": "da458026f08d32a6b9b478cd19993b8f525810f6a4598eb53efe84b1b6248cc1",
+          "title": "Medical Doctor & Team Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T16:02:28.465Z"
         }
       ]
     }
