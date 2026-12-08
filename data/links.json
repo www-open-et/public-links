@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2992,
+      "next_id": 2993,
       "links": [
         {
           "id": 1,
@@ -29914,6 +29914,16 @@
           "title": "Contracts and Collections Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T12:52:47.702Z"
+        },
+        {
+          "id": 2992,
+          "code": "2992",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rEMb6fgiQ8-credit-portfolio-officer",
+          "url_hash": "7a4449ad3dd0e39b1f9662735bf6a2a86a94ef4333c08295e98449baa8b697ca",
+          "title": "Credit Portfolio Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T12:52:47.846Z"
         }
       ]
     }
