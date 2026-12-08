@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2989,
+      "next_id": 2990,
       "links": [
         {
           "id": 1,
@@ -29884,6 +29884,16 @@
           "title": "Senior Human Rights Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T12:52:47.314Z"
+        },
+        {
+          "id": 2989,
+          "code": "2989",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VhyPBNPe48-human-rights-officer-early-warning-risk-management",
+          "url_hash": "a8b11ffe055eb609aeae88bda8b844b7d5abf7d4208d4a4f52ec06aa8d1dbc85",
+          "title": "Human Rights Officer, Early warning & Risk Management",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T12:52:47.448Z"
         }
       ]
     }
