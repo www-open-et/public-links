@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2988,
+      "next_id": 2989,
       "links": [
         {
           "id": 1,
@@ -29874,6 +29874,16 @@
           "title": "Credit Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T12:52:47.184Z"
+        },
+        {
+          "id": 2988,
+          "code": "2988",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EfdfDljOdP-senior-human-rights-office",
+          "url_hash": "5dba46e23e78a6e4f63f95bdffcf4e81c1ffb4cf297b7d2a4ba1748a8af7aaa7",
+          "title": "Senior Human Rights Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T12:52:47.314Z"
         }
       ]
     }
