@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2946,
+      "next_id": 2947,
       "links": [
         {
           "id": 1,
@@ -29454,6 +29454,16 @@
           "title": "Area Sales Manager - South Market",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T09:46:54.491Z"
+        },
+        {
+          "id": 2946,
+          "code": "2946",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fFppjWejjb-warehouse-officer",
+          "url_hash": "d05537e31b1e901aa75a6840fd4ad955a5619cb2601ceb3f5c23894d9a2c4307",
+          "title": "Warehouse Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T09:46:54.620Z"
         }
       ]
     }
