@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2987,
+      "next_id": 2988,
       "links": [
         {
           "id": 1,
@@ -29864,6 +29864,16 @@
           "title": "iSC-CCE Data Analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T12:52:47.049Z"
+        },
+        {
+          "id": 2987,
+          "code": "2987",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/BemLXrYFxr-credit-officer",
+          "url_hash": "4d7cb8465cb2262988073208783b2dc8aa86e814d1e93adb305d73ac2c7476a3",
+          "title": "Credit Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T12:52:47.184Z"
         }
       ]
     }
