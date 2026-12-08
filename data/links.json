@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3017,
+      "next_id": 3018,
       "links": [
         {
           "id": 1,
@@ -30164,6 +30164,16 @@
           "title": "Belayab Motors PLC | Parts & Sales | After-Sales Service & Quality | Finance & Accounting | Purchasi",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:59.280Z"
+        },
+        {
+          "id": 3017,
+          "code": "3017",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YmyaHRPMQ0-sales-engineer-ammann-products",
+          "url_hash": "63aa35907ea245ddbbb1990f788bc5d00244f533dc6d8d7d44c59f1e2e679743",
+          "title": "Sales Engineer – AMMANN Products",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:59.597Z"
         }
       ]
     }
