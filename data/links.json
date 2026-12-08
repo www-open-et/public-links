@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3007,
+      "next_id": 3008,
       "links": [
         {
           "id": 1,
@@ -30064,6 +30064,16 @@
           "title": "National Health Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:06:56.855Z"
+        },
+        {
+          "id": 3007,
+          "code": "3007",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/H2Aer7cA6H-senior-secretary",
+          "url_hash": "ed9d66683f003b17d4ddea4ae90b6bbc38bba85c7e12dc83209a3eecc308d6ec",
+          "title": "Senior Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:06:57.169Z"
         }
       ]
     }
