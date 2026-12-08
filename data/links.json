@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2868,
+      "next_id": 2869,
       "links": [
         {
           "id": 1,
@@ -28674,6 +28674,16 @@
           "title": "Microbiologyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:58.540Z"
+        },
+        {
+          "id": 2868,
+          "code": "2868",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UHyCcN8l6C-wash-coordinator",
+          "url_hash": "89babd7e8665fecff7434bed0e4b5d976fa9f4e87d9896fbe11fc763d2da33f9",
+          "title": "WASH Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:58.674Z"
         }
       ]
     }
