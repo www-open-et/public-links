@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3045,
+      "next_id": 3046,
       "links": [
         {
           "id": 1,
@@ -30444,6 +30444,16 @@
           "title": "Medical Doctor & Team Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T16:02:28.465Z"
+        },
+        {
+          "id": 3045,
+          "code": "3045",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gH4xxOPyUY-me-accountability-assistant",
+          "url_hash": "2882a11ee59f61fcf142ee76a81c34a1cfa4965471978b58136acd498edfcc19",
+          "title": "M&E Accountability Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T16:02:28.603Z"
         }
       ]
     }
