@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2986,
+      "next_id": 2987,
       "links": [
         {
           "id": 1,
@@ -29854,6 +29854,16 @@
           "title": "Electrical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T12:52:46.912Z"
+        },
+        {
+          "id": 2986,
+          "code": "2986",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9d4kb93ZCW-isc-cce-data-analyst",
+          "url_hash": "e0380e5b71237dacef006dba2edb14671c1952defaab86cb53e49b35f649da48",
+          "title": "iSC-CCE Data Analyst",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T12:52:47.049Z"
         }
       ]
     }
