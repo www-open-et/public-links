@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2848,
+      "next_id": 2849,
       "links": [
         {
           "id": 1,
@@ -28474,6 +28474,16 @@
           "title": "WASH Technical Lead - HIBRET Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-07T16:47:49.308Z"
+        },
+        {
+          "id": 2848,
+          "code": "2848",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/document/d/11gHlh6vDzuTYt-JvUi5HbeunV9pS7-YVkaCTHk-FXA0/edit",
+          "url_hash": "9f1d8e69bdaaab7e96d31a00d3e2cd941802b56bc00084bad6fec8209ebdc22b",
+          "title": "Request for Information and US$4,000 Scoping Grants for Local Community Health Organizations",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:56.172Z"
         }
       ]
     }
