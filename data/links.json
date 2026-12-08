@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2924,
+      "next_id": 2925,
       "links": [
         {
           "id": 1,
@@ -29234,6 +29234,16 @@
           "title": "Marketing and Brand Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T08:36:04.590Z"
+        },
+        {
+          "id": 2924,
+          "code": "2924",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sRIogx4AkW-business-development-expertwork-supervisor",
+          "url_hash": "08e7dcd46827becf2d263d65caad0d8e62a69326af8fb157b90b08d1b9d3bf45",
+          "title": "Business Development Expert/Work Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T08:36:04.814Z"
         }
       ]
     }
