@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2852,
+      "next_id": 2853,
       "links": [
         {
           "id": 1,
@@ -28514,6 +28514,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:56.602Z"
+        },
+        {
+          "id": 2852,
+          "code": "2852",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/chai-100-data-collectors-national-diagnostic-laboratory-capacity-assessment-e4fef322",
+          "url_hash": "9fe80fc0022475ee6380e240cf0073e4c277d804b24596c635a9d684ebd8240b",
+          "title": "CHAI – 100+ Data Collectors – National Diagnostic Laboratory Capacity Assessment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:56.731Z"
         }
       ]
     }
