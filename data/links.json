@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3025,
+      "next_id": 3026,
       "links": [
         {
           "id": 1,
@@ -30244,6 +30244,16 @@
           "title": "Area Sales Manager (For South West Ethiopia)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T15:07:01.418Z"
+        },
+        {
+          "id": 3025,
+          "code": "3025",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ltLREj0ppp-adjuster",
+          "url_hash": "bfe3e83a67edc70facf07511cf0477acb708ffec45b65eb969fef5dd3ecaa00d",
+          "title": "Adjuster",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T15:07:01.651Z"
         }
       ]
     }
