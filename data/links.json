@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3048,
+      "next_id": 3049,
       "links": [
         {
           "id": 1,
@@ -30474,6 +30474,16 @@
           "title": "Finance Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T16:02:28.867Z"
+        },
+        {
+          "id": 3048,
+          "code": "3048",
+          "business": "kbjobs",
+          "url": "https://jobs.plan-international.org/job-invite/55453/",
+          "url_hash": "b3331744b7c2bff4056493843d49dde1ed0fb2c0588ae5c75ac8756551645664",
+          "title": "Project Manager - DANIDA",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T16:02:29.041Z"
         }
       ]
     }
