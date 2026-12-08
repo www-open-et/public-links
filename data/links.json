@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 2873,
+      "next_id": 2874,
       "links": [
         {
           "id": 1,
@@ -28724,6 +28724,16 @@
           "title": "Baseline Study or situation analysis on the Effects of Climate Change, Conflict, and IDP on the Live",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-08T06:24:59.162Z"
+        },
+        {
+          "id": 2873,
+          "code": "2873",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ijmqiAivGj-wash-coordinator",
+          "url_hash": "fb9c4c0b29513fc61925263caa87430569206d4a295e52cfc1e44bc3dc4538d2",
+          "title": "WASH Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-08T06:24:59.295Z"
         }
       ]
     }
