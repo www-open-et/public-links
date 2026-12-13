@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3152,
+      "next_id": 3153,
       "links": [
         {
           "id": 1,
@@ -31514,6 +31514,16 @@
           "title": "Business Administration Department Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:27.746Z"
+        },
+        {
+          "id": 3152,
+          "code": "3152",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VLgem81vm3-branch-laon-officer",
+          "url_hash": "9836b2769bb7acb7e2a10bcb6b6f644ee9429c6165197785125e1f7721b48012",
+          "title": "Branch Laon Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:27.880Z"
         }
       ]
     }
