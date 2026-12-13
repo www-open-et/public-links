@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3069,
+      "next_id": 3070,
       "links": [
         {
           "id": 1,
@@ -30684,6 +30684,16 @@
           "title": "Bunna Bank – 3 Supply Chain Ecosystem Management Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:16.467Z"
+        },
+        {
+          "id": 3069,
+          "code": "3069",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/century-addis-real-estate-5-job-vacancies-b9d2d669",
+          "url_hash": "cd73548d1cb1a757acb0378680aa3fc791f7582c4531ab105e86178e4aa1a82d",
+          "title": "Century Addis Real Estate – 5 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:16.605Z"
         }
       ]
     }
