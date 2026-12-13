@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3186,
+      "next_id": 3187,
       "links": [
         {
           "id": 1,
@@ -31854,6 +31854,16 @@
           "title": "Business Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:32.355Z"
+        },
+        {
+          "id": 3186,
+          "code": "3186",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ycx9ByYqeF-cpie-and-gbv-officer",
+          "url_hash": "bd4891a1b41389a0184a77f54022982d9574462bf537d31d2b4f6f990eb80ce3",
+          "title": "CPiE and GBV Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:32.501Z"
         }
       ]
     }
