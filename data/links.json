@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3205,
+      "next_id": 3206,
       "links": [
         {
           "id": 1,
@@ -32044,6 +32044,16 @@
           "title": "Meat & Live Animal Export Operations Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:35.002Z"
+        },
+        {
+          "id": 3205,
+          "code": "3205",
+          "business": "kbjobs",
+          "url": "https://forms.gle/xhuFjg3TjYcpCnao9",
+          "url_hash": "d9a5e6e26e982291956b7a20dc71630c847ae64c4f9405c5a22838116d033a3b",
+          "title": "Holland Dairy Vacancy 2026 – 2 Job Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:35.140Z"
         }
       ]
     }
