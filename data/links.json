@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3058,
+      "next_id": 3059,
       "links": [
         {
           "id": 1,
@@ -30574,6 +30574,16 @@
           "title": "Shelter Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:14.910Z"
+        },
+        {
+          "id": 3058,
+          "code": "3058",
+          "business": "kbjobs",
+          "url": "https://ee-eu.kobotoolbox.org/single/191ccc0b68a5a436b1fe224cab1d734e",
+          "url_hash": "0814778f8ad1a3776d9d04b8086519e6e652d15c7ef9f28c9b7887d67e808b45",
+          "title": "Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:15.047Z"
         }
       ]
     }
