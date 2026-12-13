@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3077,
+      "next_id": 3078,
       "links": [
         {
           "id": 1,
@@ -30764,6 +30764,16 @@
           "title": "Expert Governance and Peacebuilding",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:17.572Z"
+        },
+        {
+          "id": 3077,
+          "code": "3077",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/field-coordination-lead-68546a3e",
+          "url_hash": "3b4216dfbe2088b9e8ce236ce8044d750d365e8527d9ca2b3e3e1fb3e2280979",
+          "title": "Field Coordination Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:17.743Z"
         }
       ]
     }
