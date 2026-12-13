@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3071,
+      "next_id": 3072,
       "links": [
         {
           "id": 1,
@@ -30704,6 +30704,16 @@
           "title": "Coca-Cola Beverages Africa (East Africa Bottling S.C.) – 7 Job Vacancies | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:16.742Z"
+        },
+        {
+          "id": 3071,
+          "code": "3071",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/compensation-analyst-iii-bfd94df4",
+          "url_hash": "3d9ad5ae7036d3ead1c49110c8fdf3acddc772645845b13f7124481f10ffe23d",
+          "title": "Compensation Analyst III",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:16.920Z"
         }
       ]
     }
