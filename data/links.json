@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3212,
+      "next_id": 3213,
       "links": [
         {
           "id": 1,
@@ -32114,6 +32114,16 @@
           "title": "16 Job Vacancies in Banking, IT, Audit and Management – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:36.087Z"
+        },
+        {
+          "id": 3212,
+          "code": "3212",
+          "business": "kbjobs",
+          "url": "https://shorturl.at/2ZxLm",
+          "url_hash": "d6f645a18e6a75069fa4d5b41da2591ab46af8b5d0504e4c141300237e8c58d8",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:36.230Z"
         }
       ]
     }
