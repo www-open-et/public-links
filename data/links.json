@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3131,
+      "next_id": 3132,
       "links": [
         {
           "id": 1,
@@ -31304,6 +31304,16 @@
           "title": "Senior or Deputy Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:24.934Z"
+        },
+        {
+          "id": 3131,
+          "code": "3131",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/AfscwMSNIH-head-chef",
+          "url_hash": "cf7a29dfb20f081b2061c4460ad7cc17f0ee5f5a11b9bdf74aa34c0e0426e4a4",
+          "title": "Head Chef",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:25.068Z"
         }
       ]
     }
