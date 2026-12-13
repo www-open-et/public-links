@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3128,
+      "next_id": 3129,
       "links": [
         {
           "id": 1,
@@ -31274,6 +31274,16 @@
           "title": "Senior Tender Follow-up Officer - Yekatit Paper Converting PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:24.541Z"
+        },
+        {
+          "id": 3128,
+          "code": "3128",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8XZmL8D3jX-communications-and-digital-media-intern",
+          "url_hash": "9ce2970e2619fe467ecbf8a0da50e74f6ab600eb05d1e000a35432d84e624a39",
+          "title": "Communications and Digital Media Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:24.672Z"
         }
       ]
     }
