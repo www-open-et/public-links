@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3198,
+      "next_id": 3199,
       "links": [
         {
           "id": 1,
@@ -31974,6 +31974,16 @@
           "title": "Junior Customer Experience Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:34.028Z"
+        },
+        {
+          "id": 3198,
+          "code": "3198",
+          "business": "kbjobs",
+          "url": "https://forms.gle/hfKBT7jwQ2fwFzzs5",
+          "url_hash": "206ed1913a09456e9394ea72a93482b565d738083207561bf0e0f090b6310ea7",
+          "title": "Bunna Bank – 3 Supply Chain Ecosystem Management Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:34.163Z"
         }
       ]
     }
