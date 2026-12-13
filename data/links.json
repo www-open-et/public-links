@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3083,
+      "next_id": 3084,
       "links": [
         {
           "id": 1,
@@ -30824,6 +30824,16 @@
           "title": "Holland Dairy Vacancy 2026 – 2 Job Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:18.416Z"
+        },
+        {
+          "id": 3083,
+          "code": "3083",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ict-support-in-it-network-maintenance-and-upgrade-works-5ccb5696",
+          "url_hash": "2012d3d6a1a1dcba06c47d4bdbb20292016cf0742b146c764f99bd507da00e82",
+          "title": "ICT Support in IT Network Maintenance and Upgrade Works",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:18.552Z"
         }
       ]
     }
