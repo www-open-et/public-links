@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3181,
+      "next_id": 3182,
       "links": [
         {
           "id": 1,
@@ -31804,6 +31804,16 @@
           "title": "Chinese Translator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:31.685Z"
+        },
+        {
+          "id": 3181,
+          "code": "3181",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/q8MIy0X8dX-senior-electrical-or-electromechanical-engineer",
+          "url_hash": "1678ebb6925bde60012d9b4070a2b5150064c13fb426035b1084c41cc2c2e6a7",
+          "title": "SENIOR ELECTRICAL OR ELECTROMECHANICAL ENGINEER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:31.819Z"
         }
       ]
     }
