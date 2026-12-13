@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3214,
+      "next_id": 3215,
       "links": [
         {
           "id": 1,
@@ -32134,6 +32134,16 @@
           "title": "Archive Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:36.368Z"
+        },
+        {
+          "id": 3214,
+          "code": "3214",
+          "business": "kbjobs",
+          "url": "https://shorturl.at/x87JH",
+          "url_hash": "3f5656cb4ab91bacbd6095779dc954382015e6f5570aa558d9731b172fa5d5fb",
+          "title": "Archive Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:36.503Z"
         }
       ]
     }
