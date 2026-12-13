@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3096,
+      "next_id": 3097,
       "links": [
         {
           "id": 1,
@@ -30954,6 +30954,16 @@
           "title": "Programme Technical Officer - Employment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:20.209Z"
+        },
+        {
+          "id": 3096,
+          "code": "3096",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/programme-technical-officer-livelihood-52609e76",
+          "url_hash": "e995e47ed9595dd89e358072f01adb5c524fcf3f7a9b28bdf691293cb7185c2d",
+          "title": "Programme Technical Officer - Livelihood",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:20.340Z"
         }
       ]
     }
