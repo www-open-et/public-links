@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3193,
+      "next_id": 3194,
       "links": [
         {
           "id": 1,
@@ -31924,6 +31924,16 @@
           "title": "Holland Dairy Vacancy 2026 – 2 Job Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:33.316Z"
+        },
+        {
+          "id": 3193,
+          "code": "3193",
+          "business": "kbjobs",
+          "url": "https://forms.gle/UZrBJmKTyXskYasb9",
+          "url_hash": "5aa76de0bba6fb430cb6a95226874f311ac5ceb5e90ba2d17d87513bb3f67f9e",
+          "title": "WASH Program Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:33.458Z"
         }
       ]
     }
