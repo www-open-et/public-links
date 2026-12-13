@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3203,
+      "next_id": 3204,
       "links": [
         {
           "id": 1,
@@ -32024,6 +32024,16 @@
           "title": "Export Documentation and Compliance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:34.719Z"
+        },
+        {
+          "id": 3203,
+          "code": "3203",
+          "business": "kbjobs",
+          "url": "https://forms.gle/tpHPp4mwke3nL1jN8",
+          "url_hash": "df71f514dee6d2572188ebf7fe55a5001701eb4d49e91bb19836b4b8876a3159",
+          "title": "CPiE and GBV Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:34.858Z"
         }
       ]
     }
