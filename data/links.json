@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3145,
+      "next_id": 3146,
       "links": [
         {
           "id": 1,
@@ -31444,6 +31444,16 @@
           "title": "Senior Multimedia Designer (Video, Motion Graphics & Graphic Design)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:26.807Z"
+        },
+        {
+          "id": 3145,
+          "code": "3145",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/S2GfbkLzCQ-marketing-and-entertainment-manager",
+          "url_hash": "1e854f29ea34a27c12104f4f6dcac8d43f02c9d3065aea4354b4b33c81297448",
+          "title": "Marketing and Entertainment Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:26.939Z"
         }
       ]
     }
