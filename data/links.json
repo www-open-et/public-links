@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3074,
+      "next_id": 3075,
       "links": [
         {
           "id": 1,
@@ -30734,6 +30734,16 @@
           "title": "Engineering Corporation of Oromia (ECO) – 5 Job Vacancies | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:17.178Z"
+        },
+        {
+          "id": 3074,
+          "code": "3074",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ethiopia-financial-advisory-services-specialist-fixed-term-78cfeb0d",
+          "url_hash": "cfbf25b215b8ad06042743b009d093048fdaa7506a06bd3f1899a9315f7f512c",
+          "title": "Ethiopia Financial Advisory Services Specialist (Fixed-Term)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:17.308Z"
         }
       ]
     }
