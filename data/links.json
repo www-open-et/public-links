@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3173,
+      "next_id": 3174,
       "links": [
         {
           "id": 1,
@@ -31724,6 +31724,16 @@
           "title": "EXPORT LOGISTICS OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:30.603Z"
+        },
+        {
+          "id": 3173,
+          "code": "3173",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mSaEULckBz-senior-production-manager",
+          "url_hash": "7a32bdfaf073f48e946bdc29a2d926d6405cb6800e536f1c06ff2aef4406d632",
+          "title": "SENIOR PRODUCTION MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:30.737Z"
         }
       ]
     }
