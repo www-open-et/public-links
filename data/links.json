@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3211,
+      "next_id": 3212,
       "links": [
         {
           "id": 1,
@@ -32104,6 +32104,16 @@
           "title": "16 Job Vacancies in Banking, IT, Audit and Management – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:35.959Z"
+        },
+        {
+          "id": 3211,
+          "code": "3211",
+          "business": "kbjobs",
+          "url": "https://rammisbank.et/jobs/apply/163",
+          "url_hash": "0a182e3e2358c2254957b594664dc113e3530edae726c9e11174f76f8bebbc23",
+          "title": "16 Job Vacancies in Banking, IT, Audit and Management – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:36.087Z"
         }
       ]
     }
