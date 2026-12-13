@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3142,
+      "next_id": 3143,
       "links": [
         {
           "id": 1,
@@ -31414,6 +31414,16 @@
           "title": "የፋይናንስ ኃላፊ (Finance Head)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:26.402Z"
+        },
+        {
+          "id": 3142,
+          "code": "3142",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Pln1JuHKgS-driver-light-vehicles",
+          "url_hash": "2392f990798e581c20be9a739e8ffdae0e55acef0315faee8fb4aab35c319a03",
+          "title": "Driver Light vehicles",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:26.535Z"
         }
       ]
     }
