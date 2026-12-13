@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3168,
+      "next_id": 3169,
       "links": [
         {
           "id": 1,
@@ -31674,6 +31674,16 @@
           "title": "Export Compliance and Quality Assurance Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:29.922Z"
+        },
+        {
+          "id": 3168,
+          "code": "3168",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jYzzqerT8g-junior-accountant",
+          "url_hash": "9d9cbae3e515af74f96d637125a0ea17ef9fd57720b7c4f7f8a6aa3502529a8d",
+          "title": "junior accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:30.057Z"
         }
       ]
     }
