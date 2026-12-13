@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3064,
+      "next_id": 3065,
       "links": [
         {
           "id": 1,
@@ -30634,6 +30634,16 @@
           "title": "Addis Ababa University (AAU) – 31 Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:15.755Z"
+        },
+        {
+          "id": 3064,
+          "code": "3064",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/akoya-group-vacancy-2026-social-media-host-on-camera-presenter-405bd160",
+          "url_hash": "50c7d3b04f0a6efdb5b65e66c1c3eac95e04364b196ec4c0d0ddddab40370755",
+          "title": "Akoya Group Vacancy 2026 – Social Media Host (On-Camera Presenter)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:15.936Z"
         }
       ]
     }
