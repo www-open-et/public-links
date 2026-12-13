@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3079,
+      "next_id": 3080,
       "links": [
         {
           "id": 1,
@@ -30784,6 +30784,16 @@
           "title": "Finance & Accounting Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:17.878Z"
+        },
+        {
+          "id": 3079,
+          "code": "3079",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/finance-administration-site-manager-1-f87c67bc",
+          "url_hash": "30694636c8a14ff2649362275044540116e2472845a1aa0bee07c75cf05cb6da",
+          "title": "Finance & Administration Site Manager 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:18.019Z"
         }
       ]
     }
