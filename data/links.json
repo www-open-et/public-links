@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3089,
+      "next_id": 3090,
       "links": [
         {
           "id": 1,
@@ -30884,6 +30884,16 @@
           "title": "Manager – Regional Merchant Payment-Bishoftu ( Internal/External)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:19.230Z"
+        },
+        {
+          "id": 3089,
+          "code": "3089",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/manager-regional-sales-m-pesa-shashamene-internal-external-2662cd57",
+          "url_hash": "eb46e2d27be23cee5b71b78a8765cc90b2b1eb0cbc4371bc530dc51ec47a1a0e",
+          "title": "Manager – Regional Sales – M-PESA-Shashamene (Internal/External)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:19.360Z"
         }
       ]
     }
