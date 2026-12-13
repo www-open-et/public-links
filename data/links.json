@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3109,
+      "next_id": 3110,
       "links": [
         {
           "id": 1,
@@ -31084,6 +31084,16 @@
           "title": "Senior Planning Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:21.997Z"
+        },
+        {
+          "id": 3109,
+          "code": "3109",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/siinqee-bank-13-job-vacancies-2026-6c9166b8",
+          "url_hash": "e8da26a2a5d00f97a7860998a3dc61bf157b0161778d76f7645d7da8a16eda20",
+          "title": "Siinqee Bank – 13 Job Vacancies | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:22.127Z"
         }
       ]
     }
