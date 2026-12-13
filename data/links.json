@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3136,
+      "next_id": 3137,
       "links": [
         {
           "id": 1,
@@ -31354,6 +31354,16 @@
           "title": "Construction Material Manufacturing Project Implementation Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:25.600Z"
+        },
+        {
+          "id": 3136,
+          "code": "3136",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Kp2UNdpOmE-junior-accountant",
+          "url_hash": "78db42847d6197bdb1be69965cc8d7e19d9149dfec48a9bcad578a8f91d7334a",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:25.733Z"
         }
       ]
     }
