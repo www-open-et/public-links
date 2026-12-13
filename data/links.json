@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3180,
+      "next_id": 3181,
       "links": [
         {
           "id": 1,
@@ -31794,6 +31794,16 @@
           "title": "General Maintenance Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:31.553Z"
+        },
+        {
+          "id": 3180,
+          "code": "3180",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pNsY58G1Xf-chinese-translator",
+          "url_hash": "85a5e7571362279b0b383670f9003f5ef2bffe238b5bcccfca350dc28ebad5f6",
+          "title": "Chinese Translator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:31.685Z"
         }
       ]
     }
