@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3204,
+      "next_id": 3205,
       "links": [
         {
           "id": 1,
@@ -32034,6 +32034,16 @@
           "title": "CPiE and GBV Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:34.858Z"
+        },
+        {
+          "id": 3204,
+          "code": "3204",
+          "business": "kbjobs",
+          "url": "https://forms.gle/xGqTpkZfmPjAZRDq5",
+          "url_hash": "10ee96156cd2833a849022ed618cbba8b544a1fa2a83a53f7b64b4e979960462",
+          "title": "Meat & Live Animal Export Operations Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:35.002Z"
         }
       ]
     }
