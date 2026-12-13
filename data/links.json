@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3140,
+      "next_id": 3141,
       "links": [
         {
           "id": 1,
@@ -31394,6 +31394,16 @@
           "title": "Cashier Accountant (Top Urgent)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:26.137Z"
+        },
+        {
+          "id": 3140,
+          "code": "3140",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OboQ6K3emQ-mechanical-maintenance-technician",
+          "url_hash": "90083183f1acadce7f344023092eb82a26111c47602e49b818af36c2495087c9",
+          "title": "የሜካኒካል ጥገና ቴክኒሻን (Mechanical Maintenance Technician)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:26.270Z"
         }
       ]
     }
