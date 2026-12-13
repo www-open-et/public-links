@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3095,
+      "next_id": 3096,
       "links": [
         {
           "id": 1,
@@ -30944,6 +30944,16 @@
           "title": "People and Culture Associate (G-6), TA (6 months), #00139718, Addis Ababa - Ethiopia, ESAR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:20.073Z"
+        },
+        {
+          "id": 3095,
+          "code": "3095",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/programme-technical-officer-employment-e7c84ed7",
+          "url_hash": "17078c649f535b5abc6865a8276dec6e6eb835180d1cad3c7fcff08e439d2ae9",
+          "title": "Programme Technical Officer - Employment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:20.209Z"
         }
       ]
     }
