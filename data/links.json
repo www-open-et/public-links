@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3107,
+      "next_id": 3108,
       "links": [
         {
           "id": 1,
@@ -31064,6 +31064,16 @@
           "title": "Senior Field Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:21.723Z"
+        },
+        {
+          "id": 3107,
+          "code": "3107",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-manager-sales-execution-030f3e67",
+          "url_hash": "c3472cb2f941d3c9253d900eee17d06ebc3d3d7067a125974c5633a497765115",
+          "title": "Senior Manager Sales Execution",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:21.863Z"
         }
       ]
     }
