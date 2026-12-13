@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3068,
+      "next_id": 3069,
       "links": [
         {
           "id": 1,
@@ -30674,6 +30674,16 @@
           "title": "BGI Ethiopia – Junior Operator Job Vacancy (Fresh Graduates) | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:16.329Z"
+        },
+        {
+          "id": 3068,
+          "code": "3068",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/bunna-bank-3-supply-chain-ecosystem-management-job-vacancies-ceb39868",
+          "url_hash": "5e15fa6f677fedf117243eb89bc88106eb46bf28e6940ea779dda7821d69c6a0",
+          "title": "Bunna Bank – 3 Supply Chain Ecosystem Management Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:16.467Z"
         }
       ]
     }
