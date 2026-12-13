@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3182,
+      "next_id": 3183,
       "links": [
         {
           "id": 1,
@@ -31814,6 +31814,16 @@
           "title": "SENIOR ELECTRICAL OR ELECTROMECHANICAL ENGINEER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:31.819Z"
+        },
+        {
+          "id": 3182,
+          "code": "3182",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/svAo5vEHsV-procurement-and-supply-of-educational-materials-and-laptop-computers",
+          "url_hash": "a883a061a7f63dff7e683f9f5c155b5c02a44e4f8d69594ccce17801c7e1e9d9",
+          "title": "Procurement and Supply of Educational Materials and Laptop Computers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:31.962Z"
         }
       ]
     }
