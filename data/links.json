@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3094,
+      "next_id": 3095,
       "links": [
         {
           "id": 1,
@@ -30934,6 +30934,16 @@
           "title": "Oromia Bank Vacancy 2026 – 5 Job Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:19.950Z"
+        },
+        {
+          "id": 3094,
+          "code": "3094",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/people-and-culture-associate-g-6-ta-6-months-00139718-addis-ababa-ethiopia-esar-d28f972e",
+          "url_hash": "9e3a974873e0e0a4912c5c90018a330b47f3190b6971139af8222780c6d0b579",
+          "title": "People and Culture Associate (G-6), TA (6 months), #00139718, Addis Ababa - Ethiopia, ESAR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:20.073Z"
         }
       ]
     }
