@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3144,
+      "next_id": 3145,
       "links": [
         {
           "id": 1,
@@ -31434,6 +31434,16 @@
           "title": "Marketing and Sales Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:26.672Z"
+        },
+        {
+          "id": 3144,
+          "code": "3144",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RhXLB1OeKQ-senior-multimedia-designer-video-motion-graphics-graphic-design",
+          "url_hash": "826a2a4acc873e1e5c92979ab482963468419b3554bc5d3f7c32631cea947c9b",
+          "title": "Senior Multimedia Designer (Video, Motion Graphics & Graphic Design)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:26.807Z"
         }
       ]
     }
