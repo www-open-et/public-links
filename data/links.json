@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3207,
+      "next_id": 3208,
       "links": [
         {
           "id": 1,
@@ -32064,6 +32064,16 @@
           "title": "Cashier Accountant (Top Urgent)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:35.277Z"
+        },
+        {
+          "id": 3207,
+          "code": "3207",
+          "business": "kbjobs",
+          "url": "https://jobs.plan-international.org/job-invite/55471/",
+          "url_hash": "e5163673fbc48284306a10dd158f6d30fba4978067db381f8d5ef37e6d6e1f31",
+          "title": "Sanitation Marketing Specialist - HIBRET Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:35.506Z"
         }
       ]
     }
