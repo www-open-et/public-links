@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3105,
+      "next_id": 3106,
       "links": [
         {
           "id": 1,
@@ -31044,6 +31044,16 @@
           "title": "Senior Administrative Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:21.455Z"
+        },
+        {
+          "id": 3105,
+          "code": "3105",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-coordinator-cs-customer-solutions-5d9a24bc",
+          "url_hash": "6a139fccc2ab9d3e43a3ebe1d98081392414f814f15c8aa7efcd68db295f7d60",
+          "title": "Senior Coordinator (CS), Customer Solutions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:21.585Z"
         }
       ]
     }
