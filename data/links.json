@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3120,
+      "next_id": 3121,
       "links": [
         {
           "id": 1,
@@ -31194,6 +31194,16 @@
           "title": "Logistics and Supply Chain Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:23.468Z"
+        },
+        {
+          "id": 3120,
+          "code": "3120",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6C0rwjrxhe-store-inventory-officer",
+          "url_hash": "9c8adbd13db681a83a49d2fbead462c8f95bf8f61d9fea35c45489b2ae0bd3f0",
+          "title": "STORE & INVENTORY OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:23.597Z"
         }
       ]
     }
