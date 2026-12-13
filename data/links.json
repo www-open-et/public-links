@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3208,
+      "next_id": 3209,
       "links": [
         {
           "id": 1,
@@ -32074,6 +32074,16 @@
           "title": "Sanitation Marketing Specialist - HIBRET Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:35.506Z"
+        },
+        {
+          "id": 3208,
+          "code": "3208",
+          "business": "kbjobs",
+          "url": "https://jobs.worksimplehr.com/jobs/tenant-11074/junior-customer-experience-officer",
+          "url_hash": "626ebb2d8eb10aab800cf1d1fedc015a56e54ae28449603dbe96620bfa9ab868",
+          "title": "Junior Customer Experience Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:35.643Z"
         }
       ]
     }
