@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3160,
+      "next_id": 3161,
       "links": [
         {
           "id": 1,
@@ -31594,6 +31594,16 @@
           "title": "Export Documentation and Compliance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:28.838Z"
+        },
+        {
+          "id": 3160,
+          "code": "3160",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/akT86u1pTy-archive-officer",
+          "url_hash": "d19df1fb4ed61e51395201b6587963be7119538e8058ea27270b898c2d055a43",
+          "title": "Archive Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:28.972Z"
         }
       ]
     }
