@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3213,
+      "next_id": 3214,
       "links": [
         {
           "id": 1,
@@ -32124,6 +32124,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:36.230Z"
+        },
+        {
+          "id": 3213,
+          "code": "3213",
+          "business": "kbjobs",
+          "url": "https://shorturl.at/4QHD0",
+          "url_hash": "ae14d5cfc608c0131dac35616f5047235603914bcf2781ba0f7633c5c44a0310",
+          "title": "Archive Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:36.368Z"
         }
       ]
     }
