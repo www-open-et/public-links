@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3066,
+      "next_id": 3067,
       "links": [
         {
           "id": 1,
@@ -30654,6 +30654,16 @@
           "title": "Akoya Properties (Akoya Group) – 3 Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:16.064Z"
+        },
+        {
+          "id": 3066,
+          "code": "3066",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/awash-general-trading-plc-awash-yango-7-job-vacancies-c42e7c15",
+          "url_hash": "9914d6f5fce345355057fc7683d0e0b86464585b8da0d202050831d4787b26c9",
+          "title": "Awash General Trading PLC (Awash Yango) – 7 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:16.198Z"
         }
       ]
     }
