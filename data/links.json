@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3215,
+      "next_id": 3216,
       "links": [
         {
           "id": 1,
@@ -32144,6 +32144,16 @@
           "title": "Archive Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:36.503Z"
+        },
+        {
+          "id": 3215,
+          "code": "3215",
+          "business": "kbjobs",
+          "url": "https://vacancy.siinqeebank.com/",
+          "url_hash": "84268691d69cfce202fd5c179a7a0e8e102d7b51a6fbe7de69132e2c5c9fbaef",
+          "title": "Siinqee Bank – 13 Job Vacancies | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:36.804Z"
         }
       ]
     }
