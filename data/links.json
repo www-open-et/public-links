@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3151,
+      "next_id": 3152,
       "links": [
         {
           "id": 1,
@@ -31504,6 +31504,16 @@
           "title": "WASH Program Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:27.603Z"
+        },
+        {
+          "id": 3151,
+          "code": "3151",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Uz19sXcVkn-business-administration-department-head",
+          "url_hash": "6dff6a686b0c6e6d83f806aab4a5261377dc3958d2f1b2a36c61d1fd878250e4",
+          "title": "Business Administration Department Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:27.746Z"
         }
       ]
     }
