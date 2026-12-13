@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3147,
+      "next_id": 3148,
       "links": [
         {
           "id": 1,
@@ -31464,6 +31464,16 @@
           "title": "Woreda-Level Project Coordinator – FGM, Child Marriage and Gender-Based Violence (GBV) Prevention an",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:27.067Z"
+        },
+        {
+          "id": 3147,
+          "code": "3147",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SjfE6b0ybo-cashier-maternity-cover",
+          "url_hash": "c76b3b47e67b3f7224f7b52125387466bfe04599bf0d8d859032cbf792e7a990",
+          "title": "Cashier (Maternity Cover)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:27.205Z"
         }
       ]
     }
