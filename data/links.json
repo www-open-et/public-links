@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3123,
+      "next_id": 3124,
       "links": [
         {
           "id": 1,
@@ -31224,6 +31224,16 @@
           "title": "Case Management Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:23.863Z"
+        },
+        {
+          "id": 3123,
+          "code": "3123",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6gkjqEr0LB-external-audit-bid",
+          "url_hash": "33f1130ae04b4a290051ab899f8dd18918e3144312c90563c913e18a5bd2d5e2",
+          "title": "External Audit Bid",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:24.007Z"
         }
       ]
     }
