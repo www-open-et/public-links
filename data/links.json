@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3162,
+      "next_id": 3163,
       "links": [
         {
           "id": 1,
@@ -31614,6 +31614,16 @@
           "title": "Jr. Operator (Hawassa) - For Fresh Graduates",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:29.093Z"
+        },
+        {
+          "id": 3162,
+          "code": "3162",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/eEvE9m5MaM-property-administration-head",
+          "url_hash": "383ea443d5eba4eb14b520d631d596d709bb29626ef39579be8610e96aab6c90",
+          "title": "Property Administration Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:29.227Z"
         }
       ]
     }
