@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3130,
+      "next_id": 3131,
       "links": [
         {
           "id": 1,
@@ -31294,6 +31294,16 @@
           "title": "Director of Human Resource Management & Administration",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:24.802Z"
+        },
+        {
+          "id": 3130,
+          "code": "3130",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/AdhyD7NxQn-senior-or-deputy-finance-manager",
+          "url_hash": "b1b3fed1c2a91374dfe1442b4654199b54f493fac169d907676aabbbba0557eb",
+          "title": "Senior or Deputy Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:24.934Z"
         }
       ]
     }
