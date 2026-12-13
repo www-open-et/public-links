@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3127,
+      "next_id": 3128,
       "links": [
         {
           "id": 1,
@@ -31264,6 +31264,16 @@
           "title": "Community Trainer and Business Development Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:24.402Z"
+        },
+        {
+          "id": 3127,
+          "code": "3127",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8BJ81jnbBP-senior-tender-follow-up-officer-yekatit-paper-converting-plc",
+          "url_hash": "5e97482ed6fa555dec16675d223226f642f4aeace630ef57ef6e8c6dca423602",
+          "title": "Senior Tender Follow-up Officer - Yekatit Paper Converting PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:24.541Z"
         }
       ]
     }
