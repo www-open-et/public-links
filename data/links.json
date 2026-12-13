@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3104,
+      "next_id": 3105,
       "links": [
         {
           "id": 1,
@@ -31034,6 +31034,16 @@
           "title": "SAMANU PLC – 3 Job Vacancies (Fresh Graduates & Experienced Professionals) | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:21.327Z"
+        },
+        {
+          "id": 3104,
+          "code": "3104",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-administrative-assistant-623d1f68",
+          "url_hash": "d222d23b89e1e99ca89f75094df75dcf6e5a30ecb74cafa3e6a82ae69ed07a3a",
+          "title": "Senior Administrative Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:21.455Z"
         }
       ]
     }
