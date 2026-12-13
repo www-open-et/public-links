@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3200,
+      "next_id": 3201,
       "links": [
         {
           "id": 1,
@@ -31994,6 +31994,16 @@
           "title": "Feedlot and Quarantine Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:34.303Z"
+        },
+        {
+          "id": 3200,
+          "code": "3200",
+          "business": "kbjobs",
+          "url": "https://forms.gle/kjcAWjMwjY9PC3VB9",
+          "url_hash": "ef1676d916c28867e49705e776f94e6c58e1792f7940e0198196cbc6397bb07e",
+          "title": "Komari Beverage PLC – 47 Brand Promoters & Event Facilitators | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:34.443Z"
         }
       ]
     }
