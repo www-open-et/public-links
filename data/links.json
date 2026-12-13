@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3124,
+      "next_id": 3125,
       "links": [
         {
           "id": 1,
@@ -31234,6 +31234,16 @@
           "title": "External Audit Bid",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:24.007Z"
+        },
+        {
+          "id": 3124,
+          "code": "3124",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7biyRB4s7j-marketing-promotion-and-branding-officer-iv",
+          "url_hash": "d53147cbf6e7017719d91244f8e8005f2e17d20c9ab96e15ef439b8168226ded",
+          "title": "Marketing promotion and Branding Officer IV",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:24.139Z"
         }
       ]
     }
