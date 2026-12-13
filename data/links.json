@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3156,
+      "next_id": 3157,
       "links": [
         {
           "id": 1,
@@ -31554,6 +31554,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:28.291Z"
+        },
+        {
+          "id": 3156,
+          "code": "3156",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Xs0U1tMKqS-livestock-procurement-and-sourcing-expert",
+          "url_hash": "6bcbf0f11b39fcb3463104178034260e474b8729703cff524db2ebf8d219b93d",
+          "title": "Livestock Procurement and Sourcing Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:28.425Z"
         }
       ]
     }
