@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3174,
+      "next_id": 3175,
       "links": [
         {
           "id": 1,
@@ -31734,6 +31734,16 @@
           "title": "SENIOR PRODUCTION MANAGER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:30.737Z"
+        },
+        {
+          "id": 3174,
+          "code": "3174",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mj9dsvGNzG-project-manager",
+          "url_hash": "3da4fa3729a6d57b08b4820ed90772d47e61b446f1fee5f26034e8323f25f5de",
+          "title": "Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:30.869Z"
         }
       ]
     }
