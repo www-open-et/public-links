@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3159,
+      "next_id": 3160,
       "links": [
         {
           "id": 1,
@@ -31584,6 +31584,16 @@
           "title": "Senior Health Economist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:28.689Z"
+        },
+        {
+          "id": 3159,
+          "code": "3159",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/aj2W3FxtvP-export-documentation-and-compliance-officer",
+          "url_hash": "12b52c2d7f86ee2b2a16a7a9ae985c7aaf59c83177521fcd711dd2edf631047f",
+          "title": "Export Documentation and Compliance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:28.838Z"
         }
       ]
     }
