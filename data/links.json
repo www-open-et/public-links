@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3210,
+      "next_id": 3211,
       "links": [
         {
           "id": 1,
@@ -32094,6 +32094,16 @@
           "title": "Sanitation Marketing Specialist - HIBRET Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:35.779Z"
+        },
+        {
+          "id": 3210,
+          "code": "3210",
+          "business": "kbjobs",
+          "url": "https://rammisbank.et/jobs/apply/162",
+          "url_hash": "b1aaef8515fb722a6ce5a7560d0f5e2a53b1436857926b8b365b40f40d9d5263",
+          "title": "16 Job Vacancies in Banking, IT, Audit and Management – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:35.959Z"
         }
       ]
     }
