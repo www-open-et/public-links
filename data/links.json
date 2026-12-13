@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3184,
+      "next_id": 3185,
       "links": [
         {
           "id": 1,
@@ -31834,6 +31834,16 @@
           "title": "SENIOR FINANCE",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:32.088Z"
+        },
+        {
+          "id": 3184,
+          "code": "3184",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ut7TCjbkoH-sanitation-marketing-specialist-hibret-project",
+          "url_hash": "80abe66891e0c5548115c4781593d94fd97e387afa5363e689ceba98a74249d3",
+          "title": "Sanitation Marketing Specialist - HIBRET Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:32.224Z"
         }
       ]
     }
