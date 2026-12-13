@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3100,
+      "next_id": 3101,
       "links": [
         {
           "id": 1,
@@ -30994,6 +30994,16 @@
           "title": "Project Assistant - Investment Readiness – IFL(Four Positions)[Open to all applicants]",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:20.750Z"
+        },
+        {
+          "id": 3100,
+          "code": "3100",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/project-manager-danida-25be1666",
+          "url_hash": "039d782e2b1ace9252dd898f70cf3bf48f3294de6709714fd9a721e26c432184",
+          "title": "Project Manager - DANIDA",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:20.920Z"
         }
       ]
     }
