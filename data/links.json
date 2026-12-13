@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3153,
+      "next_id": 3154,
       "links": [
         {
           "id": 1,
@@ -31524,6 +31524,16 @@
           "title": "Branch Laon Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:27.880Z"
+        },
+        {
+          "id": 3153,
+          "code": "3153",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WbPhLn6jXF-tax-accountant",
+          "url_hash": "aeeaf4762014d5f7b44e1f0a55a85a496fb9a2c82e936ba8a191cd75e1ef97fd",
+          "title": "Tax Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:28.015Z"
         }
       ]
     }
