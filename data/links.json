@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3167,
+      "next_id": 3168,
       "links": [
         {
           "id": 1,
@@ -31664,6 +31664,16 @@
           "title": "Assistant Estimator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:29.780Z"
+        },
+        {
+          "id": 3167,
+          "code": "3167",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jG8owJKqgo-export-compliance-and-quality-assurance-expert",
+          "url_hash": "882ee0b91b268385e8bbf51c03a8e2096fd71e3919cf15c1a0b8ad20ed8c0b07",
+          "title": "Export Compliance and Quality Assurance Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:29.922Z"
         }
       ]
     }
