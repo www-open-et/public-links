@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3206,
+      "next_id": 3207,
       "links": [
         {
           "id": 1,
@@ -32054,6 +32054,16 @@
           "title": "Holland Dairy Vacancy 2026 – 2 Job Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:35.140Z"
+        },
+        {
+          "id": 3206,
+          "code": "3206",
+          "business": "kbjobs",
+          "url": "https://forms.gle/zgq6cPsEUWQbsWpH9",
+          "url_hash": "86bcde2431adcd29b7350c8db92192ea8bc5294963f3cc194b8240d59bd32bd8",
+          "title": "Cashier Accountant (Top Urgent)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:35.277Z"
         }
       ]
     }
