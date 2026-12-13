@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3084,
+      "next_id": 3085,
       "links": [
         {
           "id": 1,
@@ -30834,6 +30834,16 @@
           "title": "ICT Support in IT Network Maintenance and Upgrade Works",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:18.552Z"
+        },
+        {
+          "id": 3084,
+          "code": "3084",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/komari-beverage-plc-47-brand-promoters-event-facilitators-2026-596b79b4",
+          "url_hash": "a4ab470c9531e85cc9453fa09d25a91949d220a110b554a756df97da8ff4c7b5",
+          "title": "Komari Beverage PLC – 47 Brand Promoters & Event Facilitators | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:18.692Z"
         }
       ]
     }
