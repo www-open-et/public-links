@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3135,
+      "next_id": 3136,
       "links": [
         {
           "id": 1,
@@ -31344,6 +31344,16 @@
           "title": "THE NETWORK OF ETHIOPIAN WOMEN’S ASSOCIATIONS TERMS OF REFERENCE",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:25.462Z"
+        },
+        {
+          "id": 3135,
+          "code": "3135",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HrRRUcFuer-construction-material-manufacturing-project-implementation-advisor",
+          "url_hash": "ea3ddb4cf9c9786ea9697a46e99678a4b6eac5c0720de996bedc2f8043b158fc",
+          "title": "Construction Material Manufacturing Project Implementation Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:25.600Z"
         }
       ]
     }
