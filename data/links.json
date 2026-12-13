@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3201,
+      "next_id": 3202,
       "links": [
         {
           "id": 1,
@@ -32004,6 +32004,16 @@
           "title": "Komari Beverage PLC – 47 Brand Promoters & Event Facilitators | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:34.443Z"
+        },
+        {
+          "id": 3201,
+          "code": "3201",
+          "business": "kbjobs",
+          "url": "https://forms.gle/my4jsKWzZExmDfZYA",
+          "url_hash": "3ec7774aba6bbc58fa2be0c718f564b718e0705713b03fd4c4bc58ca1eed23c4",
+          "title": "Livestock Procurement and Sourcing Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:34.582Z"
         }
       ]
     }
