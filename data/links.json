@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3202,
+      "next_id": 3203,
       "links": [
         {
           "id": 1,
@@ -32014,6 +32014,16 @@
           "title": "Livestock Procurement and Sourcing Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:34.582Z"
+        },
+        {
+          "id": 3202,
+          "code": "3202",
+          "business": "kbjobs",
+          "url": "https://forms.gle/oVSCkeBsH7udGvxF7",
+          "url_hash": "a109b4adf5a7804729f9dd082ab89c8a833b36755fc9e7158696b33d639fe16b",
+          "title": "Export Documentation and Compliance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:34.719Z"
         }
       ]
     }
