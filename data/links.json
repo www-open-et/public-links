@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3097,
+      "next_id": 3098,
       "links": [
         {
           "id": 1,
@@ -30964,6 +30964,16 @@
           "title": "Programme Technical Officer - Livelihood",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:20.340Z"
+        },
+        {
+          "id": 3097,
+          "code": "3097",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/programme-training-officer-f5c750bd",
+          "url_hash": "360c17d4dec50f7ad8deff5d197458f98f83ac96740e3a9dce972af0ad99772d",
+          "title": "Programme Training Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:20.475Z"
         }
       ]
     }
