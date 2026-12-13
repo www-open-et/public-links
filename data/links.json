@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3185,
+      "next_id": 3186,
       "links": [
         {
           "id": 1,
@@ -31844,6 +31844,16 @@
           "title": "Sanitation Marketing Specialist - HIBRET Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:32.224Z"
+        },
+        {
+          "id": 3185,
+          "code": "3185",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xeSPij7sqU-business-manager",
+          "url_hash": "e4592014537a2cc95817228f4f3a55651ea3248ba8d48f125877e154e90c1d49",
+          "title": "Business Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:32.355Z"
         }
       ]
     }
