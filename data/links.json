@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3158,
+      "next_id": 3159,
       "links": [
         {
           "id": 1,
@@ -31574,6 +31574,16 @@
           "title": "Senior Special Advisor for Infection Prevention and Control (IPC)  Program",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:28.557Z"
+        },
+        {
+          "id": 3158,
+          "code": "3158",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/aITxGuWRIx-senior-health-economist",
+          "url_hash": "f96264e7b9f6063d683e71637c0bb87c1e88352197125dbef545ea1e5623d5ce",
+          "title": "Senior Health Economist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:28.689Z"
         }
       ]
     }
