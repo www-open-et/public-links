@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3196,
+      "next_id": 3197,
       "links": [
         {
           "id": 1,
@@ -31954,6 +31954,16 @@
           "title": "Bunna Bank – 3 Supply Chain Ecosystem Management Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:33.737Z"
+        },
+        {
+          "id": 3196,
+          "code": "3196",
+          "business": "kbjobs",
+          "url": "https://forms.gle/cLZA58Fn7HhTrXpt9",
+          "url_hash": "14b3fb2d3c3ae844adda517a09be3d619b9077cc92964182359a98aad9d3885f",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:33.873Z"
         }
       ]
     }
