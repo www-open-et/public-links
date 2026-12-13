@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3183,
+      "next_id": 3184,
       "links": [
         {
           "id": 1,
@@ -31824,6 +31824,16 @@
           "title": "Procurement and Supply of Educational Materials and Laptop Computers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:31.962Z"
+        },
+        {
+          "id": 3183,
+          "code": "3183",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uAZ3aTUIqz-senior-finance",
+          "url_hash": "08a2b0aef3797b29c207aaba916f1fe625240646fd0e0c867d44e3aa112328d3",
+          "title": "SENIOR FINANCE",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:32.088Z"
         }
       ]
     }
