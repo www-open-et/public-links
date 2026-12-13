@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3115,
+      "next_id": 3116,
       "links": [
         {
           "id": 1,
@@ -31144,6 +31144,16 @@
           "title": "Archive Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:22.790Z"
+        },
+        {
+          "id": 3115,
+          "code": "3115",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0FayYfosMI-junior-electrical-or-electromechanical-engineer",
+          "url_hash": "d137ab3b4b7c9c4eb7448d7cc1eaad2815a0070507f9bf4724f70d93f5f91ece",
+          "title": "JUNIOR ELECTRICAL OR ELECTROMECHANICAL ENGINEER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:22.926Z"
         }
       ]
     }
