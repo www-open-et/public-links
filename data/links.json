@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3117,
+      "next_id": 3118,
       "links": [
         {
           "id": 1,
@@ -31164,6 +31164,16 @@
           "title": "Shelter Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:23.059Z"
+        },
+        {
+          "id": 3117,
+          "code": "3117",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3a6erkhT47-meat-live-animal-export-operations",
+          "url_hash": "2d504390424f69a312ddd0dd9bd325e0fba6d3eab6a2233d5658878a285bce5e",
+          "title": "Meat & Live Animal Export Operations Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:23.199Z"
         }
       ]
     }
