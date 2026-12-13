@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3150,
+      "next_id": 3151,
       "links": [
         {
           "id": 1,
@@ -31494,6 +31494,16 @@
           "title": "Senior Marketing promotion and Branding Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:27.472Z"
+        },
+        {
+          "id": 3150,
+          "code": "3150",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TTSY8cChpY-wash-program-specialist",
+          "url_hash": "24ba97413e93f88ae269f81c74efbee1fd7c0ed73d44510d598eafe70b3f789b",
+          "title": "WASH Program Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:27.603Z"
         }
       ]
     }
