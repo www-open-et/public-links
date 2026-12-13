@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3087,
+      "next_id": 3088,
       "links": [
         {
           "id": 1,
@@ -30864,6 +30864,16 @@
           "title": "Lead Technican",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:18.961Z"
+        },
+        {
+          "id": 3087,
+          "code": "3087",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/mabex-manufacturing-plc-junior-accountant-job-vacancy-2026-2027-7812a674",
+          "url_hash": "ab10d58efed9efec6f6426d4f8550789bfba3dd138a294e25e8ef4af6f9a6f1c",
+          "title": "Mabex Manufacturing PLC – Junior Accountant Job Vacancy 2026/2027",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:19.081Z"
         }
       ]
     }
