@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3137,
+      "next_id": 3138,
       "links": [
         {
           "id": 1,
@@ -31364,6 +31364,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:25.733Z"
+        },
+        {
+          "id": 3137,
+          "code": "3137",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/M5Ht4isiVt-finance-performance-auditor",
+          "url_hash": "a0c717ea94e3543c5007da6b780cfeef200a2a19f49aee80590886fbc0a3f2f3",
+          "title": "Finance Performance Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:25.866Z"
         }
       ]
     }
