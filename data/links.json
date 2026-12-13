@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3146,
+      "next_id": 3147,
       "links": [
         {
           "id": 1,
@@ -31454,6 +31454,16 @@
           "title": "Marketing and Entertainment Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:26.939Z"
+        },
+        {
+          "id": 3146,
+          "code": "3146",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SiWvD9L9rE-woreda-level-project-coordinator-fgm-child-marriage-and-gender-based-violence-gbv-prevention-and-response",
+          "url_hash": "0e71bd2d01ab7e7ba60a818b8e75906a4107ce88c689ec1f8a29051b91522384",
+          "title": "Woreda-Level Project Coordinator – FGM, Child Marriage and Gender-Based Violence (GBV) Prevention an",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:27.067Z"
         }
       ]
     }
