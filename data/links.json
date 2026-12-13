@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3154,
+      "next_id": 3155,
       "links": [
         {
           "id": 1,
@@ -31534,6 +31534,16 @@
           "title": "Tax Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:28.015Z"
+        },
+        {
+          "id": 3154,
+          "code": "3154",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Wz7NdxLips-physiotherapist",
+          "url_hash": "3c226f9edd85f6e4c699e9186c8ef8c3db104b6d1679dcdbf12e405f30bf126d",
+          "title": "Physiotherapist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:28.148Z"
         }
       ]
     }
