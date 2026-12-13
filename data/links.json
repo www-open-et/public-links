@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3076,
+      "next_id": 3077,
       "links": [
         {
           "id": 1,
@@ -30754,6 +30754,16 @@
           "title": "Ethiopian Electric Power (EEP) Job Vacancy 2026 – 13 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:17.444Z"
+        },
+        {
+          "id": 3076,
+          "code": "3076",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/expert-governance-and-peacebuilding-9c6fee04",
+          "url_hash": "fafa4752a7c2034d5bf0bba149ab7bb9dbb716470e0be1b4a0368bc6e01ca44b",
+          "title": "Expert Governance and Peacebuilding",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:17.572Z"
         }
       ]
     }
