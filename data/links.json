@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3099,
+      "next_id": 3100,
       "links": [
         {
           "id": 1,
@@ -30984,6 +30984,16 @@
           "title": "Programme Training Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:20.612Z"
+        },
+        {
+          "id": 3099,
+          "code": "3099",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/project-assistant-investment-readiness-ifl-four-positions-open-to-all-applicants-37c3324a",
+          "url_hash": "758ee5e5b4bc421ef2101cc51003579366f841ac1102ca8056bd89fc83300b49",
+          "title": "Project Assistant - Investment Readiness – IFL(Four Positions)[Open to all applicants]",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:20.750Z"
         }
       ]
     }
