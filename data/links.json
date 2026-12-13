@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3102,
+      "next_id": 3103,
       "links": [
         {
           "id": 1,
@@ -31014,6 +31014,16 @@
           "title": "Research Officer III – Agricultural Economics and Quantitative Analysis",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:21.050Z"
+        },
+        {
+          "id": 3102,
+          "code": "3102",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/sales-business-development-f7fb39ee",
+          "url_hash": "b708f112068daa1da668416e97de8c407fe8c8b2db6856dc6fde262ceaeb52d6",
+          "title": "Sales Business Development",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:21.189Z"
         }
       ]
     }
