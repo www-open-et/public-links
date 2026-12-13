@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3190,
+      "next_id": 3191,
       "links": [
         {
           "id": 1,
@@ -31894,6 +31894,16 @@
           "title": "Bunna Bank – 3 Supply Chain Ecosystem Management Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:32.908Z"
+        },
+        {
+          "id": 3190,
+          "code": "3190",
+          "business": "kbjobs",
+          "url": "https://forms.gle/E5Q2kgkDJvuYDtV46",
+          "url_hash": "2fd11f1a52287cd87bba490afa6f4ac4bd89cd24fd926475f092774a90a68e4f",
+          "title": "Case Management Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:33.044Z"
         }
       ]
     }
