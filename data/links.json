@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3121,
+      "next_id": 3122,
       "links": [
         {
           "id": 1,
@@ -31204,6 +31204,16 @@
           "title": "STORE & INVENTORY OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:23.597Z"
+        },
+        {
+          "id": 3121,
+          "code": "3121",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6JPkdUFEP0-system-and-cloud-presales-engineer",
+          "url_hash": "f142e8d2c01f6444dafc71061fcb1bfd9632103f8429bd59e71f0de3fb5b12c6",
+          "title": "System and Cloud Presales Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:23.732Z"
         }
       ]
     }
