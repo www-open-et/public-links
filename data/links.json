@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3197,
+      "next_id": 3198,
       "links": [
         {
           "id": 1,
@@ -31964,6 +31964,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:33.873Z"
+        },
+        {
+          "id": 3197,
+          "code": "3197",
+          "business": "kbjobs",
+          "url": "https://forms.gle/geSKTfadXyBxbjTU9",
+          "url_hash": "022a2473974176a62c6374e35de7cad0d9a9dd27f95a4404e05d7eca7051cc7c",
+          "title": "Junior Customer Experience Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:34.028Z"
         }
       ]
     }
