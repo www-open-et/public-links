@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3085,
+      "next_id": 3086,
       "links": [
         {
           "id": 1,
@@ -30844,6 +30844,16 @@
           "title": "Komari Beverage PLC – 47 Brand Promoters & Event Facilitators | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:18.692Z"
+        },
+        {
+          "id": 3085,
+          "code": "3085",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/lead-merchant-usage-and-retention-internal-external-a7ac3676",
+          "url_hash": "a0188b5a14ec482cd29b75bc28a76e90c624143d8d958fe560d967b073cf8fd4",
+          "title": "Lead – Merchant Usage and Retention ( Internal/External)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:18.822Z"
         }
       ]
     }
