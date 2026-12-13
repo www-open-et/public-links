@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3143,
+      "next_id": 3144,
       "links": [
         {
           "id": 1,
@@ -31424,6 +31424,16 @@
           "title": "Driver Light vehicles",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:26.535Z"
+        },
+        {
+          "id": 3143,
+          "code": "3143",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/R54nlCI0Jn-marketing-and-sales-manager",
+          "url_hash": "0f9df05b8b031199ce8ed1bec7d302e6b474748495d088540495a3aa548c49a2",
+          "title": "Marketing and Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:26.672Z"
         }
       ]
     }
