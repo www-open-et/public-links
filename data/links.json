@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3149,
+      "next_id": 3150,
       "links": [
         {
           "id": 1,
@@ -31484,6 +31484,16 @@
           "title": "Meat Export Sales and Marketing Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:27.336Z"
+        },
+        {
+          "id": 3149,
+          "code": "3149",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TSwXPeF9ej-senior-marketing-promotion-and-branding-officer",
+          "url_hash": "4641d82449d210aa8649f4925e00b41d24bb2f896e9822af5ae6f665014153c9",
+          "title": "Senior Marketing promotion and Branding Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:27.472Z"
         }
       ]
     }
