@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3092,
+      "next_id": 3093,
       "links": [
         {
           "id": 1,
@@ -30914,6 +30914,16 @@
           "title": "New Life Training and Event Center – 150+ Job Vacancies in Hawassa | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:19.687Z"
+        },
+        {
+          "id": 3092,
+          "code": "3092",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/office-administrator-fd3b4e53",
+          "url_hash": "362984d48dcbff0fce216405171d72d7280632972e181caf9aa33aaa0d486c39",
+          "title": "Office Administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:19.818Z"
         }
       ]
     }
