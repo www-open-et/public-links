@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3178,
+      "next_id": 3179,
       "links": [
         {
           "id": 1,
@@ -31774,6 +31774,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:31.278Z"
+        },
+        {
+          "id": 3178,
+          "code": "3178",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oIqtjbMkZ6-international-customer-relationship-manager",
+          "url_hash": "ed4ff3db7780fd080a7fbcf4be3b0266aeb5cb55fbf1c987f993dd7f2d241e03",
+          "title": "International Customer Relationship Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-13T22:22:31.416Z"
         }
       ]
     }
