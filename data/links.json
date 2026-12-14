@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3235,
+      "next_id": 3236,
       "links": [
         {
           "id": 1,
@@ -32344,6 +32344,16 @@
           "title": "Technical Division Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T07:06:30.859Z"
+        },
+        {
+          "id": 3235,
+          "code": "3235",
+          "business": "kbjobs",
+          "url": "https://forms.gle/w4cS8KzzYnMP9fYq6",
+          "url_hash": "5306cbb3a64f53bff47d0845f12b7f5618bd7ccb74ac2ec021b0233f9f4fd460",
+          "title": "Production Division Head – Steel Melting Plant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T07:06:31.000Z"
         }
       ]
     }
