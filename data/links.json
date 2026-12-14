@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3271,
+      "next_id": 3272,
       "links": [
         {
           "id": 1,
@@ -32704,6 +32704,16 @@
           "title": "Senior Market Intelligence & Field Marketing Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:43.671Z"
+        },
+        {
+          "id": 3271,
+          "code": "3271",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/73jR4ES6tT-secretary",
+          "url_hash": "63add672d7f04e19db890a8dccbc9d6fc5384cce38d5c3fb00ccda23cc03c100",
+          "title": "Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:43.813Z"
         }
       ]
     }
