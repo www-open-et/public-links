@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3262,
+      "next_id": 3263,
       "links": [
         {
           "id": 1,
@@ -32614,6 +32614,16 @@
           "title": "Sales Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:29.336Z"
+        },
+        {
+          "id": 3262,
+          "code": "3262",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/z6jicdd6V4-sales-manager",
+          "url_hash": "8824f39617e6b52046fed736d088a8c8ad01003e951efb19ec14f358695a46d6",
+          "title": "Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:29.478Z"
         }
       ]
     }
