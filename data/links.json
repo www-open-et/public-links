@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3217,
+      "next_id": 3218,
       "links": [
         {
           "id": 1,
@@ -32164,6 +32164,16 @@
           "title": "Research Officer III – Agricultural Economics and Quantitative Analysis",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-13T22:22:36.948Z"
+        },
+        {
+          "id": 3217,
+          "code": "3217",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/atuv3sVAtV-junior-battery-swapper",
+          "url_hash": "1d7699cf87d11f40ee8f1401a958f2ea9978d3052c3d2c7982c61766a3e9d2aa",
+          "title": "Junior Battery Swapper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T05:55:54.257Z"
         }
       ]
     }
