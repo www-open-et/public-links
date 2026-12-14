@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3329,
+      "next_id": 3330,
       "links": [
         {
           "id": 1,
@@ -33284,6 +33284,16 @@
           "title": "Retail Sales Territory Manager at TotalEnergies Marketing Ethiopia S.C",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:41.725Z"
+        },
+        {
+          "id": 3329,
+          "code": "3329",
+          "business": "kbjobs",
+          "url": "https://app.youform.com/forms/yrkbhgw7",
+          "url_hash": "f4a24a814a5baa40518498a1ccaac5263b06fe2b0b32c031f060591a14c2ef3e",
+          "title": "29 Job Vacancies at Turk Gypsum PLC – Engineering, Manufacturing, Operations & Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:41.879Z"
         }
       ]
     }
