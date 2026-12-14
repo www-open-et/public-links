@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3219,
+      "next_id": 3220,
       "links": [
         {
           "id": 1,
@@ -32184,6 +32184,16 @@
           "title": "Junior Battery Swapper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T05:55:54.440Z"
+        },
+        {
+          "id": 3219,
+          "code": "3219",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6o0idTHlou-water-filter-sales-supervisor",
+          "url_hash": "f5413639e70c4ffcb5184fdb4dceafc7e02f0ab4f5570c04e7ee50a343caeec0",
+          "title": "Water Filter Sales Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T07:06:28.731Z"
         }
       ]
     }
