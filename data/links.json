@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3272,
+      "next_id": 3273,
       "links": [
         {
           "id": 1,
@@ -32714,6 +32714,16 @@
           "title": "Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:43.813Z"
+        },
+        {
+          "id": 3272,
+          "code": "3272",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7lTKbKVDNf-senior-auto-electrician",
+          "url_hash": "e1fbff65d72b62a07dda16c71c38ce981ba37c52eebd2acde55680a50e389845",
+          "title": "Senior Auto Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:43.960Z"
         }
       ]
     }
