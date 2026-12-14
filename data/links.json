@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3252,
+      "next_id": 3253,
       "links": [
         {
           "id": 1,
@@ -32514,6 +32514,16 @@
           "title": "VAWG Response Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:27.915Z"
+        },
+        {
+          "id": 3252,
+          "code": "3252",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PIhvcjCI0I-portfolio-manager-wtc-addis-ababa",
+          "url_hash": "aac41d01e9558153bd4bd2bcf42202d888cf349ab28db79c16ac03b28b52b392",
+          "title": "Portfolio Manager – WTC Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:28.063Z"
         }
       ]
     }
