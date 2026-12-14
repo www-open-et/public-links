@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3345,
+      "next_id": 3346,
       "links": [
         {
           "id": 1,
@@ -33444,6 +33444,16 @@
           "title": "General Practitioner (GP)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:44.076Z"
+        },
+        {
+          "id": 3345,
+          "code": "3345",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/aQAKrZ0kMf-retail-sales-territory-manager-at-totalenergies-marketing-ethiopia-sc",
+          "url_hash": "5c85f563c0d9dda03a1e4231738e90a1fa3f2864723867df56594728a29b39d8",
+          "title": "Retail Sales Territory Manager at TotalEnergies Marketing Ethiopia S.C",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:44.224Z"
         }
       ]
     }
