@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3339,
+      "next_id": 3340,
       "links": [
         {
           "id": 1,
@@ -33384,6 +33384,16 @@
           "title": "Radio Airtime and Broadcasting Services to Foster Public Understanding of Human Rights Safeguards in",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:43.205Z"
+        },
+        {
+          "id": 3339,
+          "code": "3339",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IoKXPQo1ue-officer-fraud-monitoring-and-remedial",
+          "url_hash": "807aa8cbde3b09e690bb8da50b27c51cf66c8e809fa548fbaec30cba0fb31ef3",
+          "title": "Officer, Fraud Monitoring and Remedial",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:43.352Z"
         }
       ]
     }
