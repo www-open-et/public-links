@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3240,
+      "next_id": 3241,
       "links": [
         {
           "id": 1,
@@ -32394,6 +32394,16 @@
           "title": "VAWG Response Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:26.224Z"
+        },
+        {
+          "id": 3240,
+          "code": "3240",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6zzFpU9Roh-executive-secretary-to-the-ceo",
+          "url_hash": "409a2161973cc0efe3aab1a52e13505e9909222c78a1b522721418c11e35cb36",
+          "title": "Executive Secretary to the CEO",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:26.371Z"
         }
       ]
     }
