@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3297,
+      "next_id": 3298,
       "links": [
         {
           "id": 1,
@@ -32964,6 +32964,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T10:19:21.702Z"
+        },
+        {
+          "id": 3297,
+          "code": "3297",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GKuGobHpJW-main-cashier",
+          "url_hash": "d6ef09be902470d44144a7796395dccf9ae602e24cbdfd4e561bd15706759126",
+          "title": "Main Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T10:19:21.843Z"
         }
       ]
     }
