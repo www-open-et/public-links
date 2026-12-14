@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3341,
+      "next_id": 3342,
       "links": [
         {
           "id": 1,
@@ -33404,6 +33404,16 @@
           "title": "Senior Product Development and Management Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:43.497Z"
+        },
+        {
+          "id": 3341,
+          "code": "3341",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ldy9k80IpS-radio-airtime-and-broadcasting-services-to-foster-public-understanding-of-human-rights-safeguards-in-criminal-proceedings-with-special-emphasis-on-the-pre-trial-stage",
+          "url_hash": "c57d58c4214e08596746336cb7c8d3a4a16e2bf3367a0fe450016916a43c282b",
+          "title": "Radio Airtime and Broadcasting Services to Foster Public Understanding of Human Rights Safeguards in",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:43.646Z"
         }
       ]
     }
