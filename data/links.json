@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3246,
+      "next_id": 3247,
       "links": [
         {
           "id": 1,
@@ -32454,6 +32454,16 @@
           "title": "SALES CONSULTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:27.068Z"
+        },
+        {
+          "id": 3246,
+          "code": "3246",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EdWeOs0NNY-human-resource-officer",
+          "url_hash": "22054e96e43bf3fb77958059e36266cbdb06c2e1f8b5776291a1e9e97725f464",
+          "title": "Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:27.207Z"
         }
       ]
     }
