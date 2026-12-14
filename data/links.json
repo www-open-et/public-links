@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3320,
+      "next_id": 3321,
       "links": [
         {
           "id": 1,
@@ -33194,6 +33194,16 @@
           "title": "Customer service Supervisor(Accountant)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T12:29:18.829Z"
+        },
+        {
+          "id": 3320,
+          "code": "3320",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/76K5gROO6r-invitation-to-bid-itb-supply-delivery-and-installation-of-a-multifunction-colour-laser-printer",
+          "url_hash": "f0668cd6e8b2f45bce1193e24959957aabf70d959515f1a8f292080069c3cadc",
+          "title": "INVITATION TO BID (ITB) SUPPLY, DELIVERY AND INSTALLATION OF A MULTIFUNCTION COLOUR LASER PRINTER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T12:29:18.976Z"
         }
       ]
     }
