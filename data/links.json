@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3259,
+      "next_id": 3260,
       "links": [
         {
           "id": 1,
@@ -32584,6 +32584,16 @@
           "title": "Senior Excavator Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:28.908Z"
+        },
+        {
+          "id": 3259,
+          "code": "3259",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/m8i0Ayf2pi-regional-up-country-sales-manager",
+          "url_hash": "d3d9ca17de79b341cc80db5edbe89a004f1edcb5638fd995835680d1a8951ba9",
+          "title": "Regional up country sales manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:29.048Z"
         }
       ]
     }
