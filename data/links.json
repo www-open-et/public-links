@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3280,
+      "next_id": 3281,
       "links": [
         {
           "id": 1,
@@ -32794,6 +32794,16 @@
           "title": "Import and Sales Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:44.946Z"
+        },
+        {
+          "id": 3280,
+          "code": "3280",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OD9eYTBBwk-cash-register-machine-operator",
+          "url_hash": "4a7d9e24e1d3fa01c70a9846a50128e083d74dd5d136410fb282067a3bd19490",
+          "title": "Cash Register Machine Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:45.082Z"
         }
       ]
     }
