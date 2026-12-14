@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3351,
+      "next_id": 3352,
       "links": [
         {
           "id": 1,
@@ -33504,6 +33504,16 @@
           "title": "Environmental Health Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:44.956Z"
+        },
+        {
+          "id": 3351,
+          "code": "3351",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pjZO1jZZAd-school-teacher",
+          "url_hash": "d51f46003a30645cadd416df5c0c648cb6127172be0f7f8e9c6e628e384138de",
+          "title": "School Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:45.091Z"
         }
       ]
     }
