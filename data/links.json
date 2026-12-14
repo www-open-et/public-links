@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3237,
+      "next_id": 3238,
       "links": [
         {
           "id": 1,
@@ -32364,6 +32364,16 @@
           "title": "Portfolio Manager – WTC Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:25.759Z"
+        },
+        {
+          "id": 3237,
+          "code": "3237",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2s9iFtQHl0-senior-mechanical-engineer",
+          "url_hash": "8513dc925a3b66186c1e09d515df8bc7c6ed366b83663ef6082843929ed80832",
+          "title": "Senior Mechanical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:25.943Z"
         }
       ]
     }
