@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3318,
+      "next_id": 3319,
       "links": [
         {
           "id": 1,
@@ -33174,6 +33174,16 @@
           "title": "Manager, Principal Legal Counsel and Contract Administration",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T12:29:18.541Z"
+        },
+        {
+          "id": 3318,
+          "code": "3318",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1IvV7TX2ob-manager-principal-legal-counsel-and-contract-administration",
+          "url_hash": "db214aad1e2d8fee137f39d301a09a774ac67e59908b34a4a43e1762200829d7",
+          "title": "Manager, Principal Legal Counsel and Contract Administration",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T12:29:18.687Z"
         }
       ]
     }
