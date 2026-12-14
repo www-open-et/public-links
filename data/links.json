@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3253,
+      "next_id": 3254,
       "links": [
         {
           "id": 1,
@@ -32524,6 +32524,16 @@
           "title": "Portfolio Manager – WTC Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:28.063Z"
+        },
+        {
+          "id": 3253,
+          "code": "3253",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QHY2faH9Cq-senior-hr-officer",
+          "url_hash": "7d9d0d4938748ee8e60d6f4d9501d1bd6642c0541f79ef45470383f0e324aa86",
+          "title": "Senior HR Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:28.204Z"
         }
       ]
     }
