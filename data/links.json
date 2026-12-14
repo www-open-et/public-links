@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3258,
+      "next_id": 3259,
       "links": [
         {
           "id": 1,
@@ -32574,6 +32574,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:28.771Z"
+        },
+        {
+          "id": 3258,
+          "code": "3258",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZQ30pchPHE-senior-excavator-operator",
+          "url_hash": "06d033c6d9a53cb1582ed3a7ada322aea1190754b840c4201aeb86a43ca55173",
+          "title": "Senior Excavator Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:28.908Z"
         }
       ]
     }
