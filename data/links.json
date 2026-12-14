@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3261,
+      "next_id": 3262,
       "links": [
         {
           "id": 1,
@@ -32604,6 +32604,16 @@
           "title": "VAWG Response Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:29.192Z"
+        },
+        {
+          "id": 3261,
+          "code": "3261",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wYleEb1INs-sales-supervisor",
+          "url_hash": "0b2025eb8579356ca8b902ef2828c97d64fcf63f6bb73c5f6227fbb5d0ce21c1",
+          "title": "Sales Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:29.336Z"
         }
       ]
     }
