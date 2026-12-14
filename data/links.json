@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3224,
+      "next_id": 3225,
       "links": [
         {
           "id": 1,
@@ -32234,6 +32234,16 @@
           "title": "Branch Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T07:06:29.294Z"
+        },
+        {
+          "id": 3224,
+          "code": "3224",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GEBCauPVGu-call-for-consultancy-services",
+          "url_hash": "b44e47f8eeffaf91f97f4f1161e5737e86cc6b44ab3cd0caece4323aa2756a76",
+          "title": "CALL FOR CONSULTANCY SERVICES",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T07:06:29.439Z"
         }
       ]
     }
