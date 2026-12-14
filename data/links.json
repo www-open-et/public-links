@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3288,
+      "next_id": 3289,
       "links": [
         {
           "id": 1,
@@ -32874,6 +32874,16 @@
           "title": "TERMS OF REFERENCE (ToR): CALL FOR FEMALE LEGAL INTERN",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:46.082Z"
+        },
+        {
+          "id": 3288,
+          "code": "3288",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mRwjLFHGvD-junior-import-and-export-officer",
+          "url_hash": "1891dcafe5dbac3e623a1b9cb84ef155725e55c823777fd45ad84d3270479219",
+          "title": "Junior Import and Export Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:46.224Z"
         }
       ]
     }
