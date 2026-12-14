@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3349,
+      "next_id": 3350,
       "links": [
         {
           "id": 1,
@@ -33484,6 +33484,16 @@
           "title": "HR and Admin Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:44.666Z"
+        },
+        {
+          "id": 3349,
+          "code": "3349",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lWL0u1ePcX-procurement-and-logistics-coordinator",
+          "url_hash": "2d3e4bb80875cf1043d9a3467da096414e04d0f381d499e21b8353220bc1c2de",
+          "title": "Procurement and Logistics Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:44.810Z"
         }
       ]
     }
