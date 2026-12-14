@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3241,
+      "next_id": 3242,
       "links": [
         {
           "id": 1,
@@ -32404,6 +32404,16 @@
           "title": "Executive Secretary to the CEO",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:26.371Z"
+        },
+        {
+          "id": 3241,
+          "code": "3241",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7Ig1p72rF5-office-engineer",
+          "url_hash": "01219e3992235a32c46ddb3a896f979d962328bfd53bc1de1de9aa8c94b81eab",
+          "title": "Office Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:26.512Z"
         }
       ]
     }
