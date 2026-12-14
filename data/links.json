@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3256,
+      "next_id": 3257,
       "links": [
         {
           "id": 1,
@@ -32554,6 +32554,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:28.492Z"
+        },
+        {
+          "id": 3256,
+          "code": "3256",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TcmhMv7mao-general-practitioner-gp",
+          "url_hash": "012bb3f4dac7ddd3a06975fc6efb36d8f980896c2d3da3a18c281109d281e716",
+          "title": "General Practitioner (GP)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:28.631Z"
         }
       ]
     }
