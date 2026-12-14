@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3307,
+      "next_id": 3308,
       "links": [
         {
           "id": 1,
@@ -33064,6 +33064,16 @@
           "title": "Sales Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T11:28:00.998Z"
+        },
+        {
+          "id": 3307,
+          "code": "3307",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/BzHSI1rZD4-senior-mechanic-light-vehicles-heavy-trucks",
+          "url_hash": "7b15e1506c8aefa3053e95c8932ceabb4b26c7b767cde1e53aea9c672ad2679e",
+          "title": "Senior Mechanic (Light Vehicles & Heavy Trucks)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T11:28:01.151Z"
         }
       ]
     }
