@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3292,
+      "next_id": 3293,
       "links": [
         {
           "id": 1,
@@ -32914,6 +32914,16 @@
           "title": "Marketing & Business Development Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:46.657Z"
+        },
+        {
+          "id": 3292,
+          "code": "3292",
+          "business": "kbjobs",
+          "url": "http://mcdo97.org.et/",
+          "url_hash": "e5c501532ef8b1c28feb91bac462dd6801e8c2d2aacea236a923479c4cee6072",
+          "title": "TERMS OF REFERENCE (ToR)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T10:19:21.036Z"
         }
       ]
     }
