@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3374,
+      "next_id": 3375,
       "links": [
         {
           "id": 1,
@@ -33734,6 +33734,16 @@
           "title": "Community Engagement and Early Warning Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T16:22:32.948Z"
+        },
+        {
+          "id": 3374,
+          "code": "3374",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Contested-Area-Ethiopia/Distribution-Supervisor_JR54110",
+          "url_hash": "74cff1a9318a1a3a6c2265dfa1a27e6d1884b7e086a5c3e3f16094f0305afa88",
+          "title": "Distribution Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T16:22:33.088Z"
         }
       ]
     }
