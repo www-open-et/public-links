@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3350,
+      "next_id": 3351,
       "links": [
         {
           "id": 1,
@@ -33494,6 +33494,16 @@
           "title": "Procurement and Logistics Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:44.810Z"
+        },
+        {
+          "id": 3350,
+          "code": "3350",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/myAuUR8Z3q-environmental-health-officer",
+          "url_hash": "a180e1c9b97ab41280d57b708fac460bc0e3be4cb897e84cb8e03cfedaffda24",
+          "title": "Environmental Health Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:44.956Z"
         }
       ]
     }
