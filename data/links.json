@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3321,
+      "next_id": 3322,
       "links": [
         {
           "id": 1,
@@ -33204,6 +33204,16 @@
           "title": "INVITATION TO BID (ITB) SUPPLY, DELIVERY AND INSTALLATION OF A MULTIFUNCTION COLOUR LASER PRINTER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T12:29:18.976Z"
+        },
+        {
+          "id": 3321,
+          "code": "3321",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GJFupLnvoP-lead-performance-reward-management-expert",
+          "url_hash": "71ba78cb4e510a4e77050916e9cc019770999c6d770e33a443818f12d8aadbc3",
+          "title": "Lead Performance & Reward Management Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T12:29:19.115Z"
         }
       ]
     }
