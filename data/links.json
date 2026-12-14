@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3274,
+      "next_id": 3275,
       "links": [
         {
           "id": 1,
@@ -32734,6 +32734,16 @@
           "title": "Senior Accountant (Manufacturing)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:44.091Z"
+        },
+        {
+          "id": 3274,
+          "code": "3274",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DFELYfyToJ-business-development-project-office-department-manager",
+          "url_hash": "3fa291ee9e8fff0649c1ed4160b2fac35b6c03d2885e3e10f85418474d8e0566",
+          "title": "Business Development & Project Office Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:44.232Z"
         }
       ]
     }
