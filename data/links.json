@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3254,
+      "next_id": 3255,
       "links": [
         {
           "id": 1,
@@ -32534,6 +32534,16 @@
           "title": "Senior HR Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:28.204Z"
+        },
+        {
+          "id": 3254,
+          "code": "3254",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/QvFWpNSe5a-junior-contract-engineer",
+          "url_hash": "b3695b71b8291573ad78a050634fd34c2db8ab370798c16c5079758c67203741",
+          "title": "Junior Contract Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:28.352Z"
         }
       ]
     }
