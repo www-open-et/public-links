@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3348,
+      "next_id": 3349,
       "links": [
         {
           "id": 1,
@@ -33474,6 +33474,16 @@
           "title": "Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:44.511Z"
+        },
+        {
+          "id": 3348,
+          "code": "3348",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hcWkZUDUUf-hr-and-admin-assistant",
+          "url_hash": "ffc0af897f5e0349d546b5e2f1763b16d00a3d4c0b1deff9893f09af9c817bc0",
+          "title": "HR and Admin Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:44.666Z"
         }
       ]
     }
