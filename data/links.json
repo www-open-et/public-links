@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3372,
+      "next_id": 3373,
       "links": [
         {
           "id": 1,
@@ -33714,6 +33714,16 @@
           "title": "Head Chef",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T16:22:32.647Z"
+        },
+        {
+          "id": 3372,
+          "code": "3372",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/slLbITs4jV-store-keeper",
+          "url_hash": "b59a0d5f13622649257695a3ee895e36ec7aa10e1a103bea7b891f87c08049a4",
+          "title": "Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T16:22:32.801Z"
         }
       ]
     }
