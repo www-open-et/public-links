@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3304,
+      "next_id": 3305,
       "links": [
         {
           "id": 1,
@@ -33034,6 +33034,16 @@
           "title": "Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T10:19:22.751Z"
+        },
+        {
+          "id": 3304,
+          "code": "3304",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/timex-trading-p-l-c-5-job-vacancies-80cccaa6",
+          "url_hash": "cdad966fc5bd3d2b41ea8a923a77a9d5ae43d47da5b5255eb2232248cfb7bd0a",
+          "title": "TimeX Trading P.L.C – 5 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T11:28:00.708Z"
         }
       ]
     }
