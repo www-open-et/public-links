@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3263,
+      "next_id": 3264,
       "links": [
         {
           "id": 1,
@@ -32624,6 +32624,16 @@
           "title": "Sales Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:29.478Z"
+        },
+        {
+          "id": 3263,
+          "code": "3263",
+          "business": "kbjobs",
+          "url": "https://t.me/AmEluzai",
+          "url_hash": "ac3a417cc3dae452f22221fbbe35fb5168766223156fc134f5eff2c76b05d2c9",
+          "title": "CHINESE COOK (FEMALE)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:29.618Z"
         }
       ]
     }
