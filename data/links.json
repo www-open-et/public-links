@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3333,
+      "next_id": 3334,
       "links": [
         {
           "id": 1,
@@ -33324,6 +33324,16 @@
           "title": "29 Job Vacancies at Turk Gypsum PLC – Engineering, Manufacturing, Operations & Sales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:42.333Z"
+        },
+        {
+          "id": 3333,
+          "code": "3333",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/wegagen-bank-graduate-trainee-ifb-vacancy-2026-7dfece9f",
+          "url_hash": "1e113de532a3be7ed0b9418ce1e184264a8f58918baa668eaa6f524aa6b7f959",
+          "title": "Wegagen Bank Graduate Trainee – IFB Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:42.481Z"
         }
       ]
     }
