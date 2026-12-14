@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3331,
+      "next_id": 3332,
       "links": [
         {
           "id": 1,
@@ -33304,6 +33304,16 @@
           "title": "HR and Admin Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:42.037Z"
+        },
+        {
+          "id": 3331,
+          "code": "3331",
+          "business": "kbjobs",
+          "url": "https://covenanttradingplc.com/",
+          "url_hash": "56d8b76eb13344fd51d2848eefc6697c751808600ccd900ec4e718cf876f5867",
+          "title": "Senior Accountant (Cost Accounting)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:42.181Z"
         }
       ]
     }
