@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3266,
+      "next_id": 3267,
       "links": [
         {
           "id": 1,
@@ -32654,6 +32654,16 @@
           "title": "TERMS OF REFERENCE (ToR): CALL FOR FEMALE LEGAL INTERN",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:42.959Z"
+        },
+        {
+          "id": 3266,
+          "code": "3266",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1hxbYFt39B-senior-accountant",
+          "url_hash": "026ac58e0a8cde6e57f80bd2e287ac7d9f91657e4857827636517fba76734690",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:43.092Z"
         }
       ]
     }
