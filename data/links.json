@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3283,
+      "next_id": 3284,
       "links": [
         {
           "id": 1,
@@ -32824,6 +32824,16 @@
           "title": "Export Operations Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:45.364Z"
+        },
+        {
+          "id": 3283,
+          "code": "3283",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YozEnBeEBn-executive-assistant",
+          "url_hash": "bd8a961999055d755486d80b9516244bca0d0893fb875b47ed4694ea409f6091",
+          "title": "Executive Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:45.507Z"
         }
       ]
     }
