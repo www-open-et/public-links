@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3363,
+      "next_id": 3364,
       "links": [
         {
           "id": 1,
@@ -33624,6 +33624,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T14:39:24.571Z"
+        },
+        {
+          "id": 3363,
+          "code": "3363",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LT0G5oTuLM-senior-officer-security-operations-center-soc",
+          "url_hash": "1ebd89881b6d1ddec3579cd9d41511cfbc20331e1282e2ca3fcf188368dec4d4",
+          "title": "Senior Officer, Security Operations Center (SOC)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T14:39:24.719Z"
         }
       ]
     }
