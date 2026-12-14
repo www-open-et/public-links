@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3236,
+      "next_id": 3237,
       "links": [
         {
           "id": 1,
@@ -32354,6 +32354,16 @@
           "title": "Production Division Head – Steel Melting Plant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T07:06:31.000Z"
+        },
+        {
+          "id": 3236,
+          "code": "3236",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeWNFrGEViSEMwX22TaQSBraEhAUvffuav2_og9s4vVgIoQsw/viewform",
+          "url_hash": "7b0365f5d6e92a0773d5394bb58f0da0cffac67f4bdbd486644e55fe18c71018",
+          "title": "Portfolio Manager – WTC Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:25.759Z"
         }
       ]
     }
