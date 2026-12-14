@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3282,
+      "next_id": 3283,
       "links": [
         {
           "id": 1,
@@ -32814,6 +32814,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:45.222Z"
+        },
+        {
+          "id": 3282,
+          "code": "3282",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RmoFUs1qmt-export-operations-department-manager",
+          "url_hash": "0d9eb2aeefba5589d90598c32af37dc7d51b03c9e20dd4d4023b2b173a9381f9",
+          "title": "Export Operations Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:45.364Z"
         }
       ]
     }
