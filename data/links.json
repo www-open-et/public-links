@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3324,
+      "next_id": 3325,
       "links": [
         {
           "id": 1,
@@ -33234,6 +33234,16 @@
           "title": "Import and Logistics Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T12:29:19.408Z"
+        },
+        {
+          "id": 3324,
+          "code": "3324",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/leXt2YBLk9-senior-finance-manager",
+          "url_hash": "f2ed2bc24c80a35e078d7fa35d7346097b1b1df26afdc7ef758016c636958d1c",
+          "title": "Senior Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T12:29:19.553Z"
         }
       ]
     }
