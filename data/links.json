@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3368,
+      "next_id": 3369,
       "links": [
         {
           "id": 1,
@@ -33674,6 +33674,16 @@
           "title": "Junior Medical Radiology Technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T14:39:25.316Z"
+        },
+        {
+          "id": 3368,
+          "code": "3368",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5MTBnOciJp-meal-officer",
+          "url_hash": "9529ffad2e5ebf6df82109aaab89fbe76eaee2452e6a5163b7d1aaacf57a1eb2",
+          "title": "MEAL Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T16:22:32.204Z"
         }
       ]
     }
