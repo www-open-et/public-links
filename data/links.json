@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3322,
+      "next_id": 3323,
       "links": [
         {
           "id": 1,
@@ -33214,6 +33214,16 @@
           "title": "Lead Performance & Reward Management Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T12:29:19.115Z"
+        },
+        {
+          "id": 3322,
+          "code": "3322",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OfrDeHMaE9-environmental-health-officer",
+          "url_hash": "daa7fe1d494e3814119971365b77aef69644915a56435e36f1277270b88a91f8",
+          "title": "Environmental Health Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T12:29:19.260Z"
         }
       ]
     }
