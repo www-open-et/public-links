@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3257,
+      "next_id": 3258,
       "links": [
         {
           "id": 1,
@@ -32564,6 +32564,16 @@
           "title": "General Practitioner (GP)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:28.631Z"
+        },
+        {
+          "id": 3257,
+          "code": "3257",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XvzUc6s79Q-driver",
+          "url_hash": "7e827647a1e9ffd8570281ee6659b96d35f764d38a45ef3639be4d14d3f86e07",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:28.771Z"
         }
       ]
     }
