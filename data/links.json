@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3229,
+      "next_id": 3230,
       "links": [
         {
           "id": 1,
@@ -32284,6 +32284,16 @@
           "title": "Senior Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T07:06:30.006Z"
+        },
+        {
+          "id": 3229,
+          "code": "3229",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hj2x12Ap2B-senior-accountant",
+          "url_hash": "65b1ae0fd1511f5f57eadce93b6483d5ffb8cc0441c8f9a46c83feb2f6f2eceb",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T07:06:30.146Z"
         }
       ]
     }
