@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3360,
+      "next_id": 3361,
       "links": [
         {
           "id": 1,
@@ -33594,6 +33594,16 @@
           "title": "Project Officer – Multipurpose Cash Assistance (MPCA)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T14:39:24.118Z"
+        },
+        {
+          "id": 3360,
+          "code": "3360",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5EbRRQ5nd8-project-officer-multipurpose-cash-assistance-mpca",
+          "url_hash": "b04904996392377556da25ed2415125f0b8a12be9cecbb70d932c4c2a3fb3d1d",
+          "title": "Project Officer – Multipurpose Cash Assistance (MPCA)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T14:39:24.269Z"
         }
       ]
     }
