@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3364,
+      "next_id": 3365,
       "links": [
         {
           "id": 1,
@@ -33634,6 +33634,16 @@
           "title": "Senior Officer, Security Operations Center (SOC)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T14:39:24.719Z"
+        },
+        {
+          "id": 3364,
+          "code": "3364",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OYwu0C1705-sbc-and-gysi-advisor",
+          "url_hash": "052e2879a60661d01857d7887215c2cc2f21903e554e6bc578804e9314ac7513",
+          "title": "SBC and GYSI Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T14:39:24.864Z"
         }
       ]
     }
