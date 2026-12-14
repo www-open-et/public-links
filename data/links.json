@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3277,
+      "next_id": 3278,
       "links": [
         {
           "id": 1,
@@ -32764,6 +32764,16 @@
           "title": "Corporate Planning Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:44.515Z"
+        },
+        {
+          "id": 3277,
+          "code": "3277",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LQJyugbzx2-senior-accountant",
+          "url_hash": "c00fc72022b17da7a62bea6eb6dc44ab63792805a2245480088b6011732f30f0",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:44.658Z"
         }
       ]
     }
