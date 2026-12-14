@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3250,
+      "next_id": 3251,
       "links": [
         {
           "id": 1,
@@ -32494,6 +32494,16 @@
           "title": "CSO III – Accounts (For Batu Banking Center)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:27.633Z"
+        },
+        {
+          "id": 3250,
+          "code": "3250",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/M2hCjvdIsT-skilled-professional-welders-fitters-male",
+          "url_hash": "32d241b93dcaba111fc98253da090290050436082162b978348490960c139ae8",
+          "title": "Skilled Professional Welders - Fitters / (Male)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:27.775Z"
         }
       ]
     }
