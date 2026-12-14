@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3275,
+      "next_id": 3276,
       "links": [
         {
           "id": 1,
@@ -32744,6 +32744,16 @@
           "title": "Business Development & Project Office Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:44.232Z"
+        },
+        {
+          "id": 3275,
+          "code": "3275",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DJfplXZUy4-mechanic",
+          "url_hash": "ead9838ca6a2f63cb87c3b842fb8afada1503a7b696a532678661807b3963c30",
+          "title": "Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:44.372Z"
         }
       ]
     }
