@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3335,
+      "next_id": 3336,
       "links": [
         {
           "id": 1,
@@ -33344,6 +33344,16 @@
           "title": "Driver (Public 1 and Level 3)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:42.631Z"
+        },
+        {
+          "id": 3335,
+          "code": "3335",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1i0zdVjQDZ-senior-accountant-cost-accounting",
+          "url_hash": "9044e22fb6b6b688b1e743786ba92737677f367361f3adfcd7f530864aad9d5c",
+          "title": "Senior Accountant (Cost Accounting)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:42.773Z"
         }
       ]
     }
