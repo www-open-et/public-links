@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3302,
+      "next_id": 3303,
       "links": [
         {
           "id": 1,
@@ -33014,6 +33014,16 @@
           "title": "TERMS OF REFERENCE (ToR)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T10:19:22.419Z"
+        },
+        {
+          "id": 3302,
+          "code": "3302",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ssYQTDmbKs-purchaser-procurement-officer",
+          "url_hash": "a7eadd3225f5860f5f37c4cc7243299887b623501ec993a833f5f26e2ab93f1b",
+          "title": "Purchaser (Procurement Officer)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T10:19:22.560Z"
         }
       ]
     }
