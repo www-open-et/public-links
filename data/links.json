@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3347,
+      "next_id": 3348,
       "links": [
         {
           "id": 1,
@@ -33464,6 +33464,16 @@
           "title": "Consultancy Service for Training Facilitation on Human Rights Protection and Access to Justice durin",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:44.365Z"
+        },
+        {
+          "id": 3347,
+          "code": "3347",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dMbo6Hqpgk-nurse",
+          "url_hash": "ed98f9b48708d6af93323e860fc1d0800a2a8541e00e5bf5ce26fbd92ae948b1",
+          "title": "Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:44.511Z"
         }
       ]
     }
