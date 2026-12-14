@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3228,
+      "next_id": 3229,
       "links": [
         {
           "id": 1,
@@ -32274,6 +32274,16 @@
           "title": "Senior Outdoor Sales Executive – Water Filter Products",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T07:06:29.865Z"
+        },
+        {
+          "id": 3228,
+          "code": "3228",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XcWkcKWPvS-senior-finance-manager",
+          "url_hash": "dca7efa260b36e11d6fdfd2cf5a7cdbbd28c9f2f4c5f2e72b51d15f890143259",
+          "title": "Senior Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T07:06:30.006Z"
         }
       ]
     }
