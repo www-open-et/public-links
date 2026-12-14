@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3281,
+      "next_id": 3282,
       "links": [
         {
           "id": 1,
@@ -32804,6 +32804,16 @@
           "title": "Cash Register Machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:45.082Z"
+        },
+        {
+          "id": 3281,
+          "code": "3281",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PmcdvUR8KT-junior-accountant",
+          "url_hash": "142056bf1758540c14e8f7af6606dcbf19d337be3cfb5443ba4993fb43e35851",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:45.222Z"
         }
       ]
     }
