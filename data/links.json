@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3225,
+      "next_id": 3226,
       "links": [
         {
           "id": 1,
@@ -32244,6 +32244,16 @@
           "title": "CALL FOR CONSULTANCY SERVICES",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T07:06:29.439Z"
+        },
+        {
+          "id": 3225,
+          "code": "3225",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Mjly1L3VGr-sales-executive-field-sales-software",
+          "url_hash": "f7c8ba5513144faa20b8e91c52bb8f6ed0123b798b1c948ed639c7f4bb8fa374",
+          "title": "Sales Executive – Field Sales (Software)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T07:06:29.575Z"
         }
       ]
     }
