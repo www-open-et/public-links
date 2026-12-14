@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3376,
+      "next_id": 3377,
       "links": [
         {
           "id": 1,
@@ -33754,6 +33754,16 @@
           "title": "MEAL Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T16:22:33.237Z"
+        },
+        {
+          "id": 3376,
+          "code": "3376",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Contested-Area-Ethiopia/Storekeeper_JR54111",
+          "url_hash": "8cdb170cfe6f3a4a9fd0b09fd78f2db9c5ab3c006aeac74a2188559340c189c5",
+          "title": "Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T16:22:33.381Z"
         }
       ]
     }
