@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3223,
+      "next_id": 3224,
       "links": [
         {
           "id": 1,
@@ -32224,6 +32224,16 @@
           "title": "Building Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T07:06:29.156Z"
+        },
+        {
+          "id": 3223,
+          "code": "3223",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Fm5lTz6z8X-branch-manager",
+          "url_hash": "3422186a2d0a2d3eb598a26d83ee013303d1b725c22669138b1b6fd456e85a1c",
+          "title": "Branch Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T07:06:29.294Z"
         }
       ]
     }
