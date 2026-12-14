@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3294,
+      "next_id": 3295,
       "links": [
         {
           "id": 1,
@@ -32934,6 +32934,16 @@
           "title": "Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T10:19:21.179Z"
+        },
+        {
+          "id": 3294,
+          "code": "3294",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/awash-insurance-10-job-vacancies-2026-38dcbc53",
+          "url_hash": "4420163345c02ce7261089bde36e625e8f6bbf3b8c69cc60f3415761b95de218",
+          "title": "Awash Insurance – 10 Job Vacancies | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T10:19:21.409Z"
         }
       ]
     }
