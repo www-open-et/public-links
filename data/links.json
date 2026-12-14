@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3279,
+      "next_id": 3280,
       "links": [
         {
           "id": 1,
@@ -32784,6 +32784,16 @@
           "title": "Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:44.796Z"
+        },
+        {
+          "id": 3279,
+          "code": "3279",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MSMBKrpFUW-import-and-sales-department-manager",
+          "url_hash": "d2408f4a8100e99635329682d0be9debea85588393a3cb9802652b1c76c9123c",
+          "title": "Import and Sales Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:44.946Z"
         }
       ]
     }
