@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3378,
+      "next_id": 3379,
       "links": [
         {
           "id": 1,
@@ -33774,6 +33774,16 @@
           "title": "COOP Bank 8 Banking, IT and Management Job Vacancies in Ethiopia – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T16:51:31.528Z"
+        },
+        {
+          "id": 3378,
+          "code": "3378",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/coop-bank-8-banking-it-and-management-job-vacancies-in-ethiopia-2026-526e40e9",
+          "url_hash": "6a1cbbe965ac9d76281cd9289dcb00a4f38052ffdb9e7607b57b102af01992c4",
+          "title": "COOP Bank 8 Banking, IT and Management Job Vacancies in Ethiopia – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T16:51:31.674Z"
         }
       ]
     }
