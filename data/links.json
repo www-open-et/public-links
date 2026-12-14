@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3285,
+      "next_id": 3286,
       "links": [
         {
           "id": 1,
@@ -32844,6 +32844,16 @@
           "title": "Executive Secretary to the Plant Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:45.650Z"
+        },
+        {
+          "id": 3285,
+          "code": "3285",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/k4Us4t0wQW-4-project-sales-representative",
+          "url_hash": "5199767ab82eeb4054e48383756f4e23c666e637fb7c076fdcc65a7af8a3e9c6",
+          "title": "4.\tProject Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:45.796Z"
         }
       ]
     }
