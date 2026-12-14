@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3323,
+      "next_id": 3324,
       "links": [
         {
           "id": 1,
@@ -33224,6 +33224,16 @@
           "title": "Environmental Health Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T12:29:19.260Z"
+        },
+        {
+          "id": 3323,
+          "code": "3323",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YXhMZRh1iD-import-and-logistics-coordinator",
+          "url_hash": "ae265a5e1a8e7549d87854e284c8e38bbf56d70df19326089b809e720ed82363",
+          "title": "Import and Logistics Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T12:29:19.408Z"
         }
       ]
     }
