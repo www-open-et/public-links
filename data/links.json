@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3239,
+      "next_id": 3240,
       "links": [
         {
           "id": 1,
@@ -32384,6 +32384,16 @@
           "title": "Senior Bid Organizer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:26.083Z"
+        },
+        {
+          "id": 3239,
+          "code": "3239",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6YjorzTTBV-vawg-response-officer",
+          "url_hash": "e5c3957edfb255067e92ac199437af0ef141bf70fb2823b7d2c0f804e8bbb60e",
+          "title": "VAWG Response Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:26.224Z"
         }
       ]
     }
