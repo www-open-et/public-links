@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3268,
+      "next_id": 3269,
       "links": [
         {
           "id": 1,
@@ -32674,6 +32674,16 @@
           "title": "HR and Facility Service Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:43.232Z"
+        },
+        {
+          "id": 3268,
+          "code": "3268",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3M4WoZyski-operations-manager",
+          "url_hash": "afe4c8159d2f0e0037ea2bdb40674b521e33484081cee06b0274ca2e284126c6",
+          "title": "Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:43.382Z"
         }
       ]
     }
