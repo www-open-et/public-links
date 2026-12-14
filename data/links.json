@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3316,
+      "next_id": 3317,
       "links": [
         {
           "id": 1,
@@ -33154,6 +33154,16 @@
           "title": "1.Pharmaceutical Import Salesperson",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T11:28:02.307Z"
+        },
+        {
+          "id": 3316,
+          "code": "3316",
+          "business": "kbjobs",
+          "url": "https://forms.gle/thy9H4uEx3SsWj3M6",
+          "url_hash": "b2d02cf2d5f988ffcf6ce8dd7779dd6a31280f58733f3bad30a67ad05884004c",
+          "title": "Senior Mechanic (Light Vehicles & Heavy Trucks)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T11:28:02.459Z"
         }
       ]
     }
