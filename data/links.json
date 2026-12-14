@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3362,
+      "next_id": 3363,
       "links": [
         {
           "id": 1,
@@ -33614,6 +33614,16 @@
           "title": "Senior Officer, IT Security Audit & Awareness",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T14:39:24.416Z"
+        },
+        {
+          "id": 3362,
+          "code": "3362",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JiCxZcg5dn-accountant",
+          "url_hash": "caaea28ca2ec6e44ab5f567c81253657573809c24475e64d510c68d2b36d8f39",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T14:39:24.571Z"
         }
       ]
     }
