@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3365,
+      "next_id": 3366,
       "links": [
         {
           "id": 1,
@@ -33644,6 +33644,16 @@
           "title": "SBC and GYSI Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T14:39:24.864Z"
+        },
+        {
+          "id": 3365,
+          "code": "3365",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/eMF1D0Fuf1-hatchery-cost-accountant",
+          "url_hash": "cc6b8c10237aac4e442af7ec605f95372a22d77a81a3aa0dc880dcfd2239d49d",
+          "title": "Hatchery Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T14:39:25.022Z"
         }
       ]
     }
