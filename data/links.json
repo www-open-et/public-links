@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3245,
+      "next_id": 3246,
       "links": [
         {
           "id": 1,
@@ -32444,6 +32444,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:26.937Z"
+        },
+        {
+          "id": 3245,
+          "code": "3245",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ERq3q4r3Z9-sales-consultant",
+          "url_hash": "d580e751a83e7b9f826c328c14964ba9a897b0951201da6f50e613ebf906d236",
+          "title": "SALES CONSULTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:27.068Z"
         }
       ]
     }
