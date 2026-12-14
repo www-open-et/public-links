@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3267,
+      "next_id": 3268,
       "links": [
         {
           "id": 1,
@@ -32664,6 +32664,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:43.092Z"
+        },
+        {
+          "id": 3267,
+          "code": "3267",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1kbR3Ezrtd-hr-and-facility-service-officer",
+          "url_hash": "517b1d88ba1946945b513267bad8b7b5183807546778bd3b0da9769e2875bdd2",
+          "title": "HR and Facility Service Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:43.232Z"
         }
       ]
     }
