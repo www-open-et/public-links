@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3352,
+      "next_id": 3353,
       "links": [
         {
           "id": 1,
@@ -33514,6 +33514,16 @@
           "title": "School Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:45.091Z"
+        },
+        {
+          "id": 3352,
+          "code": "3352",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pnRcOL8XQH-site-coordinator-building-administration-officer",
+          "url_hash": "d95a85584e2270fa89f19da3958f233e1674081c0f597b57555cb3762cc20abf",
+          "title": "Site Coordinator Building Administration Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:45.240Z"
         }
       ]
     }
