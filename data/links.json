@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3356,
+      "next_id": 3357,
       "links": [
         {
           "id": 1,
@@ -33554,6 +33554,16 @@
           "title": "Senior IT Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:45.732Z"
+        },
+        {
+          "id": 3356,
+          "code": "3356",
+          "business": "kbjobs",
+          "url": "https://vacancy.wegagenbanksc.com.et:9090/vacancies",
+          "url_hash": "1c7d705b72ae036394659cb9aa7937848863b90ead5e8380365dcd6a6a7ecbcc",
+          "title": "Wegagen Bank Graduate Trainee – IFB Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:45.876Z"
         }
       ]
     }
