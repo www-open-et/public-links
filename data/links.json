@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3366,
+      "next_id": 3367,
       "links": [
         {
           "id": 1,
@@ -33654,6 +33654,16 @@
           "title": "Hatchery Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T14:39:25.022Z"
+        },
+        {
+          "id": 3366,
+          "code": "3366",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jxQwtzVkR0-finance-and-hr-assistant",
+          "url_hash": "fcbeb16be1783b3f22dd85bad0e2e6df2c50bb8cd7a2e057e70091d8527424b0",
+          "title": "FINANCE AND HR ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T14:39:25.171Z"
         }
       ]
     }
