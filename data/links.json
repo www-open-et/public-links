@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3221,
+      "next_id": 3222,
       "links": [
         {
           "id": 1,
@@ -32204,6 +32204,16 @@
           "title": "Data Coordinator / Construction Materials Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T07:06:28.869Z"
+        },
+        {
+          "id": 3221,
+          "code": "3221",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9gl4XmombR-technical-sales-engineer-water-filter-products",
+          "url_hash": "312bddf917d8d99f9ebf18e3b1f73e3222cd4688a746fce16f49ba33045210c4",
+          "title": "Technical Sales Engineer – Water Filter Products",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T07:06:29.012Z"
         }
       ]
     }
