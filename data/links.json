@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3338,
+      "next_id": 3339,
       "links": [
         {
           "id": 1,
@@ -33374,6 +33374,16 @@
           "title": "Health Officer (Clinical / Public Health Officer)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:43.060Z"
+        },
+        {
+          "id": 3338,
+          "code": "3338",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/CFnehocwvT-radio-airtime-and-broadcasting-services-to-foster-public-understanding-of-human-rights-safeguards-in-criminal-proceedings-with-special-emphasis-on-the-pre-trial-stage",
+          "url_hash": "e3f8cc3a40bb8cbae0d9194296de77f86b4204393dadc8d6f8479153ed8e340e",
+          "title": "Radio Airtime and Broadcasting Services to Foster Public Understanding of Human Rights Safeguards in",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:43.205Z"
         }
       ]
     }
