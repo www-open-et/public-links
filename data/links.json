@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3344,
+      "next_id": 3345,
       "links": [
         {
           "id": 1,
@@ -33434,6 +33434,16 @@
           "title": "Senior IT Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T13:37:43.937Z"
+        },
+        {
+          "id": 3344,
+          "code": "3344",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XZ8AsOTjTs-general-practitioner-gp",
+          "url_hash": "29d5b5c5506f5af2509bba60826454104aa1a012a16b25c409b63107e0ed3429",
+          "title": "General Practitioner (GP)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T13:37:44.076Z"
         }
       ]
     }
