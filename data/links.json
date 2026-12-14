@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3247,
+      "next_id": 3248,
       "links": [
         {
           "id": 1,
@@ -32464,6 +32464,16 @@
           "title": "Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:27.207Z"
+        },
+        {
+          "id": 3247,
+          "code": "3247",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HfZxYFDM90-senior-sales-consultant",
+          "url_hash": "791291fc463aece57d63d3f6a51061d8a7d417bb7fba0a81bcc411bbe04fb227",
+          "title": "SENIOR SALES CONSULTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:27.347Z"
         }
       ]
     }
