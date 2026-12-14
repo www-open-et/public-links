@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3303,
+      "next_id": 3304,
       "links": [
         {
           "id": 1,
@@ -33024,6 +33024,16 @@
           "title": "Purchaser (Procurement Officer)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T10:19:22.560Z"
+        },
+        {
+          "id": 3303,
+          "code": "3303",
+          "business": "kbjobs",
+          "url": "https://www.splash.org/",
+          "url_hash": "79993576f12ba5c21900a8bbf4a8462f1d131215c618ef5b294fec9e26089dc0",
+          "title": "Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T10:19:22.751Z"
         }
       ]
     }
