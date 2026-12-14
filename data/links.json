@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3287,
+      "next_id": 3288,
       "links": [
         {
           "id": 1,
@@ -32864,6 +32864,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T09:16:45.936Z"
+        },
+        {
+          "id": 3287,
+          "code": "3287",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kamvEWepfz-terms-of-reference-tor-call-for-female-legal-intern",
+          "url_hash": "2320032125b08417f1e682d372330b79299de93b2c20a2ae43e2343ddde15b01",
+          "title": "TERMS OF REFERENCE (ToR): CALL FOR FEMALE LEGAL INTERN",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T09:16:46.082Z"
         }
       ]
     }
