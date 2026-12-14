@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3251,
+      "next_id": 3252,
       "links": [
         {
           "id": 1,
@@ -32504,6 +32504,16 @@
           "title": "Skilled Professional Welders - Fitters / (Male)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:27.775Z"
+        },
+        {
+          "id": 3251,
+          "code": "3251",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Nehnsu6POO-vawg-response-officer",
+          "url_hash": "f431bff77631ebad15c748030829cdacdb5c2d53370cf2ee6dec30abc02e0afb",
+          "title": "VAWG Response Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:27.915Z"
         }
       ]
     }
