@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3361,
+      "next_id": 3362,
       "links": [
         {
           "id": 1,
@@ -33604,6 +33604,16 @@
           "title": "Project Officer – Multipurpose Cash Assistance (MPCA)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T14:39:24.269Z"
+        },
+        {
+          "id": 3361,
+          "code": "3361",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IeHa9S4SJk-senior-officer-it-security-audit-awareness",
+          "url_hash": "564c77b7c7092014a5fa52e4946327b08dd54ec6c016ab07b8ae934df4792589",
+          "title": "Senior Officer, IT Security Audit & Awareness",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T14:39:24.416Z"
         }
       ]
     }
