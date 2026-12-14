@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3370,
+      "next_id": 3371,
       "links": [
         {
           "id": 1,
@@ -33694,6 +33694,16 @@
           "title": "Community Engagement and Early Warning Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T16:22:32.352Z"
+        },
+        {
+          "id": 3370,
+          "code": "3370",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Jk5Mzo91lo-distribution-supervisor",
+          "url_hash": "ddb7ebace691012e7127c090777aaa963c3ef59e5cba8217da89490353807453",
+          "title": "Distribution Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T16:22:32.500Z"
         }
       ]
     }
