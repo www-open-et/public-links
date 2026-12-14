@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3300,
+      "next_id": 3301,
       "links": [
         {
           "id": 1,
@@ -32994,6 +32994,16 @@
           "title": "Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T10:19:22.135Z"
+        },
+        {
+          "id": 3300,
+          "code": "3300",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fMkg5OHKYT-central-triage-gp",
+          "url_hash": "eff56d130131514e992365738b26db578285429b6572de6abf5af70f1d14f2f5",
+          "title": "Central Triage GP",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T10:19:22.279Z"
         }
       ]
     }
