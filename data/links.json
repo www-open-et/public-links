@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3264,
+      "next_id": 3265,
       "links": [
         {
           "id": 1,
@@ -32634,6 +32634,16 @@
           "title": "CHINESE COOK (FEMALE)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T08:07:29.618Z"
+        },
+        {
+          "id": 3264,
+          "code": "3264",
+          "business": "kbjobs",
+          "url": "https://wtcaddis.com/apply",
+          "url_hash": "b5a0515b735fbe3c78ad79e76fd8bf1eb3e6e7b52875ef498187690cd809981c",
+          "title": "Portfolio Manager – WTC Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-14T08:07:29.761Z"
         }
       ]
     }
