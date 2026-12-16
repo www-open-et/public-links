@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3466,
+      "next_id": 3467,
       "links": [
         {
           "id": 1,
@@ -34654,6 +34654,16 @@
           "title": "Education in Emergency Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:17.234Z"
+        },
+        {
+          "id": 3466,
+          "code": "3466",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/opOgsD2cez-technical-assistant",
+          "url_hash": "1758dfce7aecb3493de90c3beae3c9f8ec1ab44a87a400a077d96524db0655f1",
+          "title": "Technical Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:17.397Z"
         }
       ]
     }
