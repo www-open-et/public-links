@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3595,
+      "next_id": 3596,
       "links": [
         {
           "id": 1,
@@ -35944,6 +35944,16 @@
           "title": "Business Development and Marketing Department Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T16:09:07.403Z"
+        },
+        {
+          "id": 3595,
+          "code": "3595",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/associate-field-officer-eed01c24",
+          "url_hash": "4127f52b8b88399858ee7ed882a76dfd92893e61617961906e87b61cab069d29",
+          "title": "Associate Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T17:32:40.223Z"
         }
       ]
     }
