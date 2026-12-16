@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3493,
+      "next_id": 3494,
       "links": [
         {
           "id": 1,
@@ -34924,6 +34924,16 @@
           "title": "Recruiter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T09:38:00.760Z"
+        },
+        {
+          "id": 3493,
+          "code": "3493",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dgLSWRvkLV-mmanager-business-development-and-resource-mobilization",
+          "url_hash": "4324ea41e9528e2e0182d1c0ec5136566e2d5699fcbf07178f38cddf9fc76ee0",
+          "title": "Manager, Business Development and Resource Mobilization",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T09:38:00.927Z"
         }
       ]
     }
