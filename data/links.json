@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3401,
+      "next_id": 3402,
       "links": [
         {
           "id": 1,
@@ -34004,6 +34004,16 @@
           "title": "Security Personnel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:40.639Z"
+        },
+        {
+          "id": 3401,
+          "code": "3401",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7z50LdV0nu-ehs-intern",
+          "url_hash": "740aef71a2ef7b150112d4ee9c452b9470b7e08601c28d8810d09af1a34fa64a",
+          "title": "EHS Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:40.974Z"
         }
       ]
     }
