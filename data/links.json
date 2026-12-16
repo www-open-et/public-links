@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3460,
+      "next_id": 3461,
       "links": [
         {
           "id": 1,
@@ -34594,6 +34594,16 @@
           "title": "Laboratory Technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:16.244Z"
+        },
+        {
+          "id": 3460,
+          "code": "3460",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hcUMJrSZoZ-job-title-marketing-sales-officer-ii",
+          "url_hash": "edb7bdaf29a117a1e665a18b4c1ee64f27244e5944649ff36b712bd68a8721be",
+          "title": "Job title\tMarketing & Sales Officer II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:16.418Z"
         }
       ]
     }
