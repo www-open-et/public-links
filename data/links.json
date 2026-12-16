@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3560,
+      "next_id": 3561,
       "links": [
         {
           "id": 1,
@@ -35594,6 +35594,16 @@
           "title": "Component Lead – Skills Development, Entrepreneurship and TVET for Women in Ethiopia (M/W)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:46.870Z"
+        },
+        {
+          "id": 3560,
+          "code": "3560",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Xk9jtrF4cd-auditor",
+          "url_hash": "4e31651dced8ed2cd8ea1a6867fe99b5b1ffbe50928b071a32b0ce833086a5fa",
+          "title": "Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:47.099Z"
         }
       ]
     }
