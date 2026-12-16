@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3457,
+      "next_id": 3458,
       "links": [
         {
           "id": 1,
@@ -34564,6 +34564,16 @@
           "title": "System and Network Officer / Junior IT Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:15.761Z"
+        },
+        {
+          "id": 3457,
+          "code": "3457",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/dU9VvJEaVJ-forklift-truck-operator",
+          "url_hash": "730af0495d20cf135ddd32427ec740b0ac0e9ce37404aefe5077c3e9525f1f1c",
+          "title": "Forklift Truck Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:15.924Z"
         }
       ]
     }
