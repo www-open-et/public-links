@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3545,
+      "next_id": 3546,
       "links": [
         {
           "id": 1,
@@ -35444,6 +35444,16 @@
           "title": "Auto-Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:15.973Z"
+        },
+        {
+          "id": 3545,
+          "code": "3545",
+          "business": "kbjobs",
+          "url": "https://forms.gle/79yyWVNi11d7uqDX9",
+          "url_hash": "a0e8cdac679fa77597ae3cef0096b2de6452cb0c0bbd646cc08e2098170522b5",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:16.122Z"
         }
       ]
     }
