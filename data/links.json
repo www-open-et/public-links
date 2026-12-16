@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3517,
+      "next_id": 3518,
       "links": [
         {
           "id": 1,
@@ -35164,6 +35164,16 @@
           "title": "ጁኒየር አካውንታንት (Junior Accountant)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T10:48:40.530Z"
+        },
+        {
+          "id": 3517,
+          "code": "3517",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/inSt3gHvrF-social-worker",
+          "url_hash": "9b5b3cda7a68d21c861fb5cea371627692c20fa540f0ffbfd2c175ba574097d8",
+          "title": "Social Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T10:48:40.698Z"
         }
       ]
     }
