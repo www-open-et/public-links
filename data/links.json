@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3447,
+      "next_id": 3448,
       "links": [
         {
           "id": 1,
@@ -34464,6 +34464,16 @@
           "title": "Senior Midwife (MCH /GYN Ward)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:14.123Z"
+        },
+        {
+          "id": 3447,
+          "code": "3447",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HLH6SQl4dq-front-desk-receptionist",
+          "url_hash": "7e03c6714ef1c8be9d9e72a48c3344f0de96a5356a77b256a0c305e893f52a4c",
+          "title": "Front Desk Receptionist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:14.287Z"
         }
       ]
     }
