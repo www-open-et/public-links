@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3497,
+      "next_id": 3498,
       "links": [
         {
           "id": 1,
@@ -34964,6 +34964,16 @@
           "title": "MENTAL HEALTH AND PSYCHOSOCIAL SUPPORT (MHPSS) OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T09:38:01.416Z"
+        },
+        {
+          "id": 3497,
+          "code": "3497",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gUba467xRt-engineering-team-leader",
+          "url_hash": "493f77350e9936030d70b3b1524db59ec8a02d0f8d33c523ced2a3bea61ab00d",
+          "title": "Engineering Team Leader",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T09:38:01.585Z"
         }
       ]
     }
