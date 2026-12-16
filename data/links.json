@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3427,
+      "next_id": 3428,
       "links": [
         {
           "id": 1,
@@ -34264,6 +34264,16 @@
           "title": "3D Printing and Orthotic professional",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:48.904Z"
+        },
+        {
+          "id": 3427,
+          "code": "3427",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/r25mktQVWC-cost-controller",
+          "url_hash": "046f1c90e26e101b2233df2311472e4f9d82ed5ddf6242d179c164ad8597e4c7",
+          "title": "Cost Controller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:49.202Z"
         }
       ]
     }
