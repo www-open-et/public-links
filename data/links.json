@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3474,
+      "next_id": 3475,
       "links": [
         {
           "id": 1,
@@ -34734,6 +34734,16 @@
           "title": "Child Protection and Gender Based Violence Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:18.608Z"
+        },
+        {
+          "id": 3474,
+          "code": "3474",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Gazgibla-Ethiopia/Education-in-Emergency-Officer_JR54683",
+          "url_hash": "e62c45be2407955e3d672abdf8acf003872e566b67ddf51de14966059aed8987",
+          "title": "Education in Emergency Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:18.772Z"
         }
       ]
     }
