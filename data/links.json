@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3433,
+      "next_id": 3434,
       "links": [
         {
           "id": 1,
@@ -34324,6 +34324,16 @@
           "title": "EHS Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:50.917Z"
+        },
+        {
+          "id": 3433,
+          "code": "3433",
+          "business": "kbjobs",
+          "url": "https://hris.ehrc.org/Vacancies/VacancyDetails/66ca66b1-b65a-4ab9-a7ae-95633e5c53dc",
+          "url_hash": "a1e3192868c0e2f73460f2199ec2fd563fe899b557c860a638407c676861c35a",
+          "title": "Senior Finance and Admin Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:51.179Z"
         }
       ]
     }
