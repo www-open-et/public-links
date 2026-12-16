@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3582,
+      "next_id": 3583,
       "links": [
         {
           "id": 1,
@@ -35814,6 +35814,16 @@
           "title": "NURSING ACTIVITY MANAGER OUTREACH-KOREM",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:52.536Z"
+        },
+        {
+          "id": 3582,
+          "code": "3582",
+          "business": "kbjobs",
+          "url": "https://hrharbu.et/applicant/jobs.php",
+          "url_hash": "3b7d40ea05ab6862cf0355d6736d200e8a99ad166e0e4297ab2d1998ef9118dc",
+          "title": "Harbu Microfinance Institution 13 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:53.118Z"
         }
       ]
     }
