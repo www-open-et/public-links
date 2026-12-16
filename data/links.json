@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3428,
+      "next_id": 3429,
       "links": [
         {
           "id": 1,
@@ -34274,6 +34274,16 @@
           "title": "Cost Controller",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:49.202Z"
+        },
+        {
+          "id": 3428,
+          "code": "3428",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rC51V18YCo-radiology-technologist-radiographer",
+          "url_hash": "0b3bc3c69af048b9393a1dc0644b27f88dcdd2e8f6c5acde27b0db49418f692e",
+          "title": "Radiology Technologist / Radiographer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:49.476Z"
         }
       ]
     }
