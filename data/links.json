@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3556,
+      "next_id": 3557,
       "links": [
         {
           "id": 1,
@@ -35554,6 +35554,16 @@
           "title": "Laundry Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:45.589Z"
+        },
+        {
+          "id": 3556,
+          "code": "3556",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KgAl0NhliU-placement-officer",
+          "url_hash": "a6f428086c191f0774809dc7c19ffd1ba133e2ec528fdb3b73c27c582829e89f",
+          "title": "Placement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:45.869Z"
         }
       ]
     }
