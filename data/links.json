@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3445,
+      "next_id": 3446,
       "links": [
         {
           "id": 1,
@@ -34444,6 +34444,16 @@
           "title": "Junior Attorney, Litigation for Addis Ababa, Head Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:13.800Z"
+        },
+        {
+          "id": 3445,
+          "code": "3445",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5JzOUgNMYR-junior-human-resource-officer",
+          "url_hash": "7db070ab73f4bf8d5e0b8e604257a83b14e4eb13e0321e16ae563603b386feb1",
+          "title": "Junior Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:13.976Z"
         }
       ]
     }
