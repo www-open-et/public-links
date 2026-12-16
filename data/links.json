@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3543,
+      "next_id": 3544,
       "links": [
         {
           "id": 1,
@@ -35424,6 +35424,16 @@
           "title": "Component Lead - Financial Inclusion and Access to Finance for women-led MSMEs in Ethiopia. (M/W)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:15.639Z"
+        },
+        {
+          "id": 3543,
+          "code": "3543",
+          "business": "kbjobs",
+          "url": "https://expertise-france.gestmax.fr/_expertise_france/public_files/component-lead-access-to-finance-wee-eth-v3.pdf",
+          "url_hash": "311f01a228c08ba2058aa5b10c4646f7e9abefb0abd6b102b97a014fcb3ff4ba",
+          "title": "Component Lead - Financial Inclusion and Access to Finance for women-led MSMEs in Ethiopia. (M/W)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:15.806Z"
         }
       ]
     }
