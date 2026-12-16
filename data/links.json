@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3535,
+      "next_id": 3536,
       "links": [
         {
           "id": 1,
@@ -35344,6 +35344,16 @@
           "title": "Sales and Marketing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:14.307Z"
+        },
+        {
+          "id": 3535,
+          "code": "3535",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/d9CuUCYVQi-deputy-general-manager-operations-commercial",
+          "url_hash": "86fb002a165bdde9dd671e090582c05972bb990ebfedfb8d97206cd3acab91bd",
+          "title": "Deputy General Manager – Operations & Commercial",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:14.475Z"
         }
       ]
     }
