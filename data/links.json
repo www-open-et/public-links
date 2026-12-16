@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3381,
+      "next_id": 3382,
       "links": [
         {
           "id": 1,
@@ -33804,6 +33804,16 @@
           "title": "Field Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:36.222Z"
+        },
+        {
+          "id": 3381,
+          "code": "3381",
+          "business": "kbjobs",
+          "url": "https://careers.britishcouncil.org/careers?start=0&location=Ethiopia&sort_by=distance&filter_include_remote=1",
+          "url_hash": "fcccec5b3025c5ebfd322233635bfc55802a37f3c630f4ccfedfa7430dbfcf31",
+          "title": "British Council – 3 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:36.524Z"
         }
       ]
     }
