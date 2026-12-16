@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3531,
+      "next_id": 3532,
       "links": [
         {
           "id": 1,
@@ -35304,6 +35304,16 @@
           "title": "Senior Tax Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:13.637Z"
+        },
+        {
+          "id": 3531,
+          "code": "3531",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TfXFCtv2AU-admin-assistantsecretary-female-only",
+          "url_hash": "64e0bc2b726d7814207c31960752595b3983af052151f90d724248110f56d1e5",
+          "title": "Admin Assistant/Secretary (Female Only)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:13.805Z"
         }
       ]
     }
