@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3388,
+      "next_id": 3389,
       "links": [
         {
           "id": 1,
@@ -33874,6 +33874,16 @@
           "title": "Hibret Bank – 8 Job Vacancies | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:37.613Z"
+        },
+        {
+          "id": 3388,
+          "code": "3388",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/junior-officers-ethiopian-capital-market-authority-25-positions-b0777353",
+          "url_hash": "cedf5cf1d77c7a3b47035f2bfb42d0122be9b0e4c7425625ce19ff4c73b69940",
+          "title": "Junior Officers – Ethiopian Capital Market Authority (25 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:37.785Z"
         }
       ]
     }
