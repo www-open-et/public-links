@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3506,
+      "next_id": 3507,
       "links": [
         {
           "id": 1,
@@ -35054,6 +35054,16 @@
           "title": "Call for Consultancy Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T10:48:38.637Z"
+        },
+        {
+          "id": 3506,
+          "code": "3506",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ayat-share-company-job-vacancies-in-ethiopia-december-2026-275bbb53",
+          "url_hash": "2aeab27ca7ddeee4411fbd0520dbc137572c53e144933deef63d3ddefb32805b",
+          "title": "Ayat Share Company Job Vacancies in Ethiopia | December 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T10:48:38.807Z"
         }
       ]
     }
