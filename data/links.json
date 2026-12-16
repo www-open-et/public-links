@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3402,
+      "next_id": 3403,
       "links": [
         {
           "id": 1,
@@ -34014,6 +34014,16 @@
           "title": "EHS Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:40.974Z"
+        },
+        {
+          "id": 3402,
+          "code": "3402",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8zOlwmMSyB-tvet-trainer-for-marketing-and-sales-management",
+          "url_hash": "110bae2cbf2958b261d81e0dd8bfa0728d8fbb28b0e72b75bd904005711af64e",
+          "title": "TVET Trainer for: Marketing and Sales Management",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:41.277Z"
         }
       ]
     }
