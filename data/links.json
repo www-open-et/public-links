@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3591,
+      "next_id": 3592,
       "links": [
         {
           "id": 1,
@@ -35904,6 +35904,16 @@
           "title": "Account Executives",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T16:09:03.864Z"
+        },
+        {
+          "id": 3591,
+          "code": "3591",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/COiW0adpWi-business-development-and-marketing-department-head",
+          "url_hash": "f85d0adeb8530dc147321473be7e5fa39ce0e37bdbe57def36be8078d56cc54d",
+          "title": "Business Development and Marketing Department Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T16:09:04.294Z"
         }
       ]
     }
