@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3408,
+      "next_id": 3409,
       "links": [
         {
           "id": 1,
@@ -34074,6 +34074,16 @@
           "title": "Director, Resource and Channel Management (Operations)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:42.991Z"
+        },
+        {
+          "id": 3408,
+          "code": "3408",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NUoocjV4Qt-field-officer",
+          "url_hash": "40482603491a7c44ccc2e941aa69b9ff26f974ba02f2b526e8376393020672c9",
+          "title": "Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:43.282Z"
         }
       ]
     }
