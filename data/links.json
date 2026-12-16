@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3462,
+      "next_id": 3463,
       "links": [
         {
           "id": 1,
@@ -34614,6 +34614,16 @@
           "title": "Production Forman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:16.581Z"
+        },
+        {
+          "id": 3462,
+          "code": "3462",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jEnEUoSwIx-senior-sales-and-marketing-officer",
+          "url_hash": "92b7321a6ad885b879e983fda261aca0b54a2278c274925b6fc14fd41d247239",
+          "title": "Senior Sales and Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:16.744Z"
         }
       ]
     }
