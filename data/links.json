@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3443,
+      "next_id": 3444,
       "links": [
         {
           "id": 1,
@@ -34424,6 +34424,16 @@
           "title": "Anesthetist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:13.471Z"
+        },
+        {
+          "id": 3443,
+          "code": "3443",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4W8FFQdq0k-finance-department-head",
+          "url_hash": "3c5a85fb58e6bd2abbe2229716fb9dc9db2ab17767a0e244ab99584a9bf6461a",
+          "title": "Finance Department Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:13.636Z"
         }
       ]
     }
