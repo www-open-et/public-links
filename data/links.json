@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3502,
+      "next_id": 3503,
       "links": [
         {
           "id": 1,
@@ -35014,6 +35014,16 @@
           "title": "Store Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T09:38:02.252Z"
+        },
+        {
+          "id": 3502,
+          "code": "3502",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wxGsxKym8o-liaison-officer",
+          "url_hash": "8c29acfbe1af6c8a9642c1d29d8597ddac5cd8fb9d7e4ef6aba84129e55cadb4",
+          "title": "Liaison Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T09:38:02.418Z"
         }
       ]
     }
