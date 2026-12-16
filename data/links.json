@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3505,
+      "next_id": 3506,
       "links": [
         {
           "id": 1,
@@ -35044,6 +35044,16 @@
           "title": "Multiple Banking, Legal, IT and Management Jobs in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T10:48:38.461Z"
+        },
+        {
+          "id": 3505,
+          "code": "3505",
+          "business": "kbjobs",
+          "url": "https://drive.google.com/file/d/1qyBpiUrobQBi1FY_PmIlUtnIsdtemQf4/view?usp=sharing",
+          "url_hash": "73addcda4453eb92166df833d5496390f684049d1e5afe19d70e1a5f5354b628",
+          "title": "Call for Consultancy Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T10:48:38.637Z"
         }
       ]
     }
