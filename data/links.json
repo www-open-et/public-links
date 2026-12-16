@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3405,
+      "next_id": 3406,
       "links": [
         {
           "id": 1,
@@ -34044,6 +34044,16 @@
           "title": "Senior Supply Chain & Logistics Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:41.982Z"
+        },
+        {
+          "id": 3405,
+          "code": "3405",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/EhcsziLTBc-sale",
+          "url_hash": "d3ce799ec93b4f94bfc4d273e2ec9c6502c3242ac07b12a1f3b9616cc7e9b6fd",
+          "title": "Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:42.328Z"
         }
       ]
     }
