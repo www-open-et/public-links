@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3492,
+      "next_id": 3493,
       "links": [
         {
           "id": 1,
@@ -34914,6 +34914,16 @@
           "title": "Purchaser",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T09:38:00.591Z"
+        },
+        {
+          "id": 3492,
+          "code": "3492",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/b4UNJbNm3X-recruiter",
+          "url_hash": "8d951f0ecd0f9eec909843e936ab949ee97576964ff6c61e15df9eebe2230a33",
+          "title": "Recruiter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T09:38:00.760Z"
         }
       ]
     }
