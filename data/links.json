@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3413,
+      "next_id": 3414,
       "links": [
         {
           "id": 1,
@@ -34124,6 +34124,16 @@
           "title": "Accountant & Office Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:44.522Z"
+        },
+        {
+          "id": 3413,
+          "code": "3413",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/W8zmqgQqn2-cashiers",
+          "url_hash": "04518e58e42d0920543c6acb3a99a783eed6106a798d3790f1112d2fb734c9cb",
+          "title": "Cashiers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:44.801Z"
         }
       ]
     }
