@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3410,
+      "next_id": 3411,
       "links": [
         {
           "id": 1,
@@ -34094,6 +34094,16 @@
           "title": "Quality Assurance Lead (Bishoftu)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:43.571Z"
+        },
+        {
+          "id": 3410,
+          "code": "3410",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ORUlGTKJi9-junior-secretaries",
+          "url_hash": "132fdd8b019abf74a5c370c8e9283f60d3fd74c418f61e653a7cf769f3f7cc5c",
+          "title": "Junior Secretaries",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:43.859Z"
         }
       ]
     }
