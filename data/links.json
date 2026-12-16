@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3382,
+      "next_id": 3383,
       "links": [
         {
           "id": 1,
@@ -33814,6 +33814,16 @@
           "title": "British Council – 3 Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:36.524Z"
+        },
+        {
+          "id": 3382,
+          "code": "3382",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/assistant-hr-manager-dd9d210e",
+          "url_hash": "7df3419ca28192a88192b5895cd88773ed31712da9a2ca45e80ce36ba918cf5c",
+          "title": "Assistant HR Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:36.699Z"
         }
       ]
     }
