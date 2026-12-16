@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3519,
+      "next_id": 3520,
       "links": [
         {
           "id": 1,
@@ -35184,6 +35184,16 @@
           "title": "City Operations Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T10:48:40.865Z"
+        },
+        {
+          "id": 3519,
+          "code": "3519",
+          "business": "kbjobs",
+          "url": "https://tinyurl.com/tamra-communication",
+          "url_hash": "50a3e0a4b57b43228dae6491baa736fba1ad365a60e32fcf0d45cd12690c4f93",
+          "title": "Communications Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T10:48:41.031Z"
         }
       ]
     }
