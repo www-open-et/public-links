@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3418,
+      "next_id": 3419,
       "links": [
         {
           "id": 1,
@@ -34174,6 +34174,16 @@
           "title": "Senior Secretaries",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:46.060Z"
+        },
+        {
+          "id": 3418,
+          "code": "3418",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gnvtmbkFNN-storekeeper-store",
+          "url_hash": "2c615b55b11e0c56b14c71fbbce79db48c5772aa4fc46a2ad53805b504e0c093",
+          "title": "Storekeeper (Store)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:46.383Z"
         }
       ]
     }
