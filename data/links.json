@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3452,
+      "next_id": 3453,
       "links": [
         {
           "id": 1,
@@ -34514,6 +34514,16 @@
           "title": "Market-Audit Data Collectors",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:14.938Z"
+        },
+        {
+          "id": 3452,
+          "code": "3452",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PDWCvau4RL-executive-assistance",
+          "url_hash": "77f55973dc031c4284024f0bb29f35df25b470636c6f2f1ed5eca7bd4c9e4e80",
+          "title": "Executive Assistance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:15.103Z"
         }
       ]
     }
