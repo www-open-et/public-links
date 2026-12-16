@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3403,
+      "next_id": 3404,
       "links": [
         {
           "id": 1,
@@ -34024,6 +34024,16 @@
           "title": "TVET Trainer for: Marketing and Sales Management",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:41.277Z"
+        },
+        {
+          "id": 3403,
+          "code": "3403",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DB9t6UcNpW-liaison-officer-affairs-executive",
+          "url_hash": "41bb7c13ed5c9f2f084b8806fea71dcccfde0281354a67d2b8d0f9a3a0bd788a",
+          "title": "Liaison Officer (Affairs Executive)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:41.605Z"
         }
       ]
     }
