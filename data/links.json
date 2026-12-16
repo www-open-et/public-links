@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3397,
+      "next_id": 3398,
       "links": [
         {
           "id": 1,
@@ -33964,6 +33964,16 @@
           "title": "Senior Marketing and Communications Officer II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:39.504Z"
+        },
+        {
+          "id": 3397,
+          "code": "3397",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/44WMQyRhtR-senior-accountant",
+          "url_hash": "94ce503744d4313badf83af6bb45280aa1c095151c4dcab5524e0e312bc44a62",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:39.707Z"
         }
       ]
     }
