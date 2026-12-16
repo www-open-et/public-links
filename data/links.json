@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3446,
+      "next_id": 3447,
       "links": [
         {
           "id": 1,
@@ -34454,6 +34454,16 @@
           "title": "Junior Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:13.976Z"
+        },
+        {
+          "id": 3446,
+          "code": "3446",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/C4EfG298FF-senior-midwife-mch-gyn-ward",
+          "url_hash": "b1f7523fa9dc1cde8aa21911e0621d676760bad8beb51f0f7214a36a0b77746d",
+          "title": "Senior Midwife (MCH /GYN Ward)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:14.123Z"
         }
       ]
     }
