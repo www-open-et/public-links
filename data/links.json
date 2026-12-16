@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3588,
+      "next_id": 3589,
       "links": [
         {
           "id": 1,
@@ -35874,6 +35874,16 @@
           "title": "Ethio-Djibouti Railway Job Vacancy 2026 – 102 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T16:09:03.221Z"
+        },
+        {
+          "id": 3588,
+          "code": "3588",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ethio-djibouti-railway-job-vacancy-2026-102-positions-f20f7794",
+          "url_hash": "27ffaa383cb7bbb150167b21968c7fa22f121c4f8e59275d67f82729da5d8569",
+          "title": "Ethio-Djibouti Railway Job Vacancy 2026 – 102 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T16:09:03.452Z"
         }
       ]
     }
