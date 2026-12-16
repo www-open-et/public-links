@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3398,
+      "next_id": 3399,
       "links": [
         {
           "id": 1,
@@ -33974,6 +33974,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:39.707Z"
+        },
+        {
+          "id": 3398,
+          "code": "3398",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4HF9j79qaS-housekeeping-staff-attendants",
+          "url_hash": "d7e5b172161a5c2c2ff41c161261efba1b207cb6ecae5677b690c9da8d895898",
+          "title": "Housekeeping Staff / Attendants",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:40.029Z"
         }
       ]
     }
