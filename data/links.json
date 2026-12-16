@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3499,
+      "next_id": 3500,
       "links": [
         {
           "id": 1,
@@ -34984,6 +34984,16 @@
           "title": "INVITATION TO BID (ITB) Procurement and Supply of Coffee Seeds, Farm and Nursery Tools, and Solar-Po",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T09:38:01.762Z"
+        },
+        {
+          "id": 3499,
+          "code": "3499",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ktjEjDcJoT-cashier",
+          "url_hash": "5393dd99ef852b1e85bc1d8339cb37e4165fcce9fc374de56c6bb69246890109",
+          "title": "Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T09:38:01.934Z"
         }
       ]
     }
