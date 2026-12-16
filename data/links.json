@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3587,
+      "next_id": 3588,
       "links": [
         {
           "id": 1,
@@ -35864,6 +35864,16 @@
           "title": "Laboratory Technical Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T16:09:02.953Z"
+        },
+        {
+          "id": 3587,
+          "code": "3587",
+          "business": "kbjobs",
+          "url": "https://edrsc.com/vacancies",
+          "url_hash": "532e54cf209304924330972eb5b896ac3f3d74da0746943b6ce866c64429e26f",
+          "title": "Ethio-Djibouti Railway Job Vacancy 2026 – 102 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T16:09:03.221Z"
         }
       ]
     }
