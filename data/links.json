@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3571,
+      "next_id": 3572,
       "links": [
         {
           "id": 1,
@@ -35704,6 +35704,16 @@
           "title": "CALL FOR CONSULTANCY: MID-TERM EVALUATION – MABQAT PROGRAM",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:49.638Z"
+        },
+        {
+          "id": 3571,
+          "code": "3571",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/q3Hb0NvG9J-senior-network-engineering-officer",
+          "url_hash": "23b5e9bcd50bf404bd6fcedec9abd71afdfed0fb556db53e7fa48f8fd028ad25",
+          "title": "Senior Network Engineering Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:49.857Z"
         }
       ]
     }
