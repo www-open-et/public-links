@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3566,
+      "next_id": 3567,
       "links": [
         {
           "id": 1,
@@ -35654,6 +35654,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:48.495Z"
+        },
+        {
+          "id": 3566,
+          "code": "3566",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/j787J88bQd-corporate-finance-manager-advisory-services",
+          "url_hash": "6aebf0793f85be9d3b35baaddc129d49b146c91c8c2f0b7b3f128c40c7ed5a21",
+          "title": "Corporate Finance Manager-Advisory Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:48.717Z"
         }
       ]
     }
