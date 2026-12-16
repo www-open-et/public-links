@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3441,
+      "next_id": 3442,
       "links": [
         {
           "id": 1,
@@ -34404,6 +34404,16 @@
           "title": "Junior Attorney, Litigation for Addis Ababa, Head Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:13.129Z"
+        },
+        {
+          "id": 3441,
+          "code": "3441",
+          "business": "kbjobs",
+          "url": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/job/22279/share/300001467821215?utm_medium=jobshare&utm_source=Internal%20Job%20Share",
+          "url_hash": "8583aca68f246316b22906adc79215257c7a63803565010b2ac19550fe56d222",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:13.294Z"
         }
       ]
     }
