@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3562,
+      "next_id": 3563,
       "links": [
         {
           "id": 1,
@@ -35614,6 +35614,16 @@
           "title": "CFM & Safeguarding Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:47.383Z"
+        },
+        {
+          "id": 3562,
+          "code": "3562",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cR14M1uHIi-occupational-health-and-safety",
+          "url_hash": "4da97f20d45abf485ff27edf181eabe1c49d42bb04146c8384d06204427d3f33",
+          "title": "Occupational Health and Safety",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:47.757Z"
         }
       ]
     }
