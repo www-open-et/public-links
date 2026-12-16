@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3542,
+      "next_id": 3543,
       "links": [
         {
           "id": 1,
@@ -35414,6 +35414,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:15.472Z"
+        },
+        {
+          "id": 3542,
+          "code": "3542",
+          "business": "kbjobs",
+          "url": "https://expertise-france.gestmax.fr/16913/1/component-lead-financial-inclusion-and-access-to-finance-for-women-led-msmes-in-ethiopia-h-f/en_US?backlink=search%2Flist%3Flang%3Den_US",
+          "url_hash": "338b38e20823fd97701e5bec433a64184067432a093584ff3bf7f3c4fad82f8a",
+          "title": "Component Lead - Financial Inclusion and Access to Finance for women-led MSMEs in Ethiopia. (M/W)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:15.639Z"
         }
       ]
     }
