@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3395,
+      "next_id": 3396,
       "links": [
         {
           "id": 1,
@@ -33944,6 +33944,16 @@
           "title": "Sales & Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:39.081Z"
+        },
+        {
+          "id": 3395,
+          "code": "3395",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1h5o7AYvPb-customer-service-learning-development-specialist",
+          "url_hash": "629e3939c807b628ae1b6eb16581f0bea7317b5cfb1dcbfce7e752cf31cfe934",
+          "title": "Customer Service Learning & Development Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:39.301Z"
         }
       ]
     }
