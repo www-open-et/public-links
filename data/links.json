@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3583,
+      "next_id": 3584,
       "links": [
         {
           "id": 1,
@@ -35824,6 +35824,16 @@
           "title": "Harbu Microfinance Institution 13 Job Vacancies in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:53.118Z"
+        },
+        {
+          "id": 3583,
+          "code": "3583",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Afar-Ethiopia/MPCA-Officer_JR54465",
+          "url_hash": "9f8cdd3fdb7a63128aa92d5f56bbaeaed61f59278e6c9b4280b7230261663af6",
+          "title": "Multi Purpose Cash Assistance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:53.356Z"
         }
       ]
     }
