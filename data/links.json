@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3394,
+      "next_id": 3395,
       "links": [
         {
           "id": 1,
@@ -33934,6 +33934,16 @@
           "title": "Trainee Banker – Global Bank Ethiopia (15 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:38.857Z"
+        },
+        {
+          "id": 3394,
+          "code": "3394",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1TXvE1fKPJ-sales-cashier",
+          "url_hash": "7260995890a2e606a3843a29272b2ffb6fb62eb8aab2bb91c421c710d2bc458c",
+          "title": "Sales & Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:39.081Z"
         }
       ]
     }
