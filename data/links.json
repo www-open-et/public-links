@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3469,
+      "next_id": 3470,
       "links": [
         {
           "id": 1,
@@ -34684,6 +34684,16 @@
           "title": "Programmer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:17.735Z"
+        },
+        {
+          "id": 3469,
+          "code": "3469",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/spXFwvrnHb-child-protection-and-gender-based-violence-officer",
+          "url_hash": "10d6cd4ab2f57fbb7ce01231b4bdf44a32e50b0d243d5435ea8e3b264d0646ce",
+          "title": "Child Protection and Gender Based Violence Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:17.899Z"
         }
       ]
     }
