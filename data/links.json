@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3501,
+      "next_id": 3502,
       "links": [
         {
           "id": 1,
@@ -35004,6 +35004,16 @@
           "title": "Technical IT Support Agent at Chromepay",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T09:38:02.087Z"
+        },
+        {
+          "id": 3501,
+          "code": "3501",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/t7jacMl3zh-store-supervisor",
+          "url_hash": "a162c46e401837086820216f8d61b4c9011441ac98dc44843ea3880c1cdcb52a",
+          "title": "Store Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T09:38:02.252Z"
         }
       ]
     }
