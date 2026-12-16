@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3489,
+      "next_id": 3490,
       "links": [
         {
           "id": 1,
@@ -34884,6 +34884,16 @@
           "title": "District Digital Banking Officer II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T09:38:00.075Z"
+        },
+        {
+          "id": 3489,
+          "code": "3489",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Lx9YcmwtPJ-medical-laboratory-technician-zebidar",
+          "url_hash": "8f56942d83f7cec2e822a8236cde75d2ae8937d38c3b01d1765e448313239329",
+          "title": "Medical laboratory technician (Zebidar)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T09:38:00.245Z"
         }
       ]
     }
