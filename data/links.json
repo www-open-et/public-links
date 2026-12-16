@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3416,
+      "next_id": 3417,
       "links": [
         {
           "id": 1,
@@ -34154,6 +34154,16 @@
           "title": "IT System Support Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:45.389Z"
+        },
+        {
+          "id": 3416,
+          "code": "3416",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cocBHEXApG-sewing-supervisor-i",
+          "url_hash": "4012914337e3a2d170d377041bc3a87e8faf623a2bc75c2f712e08dce12325d0",
+          "title": "Sewing Supervisor I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:45.730Z"
         }
       ]
     }
