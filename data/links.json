@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3404,
+      "next_id": 3405,
       "links": [
         {
           "id": 1,
@@ -34034,6 +34034,16 @@
           "title": "Liaison Officer (Affairs Executive)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:41.605Z"
+        },
+        {
+          "id": 3404,
+          "code": "3404",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ETM16l45cc-senior-supply-chain-logistics-officer",
+          "url_hash": "27026609c1f68d167e21cf39c5d0d2c9471c05d6d599612109fe2a67886388b7",
+          "title": "Senior Supply Chain & Logistics Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:41.982Z"
         }
       ]
     }
