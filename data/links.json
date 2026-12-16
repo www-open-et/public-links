@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3608,
+      "next_id": 3609,
       "links": [
         {
           "id": 1,
@@ -36074,6 +36074,16 @@
           "title": "Physical Plant Operation Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T19:41:31.489Z"
+        },
+        {
+          "id": 3608,
+          "code": "3608",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gTq2JXTk6a-equipment-operator",
+          "url_hash": "ab55e96d337023c129e1f90b5d92319237a68a134f041850b858c4fa588cfe42",
+          "title": "Equipment Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T20:26:42.424Z"
         }
       ]
     }
