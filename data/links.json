@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3547,
+      "next_id": 3548,
       "links": [
         {
           "id": 1,
@@ -35464,6 +35464,16 @@
           "title": "Vehicle Senior Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:16.290Z"
+        },
+        {
+          "id": 3547,
+          "code": "3547",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Tigray-Region-Ethiopia/MPCA-Officer_JR54687",
+          "url_hash": "7a379a8be87cf812ae8f8e70cc4b93223ac20f679e067991f9475f97511dbc2e",
+          "title": "MPCA Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:16.457Z"
         }
       ]
     }
