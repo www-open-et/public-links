@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3590,
+      "next_id": 3591,
       "links": [
         {
           "id": 1,
@@ -35894,6 +35894,16 @@
           "title": "Junior Accountant Job Vacancy at Highlight Trading – Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T16:09:03.693Z"
+        },
+        {
+          "id": 3590,
+          "code": "3590",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0E9FqLPeIf-account-executives",
+          "url_hash": "eef439f614f3f9669557b7abc42bea3a1125b6dfe6c8bce454a8c9de23016389",
+          "title": "Account Executives",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T16:09:03.864Z"
         }
       ]
     }
