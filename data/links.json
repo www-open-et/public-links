@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3494,
+      "next_id": 3495,
       "links": [
         {
           "id": 1,
@@ -34934,6 +34934,16 @@
           "title": "Manager, Business Development and Resource Mobilization",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T09:38:00.927Z"
+        },
+        {
+          "id": 3494,
+          "code": "3494",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/duleCvVktP-branch-manager",
+          "url_hash": "32b878a7479cd452593ca6df508bba9798ae8c6ec1ee00ca6231663ad13ee806",
+          "title": "Branch Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T09:38:01.081Z"
         }
       ]
     }
