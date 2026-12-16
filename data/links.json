@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3599,
+      "next_id": 3600,
       "links": [
         {
           "id": 1,
@@ -35984,6 +35984,16 @@
           "title": "Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T17:32:40.830Z"
+        },
+        {
+          "id": 3599,
+          "code": "3599",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/head-of-field-office-p3-47ed24eb",
+          "url_hash": "14b65b983130a27e727a22f14a00adcf14c19305c2b735d95f7dc64727c683db",
+          "title": "Head of Field Office P3",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T17:32:41.063Z"
         }
       ]
     }
