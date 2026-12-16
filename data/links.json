@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3380,
+      "next_id": 3381,
       "links": [
         {
           "id": 1,
@@ -33794,6 +33794,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-14T16:51:31.819Z"
+        },
+        {
+          "id": 3380,
+          "code": "3380",
+          "business": "kbjobs",
+          "url": "https://career.peopleinneed.net/?pos=1301",
+          "url_hash": "9d7e0cbaca5609921c64c95bca3ba3d37e64f864e0b4f0723e8c68b59f90a619",
+          "title": "Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:36.222Z"
         }
       ]
     }
