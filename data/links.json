@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3564,
+      "next_id": 3565,
       "links": [
         {
           "id": 1,
@@ -35634,6 +35634,16 @@
           "title": "Senior Ticketing agent & Customer Service Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:48.044Z"
+        },
+        {
+          "id": 3564,
+          "code": "3564",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ePgG667kur-junior-mechanical-electrical-engineer",
+          "url_hash": "1e6d785de876087f342331d9c51cf5e28a0557e66bc86a676df8d6fb5dbc9aee",
+          "title": "Junior Mechanical / Electrical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:48.263Z"
         }
       ]
     }
