@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3459,
+      "next_id": 3460,
       "links": [
         {
           "id": 1,
@@ -34584,6 +34584,16 @@
           "title": "Senior Machine Mixer Operator.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:16.081Z"
+        },
+        {
+          "id": 3459,
+          "code": "3459",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gXgevIsAVz-laboratory-technologist",
+          "url_hash": "6929f89c392bbe8980fb8f5fbb6cf82b3bf49eca628a893bf71d81b7ce07cd4e",
+          "title": "Laboratory Technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:16.244Z"
         }
       ]
     }
