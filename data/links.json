@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3483,
+      "next_id": 3484,
       "links": [
         {
           "id": 1,
@@ -34824,6 +34824,16 @@
           "title": "Construction Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T08:36:44.035Z"
+        },
+        {
+          "id": 3483,
+          "code": "3483",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NWhQQBiVex-senior-hr-officer",
+          "url_hash": "4413f59087c3aaaf073866b8b6579342d28c30b5b00bed1b896520292bf6d56e",
+          "title": "Senior HR officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T08:36:44.215Z"
         }
       ]
     }
