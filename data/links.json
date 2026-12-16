@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3448,
+      "next_id": 3449,
       "links": [
         {
           "id": 1,
@@ -34474,6 +34474,16 @@
           "title": "Front Desk Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:14.287Z"
+        },
+        {
+          "id": 3448,
+          "code": "3448",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KGa1pDcm9F-grade-4-branch-manager",
+          "url_hash": "157983345f0545336a0250afa7a5d53b57e1d8c3fdc77b3fed50221b52acd72f",
+          "title": "Grade 4 Branch Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:14.449Z"
         }
       ]
     }
