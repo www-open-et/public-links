@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3602,
+      "next_id": 3603,
       "links": [
         {
           "id": 1,
@@ -36014,6 +36014,16 @@
           "title": "Policy Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T17:32:41.466Z"
+        },
+        {
+          "id": 3602,
+          "code": "3602",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-data-management-assistant-fc5eb6e8",
+          "url_hash": "66a82897fbe039164f45831dba9311404278316b6d9468ccf18df90fb55c490b",
+          "title": "Senior Data Management Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T17:32:41.640Z"
         }
       ]
     }
