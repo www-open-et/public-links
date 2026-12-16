@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3603,
+      "next_id": 3604,
       "links": [
         {
           "id": 1,
@@ -36024,6 +36024,16 @@
           "title": "Senior Data Management Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T17:32:41.640Z"
+        },
+        {
+          "id": 3603,
+          "code": "3603",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-data-management-associate-6aafdfc4",
+          "url_hash": "9f50c0c8301cf010cd6c443d13f762fd6ca9be509cc2585b20f533e2b7e775db",
+          "title": "Senior Data Management Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T17:32:41.812Z"
         }
       ]
     }
