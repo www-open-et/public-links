@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3552,
+      "next_id": 3553,
       "links": [
         {
           "id": 1,
@@ -35514,6 +35514,16 @@
           "title": "Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:44.630Z"
+        },
+        {
+          "id": 3552,
+          "code": "3552",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7yzhyUZOFI-chief-steward",
+          "url_hash": "31378999370d94294accc6baa4cb24774133f83f9bfb6183ff52211eefc5f20f",
+          "title": "Chief Steward.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:44.842Z"
         }
       ]
     }
