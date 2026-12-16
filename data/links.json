@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3465,
+      "next_id": 3466,
       "links": [
         {
           "id": 1,
@@ -34644,6 +34644,16 @@
           "title": "Junior Electrician (Sebeta Plant)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:17.071Z"
+        },
+        {
+          "id": 3465,
+          "code": "3465",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ocpc2VyAWT-education-in-emergency-officer",
+          "url_hash": "e46906e36251fc94c4a58698239645e3368a231713f458b041fca45ddacf06f8",
+          "title": "Education in Emergency Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:17.234Z"
         }
       ]
     }
