@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3391,
+      "next_id": 3392,
       "links": [
         {
           "id": 1,
@@ -33904,6 +33904,16 @@
           "title": "Operations Manager-Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:38.174Z"
+        },
+        {
+          "id": 3391,
+          "code": "3391",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/political-advisor-movement-cooperation-officer-7647b718",
+          "url_hash": "a47d580d042dd574632aa6d44af4fc734c6d1eadba7244e5bf1d734f9fe24b79",
+          "title": "Political Advisor /Movement Cooperation officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:38.400Z"
         }
       ]
     }
