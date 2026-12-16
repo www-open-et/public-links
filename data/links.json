@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3606,
+      "next_id": 3607,
       "links": [
         {
           "id": 1,
@@ -36054,6 +36054,16 @@
           "title": "Pathology or Histopathology Laboratory Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T17:32:43.240Z"
+        },
+        {
+          "id": 3606,
+          "code": "3606",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jW1oN5CA6z-electrician",
+          "url_hash": "c8a91e068a71f610e2198c3acebc1ccde8d9388e6cd6fe85537b2ccda22f9261",
+          "title": "Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T17:32:44.042Z"
         }
       ]
     }
