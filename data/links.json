@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3514,
+      "next_id": 3515,
       "links": [
         {
           "id": 1,
@@ -35134,6 +35134,16 @@
           "title": "Call for Consultancy Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T10:48:40.014Z"
+        },
+        {
+          "id": 3514,
+          "code": "3514",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Vi5vaZwWl4-communications-officer",
+          "url_hash": "b06d9ca6813c24b009f70b00eff1754cc117b312522f36e361b58bc68df5a0fe",
+          "title": "Communications Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T10:48:40.180Z"
         }
       ]
     }
