@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3484,
+      "next_id": 3485,
       "links": [
         {
           "id": 1,
@@ -34834,6 +34834,16 @@
           "title": "Senior HR officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T08:36:44.215Z"
+        },
+        {
+          "id": 3484,
+          "code": "3484",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/O5eJSOiS8A-store-keeper",
+          "url_hash": "9f4dc506703fd20109cd8242cba855f4cd89b0c98cc735995e40d5cd89b9e3aa",
+          "title": "Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T08:36:44.383Z"
         }
       ]
     }
