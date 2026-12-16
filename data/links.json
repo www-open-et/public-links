@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3434,
+      "next_id": 3435,
       "links": [
         {
           "id": 1,
@@ -34334,6 +34334,16 @@
           "title": "Senior Finance and Admin Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:51.179Z"
+        },
+        {
+          "id": 3434,
+          "code": "3434",
+          "business": "kbjobs",
+          "url": "https://t.me/Ajee98",
+          "url_hash": "edebb4aed63e8f103bdc533a95ae25292b3d7dd6f78281d98d54a41c87f44deb",
+          "title": "Cost Controller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:51.663Z"
         }
       ]
     }
