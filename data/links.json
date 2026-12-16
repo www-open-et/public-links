@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3532,
+      "next_id": 3533,
       "links": [
         {
           "id": 1,
@@ -35314,6 +35314,16 @@
           "title": "Admin Assistant/Secretary (Female Only)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:13.805Z"
+        },
+        {
+          "id": 3532,
+          "code": "3532",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Y3xsgX28Zl-mpca-officer",
+          "url_hash": "88e8597f251a9dd3227282a496a81f3090a5bb8f09c80d321788ce3466216825",
+          "title": "MPCA Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:13.973Z"
         }
       ]
     }
