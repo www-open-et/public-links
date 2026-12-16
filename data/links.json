@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3385,
+      "next_id": 3386,
       "links": [
         {
           "id": 1,
@@ -33844,6 +33844,16 @@
           "title": "Customer Service Officer I – 5 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:37.070Z"
+        },
+        {
+          "id": 3385,
+          "code": "3385",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/enat-bank-3-job-vacancies-2026-9c8fc311",
+          "url_hash": "dfe108af2e2962a4017fe27ac1df0ebef246ceb0e5e26f574558195eddb578ae",
+          "title": "Enat Bank – 3 Job Vacancies | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:37.255Z"
         }
       ]
     }
