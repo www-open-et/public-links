@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3536,
+      "next_id": 3537,
       "links": [
         {
           "id": 1,
@@ -35354,6 +35354,16 @@
           "title": "Deputy General Manager – Operations & Commercial",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:14.475Z"
+        },
+        {
+          "id": 3536,
+          "code": "3536",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nqGYYQ8HCl-learning-support-teacher-assistant-middle-high-school",
+          "url_hash": "f0fdc85e3dfee286f5edac791cc9cb35ce27cb16baf45db5ee22022a830f3362",
+          "title": "learning support  Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:14.642Z"
         }
       ]
     }
