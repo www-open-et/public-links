@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3533,
+      "next_id": 3534,
       "links": [
         {
           "id": 1,
@@ -35324,6 +35324,16 @@
           "title": "MPCA Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:13.973Z"
+        },
+        {
+          "id": 3533,
+          "code": "3533",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Z7knu0sjRd-component-lead-financial-inclusion-and-access-to-finance-for-women-led-msmes-in-ethiopia-mw",
+          "url_hash": "cd2a7be841bee58b62c97e9bb8f5696dce575b78147ba4f3dc66d9e85d3f8154",
+          "title": "Component Lead - Financial Inclusion and Access to Finance for women-led MSMEs in Ethiopia. (M/W)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:14.136Z"
         }
       ]
     }
