@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3570,
+      "next_id": 3571,
       "links": [
         {
           "id": 1,
@@ -35694,6 +35694,16 @@
           "title": "Office Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:49.350Z"
+        },
+        {
+          "id": 3570,
+          "code": "3570",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pdL0kBQH5d-call-for-consultancy-mid-term-evaluation-mabqat-program",
+          "url_hash": "f6cf261417377c098ae56b68211916b41fb328d2f9673b343b7187d161d62bba",
+          "title": "CALL FOR CONSULTANCY: MID-TERM EVALUATION – MABQAT PROGRAM",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:49.638Z"
         }
       ]
     }
