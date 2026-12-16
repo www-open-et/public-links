@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3600,
+      "next_id": 3601,
       "links": [
         {
           "id": 1,
@@ -35994,6 +35994,16 @@
           "title": "Head of Field Office P3",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T17:32:41.063Z"
+        },
+        {
+          "id": 3600,
+          "code": "3600",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/livelihood-and-economic-inclusion-associate-04c23808",
+          "url_hash": "97a821a9b699fab6754d46dca9494a380bb259f2f4f5aa8de701bfce2c2f6dc7",
+          "title": "Livelihood and Economic Inclusion Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T17:32:41.293Z"
         }
       ]
     }
