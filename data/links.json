@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3476,
+      "next_id": 3477,
       "links": [
         {
           "id": 1,
@@ -34754,6 +34754,16 @@
           "title": "Social Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:18.948Z"
+        },
+        {
+          "id": 3476,
+          "code": "3476",
+          "business": "kbjobs",
+          "url": "https://www.hilinafoodesth.com/",
+          "url_hash": "a0364ee829871f4eb045b9231534cc62e1f6827bee686e0495e1e0ce953d5efd",
+          "title": "Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:19.149Z"
         }
       ]
     }
