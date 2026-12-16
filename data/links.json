@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3576,
+      "next_id": 3577,
       "links": [
         {
           "id": 1,
@@ -35754,6 +35754,16 @@
           "title": "Senior Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:50.982Z"
+        },
+        {
+          "id": 3576,
+          "code": "3576",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yCOGYpVALX-medium-van-driver",
+          "url_hash": "ade69ec1a8c8121645bd85c703550cf61a4b020b280b646f0377ca50910f364c",
+          "title": "Medium Van Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:51.298Z"
         }
       ]
     }
