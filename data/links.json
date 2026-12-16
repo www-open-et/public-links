@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3421,
+      "next_id": 3422,
       "links": [
         {
           "id": 1,
@@ -34204,6 +34204,16 @@
           "title": "Assistant Coffee Jute Bag Printing Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:47.030Z"
+        },
+        {
+          "id": 3421,
+          "code": "3421",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lqS864E2B4-customer-relation-manager-i",
+          "url_hash": "7360b01049ee3178f732c304ca6d45822cc7ad4f79c29d6c2aee0aa503408695",
+          "title": "Customer Relation Manager I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:47.307Z"
         }
       ]
     }
