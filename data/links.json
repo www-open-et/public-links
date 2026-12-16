@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3594,
+      "next_id": 3595,
       "links": [
         {
           "id": 1,
@@ -35934,6 +35934,16 @@
           "title": "Quality Assurance Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T16:09:06.611Z"
+        },
+        {
+          "id": 3594,
+          "code": "3594",
+          "business": "kbjobs",
+          "url": "https://forms.gle/c5nEameW5zKp4DU69",
+          "url_hash": "1d833e2220dec7a31fe4c1aa0c6f0d48eb3cfcdb4d2b3e5096a4a223f2f73d73",
+          "title": "Business Development and Marketing Department Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T16:09:07.403Z"
         }
       ]
     }
