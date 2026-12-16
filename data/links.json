@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3609,
+      "next_id": 3610,
       "links": [
         {
           "id": 1,
@@ -36084,6 +36084,16 @@
           "title": "Equipment Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T20:26:42.424Z"
+        },
+        {
+          "id": 3609,
+          "code": "3609",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rtuW2W7KzR-maintenance-worker",
+          "url_hash": "c3a0f89422571f955b5068f46c1f4229eb10ab003eead9680595ec3aecac8e11",
+          "title": "Maintenance Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T20:26:42.656Z"
         }
       ]
     }
