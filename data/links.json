@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3525,
+      "next_id": 3526,
       "links": [
         {
           "id": 1,
@@ -35244,6 +35244,16 @@
           "title": "TERMS OF REFERENCE PROGRAMMES DIRECTOR– Addis Ababa, Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:12.616Z"
+        },
+        {
+          "id": 3525,
+          "code": "3525",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HSrTK3QbTS-terms-of-reference-programmes-director-addis-ababa-ethiopia",
+          "url_hash": "596a5794c7542b53454324498d93466e964120386566a3665bcbdeeab835a6ae",
+          "title": "TERMS OF REFERENCE PROGRAMMES DIRECTOR– Addis Ababa, Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:12.786Z"
         }
       ]
     }
