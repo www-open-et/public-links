@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3454,
+      "next_id": 3455,
       "links": [
         {
           "id": 1,
@@ -34534,6 +34534,16 @@
           "title": "Senior Injection Machine Operator or Senior  Mechanic Injection Machine Operator.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:15.266Z"
+        },
+        {
+          "id": 3454,
+          "code": "3454",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VFrKywdFix-driver",
+          "url_hash": "1b1b0c77adf04cc301fd5b0d73acb733ffe1a3275f9f78eff98227e90c638fa5",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:15.428Z"
         }
       ]
     }
