@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3420,
+      "next_id": 3421,
       "links": [
         {
           "id": 1,
@@ -34194,6 +34194,16 @@
           "title": "Executive Secretaries",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:46.657Z"
+        },
+        {
+          "id": 3420,
+          "code": "3420",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hWlpHWifDd-assistant-coffee-jute-bag-printing-operator",
+          "url_hash": "ac7be4c243fffcae6aa8325a23eb7f2662e73b688992288d237e238e77fa0738",
+          "title": "Assistant Coffee Jute Bag Printing Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:47.030Z"
         }
       ]
     }
