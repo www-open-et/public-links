@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3419,
+      "next_id": 3420,
       "links": [
         {
           "id": 1,
@@ -34184,6 +34184,16 @@
           "title": "Storekeeper (Store)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:46.383Z"
+        },
+        {
+          "id": 3419,
+          "code": "3419",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gr3vPRNSJr-executive-secretaries",
+          "url_hash": "73b6e3ab1aedf2df471d526a7b6e992c943f0253aad9fe3b377d6da4fed267db",
+          "title": "Executive Secretaries",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:46.657Z"
         }
       ]
     }
