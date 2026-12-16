@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3412,
+      "next_id": 3413,
       "links": [
         {
           "id": 1,
@@ -34114,6 +34114,16 @@
           "title": "Sales & Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:44.137Z"
+        },
+        {
+          "id": 3412,
+          "code": "3412",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TOnl77JD9C-accountant-office-assistant",
+          "url_hash": "9b668e4ac595037e42ccd7347e63767bd4be9f9db8391aa88221572e580e0e94",
+          "title": "Accountant & Office Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:44.522Z"
         }
       ]
     }
