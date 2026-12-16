@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3477,
+      "next_id": 3478,
       "links": [
         {
           "id": 1,
@@ -34764,6 +34764,16 @@
           "title": "Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:19.149Z"
+        },
+        {
+          "id": 3477,
+          "code": "3477",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3ybCtEPrJf-laboratory-biosafety-and-biosecurity-consultant",
+          "url_hash": "b2b374e0e216c5357f9807021d474c8fc7d6c29ae204db1e99a91f7e6116024b",
+          "title": "Laboratory Biosafety and Biosecurity Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T08:36:43.187Z"
         }
       ]
     }
