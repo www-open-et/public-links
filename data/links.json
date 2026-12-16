@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3593,
+      "next_id": 3594,
       "links": [
         {
           "id": 1,
@@ -35924,6 +35924,16 @@
           "title": "Laboratory Technical Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T16:09:05.893Z"
+        },
+        {
+          "id": 3593,
+          "code": "3593",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xGHQPIVfpb-quality-assurance-supervisor",
+          "url_hash": "ef9a48ebe865de709c23a686b16fc9047abdb7a4a7b47e228703c5fa4d65e11c",
+          "title": "Quality Assurance Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T16:09:06.611Z"
         }
       ]
     }
