@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3537,
+      "next_id": 3538,
       "links": [
         {
           "id": 1,
@@ -35364,6 +35364,16 @@
           "title": "learning support  Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:14.642Z"
+        },
+        {
+          "id": 3537,
+          "code": "3537",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/q3VxiBMMPz-senior-cost-accountant",
+          "url_hash": "ba971d34d8b4e64b55f1ce81cf42c6551f3739af43d3ce161ef3df9686e627a7",
+          "title": "Senior Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:14.809Z"
         }
       ]
     }
