@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3516,
+      "next_id": 3517,
       "links": [
         {
           "id": 1,
@@ -35154,6 +35154,16 @@
           "title": "Quality Control",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T10:48:40.348Z"
+        },
+        {
+          "id": 3516,
+          "code": "3516",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/aoPPv3IWqm-junior-accountant",
+          "url_hash": "2d8734cbf4b4c4a460e87c96ce758674ce84dc621e5377c1a1fd7a715e864b4a",
+          "title": "ጁኒየር አካውንታንት (Junior Accountant)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T10:48:40.530Z"
         }
       ]
     }
