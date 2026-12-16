@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3573,
+      "next_id": 3574,
       "links": [
         {
           "id": 1,
@@ -35724,6 +35724,16 @@
           "title": "Terms of Reference (ToR) for Documentary Production",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:50.186Z"
+        },
+        {
+          "id": 3573,
+          "code": "3573",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tyIli2vGf9-senior-auto-mechanic",
+          "url_hash": "6a3795ef2ad814fe0e0a9fffc09cb23d4aa26cd8d5a7a19d1704883b7cfd649e",
+          "title": "Senior Auto Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:50.475Z"
         }
       ]
     }
