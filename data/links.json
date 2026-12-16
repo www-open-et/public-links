@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3513,
+      "next_id": 3514,
       "links": [
         {
           "id": 1,
@@ -35124,6 +35124,16 @@
           "title": "Senior Customer Relationship Officer (Senior CRM)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T10:48:39.845Z"
+        },
+        {
+          "id": 3513,
+          "code": "3513",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/U69KJu9yLX-call-for-consultancy-service",
+          "url_hash": "9ce7b864975535d223f62ec0389fc14b84b8e1d588b0e875c83166c615ca54e6",
+          "title": "Call for Consultancy Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T10:48:40.014Z"
         }
       ]
     }
