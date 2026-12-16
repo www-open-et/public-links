@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3538,
+      "next_id": 3539,
       "links": [
         {
           "id": 1,
@@ -35374,6 +35374,16 @@
           "title": "Senior Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:14.809Z"
+        },
+        {
+          "id": 3538,
+          "code": "3538",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sRIApjiqvN-it-technical-support-officer",
+          "url_hash": "50f81152854caf76286da21d70329982fb481b6dfd3651959cf136873b0800da",
+          "title": "IT Technical Support Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:14.976Z"
         }
       ]
     }
