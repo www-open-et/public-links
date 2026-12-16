@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3390,
+      "next_id": 3391,
       "links": [
         {
           "id": 1,
@@ -33894,6 +33894,16 @@
           "title": "MeQrez Health Services Job Vacancy 2026 (9 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:37.969Z"
+        },
+        {
+          "id": 3390,
+          "code": "3390",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/operations-manager-ethiopia-985c17ed",
+          "url_hash": "db2da22e38c051c2c8b598f075a1c31d305acc9ac1c63a4003c487a60bd8a610",
+          "title": "Operations Manager-Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:38.174Z"
         }
       ]
     }
