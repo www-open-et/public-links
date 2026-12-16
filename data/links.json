@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3572,
+      "next_id": 3573,
       "links": [
         {
           "id": 1,
@@ -35714,6 +35714,16 @@
           "title": "Senior Network Engineering Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:49.857Z"
+        },
+        {
+          "id": 3572,
+          "code": "3572",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/q7YdjZATxz-terms-of-reference-tor-for-documentary-production",
+          "url_hash": "5dedc257f3e32df8344015c9c66d0ac8da5039063e2164f24cd86b0dfdc739dc",
+          "title": "Terms of Reference (ToR) for Documentary Production",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:50.186Z"
         }
       ]
     }
