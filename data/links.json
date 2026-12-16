@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3399,
+      "next_id": 3400,
       "links": [
         {
           "id": 1,
@@ -33984,6 +33984,16 @@
           "title": "Housekeeping Staff / Attendants",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:40.029Z"
+        },
+        {
+          "id": 3399,
+          "code": "3399",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7E9d8rAJDc-maintenance-technician",
+          "url_hash": "7e68443203bfdba4032b340872606564bdc65882ec0fbf0abde8fdeba9070d41",
+          "title": "Maintenance Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:40.339Z"
         }
       ]
     }
