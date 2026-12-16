@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3607,
+      "next_id": 3608,
       "links": [
         {
           "id": 1,
@@ -36064,6 +36064,16 @@
           "title": "Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T17:32:44.042Z"
+        },
+        {
+          "id": 3607,
+          "code": "3607",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oup9spoeoM-physical-plant-operation-manager",
+          "url_hash": "dd62ec1c3dfa00d76f519a23f21dfdb8b59b881eeecd25aa16e1cdcd53caa884",
+          "title": "Physical Plant Operation Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T19:41:31.489Z"
         }
       ]
     }
