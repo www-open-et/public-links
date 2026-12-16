@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3491,
+      "next_id": 3492,
       "links": [
         {
           "id": 1,
@@ -34904,6 +34904,16 @@
           "title": "Junior Accountant Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T09:38:00.412Z"
+        },
+        {
+          "id": 3491,
+          "code": "3491",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Wnm35BDPg3-purchaser",
+          "url_hash": "e87d8bef62c789203c5458b4aa0e937f95ea5362e3754c5f2365f4f91c24ea2d",
+          "title": "Purchaser",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T09:38:00.591Z"
         }
       ]
     }
