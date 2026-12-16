@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3558,
+      "next_id": 3559,
       "links": [
         {
           "id": 1,
@@ -35574,6 +35574,16 @@
           "title": "Webmaster Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:46.084Z"
+        },
+        {
+          "id": 3558,
+          "code": "3558",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/O0mwmP7crI-network-engineering-officer",
+          "url_hash": "aaade55e59eb010409c106efa413b3ed4eb8a968a945e2e937be8437e8b66267",
+          "title": "Network Engineering Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:46.296Z"
         }
       ]
     }
