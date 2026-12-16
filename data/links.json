@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3586,
+      "next_id": 3587,
       "links": [
         {
           "id": 1,
@@ -35854,6 +35854,16 @@
           "title": "Business Development and Marketing Department Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T16:09:02.778Z"
+        },
+        {
+          "id": 3586,
+          "code": "3586",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdExhFmZCZdgogLtOG1J69O5YszEwD8bJxjOKvh-Fc_3J4Ggg/viewform",
+          "url_hash": "73ade9c66a01bfe78d689430054db22954f2ce6acdb84855a8c2b724dabe30d5",
+          "title": "Laboratory Technical Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T16:09:02.953Z"
         }
       ]
     }
