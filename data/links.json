@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3400,
+      "next_id": 3401,
       "links": [
         {
           "id": 1,
@@ -33994,6 +33994,16 @@
           "title": "Maintenance Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:40.339Z"
+        },
+        {
+          "id": 3400,
+          "code": "3400",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7jikc8qqIP-security-personnel",
+          "url_hash": "3a407b378d226fbe1208fb063cfa3da02585cd38edb94121c8a96a6753db4f73",
+          "title": "Security Personnel",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:40.639Z"
         }
       ]
     }
