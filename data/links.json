@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3436,
+      "next_id": 3437,
       "links": [
         {
           "id": 1,
@@ -34354,6 +34354,16 @@
           "title": "On-Camera Talent / Model",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:52.002Z"
+        },
+        {
+          "id": 3436,
+          "code": "3436",
+          "business": "kbjobs",
+          "url": "https://uat.haronerp.com/job_details?name=HR-OPN-2026-0006",
+          "url_hash": "602aa6cef7b5b2443517fd537d133e950a64f8ab5dff2c0ac8cb6ecb541ba7bf",
+          "title": "Pre-Sales Support Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:52.342Z"
         }
       ]
     }
