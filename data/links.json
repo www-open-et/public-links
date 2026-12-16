@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3393,
+      "next_id": 3394,
       "links": [
         {
           "id": 1,
@@ -33924,6 +33924,16 @@
           "title": "Pre-Sales Support Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:38.626Z"
+        },
+        {
+          "id": 3393,
+          "code": "3393",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/trainee-banker-global-bank-ethiopia-15-positions-5a7fb547",
+          "url_hash": "d8722c7b9f082f29afa57cd07056e929346f80377cc449d451b9499423dc9c7e",
+          "title": "Trainee Banker – Global Bank Ethiopia (15 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:38.857Z"
         }
       ]
     }
