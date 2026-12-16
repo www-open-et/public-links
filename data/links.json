@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3554,
+      "next_id": 3555,
       "links": [
         {
           "id": 1,
@@ -35534,6 +35534,16 @@
           "title": "Senior Webmaster Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:45.084Z"
+        },
+        {
+          "id": 3554,
+          "code": "3554",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HVtxN3M2wV-digital-marketing-and-social-media-manager",
+          "url_hash": "a360826b3329c1936f321140c1666a340ca70112abb6cd45315a90c3616f4473",
+          "title": "Digital Marketing and Social Media Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:45.369Z"
         }
       ]
     }
