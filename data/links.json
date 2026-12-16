@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3396,
+      "next_id": 3397,
       "links": [
         {
           "id": 1,
@@ -33954,6 +33954,16 @@
           "title": "Customer Service Learning & Development Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:39.301Z"
+        },
+        {
+          "id": 3396,
+          "code": "3396",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2miG3JmPvH-senior-marketing-and-communications-officer-ii",
+          "url_hash": "0d6a2eeddc9c6b2f83f7a2a2923cd8b75ab70a47260c404f3972262309eddd18",
+          "title": "Senior Marketing and Communications Officer II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:39.504Z"
         }
       ]
     }
