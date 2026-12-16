@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3528,
+      "next_id": 3529,
       "links": [
         {
           "id": 1,
@@ -35274,6 +35274,16 @@
           "title": "Tax Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:13.120Z"
+        },
+        {
+          "id": 3528,
+          "code": "3528",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/S1wtNMWvis-qa-tester",
+          "url_hash": "372f2d3e816ce0219e42494f32cde53c7dbb4db811420baeb355367719222716",
+          "title": "QA Tester",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:13.300Z"
         }
       ]
     }
