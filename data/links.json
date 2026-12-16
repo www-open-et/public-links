@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3444,
+      "next_id": 3445,
       "links": [
         {
           "id": 1,
@@ -34434,6 +34434,16 @@
           "title": "Finance Department Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:13.636Z"
+        },
+        {
+          "id": 3444,
+          "code": "3444",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4zKhZIqU5p-junior-attorney-litigation-for-addis-ababa-head-office",
+          "url_hash": "42f480a8e1cff357cb071bc758674636d5fa21c00aef85a8fb15a3b036a4efe6",
+          "title": "Junior Attorney, Litigation for Addis Ababa, Head Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:13.800Z"
         }
       ]
     }
