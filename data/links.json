@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3429,
+      "next_id": 3430,
       "links": [
         {
           "id": 1,
@@ -34284,6 +34284,16 @@
           "title": "Radiology Technologist / Radiographer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:49.476Z"
+        },
+        {
+          "id": 3429,
+          "code": "3429",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/tFxJRc18fq-junior-nurse",
+          "url_hash": "2e99fcfefb215e080c53e416ee98c8780ed0a18b5c7e1d9ecbe4ce9f826c20ac",
+          "title": "Junior Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:49.815Z"
         }
       ]
     }
