@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3417,
+      "next_id": 3418,
       "links": [
         {
           "id": 1,
@@ -34164,6 +34164,16 @@
           "title": "Sewing Supervisor I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:45.730Z"
+        },
+        {
+          "id": 3417,
+          "code": "3417",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/feOROZT7M7-senior-secretaries",
+          "url_hash": "d559720f67e3d0198433a4c2587cae57bb982aa02148b0f671c92466f430cfb5",
+          "title": "Senior Secretaries",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:46.060Z"
         }
       ]
     }
