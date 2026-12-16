@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3512,
+      "next_id": 3513,
       "links": [
         {
           "id": 1,
@@ -35114,6 +35114,16 @@
           "title": "Tender Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T10:48:39.677Z"
+        },
+        {
+          "id": 3512,
+          "code": "3512",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/BCjAkhOx5J-senior-customer-relationship-officer-senior-crm",
+          "url_hash": "201ed4f11e0028ac67b9bb59c6852140cf5e114867904666fa5e82376561f922",
+          "title": "Senior Customer Relationship Officer (Senior CRM)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T10:48:39.845Z"
         }
       ]
     }
