@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3386,
+      "next_id": 3387,
       "links": [
         {
           "id": 1,
@@ -33854,6 +33854,16 @@
           "title": "Enat Bank – 3 Job Vacancies | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:37.255Z"
+        },
+        {
+          "id": 3386,
+          "code": "3386",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ethiopian-railways-corporation-17-job-vacancies-a08eaf26",
+          "url_hash": "97fc1c54d60216d65ae855b64790abd041ce162aa175354dc0b67ff097ff5e0a",
+          "title": "Ethiopian Railways Corporation – 17 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:37.430Z"
         }
       ]
     }
