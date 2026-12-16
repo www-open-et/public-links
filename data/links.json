@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3461,
+      "next_id": 3462,
       "links": [
         {
           "id": 1,
@@ -34604,6 +34604,16 @@
           "title": "Job title\tMarketing & Sales Officer II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:16.418Z"
+        },
+        {
+          "id": 3461,
+          "code": "3461",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iJIrJ8WIGm-production-forman",
+          "url_hash": "9c6a5e412bc5ce4047f0e171452d0ad085fb18d8cf4e6c73e2a14fa509ee6fdf",
+          "title": "Production Forman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:16.581Z"
         }
       ]
     }
