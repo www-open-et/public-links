@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3415,
+      "next_id": 3416,
       "links": [
         {
           "id": 1,
@@ -34144,6 +34144,16 @@
           "title": "Senior Strategic Partnerships Officer II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:45.118Z"
+        },
+        {
+          "id": 3415,
+          "code": "3415",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/biDXx9Kq9f-it-system-support-executive",
+          "url_hash": "1d1d7714c3bb3474fb8a37cc1358a3ce7c2d4890b1a4578228517df1cf63741b",
+          "title": "IT System Support Executive",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:45.389Z"
         }
       ]
     }
