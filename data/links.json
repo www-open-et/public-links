@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3496,
+      "next_id": 3497,
       "links": [
         {
           "id": 1,
@@ -34954,6 +34954,16 @@
           "title": "Pharmaceutical Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T09:38:01.250Z"
+        },
+        {
+          "id": 3496,
+          "code": "3496",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fj798y2qMz-mental-health-and-psychosocial-support-mhpss-officer",
+          "url_hash": "317a16bd662deb16278994894eb6c8732d2e37e12b055ca32f076c8e307d7599",
+          "title": "MENTAL HEALTH AND PSYCHOSOCIAL SUPPORT (MHPSS) OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T09:38:01.416Z"
         }
       ]
     }
