@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3515,
+      "next_id": 3516,
       "links": [
         {
           "id": 1,
@@ -35144,6 +35144,16 @@
           "title": "Communications Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T10:48:40.180Z"
+        },
+        {
+          "id": 3515,
+          "code": "3515",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XDqXth6KhX-quality-control",
+          "url_hash": "7d3808200718257af1897b961077e855f16dd475ee5fc4c2d3c989d4cacf9289",
+          "title": "Quality Control",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T10:48:40.348Z"
         }
       ]
     }
