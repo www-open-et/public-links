@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3480,
+      "next_id": 3481,
       "links": [
         {
           "id": 1,
@@ -34794,6 +34794,16 @@
           "title": "Veterinary  Drug Technical Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T08:36:43.522Z"
+        },
+        {
+          "id": 3480,
+          "code": "3480",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HhvOI5e04Q-project-officer-smart-agriculture",
+          "url_hash": "ed33f6ea547c242b6f39fc2ac7814a7b2ac070328fb048fc6564e4a6252df71e",
+          "title": "Project Officer – Smart Agriculture",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T08:36:43.689Z"
         }
       ]
     }
