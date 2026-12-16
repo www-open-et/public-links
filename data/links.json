@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3503,
+      "next_id": 3504,
       "links": [
         {
           "id": 1,
@@ -35024,6 +35024,16 @@
           "title": "Liaison Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T09:38:02.418Z"
+        },
+        {
+          "id": 3503,
+          "code": "3503",
+          "business": "kbjobs",
+          "url": "https://forms.gle/i2yD52jGkFGLVJvs5",
+          "url_hash": "21023d1da5ed4744974f1981a4f0d7d872d6a01541303ae8c003814c3aed0d23",
+          "title": "MENTAL HEALTH AND PSYCHOSOCIAL SUPPORT (MHPSS) OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T09:38:02.582Z"
         }
       ]
     }
