@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3557,
+      "next_id": 3558,
       "links": [
         {
           "id": 1,
@@ -35564,6 +35564,16 @@
           "title": "Placement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:45.869Z"
+        },
+        {
+          "id": 3557,
+          "code": "3557",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LDofriVevx-webmaster-officer",
+          "url_hash": "9af6d058654ac6a02ec51c44e541435e7542f9fc877117a51b863643fd0b448f",
+          "title": "Webmaster Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:46.084Z"
         }
       ]
     }
