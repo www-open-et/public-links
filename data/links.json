@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3475,
+      "next_id": 3476,
       "links": [
         {
           "id": 1,
@@ -34744,6 +34744,16 @@
           "title": "Education in Emergency Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:18.772Z"
+        },
+        {
+          "id": 3475,
+          "code": "3475",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Gazgibla-Ethiopia/Social-Worker_JR54681-1",
+          "url_hash": "cb7a564244f84e49366ee5c46ed395e0ea7fc0bf29b7f90678c8f57021d7c563",
+          "title": "Social Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:18.948Z"
         }
       ]
     }
