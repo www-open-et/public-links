@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3439,
+      "next_id": 3440,
       "links": [
         {
           "id": 1,
@@ -34384,6 +34384,16 @@
           "title": "Field Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:53.113Z"
+        },
+        {
+          "id": 3439,
+          "code": "3439",
+          "business": "kbjobs",
+          "url": "http://www.hilinafoodesth.com/",
+          "url_hash": "48d5d9a20a58bfbf297401d0ea527eb4452d55f19a800097f9bdc470ece825ba",
+          "title": "Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:12.928Z"
         }
       ]
     }
