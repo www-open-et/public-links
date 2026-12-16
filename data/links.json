@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3422,
+      "next_id": 3423,
       "links": [
         {
           "id": 1,
@@ -34214,6 +34214,16 @@
           "title": "Customer Relation Manager I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:47.307Z"
+        },
+        {
+          "id": 3422,
+          "code": "3422",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/m7NjzpHAJc-tax-customs-expert",
+          "url_hash": "d0ab509d23988a21a1ec555d8516af0da2e198d6d956ce2049b30ff179cd7336",
+          "title": "Tax & Customs Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:47.703Z"
         }
       ]
     }
