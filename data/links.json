@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3440,
+      "next_id": 3441,
       "links": [
         {
           "id": 1,
@@ -34394,6 +34394,16 @@
           "title": "Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:12.928Z"
+        },
+        {
+          "id": 3440,
+          "code": "3440",
+          "business": "kbjobs",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2525&company=dashenbank",
+          "url_hash": "7008d8cdd56a8474cbb361ff7fbb1a21a8a526c6741abd7959bdbf803f999eb7",
+          "title": "Junior Attorney, Litigation for Addis Ababa, Head Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:13.129Z"
         }
       ]
     }
