@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3406,
+      "next_id": 3407,
       "links": [
         {
           "id": 1,
@@ -34054,6 +34054,16 @@
           "title": "Sales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:42.328Z"
+        },
+        {
+          "id": 3406,
+          "code": "3406",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LcwEwEAk3Z-international-import-expert",
+          "url_hash": "5eb649ffbf234778a28992802c66c9fb22c0fdf515d6e13b1e850cf3e506d9ea",
+          "title": "International Import Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:42.641Z"
         }
       ]
     }
