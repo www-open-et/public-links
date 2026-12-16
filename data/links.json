@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3578,
+      "next_id": 3579,
       "links": [
         {
           "id": 1,
@@ -35774,6 +35774,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:51.527Z"
+        },
+        {
+          "id": 3578,
+          "code": "3578",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zRGOU8XMfl-junior-auditor",
+          "url_hash": "d01aaef7d8cb58a0ab52380cff41ddc2edd58111af40716d1fbe217afe6aecb6",
+          "title": "Junior Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:51.746Z"
         }
       ]
     }
