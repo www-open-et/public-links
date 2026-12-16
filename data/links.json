@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3530,
+      "next_id": 3531,
       "links": [
         {
           "id": 1,
@@ -35294,6 +35294,16 @@
           "title": "Auto-Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:13.469Z"
+        },
+        {
+          "id": 3530,
+          "code": "3530",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/T4SAYR35pZ-senior-tax-accountant",
+          "url_hash": "367cb355b35453069d6b36a75468ab995eeb2d34bfa02f5f36e8f05e16c51abe",
+          "title": "Senior Tax Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:13.637Z"
         }
       ]
     }
