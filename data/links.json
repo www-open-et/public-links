@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3534,
+      "next_id": 3535,
       "links": [
         {
           "id": 1,
@@ -35334,6 +35334,16 @@
           "title": "Component Lead - Financial Inclusion and Access to Finance for women-led MSMEs in Ethiopia. (M/W)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:14.136Z"
+        },
+        {
+          "id": 3534,
+          "code": "3534",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/akWpBHf4IP-sales-and-marketing",
+          "url_hash": "ef130f6829f25f107a9b17d7f40426fefbcf0d3c31e37a94f816164a987ec8d9",
+          "title": "Sales and Marketing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:14.307Z"
         }
       ]
     }
