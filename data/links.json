@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3520,
+      "next_id": 3521,
       "links": [
         {
           "id": 1,
@@ -35194,6 +35194,16 @@
           "title": "Communications Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T10:48:41.031Z"
+        },
+        {
+          "id": 3520,
+          "code": "3520",
+          "business": "kbjobs",
+          "url": "https://tinyurl.com/tamra-socialworker",
+          "url_hash": "b625057ea68418dbe39499a129ef3868fe84f958f63b6f9a95b32a8faf7903ab",
+          "title": "Social Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T10:48:41.197Z"
         }
       ]
     }
