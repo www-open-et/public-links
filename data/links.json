@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3389,
+      "next_id": 3390,
       "links": [
         {
           "id": 1,
@@ -33884,6 +33884,16 @@
           "title": "Junior Officers – Ethiopian Capital Market Authority (25 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:37.785Z"
+        },
+        {
+          "id": 3389,
+          "code": "3389",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/meqrez-health-services-job-vacancy-2026-9-positions-1c2ff879",
+          "url_hash": "04916800ea65c44c36a0f30517c7403c66cb9ccda5ebe371f5c0485e08e3a70a",
+          "title": "MeQrez Health Services Job Vacancy 2026 (9 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:37.969Z"
         }
       ]
     }
