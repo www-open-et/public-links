@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3411,
+      "next_id": 3412,
       "links": [
         {
           "id": 1,
@@ -34104,6 +34104,16 @@
           "title": "Junior Secretaries",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:43.859Z"
+        },
+        {
+          "id": 3411,
+          "code": "3411",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SL0rkEFfQs-sales-cashier",
+          "url_hash": "4dee2ff27c528096769a58cd3880b8a3e2e722bc58ff87e9c9b6eeb04170b40f",
+          "title": "Sales & Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:44.137Z"
         }
       ]
     }
