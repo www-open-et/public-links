@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3409,
+      "next_id": 3410,
       "links": [
         {
           "id": 1,
@@ -34084,6 +34084,16 @@
           "title": "Field Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:43.282Z"
+        },
+        {
+          "id": 3409,
+          "code": "3409",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NxVvvXeAuq-quality-assurance-lead-bishoftu",
+          "url_hash": "d202c32027ff8dc4b6926f1093df852b29d24cbd2ec2fa84b395c7d7d6aafb31",
+          "title": "Quality Assurance Lead (Bishoftu)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:43.571Z"
         }
       ]
     }
