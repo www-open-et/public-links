@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3574,
+      "next_id": 3575,
       "links": [
         {
           "id": 1,
@@ -35734,6 +35734,16 @@
           "title": "Senior Auto Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:50.475Z"
+        },
+        {
+          "id": 3574,
+          "code": "3574",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vMsarmNqmf-multi-purpose-cash-assistance-officer",
+          "url_hash": "a8a0a25ae4e86a3647bf61f935466e6b3ec9ab205d259c9e29d2bfe406275d63",
+          "title": "Multi Purpose Cash Assistance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:50.762Z"
         }
       ]
     }
