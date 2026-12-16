@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3438,
+      "next_id": 3439,
       "links": [
         {
           "id": 1,
@@ -34374,6 +34374,16 @@
           "title": "Trainee Banker – Global Bank Ethiopia (15 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T06:26:52.748Z"
+        },
+        {
+          "id": 3438,
+          "code": "3438",
+          "business": "kbjobs",
+          "url": "https://www.peopleinneed.net/",
+          "url_hash": "3ddc03777530eb7da2c7584ff523194b60acec26e2214f2cb3e98190447265ed",
+          "title": "Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T06:26:53.113Z"
         }
       ]
     }
