@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3553,
+      "next_id": 3554,
       "links": [
         {
           "id": 1,
@@ -35524,6 +35524,16 @@
           "title": "Chief Steward.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T15:06:44.842Z"
+        },
+        {
+          "id": 3553,
+          "code": "3553",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9iEm9WodzX-senior-webmaster-officer",
+          "url_hash": "ab160fbd1899109cf10626fddc9d2033e8eaeffc22d0a09b855f415f963e3677",
+          "title": "Senior Webmaster Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:45.084Z"
         }
       ]
     }
