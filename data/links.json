@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3522,
+      "next_id": 3523,
       "links": [
         {
           "id": 1,
@@ -35214,6 +35214,16 @@
           "title": "Manager - Market Research",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T11:48:55.100Z"
+        },
+        {
+          "id": 3522,
+          "code": "3522",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdHnTdib9zp8JZOobvnExudEw2iJdJRrcxSKrwKj0mTo5vbHQ/viewform",
+          "url_hash": "dbba4d52eb171f205742354c6ab0567260fc4c0fa7cab7c645d7abed1f612f2b",
+          "title": "Vehicle Senior Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T12:57:12.274Z"
         }
       ]
     }
