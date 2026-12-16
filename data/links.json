@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3468,
+      "next_id": 3469,
       "links": [
         {
           "id": 1,
@@ -34674,6 +34674,16 @@
           "title": "Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T07:26:17.560Z"
+        },
+        {
+          "id": 3468,
+          "code": "3468",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/roicgPoo9W-programmer-i",
+          "url_hash": "69ee934f9e082810e0e07babd172a0bb1fc583611f853bb13ad8c8f372fd1791",
+          "title": "Programmer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T07:26:17.735Z"
         }
       ]
     }
