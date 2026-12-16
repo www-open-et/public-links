@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3548,
+      "next_id": 3549,
       "links": [
         {
           "id": 1,
@@ -35474,6 +35474,16 @@
           "title": "MPCA Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T12:57:16.457Z"
+        },
+        {
+          "id": 3548,
+          "code": "3548",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/harbu-microfinance-institution-13-job-vacancies-in-ethiopia-b2ea55f0",
+          "url_hash": "7e712e2b56cba09ef7aed7c5c790bde3ee0e00515ef47102a349bc021bbc4139",
+          "title": "Harbu Microfinance Institution 13 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-16T15:06:43.973Z"
         }
       ]
     }
