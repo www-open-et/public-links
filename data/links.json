@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3720,
+      "next_id": 3721,
       "links": [
         {
           "id": 1,
@@ -37194,6 +37194,16 @@
           "title": "Assistant Structural Engineer (Bridges & Culverts) Location: City / Project Site",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:50.513Z"
+        },
+        {
+          "id": 3720,
+          "code": "3720",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/BBgZHAmmLY-solar-systems-technician",
+          "url_hash": "4410b0c06dd3dfbf59bba9b53141cc9b67ed4656c4f1aa3259117afdc5007266",
+          "title": "Solar Systems Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:50.815Z"
         }
       ]
     }
