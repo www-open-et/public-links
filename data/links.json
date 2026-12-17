@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3707,
+      "next_id": 3708,
       "links": [
         {
           "id": 1,
@@ -37064,6 +37064,16 @@
           "title": "Senior Project Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:33.039Z"
+        },
+        {
+          "id": 3707,
+          "code": "3707",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uH3R0q3PRA-communication-lead",
+          "url_hash": "75de0ca1496c54c0d7aa6bf1bbd8db4e2cb3c5c49095d3f311b089c7e3944c3c",
+          "title": "Communication Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:33.216Z"
         }
       ]
     }
