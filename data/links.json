@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3657,
+      "next_id": 3658,
       "links": [
         {
           "id": 1,
@@ -36564,6 +36564,16 @@
           "title": "Internship 133/2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T09:27:37.498Z"
+        },
+        {
+          "id": 3657,
+          "code": "3657",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/assistant-gse-operator-ethiopian-airlines-job-vacancy-2026-39176fee",
+          "url_hash": "81289cdaf9880df25c801403a7ece6cdd51882175a399226abbd1ae28e664663",
+          "title": "Assistant GSE Operator – Ethiopian Airlines Job Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T10:38:34.013Z"
         }
       ]
     }
