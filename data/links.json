@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3767,
+      "next_id": 3768,
       "links": [
         {
           "id": 1,
@@ -37664,6 +37664,16 @@
           "title": "Heavy Truck Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:56:57.502Z"
+        },
+        {
+          "id": 3767,
+          "code": "3767",
+          "business": "kbjobs",
+          "url": "https://forms.gle/dMrZ5ANCTFPbR3tK8",
+          "url_hash": "fdc5b608d075808e69b6b6d4898f44aee800c84ae26a0b9e22504cfd05d57c0e",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:56:57.748Z"
         }
       ]
     }
