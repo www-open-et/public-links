@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3610,
+      "next_id": 3611,
       "links": [
         {
           "id": 1,
@@ -36094,6 +36094,16 @@
           "title": "Maintenance Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-16T20:26:42.656Z"
+        },
+        {
+          "id": 3610,
+          "code": "3610",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/w6aP6c7DeV-admin-and-finance-assistant",
+          "url_hash": "98021bc28a81d3b5c6b66d714be5016be6f80d0f8dd4cc9980c194fde41db64d",
+          "title": "Admin and Finance Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T06:05:57.067Z"
         }
       ]
     }
