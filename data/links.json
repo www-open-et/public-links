@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3730,
+      "next_id": 3731,
       "links": [
         {
           "id": 1,
@@ -37294,6 +37294,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:52.667Z"
+        },
+        {
+          "id": 3730,
+          "code": "3730",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PLlHuQacvd-strides-ethiopia-polio-surveillance-technical-consultant",
+          "url_hash": "2da48cb65e93fb9bf0fdc9075e54b710242d8ee481c04b782ccda458d5ce32dd",
+          "title": "STRIDES Ethiopia Polio Surveillance Technical Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:52.847Z"
         }
       ]
     }
