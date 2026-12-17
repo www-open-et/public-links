@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3729,
+      "next_id": 3730,
       "links": [
         {
           "id": 1,
@@ -37284,6 +37284,16 @@
           "title": "Manager – Administration",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:52.488Z"
+        },
+        {
+          "id": 3729,
+          "code": "3729",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OjqOeMSgtp-accountant",
+          "url_hash": "a480b3ef8595ee3e441df9481e128d3cab80cf39be55cb68ad4c9ac16acfa8a1",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:52.667Z"
         }
       ]
     }
