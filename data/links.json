@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3703,
+      "next_id": 3704,
       "links": [
         {
           "id": 1,
@@ -37024,6 +37024,16 @@
           "title": "Field Transaction Coordinator – Apiculture, Jimma–Gera",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:32.316Z"
+        },
+        {
+          "id": 3703,
+          "code": "3703",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hcvZHIttDX-senior-auto-mobile-driver",
+          "url_hash": "db513fc02f5f46a538ec4e597a7e9c82a350230ec45a3c4d30939e6326889963",
+          "title": "Senior Auto Mobile Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:32.494Z"
         }
       ]
     }
