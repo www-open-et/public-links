@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3728,
+      "next_id": 3729,
       "links": [
         {
           "id": 1,
@@ -37274,6 +37274,16 @@
           "title": "Senior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:52.308Z"
+        },
+        {
+          "id": 3728,
+          "code": "3728",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MPw6XKKebD-manager-administration",
+          "url_hash": "9c942102492ad8f9564008321453d60fbe7fd4f48969e7dd885bc44eb5b0e4e5",
+          "title": "Manager – Administration",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:52.488Z"
         }
       ]
     }
