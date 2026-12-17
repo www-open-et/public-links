@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3659,
+      "next_id": 3660,
       "links": [
         {
           "id": 1,
@@ -36584,6 +36584,16 @@
           "title": "Transsion Manufacturing PLC – 2 Job Vacancies in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T10:38:34.202Z"
+        },
+        {
+          "id": 3659,
+          "code": "3659",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/unity-university-18-job-vacancies-in-ethiopia-540ddffb",
+          "url_hash": "4197fd9603a7f26da21fea9583793fafd65e0bbf8dabc360297f09c22ba21ba9",
+          "title": "Unity University – 18 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T10:38:34.381Z"
         }
       ]
     }
