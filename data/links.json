@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3625,
+      "next_id": 3626,
       "links": [
         {
           "id": 1,
@@ -36244,6 +36244,16 @@
           "title": "NATIONAL PROJECT COORDINATOR (NPC)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T07:17:04.129Z"
+        },
+        {
+          "id": 3625,
+          "code": "3625",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oedEqVHk2v-medical-outreach-referral-development-officer",
+          "url_hash": "c205672286bb7928fe15ffe6ccc548f7cb93112fbae1a6f7c664271194e0452a",
+          "title": "MEDICAL OUTREACH & REFERRAL DEVELOPMENT OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T07:17:04.302Z"
         }
       ]
     }
