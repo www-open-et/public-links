@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3762,
+      "next_id": 3763,
       "links": [
         {
           "id": 1,
@@ -37614,6 +37614,16 @@
           "title": "NICU HEAD NURSE",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:56:56.596Z"
+        },
+        {
+          "id": 3762,
+          "code": "3762",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pNHvbarUYN-electrician",
+          "url_hash": "b732f8ea31e55d302a1defb480f98e894ab7e7f33419c89682fb38c42fe46100",
+          "title": "Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:56:56.777Z"
         }
       ]
     }
