@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3655,
+      "next_id": 3656,
       "links": [
         {
           "id": 1,
@@ -36544,6 +36544,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T09:27:37.079Z"
+        },
+        {
+          "id": 3655,
+          "code": "3655",
+          "business": "kbjobs",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/",
+          "url_hash": "74e041bc4425259da6c47032bf51c402d3f720cdda6892c44c3e9f376d1b29bd",
+          "title": "Internship 133/2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T09:27:37.323Z"
         }
       ]
     }
