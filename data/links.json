@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3616,
+      "next_id": 3617,
       "links": [
         {
           "id": 1,
@@ -36154,6 +36154,16 @@
           "title": "Senior Consultant – Financial Reporting and Business Risk Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T07:17:02.546Z"
+        },
+        {
+          "id": 3616,
+          "code": "3616",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/POwOXzEfcc-outdoor-sales",
+          "url_hash": "2022998494edb134cef118de7de6e00b41eba5f56c4c315c3ab9f55a1686a880",
+          "title": "Outdoor Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T07:17:02.733Z"
         }
       ]
     }
