@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3692,
+      "next_id": 3693,
       "links": [
         {
           "id": 1,
@@ -36914,6 +36914,16 @@
           "title": "Mnave Industrial PLC | Senior Sales Account Executive | Sales Officer, Animal Feed Premix",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:30.358Z"
+        },
+        {
+          "id": 3692,
+          "code": "3692",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GfMLXWX8xP-monitoring-evaluation-and-learning-mel-lead",
+          "url_hash": "4178edfa248235cd589063068a78987732b37532fad9dae3d706c5bead618675",
+          "title": "Monitoring, Evaluation and Learning (MEL) Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:30.535Z"
         }
       ]
     }
