@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3743,
+      "next_id": 3744,
       "links": [
         {
           "id": 1,
@@ -37424,6 +37424,16 @@
           "title": "EXECUTIVE SECRETARY (AI-ENABLED)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:55.954Z"
+        },
+        {
+          "id": 3743,
+          "code": "3743",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xwqOASajWs-spare-parts-manager-or-mechanic",
+          "url_hash": "18ea4f76588b2fd431718fa2b69f160ff21c2e979736d10b446b832a091b40b2",
+          "title": "Spare Parts Manager or Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:56.122Z"
         }
       ]
     }
