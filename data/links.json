@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3768,
+      "next_id": 3769,
       "links": [
         {
           "id": 1,
@@ -37674,6 +37674,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:56:57.748Z"
+        },
+        {
+          "id": 3768,
+          "code": "3768",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JTZAYBtuWJ-finance-manager",
+          "url_hash": "c61e4d699df8f6ca0853a6f7b1f190facdd8c91740b7e969a596977b77257f54",
+          "title": "Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T17:01:33.951Z"
         }
       ]
     }
