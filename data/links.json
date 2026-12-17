@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3634,
+      "next_id": 3635,
       "links": [
         {
           "id": 1,
@@ -36334,6 +36334,16 @@
           "title": "Business Controller",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T08:27:48.441Z"
+        },
+        {
+          "id": 3634,
+          "code": "3634",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7cYhw5DedI-senior-electrician",
+          "url_hash": "a5db7f301822323ceef236fcd364d53d134d3c026b0099691b604e9e46cabd9b",
+          "title": "Senior Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T08:27:48.631Z"
         }
       ]
     }
