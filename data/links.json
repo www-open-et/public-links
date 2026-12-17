@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3710,
+      "next_id": 3711,
       "links": [
         {
           "id": 1,
@@ -37094,6 +37094,16 @@
           "title": "Value Chain Analyst – Apiculture",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:33.572Z"
+        },
+        {
+          "id": 3710,
+          "code": "3710",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/y9kL5dPKAU-earthmoving-equipment-operator-level-3-wheel",
+          "url_hash": "b40bc0ef4e52739391985c97503a4eec666a1fedc154f3cbd45336decaaa4fda",
+          "title": "Earthmoving Equipment Operator Level 3 (Wheel)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:33.750Z"
         }
       ]
     }
