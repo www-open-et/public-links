@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3685,
+      "next_id": 3686,
       "links": [
         {
           "id": 1,
@@ -36844,6 +36844,16 @@
           "title": "Cost and Tender Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:29.065Z"
+        },
+        {
+          "id": 3685,
+          "code": "3685",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0QBd6iDMJV-field-transaction-cfield-transaction-coordinator-apiculture-kaffa-shekaoordinator-apiculture-jimma-gera",
+          "url_hash": "58ff5f33231de25e5f97c2777372ccdbf5bb87fc693fa69fe1f067fcbb6e5c27",
+          "title": "Field Transaction CField Transaction Coordinator – Apiculture, Kaffa–Shekaoordinator – Apiculture, J",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:29.261Z"
         }
       ]
     }
