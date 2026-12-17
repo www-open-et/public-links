@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3708,
+      "next_id": 3709,
       "links": [
         {
           "id": 1,
@@ -37074,6 +37074,16 @@
           "title": "Communication Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:33.216Z"
+        },
+        {
+          "id": 3708,
+          "code": "3708",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uH9jvoLJjB-senior-accountant",
+          "url_hash": "5d57c6d97a05997167072fd4df59f098441ff5401e87c52257da76d5cb460571",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:33.394Z"
         }
       ]
     }
