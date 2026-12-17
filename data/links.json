@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3714,
+      "next_id": 3715,
       "links": [
         {
           "id": 1,
@@ -37134,6 +37134,16 @@
           "title": "Embassy of Canada Job Vacancy 2026 – Program Analyst/Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:49.232Z"
+        },
+        {
+          "id": 3714,
+          "code": "3714",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/english-teacher-88990edf",
+          "url_hash": "4334287da38a5111bda8fc039db64f64295687900814742cfb0123df47a095d9",
+          "title": "English Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:49.414Z"
         }
       ]
     }
