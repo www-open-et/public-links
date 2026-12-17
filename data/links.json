@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3638,
+      "next_id": 3639,
       "links": [
         {
           "id": 1,
@@ -36374,6 +36374,16 @@
           "title": "Junior and senior Sales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T08:27:49.174Z"
+        },
+        {
+          "id": 3638,
+          "code": "3638",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/H7XPau7m0f-marketing-sales-manager",
+          "url_hash": "5b831d38edbcac8aa31c97f38db48264280432b21ff94b9ea9cc71e9599d6884",
+          "title": "Marketing & Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T08:27:49.349Z"
         }
       ]
     }
