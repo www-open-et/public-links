@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3614,
+      "next_id": 3615,
       "links": [
         {
           "id": 1,
@@ -36134,6 +36134,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T07:17:02.195Z"
+        },
+        {
+          "id": 3614,
+          "code": "3614",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DWyuGHmBe5-senior-accountant",
+          "url_hash": "9b9a74ec5e10710c19e8768dcb6c09c1f81f44edbf7c7ed8694696af45504963",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T07:17:02.371Z"
         }
       ]
     }
