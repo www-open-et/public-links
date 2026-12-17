@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3618,
+      "next_id": 3619,
       "links": [
         {
           "id": 1,
@@ -36174,6 +36174,16 @@
           "title": "HR Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T07:17:02.909Z"
+        },
+        {
+          "id": 3618,
+          "code": "3618",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gHe8KRjmSH-project-coordinator",
+          "url_hash": "31b651323a4fadc19bca3ab4ef7898a41450a498422201f0e2a70c79786c7fcb",
+          "title": "Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T07:17:03.090Z"
         }
       ]
     }
