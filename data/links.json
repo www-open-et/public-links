@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3706,
+      "next_id": 3707,
       "links": [
         {
           "id": 1,
@@ -37054,6 +37054,16 @@
           "title": "Transaction and Finance Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:32.860Z"
+        },
+        {
+          "id": 3706,
+          "code": "3706",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/u0StIUKh60-senior-project-accountant",
+          "url_hash": "53f7edd5bd31870e09fc61313a75eb01f61f983fc0680ad4b74054e23ad80ee5",
+          "title": "Senior Project Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:33.039Z"
         }
       ]
     }
