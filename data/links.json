@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3682,
+      "next_id": 3683,
       "links": [
         {
           "id": 1,
@@ -36814,6 +36814,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T11:39:48.173Z"
+        },
+        {
+          "id": 3682,
+          "code": "3682",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vq5YZU148T-construction-forman",
+          "url_hash": "54ceb919f884465c037529a443b169de754e26c907194cae71b4d344da5d3065",
+          "title": "Construction Forman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T11:39:48.350Z"
         }
       ]
     }
