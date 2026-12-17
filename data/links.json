@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3717,
+      "next_id": 3718,
       "links": [
         {
           "id": 1,
@@ -37164,6 +37164,16 @@
           "title": "Sungo Solar Import PLC – 5 Job Vacancies in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:49.790Z"
+        },
+        {
+          "id": 3717,
+          "code": "3717",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2GrJvdsjdE-quality-assurance-lead",
+          "url_hash": "975b0703087bf24482f62dee01ce3b4d226f982e0d3bf980caec8a90bb99d210",
+          "title": "Quality Assurance Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:50.093Z"
         }
       ]
     }
