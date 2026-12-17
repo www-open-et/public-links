@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3646,
+      "next_id": 3647,
       "links": [
         {
           "id": 1,
@@ -36454,6 +36454,16 @@
           "title": "Quality Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T08:27:50.591Z"
+        },
+        {
+          "id": 3646,
+          "code": "3646",
+          "business": "kbjobs",
+          "url": "https://www.ethiofriendsfoundation.org/",
+          "url_hash": "c14bd442499e37319175e3503ccf8b03b32b23e3dd8cd4654e9232c802b650e3",
+          "title": "Media and Communications Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T08:27:50.764Z"
         }
       ]
     }
