@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3650,
+      "next_id": 3651,
       "links": [
         {
           "id": 1,
@@ -36494,6 +36494,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T09:27:36.184Z"
+        },
+        {
+          "id": 3650,
+          "code": "3650",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UKRbuBPYpG-mechanical-engineersenior-mechanical-technician",
+          "url_hash": "6286181db0f3c5e00b9ef133715191b558eae4095bd7a63c178f1bedf9e76ba1",
+          "title": "Mechanical Engineer/Senior Mechanical Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T09:27:36.360Z"
         }
       ]
     }
