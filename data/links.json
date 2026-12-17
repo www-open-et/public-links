@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3623,
+      "next_id": 3624,
       "links": [
         {
           "id": 1,
@@ -36224,6 +36224,16 @@
           "title": "Senior International Purchasing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T07:17:03.789Z"
+        },
+        {
+          "id": 3623,
+          "code": "3623",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nO2EBI7swg-carpenter",
+          "url_hash": "9258ac4bc0d974e2f90c157e43dbeb201757cebdc865ffde0a573c046bd0ed86",
+          "title": "Carpenter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T07:17:03.974Z"
         }
       ]
     }
