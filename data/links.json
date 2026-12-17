@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3733,
+      "next_id": 3734,
       "links": [
         {
           "id": 1,
@@ -37324,6 +37324,16 @@
           "title": "Warehouse Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:53.534Z"
+        },
+        {
+          "id": 3733,
+          "code": "3733",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZOOBDVEpKi-executive-secretary",
+          "url_hash": "b77b54687d7c1ef72385fa83489cea5442d0c5da374ab171b2126a477860ab4a",
+          "title": "Executive Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:53.716Z"
         }
       ]
     }
