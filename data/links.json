@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3745,
+      "next_id": 3746,
       "links": [
         {
           "id": 1,
@@ -37444,6 +37444,16 @@
           "title": "Sales Representative (Van Sales)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:56.361Z"
+        },
+        {
+          "id": 3745,
+          "code": "3745",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yN0SdNMwlB-office-engineer",
+          "url_hash": "cf9a49e6c2ba78b93f8293dd30b711440c39e1f6a2fc0f83d0ad489c43f17841",
+          "title": "Office Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:56.542Z"
         }
       ]
     }
