@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3697,
+      "next_id": 3698,
       "links": [
         {
           "id": 1,
@@ -36964,6 +36964,16 @@
           "title": "Supply Division Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:31.248Z"
+        },
+        {
+          "id": 3697,
+          "code": "3697",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WgOcoy9Nkn-associate-transaction-and-finance-advisor",
+          "url_hash": "a476e2f31c0c0b31e4d96e12f32a12d5cdbb6b9c529a9d2ec8427c99192d5ea6",
+          "title": "Associate – Transaction and Finance Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:31.435Z"
         }
       ]
     }
