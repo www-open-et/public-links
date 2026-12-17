@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3716,
+      "next_id": 3717,
       "links": [
         {
           "id": 1,
@@ -37154,6 +37154,16 @@
           "title": "GIZ Job Vacancy 2026 – Graduate Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:49.607Z"
+        },
+        {
+          "id": 3716,
+          "code": "3716",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/sungo-solar-import-plc-5-job-vacancies-in-ethiopia-6f1f550a",
+          "url_hash": "56a687b334497eef9677a78285b18311b3355420fe723a09e9b2b86a3d307dd3",
+          "title": "Sungo Solar Import PLC – 5 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:49.790Z"
         }
       ]
     }
