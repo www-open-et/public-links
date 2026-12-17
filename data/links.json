@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3719,
+      "next_id": 3720,
       "links": [
         {
           "id": 1,
@@ -37184,6 +37184,16 @@
           "title": "STRIDES Ethiopia Zonal Polio Surveillance Consultants",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:50.332Z"
+        },
+        {
+          "id": 3719,
+          "code": "3719",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/65aJ6CZQnk-assistant-structural-engineer-bridges-culverts-location-city-project-site",
+          "url_hash": "335c7276598d23ad9cf9a85d1f02fb123937f2cff7977192c9bef1ae5487d903",
+          "title": "Assistant Structural Engineer (Bridges & Culverts) Location: City / Project Site",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:50.513Z"
         }
       ]
     }
