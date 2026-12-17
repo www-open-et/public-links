@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3748,
+      "next_id": 3749,
       "links": [
         {
           "id": 1,
@@ -37474,6 +37474,16 @@
           "title": "HR Officer Talent Acquisition",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:56.973Z"
+        },
+        {
+          "id": 3748,
+          "code": "3748",
+          "business": "kbjobs",
+          "url": "https://recruiting.ultipro.com/TEC1006TESER/JobBoard/817b593e-69ab-4cba-b403-869d36c4b229/OpportunityDetail?opportunityId=e3bb9ece-a28b-4960-8c30-0ea9c0f37059&utm_source=chatgpt.com",
+          "url_hash": "26e8372a1bcfbd8820c7cbd11ce511c8c6f7c977eec1a7a853cf5e23dba5dfb6",
+          "title": "Business Advisor Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:57.187Z"
         }
       ]
     }
