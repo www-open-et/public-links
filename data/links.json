@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3627,
+      "next_id": 3628,
       "links": [
         {
           "id": 1,
@@ -36264,6 +36264,16 @@
           "title": "Painter (Finisher)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T07:17:04.476Z"
+        },
+        {
+          "id": 3627,
+          "code": "3627",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sORBfuE9bS-monitoring-evaluation-officer",
+          "url_hash": "60a439cb957cf88c7de91b790656b810620a1bac43c724e7ca4344f286353040",
+          "title": "MONITORING & EVALUATION OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T07:17:04.649Z"
         }
       ]
     }
