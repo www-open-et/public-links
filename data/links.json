@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3737,
+      "next_id": 3738,
       "links": [
         {
           "id": 1,
@@ -37364,6 +37364,16 @@
           "title": "REQUEST FOR EXPRESSION OF INTEREST (INDIVIDUAL CONSULTANTS)  FOR CONSULTANCY SERVICES TO CONDUCT A P",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:54.520Z"
+        },
+        {
+          "id": 3737,
+          "code": "3737",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lqh9PSAICK-microbiologist",
+          "url_hash": "ca9ac789e602a4cc2565bae149d9378a0d923bbadd7c5d491d92e2b958aeff7a",
+          "title": "Microbiologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:54.710Z"
         }
       ]
     }
