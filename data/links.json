@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3681,
+      "next_id": 3682,
       "links": [
         {
           "id": 1,
@@ -36804,6 +36804,16 @@
           "title": "Sexual and Reproductive Health and Right (SRHR) Project Officer(Jimma)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T11:39:47.994Z"
+        },
+        {
+          "id": 3681,
+          "code": "3681",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/kOqEjtPqQw-marketing-manager",
+          "url_hash": "37390b8fa7ee727da5ab514eb9999f6bfec5ad0a77be3983b62fdc2e08b74e26",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T11:39:48.173Z"
         }
       ]
     }
