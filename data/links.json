@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3661,
+      "next_id": 3662,
       "links": [
         {
           "id": 1,
@@ -36604,6 +36604,16 @@
           "title": "Yegna Microfinance Institution – 5 Job Vacancies in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T10:38:34.558Z"
+        },
+        {
+          "id": 3661,
+          "code": "3661",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KncVTw5tcj-purchasing-officer",
+          "url_hash": "93bd3559de705355e222b90c42b4f89b4c2f3d3b4ede26abe2545290c23eb658",
+          "title": "Purchasing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T10:38:34.737Z"
         }
       ]
     }
