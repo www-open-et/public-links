@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3642,
+      "next_id": 3643,
       "links": [
         {
           "id": 1,
@@ -36414,6 +36414,16 @@
           "title": "Internal Medicine Medical Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T08:27:49.892Z"
+        },
+        {
+          "id": 3642,
+          "code": "3642",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lA02DRjFIh-media-and-communications-officer",
+          "url_hash": "2f4bbfe6608b1be83fa5a4a62adc65e2bfb76826dcbf0f24627aa0e6f67f8074",
+          "title": "Media and Communications Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T08:27:50.069Z"
         }
       ]
     }
