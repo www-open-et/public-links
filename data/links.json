@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3656,
+      "next_id": 3657,
       "links": [
         {
           "id": 1,
@@ -36554,6 +36554,16 @@
           "title": "Internship 133/2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T09:27:37.323Z"
+        },
+        {
+          "id": 3656,
+          "code": "3656",
+          "business": "kbjobs",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/?job=internship-120-2026-465802a48d2a",
+          "url_hash": "fc5ca38e0698a19ea15f947c9ad72ceea3592b10951b5fdf33115e5342b4206f",
+          "title": "Internship 133/2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T09:27:37.498Z"
         }
       ]
     }
