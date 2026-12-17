@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3724,
+      "next_id": 3725,
       "links": [
         {
           "id": 1,
@@ -37234,6 +37234,16 @@
           "title": "Quality Inspector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:51.600Z"
+        },
+        {
+          "id": 3724,
+          "code": "3724",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HLaOVEj9un-warehouse-supervisor",
+          "url_hash": "8acdcaa56255a692c159f73006c4780b64d4d66887551184423373d8da8d388a",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:51.779Z"
         }
       ]
     }
