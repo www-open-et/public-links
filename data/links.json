@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3740,
+      "next_id": 3741,
       "links": [
         {
           "id": 1,
@@ -37394,6 +37394,16 @@
           "title": "General Manager - Great Abyssinia PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:55.122Z"
+        },
+        {
+          "id": 3740,
+          "code": "3740",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qz8BqDixTW-senior-legal-officer",
+          "url_hash": "27e4c1e780bd34d3fa804870dcfd433ff7dcbe4248dfba97e6dbdc5abbce8519",
+          "title": "Senior Legal Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:55.302Z"
         }
       ]
     }
