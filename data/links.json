@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3722,
+      "next_id": 3723,
       "links": [
         {
           "id": 1,
@@ -37214,6 +37214,16 @@
           "title": "Business Advisor Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:51.066Z"
+        },
+        {
+          "id": 3722,
+          "code": "3722",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/FXo4wbDtIq-operational-director",
+          "url_hash": "31ecac8415ce3ad9c7d7813df4c712d021def09783fa1674f146eeef4d73098a",
+          "title": "Operational Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:51.362Z"
         }
       ]
     }
