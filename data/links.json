@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3704,
+      "next_id": 3705,
       "links": [
         {
           "id": 1,
@@ -37034,6 +37034,16 @@
           "title": "Senior Auto Mobile Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:32.494Z"
+        },
+        {
+          "id": 3704,
+          "code": "3704",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pzMPwQjGFK-project-finance-lead",
+          "url_hash": "035c0d930d50cda977edea9e453e12af78cc0a0a9da7da374d0ea7894028e7da",
+          "title": "Project Finance Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:32.671Z"
         }
       ]
     }
