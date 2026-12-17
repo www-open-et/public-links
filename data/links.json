@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3667,
+      "next_id": 3668,
       "links": [
         {
           "id": 1,
@@ -36664,6 +36664,16 @@
           "title": "Program Analyst/Coordinator (Anticipatory)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T10:38:35.638Z"
+        },
+        {
+          "id": 3667,
+          "code": "3667",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gNIIbb2O9j-banking-business-officer-i",
+          "url_hash": "c3fff6bccb6d6b213e6dcbf6ff94348f717697fe5888fe6386cf9a943bed5cf7",
+          "title": "Banking Business Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T10:38:35.814Z"
         }
       ]
     }
