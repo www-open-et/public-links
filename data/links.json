@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3736,
+      "next_id": 3737,
       "links": [
         {
           "id": 1,
@@ -37354,6 +37354,16 @@
           "title": "Office Manager (Female Applicants Only)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:54.281Z"
+        },
+        {
+          "id": 3736,
+          "code": "3736",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/j0DCGQI7Ab-request-for-expression-of-interest-individual-consultants-for-consultancy-services-to-conduct-a-procurement-audit-of-gender-transformation-and-climate-resilience-gtcr-in-afar-and-oromia-regional-states-ethiopia",
+          "url_hash": "e83d5226db749291ae43702420a34848107b531d9c456c712afb3cd5c8bee120",
+          "title": "REQUEST FOR EXPRESSION OF INTEREST (INDIVIDUAL CONSULTANTS)  FOR CONSULTANCY SERVICES TO CONDUCT A P",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:54.520Z"
         }
       ]
     }
