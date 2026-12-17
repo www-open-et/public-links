@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3621,
+      "next_id": 3622,
       "links": [
         {
           "id": 1,
@@ -36204,6 +36204,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T07:17:03.438Z"
+        },
+        {
+          "id": 3621,
+          "code": "3621",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jHxr9Gew2o-junior-logistics-officer",
+          "url_hash": "b4a2d721b74c9d048bd0e482e3f1c8708d81cb7bbc739fa9ad9abcf5d510732f",
+          "title": "Junior Logistics Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T07:17:03.613Z"
         }
       ]
     }
