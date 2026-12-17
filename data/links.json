@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3765,
+      "next_id": 3766,
       "links": [
         {
           "id": 1,
@@ -37644,6 +37644,16 @@
           "title": "Customer Service Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:56:57.123Z"
+        },
+        {
+          "id": 3765,
+          "code": "3765",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sU1R89sdMl-junior-accountant",
+          "url_hash": "7a82d740537aa10d477f8924b355c2f300c68138f098982019cb76d437c297a2",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:56:57.319Z"
         }
       ]
     }
