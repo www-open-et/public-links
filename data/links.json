@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3709,
+      "next_id": 3710,
       "links": [
         {
           "id": 1,
@@ -37084,6 +37084,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:33.394Z"
+        },
+        {
+          "id": 3709,
+          "code": "3709",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vNGsFNWib2-value-chain-analyst-apiculture",
+          "url_hash": "9ab176bd53c5a1aeff132297827a9f35bed84ca8c30230b0ed9ca897f29c2092",
+          "title": "Value Chain Analyst – Apiculture",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:33.572Z"
         }
       ]
     }
