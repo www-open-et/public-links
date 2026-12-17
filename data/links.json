@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3726,
+      "next_id": 3727,
       "links": [
         {
           "id": 1,
@@ -37254,6 +37254,16 @@
           "title": "HR Officer Talent Acquisition",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:51.958Z"
+        },
+        {
+          "id": 3726,
+          "code": "3726",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KghfYfdNF8-consultancy-work-announcement",
+          "url_hash": "b897c9e1c002d70385163c4b9fd33381c7b623d95101db34e55f26ae3a4ed43f",
+          "title": "Consultancy Work Announcement",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:52.118Z"
         }
       ]
     }
