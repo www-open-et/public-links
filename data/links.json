@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3757,
+      "next_id": 3758,
       "links": [
         {
           "id": 1,
@@ -37564,6 +37564,16 @@
           "title": "Property Officer / Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:56:55.656Z"
+        },
+        {
+          "id": 3757,
+          "code": "3757",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KdR0ZVKO5d-project-implementation-and-transition-associate-director",
+          "url_hash": "472f5d7b6fd722ce4286c36f3db1d4af1e396eac77247a8115caaefcbcc21d4b",
+          "title": "Project Implementation and Transition Associate Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:56:55.850Z"
         }
       ]
     }
