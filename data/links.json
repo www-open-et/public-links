@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3746,
+      "next_id": 3747,
       "links": [
         {
           "id": 1,
@@ -37454,6 +37454,16 @@
           "title": "Office Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:56.542Z"
+        },
+        {
+          "id": 3746,
+          "code": "3746",
+          "business": "kbjobs",
+          "url": "https://forms.gle/UQQ3paArXuEjXzrL8",
+          "url_hash": "22842bce310d0fb7125ed5f1e12fcbb7176580fef6a857d4deee64d0fd525c67",
+          "title": "Quality Assurance Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:56.782Z"
         }
       ]
     }
