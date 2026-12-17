@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3674,
+      "next_id": 3675,
       "links": [
         {
           "id": 1,
@@ -36734,6 +36734,16 @@
           "title": "Legal Officer / Attorney",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T11:39:46.715Z"
+        },
+        {
+          "id": 3674,
+          "code": "3674",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/40Nzv5zuo2-senior-site-engineer",
+          "url_hash": "8b762fdec3b11e8a1a8bea8a2e6335034b2fa121a9172f5a0a4ea549a7e09c34",
+          "title": "Senior Site Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T11:39:46.895Z"
         }
       ]
     }
