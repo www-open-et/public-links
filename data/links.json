@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3721,
+      "next_id": 3722,
       "links": [
         {
           "id": 1,
@@ -37204,6 +37204,16 @@
           "title": "Solar Systems Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:50.815Z"
+        },
+        {
+          "id": 3721,
+          "code": "3721",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/C9Kfg9qs4C-business-advisor-intern",
+          "url_hash": "b2021c0919b63072f6ec099b6fc61d716e4990d4ddf7d2df0d4300ea9fdd4054",
+          "title": "Business Advisor Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:51.066Z"
         }
       ]
     }
