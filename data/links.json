@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3645,
+      "next_id": 3646,
       "links": [
         {
           "id": 1,
@@ -36444,6 +36444,16 @@
           "title": "Senior Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T08:27:50.417Z"
+        },
+        {
+          "id": 3645,
+          "code": "3645",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ysb6l5kTFx-quality-manager",
+          "url_hash": "64fa9c80755ed5550bbc2fc055afb5525e5955bddaff6eb6e629e8f53e123ecb",
+          "title": "Quality Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T08:27:50.591Z"
         }
       ]
     }
