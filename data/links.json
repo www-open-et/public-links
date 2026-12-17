@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3669,
+      "next_id": 3670,
       "links": [
         {
           "id": 1,
@@ -36684,6 +36684,16 @@
           "title": "Social Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T10:38:36.004Z"
+        },
+        {
+          "id": 3669,
+          "code": "3669",
+          "business": "kbjobs",
+          "url": "https://forms.gle/6ZxdHpeMscNtvRQW7",
+          "url_hash": "c013d9637519022183b1b51dd01b4e95b9b22edaf210beeb34be4763aa75f0ba",
+          "title": "Electrical Engineer/Senior Electrical Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T10:38:36.185Z"
         }
       ]
     }
