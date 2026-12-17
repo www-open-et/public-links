@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3705,
+      "next_id": 3706,
       "links": [
         {
           "id": 1,
@@ -37044,6 +37044,16 @@
           "title": "Project Finance Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:32.671Z"
+        },
+        {
+          "id": 3705,
+          "code": "3705",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/s8Zgl64I6i-transaction-and-finance-lead",
+          "url_hash": "d37203bc236943b8aabaabab9537ac1b54b7a98f01c28d9022e5788b69e4322f",
+          "title": "Transaction and Finance Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:32.860Z"
         }
       ]
     }
