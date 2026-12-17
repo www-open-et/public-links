@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3612,
+      "next_id": 3613,
       "links": [
         {
           "id": 1,
@@ -36114,6 +36114,16 @@
           "title": "Junior Commercial Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T07:17:01.841Z"
+        },
+        {
+          "id": 3612,
+          "code": "3612",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/60CHSusSJK-furniture-head",
+          "url_hash": "9c145540b8c5462652b2c6dd3bdcb16ca7781b47b23cb81f6c479abcc455d6ef",
+          "title": "Furniture Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T07:17:02.020Z"
         }
       ]
     }
