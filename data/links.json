@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3744,
+      "next_id": 3745,
       "links": [
         {
           "id": 1,
@@ -37434,6 +37434,16 @@
           "title": "Spare Parts Manager or Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:56.122Z"
+        },
+        {
+          "id": 3744,
+          "code": "3744",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yJrQkRJeY4-sales-representative-van-sales",
+          "url_hash": "c93355d04df7e989a7288fec4b5f7e0e091298bb50c7666df0ea8f28eea48836",
+          "title": "Sales Representative (Van Sales)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:56.361Z"
         }
       ]
     }
