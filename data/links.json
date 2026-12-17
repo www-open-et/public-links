@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3615,
+      "next_id": 3616,
       "links": [
         {
           "id": 1,
@@ -36144,6 +36144,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T07:17:02.371Z"
+        },
+        {
+          "id": 3615,
+          "code": "3615",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DuVSx4qrWU-senior-consultant-financial-reporting-and-business-risk-services",
+          "url_hash": "4ee6754ca0a6f2dad0b29f1490f43ef60b8d9a2d5a52160d3a7950206a4256a9",
+          "title": "Senior Consultant – Financial Reporting and Business Risk Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T07:17:02.546Z"
         }
       ]
     }
