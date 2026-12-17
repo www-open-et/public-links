@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3702,
+      "next_id": 3703,
       "links": [
         {
           "id": 1,
@@ -37014,6 +37014,16 @@
           "title": "Branch Expansion Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:32.126Z"
+        },
+        {
+          "id": 3702,
+          "code": "3702",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gfYrxhUWvN-field-transaction-coordinator-apiculture-jimma-gera",
+          "url_hash": "5d9621db7fabb9381c549a8f0aee7718692f9977d08358567d34f042fcb33307",
+          "title": "Field Transaction Coordinator – Apiculture, Jimma–Gera",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:32.316Z"
         }
       ]
     }
