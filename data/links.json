@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3624,
+      "next_id": 3625,
       "links": [
         {
           "id": 1,
@@ -36234,6 +36234,16 @@
           "title": "Carpenter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T07:17:03.974Z"
+        },
+        {
+          "id": 3624,
+          "code": "3624",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/nRnmkqCs16-national-project-coordinator-npc",
+          "url_hash": "8bbfa602af8920a5db4e24eec83227d1447bfcd8b5ce21649e9573ef388b5d94",
+          "title": "NATIONAL PROJECT COORDINATOR (NPC)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T07:17:04.129Z"
         }
       ]
     }
