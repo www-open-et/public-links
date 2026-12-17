@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3756,
+      "next_id": 3757,
       "links": [
         {
           "id": 1,
@@ -37554,6 +37554,16 @@
           "title": "Senior Property Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:56:55.472Z"
+        },
+        {
+          "id": 3756,
+          "code": "3756",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JOQcaO0Xj8-property-officer-storekeeper",
+          "url_hash": "2ddbb17a55e2a3cb0e7edef4bd144eefb52ed2d8bf1248c36e55d1025539a386",
+          "title": "Property Officer / Storekeeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:56:55.656Z"
         }
       ]
     }
