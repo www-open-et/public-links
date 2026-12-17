@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3633,
+      "next_id": 3634,
       "links": [
         {
           "id": 1,
@@ -36324,6 +36324,16 @@
           "title": "Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T08:27:48.265Z"
+        },
+        {
+          "id": 3633,
+          "code": "3633",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/79RxnGJ3V0-business-controller",
+          "url_hash": "49e2a18c9fc383f40bde1899d691f890be9aee69bce46efd2a59d11cd4c3dcff",
+          "title": "Business Controller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T08:27:48.441Z"
         }
       ]
     }
