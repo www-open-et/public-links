@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3759,
+      "next_id": 3760,
       "links": [
         {
           "id": 1,
@@ -37584,6 +37584,16 @@
           "title": "Sales Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:56:56.034Z"
+        },
+        {
+          "id": 3759,
+          "code": "3759",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Lh81WfDq2o-branch-manager",
+          "url_hash": "9c70a11347103487928d3b243ab76909412ca190e39ca87d06ebd54c43225e0e",
+          "title": "Branch Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:56:56.217Z"
         }
       ]
     }
