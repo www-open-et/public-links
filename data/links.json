@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3750,
+      "next_id": 3751,
       "links": [
         {
           "id": 1,
@@ -37494,6 +37494,16 @@
           "title": "Embassy of Canada Job Vacancy 2026 – Program Analyst/Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:57.370Z"
+        },
+        {
+          "id": 3750,
+          "code": "3750",
+          "business": "kbjobs",
+          "url": "https://t.me/amcoHR",
+          "url_hash": "47810963f108304b8d3a920587c8e7db60112c4db6eac7343c8e089e1836e60b",
+          "title": "Senior Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:57.550Z"
         }
       ]
     }
