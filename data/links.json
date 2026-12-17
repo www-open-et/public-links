@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3631,
+      "next_id": 3632,
       "links": [
         {
           "id": 1,
@@ -36304,6 +36304,16 @@
           "title": "Junior Human Resource (HR) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T08:27:47.915Z"
+        },
+        {
+          "id": 3631,
+          "code": "3631",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4mYtGycmIh-graphic-designer-brand-marketing-communications-tecno-ethiopia",
+          "url_hash": "9351f03c2447694f3a31005cdfb69706a87ec7896bfb6b0267dcad1aafa97c0e",
+          "title": "Graphic Designer – Brand & Marketing Communications (TECNO Ethiopia)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T08:27:48.088Z"
         }
       ]
     }
