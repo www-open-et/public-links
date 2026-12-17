@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3644,
+      "next_id": 3645,
       "links": [
         {
           "id": 1,
@@ -36434,6 +36434,16 @@
           "title": "Phlebotomist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T08:27:50.243Z"
+        },
+        {
+          "id": 3644,
+          "code": "3644",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/puhk3EdJta-senior-mechanic",
+          "url_hash": "bcfe27aafa01f6da3c7cd6ad82f94b0611a8ecae458170f81d792146c856e123",
+          "title": "Senior Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T08:27:50.417Z"
         }
       ]
     }
