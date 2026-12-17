@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3665,
+      "next_id": 3666,
       "links": [
         {
           "id": 1,
@@ -36644,6 +36644,16 @@
           "title": "English Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T10:38:35.284Z"
+        },
+        {
+          "id": 3665,
+          "code": "3665",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bWnnpz2jMh-invitation-for-the-provision-of-external-audit-service",
+          "url_hash": "ad068af797318e144e95610a6d043246ed7293ed3ca198c60949447934e9d06b",
+          "title": "Invitation for the provision of external audit service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T10:38:35.462Z"
         }
       ]
     }
