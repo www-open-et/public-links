@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3647,
+      "next_id": 3648,
       "links": [
         {
           "id": 1,
@@ -36464,6 +36464,16 @@
           "title": "Media and Communications Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T08:27:50.764Z"
+        },
+        {
+          "id": 3647,
+          "code": "3647",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8sxTvaiE9N-tor-consultancy-service-for-the-development-of-eurikas-environmental-social-and-governance-esg-framework-and-operational-manual-under-the-inclusive-gender-equity-and-empowerment-project-eth-1229-22",
+          "url_hash": "6837e4eaa9504e5e6241c247278058976721bed3f4d8d4556bd43e5f3c8b0aaa",
+          "title": "TOR: Consultancy Service for the Development of Eurika’s Environmental, Social and Governance (ESG) ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T09:27:35.827Z"
         }
       ]
     }
