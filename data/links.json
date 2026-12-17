@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3689,
+      "next_id": 3690,
       "links": [
         {
           "id": 1,
@@ -36884,6 +36884,16 @@
           "title": "Value Chain Portfolio Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:29.811Z"
+        },
+        {
+          "id": 3689,
+          "code": "3689",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/C28p9Sj1wy-accounts-payable-clerk",
+          "url_hash": "1b492e1fb59c8d553caeb77e5445ad3c2efbabd9dc27ec6a4f2f346a608e6bb1",
+          "title": "Accounts Payable Clerk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:30.001Z"
         }
       ]
     }
