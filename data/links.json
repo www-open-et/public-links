@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3723,
+      "next_id": 3724,
       "links": [
         {
           "id": 1,
@@ -37224,6 +37224,16 @@
           "title": "Operational Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:51.362Z"
+        },
+        {
+          "id": 3723,
+          "code": "3723",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/H4QOzeebz0-quality-inspector",
+          "url_hash": "7351d1904bc4498c64908f68c16a8c0fc6efaaf42f38df75bf677eb0b8dfc8c2",
+          "title": "Quality Inspector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:51.600Z"
         }
       ]
     }
