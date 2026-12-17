@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3753,
+      "next_id": 3754,
       "links": [
         {
           "id": 1,
@@ -37524,6 +37524,16 @@
           "title": "Heavy Truck Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:56:54.908Z"
+        },
+        {
+          "id": 3753,
+          "code": "3753",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2qOOMenOCO-junior-environmental-hygiene-health-and-safety-ehhs-officer",
+          "url_hash": "a46486e023fe354d4063b27f10bc7e087829fbd230e40a9017f5302e17d26186",
+          "title": "Junior Environmental, Hygiene, Health and Safety (EHHS) Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:56:55.087Z"
         }
       ]
     }
