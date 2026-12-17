@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3663,
+      "next_id": 3664,
       "links": [
         {
           "id": 1,
@@ -36624,6 +36624,16 @@
           "title": "Electrical Engineer/Senior Electrical Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T10:38:34.927Z"
+        },
+        {
+          "id": 3663,
+          "code": "3663",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/XE0qQ4l47v-hr-manager",
+          "url_hash": "943cd6610afde6b5abe7d32edb92cf8f15ceab373cddec696aeff5b1c0591912",
+          "title": "HR Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T10:38:35.093Z"
         }
       ]
     }
