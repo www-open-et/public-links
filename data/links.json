@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3734,
+      "next_id": 3735,
       "links": [
         {
           "id": 1,
@@ -37334,6 +37334,16 @@
           "title": "Executive Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:53.716Z"
+        },
+        {
+          "id": 3734,
+          "code": "3734",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/aHKeCuN2Ov-collection-officer",
+          "url_hash": "0c42135b94d643dbfbb1a524621ad35b6d68002db0e92d5e37b8517b81cd9a02",
+          "title": "Collection Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:53.898Z"
         }
       ]
     }
