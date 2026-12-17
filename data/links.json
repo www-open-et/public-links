@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3635,
+      "next_id": 3636,
       "links": [
         {
           "id": 1,
@@ -36344,6 +36344,16 @@
           "title": "Senior Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T08:27:48.631Z"
+        },
+        {
+          "id": 3635,
+          "code": "3635",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9BLcTCuKBx-ev-manager",
+          "url_hash": "ed2bac07615715cbe216da1d308fb13440c14f6e2bfe568b5d54f3f45fd0ede0",
+          "title": "EV Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T08:27:48.807Z"
         }
       ]
     }
