@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3732,
+      "next_id": 3733,
       "links": [
         {
           "id": 1,
@@ -37314,6 +37314,16 @@
           "title": "Business Development Professional – Start-up Organization, Planning & Management (Part-time/Consulti",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:53.179Z"
+        },
+        {
+          "id": 3732,
+          "code": "3732",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZKYxOu7khY-warehouse-supervisor",
+          "url_hash": "648cf522ae197043f12aa3ed805e4cf51bc84383b4615515bb5a7a5cb775334a",
+          "title": "Warehouse Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:53.534Z"
         }
       ]
     }
