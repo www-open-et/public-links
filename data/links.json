@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3653,
+      "next_id": 3654,
       "links": [
         {
           "id": 1,
@@ -36524,6 +36524,16 @@
           "title": "Digitization and IS Support Department Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T09:27:36.728Z"
+        },
+        {
+          "id": 3653,
+          "code": "3653",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/qiR7ViXEIq-internship-1332026",
+          "url_hash": "43f4af63265e0dc6b592ed543c8d413f6b238d33faa457d8f716658536785cf4",
+          "title": "Internship 133/2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T09:27:36.904Z"
         }
       ]
     }
