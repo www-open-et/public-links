@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3660,
+      "next_id": 3661,
       "links": [
         {
           "id": 1,
@@ -36594,6 +36594,16 @@
           "title": "Unity University – 18 Job Vacancies in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T10:38:34.381Z"
+        },
+        {
+          "id": 3660,
+          "code": "3660",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/yegna-microfinance-institution-5-job-vacancies-in-ethiopia-6e2da166",
+          "url_hash": "a05792887c049434378f0d783780cbdae108a35d4c3ba92d5fce87feff6eca55",
+          "title": "Yegna Microfinance Institution – 5 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T10:38:34.558Z"
         }
       ]
     }
