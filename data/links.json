@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3641,
+      "next_id": 3642,
       "links": [
         {
           "id": 1,
@@ -36404,6 +36404,16 @@
           "title": "Senior Local Purchasing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T08:27:49.702Z"
+        },
+        {
+          "id": 3641,
+          "code": "3641",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bNuCKiyDBT-internal-medicine-medical-specialist",
+          "url_hash": "2657442f26a4604c36c164f9c7b9083de6239fc6c3d5d4366bfc9ea87e195743",
+          "title": "Internal Medicine Medical Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T08:27:49.892Z"
         }
       ]
     }
