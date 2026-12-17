@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3632,
+      "next_id": 3633,
       "links": [
         {
           "id": 1,
@@ -36314,6 +36314,16 @@
           "title": "Graphic Designer – Brand & Marketing Communications (TECNO Ethiopia)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T08:27:48.088Z"
+        },
+        {
+          "id": 3632,
+          "code": "3632",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/66cwg458Wp-quality-manager",
+          "url_hash": "6ac0a3e510e77a984e190b86db34f679f3b1074b2da6a89a74ffdc474928898a",
+          "title": "Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T08:27:48.265Z"
         }
       ]
     }
