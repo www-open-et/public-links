@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3755,
+      "next_id": 3756,
       "links": [
         {
           "id": 1,
@@ -37544,6 +37544,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:56:55.271Z"
+        },
+        {
+          "id": 3755,
+          "code": "3755",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HGItP1WF73-senior-property-advisor",
+          "url_hash": "294de5f9b4828c8c157f202d032ff37a41578491805fcabef27f786f4e207627",
+          "title": "Senior Property Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:56:55.472Z"
         }
       ]
     }
