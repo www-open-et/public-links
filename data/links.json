@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3701,
+      "next_id": 3702,
       "links": [
         {
           "id": 1,
@@ -37004,6 +37004,16 @@
           "title": "Program Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:31.967Z"
+        },
+        {
+          "id": 3701,
+          "code": "3701",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fv6PAvWHuZ-branch-expansion-manager",
+          "url_hash": "fbf0b7c5d56c9866b02ebbbb7939b669696b05cbdb47334eca1463758b2538ae",
+          "title": "Branch Expansion Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:32.126Z"
         }
       ]
     }
