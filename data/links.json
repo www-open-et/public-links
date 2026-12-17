@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3758,
+      "next_id": 3759,
       "links": [
         {
           "id": 1,
@@ -37574,6 +37574,16 @@
           "title": "Project Implementation and Transition Associate Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:56:55.850Z"
+        },
+        {
+          "id": 3758,
+          "code": "3758",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KgYJl8Fhq8-sales-manager",
+          "url_hash": "23bddff357be48a7dfdac36414b94f831ca81341be1b0aecdb6fed989a8c2ead",
+          "title": "Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:56:56.034Z"
         }
       ]
     }
