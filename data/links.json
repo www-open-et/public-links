@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3731,
+      "next_id": 3732,
       "links": [
         {
           "id": 1,
@@ -37304,6 +37304,16 @@
           "title": "STRIDES Ethiopia Polio Surveillance Technical Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:52.847Z"
+        },
+        {
+          "id": 3731,
+          "code": "3731",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Uq4y0RM3jP-business-development-professional-start-up-organization-planning-management-part-timeconsulting",
+          "url_hash": "e2641669dc89eef3508d7fb8c850a4543b8c37f0dde98f9e6e2ccdf6f90eb6ea",
+          "title": "Business Development Professional – Start-up Organization, Planning & Management (Part-time/Consulti",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:53.179Z"
         }
       ]
     }
