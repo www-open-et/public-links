@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3671,
+      "next_id": 3672,
       "links": [
         {
           "id": 1,
@@ -36704,6 +36704,16 @@
           "title": "Program Analyst/Coordinator (Anticipatory)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T10:38:36.362Z"
+        },
+        {
+          "id": 3671,
+          "code": "3671",
+          "business": "kbjobs",
+          "url": "https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=15772",
+          "url_hash": "a6efc5e649177b2f1451fd426e36a8f8d3fec71734c264b80467773fe1317316",
+          "title": "Program Analyst/Coordinator (Anticipatory)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T10:38:36.594Z"
         }
       ]
     }
