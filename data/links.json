@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3658,
+      "next_id": 3659,
       "links": [
         {
           "id": 1,
@@ -36574,6 +36574,16 @@
           "title": "Assistant GSE Operator – Ethiopian Airlines Job Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T10:38:34.013Z"
+        },
+        {
+          "id": 3658,
+          "code": "3658",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/transsion-manufacturing-plc-2-job-vacancies-in-ethiopia-cd4cfb1d",
+          "url_hash": "137420ccddbe0a85a3214375aab89ad200d371d4889fa24656d8fe6bd7daa4f2",
+          "title": "Transsion Manufacturing PLC – 2 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T10:38:34.202Z"
         }
       ]
     }
