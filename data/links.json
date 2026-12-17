@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3718,
+      "next_id": 3719,
       "links": [
         {
           "id": 1,
@@ -37174,6 +37174,16 @@
           "title": "Quality Assurance Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:50.093Z"
+        },
+        {
+          "id": 3718,
+          "code": "3718",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4ZB2g9iZ35-strides-ethiopia-zonal-polio-surveillance-consultants",
+          "url_hash": "794e77f23db291b648803801cc50ae8f1ea334410405df5692bbbcdb8b5c689c",
+          "title": "STRIDES Ethiopia Zonal Polio Surveillance Consultants",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:50.332Z"
         }
       ]
     }
