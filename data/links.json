@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3619,
+      "next_id": 3620,
       "links": [
         {
           "id": 1,
@@ -36184,6 +36184,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T07:17:03.090Z"
+        },
+        {
+          "id": 3619,
+          "code": "3619",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/glKHQapIOq-project-assistant",
+          "url_hash": "4d5739c1c47a9e106331f5010692e722ce3d3bac18c7cc3ad07f9d51fc73f5cd",
+          "title": "PROJECT ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T07:17:03.265Z"
         }
       ]
     }
