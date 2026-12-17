@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3727,
+      "next_id": 3728,
       "links": [
         {
           "id": 1,
@@ -37264,6 +37264,16 @@
           "title": "Consultancy Work Announcement",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T14:27:52.118Z"
+        },
+        {
+          "id": 3727,
+          "code": "3727",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LrVjbpanF8-senior-finance-officer",
+          "url_hash": "0c26beba8602fccde5c83e75bed53223529a6e65e3ecaec3b3e971100fb12c01",
+          "title": "Senior Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T14:27:52.308Z"
         }
       ]
     }
