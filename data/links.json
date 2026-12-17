@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3693,
+      "next_id": 3694,
       "links": [
         {
           "id": 1,
@@ -36924,6 +36924,16 @@
           "title": "Monitoring, Evaluation and Learning (MEL) Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T12:48:30.535Z"
+        },
+        {
+          "id": 3693,
+          "code": "3693",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PaAfzZGXHr-hr-assistant",
+          "url_hash": "64e8b0351a4eb799bf354aa776a037d2d20edede53b47698350e14996985d904",
+          "title": "HR Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-17T12:48:30.714Z"
         }
       ]
     }
