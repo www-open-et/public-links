@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4016,
+      "next_id": 4017,
       "links": [
         {
           "id": 1,
@@ -77840,6 +77840,16 @@
           "title": "New Mini Calus 5000 Mah Power Bank",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:14.805Z"
+        },
+        {
+          "id": 4016,
+          "code": "4016",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/cell-phones-tablets-accessories/power-bank-80000-mah-64WkiSgus2r4QCjjd3iPRoc5.html",
+          "url_hash": "9643663fc622ac8cc1fa8782c2fbf050780e2e5ad8f6c19cc2a3e952f25ddc0d",
+          "title": "Power Bank 80000 Mah",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:15.136Z"
         }
       ]
     }
