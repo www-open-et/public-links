@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3686,
+      "next_id": 3687,
       "links": [
         {
           "id": 1,
@@ -74540,6 +74540,16 @@
           "title": "Delita የምግብ ማብሰያ ኦቭን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:35.063Z"
+        },
+        {
+          "id": 3686,
+          "code": "3686",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-and-dining/feenik-2l-vacuum-flask-thermos-jug-peeremuse-eKOqQM8IYA1tmlp0ot74k2dK.html",
+          "url_hash": "bd3f2895f60c2020852e8d3464b8fe717204b2d15ec75d94bfbb59ef7edaf75e",
+          "title": "Feenik 2l Vacuum Flask , Thermos Jug ፔርሙስ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:35.338Z"
         }
       ]
     }
