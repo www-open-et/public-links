@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7172,
+      "next_id": 7173,
       "links": [
         {
           "id": 1,
@@ -109400,6 +109400,16 @@
           "title": "Little Flower",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:50.288Z"
+        },
+        {
+          "id": 7172,
+          "code": "7172",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/personal-mobility/3-in-1-scooter-AQR1qkcmPFMuDbwsVMLjl6fh.html",
+          "url_hash": "7536360f43af9700472ac89a1b76fdff36c4129af02346ffa2974513973c5c4b",
+          "title": "3 In 1 Scooter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:50.723Z"
         }
       ]
     }
