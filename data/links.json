@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1814,
+      "next_id": 1815,
       "links": [
         {
           "id": 1,
@@ -55820,6 +55820,16 @@
           "title": "Tax and Statutory Payments Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:15.856Z"
+        },
+        {
+          "id": 1814,
+          "code": "1814",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/RVgzof5V7l-general-forman",
+          "url_hash": "08ceb4414a4f67d7afe076638a3e09de30e8c299d9304d7a2ef4964b9e0a7e9c",
+          "title": "General Forman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:16.064Z"
         }
       ]
     }
