@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 642,
+      "next_id": 643,
       "links": [
         {
           "id": 1,
@@ -44100,6 +44100,16 @@
           "title": "Sales Executive – Protective Coatings",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:17.271Z"
+        },
+        {
+          "id": 642,
+          "code": "0642",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/sales-human-resources-coffee-export-and-administrative-job-vacancies-dbadd581",
+          "url_hash": "e53acb6f135d298f253ccfabed4ebc64aa113796d5bd706da9ed1a8ebf478705",
+          "title": "Sales, Human Resources, Coffee Export and Administrative Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:17.450Z"
         }
       ]
     }
