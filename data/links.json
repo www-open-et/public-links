@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4172,
+      "next_id": 4173,
       "links": [
         {
           "id": 1,
@@ -79400,6 +79400,16 @@
           "title": "Camera Man ለሁሉም ቀርጻ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:05.098Z"
+        },
+        {
+          "id": 4172,
+          "code": "4172",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/photography-and-video-services/foto-yaabe-laledate-latalayaayo-perogeraamoce-fLDVPtAzhGq8vuP7y1jqWEYs.html",
+          "url_hash": "e17b7e8559b6b5fb1430b860332ea2873c21050edc7a6acc326f348b893cfd30",
+          "title": "ፎቶ ያብ ለልደት ለተለያዮ ፕሮግራሞች",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:05.418Z"
         }
       ]
     }
