@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5291,
+      "next_id": 5292,
       "links": [
         {
           "id": 1,
@@ -90590,6 +90590,16 @@
           "title": "New Google Pixel 10 Pro XL 256 GB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:07.669Z"
+        },
+        {
+          "id": 5291,
+          "code": "5291",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/new-oneplus-13r-512-gb-gray-wPyBLhld5IoyaVJNOInVSkhG.html",
+          "url_hash": "0e8da9d9b67df2e1ef33ac5d1488b28c30c56bacd0577532d8e69968db93c5ca",
+          "title": "New OnePlus 13R 512 GB Gray",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:08.096Z"
         }
       ]
     }
