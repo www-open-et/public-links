@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 27,
+      "next_id": 28,
       "links": [
         {
           "id": 1,
@@ -37950,6 +37950,16 @@
           "title": "Clinical Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:35.786Z"
+        },
+        {
+          "id": 27,
+          "code": "0027",
+          "business": "yayehutmarket",
+          "url": "https://a.peoplehum.com/hyn43",
+          "url_hash": "1ac6efc82b626e575ca24a4a144ca74db0f4eeea3e29c2565d883ee03a0994ed",
+          "title": "Clinical Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:35.927Z"
         }
       ]
     }
