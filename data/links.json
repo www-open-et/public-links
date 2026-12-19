@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4877,
+      "next_id": 4878,
       "links": [
         {
           "id": 1,
@@ -86450,6 +86450,16 @@
           "title": "Si Giorgio Armani",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:19.480Z"
+        },
+        {
+          "id": 4877,
+          "code": "4877",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/fragrance/stronger-with-you-a59PQxueEIU3U4n2eJzFXdSq.html",
+          "url_hash": "30321a56682ac8cc7e39bca90dce780f80a9384c46af2d819283b1107f0e4c83",
+          "title": "Stronger With You",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:19.823Z"
         }
       ]
     }
