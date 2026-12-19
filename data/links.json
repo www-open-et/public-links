@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1226,
+      "next_id": 1227,
       "links": [
         {
           "id": 1,
@@ -49940,6 +49940,16 @@
           "title": "Senior Midwife (MCH /GYN Ward)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:07.594Z"
+        },
+        {
+          "id": 1226,
+          "code": "1226",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/C5ORYtUUNa-junior-construction-site-supervisor-re-advertised",
+          "url_hash": "2af346a94e323e7249313df327c90e371f8e36c62283cefb72eef2957e15b1ac",
+          "title": "Junior Construction Site Supervisor (Re-advertised)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:07.777Z"
         }
       ]
     }
