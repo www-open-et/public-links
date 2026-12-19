@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3563,
+      "next_id": 3564,
       "links": [
         {
           "id": 1,
@@ -73310,6 +73310,16 @@
           "title": "Roofing Korkoro",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:57.070Z"
+        },
+        {
+          "id": 3563,
+          "code": "3563",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/building-materials/steel-factory-roofing-corrugated-ega-decra-B4RfOR4GX4pouv3fVmqlHADv.html",
+          "url_hash": "9c97b01d5677f5b5a23c7a74c9a09fe4321b49cc25908a91858563a15f238674",
+          "title": "Steel Factory #Roofing, Corrugated, Ega, Decra",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:57.388Z"
         }
       ]
     }
