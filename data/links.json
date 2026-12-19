@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4989,
+      "next_id": 4990,
       "links": [
         {
           "id": 1,
@@ -87570,6 +87570,16 @@
           "title": "Loader Sell",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:02.109Z"
+        },
+        {
+          "id": 4989,
+          "code": "4989",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/heavy-equipments-machinery/mitsubishi-turbocharger-8Zm6YMOY15HbeR2ja3O0SKxA.html",
+          "url_hash": "07cd78268718ae4f4a41a39091624ad577f2760b9772952d89b1114d5ac44f31",
+          "title": "Mitsubishi Turbocharger",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:02.509Z"
         }
       ]
     }
