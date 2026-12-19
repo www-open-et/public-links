@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7052,
+      "next_id": 7053,
       "links": [
         {
           "id": 1,
@@ -108200,6 +108200,16 @@
           "title": "Furnished 3bdrm Villa in አያት አካባቢ, Yeka for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:58.295Z"
+        },
+        {
+          "id": 7052,
+          "code": "7052",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/houses-apartments-for-sale/furnished-3bdrm-villa-in-ayaate-zone-akaabaabi-yeka-for-sale-fz1uYsOJAjfFz5kdVCeqBKRQ.html",
+          "url_hash": "e1fa2aa6ee4e8d0ed6b92e5c9b7af3dd7ca05f3bd953969588cc26ede4ee3695",
+          "title": "Furnished 3bdrm Villa in አያት ዞን አካባቢ, Yeka for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:58.710Z"
         }
       ]
     }
