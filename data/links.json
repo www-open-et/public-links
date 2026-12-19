@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1042,
+      "next_id": 1043,
       "links": [
         {
           "id": 1,
@@ -48100,6 +48100,16 @@
           "title": "Senior Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:31.686Z"
+        },
+        {
+          "id": 1042,
+          "code": "1042",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7ceSgNlxUc-senior-laboratory-technician",
+          "url_hash": "e867d1bdf3132cad05cdb3805acac6012c8332c29241d7d80c36bec9c37da7ee",
+          "title": "Senior Laboratory Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:31.875Z"
         }
       ]
     }
