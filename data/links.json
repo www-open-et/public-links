@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 422,
+      "next_id": 423,
       "links": [
         {
           "id": 1,
@@ -41900,6 +41900,16 @@
           "title": "Ethiopian Airlines Job Vacancy 2026 – 2 Part-Time Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:40.491Z"
+        },
+        {
+          "id": 422,
+          "code": "0422",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/ethiopian-electric-power-eep-job-vacancy-2026-13-positions-47758df8",
+          "url_hash": "abaa4cda195e10cabf9349fddd5a87270677cad8f26b76ff3c8b5577815ee66d",
+          "title": "Ethiopian Electric Power (EEP) Job Vacancy 2026 – 13 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:40.683Z"
         }
       ]
     }
