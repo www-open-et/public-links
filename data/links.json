@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 585,
+      "next_id": 586,
       "links": [
         {
           "id": 1,
@@ -43530,6 +43530,16 @@
           "title": "Policy Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:07.781Z"
+        },
+        {
+          "id": 585,
+          "code": "0585",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/political-advisor-movement-cooperation-officer-7647b718",
+          "url_hash": "a47d580d042dd574632aa6d44af4fc734c6d1eadba7244e5bf1d734f9fe24b79",
+          "title": "Political Advisor /Movement Cooperation officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:07.969Z"
         }
       ]
     }
