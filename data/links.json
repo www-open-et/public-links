@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6133,
+      "next_id": 6134,
       "links": [
         {
           "id": 1,
@@ -99010,6 +99010,16 @@
           "title": "Toyota HiAce 2009 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:03.069Z"
+        },
+        {
+          "id": 6133,
+          "code": "6133",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/child-care-and-education-services/beete-labeete-asethanyi-home-tutors-14fGNmPZbRWGJWr3Zd2UDN3H.html",
+          "url_hash": "8294fa20f16f85c1c977091e56505bff07eb4a034be31e809b7786809d8e86e7",
+          "title": "ቤት ለቤት አስጠኚ Home Tutors",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:03.520Z"
         }
       ]
     }
