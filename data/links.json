@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3713,
+      "next_id": 3714,
       "links": [
         {
           "id": 1,
@@ -74810,6 +74810,16 @@
           "title": "Artificial Grass በፈለጉት ብዛት አለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:43.460Z"
+        },
+        {
+          "id": 3713,
+          "code": "3713",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/manufacturing-equipments/oil-compressor-machine-ya-zayete-machemaqiyaa-cCRaExDeulSTTSRUvDeUmlDV.html",
+          "url_hash": "ebbe98ae62ed98eab9b47c3600f19f54328d08ff0a272e8d927db043948762c9",
+          "title": "Oil Compressor Machine (የ ዘይት መጭመቂያ )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:43.808Z"
         }
       ]
     }
