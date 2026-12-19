@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2241,
+      "next_id": 2242,
       "links": [
         {
           "id": 1,
@@ -60090,6 +60090,16 @@
           "title": "Transport and Fleet Management Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:55.853Z"
+        },
+        {
+          "id": 2241,
+          "code": "2241",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/cBdJ92PMde-jr-operator-hawassa-for-fresh-graduates",
+          "url_hash": "23a15e12a94cab2e9b0a4d4b5e8c6b1bf880687216f3171e85775ea31f7f3727",
+          "title": "Jr. Operator (Hawassa) - For Fresh Graduates",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:56.085Z"
         }
       ]
     }
