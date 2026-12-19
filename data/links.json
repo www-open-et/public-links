@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5156,
+      "next_id": 5157,
       "links": [
         {
           "id": 1,
@@ -89240,6 +89240,16 @@
           "title": "Xiongying ባለብዙ አገልግሎት ምግብ ማቀነባበሪያ - Juicer, Grinder, Chopper Blender",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:15.838Z"
+        },
+        {
+          "id": 5156,
+          "code": "5156",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/yawehaa-maafe-yaa-boyelare-whDtXBF6TX0b0PCui7nIcdTR.html",
+          "url_hash": "97c51721d09550175995ec3df7df5d7c7999371f5c2c51c40927fc53819f179c",
+          "title": "የውሃ ማፍ ያ ቦይለር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:16.183Z"
         }
       ]
     }
