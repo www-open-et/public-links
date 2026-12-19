@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1334,
+      "next_id": 1335,
       "links": [
         {
           "id": 1,
@@ -51020,6 +51020,16 @@
           "title": "Technic Section Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:29.117Z"
+        },
+        {
+          "id": 1334,
+          "code": "1334",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Ep2AKN0Kye-technology-specialist",
+          "url_hash": "283da2efc150195458cc55303dc329a77890e273c53105c495b7bcbe50ff9901",
+          "title": "Technology Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:29.329Z"
         }
       ]
     }
