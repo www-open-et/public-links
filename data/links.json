@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5450,
+      "next_id": 5451,
       "links": [
         {
           "id": 1,
@@ -92180,6 +92180,16 @@
           "title": "Kids Bicycle Three Wheels Bike Baby Tricycle Stroller የልጆች ሳይክል",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:09.918Z"
+        },
+        {
+          "id": 5450,
+          "code": "5450",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/pet-services/veterinary-services-b6iM7Rl1jidqZQVjmrEd1tZT.html",
+          "url_hash": "fea724e9b9748afd50c586bd3ea93ac851ef65aa91a30ee9fe716ebc7b8e020f",
+          "title": "Veterinary Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:10.242Z"
         }
       ]
     }
