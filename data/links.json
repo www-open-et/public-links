@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1584,
+      "next_id": 1585,
       "links": [
         {
           "id": 1,
@@ -53520,6 +53520,16 @@
           "title": "IT Help Desk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:26.517Z"
+        },
+        {
+          "id": 1584,
+          "code": "1584",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Ky5WizQGv6-electrical-graduate-trainee",
+          "url_hash": "8a1cb23dfc08c47a0d564becedc782e0b8edd83c105e19cb43789669c50abf0b",
+          "title": "Graduate Mechanical Trainee (10 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:26.713Z"
         }
       ]
     }
