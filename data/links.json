@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5405,
+      "next_id": 5406,
       "links": [
         {
           "id": 1,
@@ -91730,6 +91730,16 @@
           "title": "Success Ain't Over",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:52.557Z"
+        },
+        {
+          "id": 5405,
+          "code": "5405",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/other-cvs/vedio-editor-93iKW0m4DBevCfV0orQjPgGB.html",
+          "url_hash": "b1fc0f6def9b0ec406cf86776f7154717fbb8a4aac0a44b7e39a20cb6a5f8e55",
+          "title": "Vedio Editor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:52.925Z"
         }
       ]
     }
