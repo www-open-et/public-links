@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5675,
+      "next_id": 5676,
       "links": [
         {
           "id": 1,
@@ -94430,6 +94430,16 @@
           "title": "Hainoteko Fg11 Smart Watch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:43.076Z"
+        },
+        {
+          "id": 5675,
+          "code": "5675",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/hainoteko-g9-mini-smart-watch-qebOyNl8qlIU1Mi37J4tGk4c.html",
+          "url_hash": "da080565104758e8aa58e668a1f94293b37d47416c70a654a6ca9779cf588f8c",
+          "title": "Hainoteko G9 Mini Smart Watch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:43.468Z"
         }
       ]
     }
