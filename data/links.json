@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6069,
+      "next_id": 6070,
       "links": [
         {
           "id": 1,
@@ -98370,6 +98370,16 @@
           "title": "Yaho Jewelry Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:36.007Z"
+        },
+        {
+          "id": 6069,
+          "code": "6069",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/jewellery-and-watches/yaho-spiritual-gift-yaho-spiritual-gift-set-BWTCkDxxpvKKOLnHxOoh7oUp.html",
+          "url_hash": "c764b4eaf94b1aacaea3fe315107bdf6da83140928ae3a6126e4cb3022f55318",
+          "title": "Yaho Spiritual Gift Yaho Spiritual Gift Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:36.408Z"
         }
       ]
     }
