@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5529,
+      "next_id": 5530,
       "links": [
         {
           "id": 1,
@@ -92970,6 +92970,16 @@
           "title": "Per Day",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:42.666Z"
+        },
+        {
+          "id": 5529,
+          "code": "5529",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/saali-komeperasare-sali-oil-free-air-compressor-rDtYbW4jYsPDPlmK5IdItFUp.html",
+          "url_hash": "294509329ddec1caf0a78091b2af64caae72b2c8ee746b5087d600fdcae2a19f",
+          "title": "ሳሊ ኮምፕረሰር | Sali Oil Free Air Compressor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:43.041Z"
         }
       ]
     }
