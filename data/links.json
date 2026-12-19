@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1923,
+      "next_id": 1924,
       "links": [
         {
           "id": 1,
@@ -56910,6 +56910,16 @@
           "title": "Senior Anesthesiologist – Head of Anesthesia Department",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:39.673Z"
+        },
+        {
+          "id": 1923,
+          "code": "1923",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UPb6liIbfs-warehouse-officer",
+          "url_hash": "7e65e1c016f790870ee535d20a19b279ec0939ca943252c7fe43cbdc8f73faf8",
+          "title": "Warehouse Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:39.927Z"
         }
       ]
     }
