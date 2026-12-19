@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1112,
+      "next_id": 1113,
       "links": [
         {
           "id": 1,
@@ -48800,6 +48800,16 @@
           "title": "Crusher Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:45.169Z"
+        },
+        {
+          "id": 1112,
+          "code": "1112",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/97nu52NAZu-accountant",
+          "url_hash": "9ccd2a1100a324e9555f3a51168521792da518584c6d8a42c273ba53a5254a31",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:45.374Z"
         }
       ]
     }
