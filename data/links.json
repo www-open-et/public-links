@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4257,
+      "next_id": 4258,
       "links": [
         {
           "id": 1,
@@ -80250,6 +80250,16 @@
           "title": "Digtal Scale .G",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:33.058Z"
+        },
+        {
+          "id": 4257,
+          "code": "4257",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/store-equipments/hhaqanyaa-mizaane-haqegna-scale-300-kg-zX9s4UNSYVFSQiEINoeemL8X.html",
+          "url_hash": "743db625eed5a3051ef051f6d0aa3fec310fb663b76e479f9dceb1f8df046c10",
+          "title": "ሐቀኛ ሚዛን Haqegna Scale 300 Kg",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:33.436Z"
         }
       ]
     }
