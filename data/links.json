@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3164,
+      "next_id": 3165,
       "links": [
         {
           "id": 1,
@@ -69320,6 +69320,16 @@
           "title": "INVITATION TO BID CONSULTANCY FOR MARKET SYSTEMS DEVELOPMENT (MSD) RESEARCH IN SOUTH OMO, BORENA, TI",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:55.947Z"
+        },
+        {
+          "id": 3164,
+          "code": "3164",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xgjHWv6F5v-fcsp-officer-education",
+          "url_hash": "add7809050670f04f254bef207f5e01a42b16438b869db91f944ac27e6503b51",
+          "title": "FCSP Officer, Education",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:56.186Z"
         }
       ]
     }
