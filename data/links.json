@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5367,
+      "next_id": 5368,
       "links": [
         {
           "id": 1,
@@ -91350,6 +91350,16 @@
           "title": "Colgate Total Plaque Pro-Release Toothpaste",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:37.714Z"
+        },
+        {
+          "id": 5367,
+          "code": "5367",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/crest-3d-white-advanced-whitening-toothpaste-b7alnrnmlTK1rZgN0dkNDvT.html",
+          "url_hash": "4e3e2f6bcc4c9f1f23e64aedac6977e78db0f7b3e4a2567f7250386a4e01872c",
+          "title": "Crest 3d White Advanced Whitening Toothpaste.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:38.086Z"
         }
       ]
     }
