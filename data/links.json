@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1748,
+      "next_id": 1749,
       "links": [
         {
           "id": 1,
@@ -55160,6 +55160,16 @@
           "title": "Outdoor Sales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:01.431Z"
+        },
+        {
+          "id": 1748,
+          "code": "1748",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/PSA5pkrBC5-request-for-expressions-of-interest-digital-working-capital-lending-for-sunflower-smallholder-farmers",
+          "url_hash": "88b8eb628728c0697504e8f9cfa19697c94fd0665c0a233faf55f48a5aec1a02",
+          "title": "REQUEST FOR EXPRESSIONS OF INTEREST Digital Working-Capital Lending for Sunflower Smallholder Farmer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:01.632Z"
         }
       ]
     }
