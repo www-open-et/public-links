@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4190,
+      "next_id": 4191,
       "links": [
         {
           "id": 1,
@@ -79580,6 +79580,16 @@
           "title": "Emtop 200a Welding",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:10.756Z"
+        },
+        {
+          "id": 4190,
+          "code": "4190",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-equipments/gear-dinamo-cycloidal-or-helical-reducer-gire-dinaamo-5fn2ZWlhP7ZljKwEBg1EKZfZ.html",
+          "url_hash": "fd6eef7b752e0ba1d7bbf485bc944be855a1817ae80ee1547551d3f7215bdc17",
+          "title": "Gear Dinamo Cycloidal or Helical Reducer ጊር ዲናሞ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:11.054Z"
         }
       ]
     }
