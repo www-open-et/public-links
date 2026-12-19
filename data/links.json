@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3234,
+      "next_id": 3235,
       "links": [
         {
           "id": 1,
@@ -70020,6 +70020,16 @@
           "title": "Readvertisment Head of Mission Support",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:19.000Z"
+        },
+        {
+          "id": 3234,
+          "code": "3234",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/zJfmmU38gt-senior-accountant",
+          "url_hash": "cdcd9afbb968c72dce50273b8930eb2d7d2ec5f53822309cb7e8a3a66d509f3f",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:19.617Z"
         }
       ]
     }
