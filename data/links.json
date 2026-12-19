@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3147,
+      "next_id": 3148,
       "links": [
         {
           "id": 1,
@@ -69150,6 +69150,16 @@
           "title": "General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:51.171Z"
+        },
+        {
+          "id": 3147,
+          "code": "3147",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xKn9OYccOK-store-keeper",
+          "url_hash": "a637b82fc78359f9f642e7830dfc5c6f9c3182c07a94d83de1cfb138dbc9dadd",
+          "title": "Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:51.456Z"
         }
       ]
     }
