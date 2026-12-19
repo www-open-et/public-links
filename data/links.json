@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4230,
+      "next_id": 4231,
       "links": [
         {
           "id": 1,
@@ -79980,6 +79980,16 @@
           "title": "የባጅ ማንጠልጠያ (Rivan) እንሰራለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:24.188Z"
+        },
+        {
+          "id": 4230,
+          "code": "4230",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/yabaaje-maanethalethayaa-rivan-enseralen-aq3WoNijWnBtV9bKm0XDOOZh.html",
+          "url_hash": "b9c22844c6a8c83fa88a876d2247ef5e06f1d6673faea025768756cc08a05329",
+          "title": "የባጅ ማንጠልጠያ (Rivan Enseralen)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:24.518Z"
         }
       ]
     }
