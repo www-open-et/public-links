@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4400,
+      "next_id": 4401,
       "links": [
         {
           "id": 1,
@@ -81680,6 +81680,16 @@
           "title": "Travel Makeup Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:29.248Z"
+        },
+        {
+          "id": 4400,
+          "code": "4400",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/yalaapetope-enaa-dokemate-mayaazhaa-boresaa-llXU3uO5KjvVc6RtsvHwz37t.html",
+          "url_hash": "bfa6d7d950a56fd5dd2821804b6d55c2321887281c478f28879f4571b8d02a9c",
+          "title": "የላፕቶፕ እና ዶክመት መያዣ ቦርሳ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:29.607Z"
         }
       ]
     }
