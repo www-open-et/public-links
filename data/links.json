@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7451,
+      "next_id": 7452,
       "links": [
         {
           "id": 1,
@@ -112190,6 +112190,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:01.086Z"
+        },
+        {
+          "id": 7451,
+          "code": "7451",
+          "business": "yayehutmarket",
+          "url": "https://t.me/Meklit_tt",
+          "url_hash": "a60a4d51de0dce0cdc9d6f510f73c71f55247564b90e950bd62b2b67239acb24",
+          "title": "Junior Real Estate Sales Agent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:01.595Z"
         }
       ]
     }
