@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 267,
+      "next_id": 268,
       "links": [
         {
           "id": 1,
@@ -40350,6 +40350,16 @@
           "title": "9 Job Vacancies at Berhan Insurance S.C. – November 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:12.789Z"
+        },
+        {
+          "id": 267,
+          "code": "0267",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/abay-bank-banking-and-it-job-vacancies-3-positions-25f72ecf",
+          "url_hash": "a01812e93818a0151d7992e105779abea78bbf32f2e265c8af0921bfe679a198",
+          "title": "Abay Bank Banking and IT Job Vacancies – 3 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:12.934Z"
         }
       ]
     }
