@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6033,
+      "next_id": 6034,
       "links": [
         {
           "id": 1,
@@ -98010,6 +98010,16 @@
           "title": "I Guess This Cv Will Express Myself( Im Struggling Ineeda Side Hustl )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:20.203Z"
+        },
+        {
+          "id": 6033,
+          "code": "6033",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/baby-care/silicone-baby-feeding-set-uJRx7nZhN0Ct3sgbM3P0pbtS.html",
+          "url_hash": "201a1b62a26fcbc7655973e83c0dfa802b0f146bf27c29b7126ed864f6958ac2",
+          "title": "Silicone Baby Feeding Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:20.696Z"
         }
       ]
     }
