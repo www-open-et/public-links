@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7045,
+      "next_id": 7046,
       "links": [
         {
           "id": 1,
@@ -108130,6 +108130,16 @@
           "title": "3bdrm Apartment in B Group Real Estate, Yeka for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:55.326Z"
+        },
+        {
+          "id": 7045,
+          "code": "7045",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/houses-apartments-for-sale/3bdrm-apartment-in-cmc-safari-school-yeka-for-sale-1vxEiEKKoYT2Zx7NEtDX0ScD.html",
+          "url_hash": "1b94850ca3e394797728ff640bcfa7f714b43349be1da43285ebed8fb5c1789e",
+          "title": "3bdrm Apartment in Cmc(Safari School, Yeka for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:55.814Z"
         }
       ]
     }
