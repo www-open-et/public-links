@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6512,
+      "next_id": 6513,
       "links": [
         {
           "id": 1,
@@ -102800,6 +102800,16 @@
           "title": "ፈጣን ሙቅ ውሃ ማሞቂያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:49.476Z"
+        },
+        {
+          "id": 6512,
+          "code": "6512",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/home-appliances/tefal-bathroom-scale-160-kg-new-design-tJdwhCnR6J0eGHaPfcuaZ7Qz.html",
+          "url_hash": "ea3c249c11b5c28079615452c03aa17c435a826736613163af19dca94e43ef89",
+          "title": "Tefal Bathroom Scale 160 Kg New Design",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:49.885Z"
         }
       ]
     }
