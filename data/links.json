@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 599,
+      "next_id": 600,
       "links": [
         {
           "id": 1,
@@ -43670,6 +43670,16 @@
           "title": "Programme Training Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:10.044Z"
+        },
+        {
+          "id": 599,
+          "code": "0599",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/programme-training-officer-f9b2f1e9",
+          "url_hash": "7c8b9b0952c0260aa2eef72a1452060c7c266725a522ac9aaeb48e6c080fa454",
+          "title": "Programme Training Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:10.201Z"
         }
       ]
     }
