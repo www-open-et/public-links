@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6821,
+      "next_id": 6822,
       "links": [
         {
           "id": 1,
@@ -105890,6 +105890,16 @@
           "title": "Travel Camping Bed",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:14.705Z"
+        },
+        {
+          "id": 6821,
+          "code": "6821",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/travel-chair-tathaathaafe-wanebare-3933ZVCfA8z0iwqnceRTi1FV.html",
+          "url_hash": "3c7917aadf84e58220f0464a3057ead5fb2a7b06242e05c23700a8b9de35b022",
+          "title": "Travel Chair/ተጣጣፍ ወንበር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:15.130Z"
         }
       ]
     }
