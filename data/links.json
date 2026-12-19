@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3793,
+      "next_id": 3794,
       "links": [
         {
           "id": 1,
@@ -75610,6 +75610,16 @@
           "title": "Standard Table Tennis Ping Pong እስታንዳርድ ቴብል ቴንስ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:07.381Z"
+        },
+        {
+          "id": 3793,
+          "code": "3793",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/stage-lighting-and-effects/led-strip-lights-d5UdxCi4dbGLxsY6m9xRnqnG.html",
+          "url_hash": "4854c5422273b27af21687dc96b675b976d1b53bf46d815ec9960d50160f99f1",
+          "title": "Led Strip Lights",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:07.745Z"
         }
       ]
     }
