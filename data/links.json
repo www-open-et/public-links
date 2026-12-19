@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3895,
+      "next_id": 3896,
       "links": [
         {
           "id": 1,
@@ -76630,6 +76630,16 @@
           "title": "Yamikray Magzen",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:38.015Z"
+        },
+        {
+          "id": 3895,
+          "code": "3895",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/construction-and-skilled-trade-cvs/consultancy-and-site-supervision-mlKFRQHHCAFzHaTFxQz8LXHB.html",
+          "url_hash": "b7f7dd91793398e5bcb55ccc3aa360deca5cf1dfd9ce2c3799811412991aa4e6",
+          "title": "Consultancy and Site Supervision",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:38.338Z"
         }
       ]
     }
