@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7565,
+      "next_id": 7566,
       "links": [
         {
           "id": 1,
@@ -113330,6 +113330,16 @@
           "title": "DevOps Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:56.679Z"
+        },
+        {
+          "id": 7565,
+          "code": "7565",
+          "business": "yayehutmarket",
+          "url": "https://www.hilinafoodesth.com/",
+          "url_hash": "a0364ee829871f4eb045b9231534cc62e1f6827bee686e0495e1e0ce953d5efd",
+          "title": "Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:57.177Z"
         }
       ]
     }
