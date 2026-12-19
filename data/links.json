@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4046,
+      "next_id": 4047,
       "links": [
         {
           "id": 1,
@@ -78140,6 +78140,16 @@
           "title": "Green Concentrate Layer Primix",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:24.460Z"
+        },
+        {
+          "id": 4046,
+          "code": "4046",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/farm-animal-feed-supplements/lysine-aminoacid-dzHozoJb4hvWMZ8s1XkDd9rK.html",
+          "url_hash": "02c308b75993776bf30dc9ae34139aa0aff68f1b8ba6cd3745669bca0c78ae8a",
+          "title": "Lysine Aminoacid",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:24.750Z"
         }
       ]
     }
