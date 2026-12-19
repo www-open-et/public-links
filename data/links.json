@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6195,
+      "next_id": 6196,
       "links": [
         {
           "id": 1,
@@ -99630,6 +99630,16 @@
           "title": "Hair Dryer (ካስክ)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:29.092Z"
+        },
+        {
+          "id": 6195,
+          "code": "6195",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/salon-equipment/hair-washing-bed-w6ARvX4reW3m2rr0VwOimXf0.html",
+          "url_hash": "1d96bfaf73458da36bacbcf84d9fadd0a3cd0d402aef506d04ee808fb5b23b63",
+          "title": "Hair Washing Bed",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:29.482Z"
         }
       ]
     }
