@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5231,
+      "next_id": 5232,
       "links": [
         {
           "id": 1,
@@ -89990,6 +89990,16 @@
           "title": "Sephora Quality Cream Lip Stain",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:44.431Z"
+        },
+        {
+          "id": 5231,
+          "code": "5231",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/sephora-rouge-cream-lipstick-cherry-q11gXn3taaZjDl7OUENlO7AN.html",
+          "url_hash": "70ac6f1b3f718d1967f3ca1a57087fd8e7c9f381a54a0b0fcc7ceed190cbb06f",
+          "title": "Sephora Rouge Cream Lipstick (Cherry)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:44.802Z"
         }
       ]
     }
