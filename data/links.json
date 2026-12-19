@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6240,
+      "next_id": 6241,
       "links": [
         {
           "id": 1,
@@ -100080,6 +100080,16 @@
           "title": "Toyota HiAce 2021 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:48.236Z"
+        },
+        {
+          "id": 6240,
+          "code": "6240",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/ashe-auto-spare-parts-hilux-5pGDdTLe9dEPOZfbCGJ0WTA1.html",
+          "url_hash": "98ec1ffe67fe8bcb0a0454e8135f54dc1bc679c2246c30d855443a65fb8331c8",
+          "title": "Ashe Auto Spare Parts (Hilux)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:48.700Z"
         }
       ]
     }
