@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6300,
+      "next_id": 6301,
       "links": [
         {
           "id": 1,
@@ -100680,6 +100680,16 @@
           "title": "Shalis Blue",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:14.089Z"
+        },
+        {
+          "id": 6300,
+          "code": "6300",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/fragrance/versace-eros-wWhVpp72EclyzIEYGqTFW0ns.html",
+          "url_hash": "96126ecd5af56ea2c81305aa2f78cb58642308c3f9b49b72fa0526e051d8556d",
+          "title": "Versace Eros",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:14.586Z"
         }
       ]
     }
