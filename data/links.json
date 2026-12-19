@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3975,
+      "next_id": 3976,
       "links": [
         {
           "id": 1,
@@ -77430,6 +77430,16 @@
           "title": "VHS Easycap Usb 2.0 Video Adapter Designed to Video Capture",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:02.673Z"
+        },
+        {
+          "id": 3975,
+          "code": "3975",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/accessories-and-supplies-for-electronics/video-wall-controller-2x2-B7vICF0K3pdSseZSx0FrgrYi.html",
+          "url_hash": "dd9209bfaf52f7d9e22d6de4ac911aac210017cfa009b62b25e8895e3db3f670",
+          "title": "Video Wall Controller 2x2",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:02.961Z"
         }
       ]
     }
