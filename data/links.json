@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1529,
+      "next_id": 1530,
       "links": [
         {
           "id": 1,
@@ -52970,6 +52970,16 @@
           "title": "Import Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:14.591Z"
+        },
+        {
+          "id": 1529,
+          "code": "1529",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/JkiPppRBmp-marketing-and-brand-officergp",
+          "url_hash": "126eb552391ecc15a5cca4a3b85bde59963bca606a077aeb4a4b42a7eedfc752",
+          "title": "Marketing and Brand Officer/GP",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:14.830Z"
         }
       ]
     }
