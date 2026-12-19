@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7115,
+      "next_id": 7116,
       "links": [
         {
           "id": 1,
@@ -108830,6 +108830,16 @@
           "title": "Blueidea Massager Level 1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:25.220Z"
+        },
+        {
+          "id": 7115,
+          "code": "7115",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/massagers/body-massage-machine-2UTjTZLdQHQP2lExjrKCX4bB.html",
+          "url_hash": "656b9addc9051235132055504b7044cff93303ab97e63fcc764e33f934b0cc81",
+          "title": "Body Massage Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:25.639Z"
         }
       ]
     }
