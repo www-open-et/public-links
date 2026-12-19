@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5249,
+      "next_id": 5250,
       "links": [
         {
           "id": 1,
@@ -90170,6 +90170,16 @@
           "title": "Akpi African Seeds",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:51.211Z"
+        },
+        {
+          "id": 5249,
+          "code": "5249",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/meals-and-drinks/albacore-solid-white-tuna-CqavHf2PdxWD5DeJoIFGuOb4.html",
+          "url_hash": "9dc387428ecfbc2bd63184c352db7d62e051d8e68f63ea814ece9314aa75616f",
+          "title": "Albacore Solid White Tuna",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:51.612Z"
         }
       ]
     }
