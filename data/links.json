@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3607,
+      "next_id": 3608,
       "links": [
         {
           "id": 1,
@@ -73750,6 +73750,16 @@
           "title": "Learn Amharic In English",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:10.169Z"
+        },
+        {
+          "id": 3607,
+          "code": "3607",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/cleaning-services/fua-cleaning-service-94PGdCrhSY9gY1UjUcVhvNLx.html",
+          "url_hash": "39e5e5e5c1e9edcbaa059dbfdf285bac2e7e936437b1983e1125f3684208ae66",
+          "title": "Fua Cleaning Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:10.434Z"
         }
       ]
     }
