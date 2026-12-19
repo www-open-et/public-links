@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7473,
+      "next_id": 7474,
       "links": [
         {
           "id": 1,
@@ -112410,6 +112410,16 @@
           "title": "IT Help Desk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:11.455Z"
+        },
+        {
+          "id": 7473,
+          "code": "7473",
+          "business": "yayehutmarket",
+          "url": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Addis-Ababa-Ethiopia/Business-Development-Coordinator_JR00005911",
+          "url_hash": "129e67a40372f708cba9cca2389797ec5b716a7856902bf257c10b55a7b1c827",
+          "title": "Business Development Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:11.899Z"
         }
       ]
     }
