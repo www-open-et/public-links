@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5234,
+      "next_id": 5235,
       "links": [
         {
           "id": 1,
@@ -90020,6 +90020,16 @@
           "title": "Skin Tint Hd",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:45.487Z"
+        },
+        {
+          "id": 5234,
+          "code": "5234",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/victoria-secret-lip-gloss-best-for-gift-bpMeIcQgbdc66QQ4V1fcbbwO.html",
+          "url_hash": "aee06ce634d7f8c08932813de115ba139386ed362dcba0257304181c5cb89f31",
+          "title": "Victoria Secret Lip Gloss Best for Gift",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:45.874Z"
         }
       ]
     }
