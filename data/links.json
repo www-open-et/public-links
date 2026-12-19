@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4584,
+      "next_id": 4585,
       "links": [
         {
           "id": 1,
@@ -83520,6 +83520,16 @@
           "title": "Home Tutor ቤት ለቤት አስጠኝ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:32.519Z"
+        },
+        {
+          "id": 4584,
+          "code": "4584",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/child-care-and-education-services/home-tutorial-5BI4W9EyX4z5LYRQzfFAIkAR.html",
+          "url_hash": "2c0954b4239f784fe4d43a3a78c302bd953d354fae02b9ded600184406242c92",
+          "title": "Home Tutorial",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:32.847Z"
         }
       ]
     }
