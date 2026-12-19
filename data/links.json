@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6173,
+      "next_id": 6174,
       "links": [
         {
           "id": 1,
@@ -99410,6 +99410,16 @@
           "title": "Video Editing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:19.687Z"
+        },
+        {
+          "id": 6173,
+          "code": "6173",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/party-catering-and-event-services/bouquet-white-with-red-1ugzDp10PlwBM6SvcmlFiXSc.html",
+          "url_hash": "dbea20d6f71ed38c6594a023f02488118b1dad4238684da21e9542496bac2992",
+          "title": "Bouquet White With Red",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:20.148Z"
         }
       ]
     }
