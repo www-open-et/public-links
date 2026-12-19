@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7073,
+      "next_id": 7074,
       "links": [
         {
           "id": 1,
@@ -108410,6 +108410,16 @@
           "title": "48 LTR የሆነው የቱርክ ምርት Delta ባለስቶብ Mini Oven/ Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:07.459Z"
+        },
+        {
+          "id": 7073,
+          "code": "7073",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-appliances/ardo-enjera-mitad-5tN5d3vrfdW70QJgib48Nmne.html",
+          "url_hash": "0105f653fb9de0ba71fdfda6bc47bf6f43c100909b021a43fa077df209ce6a11",
+          "title": "Ardo Enjera Mitad",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:07.857Z"
         }
       ]
     }
