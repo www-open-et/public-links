@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 40,
+      "next_id": 41,
       "links": [
         {
           "id": 1,
@@ -38080,6 +38080,16 @@
           "title": "Awash Insurance – 10 Job Vacancies | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:37.596Z"
+        },
+        {
+          "id": 40,
+          "code": "0040",
+          "business": "yayehutmarket",
+          "url": "https://benchlinereports.com/",
+          "url_hash": "041f24ca6c88ec5d14fb36e23ace81c8065f7e269b2e7089dfa8432d38fc5baa",
+          "title": "Senior Researcher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:37.747Z"
         }
       ]
     }
