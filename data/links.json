@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5082,
+      "next_id": 5083,
       "links": [
         {
           "id": 1,
@@ -88500,6 +88500,16 @@
           "title": "2bdrm Apartment in ፊጋ ኖህ ሪልስቴት, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:39.680Z"
+        },
+        {
+          "id": 5082,
+          "code": "5082",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/2bdrm-apartment-in-giyune-real-estate-bole-for-sale-95JO4URmUnv7bxonbvESciV4.html",
+          "url_hash": "3ccd1d82cc1611ac4a46e2af136fa9f84d1008b0b0036cee0bf17f7ebe3bf3a9",
+          "title": "2bdrm Apartment in ጊዩን Real Estate, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:40.322Z"
         }
       ]
     }
