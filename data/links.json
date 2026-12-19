@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1500,
+      "next_id": 1501,
       "links": [
         {
           "id": 1,
@@ -52680,6 +52680,16 @@
           "title": "Project Accountant-Harar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:04.658Z"
+        },
+        {
+          "id": 1500,
+          "code": "1500",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/J18blGBiax-fleet-coordinator",
+          "url_hash": "6a3f2a5af4dfb44d30b8a52722c08fa1c55f1033779784edb2a135e61dbafe9a",
+          "title": "Fleet Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:05.054Z"
         }
       ]
     }
