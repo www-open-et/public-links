@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5986,
+      "next_id": 5987,
       "links": [
         {
           "id": 1,
@@ -97540,6 +97540,16 @@
           "title": "Free Delivery 80cm Closet",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:00.619Z"
+        },
+        {
+          "id": 5986,
+          "code": "5986",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/furniture/kitchen-be-kare-xaXarQDxZwG9O22byF0AlqWY.html",
+          "url_hash": "dbce5631de7d292ca5f625a5fbd4096bb33944e319db0b2064bea69d1c9a1d7f",
+          "title": "Kitchen Be Kare",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:00.995Z"
         }
       ]
     }
