@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7376,
+      "next_id": 7377,
       "links": [
         {
           "id": 1,
@@ -111440,6 +111440,16 @@
           "title": "Customer Service / Call Center Agent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:24.596Z"
+        },
+        {
+          "id": 7376,
+          "code": "7376",
+          "business": "yayehutmarket",
+          "url": "https://maps.app.goo.gl/ALH1MQCc6VrJoJR96",
+          "url_hash": "eb7ff9e22edf64d10454d4fef3d917012c083c79251f40b3e86d3e46c19cfd72",
+          "title": "Invitation for Bids-Printing of Training Bulletins and Toolkits",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:25.084Z"
         }
       ]
     }
