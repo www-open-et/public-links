@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1140,
+      "next_id": 1141,
       "links": [
         {
           "id": 1,
@@ -49080,6 +49080,16 @@
           "title": "Senior Accountant (Manufacturing)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:50.642Z"
+        },
+        {
+          "id": 1140,
+          "code": "1140",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/9gl4XmombR-technical-sales-engineer-water-filter-products",
+          "url_hash": "312bddf917d8d99f9ebf18e3b1f73e3222cd4688a746fce16f49ba33045210c4",
+          "title": "Technical Sales Engineer – Water Filter Products",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:50.819Z"
         }
       ]
     }
