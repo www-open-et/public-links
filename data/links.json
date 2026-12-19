@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5052,
+      "next_id": 5053,
       "links": [
         {
           "id": 1,
@@ -88200,6 +88200,16 @@
           "title": "Furnished 1bdrm House in Bole Michael for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:26.730Z"
+        },
+        {
+          "id": 5052,
+          "code": "5052",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-rent/furnished-2bdrm-apartment-in-bole-atelase-for-rent-9PjZaGOTtxJ6pPLnKrxqXKeH.html",
+          "url_hash": "dbfd7938c55e76e734d97c4b40d37ab1d0f4bb5b7058495892d35783bddd05c0",
+          "title": "Furnished 2bdrm Apartment in Bole Atelase for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:27.141Z"
         }
       ]
     }
