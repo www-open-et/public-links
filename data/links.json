@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7536,
+      "next_id": 7537,
       "links": [
         {
           "id": 1,
@@ -113040,6 +113040,16 @@
           "title": "Field Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:42.065Z"
+        },
+        {
+          "id": 7536,
+          "code": "7536",
+          "business": "yayehutmarket",
+          "url": "https://www.arc-africa.org/",
+          "url_hash": "9a8db76b385ef6428cd57f857c9b30f59f6471b1b086601128d7f9299baf0e32",
+          "title": "Project Officers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:42.560Z"
         }
       ]
     }
