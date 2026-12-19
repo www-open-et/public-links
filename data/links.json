@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2457,
+      "next_id": 2458,
       "links": [
         {
           "id": 1,
@@ -62250,6 +62250,16 @@
           "title": "Human Resources Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:48.588Z"
+        },
+        {
+          "id": 2457,
+          "code": "2457",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/hGYCiSOoQm-staff-nurse-for-immunization",
+          "url_hash": "9c458b99a0023bf652a015cf787cb1997cf9c7e762e8141084349390a1a0963b",
+          "title": "Staff Nurse for Immunization",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:48.808Z"
         }
       ]
     }
