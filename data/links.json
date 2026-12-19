@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2303,
+      "next_id": 2304,
       "links": [
         {
           "id": 1,
@@ -60710,6 +60710,16 @@
           "title": "FCSP Officer, Livelihood (Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:10.778Z"
+        },
+        {
+          "id": 2303,
+          "code": "2303",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/dZgISbx0WS-social-worker-and-psychosocial-support-officer",
+          "url_hash": "89d8cece0afd66188c987a2ac6cd96326af170201ef1dd7a0660de0cc8a6eb9c",
+          "title": "SOCIAL WORKER AND PSYCHOSOCIAL SUPPORT OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:10.998Z"
         }
       ]
     }
