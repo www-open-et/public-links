@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1617,
+      "next_id": 1618,
       "links": [
         {
           "id": 1,
@@ -53850,6 +53850,16 @@
           "title": "Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:33.462Z"
+        },
+        {
+          "id": 1617,
+          "code": "1617",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/LpN1oQZFKq-senior-accounting-reporting-officer",
+          "url_hash": "472663ef0d13e3b160a504ca774a47c5d4177dbbe56a7edcb54de6870305fe7b",
+          "title": "Senior Accounting & Reporting Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:33.739Z"
         }
       ]
     }
