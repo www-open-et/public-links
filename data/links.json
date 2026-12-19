@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 276,
+      "next_id": 277,
       "links": [
         {
           "id": 1,
@@ -40440,6 +40440,16 @@
           "title": "Accounts Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:14.069Z"
+        },
+        {
+          "id": 276,
+          "code": "0276",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/addis-ababa-city-administration-itdb-46-job-opportunities-54cf853c",
+          "url_hash": "58b121456baa10b35a45d68376fbb6664657d76e0d8311f6d53c49feca307038",
+          "title": "Addis Ababa City Administration ITDB – 46 Job Opportunities",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:14.225Z"
         }
       ]
     }
