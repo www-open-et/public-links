@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5356,
+      "next_id": 5357,
       "links": [
         {
           "id": 1,
@@ -91240,6 +91240,16 @@
           "title": "የሚሸጥ 40/60ኮንዴሚኔም",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:33.152Z"
+        },
+        {
+          "id": 5356,
+          "code": "5356",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/yamishathe-zamanaawi-baala-3-manyetaa-dupeleekese-duplex-d3Yr0ljhZTHJZrF9YWMYbpGM.html",
+          "url_hash": "5e32dd0999f2133b3534454ded591e9db51399f29b7ff4e1eaf3d00b7627022d",
+          "title": "የሚሸጥ ዘመናዊ ባለ 3 መኝታ ዱፕሌክስ (Duplex)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:33.616Z"
         }
       ]
     }
