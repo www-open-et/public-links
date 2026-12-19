@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6667,
+      "next_id": 6668,
       "links": [
         {
           "id": 1,
@@ -104350,6 +104350,16 @@
           "title": "Small Pink Teddy Bear",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:05.733Z"
+        },
+        {
+          "id": 6667,
+          "code": "6667",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/watches/bbirthday-gift-package-2AKjpoiSEghxcdHzxUkWLc6q.html",
+          "url_hash": "52a87d3567f72b19356f9d2180d16b76c8b631571ecec4455b27c59bf5ba9883",
+          "title": "Bbirthday Gift Package",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:06.466Z"
         }
       ]
     }
