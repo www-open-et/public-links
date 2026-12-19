@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3400,
+      "next_id": 3401,
       "links": [
         {
           "id": 1,
@@ -71680,6 +71680,16 @@
           "title": "Business Development and Marketing Department Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:09.668Z"
+        },
+        {
+          "id": 3400,
+          "code": "3400",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/cLZA58Fn7HhTrXpt9",
+          "url_hash": "14b3fb2d3c3ae844adda517a09be3d619b9077cc92964182359a98aad9d3885f",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:09.931Z"
         }
       ]
     }
