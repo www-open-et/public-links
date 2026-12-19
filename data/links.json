@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6669,
+      "next_id": 6670,
       "links": [
         {
           "id": 1,
@@ -104370,6 +104370,16 @@
           "title": "Birthday Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:07.224Z"
+        },
+        {
+          "id": 6669,
+          "code": "6669",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/watches/new-year-gift-packages-hkKZq4eDkC7RIne7x7GMULKq.html",
+          "url_hash": "ff334153625615066320d05597fd32ad726da03a5f94981aefe26087d47e2305",
+          "title": "New Year Gift Packages",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:07.944Z"
         }
       ]
     }
