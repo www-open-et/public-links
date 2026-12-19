@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6403,
+      "next_id": 6404,
       "links": [
         {
           "id": 1,
@@ -101710,6 +101710,16 @@
           "title": "Acountant and Cashire",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:00.752Z"
+        },
+        {
+          "id": 6403,
+          "code": "6403",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/accounting-and-finance-cvs/ba-accounting-and-finance-cISEnoA3mfyvLbjlvioszJ2L.html",
+          "url_hash": "380c7d6927c1962ba6dc38725e9633a58933fce0bfce866d4ec0b9a949552843",
+          "title": "Ba Accounting and Finance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:01.242Z"
         }
       ]
     }
