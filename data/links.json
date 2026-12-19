@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2591,
+      "next_id": 2592,
       "links": [
         {
           "id": 1,
@@ -63590,6 +63590,16 @@
           "title": "Senior Structural Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:21.780Z"
+        },
+        {
+          "id": 2591,
+          "code": "2591",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/kDlIVvPJbE-quality-improvement-officer-re-post",
+          "url_hash": "3576ed9b0470b1d50cd21bc364052e7c420b1e4db031478b8734ad278d243de0",
+          "title": "Quality Improvement Officer (re-post )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:22.014Z"
         }
       ]
     }
