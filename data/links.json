@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3883,
+      "next_id": 3884,
       "links": [
         {
           "id": 1,
@@ -76510,6 +76510,16 @@
           "title": "ለከራይ የቀረበ መጋዘን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:34.441Z"
+        },
+        {
+          "id": 3883,
+          "code": "3883",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/commercial-property-for-rent/lakeraaye-wayime-latalayaayu-nagare-yamihone-magaazane-7x9zgibNCFlHAwKUuXMAnMnX.html",
+          "url_hash": "00067203be13af94785f33437e25f7d094ed54dcb69b62c6c846448d35399aa0",
+          "title": "ለክራይ ወዪም ለተለያዩ ነገር የሚሆን መጋዘን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:34.785Z"
         }
       ]
     }
