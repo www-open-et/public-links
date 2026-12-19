@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1082,
+      "next_id": 1083,
       "links": [
         {
           "id": 1,
@@ -48500,6 +48500,16 @@
           "title": "Production Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:39.417Z"
+        },
+        {
+          "id": 1082,
+          "code": "1082",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8NGTOM6YJZ-office-engineer",
+          "url_hash": "28d52666eb5bbdd874c61f4a108f776c91502adc24dd19775228a47fc2bed147",
+          "title": "Office Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:39.599Z"
         }
       ]
     }
