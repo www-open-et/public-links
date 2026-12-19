@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3171,
+      "next_id": 3172,
       "links": [
         {
           "id": 1,
@@ -69390,6 +69390,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:57.854Z"
+        },
+        {
+          "id": 3171,
+          "code": "3171",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xowpsD8KYZ-material-supply-coordinator",
+          "url_hash": "4d477ac93fb76a2a8cc406990d8efa3fbf2fb9b7dbff48b9dc1786b34c75af49",
+          "title": "Material Supply Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:58.133Z"
         }
       ]
     }
