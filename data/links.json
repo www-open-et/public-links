@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7324,
+      "next_id": 7325,
       "links": [
         {
           "id": 1,
@@ -110920,6 +110920,16 @@
           "title": "Na. Tesabi",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:00.575Z"
+        },
+        {
+          "id": 7324,
+          "code": "7324",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/na-tesabi-p88DkTsXrlznq0CWc2HIBjEc.html",
+          "url_hash": "96efe0dc76979dfc0b6916581a9302dce87ea445d5f4fa6087d455b4b163b017",
+          "title": "Na Tesabi.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:01.015Z"
         }
       ]
     }
