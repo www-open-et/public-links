@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5532,
+      "next_id": 5533,
       "links": [
         {
           "id": 1,
@@ -93000,6 +93000,16 @@
           "title": "Tucson መኪኖች እንከራያለን! ይደውሉልን!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:43.928Z"
+        },
+        {
+          "id": 5532,
+          "code": "5532",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/yaderejete-jetour-makinoce-enekaraayaalane-mujYqkw0Q0QN8JlcN19IFzjg.html",
+          "url_hash": "df5d79a462077ebe1f57d1ccb427e254588ac1c6a61abc32fd9475c9e9d291bc",
+          "title": "የድርጅት Jetour መኪኖች እንከራያለን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:44.428Z"
         }
       ]
     }
