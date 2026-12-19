@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1039,
+      "next_id": 1040,
       "links": [
         {
           "id": 1,
@@ -48070,6 +48070,16 @@
           "title": "Environmental Health Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:31.055Z"
+        },
+        {
+          "id": 1039,
+          "code": "1039",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7biyRB4s7j-marketing-promotion-and-branding-officer-iv",
+          "url_hash": "d53147cbf6e7017719d91244f8e8005f2e17d20c9ab96e15ef439b8168226ded",
+          "title": "Marketing promotion and Branding Officer IV",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:31.268Z"
         }
       ]
     }
