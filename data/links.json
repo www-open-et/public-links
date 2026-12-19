@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6357,
+      "next_id": 6358,
       "links": [
         {
           "id": 1,
@@ -101250,6 +101250,16 @@
           "title": "Double Filter Mask",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:40.039Z"
+        },
+        {
+          "id": 6357,
+          "code": "6357",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/safety-equipment/esaate-maathefiyaa-lamakinaa-fire-stop-fire-extinguisher-prECYKRqm1uYr0ZLPYmVq6Iv.html",
+          "url_hash": "c35d6d629ef362f1841765694f4d209a31245584f81cca3b651c37501dfe1a5c",
+          "title": "እሳት ማጥፊያ ለመኪና Fire Stop Fire Extinguisher$$",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:40.552Z"
         }
       ]
     }
