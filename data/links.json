@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1031,
+      "next_id": 1032,
       "links": [
         {
           "id": 1,
@@ -47990,6 +47990,16 @@
           "title": "Concrete B. Plant Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:29.508Z"
+        },
+        {
+          "id": 1031,
+          "code": "1031",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7Ig1p72rF5-office-engineer",
+          "url_hash": "01219e3992235a32c46ddb3a896f979d962328bfd53bc1de1de9aa8c94b81eab",
+          "title": "Office Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:29.683Z"
         }
       ]
     }
