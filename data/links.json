@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5645,
+      "next_id": 5646,
       "links": [
         {
           "id": 1,
@@ -94130,6 +94130,16 @@
           "title": "Eucerin Anti-Pigment Cleansing Gel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:30.184Z"
+        },
+        {
+          "id": 5645,
+          "code": "5645",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/fixderma-shadow-spf-50-gel-sunscreen-z9VbRN4zKIYE7QBPm0jc6Y7u.html",
+          "url_hash": "4d5cc8d86f946b9aab0bd18bf9ce7e0375d2ec5675a6c70c14351df6325c8588",
+          "title": "Fixderma Shadow SPF 50+ Gel Sunscreen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:30.689Z"
         }
       ]
     }
