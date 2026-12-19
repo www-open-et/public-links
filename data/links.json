@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4065,
+      "next_id": 4066,
       "links": [
         {
           "id": 1,
@@ -78330,6 +78330,16 @@
           "title": "Dixon Shelves",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:30.621Z"
+        },
+        {
+          "id": 4065,
+          "code": "4065",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/furniture/file-cabinet-mF62uej2RMagUtGnqwoQVWki.html",
+          "url_hash": "26d0f0372275850a6df0279b0989e50249325470f3e11806775a72cb6a6b41ee",
+          "title": "File Cabinet",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:30.919Z"
         }
       ]
     }
