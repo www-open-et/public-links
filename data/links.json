@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6995,
+      "next_id": 6996,
       "links": [
         {
           "id": 1,
@@ -107630,6 +107630,16 @@
           "title": "Automatic Garden Tent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:32.876Z"
+        },
+        {
+          "id": 6995,
+          "code": "6995",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/garden/automatic-rotating-nozzle-l7FVbwee858kwBiil8pSe9J1.html",
+          "url_hash": "81632a24fc7b526e069efe56279f9cac5683a27e36dd2cf6171c69d7b5c9d58b",
+          "title": "Automatic Rotating Nozzle",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:33.227Z"
         }
       ]
     }
