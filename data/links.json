@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4786,
+      "next_id": 4787,
       "links": [
         {
           "id": 1,
@@ -85540,6 +85540,16 @@
           "title": "New Laptop HP EliteBook 845 G10 16GB AMD Ryzen 7 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:45.535Z"
+        },
+        {
+          "id": 4786,
+          "code": "4786",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-elitebook-850-g6-16gb-intel-core-i5-ssd-512gb-wvUJMWcinqFBQbxFRbpsU6Ki.html",
+          "url_hash": "b8681d51f7714e56a90efce82416f656c76a66ab050c2e4ebe8b9b41748685fe",
+          "title": "New Laptop HP EliteBook 850 G6 16GB Intel Core i5 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:45.941Z"
         }
       ]
     }
