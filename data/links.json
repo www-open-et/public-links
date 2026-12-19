@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3996,
+      "next_id": 3997,
       "links": [
         {
           "id": 1,
@@ -77640,6 +77640,16 @@
           "title": "Parrots With House",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:08.856Z"
+        },
+        {
+          "id": 3996,
+          "code": "3996",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/books-and-games/quality-poker-cards-i7TrnTOq5B10uOB4MXfsVkus.html",
+          "url_hash": "7480d84229d6e50385c98905d4db18a6d03549f884d7f1f2816c88abd664542f",
+          "title": "Quality Poker Cards",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:09.167Z"
         }
       ]
     }
