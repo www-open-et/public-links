@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6245,
+      "next_id": 6246,
       "links": [
         {
           "id": 1,
@@ -100130,6 +100130,16 @@
           "title": "Ashe Auto Spare Parts (Suzuki Dzire Swift Air Bag)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:50.484Z"
+        },
+        {
+          "id": 6245,
+          "code": "6245",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/byd-e2-control-arm-biraacawe-oTt8TmYIH3H0r6CQ3uHzW49u.html",
+          "url_hash": "fe25d66b39155d4872c0eb73b1ad730eaa06a3d90263f76079837c894a9ad46d",
+          "title": "Byd E2 Control Arm (ቢራቸው )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:50.918Z"
         }
       ]
     }
