@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6907,
+      "next_id": 6908,
       "links": [
         {
           "id": 1,
@@ -106750,6 +106750,16 @@
           "title": "Eva Rain Coat",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:54.392Z"
+        },
+        {
+          "id": 6907,
+          "code": "6907",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/clothing/liverpool-1993-94-kit-zcAuRVUs6OBBW2qGOXaYf89f.html",
+          "url_hash": "925c64ef833acd1abfc958f4148fc9dc5a091499f9438ecea604dd431f2a7ac7",
+          "title": "Liverpool 1993/94 Kit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:54.787Z"
         }
       ]
     }
