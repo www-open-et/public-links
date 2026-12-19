@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4272,
+      "next_id": 4273,
       "links": [
         {
           "id": 1,
@@ -80400,6 +80400,16 @@
           "title": "Cinotruck. Fuel. Tana. Botte",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:38.227Z"
+        },
+        {
+          "id": 4272,
+          "code": "4272",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/watches/graduation-gift-package-2U3JDZ5Truk3jrsb2TtpdWK7.html",
+          "url_hash": "760bc8e16b617541c14866f5fa16af3ed233bc35a6fa912950f50a4a010b878b",
+          "title": "Graduation Gift Package",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:38.586Z"
         }
       ]
     }
