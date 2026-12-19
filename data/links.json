@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5831,
+      "next_id": 5832,
       "links": [
         {
           "id": 1,
@@ -95990,6 +95990,16 @@
           "title": "New Samsung Galaxy Tab S8 64 GB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:56.049Z"
+        },
+        {
+          "id": 5831,
+          "code": "5831",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-samsung-galaxy-tab-s8-ultra-256-gb-ksddT8YkNwULxJGpk6YA0Ux5.html",
+          "url_hash": "17715c6f453801662b736edacfaac5e92441da34ce2fa013ed7145cd33c5dba5",
+          "title": "New Samsung Galaxy Tab S8 Ultra 256 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:56.543Z"
         }
       ]
     }
