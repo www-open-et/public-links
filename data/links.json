@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3520,
+      "next_id": 3521,
       "links": [
         {
           "id": 1,
@@ -72880,6 +72880,16 @@
           "title": "Sonifer Sf .2251",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:44.459Z"
+        },
+        {
+          "id": 3520,
+          "code": "3520",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/accessories/anti-wrinkle-shoe-protector-guard-yz05Ci5Y4DDJ6Yzn0TsvnxVd.html",
+          "url_hash": "a3316df27bf01261ce1b58e958913328a2a76647ee6aeb815ce5a02321942b69",
+          "title": "Anti Wrinkle Shoe Protector Guard",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:44.728Z"
         }
       ]
     }
