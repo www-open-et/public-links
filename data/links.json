@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6888,
+      "next_id": 6889,
       "links": [
         {
           "id": 1,
@@ -106560,6 +106560,16 @@
           "title": "የጨቅላ ህፃናት ማስተኛ - ትራስ እና አጎበር ያለው",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:45.316Z"
+        },
+        {
+          "id": 6888,
+          "code": "6888",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/classes-and-courses/after-effects-cc-masters-course-vfx-motion-graphics-animation-jH0dAhkqdKP62aeIZzjB2Owm.html",
+          "url_hash": "75cabb0e03a49d40d7d68333cb1c7eb2f6aa3bbed63845cbad7a8a6068440fc9",
+          "title": "After Effects Cc Masters Course : Vfx, Motion Graphics, Animation+",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:45.726Z"
         }
       ]
     }
