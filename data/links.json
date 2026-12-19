@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2096,
+      "next_id": 2097,
       "links": [
         {
           "id": 1,
@@ -58640,6 +58640,16 @@
           "title": "Purchaser",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:18.393Z"
+        },
+        {
+          "id": 2096,
+          "code": "2096",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/YiOD2HlCwC-english-language-learner-ell-support-teacher",
+          "url_hash": "dcdd575979c1083a692a7d9e64b606ab3ef047702fedfad85d5e8262a00100d5",
+          "title": "English Language Learner (ELL) Support Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:18.683Z"
         }
       ]
     }
