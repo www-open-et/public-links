@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1012,
+      "next_id": 1013,
       "links": [
         {
           "id": 1,
@@ -47800,6 +47800,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:25.821Z"
+        },
+        {
+          "id": 1012,
+          "code": "1012",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/6zzFpU9Roh-executive-secretary-to-the-ceo",
+          "url_hash": "409a2161973cc0efe3aab1a52e13505e9909222c78a1b522721418c11e35cb36",
+          "title": "Executive Secretary to the CEO",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:25.994Z"
         }
       ]
     }
