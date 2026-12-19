@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4457,
+      "next_id": 4458,
       "links": [
         {
           "id": 1,
@@ -82250,6 +82250,16 @@
           "title": "Home Renovation And Paint",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:48.097Z"
+        },
+        {
+          "id": 4457,
+          "code": "4457",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/building-and-trades-services/interior-design-and-finishing-service-52mq9l6oa0bfDhaVTWXLFhwr.html",
+          "url_hash": "e0b59e9ec32ff63be674abb48025088d7157b6b483eaf263539a9c2fb8123dab",
+          "title": "Interior Design and Finishing Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:48.441Z"
         }
       ]
     }
