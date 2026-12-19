@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7158,
+      "next_id": 7159,
       "links": [
         {
           "id": 1,
@@ -109260,6 +109260,16 @@
           "title": "Marvis Teeth Whitening",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:44.099Z"
+        },
+        {
+          "id": 7158,
+          "code": "7158",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/oral-care/sonic-electrical-toothbrush-vax6H9Cah1wS7zpS9a9bBRgj.html",
+          "url_hash": "eb266ecec794e4a7bff08fc1daa77a21867aed6308ab966869bf816591630ba2",
+          "title": "Sonic Electrical Toothbrush",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:44.531Z"
         }
       ]
     }
