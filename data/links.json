@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6132,
+      "next_id": 6133,
       "links": [
         {
           "id": 1,
@@ -99000,6 +99000,16 @@
           "title": "Pallets New Stok And Water Supply",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:02.611Z"
+        },
+        {
+          "id": 6132,
+          "code": "6132",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/buses/toyota-hiace-2009-silver-gtKeKbJwux8cVwpBTeG4Aoee.html",
+          "url_hash": "8edb27654210f082eac9d4aa6fd7efb4caf100fd4ce320adc5972be8903709ab",
+          "title": "Toyota HiAce 2009 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:03.069Z"
         }
       ]
     }
