@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4853,
+      "next_id": 4854,
       "links": [
         {
           "id": 1,
@@ -86210,6 +86210,16 @@
           "title": "Skyline Architects",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:10.562Z"
+        },
+        {
+          "id": 4853,
+          "code": "4853",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/engineering-and-architecture-jobs/drafting-or-architect-5CuaIT4yrQfoqoZCMpPbMcAs.html",
+          "url_hash": "37199bc8d334d3aecf8ac1844da165aa06acc0c4b320d0b1795528c3d53504fa",
+          "title": "Drafting or Architect",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:10.950Z"
         }
       ]
     }
