@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1444,
+      "next_id": 1445,
       "links": [
         {
           "id": 1,
@@ -52120,6 +52120,16 @@
           "title": "Project Manager - DANIDA",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:52.113Z"
+        },
+        {
+          "id": 1444,
+          "code": "1444",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/HdupO7rM21-senior-sales-supervisor-re-advertised",
+          "url_hash": "2e6175da0fa5a3d49fb3cd5231529a8fb3c7c0446031b0b1b7413d9875f5e4ef",
+          "title": "Senior Sales Supervisor (Re-advertised)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:52.304Z"
         }
       ]
     }
