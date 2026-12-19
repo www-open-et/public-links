@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 863,
+      "next_id": 864,
       "links": [
         {
           "id": 1,
@@ -46310,6 +46310,16 @@
           "title": "Project Zero Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:57.492Z"
+        },
+        {
+          "id": 863,
+          "code": "0863",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/3Shqwv9C1G-international-import-expert",
+          "url_hash": "504cf75d5f1410135c1d1411c6aae2dfe6931aef62d02729911076369b98f558",
+          "title": "International Import Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:57.680Z"
         }
       ]
     }
