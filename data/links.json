@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1058,
+      "next_id": 1059,
       "links": [
         {
           "id": 1,
@@ -48260,6 +48260,16 @@
           "title": "Auto Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:34.729Z"
+        },
+        {
+          "id": 1058,
+          "code": "1058",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7uVuxS4qLh-branch-laon-officer",
+          "url_hash": "48a6822fda72421583e0f7e8133fe499481aac4f47682861d2dee5b9a0604272",
+          "title": "Branch Laon Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:34.953Z"
         }
       ]
     }
