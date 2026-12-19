@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1638,
+      "next_id": 1639,
       "links": [
         {
           "id": 1,
@@ -54060,6 +54060,16 @@
           "title": "Senior Designer – Furniture Manufacturing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:37.935Z"
+        },
+        {
+          "id": 1638,
+          "code": "1638",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MLWVyCNWIz-planning-and-control-tower-manager",
+          "url_hash": "3d5674991cb9a2b82c9777912f432838a57b1dcac7ced75acc1d807ba6b4400c",
+          "title": "Planning and Control Tower Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:38.135Z"
         }
       ]
     }
