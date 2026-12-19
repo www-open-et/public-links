@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3559,
+      "next_id": 3560,
       "links": [
         {
           "id": 1,
@@ -73270,6 +73270,16 @@
           "title": "Plate Castor Wheel(ካስተር)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:55.944Z"
+        },
+        {
+          "id": 3559,
+          "code": "3559",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/building-materials/qoreqoro-eegaa-ega-yabeete-kedaane-qoreqoro-roofing-korkoro-aW77LAMA65igXkJsXv7ISVUi.html",
+          "url_hash": "9dfc88056e2841ed6f878c1ac07c2bc8a74c47a401ea2b20b43cca0ad1f30373",
+          "title": "ቆርቆሮ;ኤጋ / Ega / የቤት ክዳን ቆርቆሮ. Roofing, Korkoro",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:56.175Z"
         }
       ]
     }
