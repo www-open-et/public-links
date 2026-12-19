@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7109,
+      "next_id": 7110,
       "links": [
         {
           "id": 1,
@@ -108770,6 +108770,16 @@
           "title": "Vvictoria Secret Chapstick",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:22.608Z"
+        },
+        {
+          "id": 7109,
+          "code": "7109",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/massagers/4in1-compact-power-massage-mr6LGOOqrAM61OAy2FzBsC4.html",
+          "url_hash": "4e4bf5546f644919bc561a7fea20c93eaaf7950b5944418bb89b30aa8f46d952",
+          "title": "4in1 Compact Power Massage",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:23.031Z"
         }
       ]
     }
