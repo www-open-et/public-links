@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2035,
+      "next_id": 2036,
       "links": [
         {
           "id": 1,
@@ -58030,6 +58030,16 @@
           "title": "WASH Construction Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:04.703Z"
+        },
+        {
+          "id": 2035,
+          "code": "2035",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/XEaCfmEOO4-program-director",
+          "url_hash": "2533780d7a153d39382e9919156dd5b9a8888bad7dbe33cc06b493630015bf7e",
+          "title": "Program Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:04.921Z"
         }
       ]
     }
