@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4177,
+      "next_id": 4178,
       "links": [
         {
           "id": 1,
@@ -79450,6 +79450,16 @@
           "title": "Funten Nozil",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:06.677Z"
+        },
+        {
+          "id": 4177,
+          "code": "4177",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/plumbing-and-water-supply/hilander-pheriferal-pump-0-5hp-l9Yn9wxKpmj1vsM8oklJlg8n.html",
+          "url_hash": "d5e7df0fbc1692c5ba980d3335a133a3994d0b6ac9a376d22a96b0738eccb46f",
+          "title": "Hilander Pheriferal Pump 0.5hp",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:06.961Z"
         }
       ]
     }
