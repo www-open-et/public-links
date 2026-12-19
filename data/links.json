@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3611,
+      "next_id": 3612,
       "links": [
         {
           "id": 1,
@@ -73790,6 +73790,16 @@
           "title": "Senior Surveyor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:11.441Z"
+        },
+        {
+          "id": 3611,
+          "code": "3611",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/construction-and-skilled-trade-cvs/site-engineer-hdQ1ZEDvrK83R9v86qEqhXUU.html",
+          "url_hash": "e5648d5de6a0ea54f7b4ce15fc6d4a1e618e2067820bb1e37721259559014672",
+          "title": "Site Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:11.792Z"
         }
       ]
     }
