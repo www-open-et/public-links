@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5424,
+      "next_id": 5425,
       "links": [
         {
           "id": 1,
@@ -91920,6 +91920,16 @@
           "title": "የግርግዳ ላይ ስዕል (Wall Art / Mural )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:59.835Z"
+        },
+        {
+          "id": 5424,
+          "code": "5424",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/other-services/yaho-sorry-gift-packages-hOVqITNTWwyq1PiGzUqRYhXy.html",
+          "url_hash": "95d5fb210f441b6db3c84aea2bf3a2de679ebfb3052d8115a268993fdd2fd27b",
+          "title": "Yaho Sorry Gift Packages",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:00.192Z"
         }
       ]
     }
