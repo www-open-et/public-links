@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 906,
+      "next_id": 907,
       "links": [
         {
           "id": 1,
@@ -46740,6 +46740,16 @@
           "title": "Senior Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:05.624Z"
+        },
+        {
+          "id": 906,
+          "code": "0906",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4RMzm5CybY-advisor-for-regional-government-cooperation-community-based-mhpss-and-peacebuilding",
+          "url_hash": "7be2bb0ee3751393f2fd6426d583c58f27a047c9f19e85c2f22f0bfe0af252ea",
+          "title": "Advisor for Regional Government Cooperation, Community-based MHPSS and Peacebuilding",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:05.804Z"
         }
       ]
     }
