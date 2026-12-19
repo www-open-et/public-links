@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1339,
+      "next_id": 1340,
       "links": [
         {
           "id": 1,
@@ -51070,6 +51070,16 @@
           "title": "Senior Java Spring Boot Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:30.170Z"
+        },
+        {
+          "id": 1339,
+          "code": "1339",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/EuSnYPL9MW-social-worker-and-psychosocial-support-officer",
+          "url_hash": "e7e8ce87c2d0dd30ecaddf708ec4176ad5586c063716bb5c454990c34151e32b",
+          "title": "SOCIAL WORKER AND PSYCHOSOCIAL SUPPORT OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:30.382Z"
         }
       ]
     }
