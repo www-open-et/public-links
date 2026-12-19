@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1978,
+      "next_id": 1979,
       "links": [
         {
           "id": 1,
@@ -57460,6 +57460,16 @@
           "title": "Brace Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:51.970Z"
+        },
+        {
+          "id": 1978,
+          "code": "1978",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/VpjQqOl8xP-tor-enterprise-resource-planning-erp-digital-infrastructure-transformation-project",
+          "url_hash": "bb80920927fd718c6fde1cd1f3652644f1684c22531e8a394b5a33a246477728",
+          "title": "TOR: Enterprise Resource Planning (ERP) & Digital Infrastructure Transformation Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:52.163Z"
         }
       ]
     }
