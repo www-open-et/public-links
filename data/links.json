@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6612,
+      "next_id": 6613,
       "links": [
         {
           "id": 1,
@@ -103800,6 +103800,16 @@
           "title": "Neta Pro for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:33.334Z"
+        },
+        {
+          "id": 6612,
+          "code": "6612",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/rental-services/water-pump-hiQmgezNS4ol84r1PFr2yDLa.html",
+          "url_hash": "e6fbaded53a5f9e2beb9b105c61a7e18712c1eadd95393687c940d2a0436ee0c",
+          "title": "Water Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:33.836Z"
         }
       ]
     }
