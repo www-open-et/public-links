@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3692,
+      "next_id": 3693,
       "links": [
         {
           "id": 1,
@@ -74600,6 +74600,16 @@
           "title": "Water Glasses Red Cherry",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:37.147Z"
+        },
+        {
+          "id": 3692,
+          "code": "3692",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-and-dining/wine-decanter-with-6-wine-class-6n51mBItojVd85Rr5VBVXqAz.html",
+          "url_hash": "ed2309efb1da0ed54a787a37438e25225ac6763e6e992971bb03464f3a704594",
+          "title": "Wine Decanter With 6 Wine Class",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:37.428Z"
         }
       ]
     }
