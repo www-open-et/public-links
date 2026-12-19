@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5108,
+      "next_id": 5109,
       "links": [
         {
           "id": 1,
@@ -88760,6 +88760,16 @@
           "title": "Furnished 3bdrm Apartment in ካንጋሮ, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:57.117Z"
+        },
+        {
+          "id": 5108,
+          "code": "5108",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/jewellery-and-watches/jesus-bracelet-kZMmufW0pz4WYbyBLTXSFdg4.html",
+          "url_hash": "c89dff0849cd46cde862b280a7437ece7b76bb4283041afeb34efd748170d4e9",
+          "title": "Jesus Bracelet",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:57.466Z"
         }
       ]
     }
