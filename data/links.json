@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3764,
+      "next_id": 3765,
       "links": [
         {
           "id": 1,
@@ -75320,6 +75320,16 @@
           "title": "Safety Google Glass",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:58.605Z"
+        },
+        {
+          "id": 3764,
+          "code": "3764",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/safety-equipment/safety-suit-tuta-local-n4g2qUgizVh3kgb25FcZ1J6N.html",
+          "url_hash": "f67a094f74ef047d83b60fe6a27d7817145f48508643ba8e5440d1f9c57a1396",
+          "title": "Safety Suit Tuta(Local)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:58.892Z"
         }
       ]
     }
