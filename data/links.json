@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1456,
+      "next_id": 1457,
       "links": [
         {
           "id": 1,
@@ -52240,6 +52240,16 @@
           "title": "Sr. HR Administration Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:54.702Z"
+        },
+        {
+          "id": 1456,
+          "code": "1456",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/HpSxMnmHfq-sanitary-engineer",
+          "url_hash": "886bef2e9ebd2e13c4a4ab002841ef6a0471e0a5d6fa7f506e24bab316e9dd09",
+          "title": "Sanitary Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:54.904Z"
         }
       ]
     }
