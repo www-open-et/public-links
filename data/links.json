@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7415,
+      "next_id": 7416,
       "links": [
         {
           "id": 1,
@@ -111830,6 +111830,16 @@
           "title": "WASH Technical Lead - HIBRET Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:43.067Z"
+        },
+        {
+          "id": 7415,
+          "code": "7415",
+          "business": "yayehutmarket",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55453&company=PlanInt",
+          "url_hash": "b95484406f25f930cf8bda3f7aadb879eaf17ac001dfa254a5f66980527cf52c",
+          "title": "Project Manager - DANIDA",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:43.626Z"
         }
       ]
     }
