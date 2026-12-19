@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6946,
+      "next_id": 6947,
       "links": [
         {
           "id": 1,
@@ -107140,6 +107140,16 @@
           "title": "Pva Sponge Mop Roller",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:11.534Z"
+        },
+        {
+          "id": 6946,
+          "code": "6946",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/rectangular-mosquito-net-wczkyP5PclARdquY4mEzZOvR.html",
+          "url_hash": "b63d98bc60b2601f4973bef1ffdb5f594d2f457e37bef1ccfa3fd896493aa528",
+          "title": "Rectangular Mosquito Net",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:11.935Z"
         }
       ]
     }
