@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 739,
+      "next_id": 740,
       "links": [
         {
           "id": 1,
@@ -45070,6 +45070,16 @@
           "title": "Cost and Tender Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:34.664Z"
+        },
+        {
+          "id": 739,
+          "code": "0739",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/0D6J1y5Eff-principal-system-administration-officer-for-head-office-addis-ababa",
+          "url_hash": "ecd801db25c33f00b6fa4119ed79c35cb17cb45202969f26058de0e30d16aee8",
+          "title": "Principal System Administration Officer for Head Office, Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:34.832Z"
         }
       ]
     }
