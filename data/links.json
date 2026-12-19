@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4331,
+      "next_id": 4332,
       "links": [
         {
           "id": 1,
@@ -80990,6 +80990,16 @@
           "title": "Womens Shapewear",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:06.132Z"
+        },
+        {
+          "id": 4331,
+          "code": "4331",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/yajarebaa-qabato-adjustable-back-posture-corrector-belt-xaiEAjSUaSROOv21QeFdPA5L.html",
+          "url_hash": "8727183bdebfd37c5a0807ae02ceaf1ec10bc1f13a983fd7d014c5467125cc12",
+          "title": "የጀርባ ቀበቶ Adjustable Back Posture Corrector Belt",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:06.506Z"
         }
       ]
     }
