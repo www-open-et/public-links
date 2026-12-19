@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4341,
+      "next_id": 4342,
       "links": [
         {
           "id": 1,
@@ -81090,6 +81090,16 @@
           "title": "Outdoor Sales Person",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:09.463Z"
+        },
+        {
+          "id": 4341,
+          "code": "4341",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accounting-and-finance-cvs/senior-accountant-eNgMggAlhf2GZ7GQOojs4yB5.html",
+          "url_hash": "e0ec093dafeab8225d6a880e2d9650a0d2dfc924b9a248af2c0496566f49c8e9",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:09.815Z"
         }
       ]
     }
