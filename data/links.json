@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 488,
+      "next_id": 489,
       "links": [
         {
           "id": 1,
@@ -42560,6 +42560,16 @@
           "title": "ILRI Internship 2026 – Liaison and Protocol Unit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:51.283Z"
+        },
+        {
+          "id": 488,
+          "code": "0488",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/ilri-msc-graduate-fellowship-restoration-of-livestock-services-in-conflict-and-drought-affected-areas-of-ethiopia-restore-588fe11c",
+          "url_hash": "a3fbaa16b802bf2187a27555f5b206dbf0d1bc6005ceaeddf4f73ef1d78937a0",
+          "title": "ILRI MSc. Graduate Fellowship: Restoration of Livestock Services in Conflict and Drought Affected Ar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:51.459Z"
         }
       ]
     }
