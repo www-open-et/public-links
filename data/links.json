@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3490,
+      "next_id": 3491,
       "links": [
         {
           "id": 1,
@@ -72580,6 +72580,16 @@
           "title": "Women Protection and Empowerment (WPE) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:35.699Z"
+        },
+        {
+          "id": 3490,
+          "code": "3490",
+          "business": "yayehutmarket",
+          "url": "https://icsc.un.org/Home/SalaryScales",
+          "url_hash": "9d6838ac1122264164f54d33a4a8f79557dd0a28e215fa99e24750fd6e1e59cf",
+          "title": "Associate Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:35.951Z"
         }
       ]
     }
