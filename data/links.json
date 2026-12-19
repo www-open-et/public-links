@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6774,
+      "next_id": 6775,
       "links": [
         {
           "id": 1,
@@ -105420,6 +105420,16 @@
           "title": "Parrot With Amazing Sound",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:54.026Z"
+        },
+        {
+          "id": 6774,
+          "code": "6774",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/books-and-games/3-in-1-chess-za0RV36MaRG2x7jCDBkvhDh2.html",
+          "url_hash": "869c2ae40ce2983da5ac55b44a8f278e87475deb6422103182e0da84db9b1b56",
+          "title": "3 in 1 Chess",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:54.577Z"
         }
       ]
     }
