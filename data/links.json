@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5764,
+      "next_id": 5765,
       "links": [
         {
           "id": 1,
@@ -95320,6 +95320,16 @@
           "title": "Creatine Monohydrate Levro Mono 300gm",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:19.888Z"
+        },
+        {
+          "id": 5764,
+          "code": "5764",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/dhea-25-mg-120-capsules-1gNWpNGudoPmyWNpCMb4yGgi.html",
+          "url_hash": "5ef3a19b3dc94e07bb61cb79678ab3f6d1d41be73b6c372f4990734e48c11a1f",
+          "title": "Dhea, 25 Mg, 120 Capsules",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:20.241Z"
         }
       ]
     }
