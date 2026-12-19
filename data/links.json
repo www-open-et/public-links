@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1823,
+      "next_id": 1824,
       "links": [
         {
           "id": 1,
@@ -55910,6 +55910,16 @@
           "title": "Senior Multimedia Designer (Video, Motion Graphics & Graphic Design)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:17.839Z"
+        },
+        {
+          "id": 1823,
+          "code": "1823",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/RhwsgxCKPG-request-for-quotation",
+          "url_hash": "22e305ebbd801eb9e85da5d19d3b9eec51c373b304f73e659118c1ebb67fe9af",
+          "title": "Request for Quotation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:18.074Z"
         }
       ]
     }
