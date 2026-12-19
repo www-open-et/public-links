@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6738,
+      "next_id": 6739,
       "links": [
         {
           "id": 1,
@@ -105060,6 +105060,16 @@
           "title": "Baby Hat And Scarf",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:38.151Z"
+        },
+        {
+          "id": 6738,
+          "code": "6738",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/babies-and-kids-accessories/baby-playing-mat-ilCipEInK7sFJKQLx0gtWzns.html",
+          "url_hash": "0268bde1ab678264f3dfe252515d159cd22a8de2010a8653000048112c6dbf12",
+          "title": "Baby Playing Mat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:38.577Z"
         }
       ]
     }
