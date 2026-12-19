@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3677,
+      "next_id": 3678,
       "links": [
         {
           "id": 1,
@@ -74450,6 +74450,16 @@
           "title": "Popular Automatic 20kg Washing Korean Technology",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:32.268Z"
+        },
+        {
+          "id": 3677,
+          "code": "3677",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/home-appliances/sanford-4kg-mini-washing-machine-wcK6vZSdi2b6QPv5jfXi42Zh.html",
+          "url_hash": "3db133ee324bbdcb0622a97e29ea9681f89b97ca630b515ae7310f527a4c0f56",
+          "title": "Sanford 4kg Mini Washing Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:32.588Z"
         }
       ]
     }
