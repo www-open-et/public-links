@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3202,
+      "next_id": 3203,
       "links": [
         {
           "id": 1,
@@ -69700,6 +69700,16 @@
           "title": "CPiE and GBV Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:06.620Z"
+        },
+        {
+          "id": 3202,
+          "code": "3202",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ydOXzUWNjo-deputy-operations-manager",
+          "url_hash": "b43c378dc73279a7c7c2f6531cc9c668dcb8f197c0fc31fa798a01bb3468f31e",
+          "title": "Deputy Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:06.945Z"
         }
       ]
     }
