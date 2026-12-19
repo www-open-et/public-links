@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2071,
+      "next_id": 2072,
       "links": [
         {
           "id": 1,
@@ -58390,6 +58390,16 @@
           "title": "MPCA Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:12.832Z"
+        },
+        {
+          "id": 2071,
+          "code": "2071",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Y6RfDdn6AO-project-health-officer",
+          "url_hash": "6ebf17aaf47d4a86ded19e41e99729292687e3fe1723e20f8ee0163bf58cd041",
+          "title": "Project Health Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:13.049Z"
         }
       ]
     }
