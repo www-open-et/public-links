@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4194,
+      "next_id": 4195,
       "links": [
         {
           "id": 1,
@@ -79620,6 +79620,16 @@
           "title": "Water Pump",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:12.031Z"
+        },
+        {
+          "id": 4194,
+          "code": "4194",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-equipments/welding-machines-hbHNuRsnZz0li6I7voTIN8Ry.html",
+          "url_hash": "2ef6a7cbb6cb4c19c18febfa009cb7a8d541be5299b9c4cb1bd905a651fdac29",
+          "title": "Welding Machines",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:12.370Z"
         }
       ]
     }
