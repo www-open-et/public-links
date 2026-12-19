@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6243,
+      "next_id": 6244,
       "links": [
         {
           "id": 1,
@@ -100110,6 +100110,16 @@
           "title": "Ashe Auto Spare Parts (Suzuki Dzire Arm)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:49.642Z"
+        },
+        {
+          "id": 6243,
+          "code": "6243",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/ashe-auto-spare-parts-suzuki-dzire-hood-lock-hfMBvKSJjw3A43yFdMUP8fgR.html",
+          "url_hash": "0294424093e4735e4b3e4473e4cfa80ce0b852338cbd838cfe423b0b8c384c88",
+          "title": "Ashe Auto Spare Parts (Suzuki Dzire Hood Lock)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:50.086Z"
         }
       ]
     }
