@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6323,
+      "next_id": 6324,
       "links": [
         {
           "id": 1,
@@ -100910,6 +100910,16 @@
           "title": "Breast Milk Storage Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:24.376Z"
+        },
+        {
+          "id": 6323,
+          "code": "6323",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/maternity-and-pregnancy/diaper-bag-xnEjynpl9XC4bnxH8JR1JmFa.html",
+          "url_hash": "15507debc92e624ac3cf2da28a5d7c31d9fddc42413dd040a9b578b7bfc391cf",
+          "title": "Diaper Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:24.832Z"
         }
       ]
     }
