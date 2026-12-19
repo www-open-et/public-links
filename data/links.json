@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 831,
+      "next_id": 832,
       "links": [
         {
           "id": 1,
@@ -45990,6 +45990,16 @@
           "title": "Senior Administration Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:51.599Z"
+        },
+        {
+          "id": 831,
+          "code": "0831",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2iVqSI4lNh-customer-service-officer-ii-batu-branch-ziway",
+          "url_hash": "c0d4bd33b3b5a17926968378790d0f6902a980af8b3c2a9a5eb66a103f423774",
+          "title": "Customer Service Officer II Batu Branch (Ziway)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:51.780Z"
         }
       ]
     }
