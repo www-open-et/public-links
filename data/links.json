@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1682,
+      "next_id": 1683,
       "links": [
         {
           "id": 1,
@@ -54500,6 +54500,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:47.352Z"
+        },
+        {
+          "id": 1682,
+          "code": "1682",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/NoAtV5WIVk-junior-nurse",
+          "url_hash": "2728c958d6c6eb5a7b594401880096553fbc4b7408890bc4180141d081c8b2a8",
+          "title": "Junior Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:47.547Z"
         }
       ]
     }
