@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7082,
+      "next_id": 7083,
       "links": [
         {
           "id": 1,
@@ -108500,6 +108500,16 @@
           "title": "Water Filter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:11.195Z"
+        },
+        {
+          "id": 7082,
+          "code": "7082",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-appliances/zamanaawi-yakasale-medejaa-maAFuoLqzp1Hcv6XYIIzRTo8.html",
+          "url_hash": "b87199be1145632a46bf25bc51a4a88a37cdcbcf81b0ed08cb075dd5c3a22b68",
+          "title": "ዘመናዊ የከሰል ምድጃ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:11.593Z"
         }
       ]
     }
