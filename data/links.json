@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5997,
+      "next_id": 5998,
       "links": [
         {
           "id": 1,
@@ -97650,6 +97650,16 @@
           "title": "ቫይብሬተር ከእነ ሆዙ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:05.216Z"
+        },
+        {
+          "id": 5997,
+          "code": "5997",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/home-appliances/casio-5-set-cooke-ware-pTJ6PB66YiKMaGBTLE32tCsI.html",
+          "url_hash": "0a5b2255ecd7237031e985b8b82c8d1151b67bf894ceda2d561ff2454a292993",
+          "title": "Casio 5 Set Cooke Ware",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:05.681Z"
         }
       ]
     }
