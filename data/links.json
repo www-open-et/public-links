@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2316,
+      "next_id": 2317,
       "links": [
         {
           "id": 1,
@@ -60840,6 +60840,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:13.911Z"
+        },
+        {
+          "id": 2316,
+          "code": "2316",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/dpW4wrcMow-sales-officer",
+          "url_hash": "940386cafca10d17b9b272fbf59e785ddc92c25e5e2e2a1e99cfc0699cb43786",
+          "title": "Sales officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:14.112Z"
         }
       ]
     }
