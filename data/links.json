@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4116,
+      "next_id": 4117,
       "links": [
         {
           "id": 1,
@@ -78840,6 +78840,16 @@
           "title": "Kitchen Sucker Fan ሳከር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:46.942Z"
+        },
+        {
+          "id": 4116,
+          "code": "4116",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/home-appliances/water-heater-50-liter-CyGiKnjOsFVTVm38stc3vN1r.html",
+          "url_hash": "ac4211d63e1e10fbb94bce724e124d2e852109e0a4608c4aaa94ff9d451898b0",
+          "title": "Water Heater 50 Liter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:47.269Z"
         }
       ]
     }
