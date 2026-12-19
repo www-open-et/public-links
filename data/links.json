@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2518,
+      "next_id": 2519,
       "links": [
         {
           "id": 1,
@@ -62860,6 +62860,16 @@
           "title": "Mental Health and Psycho Social Support Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:03.564Z"
+        },
+        {
+          "id": 2518,
+          "code": "2518",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ihYwpMn7Yo-parts-and-service-sales-representative-pssr",
+          "url_hash": "c69a04656baaae2b6bcdb93895da3b6a83bbb1b69a831de800f6a83d38a8ec9b",
+          "title": "Parts and Service Sales Representative /PSSR/",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:03.840Z"
         }
       ]
     }
