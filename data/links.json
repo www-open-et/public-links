@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5435,
+      "next_id": 5436,
       "links": [
         {
           "id": 1,
@@ -92030,6 +92030,16 @@
           "title": "Catering Service for Any Occasions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:04.111Z"
+        },
+        {
+          "id": 5435,
+          "code": "5435",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/party-catering-and-event-services/daje-catering-2vSkP7Ic4YXyHB0QmaxgMFsA.html",
+          "url_hash": "c5d33faeaa5dd18c77156cbd725abe1fc403a8eb6c7b404c79c0532d9f519a8f",
+          "title": "ደጅ Catering",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:04.550Z"
         }
       ]
     }
