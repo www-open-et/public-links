@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6447,
+      "next_id": 6448,
       "links": [
         {
           "id": 1,
@@ -102150,6 +102150,16 @@
           "title": "The Complete Full-Stack Web Development Bootcamp ባሉበት ዳውንሎድ ሊንክ እንልካለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:20.928Z"
+        },
+        {
+          "id": 6447,
+          "code": "6447",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/classes-and-courses/the-complete-javascript-course-2025-from-zero-to-expert-83LFx5XzJm1lZSCx5tSEQGRt.html",
+          "url_hash": "c624513809c6bb430c0ec57ccb57544cfc38d68729479a06cf674c48560e7dd1",
+          "title": "The Complete Javascript Course 2025: From Zero to Expert!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:21.283Z"
         }
       ]
     }
