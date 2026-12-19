@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3934,
+      "next_id": 3935,
       "links": [
         {
           "id": 1,
@@ -77020,6 +77020,16 @@
           "title": "ጥራት ያለው የቪዲዮ ኤዲቲንግ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:50.022Z"
+        },
+        {
+          "id": 3934,
+          "code": "3934",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/photography-and-video-services/video-editing-expert-for-youtube-tiktok-more-5te8VHpterysQK1yRFA33KY3.html",
+          "url_hash": "aef163b4d96bcc49a81fd87c3d38c98d9a3b153479281d878160e39a0afc24b4",
+          "title": "Video Editing Expert for Youtube, Tiktok More",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:50.306Z"
         }
       ]
     }
