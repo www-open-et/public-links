@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2735,
+      "next_id": 2736,
       "links": [
         {
           "id": 1,
@@ -65030,6 +65030,16 @@
           "title": "On-Camera Talent / Model",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:57.610Z"
+        },
+        {
+          "id": 2735,
+          "code": "2735",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/nXqkIPaYsk-project-finance-and-administration-officer",
+          "url_hash": "a05a9374edfed8f94bc3e2ac69b4fc381168c7f87c017e1cd7fc2a86fd174adc",
+          "title": "Project Finance and Administration Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:57.837Z"
         }
       ]
     }
