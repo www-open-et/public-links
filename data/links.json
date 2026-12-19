@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6163,
+      "next_id": 6164,
       "links": [
         {
           "id": 1,
@@ -99310,6 +99310,16 @@
           "title": "Blueidea LCD Display Fascial Gun",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:15.473Z"
+        },
+        {
+          "id": 6163,
+          "code": "6163",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/meals-and-drinks/clare-azulu-tequila-zxAXdJhQJXD7XJMrb9h0vs1q.html",
+          "url_hash": "2d3e5b8e3722641c1362b720be6fbf314e6d093f07393a84b5614d980eeb83b5",
+          "title": "Clare Azulu, Tequila",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:15.859Z"
         }
       ]
     }
