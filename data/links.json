@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3875,
+      "next_id": 3876,
       "links": [
         {
           "id": 1,
@@ -76430,6 +76430,16 @@
           "title": "(Guitar Teacher)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:32.136Z"
+        },
+        {
+          "id": 3875,
+          "code": "3875",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/classes-and-courses/guitar-teacher-g6LluUBnAASHOfyHs1hJlvTE.html",
+          "url_hash": "9d014943856b426c82cd684dac644706ae8c475e4072d05a08869d953a451cd2",
+          "title": "Guitar Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:32.445Z"
         }
       ]
     }
