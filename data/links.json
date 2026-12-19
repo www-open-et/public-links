@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5241,
+      "next_id": 5242,
       "links": [
         {
           "id": 1,
@@ -90090,6 +90090,16 @@
           "title": "ፋውንቴን ኖዝል Fountain Nozzle",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:48.183Z"
+        },
+        {
+          "id": 5241,
+          "code": "5241",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/massagers/lawalaajewo-yamisathute-leyu-sethotaa-massagehammer-gun-withhandle-4-ba1maasaaje-gane-baala-ejeetaawe-nhvKv5XHVktmOARm8BLefAv6.html",
+          "url_hash": "84ed3f70a0ea3cbd073f9e3aa3ec5054df42ccd5f5e479a37afff2fdab26500e",
+          "title": "ለወላጅዎ የሚሰጡት ልዩ ስጦታ Massagehammer Gun Withhandle 4 በ1ማሳጅ ገን ባለ እጄታው",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:48.538Z"
         }
       ]
     }
