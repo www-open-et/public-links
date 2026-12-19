@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2103,
+      "next_id": 2104,
       "links": [
         {
           "id": 1,
@@ -58710,6 +58710,16 @@
           "title": "Sales Engineer – AMMANN Products",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:20.117Z"
+        },
+        {
+          "id": 2103,
+          "code": "2103",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/YozEnBeEBn-executive-assistant",
+          "url_hash": "bd8a961999055d755486d80b9516244bca0d0893fb875b47ed4694ea409f6091",
+          "title": "Executive Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:20.323Z"
         }
       ]
     }
