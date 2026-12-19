@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 350,
+      "next_id": 351,
       "links": [
         {
           "id": 1,
@@ -41180,6 +41180,16 @@
           "title": "Cook",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:26.371Z"
+        },
+        {
+          "id": 350,
+          "code": "0350",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/coop-bank-8-banking-it-and-management-job-vacancies-in-ethiopia-2026-526e40e9",
+          "url_hash": "6a1cbbe965ac9d76281cd9289dcb00a4f38052ffdb9e7607b57b102af01992c4",
+          "title": "COOP Bank 8 Banking, IT and Management Job Vacancies in Ethiopia – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:26.536Z"
         }
       ]
     }
