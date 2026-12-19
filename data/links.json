@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3869,
+      "next_id": 3870,
       "links": [
         {
           "id": 1,
@@ -76370,6 +76370,16 @@
           "title": "Best Pigeon",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:30.197Z"
+        },
+        {
+          "id": 3869,
+          "code": "3869",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/building-and-trades-services/light-installation-q2q9s5GPNrpSORtb6eH9JTmg.html",
+          "url_hash": "f8e8374eb9e339360836799ccdf0c03ca11ecebfcc58bdf1b9eee6dd614cafb2",
+          "title": "Light Installation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:30.466Z"
         }
       ]
     }
