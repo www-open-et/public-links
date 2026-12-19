@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6633,
+      "next_id": 6634,
       "links": [
         {
           "id": 1,
@@ -104010,6 +104010,16 @@
           "title": "በከፍተኛ ጥራት በልዩ ዲዛየን የተሰራ ክፍት ጫማ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:43.084Z"
+        },
+        {
+          "id": 6633,
+          "code": "6633",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/shoes/bellota-seefeti-chaamaa-hMvf6lYioomStTlfIdVSGufz.html",
+          "url_hash": "9fa183ba4950e2490ceff21a12840c156c90eb28db5d546167b5c63ee91b3d1b",
+          "title": "Bellota$ ሴፍቲ ጫማ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:43.503Z"
         }
       ]
     }
