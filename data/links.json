@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 818,
+      "next_id": 819,
       "links": [
         {
           "id": 1,
@@ -45860,6 +45860,16 @@
           "title": "Granite Quarry Operations & General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:49.230Z"
+        },
+        {
+          "id": 818,
+          "code": "0818",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2P4oU36HZg-anesthetist",
+          "url_hash": "97fd73285ebf9c1be61dcaaf4339884870d2e16e5693f0e0f8d61a569c91a0c3",
+          "title": "Anesthetist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:49.418Z"
         }
       ]
     }
