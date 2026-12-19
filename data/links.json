@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2526,
+      "next_id": 2527,
       "links": [
         {
           "id": 1,
@@ -62940,6 +62940,16 @@
           "title": "Community Facilitator / Social Worker (2 positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:05.498Z"
+        },
+        {
+          "id": 2526,
+          "code": "2526",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/iqtLTMNDbC-city-operations-officer",
+          "url_hash": "576bc78c2ed06972ace6f90add90766527b340c0ed4819f9d4775fff1cecd0ad",
+          "title": "City Operations Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:05.734Z"
         }
       ]
     }
