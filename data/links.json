@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 407,
+      "next_id": 408,
       "links": [
         {
           "id": 1,
@@ -41750,6 +41750,16 @@
           "title": "Engineering and Quality Control Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:37.611Z"
+        },
+        {
+          "id": 407,
+          "code": "0407",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/engineering-and-technical-job-vacancies-2026-ffeb631a",
+          "url_hash": "8691e4fd67cbf46594d3e16906db55ccd5406cb1d49406acad2d8ec177b20d4d",
+          "title": "Engineering and Technical Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:37.856Z"
         }
       ]
     }
