@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4165,
+      "next_id": 4166,
       "links": [
         {
           "id": 1,
@@ -79330,6 +79330,16 @@
           "title": "ለbusinessኦ አሪፍ Menu,Logo ከፈለጉ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:02.895Z"
+        },
+        {
+          "id": 4165,
+          "code": "4165",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/party-catering-and-event-services/flower-with-ferrero-nf9DUDRkXHRYpymfQugoEw1w.html",
+          "url_hash": "e2a653233a71341c7b8d2c2cd87eee1f952b74a3d8a1b2351c61a8d2e68d0878",
+          "title": "Flower $$ With //Ferrero",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:03.157Z"
         }
       ]
     }
