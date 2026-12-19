@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2386,
+      "next_id": 2387,
       "links": [
         {
           "id": 1,
@@ -61540,6 +61540,16 @@
           "title": "Quality Improvement (QI) and Knowledge Management (KM) Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:31.708Z"
+        },
+        {
+          "id": 2386,
+          "code": "2386",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/feGm1Padnk-monitoring-evaluation-and-learning-mel-lead",
+          "url_hash": "1a7d50c0bfd28ee2d5b8453a5b1efdad5a527ef48d5b7edc609f7f72e1983337",
+          "title": "Monitoring, Evaluation and Learning (MEL) Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:31.960Z"
         }
       ]
     }
