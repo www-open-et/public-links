@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4870,
+      "next_id": 4871,
       "links": [
         {
           "id": 1,
@@ -86380,6 +86380,16 @@
           "title": "Jadore Dior",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:16.565Z"
+        },
+        {
+          "id": 4870,
+          "code": "4870",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/fragrance/mousuf-pink-r37sZJH67eApNzezHg4I6fOa.html",
+          "url_hash": "7eced32752b5a95fd4d71a61e47bb393c3f965e567ce740939c84d0dc50f9ee6",
+          "title": "Mousuf Pink",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:16.960Z"
         }
       ]
     }
