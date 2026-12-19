@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6158,
+      "next_id": 6159,
       "links": [
         {
           "id": 1,
@@ -99260,6 +99260,16 @@
           "title": "Raber Hose 4 Inch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:13.473Z"
+        },
+        {
+          "id": 6158,
+          "code": "6158",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/manufacturing-materials-and-tools/super-water-tanker-vbKsFvbO71lHwWixS42p4hKw.html",
+          "url_hash": "e7e19fc7e39a4a7fdfef80527f6ada248df479ca49605c7761fa39f0f1140f3a",
+          "title": "Super Water Tanker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:13.951Z"
         }
       ]
     }
