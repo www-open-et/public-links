@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 280,
+      "next_id": 281,
       "links": [
         {
           "id": 1,
@@ -40480,6 +40480,16 @@
           "title": "Administrative Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:14.746Z"
+        },
+        {
+          "id": 280,
+          "code": "0280",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/administrative-assistant-and-receptionist-537837ce",
+          "url_hash": "124c7733bca5bb9855734ea55e58bbf3f935c53aa90d4dd4b55099ca0a984e7e",
+          "title": "Administrative Assistant and Receptionist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:14.907Z"
         }
       ]
     }
