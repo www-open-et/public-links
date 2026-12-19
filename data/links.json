@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2966,
+      "next_id": 2967,
       "links": [
         {
           "id": 1,
@@ -67340,6 +67340,16 @@
           "title": "Technical Manager and Sales Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:00.653Z"
+        },
+        {
+          "id": 2966,
+          "code": "2966",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/slLbITs4jV-store-keeper",
+          "url_hash": "b59a0d5f13622649257695a3ee895e36ec7aa10e1a103bea7b891f87c08049a4",
+          "title": "Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:00.921Z"
         }
       ]
     }
