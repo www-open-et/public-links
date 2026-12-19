@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1178,
+      "next_id": 1179,
       "links": [
         {
           "id": 1,
@@ -49460,6 +49460,16 @@
           "title": "Electrical Maintenance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:58.038Z"
+        },
+        {
+          "id": 1178,
+          "code": "1178",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/AdhyD7NxQn-senior-or-deputy-finance-manager",
+          "url_hash": "b1b3fed1c2a91374dfe1442b4654199b54f493fac169d907676aabbbba0557eb",
+          "title": "Senior or Deputy Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:58.267Z"
         }
       ]
     }
