@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2064,
+      "next_id": 2065,
       "links": [
         {
           "id": 1,
@@ -58320,6 +58320,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:11.255Z"
+        },
+        {
+          "id": 2064,
+          "code": "2064",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/XwzrdJJiRn-production-supervisor",
+          "url_hash": "17002128cc4d684d4fae6c5e2b5587f57906e42a9afd7ddda6be074cdd94dd24",
+          "title": "Production Supervisor - Great Abyssinia Plc.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:11.500Z"
         }
       ]
     }
