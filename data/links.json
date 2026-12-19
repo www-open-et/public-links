@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5077,
+      "next_id": 5078,
       "links": [
         {
           "id": 1,
@@ -88450,6 +88450,16 @@
           "title": "Furnished 7bdrm House in Bole for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:36.767Z"
+        },
+        {
+          "id": 5077,
+          "code": "5077",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/13bdrm-house-in-adisabeba-bole-for-sale-5BE57yIrg1CxB1uDYtIMP9GC.html",
+          "url_hash": "84ccc543e8256ce593ff8e2dbacf6b6fb312b0d21b9de91c838c91bd83a1ab6f",
+          "title": "13bdrm House in Adisabeba, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:37.210Z"
         }
       ]
     }
