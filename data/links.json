@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1969,
+      "next_id": 1970,
       "links": [
         {
           "id": 1,
@@ -57370,6 +57370,16 @@
           "title": "Accountant- General Accounts",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:49.969Z"
+        },
+        {
+          "id": 1969,
+          "code": "1969",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Vcpvyo7qMD-cost-and-management-accountant-finance-analyst-officer",
+          "url_hash": "af91826ffc9729068e5587ad82e08d76055f804cf05c79e8360635ae226db00b",
+          "title": "Cost and Management Accountant / Finance Analyst officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:50.159Z"
         }
       ]
     }
