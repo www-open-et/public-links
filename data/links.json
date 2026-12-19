@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5812,
+      "next_id": 5813,
       "links": [
         {
           "id": 1,
@@ -95800,6 +95800,16 @@
           "title": "New Samsung Galaxy Tab A11+ 128 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:42.402Z"
+        },
+        {
+          "id": 5812,
+          "code": "5812",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-samsung-galaxy-tab-a11-128-gb-wQDafja0RNMJwf43vYiMYNau.html",
+          "url_hash": "ab369d288d1ebe3e1af7c8b824d4a5f258881a190d5445443675ab3a345aa79f",
+          "title": "New Samsung Galaxy Tab A11+ 128 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:43.142Z"
         }
       ]
     }
