@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5391,
+      "next_id": 5392,
       "links": [
         {
           "id": 1,
@@ -91590,6 +91590,16 @@
           "title": "Marvis Whitning Ment Ye TRS",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:47.013Z"
+        },
+        {
+          "id": 5391,
+          "code": "5391",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/marvis-whtining-mint-mVHnvopUHvxXdyP0rmQkdMPx.html",
+          "url_hash": "40b4e9d87ff24f5dfcfe5fc7ed7f1704030a64487413c6c25fd1a3ffa8c1ab7c",
+          "title": "Marvis Whtining Mint",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:47.455Z"
         }
       ]
     }
