@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6272,
+      "next_id": 6273,
       "links": [
         {
           "id": 1,
@@ -100400,6 +100400,16 @@
           "title": "New BYD Sealion 06 EV 2026 Beige",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:02.218Z"
+        },
+        {
+          "id": 6272,
+          "code": "6272",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/cars/suzuki-dzire-2021-silver-2O3T2NREPeMS7PA45JByhxw6.html",
+          "url_hash": "3429ff0601739a38b6ef6a3d327adcb7c065661684f82a06d1bec0b914db9939",
+          "title": "Suzuki Dzire 2021 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:02.650Z"
         }
       ]
     }
