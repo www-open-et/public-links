@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3044,
+      "next_id": 3045,
       "links": [
         {
           "id": 1,
@@ -68120,6 +68120,16 @@
           "title": "Senior Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:22.397Z"
+        },
+        {
+          "id": 3044,
+          "code": "3044",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vA94WEbbnf-junior-nurse",
+          "url_hash": "4e0d206c5b4c1bcf19e0fcb4e327f8d5c9ca64b136483e2dc5c5decc9ef3c15c",
+          "title": "Junior Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:22.707Z"
         }
       ]
     }
