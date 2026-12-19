@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4123,
+      "next_id": 4124,
       "links": [
         {
           "id": 1,
@@ -78910,6 +78910,16 @@
           "title": "Greal Making Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:49.114Z"
+        },
+        {
+          "id": 4123,
+          "code": "4123",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/kitchen-appliances/klass-freestanding-ovens-4-gas-2-electric-90-cm-deliver-ml01QIaR5l81Uy5NAqXoRRhe.html",
+          "url_hash": "ebac7adce692d12e992e6e4168d040cd834f1cffd73eb5d14ab4a4befde01ede",
+          "title": "Klass Freestanding Ovens 4-Gas 2-Electric 90.Cm Deliver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:49.391Z"
         }
       ]
     }
