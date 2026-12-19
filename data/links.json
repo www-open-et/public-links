@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3336,
+      "next_id": 3337,
       "links": [
         {
           "id": 1,
@@ -71040,6 +71040,16 @@
           "title": "General Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:51.882Z"
+        },
+        {
+          "id": 3336,
+          "code": "3336",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/ETdAU682qj4oesxt6",
+          "url_hash": "80ae1646ce76c340e02b403ec9774ff58b9495d893900e9072f666d618f1be38",
+          "title": "Business Development & Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:52.149Z"
         }
       ]
     }
