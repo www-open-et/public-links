@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6371,
+      "next_id": 6372,
       "links": [
         {
           "id": 1,
@@ -101390,6 +101390,16 @@
           "title": "Multifunctional Storage Rack",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:46.118Z"
+        },
+        {
+          "id": 6371,
+          "code": "6371",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/storage-organization/six-layer-folding-shoes-rack-chaamaa-madaredariyaa-rVSsaLqYcSO9i0TZtwMBW7ve.html",
+          "url_hash": "c28706d99e5f6374edcc5258f6b4129d2d50f3d83becffcc70277b5b1897f5bf",
+          "title": "Six-layer Folding Shoes Rack(ጫማ መደርደሪያ)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:46.628Z"
         }
       ]
     }
