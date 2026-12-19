@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5186,
+      "next_id": 5187,
       "links": [
         {
           "id": 1,
@@ -89540,6 +89540,16 @@
           "title": "የሚሸጥ ቦታ 563 ካሬ 22 ሲግናል አካባቢ ለአፓርትመንት ገንቢዎች በጣም ምርጥ ቦታ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:27.270Z"
+        },
+        {
+          "id": 5186,
+          "code": "5186",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/yamishathe-botaa-ayaate-zone-wesethe-500-kaaree-thege-yezo-sarevise-yaalawe-lahulate-yamiqorathe-32-m-545m1T4YN433T5qYBvbo8abj.html",
+          "url_hash": "06b195504938fbc79148f72a8b1027f876c00d076c894e2a071e458d856750ef",
+          "title": "የሚሸጥ ቦታ አያት ዞን ውስጥ 500 ካሬ ጥግ ይዞ ሰርቪስ ያለው ለሁለት የሚቆረጥ 32 M",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:27.668Z"
         }
       ]
     }
