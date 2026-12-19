@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4488,
+      "next_id": 4489,
       "links": [
         {
           "id": 1,
@@ -82560,6 +82560,16 @@
           "title": "Toyota HiAce 2007 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:58.388Z"
+        },
+        {
+          "id": 4488,
+          "code": "4488",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/toyota-hiace-2007-silver-fmSzI7kYJJ96BQCok72WxvRC.html",
+          "url_hash": "3682306ac3786c1185f6e68563b896886a6972aeb1c5f0d448658d4f70814c4f",
+          "title": "Toyota HiAce 2007 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:58.782Z"
         }
       ]
     }
