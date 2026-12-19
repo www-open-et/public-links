@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6791,
+      "next_id": 6792,
       "links": [
         {
           "id": 1,
@@ -105590,6 +105590,16 @@
           "title": "Kb Aluminium and Glass Works",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:01.699Z"
+        },
+        {
+          "id": 6791,
+          "code": "6791",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/building-and-trades-services/kb-aluminum-and-metal-works-35KfTn0Y1kX0hYDJxcouHpJC.html",
+          "url_hash": "f118c917db82b39a3809ca50480de361a3d7e5dc3e5332500752dc8a8a36724d",
+          "title": "KB Aluminum and Metal Works",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:02.255Z"
         }
       ]
     }
