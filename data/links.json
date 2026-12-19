@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6179,
+      "next_id": 6180,
       "links": [
         {
           "id": 1,
@@ -99470,6 +99470,16 @@
           "title": "16kw Solar Panel, Invertor and Lithium Ion Batteries",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:22.262Z"
+        },
+        {
+          "id": 6179,
+          "code": "6179",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/power-equipments/alternator-dinamo-mMVKslxMQMWw4q0w9wHl6SbQ.html",
+          "url_hash": "826c87d348ea59c477f55bba28d098af939c69370485f0db92b462e92ff487fd",
+          "title": "Alternator Dinamo",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:22.655Z"
         }
       ]
     }
