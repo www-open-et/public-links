@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7141,
+      "next_id": 7142,
       "links": [
         {
           "id": 1,
@@ -109090,6 +109090,16 @@
           "title": "Drum Set / ድራም",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:36.582Z"
+        },
+        {
+          "id": 7141,
+          "code": "7141",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/musical-instruments/flute-recorder-zLszSVWVtf1v03zsB4HFcqLG.html",
+          "url_hash": "5c66c1b86426f741066e92b42c849fda61b0aa4495a721c2b65fae7c392f5b04",
+          "title": "Flute/Recorder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:37.126Z"
         }
       ]
     }
