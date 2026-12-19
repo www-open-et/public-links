@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5915,
+      "next_id": 5916,
       "links": [
         {
           "id": 1,
@@ -96830,6 +96830,16 @@
           "title": "Automatic Mechanical Business Watch Similar to Models Like",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:30.895Z"
+        },
+        {
+          "id": 5915,
+          "code": "5915",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/brand-watch-7LCBVrp1GXnYkTPvCOOZ6VSe.html",
+          "url_hash": "9a4d1c9deef774945d9f2aaf0f17a8a785833ae20204ba7bc2341ec001b190de",
+          "title": "Brand Watch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:31.247Z"
         }
       ]
     }
