@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7007,
+      "next_id": 7008,
       "links": [
         {
           "id": 1,
@@ -107750,6 +107750,16 @@
           "title": "Halora 7 in 1 Essential Oil",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:37.940Z"
+        },
+        {
+          "id": 7007,
+          "code": "7007",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/hair-beauty/minoxidil-hair-regrowth-treatment-for-men-unFy1gWcaYvMxG0YpNWPJwE5.html",
+          "url_hash": "990bff23adb18931d59213ce9d2d4de21f468ff6cc5529744fbb0d10cb87e506",
+          "title": "Minoxidil Hair Regrowth Treatment for Men",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:38.346Z"
         }
       ]
     }
