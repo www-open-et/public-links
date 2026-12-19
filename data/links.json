@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6554,
+      "next_id": 6555,
       "links": [
         {
           "id": 1,
@@ -103220,6 +103220,16 @@
           "title": "Yaho Womens Good Collection Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:07.422Z"
+        },
+        {
+          "id": 6554,
+          "code": "6554",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/kitchen-and-dining/french-press-coffee-maker-sGDOZV7MOXczCeBqV0kilzlt.html",
+          "url_hash": "5ba4d9adc6b16ce150532cdb87c0d4028570a9f85cb049d79573e05aa876eff6",
+          "title": "French Press Coffee Maker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:07.809Z"
         }
       ]
     }
