@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7117,
+      "next_id": 7118,
       "links": [
         {
           "id": 1,
@@ -108850,6 +108850,16 @@
           "title": "Foot Massager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:26.040Z"
+        },
+        {
+          "id": 7117,
+          "code": "7117",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/massagers/yasawenate-mataashaa-4-ba-1-8P5kkzQFonvO6RsHAYYXIiz9.html",
+          "url_hash": "3b06bdc75538ddddd3455a423627c4e58c306b248b24e15873ccf3232a16054e",
+          "title": "የሰውነት መታሻ 4 በ 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:26.437Z"
         }
       ]
     }
