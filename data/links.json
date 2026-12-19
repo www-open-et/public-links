@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6560,
+      "next_id": 6561,
       "links": [
         {
           "id": 1,
@@ -103280,6 +103280,16 @@
           "title": "Fiber Pots",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:10.360Z"
+        },
+        {
+          "id": 6560,
+          "code": "6560",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/landscaping-and-gardening-services/yagaaredane-enaa-maasewaabe-szeraa-gardening-landscaping-services-9TwgjSxDfTKOkHENNzxLnhXn.html",
+          "url_hash": "9ca60276720c48d6d74f58e3f8080fd0db4b1e6b7433d09892649eb80c1530af",
+          "title": "የጋርደን እና ማስዋብ ሥራ Gardening Landscaping Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:10.749Z"
         }
       ]
     }
