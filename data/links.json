@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 39,
+      "next_id": 40,
       "links": [
         {
           "id": 1,
@@ -38070,6 +38070,16 @@
           "title": "Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:37.462Z"
+        },
+        {
+          "id": 39,
+          "code": "0039",
+          "business": "yayehutmarket",
+          "url": "https://awashinsurance.com.et/jobs",
+          "url_hash": "599b33dda2796991c007c8541a121d7f64408ec9b5080b77ca155fc0d3a543d5",
+          "title": "Awash Insurance – 10 Job Vacancies | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:37.596Z"
         }
       ]
     }
