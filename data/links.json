@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6776,
+      "next_id": 6777,
       "links": [
         {
           "id": 1,
@@ -105440,6 +105440,16 @@
           "title": "3 in 1 Magnetic Chess",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:55.110Z"
+        },
+        {
+          "id": 6776,
+          "code": "6776",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/books-and-games/aesthetic-cube-CrfT1kWC4w4EZE82EMhbuwkV.html",
+          "url_hash": "4695b1c5826362511dc8a82c5a7a108310128d6edc377652be7e513258bb0f95",
+          "title": "Aesthetic Cube",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:55.598Z"
         }
       ]
     }
