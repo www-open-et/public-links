@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 487,
+      "next_id": 488,
       "links": [
         {
           "id": 1,
@@ -42550,6 +42550,16 @@
           "title": "ICT Support in IT Network Maintenance and Upgrade Works",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:51.100Z"
+        },
+        {
+          "id": 487,
+          "code": "0487",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/ilri-internship-2026-liaison-and-protocol-unit-f6488eba",
+          "url_hash": "39c0fae3f51d711189b906f3657d95f6a629261c55c19080c1cd21551aa43e65",
+          "title": "ILRI Internship 2026 – Liaison and Protocol Unit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:51.283Z"
         }
       ]
     }
