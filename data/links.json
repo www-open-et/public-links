@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5773,
+      "next_id": 5774,
       "links": [
         {
           "id": 1,
@@ -95410,6 +95410,16 @@
           "title": "Nature Made Vitamin D3 2000 Iu (50 McG) Tablets, 240 Count",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:23.716Z"
+        },
+        {
+          "id": 5773,
+          "code": "5773",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/natures-bounty-zinc-50-mg-400-caplets-waI5XzQFSeuZve4RlnofOtLJ.html",
+          "url_hash": "9682cc7be8e56d7119c3f494bbd1c100b8e90328a29bef35ec5f6185930e6afb",
+          "title": "Nature's Bounty Zinc 50 Mg, 400 Caplets",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:24.143Z"
         }
       ]
     }
