@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7058,
+      "next_id": 7059,
       "links": [
         {
           "id": 1,
@@ -108260,6 +108260,16 @@
           "title": "3 Layer Stainless Still Fruit Basket",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:00.999Z"
+        },
+        {
+          "id": 7058,
+          "code": "7058",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-and-dining/collapsable-5-5l-capacity-dispenser-nsZIMjTBn92Due2K4c1RzaJo.html",
+          "url_hash": "f45a67fd8ecf28ffb4b0b7b3198f31d0f99c988c768e14fd9f352e06aadaa09a",
+          "title": "Collapsable 5.5l Capacity Dispenser",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:01.388Z"
         }
       ]
     }
