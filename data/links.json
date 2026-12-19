@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6084,
+      "next_id": 6085,
       "links": [
         {
           "id": 1,
@@ -98520,6 +98520,16 @@
           "title": "Water Bottle",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:42.237Z"
+        },
+        {
+          "id": 6084,
+          "code": "6084",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/kitchen-and-dining/water-glasses-complete-with-serving-dish-iKO9MlB5szHVtj4oqvr7wSZl.html",
+          "url_hash": "3c663c03e3b11b5ee3ba82f3d252e02d0068aeeba71f01c8468bfaec8f75eb48",
+          "title": "Water Glasses Complete With Serving Dish",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:42.617Z"
         }
       ]
     }
