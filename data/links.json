@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3555,
+      "next_id": 3556,
       "links": [
         {
           "id": 1,
@@ -73230,6 +73230,16 @@
           "title": "Pallet for Stores",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:54.793Z"
+        },
+        {
+          "id": 3555,
+          "code": "3555",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/building-materials/feero-rebar-reinforcment-bar-s9hdYGjVOXWyOxxWhDMf2HjG.html",
+          "url_hash": "acd1cdef0bf7a2bff7fa7a79175ad41a1dde653ad2afd282775b3f2badf2dd5b",
+          "title": "ፌሮ/Rebar(Reinforcment Bar)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:55.075Z"
         }
       ]
     }
