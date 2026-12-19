@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 386,
+      "next_id": 387,
       "links": [
         {
           "id": 1,
@@ -41540,6 +41540,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:32.510Z"
+        },
+        {
+          "id": 386,
+          "code": "0386",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/driver-80b41e46",
+          "url_hash": "2302d98afeb583a638bb7aaecab4459598f5e89f47bfb0558f17004eac62e4a0",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:32.719Z"
         }
       ]
     }
