@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3272,
+      "next_id": 3273,
       "links": [
         {
           "id": 1,
@@ -70400,6 +70400,16 @@
           "title": "Call for freelance consultants to write business plans for seed multipliers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:33.825Z"
+        },
+        {
+          "id": 3272,
+          "code": "3272",
+          "business": "yayehutmarket",
+          "url": "https://evacancy.enatbanksc.com/#/vacancy",
+          "url_hash": "2c9d8a41d7a610fa2b64890edc2c1858aaa3e3a2adcb94362b4f28282bfb2fa4",
+          "title": "Enat Bank – 3 Job Vacancies | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:34.144Z"
         }
       ]
     }
