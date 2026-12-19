@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1698,
+      "next_id": 1699,
       "links": [
         {
           "id": 1,
@@ -54660,6 +54660,16 @@
           "title": "Cash Register Machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:50.776Z"
+        },
+        {
+          "id": 1698,
+          "code": "1698",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/OGha0o6rBr-engineer",
+          "url_hash": "fcd3056cf53ece6f58df66b33e261d5604455ca934b32c39f9cfd44e17e239be",
+          "title": "Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:50.995Z"
         }
       ]
     }
