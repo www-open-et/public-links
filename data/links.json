@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2121,
+      "next_id": 2122,
       "links": [
         {
           "id": 1,
@@ -58890,6 +58890,16 @@
           "title": "Performance Evaluation and Monitoring",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:24.268Z"
+        },
+        {
+          "id": 2121,
+          "code": "2121",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ZKYxOu7khY-warehouse-supervisor",
+          "url_hash": "648cf522ae197043f12aa3ed805e4cf51bc84383b4615515bb5a7a5cb775334a",
+          "title": "Warehouse Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:24.492Z"
         }
       ]
     }
