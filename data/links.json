@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 268,
+      "next_id": 269,
       "links": [
         {
           "id": 1,
@@ -40360,6 +40360,16 @@
           "title": "Abay Bank Banking and IT Job Vacancies – 3 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:12.934Z"
+        },
+        {
+          "id": 268,
+          "code": "0268",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/abay-bank-job-vacancy-2026-2-positions-7a832023",
+          "url_hash": "0e7f96aaf8a652d4bedbe913fd87808c41a8b92ed26f9bd1e8135634bb5edf27",
+          "title": "Abay Bank Job Vacancy 2026 – 2 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:13.078Z"
         }
       ]
     }
