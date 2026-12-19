@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5344,
+      "next_id": 5345,
       "links": [
         {
           "id": 1,
@@ -91120,6 +91120,16 @@
           "title": "ካሳንችስ ላይ በከፍተኛ ቅናሽ አስችኳይ ሽያጭ 126 ካሬ ባለ 2 መኝታ 14,490,000 ብር 8th",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:28.419Z"
+        },
+        {
+          "id": 5344,
+          "code": "5344",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/kaasaanecese-laaye-qunethu-yamanoriyaa-apaaretemanete-ba25-qedema-kefeyaa-becaa-eyashathene-eneganyaalane-kabaala-eseka-baala-3-znRVaXdlOZz5VuWgcvhQWJiN.html",
+          "url_hash": "b7aaea8a4ef72a52240f13fdcfac6da04869b3c89ab931d8e0211af8fe0cabf6",
+          "title": "ካሳንችስ ላይ ቁንጡ የመኖሪያ አፓርትመንት በ25% ቅድመ ክፍያ ብቻ እየሸጥን እንገኛለን ከባለ እስከ ባለ 3",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:28.867Z"
         }
       ]
     }
