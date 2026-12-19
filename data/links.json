@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 528,
+      "next_id": 529,
       "links": [
         {
           "id": 1,
@@ -42960,6 +42960,16 @@
           "title": "Livelihood Project Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:58.037Z"
+        },
+        {
+          "id": 528,
+          "code": "0528",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/livelihood-project-officer-2-positions-6de04078",
+          "url_hash": "35174acd9283ed39128f00188620756b4c4cb11d5cb36149a54a51e524e5756c",
+          "title": "Livelihood Project Officer - 2 positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:58.204Z"
         }
       ]
     }
