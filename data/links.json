@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1913,
+      "next_id": 1914,
       "links": [
         {
           "id": 1,
@@ -56810,6 +56810,16 @@
           "title": "Senior Outdoor Sales Executive – Water Filter Products",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:37.415Z"
+        },
+        {
+          "id": 1913,
+          "code": "1913",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UAUd6MPH2h-spa-supervisor",
+          "url_hash": "cfc201b71f5ac18055700f62fef7303f598fb149b454dddd547267417fc2c3dc",
+          "title": "SPA Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:37.643Z"
         }
       ]
     }
