@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 991,
+      "next_id": 992,
       "links": [
         {
           "id": 1,
@@ -47590,6 +47590,16 @@
           "title": "VAWG Response Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:21.979Z"
+        },
+        {
+          "id": 991,
+          "code": "0991",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/6aIfzPbCfT-technical-manager-for-ev-workshop",
+          "url_hash": "48a417de903fd06ab6cf57995c124cfb5540dc3c85b5ea149fe4c6461565e366",
+          "title": "Technical Manager for EV Workshop",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:22.142Z"
         }
       ]
     }
