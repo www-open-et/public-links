@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3242,
+      "next_id": 3243,
       "links": [
         {
           "id": 1,
@@ -70100,6 +70100,16 @@
           "title": "Junior Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:23.405Z"
+        },
+        {
+          "id": 3242,
+          "code": "3242",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/zRUIGMEOE4-associate-researcher-i-public-health-and-research-coordination",
+          "url_hash": "3bad25e88c4e1374b9d57e750fbe73fab460c1899dea6541691fb3c588a286f6",
+          "title": "Associate Researcher I - Public Health and Research Coordination",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:23.948Z"
         }
       ]
     }
