@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 565,
+      "next_id": 566,
       "links": [
         {
           "id": 1,
@@ -43330,6 +43330,16 @@
           "title": "Occupational Health & Safety Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:04.433Z"
+        },
+        {
+          "id": 565,
+          "code": "0565",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/occupational-therapy-internship-c39f3ebf",
+          "url_hash": "c0906f6ba9442c5d985fca737e4786b453e5dd40397c7f648f7e5cd30f3f751d",
+          "title": "Occupational Therapy Internship",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:04.610Z"
         }
       ]
     }
