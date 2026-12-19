@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5083,
+      "next_id": 5084,
       "links": [
         {
           "id": 1,
@@ -88510,6 +88510,16 @@
           "title": "2bdrm Apartment in ጊዩን Real Estate, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:40.322Z"
+        },
+        {
+          "id": 5083,
+          "code": "5083",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/2bdrm-apartment-in-metro-bole-for-sale-cZdiCK6nF1VX4PnEJrhuYM9M.html",
+          "url_hash": "b21ef9eea3553b59e55333de4b3b5e820c610c38a1117b81547f1f3333ba68d2",
+          "title": "2bdrm Apartment in Metro, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:41.183Z"
         }
       ]
     }
