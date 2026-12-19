@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 248,
+      "next_id": 249,
       "links": [
         {
           "id": 1,
@@ -40160,6 +40160,16 @@
           "title": "Store Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:09.824Z"
+        },
+        {
+          "id": 248,
+          "code": "0248",
+          "business": "yayehutmarket",
+          "url": "https://erp.orointbank.com.et/jobs",
+          "url_hash": "17a359fe47e679a6c7bd11100c74d82c01e48f912d7fb19f26a7643c9b24210b",
+          "title": "Oromia Bank Vacancy 2026 – 5 Job Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:09.972Z"
         }
       ]
     }
