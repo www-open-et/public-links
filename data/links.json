@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3629,
+      "next_id": 3630,
       "links": [
         {
           "id": 1,
@@ -73970,6 +73970,16 @@
           "title": "Coco Channel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:17.051Z"
+        },
+        {
+          "id": 3629,
+          "code": "3629",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/coco-madonna-wF2ZckxBswUcSXSTCYWs1hnp.html",
+          "url_hash": "bbbf2f60265255f07eacd9d2c39589c9ffeda99712cad618f80568d1816fc4e9",
+          "title": "Coco Madonna",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:17.339Z"
         }
       ]
     }
