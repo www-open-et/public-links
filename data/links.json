@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5097,
+      "next_id": 5098,
       "links": [
         {
           "id": 1,
@@ -88650,6 +88650,16 @@
           "title": "3bdrm Apartment in የሪልስቴት, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:50.834Z"
+        },
+        {
+          "id": 5097,
+          "code": "5097",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/3bdrm-condo-in-konedaminiyame-bole-for-sale-hjUVDejM7JbcBSfl5ngrSNjb.html",
+          "url_hash": "75cb3540ed3ec9a803cd36c55c6dc6c8cf225d3a0482bc79d23fc77c7226aef1",
+          "title": "3bdrm Condo in ኮንደሚኒየም, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:51.652Z"
         }
       ]
     }
