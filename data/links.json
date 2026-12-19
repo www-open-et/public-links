@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5902,
+      "next_id": 5903,
       "links": [
         {
           "id": 1,
@@ -96700,6 +96700,16 @@
           "title": "Lifestar 8080 Model Riciver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:25.215Z"
+        },
+        {
+          "id": 5902,
+          "code": "5902",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/mi-tv-stick-wYwTGJVHkKTfMnnvF2T8F4pW.html",
+          "url_hash": "ec8ba7e2c6a7d2e4de0804a6927dd60626d9d52af0eec2b4ac628de8f98779ae",
+          "title": "Mi Tv Stick",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:25.717Z"
         }
       ]
     }
