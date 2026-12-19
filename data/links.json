@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7358,
+      "next_id": 7359,
       "links": [
         {
           "id": 1,
@@ -111260,6 +111260,16 @@
           "title": "Education Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:15.992Z"
+        },
+        {
+          "id": 7358,
+          "code": "7358",
+          "business": "yayehutmarket",
+          "url": "https://jobs.plan-international.org/job-invite/55341/",
+          "url_hash": "f1b785df12722f026e9fb23bb8d11a3d4ad919f2517937678cd0a9cabd2729f5",
+          "title": "CPiE and GBV Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:16.493Z"
         }
       ]
     }
