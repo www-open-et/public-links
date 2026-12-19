@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1049,
+      "next_id": 1050,
       "links": [
         {
           "id": 1,
@@ -48170,6 +48170,16 @@
           "title": "Security Personnel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:32.992Z"
+        },
+        {
+          "id": 1049,
+          "code": "1049",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7l1gYR55cL-project-finance-and-admin-officer-kebribeyah",
+          "url_hash": "f4e5f05cedea4135cea49fe9bd471b82029b598b858232e1d8437a3ed9cafbd3",
+          "title": "Project Finance and Admin Officer (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:33.168Z"
         }
       ]
     }
