@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2926,
+      "next_id": 2927,
       "links": [
         {
           "id": 1,
@@ -66940,6 +66940,16 @@
           "title": "Painter (Finisher)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:49.862Z"
+        },
+        {
+          "id": 2926,
+          "code": "2926",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/rnTCTFYpvF-route-planning-officer",
+          "url_hash": "4330b6744bf07efea02fb059712da5c119e302f088dbb9f23700e0626a980b02",
+          "title": "Route Planning Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:50.134Z"
         }
       ]
     }
