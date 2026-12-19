@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6883,
+      "next_id": 6884,
       "links": [
         {
           "id": 1,
@@ -106510,6 +106510,16 @@
           "title": "2-in-1 Kids Ride-on Toy Car Potty Train",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:43.107Z"
+        },
+        {
+          "id": 6883,
+          "code": "6883",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-gear-and-safety/baby-walker-mlkyGiFUc8gdVAnf5mmKR0NF.html",
+          "url_hash": "6439863b5cdc8e3600a24d9f105c693c4bd852d43026270f20acbbcf9356004d",
+          "title": "Baby Walker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:43.494Z"
         }
       ]
     }
