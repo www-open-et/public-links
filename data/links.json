@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1808,
+      "next_id": 1809,
       "links": [
         {
           "id": 1,
@@ -55760,6 +55760,16 @@
           "title": "Deputy Executive Director / Program Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:14.583Z"
+        },
+        {
+          "id": 1808,
+          "code": "1808",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/RLe0yJdg5f-general-manager",
+          "url_hash": "d06d97dd128c385dcf1c956556ad6464003d95ee4eaa51625054594bcdeacc2a",
+          "title": "General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:14.813Z"
         }
       ]
     }
