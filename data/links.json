@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7319,
+      "next_id": 7320,
       "links": [
         {
           "id": 1,
@@ -110870,6 +110870,16 @@
           "title": "Iveco 2016 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:58.332Z"
+        },
+        {
+          "id": 7319,
+          "code": "7319",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/iveco-balatoli-xxl80zTUAH4zGBUNv6jyWcIn.html",
+          "url_hash": "ebb2c3ba668d33819ac8191d9bfd05729ddf798c7fb432383b500b01a46c28b1",
+          "title": "Iveco. Balatoli",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:58.804Z"
         }
       ]
     }
