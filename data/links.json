@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4499,
+      "next_id": 4500,
       "links": [
         {
           "id": 1,
@@ -82670,6 +82670,16 @@
           "title": "Toyota HiAce 2010 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:02.193Z"
+        },
+        {
+          "id": 4499,
+          "code": "4499",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/toyota-hiace-2011-white-wE1RAcxOrFPOBHdTUq4kjDrN.html",
+          "url_hash": "474146925552e10eabef0b426b0c07e102e5a1f38801869f00fd96afb63b8ce1",
+          "title": "Toyota HiAce 2011 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:02.557Z"
         }
       ]
     }
