@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5745,
+      "next_id": 5746,
       "links": [
         {
           "id": 1,
@@ -95130,6 +95130,16 @@
           "title": "Over Toilet Storage Rack",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:12.095Z"
+        },
+        {
+          "id": 5745,
+          "code": "5745",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/storage-organization/plastic-cube-shoe-rack-free-delivery-clUNXHv9tqscXdFEwEH6PYOk.html",
+          "url_hash": "af61e5ce63692baa26c0fda8b8e5d464900147241eb8335230f787d25c897e8d",
+          "title": "Plastic Cube Shoe Rack/Free Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:12.455Z"
         }
       ]
     }
