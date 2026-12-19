@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2301,
+      "next_id": 2302,
       "links": [
         {
           "id": 1,
@@ -60690,6 +60690,16 @@
           "title": "Senior Cloud Infrastructure Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:10.328Z"
+        },
+        {
+          "id": 2301,
+          "code": "2301",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/dX42rAKegp-field-health-nutrition-specialist",
+          "url_hash": "5da10a8ef62987e68f6f6dcdbb7ed74458e2a8b88c6b27ac271868235886b520",
+          "title": "Field Health & Nutrition Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:10.547Z"
         }
       ]
     }
