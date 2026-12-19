@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4776,
+      "next_id": 4777,
       "links": [
         {
           "id": 1,
@@ -85440,6 +85440,16 @@
           "title": "New Laptop Dell Precision 5540 16GB Intel Core I7 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:41.941Z"
+        },
+        {
+          "id": 4776,
+          "code": "4776",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-dell-precision-5540-16gb-intel-core-i7-ssd-512gb-6hOToTmASsWxSwZuJ17hXDey.html",
+          "url_hash": "8cea974c564f89bb40ed5ebc6796fbe17c873b6296a625937e3e336f39622de4",
+          "title": "New Laptop Dell Precision 5540 16GB Intel Core i7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:42.295Z"
         }
       ]
     }
