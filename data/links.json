@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 843,
+      "next_id": 844,
       "links": [
         {
           "id": 1,
@@ -46110,6 +46110,16 @@
           "title": "Junior Environmental, Hygiene, Health and Safety (EHHS) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:53.833Z"
+        },
+        {
+          "id": 843,
+          "code": "0843",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2rse2Rt6Tf-shelter-engineer",
+          "url_hash": "425ab7a76ad33db70fd975228540a7041d2ac3c9091ddcde708c26277cf487d6",
+          "title": "Shelter Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:54.008Z"
         }
       ]
     }
