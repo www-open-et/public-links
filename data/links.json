@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4169,
+      "next_id": 4170,
       "links": [
         {
           "id": 1,
@@ -79370,6 +79370,16 @@
           "title": "Scooter 5廿手bike田水scooter 4廿手scoot 廿手bicycl",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:04.055Z"
+        },
+        {
+          "id": 4169,
+          "code": "4169",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/personal-mobility/train-bike-f6Oo68bkQyLy5KMVU8fjfRQk.html",
+          "url_hash": "df483b2ba69f2a66a9a37f563f15f0e6e7f7e03f971c3fa2de58a836f6c0e81c",
+          "title": "Train Bike",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:04.388Z"
         }
       ]
     }
