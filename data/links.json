@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3167,
+      "next_id": 3168,
       "links": [
         {
           "id": 1,
@@ -69350,6 +69350,16 @@
           "title": "Marketing & Business Development Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:56.715Z"
+        },
+        {
+          "id": 3167,
+          "code": "3167",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xk0GRhTW9f-sanitary-forman-plumber",
+          "url_hash": "49bbe278ed75eac6dfac7fd5e5515a63f7a9b96a14a63089681f51ed902c337a",
+          "title": "Sanitary Forman/ Plumber",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:57.013Z"
         }
       ]
     }
