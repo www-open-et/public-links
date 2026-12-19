@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 464,
+      "next_id": 465,
       "links": [
         {
           "id": 1,
@@ -42320,6 +42320,16 @@
           "title": "Graduate Internship Program",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:47.193Z"
+        },
+        {
+          "id": 464,
+          "code": "0464",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/graduate-management-trainee-hawassa-adama-jimma-a12468b4",
+          "url_hash": "4d5dad920ea62968062e450048d62eebf8cf9d8db61846f4086df969c4ce2c14",
+          "title": "Graduate Management Trainee – Hawassa, Adama & Jimma",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:47.374Z"
         }
       ]
     }
