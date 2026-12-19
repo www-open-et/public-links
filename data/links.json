@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5694,
+      "next_id": 5695,
       "links": [
         {
           "id": 1,
@@ -94620,6 +94620,16 @@
           "title": "Smart Watch and Earphone ስማርት ሰአት እና ኤርፖድ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:50.848Z"
+        },
+        {
+          "id": 5694,
+          "code": "5694",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/smart-watch-g12-mini-for-ladies-maT59dUSvfHwaBbd5bvPloEK.html",
+          "url_hash": "fb66e143fff52b76c923bbbc29cc350d51230d62dce3fa7a9a490a73d7fe8f6f",
+          "title": "Smart Watch G12 Mini for Ladies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:51.269Z"
         }
       ]
     }
