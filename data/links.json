@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5984,
+      "next_id": 5985,
       "links": [
         {
           "id": 1,
@@ -97520,6 +97520,16 @@
           "title": "IS Officer at CBE",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:59.876Z"
+        },
+        {
+          "id": 5984,
+          "code": "5984",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/furniture/amazing-new-design-kitchen-cabinets-be-kare-aa-pBxAvjrZxcyloeryxTLCmmDh.html",
+          "url_hash": "0b25ab4a1974361026a658a571479f183da9919441eaf9aaa71f0657829702a3",
+          "title": "Amazing New Design Kitchen Cabinets Be Kare Aa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:00.242Z"
         }
       ]
     }
