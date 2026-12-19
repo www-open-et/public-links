@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4063,
+      "next_id": 4064,
       "links": [
         {
           "id": 1,
@@ -78310,6 +78310,16 @@
           "title": "Water Pumps Dewatering",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:29.960Z"
+        },
+        {
+          "id": 4063,
+          "code": "4063",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/furniture/120-bed-brand-new-rmgQaSscB3RUkEX96KKaMMyV.html",
+          "url_hash": "f9305a2edd0b6b5092a15ad85fb3f8bee003dc6a2756511314c0c8c1ae4bc4c7",
+          "title": "120 Bed Brand New",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:30.293Z"
         }
       ]
     }
