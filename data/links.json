@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6174,
+      "next_id": 6175,
       "links": [
         {
           "id": 1,
@@ -99420,6 +99420,16 @@
           "title": "Bouquet White With Red",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:20.148Z"
+        },
+        {
+          "id": 6174,
+          "code": "6174",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/party-catering-and-event-services/christmas-gift-yaganaa-sethotaa-dCntGw5XWLa1GRTBpr8sN42A.html",
+          "url_hash": "1e9d9f87abf012fdc2537ec8a278b4e0d7ceb22e1a029285d5b0ea461dcfc665",
+          "title": "Christmas Gift የገና ስጦታ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:20.629Z"
         }
       ]
     }
