@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7182,
+      "next_id": 7183,
       "links": [
         {
           "id": 1,
@@ -109500,6 +109500,16 @@
           "title": "Dogs Leash",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:55.746Z"
+        },
+        {
+          "id": 7182,
+          "code": "7182",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/pets-accessories/get-off-spray-bayabotaawu-enedaayetzadaadu-yuxcm98RJQpaqbnC6hApkT1M.html",
+          "url_hash": "d7038f23055aaef3d9c6c4eabb22a61f6e4cf370a4dc7643125c53de5912caa4",
+          "title": "Get Off Spray | በየቦታዉ እንዳይፀዳዱ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:56.182Z"
         }
       ]
     }
