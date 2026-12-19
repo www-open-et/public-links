@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7332,
+      "next_id": 7333,
       "links": [
         {
           "id": 1,
@@ -111000,6 +111000,16 @@
           "title": "Trucker. Balatoli",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:04.224Z"
+        },
+        {
+          "id": 7332,
+          "code": "7332",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/trucker-kena-tesabi-4m-bank-loan-3KU4WaqnIsCMGjDZVmoQn8fA.html",
+          "url_hash": "36ec3cc67e0215e7afbb54122883bc8df8a62720413f4bdc8bcf94946e90fd83",
+          "title": "Trucker. Kena Tesabi. 4m. Bank Loan",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:04.707Z"
         }
       ]
     }
