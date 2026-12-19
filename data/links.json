@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6880,
+      "next_id": 6881,
       "links": [
         {
           "id": 1,
@@ -106480,6 +106480,16 @@
           "title": "የህፃናን ልጅ አልጋ 10",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:41.773Z"
+        },
+        {
+          "id": 6880,
+          "code": "6880",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-furniture/yahetzaanaate-feraashoce-uhZ7W4SGkEBnVR1IvMho2Ciu.html",
+          "url_hash": "a15a9cfb95d18806304cea5008b2330734fde11b0dcb784d1b3aa5226773226a",
+          "title": "የህፃናት ፍራሾች",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:42.186Z"
         }
       ]
     }
