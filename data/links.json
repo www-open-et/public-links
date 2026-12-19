@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7370,
+      "next_id": 7371,
       "links": [
         {
           "id": 1,
@@ -111380,6 +111380,16 @@
           "title": "Nile Insurance Job Vacancy 2026 – 10 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:21.706Z"
+        },
+        {
+          "id": 7370,
+          "code": "7370",
+          "business": "yayehutmarket",
+          "url": "https://jobs.worksimplehr.com/jobs/tenant-11074/junior-battery-swapper",
+          "url_hash": "7ee95b0ebb7f0e12cb80535c2253e1f52f42b08ddd5c4155ac4b79a52a5aba13",
+          "title": "Junior Battery Swapper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:22.133Z"
         }
       ]
     }
