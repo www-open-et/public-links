@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6632,
+      "next_id": 6633,
       "links": [
         {
           "id": 1,
@@ -104000,6 +104000,16 @@
           "title": "የ ስንፈት መፍትሄ ለወንዶች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:42.683Z"
+        },
+        {
+          "id": 6632,
+          "code": "6632",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/shoes/bakafetanyaa-theraate-baleyu-dizaayane-yatasaraa-kefete-chaamaa-1Kl4RGcbVD3jAGpkSGXOMjln.html",
+          "url_hash": "5dc5a0e7cecdf053ead044e92fe20f00d8295ce900d478c38f8f6ef5fcdae8bf",
+          "title": "በከፍተኛ ጥራት በልዩ ዲዛየን የተሰራ ክፍት ጫማ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:43.084Z"
         }
       ]
     }
