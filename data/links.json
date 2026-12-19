@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2861,
+      "next_id": 2862,
       "links": [
         {
           "id": 1,
@@ -66290,6 +66290,16 @@
           "title": "General Manager - Great Abyssinia PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:32.109Z"
+        },
+        {
+          "id": 2861,
+          "code": "2861",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qYYO4WANKJ-internal-auditor",
+          "url_hash": "f68966840f11f9eb12440e5def9e3d2c94127ea3b716ee58918ac76e7540e77f",
+          "title": "Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:32.373Z"
         }
       ]
     }
