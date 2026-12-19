@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5342,
+      "next_id": 5343,
       "links": [
         {
           "id": 1,
@@ -91100,6 +91100,16 @@
           "title": "ግንባታው ከ90% በላይ ተጠናቋል ሥራዎን የሚያቀላጥፉባቸውን ቦታዎች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:27.660Z"
+        },
+        {
+          "id": 5342,
+          "code": "5342",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/kaasaanece-laaye-qenethu-apaaretemanete-ba14-taalaaqe-qenaashe-lasheyaache-aqerebanelaacexwaale-zkEtxckia7rA9j5MUcecuCwv.html",
+          "url_hash": "e2c0e66cbe5c8fcf8ec9f5be0e70dba64b1a1ced7cca74dae9ea43b7051d402d",
+          "title": "ካሳንች ላይ ቅንጡ አፓርትመንት በ14% ታላቅ ቅናሽ ለሽያጭ አቅርበንላችኋል።",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:28.018Z"
         }
       ]
     }
