@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4653,
+      "next_id": 4654,
       "links": [
         {
           "id": 1,
@@ -84210,6 +84210,16 @@
           "title": "Service Cleaning",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:57.694Z"
+        },
+        {
+          "id": 4653,
+          "code": "4653",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cleaning-services/sofa-cleaning-oAU66gaLUdtr6ODnqssABnhK.html",
+          "url_hash": "08f739587bee61e94a572c6bd62f5605b716e1809619704f003de78ac5af5350",
+          "title": "Sofa Cleaning",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:58.006Z"
         }
       ]
     }
