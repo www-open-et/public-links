@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2003,
+      "next_id": 2004,
       "links": [
         {
           "id": 1,
@@ -57710,6 +57710,16 @@
           "title": "Factory Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:57.438Z"
+        },
+        {
+          "id": 2003,
+          "code": "2003",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/WSsg0l6o8f-senior-anesthesia-professional",
+          "url_hash": "9ee1921b304ba5e532f3386bda22a49a8924c81bd78470b4fc14cb3c47831fee",
+          "title": "Senior Anesthesia Professional",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:57.678Z"
         }
       ]
     }
