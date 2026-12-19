@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3566,
+      "next_id": 3567,
       "links": [
         {
           "id": 1,
@@ -73340,6 +73340,16 @@
           "title": "የሽቦ ምርቶች, Gabion Box, Wire Mesh, Barbed Wire",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:58.079Z"
+        },
+        {
+          "id": 3566,
+          "code": "3566",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/car-parts-and-accessories/2017-ford-f250-differential-zYVGjyZZhzzLlHNz58R2Hos3.html",
+          "url_hash": "dba092edf9e861fa5058f99a5b26dd6eea09a06606dafab097ae6969ce22a77b",
+          "title": "2017 Ford F250 Differential",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:58.389Z"
         }
       ]
     }
