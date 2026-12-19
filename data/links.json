@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4854,
+      "next_id": 4855,
       "links": [
         {
           "id": 1,
@@ -86220,6 +86220,16 @@
           "title": "Drafting or Architect",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:10.950Z"
+        },
+        {
+          "id": 4854,
+          "code": "4854",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/farm-animal-feed-supplements/orejenaalu-yamani-maare-lawadece-enaa-laseetoce-laweferate-r7SIEL1Fvr5yKAhjmZbZd1bO.html",
+          "url_hash": "07c23f5e8e50e812d471b1af98709199ccfc1689d0eecad15a55e76ad90877a1",
+          "title": "ኦርጅናሉ የመኒ ማር ለወድች እና ለሴቶች ለውፍረት",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:11.264Z"
         }
       ]
     }
