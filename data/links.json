@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5353,
+      "next_id": 5354,
       "links": [
         {
           "id": 1,
@@ -91210,6 +91210,16 @@
           "title": "# ቅንጡ አፓርትመንት የውስጥ ፌኒሽግ የሚቀርው አፓርትመንት_ካዛችስ - ባንቢስ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:31.947Z"
+        },
+        {
+          "id": 5353,
+          "code": "5353",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/waanaa-asepaalete-laaye-labizenase-yamihone-250-kaaree-g-2-henetzaa-55NM3agiyxdfQ9RN7piVGHuH.html",
+          "url_hash": "c84ed78ffd741239bab0f71a0b6f83da5f435a6596775f3a8c0251f567936753",
+          "title": "ዋና አስፓልት ላይ ለቢዝነስ የሚሆን 250 ካሬ G+2 ህንፃ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:32.272Z"
         }
       ]
     }
