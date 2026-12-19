@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6754,
+      "next_id": 6755,
       "links": [
         {
           "id": 1,
@@ -105220,6 +105220,16 @@
           "title": "Premium Baby Feeding Bowl With Spoon Fork Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:45.322Z"
+        },
+        {
+          "id": 6754,
+          "code": "6754",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/baby-care/premium-baby-food-masher-bowl-set-bwu7uhJjfjAvePZJxRjDBa5C.html",
+          "url_hash": "65497baa1c21e0efc807d549fb4b107b629b21187c045218cdb6f03f75ff57fe",
+          "title": "Premium Baby Food Masher Bowl Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:45.778Z"
         }
       ]
     }
