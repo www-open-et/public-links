@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7408,
+      "next_id": 7409,
       "links": [
         {
           "id": 1,
@@ -111760,6 +111760,16 @@
           "title": "Child Protection in Emergency Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:39.732Z"
+        },
+        {
+          "id": 7408,
+          "code": "7408",
+          "business": "yayehutmarket",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55264&company=PlanInt",
+          "url_hash": "de33add3f3d8777ce25db5c681f4cc5f52b65ae7654fb99f1a8b3dd24ec5a083",
+          "title": "Education in Emergency Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:40.240Z"
         }
       ]
     }
