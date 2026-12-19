@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1364,
+      "next_id": 1365,
       "links": [
         {
           "id": 1,
@@ -51320,6 +51320,16 @@
           "title": "Electrician and Water & Sewerage Line Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:35.193Z"
+        },
+        {
+          "id": 1364,
+          "code": "1364",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Fcwq0pjgq6-junior-accountant-male-female",
+          "url_hash": "3528f186cef2d4352c486ecad5570c0b756e0c0b1228c8ac7cdf9e57f2c8ec08",
+          "title": "Junior Accountant (Male & Female)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:35.381Z"
         }
       ]
     }
