@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 855,
+      "next_id": 856,
       "links": [
         {
           "id": 1,
@@ -46230,6 +46230,16 @@
           "title": "Manager, Facility Management & General Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:55.940Z"
+        },
+        {
+          "id": 855,
+          "code": "0855",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/3Go9f2mv9n-driver-and-expeditor",
+          "url_hash": "cb2617284c86ca88250f3646d61493076cde49c842ba50218b9236fe42711530",
+          "title": "Driver and Expeditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:56.113Z"
         }
       ]
     }
