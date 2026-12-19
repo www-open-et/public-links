@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7216,
+      "next_id": 7217,
       "links": [
         {
           "id": 1,
@@ -109840,6 +109840,16 @@
           "title": "Goupu Skechers Unisex",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:10.627Z"
+        },
+        {
+          "id": 7216,
+          "code": "7216",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/shoes/nike-original-slippers-Pa0lmfwFRBoi6Q2gpxcGLfL.html",
+          "url_hash": "69113a73f618fdb71a75dd0a642e65c291038f6d641fac501d77cd8d72582077",
+          "title": "Nike Original Slippers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:11.040Z"
         }
       ]
     }
