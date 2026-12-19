@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 996,
+      "next_id": 997,
       "links": [
         {
           "id": 1,
@@ -47640,6 +47640,16 @@
           "title": "Health Officer (Clinical / Public Health Officer)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:22.823Z"
+        },
+        {
+          "id": 996,
+          "code": "0996",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/6dwJSto8cv-talent-officer",
+          "url_hash": "106e30ecc74b2f0ab7babc0435e636e6404722561032210575493537e1482421",
+          "title": "Talent Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:22.994Z"
         }
       ]
     }
