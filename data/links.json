@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3550,
+      "next_id": 3551,
       "links": [
         {
           "id": 1,
@@ -73180,6 +73180,16 @@
           "title": "Hera Shea Butter Cold Pressed 300g —",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:53.144Z"
+        },
+        {
+          "id": 3550,
+          "code": "3550",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/bath-body/pretty-shower-gel-with-scrap-periti-shaaware-jeele-7CweBi1ce8K7Ze5V8PMlECK.html",
+          "url_hash": "ff3c4ff3c7356106199d1baaa9e54aa83ce8606636f1ed808039ee29334f993c",
+          "title": "Pretty Shower Gel With Scrap ፕሪቲ ሻወር ጄል",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:53.444Z"
         }
       ]
     }
