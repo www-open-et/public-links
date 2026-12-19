@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7374,
+      "next_id": 7375,
       "links": [
         {
           "id": 1,
@@ -111420,6 +111420,16 @@
           "title": "Intern - QC Chemist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:23.625Z"
+        },
+        {
+          "id": 7374,
+          "code": "7374",
+          "business": "yayehutmarket",
+          "url": "https://jotun.wd3.myworkdayjobs.com/Jotun_careers/job/Addis-Ababa/Sales-Executive---Protective-Coatings_R10641",
+          "url_hash": "2f052b114c94fa43e0fe571339067a59b1374351ff9034fc164f0ba7dc86d957",
+          "title": "Sales Executive - Protective Coatings",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:24.140Z"
         }
       ]
     }
