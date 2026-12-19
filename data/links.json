@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6842,
+      "next_id": 6843,
       "links": [
         {
           "id": 1,
@@ -106100,6 +106100,16 @@
           "title": "Launch X431 Crp919ev",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:24.443Z"
+        },
+        {
+          "id": 6842,
+          "code": "6842",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/car-parts-and-accessories/mini-solar-powered-car-humidifier-cool-mist-air-freshener-hjS0YHcHTcN63bjarJ6ouwrQ.html",
+          "url_hash": "579854e015f423789fd7c80ccf02c535067ce7985b8909f74b7ca3908dcfeddd",
+          "title": "Mini Solar-Powered Car Humidifier – Cool Mist + Air Freshener",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:24.894Z"
         }
       ]
     }
