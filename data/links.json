@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6366,
+      "next_id": 6367,
       "links": [
         {
           "id": 1,
@@ -101340,6 +101340,16 @@
           "title": "Haino Teko Fg-11 64/4",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:44.084Z"
+        },
+        {
+          "id": 6366,
+          "code": "6366",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/smart-watches/haino-teko-sq-17-mini-94Q2tWGwOBmtnalgDIDiZ7Wa.html",
+          "url_hash": "339bda736d4c9f6ed754f6bb4778f2da7072c528c2f5dea5c0f47f2ad257df38",
+          "title": "Haino Teko Sq-17 Mini",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:44.536Z"
         }
       ]
     }
