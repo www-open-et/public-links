@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5427,
+      "next_id": 5428,
       "links": [
         {
           "id": 1,
@@ -91950,6 +91950,16 @@
           "title": "Civil Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:00.974Z"
+        },
+        {
+          "id": 5427,
+          "code": "5427",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/part-time-and-weekend-cvs/freelance-graphics-designer-video-editor-pzcgHmjMfnEukYkZG7VSSAv3.html",
+          "url_hash": "2b4215a87ad9c7046715b4861934a753227de1fd3e41c382041db64ef58a5ed6",
+          "title": "Freelance Graphics Designer Video Editor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:01.382Z"
         }
       ]
     }
