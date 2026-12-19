@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4551,
+      "next_id": 4552,
       "links": [
         {
           "id": 1,
@@ -83190,6 +83190,16 @@
           "title": "Toyota Vitz 2004 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:19.668Z"
+        },
+        {
+          "id": 4551,
+          "code": "4551",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-yaris-2014-white-cShBNc8fj3fo6XjNRKdEPnGh.html",
+          "url_hash": "956952117676fc78c51c34c2c17e00f823ff41f545f707792a516ec602ebcd3a",
+          "title": "Toyota Yaris 2014 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:20.039Z"
         }
       ]
     }
