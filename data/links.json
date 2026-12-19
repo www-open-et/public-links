@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4168,
+      "next_id": 4169,
       "links": [
         {
           "id": 1,
@@ -79360,6 +79360,16 @@
           "title": "Bicycle Xids-26",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:03.748Z"
+        },
+        {
+          "id": 4168,
+          "code": "4168",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/personal-mobility/scooter-5nian-shou-biketian-shui-scooter-4nian-shou-scoot-nian-shou-bicycl-daW9OR6qgn5Xm8orGCmT0Ex4.html",
+          "url_hash": "7cd68c8aeb0436b824cc649209cc8dafe5a113292b5763c472b007f32aa0dbb9",
+          "title": "Scooter 5廿手bike田水scooter 4廿手scoot 廿手bicycl",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:04.055Z"
         }
       ]
     }
