@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4553,
+      "next_id": 4554,
       "links": [
         {
           "id": 1,
@@ -83210,6 +83210,16 @@
           "title": "20000mah Rugga's Power Bank 22.5w (Portable Phone Charger)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:20.389Z"
+        },
+        {
+          "id": 4553,
+          "code": "4553",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/2in1-telesin-magnetic-grip-with-ring-light-sJwNpvyJXIc5umq5Q3gqzg74.html",
+          "url_hash": "89a21f4544cf3168c956e2cda55f604b6c4451a15d78a3f319b192a0cd58eeb5",
+          "title": "2in1 Telesin Magnetic Grip With Ring Light",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:20.782Z"
         }
       ]
     }
