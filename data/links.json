@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5849,
+      "next_id": 5850,
       "links": [
         {
           "id": 1,
@@ -96170,6 +96170,16 @@
           "title": "100%Handmade Cuban Cigars",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:03.677Z"
+        },
+        {
+          "id": 5849,
+          "code": "5849",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/2pc-electronic-mosquito-coil-liquid-killer-r9hTGrBEZnicfU0l93JbDaeA.html",
+          "url_hash": "71b021081cc262c9e0b5138ed549977ebd4b2ea3ca327bca31ec416e276492e9",
+          "title": "2pc Electronic Mosquito Coil Liquid Killer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:04.065Z"
         }
       ]
     }
