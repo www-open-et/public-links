@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7564,
+      "next_id": 7565,
       "links": [
         {
           "id": 1,
@@ -113320,6 +113320,16 @@
           "title": "Project Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:56.160Z"
+        },
+        {
+          "id": 7564,
+          "code": "7564",
+          "business": "yayehutmarket",
+          "url": "https://www.guzogo.com/",
+          "url_hash": "834c7467583fdaca931548732167f33d7fae6520bf8c7e1904f831d184fc8940",
+          "title": "DevOps Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:56.679Z"
         }
       ]
     }
