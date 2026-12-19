@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4827,
+      "next_id": 4828,
       "links": [
         {
           "id": 1,
@@ -85950,6 +85950,16 @@
           "title": "3pcs Black and Gray Abstract Tree",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:00.726Z"
+        },
+        {
+          "id": 4827,
+          "code": "4827",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/decor-accessories/bamboo-paper-towel-and-tissue-stand-aDff4dZ5oqwpBrRhBvPL4jsj.html",
+          "url_hash": "7c725a9f94de1d915a04d468fcaf25adefbfdc8a6d63d79810ebefeb2595cc8e",
+          "title": "Bamboo Paper Towel and Tissue Stand",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:01.069Z"
         }
       ]
     }
