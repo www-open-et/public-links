@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3630,
+      "next_id": 3631,
       "links": [
         {
           "id": 1,
@@ -73980,6 +73980,16 @@
           "title": "Coco Madonna",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:17.339Z"
+        },
+        {
+          "id": 3630,
+          "code": "3630",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/coco-musk-perfume-zY0blO6v6MdloMglPvrYok0I.html",
+          "url_hash": "e573891d2af68ee4a41c9aec13035da5b29aaf1694332de12eb5337b335eb4d5",
+          "title": "Coco Musk Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:17.643Z"
         }
       ]
     }
