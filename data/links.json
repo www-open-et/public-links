@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4004,
+      "next_id": 4005,
       "links": [
         {
           "id": 1,
@@ -77720,6 +77720,16 @@
           "title": "Air Compressor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:11.187Z"
+        },
+        {
+          "id": 4004,
+          "code": "4004",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/car-parts-and-accessories/baala-10-tone-hayederolike-pulare-10t-hydraulic-gear-puller-pdYYQvmh8jRY0Yb0xGlm9sHL.html",
+          "url_hash": "f1b033dc111deb77d1363ad1e17310f60cd8e764c7a29a7ad92ab1f7a0a8f8eb",
+          "title": "ባለ 10 ቶን ሀይድሮሊክ ፑለር (10t Hydraulic Gear Puller)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:11.480Z"
         }
       ]
     }
