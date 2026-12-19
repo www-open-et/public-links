@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7212,
+      "next_id": 7213,
       "links": [
         {
           "id": 1,
@@ -109800,6 +109800,16 @@
           "title": "Air Jordan 1 Shiner Unisex",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:08.922Z"
+        },
+        {
+          "id": 7212,
+          "code": "7212",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/shoes/allstar-yaseete-fLkBFPwzLkklnpvmsx9q1z8t.html",
+          "url_hash": "1cfeca6017ef24a80104e149821974f77e2dcd9f759b9beb4696215136314c77",
+          "title": "Allstar የሴት",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:09.294Z"
         }
       ]
     }
