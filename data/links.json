@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6367,
+      "next_id": 6368,
       "links": [
         {
           "id": 1,
@@ -101350,6 +101350,16 @@
           "title": "Haino Teko Sq-17 Mini",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:44.536Z"
+        },
+        {
+          "id": 6367,
+          "code": "6367",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/smart-watches/w26-smart-watch-airpod-UVLWZ3lu4h49ZPZUqzdU5CC.html",
+          "url_hash": "9161a465ee5b649c63b56fb5e7f003b9ac9f39adecf481fbca22b50068122f85",
+          "title": "W26 Smart Watch + Airpod",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:44.969Z"
         }
       ]
     }
