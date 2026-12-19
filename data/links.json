@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7560,
+      "next_id": 7561,
       "links": [
         {
           "id": 1,
@@ -113280,6 +113280,16 @@
           "title": "Branch Manager I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:54.184Z"
+        },
+        {
+          "id": 7560,
+          "code": "7560",
+          "business": "yayehutmarket",
+          "url": "https://www.globalbankethiopia.com/job/trainee-banker/",
+          "url_hash": "3d22ab30dc578a91357d77c90ed5468f8768ad4fcb0e8fa384c94f149debdec9",
+          "title": "Trainee Banker – Global Bank Ethiopia (15 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:54.708Z"
         }
       ]
     }
