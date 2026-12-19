@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 612,
+      "next_id": 613,
       "links": [
         {
           "id": 1,
@@ -43800,6 +43800,16 @@
           "title": "Project Officer – Future4Binti Project Job",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:12.275Z"
+        },
+        {
+          "id": 612,
+          "code": "0612",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/project-officer-telemt-wereda-project-62155679",
+          "url_hash": "7561870ca0cd34f79054fbc7c3df94a942e36984b75d90becd2cf5a46d359099",
+          "title": "Project Officer, Telemt Wereda Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:12.429Z"
         }
       ]
     }
