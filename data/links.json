@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5777,
+      "next_id": 5778,
       "links": [
         {
           "id": 1,
@@ -95450,6 +95450,16 @@
           "title": "Org. Psyllium Extract 90 Capsules / 5000mg",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:25.632Z"
+        },
+        {
+          "id": 5777,
+          "code": "5777",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/organic-fenugreek-90-capsules-7500mg-kzuxYEz8jD5jgXRdiYyvPy2r.html",
+          "url_hash": "be642aefbbb7e3df8697b271466053ab91495380ef86c8ea9a61f5ea8b824814",
+          "title": "Organic Fenugreek 90 Capsules / 7500mg",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:26.033Z"
         }
       ]
     }
