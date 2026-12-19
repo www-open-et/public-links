@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3803,
+      "next_id": 3804,
       "links": [
         {
           "id": 1,
@@ -75710,6 +75710,16 @@
           "title": "PVC Stationary (Gassim)(ፒቪሲ)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:10.294Z"
+        },
+        {
+          "id": 3803,
+          "code": "3803",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/stationery/scientific-calculator-tVux36vkDk0IpT6cV8iT16Ih.html",
+          "url_hash": "98918eace909e11c170a758a3277531fb0794c8c966a714149d98b40668b7853",
+          "title": "Scientific Calculator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:10.605Z"
         }
       ]
     }
