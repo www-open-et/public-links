@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1628,
+      "next_id": 1629,
       "links": [
         {
           "id": 1,
@@ -53960,6 +53960,16 @@
           "title": "Intern (HR, Procurement, Program Support, and IT)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:35.818Z"
+        },
+        {
+          "id": 1628,
+          "code": "1628",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/M41XYkuqyv-structural-engineer",
+          "url_hash": "5f28ce6a99615eb6c591a1df0f89048c7a462dc62c801209d98bef0b92dabc04",
+          "title": "Structural Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:36.022Z"
         }
       ]
     }
