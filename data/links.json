@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2717,
+      "next_id": 2718,
       "links": [
         {
           "id": 1,
@@ -64850,6 +64850,16 @@
           "title": "mechanical engineering (cnc opretar)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:53.191Z"
+        },
+        {
+          "id": 2717,
+          "code": "2717",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/n4LMG3toGe-senior-hdpe-and-u-pvc-pipe-machine-operator",
+          "url_hash": "50e4d1ac8318e678743ad567140327a1303a4d5adf0bcd02be5125ef06709b89",
+          "title": "Senior HDPE and u-PVC Pipe Machine Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:53.420Z"
         }
       ]
     }
