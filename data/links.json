@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6170,
+      "next_id": 6171,
       "links": [
         {
           "id": 1,
@@ -99380,6 +99380,16 @@
           "title": "Drum Sticks",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:18.594Z"
+        },
+        {
+          "id": 6170,
+          "code": "6170",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/oral-care/4-soft-bristle-heads-included-sonic-electric-toothbrush-hUsdIzLBczKuVz5zsf1kL3Y6.html",
+          "url_hash": "5e51a6de1b1efd7c1733de4a23f81847e37b5cbad6e74d43826f543aef08a0ea",
+          "title": "4 Soft Bristle Heads Included: Sonic Electric Toothbrush",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:18.971Z"
         }
       ]
     }
