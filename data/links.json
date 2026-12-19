@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5655,
+      "next_id": 5656,
       "links": [
         {
           "id": 1,
@@ -94230,6 +94230,16 @@
           "title": "Rohto Skin Aqua Super Moisture Uv Gel.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:34.669Z"
+        },
+        {
+          "id": 5655,
+          "code": "5655",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/roushun-kojic-pure-collagen-skin-lightening-natural-oil-3KUTwLGWTfnBoIKtYoPbKMmR.html",
+          "url_hash": "ae40e3d234b5d2d4bfc767ffb1cda7acdb6c63abe003ea236a267465121d0b56",
+          "title": "Roushun Kojic + Pure Collagen Skin Lightening Natural Oil",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:35.092Z"
         }
       ]
     }
