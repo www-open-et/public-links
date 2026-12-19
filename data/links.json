@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3736,
+      "next_id": 3737,
       "links": [
         {
           "id": 1,
@@ -75040,6 +75040,16 @@
           "title": "Tricycle And Stroller In One",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:50.191Z"
+        },
+        {
+          "id": 3736,
+          "code": "3736",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/photography-and-video-services/graphics-design-photo-and-video-editing-yYFdyXljKnGmCDcnVStOEHFj.html",
+          "url_hash": "090c7d6dc84a056ccc0aa799ab792e8d9df2ecc9e8ffde258b797decbb7f2ff9",
+          "title": "Graphics Design Photo and Video Editing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:50.512Z"
         }
       ]
     }
