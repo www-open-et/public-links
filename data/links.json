@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6090,
+      "next_id": 6091,
       "links": [
         {
           "id": 1,
@@ -98580,6 +98580,16 @@
           "title": "Air Compressor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:44.666Z"
+        },
+        {
+          "id": 6090,
+          "code": "6090",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/manufacturing-materials-and-tools/iron-oxide-red-nbanYqXDE4upT1hF4UFnm7CR.html",
+          "url_hash": "98440404ac92cd9fc6541a1e58a4407aa07aaa3cc1be72af87f5e126d6e86cfa",
+          "title": "Iron Oxide Red",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:45.140Z"
         }
       ]
     }
