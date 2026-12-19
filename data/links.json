@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 607,
+      "next_id": 608,
       "links": [
         {
           "id": 1,
@@ -43750,6 +43750,16 @@
           "title": "Project Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:11.404Z"
+        },
+        {
+          "id": 607,
+          "code": "0607",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/project-finance-and-admin-officer-jinka-0c884c16",
+          "url_hash": "7c47dbb2909028d148fe9d60c4f296538dab6000eba11dcef5087f05305918bf",
+          "title": "Project Finance and Admin Officer (Jinka)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:11.593Z"
         }
       ]
     }
