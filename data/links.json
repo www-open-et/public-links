@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5487,
+      "next_id": 5488,
       "links": [
         {
           "id": 1,
@@ -92550,6 +92550,16 @@
           "title": "Leo Water Pump 1hp(Apm75)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:24.510Z"
+        },
+        {
+          "id": 5487,
+          "code": "5487",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/plumbing-and-water-supply/leo-water-pump-2-hp-apm150-g6m4Mscvfgxu9Z2LEYhkhq5b.html",
+          "url_hash": "83ca53da8e300b6ca034a6dbd1debda684d4ad41776a17cf3bc4bf182933e002",
+          "title": "Leo Water Pump 2 Hp (Apm150)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:24.879Z"
         }
       ]
     }
