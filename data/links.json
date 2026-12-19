@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5496,
+      "next_id": 5497,
       "links": [
         {
           "id": 1,
@@ -92640,6 +92640,16 @@
           "title": "5in1 Deluxe Baby Bedside Crib",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:28.256Z"
+        },
+        {
+          "id": 5496,
+          "code": "5496",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/prams-and-strollers/baby-jerillo-dRFGpPS1gTwfpRfYZmelrfOk.html",
+          "url_hash": "68b92a6ed7a6f89e00b093c6f0ebd41222c900e5b9ec905a6baf1baa684892a2",
+          "title": "Baby Jerillo",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:28.694Z"
         }
       ]
     }
