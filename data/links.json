@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2182,
+      "next_id": 2183,
       "links": [
         {
           "id": 1,
@@ -59500,6 +59500,16 @@
           "title": "Director, Youth Development, Volunteers, and Members",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:42.112Z"
+        },
+        {
+          "id": 2182,
+          "code": "2182",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/aoPPv3IWqm-junior-accountant",
+          "url_hash": "2d8734cbf4b4c4a460e87c96ce758674ce84dc621e5377c1a1fd7a715e864b4a",
+          "title": "ጁኒየር አካውንታንት (Junior Accountant)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:42.319Z"
         }
       ]
     }
