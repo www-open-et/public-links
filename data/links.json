@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6059,
+      "next_id": 6060,
       "links": [
         {
           "id": 1,
@@ -98270,6 +98270,16 @@
           "title": "80cm ቁምሳጥን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:31.481Z"
+        },
+        {
+          "id": 6059,
+          "code": "6059",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/furniture/furniture-sofa-new-rN3OBWpW8HYpkRm4qBcpfQ3g.html",
+          "url_hash": "d1177d0130b20b875e15d7cc8efe6559df49bd9872fc8ff554dcfeed30880c84",
+          "title": "Furniture Sofa New",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:31.864Z"
         }
       ]
     }
