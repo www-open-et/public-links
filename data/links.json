@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3618,
+      "next_id": 3619,
       "links": [
         {
           "id": 1,
@@ -73860,6 +73860,16 @@
           "title": "New Turkey Sofa Cover",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:13.463Z"
+        },
+        {
+          "id": 3618,
+          "code": "3618",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/decor-accessories/water-proof-dk8u9UnJ02XjFr9MlA8pyPmd.html",
+          "url_hash": "1bf4e25fff6a07b63f5066313126b568fdcb49edcf9a9aec0b60e87cd9a83e9c",
+          "title": "Water Proof",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:13.730Z"
         }
       ]
     }
