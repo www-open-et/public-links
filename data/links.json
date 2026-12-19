@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6973,
+      "next_id": 6974,
       "links": [
         {
           "id": 1,
@@ -107410,6 +107410,16 @@
           "title": "Versace Erdos Eau De Parfum",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:23.234Z"
+        },
+        {
+          "id": 6973,
+          "code": "6973",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/fragrance/zimaya-amber-is-great-eau-de-parfum-100ml-for-men-women-aMsxxqoKoOId6arW908bt35I.html",
+          "url_hash": "d4d83d904fc3254fadeec405073da10cb67771fbe244e2e640e25bec8c0e3797",
+          "title": "Zimaya Amber Is Great Eau De Parfum 100ml for Men Women",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:23.714Z"
         }
       ]
     }
