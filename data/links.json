@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7531,
+      "next_id": 7532,
       "links": [
         {
           "id": 1,
@@ -112990,6 +112990,16 @@
           "title": "Portfolio Manager – WTC Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:39.597Z"
+        },
+        {
+          "id": 7531,
+          "code": "7531",
+          "business": "yayehutmarket",
+          "url": "https://www.aacapsjobs.gov.et/",
+          "url_hash": "fb3ff903ddd20e5b012ee9d767420e663489eef937608c064da2c769b71d99d7",
+          "title": "354 Trainer and Instructor Job Vacancies at Addis Ababa TVET Bureau – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:40.142Z"
         }
       ]
     }
