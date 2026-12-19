@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4206,
+      "next_id": 4207,
       "links": [
         {
           "id": 1,
@@ -79740,6 +79740,16 @@
           "title": "Screw Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:15.905Z"
+        },
+        {
+          "id": 4206,
+          "code": "4206",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-tools/shooter-air-bpHNPSlPkpix6No3pfq1QjKj.html",
+          "url_hash": "7eb2bf01bf30e3d06aaff2e8db4f829d6be7260d56c4c5da670061e7db3fdcfc",
+          "title": "Shooter Air",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:16.251Z"
         }
       ]
     }
