@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1047,
+      "next_id": 1048,
       "links": [
         {
           "id": 1,
@@ -48150,6 +48150,16 @@
           "title": "Resident Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:32.623Z"
+        },
+        {
+          "id": 1047,
+          "code": "1047",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7jTna9kRgk-marketing-manager",
+          "url_hash": "b6a11693b1b338646b93baf2ef70910668965176c2f82e8b03a2277234680aa3",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:32.804Z"
         }
       ]
     }
