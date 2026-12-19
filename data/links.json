@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3263,
+      "next_id": 3264,
       "links": [
         {
           "id": 1,
@@ -70310,6 +70310,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:31.412Z"
+        },
+        {
+          "id": 3263,
+          "code": "3263",
+          "business": "yayehutmarket",
+          "url": "https://ethiotalent.com/job/jobdetails/386",
+          "url_hash": "be71f9fd93164aec39a9f957b896e2b34e0109688cdc9b4ae93e597b2fd68814",
+          "title": "Senior Research Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:31.716Z"
         }
       ]
     }
