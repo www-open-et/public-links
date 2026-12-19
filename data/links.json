@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3532,
+      "next_id": 3533,
       "links": [
         {
           "id": 1,
@@ -73000,6 +73000,16 @@
           "title": "Baby Happy Game Fance(Playpan)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:47.906Z"
+        },
+        {
+          "id": 3532,
+          "code": "3532",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/babies-and-kids-accessories/baby-plastic-dining-chair-cjoatKHrI47JSrnMAubFnWsL.html",
+          "url_hash": "d7436a17f79a51ee5654c34f4b1184aa4b2a31fea3171d77c543b4615fe23794",
+          "title": "Baby Plastic Dining Chair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:48.156Z"
         }
       ]
     }
