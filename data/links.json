@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7105,
+      "next_id": 7106,
       "links": [
         {
           "id": 1,
@@ -108730,6 +108730,16 @@
           "title": "Golour Lipgloss",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:20.934Z"
+        },
+        {
+          "id": 7105,
+          "code": "7105",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/makeup/pastel-lipstick-ak5uGAldaXobDOsBv30oU8CY.html",
+          "url_hash": "d586e82877caaac1b02d3675978f2d83c1da5a4c3ddb82e049b9579395c5a42e",
+          "title": "Pastel Lipstick",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:21.350Z"
         }
       ]
     }
