@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6207,
+      "next_id": 6208,
       "links": [
         {
           "id": 1,
@@ -99750,6 +99750,16 @@
           "title": "Pallet Any Purpose Plasticand Wooden",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:33.965Z"
+        },
+        {
+          "id": 6207,
+          "code": "6207",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/store-equipments/strong-and-imported-pallets-xwDUUsn48VTX5SuocCnPB2t0.html",
+          "url_hash": "2abd37f0925e6057fcc71060adf5acfaa4cfa69248fa1a09b1c16c61758b478b",
+          "title": "Strong And Imported Pallets",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:34.365Z"
         }
       ]
     }
