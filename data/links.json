@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7123,
+      "next_id": 7124,
       "links": [
         {
           "id": 1,
@@ -108910,6 +108910,16 @@
           "title": "ምርጥ ጥራት ያለው የጡት ማጥቢያ መሸፈኛ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:28.623Z"
+        },
+        {
+          "id": 7123,
+          "code": "7123",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/maternity-and-pregnancy/wearable-and-hands-free-breast-pump-i7tTHJj9wiD0YTzNDwHgpaHR.html",
+          "url_hash": "98c43df63de5a566bdeed54c39e0b4fba6e80096402e358573d11504b74471b6",
+          "title": "Wearable and Hands-Free Breast Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:29.059Z"
         }
       ]
     }
