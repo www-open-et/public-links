@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4602,
+      "next_id": 4603,
       "links": [
         {
           "id": 1,
@@ -83700,6 +83700,16 @@
           "title": "Cherry Baby Swaddle",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:39.226Z"
+        },
+        {
+          "id": 4602,
+          "code": "4602",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-clothing/doctor-costume-clothes-yVouv1GSXMmqmDC6VrPymMr.html",
+          "url_hash": "ede36a65320ef46d0c4d2fae2b9397e4f32207f70b8c424df5c5583ac61a929a",
+          "title": "Doctor Costume Clothes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:39.549Z"
         }
       ]
     }
