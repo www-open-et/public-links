@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5677,
+      "next_id": 5678,
       "links": [
         {
           "id": 1,
@@ -94450,6 +94450,16 @@
           "title": "Hainoteko Gp 17 Smart Watch Combo",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:43.834Z"
+        },
+        {
+          "id": 5677,
+          "code": "5677",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/hainoteko-mk36-water-proof-smart-watch-1yVA1rYYGaUGqHtLj3zhJKyO.html",
+          "url_hash": "a953f419646079fd9501323c0e4da54d44c92687822659201d6385ef6c2e9c94",
+          "title": "Hainoteko Mk36 Water Proof Smart Watch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:44.182Z"
         }
       ]
     }
