@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5060,
+      "next_id": 5061,
       "links": [
         {
           "id": 1,
@@ -88280,6 +88280,16 @@
           "title": "Furnished 2bdrm Apartment in Bole for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:30.000Z"
+        },
+        {
+          "id": 5060,
+          "code": "5060",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-rent/furnished-2bdrm-apartment-in-figaa-nohe-baala-2-manyetaa-gasete-bole-for-rent-pIDIf8DYyxG2uUwj3PieBC55.html",
+          "url_hash": "34c97a9f288a8a546a3fb626d9dbc53ebffc9d540b9cf6e4a7b4d6616c7cceed",
+          "title": "Furnished 2bdrm Apartment in ፊጋ ኖህ ባለ 2 መኝታ ገስት, Bole for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:30.363Z"
         }
       ]
     }
