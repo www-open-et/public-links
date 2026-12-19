@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5949,
+      "next_id": 5950,
       "links": [
         {
           "id": 1,
@@ -97170,6 +97170,16 @@
           "title": "Rose Gold Black Leather Dark Grey Roman Dial Watch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:45.154Z"
+        },
+        {
+          "id": 5949,
+          "code": "5949",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/tevise-automatic-mechanical-watch-8xsjN3K79rDBKSGQmLzDuCt0.html",
+          "url_hash": "c7adb0e0e9b11f1e305eb829572f7d4a3c4c6ddb14ed49c24b72a55c02c963a9",
+          "title": "Tevise - Automatic Mechanical Watch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:45.591Z"
         }
       ]
     }
