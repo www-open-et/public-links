@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6124,
+      "next_id": 6125,
       "links": [
         {
           "id": 1,
@@ -98920,6 +98920,16 @@
           "title": "Counter Display",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:59.164Z"
+        },
+        {
+          "id": 6124,
+          "code": "6124",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/advertising-and-marketing-cvs/social-media-manager-8PLZKMM5dUBQvv5fBSLuXC7h.html",
+          "url_hash": "f376ee4b79f211a2b632faf59efb5e938a5fa403c2f563c2a6d75a519cf5675e",
+          "title": "Social Media Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:59.629Z"
         }
       ]
     }
