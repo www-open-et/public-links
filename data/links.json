@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 145,
+      "next_id": 146,
       "links": [
         {
           "id": 1,
@@ -39130,6 +39130,16 @@
           "title": "IT Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:53.712Z"
+        },
+        {
+          "id": 145,
+          "code": "0145",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScMF_zJqyObiJiHV8Uz3Y9dP4PHWZq66G6bJIwM-2Lva3lMAA/viewform?usp=publish-editor",
+          "url_hash": "2dfa202178c651476d9ef2d18ad76112604a9f84b94820eecfd71f217901cba7",
+          "title": "Education and Child Protection Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:53.856Z"
         }
       ]
     }
