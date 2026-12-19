@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7023,
+      "next_id": 7024,
       "links": [
         {
           "id": 1,
@@ -107910,6 +107910,16 @@
           "title": "Electric Portable Spiral Immersion Water Heater የውሃ መሞቂያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:44.955Z"
+        },
+        {
+          "id": 7023,
+          "code": "7023",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/home-heater-ywo8bKy4Kgse0w7OU3cYJmhM.html",
+          "url_hash": "c5eed138fb1621b8a63f95435bd776f5d22395308bf441740e77b1e7e39f2a06",
+          "title": "Home Heater",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:45.521Z"
         }
       ]
     }
