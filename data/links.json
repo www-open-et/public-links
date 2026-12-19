@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6763,
+      "next_id": 6764,
       "links": [
         {
           "id": 1,
@@ -105310,6 +105310,16 @@
           "title": "Bold Gym Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:49.273Z"
+        },
+        {
+          "id": 6763,
+          "code": "6763",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/bags/gym-bag-for-men-and-women-8vdDh9ORLxnJ95WcsWN0QETX.html",
+          "url_hash": "2366cd0c061e596647e23924c24236e5a81e9f6c48d732a7b906b56e8546d33b",
+          "title": "Gym Bag for Men and Women",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:49.703Z"
         }
       ]
     }
