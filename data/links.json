@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5750,
+      "next_id": 5751,
       "links": [
         {
           "id": 1,
@@ -95180,6 +95180,16 @@
           "title": "Storage Wardrobe ዘመናዊ የልብስ ማስቀመጫ ቁምሳጥን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:14.089Z"
+        },
+        {
+          "id": 5750,
+          "code": "5750",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/storage-organization/three-layers-of-clothes-hanger-7uiAfyJLIfMpanocqxK8E5Wg.html",
+          "url_hash": "1a22588ad7b9b0c41e963639dd921adb6f1f0a26b64fc1a57c193bba73a5efd7",
+          "title": "+ Three Layers Of Clothes Hanger",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:14.550Z"
         }
       ]
     }
