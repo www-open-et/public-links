@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7106,
+      "next_id": 7107,
       "links": [
         {
           "id": 1,
@@ -108740,6 +108740,16 @@
           "title": "Pastel Lipstick",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:21.350Z"
+        },
+        {
+          "id": 7106,
+          "code": "7106",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/makeup/pinpai-cuticle-revitalizer-oil-pen-set-nail-moisturizing-treatment-1laVJt5hvBWb5zJezgLuwU2k.html",
+          "url_hash": "cc6e07908cebbe0db7551e4e2f9879a78e3e497550285039e05628e166691fcf",
+          "title": "Pinpai Cuticle Revitalizer Oil Pen Set – Nail Moisturizing Treatment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:21.816Z"
         }
       ]
     }
