@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 729,
+      "next_id": 730,
       "links": [
         {
           "id": 1,
@@ -44970,6 +44970,16 @@
           "title": "AMG Holdings Job Vacancies – 13 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:33.022Z"
+        },
+        {
+          "id": 729,
+          "code": "0729",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/companies/national-transport-plc/jobs",
+          "url_hash": "1160709615c81d8b154d0ab2ed9299f02218ee06ee030c6d7aebbdd0a4f8b205",
+          "title": "Archive Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:33.182Z"
         }
       ]
     }
