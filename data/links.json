@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 555,
+      "next_id": 556,
       "links": [
         {
           "id": 1,
@@ -43230,6 +43230,16 @@
           "title": "Multiple Banking, Legal, Risk, Audit and IT Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:02.819Z"
+        },
+        {
+          "id": 555,
+          "code": "0555",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/multiple-job-vacancies-2026-ground-operations-administration-and-procurement-089f3470",
+          "url_hash": "77ce76624a3f8af4e44ae47e23c77cbe5e901939a13dc14046a9c8c44c71460c",
+          "title": "Multiple Job Vacancies 2026 – Ground Operations, Administration and Procurement",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:02.980Z"
         }
       ]
     }
