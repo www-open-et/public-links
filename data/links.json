@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 37,
+      "next_id": 38,
       "links": [
         {
           "id": 1,
@@ -38050,6 +38050,16 @@
           "title": "Laboratory Equipment and Commodities Procurement Liaison Officer(CDC)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:37.193Z"
+        },
+        {
+          "id": 37,
+          "code": "0037",
+          "business": "yayehutmarket",
+          "url": "https://ats.ethiojobs.net/company/jobs/corporate-hr@greatabyssinia.com",
+          "url_hash": "70354f380fb32178ff6380e0f59e0a26a0b4e02ca9483d8104101a9ed6d9049d",
+          "title": "General Manager - Great Abyssinia PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:37.325Z"
         }
       ]
     }
