@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2453,
+      "next_id": 2454,
       "links": [
         {
           "id": 1,
@@ -62210,6 +62210,16 @@
           "title": "NICU HEAD NURSE",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:47.727Z"
+        },
+        {
+          "id": 2453,
+          "code": "2453",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/h86YGyEj4i-software-engineer",
+          "url_hash": "6da72cb12ba3ccf250f7bcab1dd951e428b7c85a0cb484c76c0988d11221629b",
+          "title": "Software Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:47.947Z"
         }
       ]
     }
