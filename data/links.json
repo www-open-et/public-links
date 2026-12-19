@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 547,
+      "next_id": 548,
       "links": [
         {
           "id": 1,
@@ -43150,6 +43150,16 @@
           "title": "Mental Health and Psycho Social Support Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:01.419Z"
+        },
+        {
+          "id": 547,
+          "code": "0547",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/meqrez-health-services-4-job-vacancies-2026-ec72b8d1",
+          "url_hash": "a45dbd3459ec9e8d8dccf18e4ffe0c5f3a830667b598503e89a2e5e58b6dbc2b",
+          "title": "MeQrez Health Services – 4 Job Vacancies | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:01.612Z"
         }
       ]
     }
