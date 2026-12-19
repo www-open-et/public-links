@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5164,
+      "next_id": 5165,
       "links": [
         {
           "id": 1,
@@ -89320,6 +89320,16 @@
           "title": "በጣም ቆንጆ ቦታ ፊጋ አስፓልት ዳር ለአፓርትመንት በተለይ ገንቢዎች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:18.908Z"
+        },
+        {
+          "id": 5164,
+          "code": "5164",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/commercial-550-m2-land-sale-bwG6inUrx93hNPEPRw9ZYQO1.html",
+          "url_hash": "095bbf614a2892f9f6494b3611639293984162827252e09252aa5827eace98ca",
+          "title": "Commercial 550 M2 Land Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:19.282Z"
         }
       ]
     }
