@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7268,
+      "next_id": 7269,
       "links": [
         {
           "id": 1,
@@ -110360,6 +110360,16 @@
           "title": "Guitar Music Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:34.577Z"
+        },
+        {
+          "id": 7268,
+          "code": "7268",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/teaching-cvs/tutor-from-kg-to-grade-7-imAP7yDzQveGNhrVN8HW2I4N.html",
+          "url_hash": "92a55ea88ebf978c68a00e01d2044c370bfaf261412e91e55180533e2c53c040",
+          "title": "Tutor From KG to Grade 7",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:35.000Z"
         }
       ]
     }
