@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3017,
+      "next_id": 3018,
       "links": [
         {
           "id": 1,
@@ -67850,6 +67850,16 @@
           "title": "Sales officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:14.778Z"
+        },
+        {
+          "id": 3017,
+          "code": "3017",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/uH3R0q3PRA-communication-lead",
+          "url_hash": "75de0ca1496c54c0d7aa6bf1bbd8db4e2cb3c5c49095d3f311b089c7e3944c3c",
+          "title": "Communication Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:15.035Z"
         }
       ]
     }
