@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3756,
+      "next_id": 3757,
       "links": [
         {
           "id": 1,
@@ -75240,6 +75240,16 @@
           "title": "PVC Card Cutter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:56.115Z"
+        },
+        {
+          "id": 3756,
+          "code": "3756",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/printing-equipment/swing-machine-bhtS7ix2vNqMXzlXTl2MEPMP.html",
+          "url_hash": "63556b63f07295901d0542655ec773fd0ee064c100c10d914eceecd687e961fa",
+          "title": "Swing Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:56.431Z"
         }
       ]
     }
