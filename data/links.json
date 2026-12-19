@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1238,
+      "next_id": 1239,
       "links": [
         {
           "id": 1,
@@ -50060,6 +50060,16 @@
           "title": "Assistant Brand Manager - Home Care, Third-Party Hire",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:09.945Z"
+        },
+        {
+          "id": 1238,
+          "code": "1238",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/CFZbbszg8j-project-child-protection-officer-kebribeyah",
+          "url_hash": "7b0b9d3940a360820d56f649606c57522c08f3f6f4aa33c7458e0f97dc526291",
+          "title": "Project Child Protection Officer (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:10.110Z"
         }
       ]
     }
