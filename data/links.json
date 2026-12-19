@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4561,
+      "next_id": 4562,
       "links": [
         {
           "id": 1,
@@ -83290,6 +83290,16 @@
           "title": "Anker Powerbank 165w",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:23.606Z"
+        },
+        {
+          "id": 4561,
+          "code": "4561",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/anker-prime-20000mah-knb56D2XW5lWkHRdSFc7EzlM.html",
+          "url_hash": "28c7db5646f110f7254ea7b2985656a851d59e9f9fb7975c3f06d9cf63c0d96d",
+          "title": "Anker Prime 20000mah",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:23.964Z"
         }
       ]
     }
