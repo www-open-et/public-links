@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2942,
+      "next_id": 2943,
       "links": [
         {
           "id": 1,
@@ -67100,6 +67100,16 @@
           "title": "Half-Crane Operator (Truck-Mounted Crane Operator)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:54.139Z"
+        },
+        {
+          "id": 2942,
+          "code": "2942",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/sE5XruMM93-marketing-and-sales-manager",
+          "url_hash": "ff5cecf94f20bbc46b634768df14545da91c2be092435d7bc330c6f20759f77a",
+          "title": "Marketing and Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:54.373Z"
         }
       ]
     }
