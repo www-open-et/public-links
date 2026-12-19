@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3873,
+      "next_id": 3874,
       "links": [
         {
           "id": 1,
@@ -76410,6 +76410,16 @@
           "title": "Tutoring Kids From Kg to Grade 8 for the Summer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:31.450Z"
+        },
+        {
+          "id": 3873,
+          "code": "3873",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/classes-and-courses/experienced-personal-tutor-iTrw27e9OLSzbN0RToWSL6Ek.html",
+          "url_hash": "f42ce3375810734b1a9619dce7d0836e3115bbd0875ec4c122fcfb4f56ff9255",
+          "title": "Experienced Personal Tutor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:31.765Z"
         }
       ]
     }
