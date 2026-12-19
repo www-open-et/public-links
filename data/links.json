@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2806,
+      "next_id": 2807,
       "links": [
         {
           "id": 1,
@@ -65740,6 +65740,16 @@
           "title": "Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:15.958Z"
+        },
+        {
+          "id": 2806,
+          "code": "2806",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/pNPEQIiiAV-creative-director",
+          "url_hash": "7164788cc0f08e120800ece8adbe4f5c186129f7712ae59e6b1065429d66ab90",
+          "title": "Creative Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:16.201Z"
         }
       ]
     }
