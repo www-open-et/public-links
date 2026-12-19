@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 334,
+      "next_id": 335,
       "links": [
         {
           "id": 1,
@@ -41020,6 +41020,16 @@
           "title": "Cashier, Academic Program Officer and Duplication Administrator Vacancies – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:23.642Z"
+        },
+        {
+          "id": 334,
+          "code": "0334",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/cbe-job-vacancy-in-ethiopia-multiple-fresh-graduates-for-national-id-registration-officer-position-11d36677",
+          "url_hash": "986b0ee0d83fa46733de7da21d6218f7175ab469d401bc734b25261742736a3c",
+          "title": "CBE Job Vacancy in Ethiopia – Multiple Fresh Graduates for National ID Registration Officer Position",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:23.795Z"
         }
       ]
     }
