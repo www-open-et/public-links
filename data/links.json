@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4894,
+      "next_id": 4895,
       "links": [
         {
           "id": 1,
@@ -86620,6 +86620,16 @@
           "title": "ከፋተኛ ትራት ያለዉ ምንጣፋ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:26.272Z"
+        },
+        {
+          "id": 4894,
+          "code": "4894",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/garden/patio-garden-umbrella-9Q2jUpcuMtGQaVghreDrbeXu.html",
+          "url_hash": "64ff94b8e8a171013eae3b8d453ca6bb304b36cda20dcda1a6660ec5fb91d97a",
+          "title": "Patio Garden Umbrella",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:26.616Z"
         }
       ]
     }
