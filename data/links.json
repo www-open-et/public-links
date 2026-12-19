@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6086,
+      "next_id": 6087,
       "links": [
         {
           "id": 1,
@@ -98540,6 +98540,16 @@
           "title": "Olive Smokeless Charcoal Stove",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:43.006Z"
+        },
+        {
+          "id": 6086,
+          "code": "6086",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/kitchen-appliances/saachi-7-in-1-multi-snacks-maker-1lqbzfKP01CgdPEWsr2Ptlko.html",
+          "url_hash": "20dfeee4b2e268b410d26287ff5de58129f856654aae698117200c27f8be8f77",
+          "title": "Saachi 7 In 1 Multi Snacks Maker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:43.384Z"
         }
       ]
     }
