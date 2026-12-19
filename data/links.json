@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5892,
+      "next_id": 5893,
       "links": [
         {
           "id": 1,
@@ -96600,6 +96600,16 @@
           "title": "Emasif 43 Inch Smart Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:20.985Z"
+        },
+        {
+          "id": 5892,
+          "code": "5892",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/emingtek-32-inch-tv-mhwzJKDmwd5dJNxZq2A0om7R.html",
+          "url_hash": "f3d057b1d5f0c6070644ceb05674d777acc05b7c5139037a9d5a55017e35ee25",
+          "title": "Emingtek 32 Inch Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:21.350Z"
         }
       ]
     }
