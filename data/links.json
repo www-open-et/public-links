@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 261,
+      "next_id": 262,
       "links": [
         {
           "id": 1,
@@ -40290,6 +40290,16 @@
           "title": "3 Job Vacancies at Global Bank – December 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:11.843Z"
+        },
+        {
+          "id": 261,
+          "code": "0261",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/30-sales-consultant-vacancies-in-ethiopia-2026-0e31deda",
+          "url_hash": "0098d3c5b9d0282f1b93f69c1db05288cf3a2df3d12d6f340807d80f916620fd",
+          "title": "30 Sales Consultant Vacancies in Ethiopia 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:12.008Z"
         }
       ]
     }
