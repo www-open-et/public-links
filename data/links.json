@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4679,
+      "next_id": 4680,
       "links": [
         {
           "id": 1,
@@ -84470,6 +84470,16 @@
           "title": "ኦርጅናል የሴት ፒጃማ ምቾት እና ውበት ያላቸው ፒጃማዎች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:06.939Z"
+        },
+        {
+          "id": 4679,
+          "code": "4679",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/original-football-league-jersey-nkehm1QQsD7nKNVMxJjY1lhW.html",
+          "url_hash": "25415e7832967c352cd428eb008a31950325c6719913f97bb21b3696dde3f6cb",
+          "title": "Original Football League Jersey",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:07.238Z"
         }
       ]
     }
