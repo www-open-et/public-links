@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1207,
+      "next_id": 1208,
       "links": [
         {
           "id": 1,
@@ -49750,6 +49750,16 @@
           "title": "Sales and Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:03.902Z"
+        },
+        {
+          "id": 1207,
+          "code": "1207",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/BYvwoFJSDm-project-casher",
+          "url_hash": "9f7a1ae91390da259eaf426cea6492c2875982a391188d43ddb9dc41ffe4e9f6",
+          "title": "Project Casher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:04.088Z"
         }
       ]
     }
