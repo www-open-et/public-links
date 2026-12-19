@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5950,
+      "next_id": 5951,
       "links": [
         {
           "id": 1,
@@ -97180,6 +97180,16 @@
           "title": "Tevise - Automatic Mechanical Watch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:45.591Z"
+        },
+        {
+          "id": 5950,
+          "code": "5950",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/watches-for-women-chanel-dopd4SIminRtyyPKwlcAlMye.html",
+          "url_hash": "a58b2f589310eb7ed1c123368410309723e1053879f3e6369a44c0731aef4db8",
+          "title": "Watches for Women, Chanel",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:45.994Z"
         }
       ]
     }
