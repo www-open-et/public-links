@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6193,
+      "next_id": 6194,
       "links": [
         {
           "id": 1,
@@ -99610,6 +99610,16 @@
           "title": "Combo Barber Chair Washing Chair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:28.201Z"
+        },
+        {
+          "id": 6193,
+          "code": "6193",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/salon-equipment/hair-dryer-kaaseke-w8P3d0bp90pSUlb8ME6d9541.html",
+          "url_hash": "b1e87267e05351ed85d9a5d92b323b86690aff512dec44a880b86137f7a3a15a",
+          "title": "Hair Dryer ካስክ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:28.688Z"
         }
       ]
     }
