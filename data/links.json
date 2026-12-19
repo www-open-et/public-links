@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4482,
+      "next_id": 4483,
       "links": [
         {
           "id": 1,
@@ -82500,6 +82500,16 @@
           "title": "Mercedes-Benz Sprinter 2008 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:56.385Z"
+        },
+        {
+          "id": 4482,
+          "code": "4482",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/new-toyota-hiace-2025-white-3u5yPw8J2YsVnMdaPrI8UP6m.html",
+          "url_hash": "7ba7c7e139b49efc12a63b2882002bb33cc419275950b95f383c14c9b74db5e8",
+          "title": "New Toyota HiAce 2025 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:56.681Z"
         }
       ]
     }
