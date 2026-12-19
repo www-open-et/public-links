@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3254,
+      "next_id": 3255,
       "links": [
         {
           "id": 1,
@@ -70220,6 +70220,16 @@
           "title": "Import Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:28.793Z"
+        },
+        {
+          "id": 3254,
+          "code": "3254",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/zk1On09fQO-srh-project-officer",
+          "url_hash": "bc53adaf7e2c87960f1f748beb4c563f52a91ccb61e16a97559bd28b241fcfd6",
+          "title": "SRH Project officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:29.084Z"
         }
       ]
     }
