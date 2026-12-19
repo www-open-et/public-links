@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4267,
+      "next_id": 4268,
       "links": [
         {
           "id": 1,
@@ -80350,6 +80350,16 @@
           "title": "Kemei ሪቻርጀብል የፀጉርና የፂም መከርከሚያ (Hair Trimmer) — ኦሪጅናል",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:36.453Z"
+        },
+        {
+          "id": 4267,
+          "code": "4267",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/tools-accessories/usb-hub-7port-usb-hub-7rfv5szpVw97O0tMb2DGdqu3.html",
+          "url_hash": "56a743b8427d379aef6aadcc99d3dd49efa96b954988e74db6bb1ad4dbba87c4",
+          "title": "Usb Hub 7port Usb Hub",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:36.818Z"
         }
       ]
     }
