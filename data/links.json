@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5465,
+      "next_id": 5466,
       "links": [
         {
           "id": 1,
@@ -92330,6 +92330,16 @@
           "title": "Quality Pet Accessories",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:15.588Z"
+        },
+        {
+          "id": 5465,
+          "code": "5465",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/photography-and-video-services/cameraman-video-editor-2YKWOQlNp37YZV0RDJLETA1J.html",
+          "url_hash": "de4e338f160e22705f1b98164b40345562b56efd19a8e862f98fa43ccfbb62e9",
+          "title": "Cameraman Video Editor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:16.037Z"
         }
       ]
     }
