@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5125,
+      "next_id": 5126,
       "links": [
         {
           "id": 1,
@@ -88930,6 +88930,16 @@
           "title": "8 Pieces Kitchen Knife Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:03.900Z"
+        },
+        {
+          "id": 5125,
+          "code": "5125",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-and-dining/fenix-yatempered-glass-magaagariyaa-gmbvnqE6tu96a9kCBduRqOBf.html",
+          "url_hash": "3873137672d29f22c4f0ad860bf4e036cdcfa99cf24a94644150b55a9b1c6e5e",
+          "title": "Fenix የtempered Glass መጋገሪያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:04.255Z"
         }
       ]
     }
