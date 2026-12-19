@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6535,
+      "next_id": 6536,
       "links": [
         {
           "id": 1,
@@ -103030,6 +103030,16 @@
           "title": "Yaha Simple Graduation Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:59.309Z"
+        },
+        {
+          "id": 6535,
+          "code": "6535",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/jewellery-and-watches/yaho-at-womens-gift-BKqkYXlDe6ne5Eqdeih45J10.html",
+          "url_hash": "ff422b3f9f146740d4d48143e715ace34dcb6925b47e9670f958d9948832aeb0",
+          "title": "Yaho at Women's Gift",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:59.700Z"
         }
       ]
     }
