@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7171,
+      "next_id": 7172,
       "links": [
         {
           "id": 1,
@@ -109390,6 +109390,16 @@
           "title": "Flower For Ur Beloved",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:49.864Z"
+        },
+        {
+          "id": 7171,
+          "code": "7171",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/party-catering-and-event-services/little-flower-flKESZPnczvEqS2jh6AohEVi.html",
+          "url_hash": "91139e009ac10d2539578958afd9b5dedffcb2e9418b29ea9db26fb97e29d8f9",
+          "title": "Little Flower",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:50.288Z"
         }
       ]
     }
