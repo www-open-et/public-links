@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3878,
+      "next_id": 3879,
       "links": [
         {
           "id": 1,
@@ -76460,6 +76460,16 @@
           "title": "Summer Home Tutor For Grade 1-4 Students In Adiss Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:33.000Z"
+        },
+        {
+          "id": 3878,
+          "code": "3878",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/cleaning-services/car-cleaner-kOEOJUqbynnQIAfXcvX2vcOR.html",
+          "url_hash": "c6fab84fe1c343f2d16f6e17c5ac7c63fc57a5832b5a9ab05bf93e0a05cfc2ca",
+          "title": "Car Cleaner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:33.303Z"
         }
       ]
     }
