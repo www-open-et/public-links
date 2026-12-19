@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3079,
+      "next_id": 3080,
       "links": [
         {
           "id": 1,
@@ -68470,6 +68470,16 @@
           "title": "Plumber",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:32.306Z"
+        },
+        {
+          "id": 3079,
+          "code": "3079",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/voAbcUSAmS-junior-sales-representative",
+          "url_hash": "f3d703e16eebda4ba75ad53e674b29db6e9fe09067ebecb3d68837b5c74d6cbe",
+          "title": "Junior Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:32.560Z"
         }
       ]
     }
