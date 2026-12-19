@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7280,
+      "next_id": 7281,
       "links": [
         {
           "id": 1,
@@ -110480,6 +110480,16 @@
           "title": "Philips Holland Shaver - Original",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:40.080Z"
+        },
+        {
+          "id": 7280,
+          "code": "7280",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/tools-accessories/pro-remington-extreme-professional-hairdryer-BaR1Z3kW76lPpF281V9BPM8w.html",
+          "url_hash": "322813752b54329e95a550baa89b539788516fbe471b294a0dbdc04951def73c",
+          "title": "Pro Remington Extreme Professional Hairdryer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:40.505Z"
         }
       ]
     }
