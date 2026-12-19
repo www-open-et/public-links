@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 782,
+      "next_id": 783,
       "links": [
         {
           "id": 1,
@@ -45500,6 +45500,16 @@
           "title": "TERMS OF REFERENCE FOR Development of an HDP Nexus Operational Guideline and Delivery of Leadership ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:42.557Z"
+        },
+        {
+          "id": 782,
+          "code": "0782",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/1K2goQ7omM-bid-announcement-of-external-audit-firmsre-advertisement",
+          "url_hash": "e62d04fe1325b5ea31c25338129fd6efc8144eb0a8d255a1abaeafeac472689d",
+          "title": "Bid Announcement of External Audit Firms(Re-Advertisement)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:42.771Z"
         }
       ]
     }
