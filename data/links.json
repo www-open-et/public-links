@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 410,
+      "next_id": 411,
       "links": [
         {
           "id": 1,
@@ -41780,6 +41780,16 @@
           "title": "Engineering Corporation of Oromia (ECO) – 5 Job Vacancies | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:38.318Z"
+        },
+        {
+          "id": 410,
+          "code": "0410",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/engineering-corporation-of-oromia-job-vacancies-2026-5-positions-11-vacancies-7129867b",
+          "url_hash": "dc46611c900415b0b6446176ff33a2cd66d1aa06c2a4e54927b67970df9c8624",
+          "title": "Engineering Corporation of Oromia Job Vacancies 2026 (5 Positions – 11 Vacancies)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:38.593Z"
         }
       ]
     }
