@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3957,
+      "next_id": 3958,
       "links": [
         {
           "id": 1,
@@ -77250,6 +77250,16 @@
           "title": "Hdmi to Hdmi Cable",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:57.037Z"
+        },
+        {
+          "id": 3957,
+          "code": "3957",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/accessories-and-supplies-for-electronics/hongli-14500-lithium-ion-rechargeable-batteries-l7ngNZuVeRr6xnDAqFtqM2av.html",
+          "url_hash": "9fc167d922385478caf83c73dace155cf72e77be17665a182b6bcc18787a3aad",
+          "title": "Hongli 14500 Lithium-Ion Rechargeable Batteries",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:57.335Z"
         }
       ]
     }
