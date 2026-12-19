@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7017,
+      "next_id": 7018,
       "links": [
         {
           "id": 1,
@@ -107850,6 +107850,16 @@
           "title": "Excavator. Doosan.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:42.214Z"
+        },
+        {
+          "id": 7017,
+          "code": "7017",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/heavy-equipments-machinery/loader-xmg-1n4TLjSyHKts6ANlDFAEcx0D.html",
+          "url_hash": "0787d297965bfbbd2d16c51a3abe601d3062bb9c75878ed53529e09623cde7e8",
+          "title": "Loader. XMG",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:42.747Z"
         }
       ]
     }
