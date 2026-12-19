@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2877,
+      "next_id": 2878,
       "links": [
         {
           "id": 1,
@@ -66450,6 +66450,16 @@
           "title": "Quality Assurance Supervisor - Yekatit Paper Converting PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:36.619Z"
+        },
+        {
+          "id": 2877,
+          "code": "2877",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qtXe4ykYgE-customer-service-officer-i-for-batu-branch-ziway",
+          "url_hash": "9ba5d36a011f0fba0caf547059c3f1a83a9720b611967849986ff5d3f5a4478e",
+          "title": "Customer Service Officer I for Batu  Branch (Ziway)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:36.916Z"
         }
       ]
     }
