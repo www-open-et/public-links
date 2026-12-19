@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1230,
+      "next_id": 1231,
       "links": [
         {
           "id": 1,
@@ -49980,6 +49980,16 @@
           "title": "Business Advisor Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:08.333Z"
+        },
+        {
+          "id": 1230,
+          "code": "1230",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/C9PxXeeBTl-technician-facility-maintenance-job-details",
+          "url_hash": "0710b836c664c81aa9128f96939305c0340a3764c299fabcb30b6e9afa4c48b7",
+          "title": "Technician – Facility Maintenance Job details",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:08.534Z"
         }
       ]
     }
