@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3628,
+      "next_id": 3629,
       "links": [
         {
           "id": 1,
@@ -73960,6 +73960,16 @@
           "title": "Candel Smart Girls",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:16.766Z"
+        },
+        {
+          "id": 3628,
+          "code": "3628",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/coco-channel-8gp9V0JvL7rcVPh4f7ONU4Ee.html",
+          "url_hash": "88215d231c718104cba5cfb3e2eec46e189f5c99d645714ca823b06bf75758f5",
+          "title": "Coco Channel",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:17.051Z"
         }
       ]
     }
