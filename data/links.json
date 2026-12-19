@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5331,
+      "next_id": 5332,
       "links": [
         {
           "id": 1,
@@ -90990,6 +90990,16 @@
           "title": "ቦሌ አትላስ ከባለ 1 መኝታ እስከ ባለ 3 መኝታ አፓርትመንት እየሸጥን እንገኛለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:23.319Z"
+        },
+        {
+          "id": 5331,
+          "code": "5331",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/bolee-bulebulaa-baala-2manyetaa-105kaaree-3t9Q1Nos8xpflbtSHoMq0QxJ.html",
+          "url_hash": "e3c0cd36b090c6e8cb24b4cb570d7633d06a2b61e24f4f972bde279fe3695140",
+          "title": "ቦሌ ቡልቡላ ባለ 2መኝታ 105ካሬ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:23.707Z"
         }
       ]
     }
