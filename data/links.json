@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6045,
+      "next_id": 6046,
       "links": [
         {
           "id": 1,
@@ -98130,6 +98130,16 @@
           "title": "Barok Cleaning Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:25.394Z"
+        },
+        {
+          "id": 6045,
+          "code": "6045",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/clothing/deriya-indian-2WhnrI3yfzkIqQIZoLdPwmFE.html",
+          "url_hash": "bfbdf0d846b9432527791cfa28441b4d916fe7c1adac604da540fccfa550c195",
+          "title": "Deriya (Indian)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:25.780Z"
         }
       ]
     }
