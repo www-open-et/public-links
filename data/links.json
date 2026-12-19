@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5336,
+      "next_id": 5337,
       "links": [
         {
           "id": 1,
@@ -91040,6 +91040,16 @@
           "title": "ቦሌ መድሃኒያለም ዋና አስፓልት ላይ 94 ካሬ ባለ 2 መኝታ 2 መታጠቢያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:25.132Z"
+        },
+        {
+          "id": 5336,
+          "code": "5336",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/bolee-walo-safare-ba3-ware-yamirakabu-baala-3-manyetaa-apaaretemanete-beetoce-3-manyetaa-201-kaaree-yasaraatanyaa-yaalawe-3OVVeygEOmoHPzvkOtVrPQbe.html",
+          "url_hash": "3b7cec4e9bc5e08909102f6ab96abf2590962b31e3bf619128b4aedb324113e6",
+          "title": "ቦሌ ወሎ ሰፈር በ3 ወር የሚረከቡ ባለ 3 መኝታ አፓርትመንት ቤቶች 3 መኝታ 201 ካሬ የሰራተኛ ያለው",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:25.554Z"
         }
       ]
     }
