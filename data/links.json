@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1358,
+      "next_id": 1359,
       "links": [
         {
           "id": 1,
@@ -51260,6 +51260,16 @@
           "title": "Payroll Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:34.039Z"
+        },
+        {
+          "id": 1358,
+          "code": "1358",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/FTDP41XYld-fcsp-coordinator-jimma",
+          "url_hash": "e366bccc8f970dea9363f2fa2d537847a36df6a0991b2fc6eac335c8c6877f45",
+          "title": "FCSP Coordinator (Jimma)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:34.247Z"
         }
       ]
     }
