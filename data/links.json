@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6332,
+      "next_id": 6333,
       "links": [
         {
           "id": 1,
@@ -101000,6 +101000,16 @@
           "title": "Home Tutor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:28.483Z"
+        },
+        {
+          "id": 6332,
+          "code": "6332",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/other-services/enaate-megebe-zegejete-wZmxoysit21Qpk6jJg4sXPUU.html",
+          "url_hash": "32fa696b0bf4d5d66a63d3f04a0f72b0e1b036c64df720f35629aa610732d036",
+          "title": "እናት ምግብ ዝግጅት",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:29.019Z"
         }
       ]
     }
