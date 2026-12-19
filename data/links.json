@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2577,
+      "next_id": 2578,
       "links": [
         {
           "id": 1,
@@ -63450,6 +63450,16 @@
           "title": "IT Audit Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:18.329Z"
+        },
+        {
+          "id": 2577,
+          "code": "2577",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/k1BOgCFDgv-deputy-general-manager-business-support-services",
+          "url_hash": "332ab01ce6ed388a72252ad41030d970fdf530f940e8d0d361847f8292f41544",
+          "title": "Deputy General Manager, Business & Support Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:18.562Z"
         }
       ]
     }
