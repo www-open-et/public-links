@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6214,
+      "next_id": 6215,
       "links": [
         {
           "id": 1,
@@ -99820,6 +99820,16 @@
           "title": "CCTV Camera Technichian",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:37.229Z"
+        },
+        {
+          "id": 6214,
+          "code": "6214",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/tools-accessories/orginal-vape-zy9nIjTFM3O6zJ6qCLexRfEZ.html",
+          "url_hash": "e01bf7bfff872a8c68acd3c0004111361cf900b0300452e0e6e233da107eb142",
+          "title": "Orginal Vape",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:37.602Z"
         }
       ]
     }
