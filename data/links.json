@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6698,
+      "next_id": 6699,
       "links": [
         {
           "id": 1,
@@ -104660,6 +104660,16 @@
           "title": "Seland Marketing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:20.562Z"
+        },
+        {
+          "id": 6698,
+          "code": "6698",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/south-west-shewa/classes-and-courses/economia-class-39ZjsYqTs7yrPkogUmFTFto4.html",
+          "url_hash": "2cedeb9f3137b185da5ced9ed1539969d3d4ff16847a242b40dc2a0ef1ab7feb",
+          "title": "Economia Class",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:20.978Z"
         }
       ]
     }
