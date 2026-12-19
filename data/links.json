@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 853,
+      "next_id": 854,
       "links": [
         {
           "id": 1,
@@ -46210,6 +46210,16 @@
           "title": "Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:55.534Z"
+        },
+        {
+          "id": 853,
+          "code": "0853",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/3C7oFnRNXK-risk-and-compliance-officer",
+          "url_hash": "7076a1d04d009baba2a16b17932f5758b1306625e84e9cdbfe446d99e08fe3fd",
+          "title": "Risk and Compliance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:55.736Z"
         }
       ]
     }
