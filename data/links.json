@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1719,
+      "next_id": 1720,
       "links": [
         {
           "id": 1,
@@ -54870,6 +54870,16 @@
           "title": "Warehouse Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:55.216Z"
+        },
+        {
+          "id": 1719,
+          "code": "1719",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/OqFzLVpyqs-plant-distribution-coordinator-pdc",
+          "url_hash": "b4abc631716d4b6ff6bf08222e143781183dd35670c290417d8457c5271e2f51",
+          "title": "Plant Distribution Coordinator /PDC/",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:55.419Z"
         }
       ]
     }
