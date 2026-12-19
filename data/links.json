@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4712,
+      "next_id": 4713,
       "links": [
         {
           "id": 1,
@@ -84800,6 +84800,16 @@
           "title": "Office Space for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:18.439Z"
+        },
+        {
+          "id": 4712,
+          "code": "4712",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/office-space-spNJdGxHm5UlLG6wEpFwjTkf.html",
+          "url_hash": "2e398c05bc91a9f2d66669fbedf95887d3a56b5dde3760dcc8d9b9a072c64562",
+          "title": "Office Space",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:18.775Z"
         }
       ]
     }
