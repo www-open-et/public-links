@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7260,
+      "next_id": 7261,
       "links": [
         {
           "id": 1,
@@ -110280,6 +110280,16 @@
           "title": "Creatine Monohydrate 50 Serving (Applied Nutrition Brand )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:30.638Z"
+        },
+        {
+          "id": 7260,
+          "code": "7260",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/supplements/kevin-leveron-black-line-anabolic-creatine-monohydrate-xy4n5RHEo0adsH2P5WOrLVRG.html",
+          "url_hash": "640b2c1028b02285dec136aec93140278ad865fdb856f7b74250365cd444911c",
+          "title": "Kevin Leveron Black Line Anabolic Creatine Monohydrate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:31.162Z"
         }
       ]
     }
