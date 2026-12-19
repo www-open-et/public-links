@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2748,
+      "next_id": 2749,
       "links": [
         {
           "id": 1,
@@ -65160,6 +65160,16 @@
           "title": "Senior General Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:00.859Z"
+        },
+        {
+          "id": 2748,
+          "code": "2748",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/nxdU12LKYn-human-resource-officer",
+          "url_hash": "bb760138503be270382b00c5364c61a797cc7f710cde6b9af282b498974f9e7c",
+          "title": "Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:01.092Z"
         }
       ]
     }
