@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2099,
+      "next_id": 2100,
       "links": [
         {
           "id": 1,
@@ -58670,6 +58670,16 @@
           "title": "Tsehai Young Leaders Fellowship — Paid",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:19.188Z"
+        },
+        {
+          "id": 2099,
+          "code": "2099",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Ykv2m2d6JV-cfm-safeguarding-officer",
+          "url_hash": "cd1c99364463198dcfbce349dd05061a2a0a4e80325b5a36505beea4814fcdc2",
+          "title": "CFM & Safeguarding Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:19.425Z"
         }
       ]
     }
