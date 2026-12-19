@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4929,
+      "next_id": 4930,
       "links": [
         {
           "id": 1,
@@ -86970,6 +86970,16 @@
           "title": "Nova Paystra",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:39.471Z"
+        },
+        {
+          "id": 4929,
+          "code": "4929",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hair-beauty/orginal-minoxidil-free-delivery-brRQAKSlKpnma2y7jXdcvnBr.html",
+          "url_hash": "eb89da5547db50426be8d3541c9d55e4a2a82ede63d0672312cfb641ab55411c",
+          "title": "Orginal Minoxidil + Free Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:39.838Z"
         }
       ]
     }
