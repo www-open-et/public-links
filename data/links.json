@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4803,
+      "next_id": 4804,
       "links": [
         {
           "id": 1,
@@ -85710,6 +85710,16 @@
           "title": "New Laptop HP ZBook Studio 16GB Intel Core i9 SSD 1T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:51.496Z"
+        },
+        {
+          "id": 4803,
+          "code": "4803",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-huawei-matebook-16s-16gb-intel-core-i5-ssd-1t-jTogyL9ZISJFtRNnMKrLI85q.html",
+          "url_hash": "4d134340448f1a9ad10640f94a72ea2fea3541be0510fab65be350931d1cc37a",
+          "title": "New Laptop Huawei MateBook 16s 16GB Intel Core I5 SSD 1T",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:51.917Z"
         }
       ]
     }
