@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5731,
+      "next_id": 5732,
       "links": [
         {
           "id": 1,
@@ -94990,6 +94990,16 @@
           "title": "3 Layer Stainless Still Moveable Cart.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:06.518Z"
+        },
+        {
+          "id": 5731,
+          "code": "5731",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/storage-organization/3-layers-metal-rolling-cart-5WjDHravtq1PGyTXDcf4nxQJ.html",
+          "url_hash": "24e3f7c9f87c38e47ca014cacf0dc055b31aa3ff6b8761a9621ce1bf4afdc66a",
+          "title": "3 Layers Metal Rolling Cart",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:06.947Z"
         }
       ]
     }
