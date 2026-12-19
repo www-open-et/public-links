@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5894,
+      "next_id": 5895,
       "links": [
         {
           "id": 1,
@@ -96620,6 +96620,16 @@
           "title": "Eminigtek 42 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:21.730Z"
+        },
+        {
+          "id": 5894,
+          "code": "5894",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/epson-eb-x31-projector-a3uOTCZ9uv3YYbHFUN9JE1iO.html",
+          "url_hash": "d291e560a4094de6b5c440dfa7ca614999c7a14a2cb365098b0eaa319881f995",
+          "title": "Epson Eb X31 Projector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:22.188Z"
         }
       ]
     }
