@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2574,
+      "next_id": 2575,
       "links": [
         {
           "id": 1,
@@ -63420,6 +63420,16 @@
           "title": "FINANCE AND HR ASSISTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:17.574Z"
+        },
+        {
+          "id": 2574,
+          "code": "2574",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/jy1xZkSD35-call-for-consultancy-services",
+          "url_hash": "63def6fcc76ba1f9c60d90518b08a5ea4e2fa6eec546e5db2215065fee12fad0",
+          "title": "CALL FOR CONSULTANCY SERVICES",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:17.843Z"
         }
       ]
     }
