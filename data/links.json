@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4103,
+      "next_id": 4104,
       "links": [
         {
           "id": 1,
@@ -78710,6 +78710,16 @@
           "title": "Total Tool Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:42.707Z"
+        },
+        {
+          "id": 4103,
+          "code": "4103",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/headphones/crown-cmgh101t-headphones-aPuRbqUzYuZhOXJLbi38Xsre.html",
+          "url_hash": "943a6fc302259f8a57a6f480135d688ba48ae37f2afa4bd9a709f4814b8938a6",
+          "title": "Crown Cmgh101t Headphones",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:43.041Z"
         }
       ]
     }
