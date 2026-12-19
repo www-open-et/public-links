@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1416,
+      "next_id": 1417,
       "links": [
         {
           "id": 1,
@@ -51840,6 +51840,16 @@
           "title": "Clinical Program Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:46.118Z"
+        },
+        {
+          "id": 1416,
+          "code": "1416",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/H4QOzeebz0-quality-inspector",
+          "url_hash": "7351d1904bc4498c64908f68c16a8c0fc6efaaf42f38df75bf677eb0b8dfc8c2",
+          "title": "Quality Inspector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:46.345Z"
         }
       ]
     }
