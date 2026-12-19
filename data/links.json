@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2548,
+      "next_id": 2549,
       "links": [
         {
           "id": 1,
@@ -63160,6 +63160,16 @@
           "title": "Junior Logistics Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:11.113Z"
+        },
+        {
+          "id": 2548,
+          "code": "2548",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/jIcRqQCytZ-quality-assurance-manager",
+          "url_hash": "fd8e258995a096edd807410ac8076715c950aa6e63b33c828b1c5e38d9cecb58",
+          "title": "Quality Assurance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:11.331Z"
         }
       ]
     }
