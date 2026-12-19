@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3782,
+      "next_id": 3783,
       "links": [
         {
           "id": 1,
@@ -75500,6 +75500,16 @@
           "title": "Crocs Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:04.103Z"
+        },
+        {
+          "id": 3782,
+          "code": "3782",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/shoes/new-balance-5V2oezSFfrqb6S0XfBUb5VrJ.html",
+          "url_hash": "7a7a537af99845fc9c33bb78125e15ac18ec8587a2f648d1035da7c282cff292",
+          "title": "New Balance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:04.433Z"
         }
       ]
     }
