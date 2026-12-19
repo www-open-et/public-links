@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5212,
+      "next_id": 5213,
       "links": [
         {
           "id": 1,
@@ -89800,6 +89800,16 @@
           "title": "HANDAIYAN ( 12 Different Colors)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:37.224Z"
+        },
+        {
+          "id": 5212,
+          "code": "5212",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/hello-kitty-makeup-brush-95cen06gPcI0o4sqUhjqZGJi.html",
+          "url_hash": "0138af72fa8e511b5a5c2535a389cfb3cfd090ffd32c704bfdd19153bc53ee57",
+          "title": "Hello Kitty Makeup Brush",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:37.589Z"
         }
       ]
     }
