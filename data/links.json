@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5787,
+      "next_id": 5788,
       "links": [
         {
           "id": 1,
@@ -95550,6 +95550,16 @@
           "title": "The Best Creatine Monohydrate( Micronized ) 50 Serving",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:30.010Z"
+        },
+        {
+          "id": 5787,
+          "code": "5787",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/whey-advanced-protein-2kg-67-serving-qaVhw0gxQl3zARSqbJPxzYeZ.html",
+          "url_hash": "ac03f54390aa11cb8c92d6df6c67de0fa465cf68a79320ccbca8b8288947391a",
+          "title": "Whey Advanced Protein 2kg 67 Serving",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:30.373Z"
         }
       ]
     }
