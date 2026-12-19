@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5281,
+      "next_id": 5282,
       "links": [
         {
           "id": 1,
@@ -90490,6 +90490,16 @@
           "title": "Apple iPhone 15 Pro Max 256 GB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:03.621Z"
+        },
+        {
+          "id": 5281,
+          "code": "5281",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/apple-iphone-15-pro-max-256-gb-blue-gsjaBjhcCJbJnHKCmKRbky4g.html",
+          "url_hash": "474f768b1cb1989e351e7bb5b8fdc4e60cc068863b99df4b89121133df435f12",
+          "title": "Apple iPhone 15 Pro Max 256 GB Blue",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:04.027Z"
         }
       ]
     }
