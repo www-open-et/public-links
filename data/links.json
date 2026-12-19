@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2951,
+      "next_id": 2952,
       "links": [
         {
           "id": 1,
@@ -67190,6 +67190,16 @@
           "title": "Commercial Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:56.598Z"
+        },
+        {
+          "id": 2951,
+          "code": "2951",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/sPpCFd3jp9-human-resource-officer",
+          "url_hash": "f7a468b1dbdd88f48333103786e706e17d6ffdd8c8400c36f53cc216d2cd332f",
+          "title": "Human Resource officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:56.852Z"
         }
       ]
     }
