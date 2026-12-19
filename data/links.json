@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5756,
+      "next_id": 5757,
       "links": [
         {
           "id": 1,
@@ -95240,6 +95240,16 @@
           "title": "Honeywell - Orbit Hf680 2d Hands-free Barcode Scanner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:16.498Z"
+        },
+        {
+          "id": 5756,
+          "code": "5756",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/store-equipments/star-desiccator-horizontal-sicco-mGYtuG5YAJCZzuXzh4K7Tahy.html",
+          "url_hash": "5f73d599d68d58e651ede2fa706be356384d1a5aa09c96b22890a1072fbf9b9b",
+          "title": "Star-Desiccator Horizontal SICCO",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:16.954Z"
         }
       ]
     }
