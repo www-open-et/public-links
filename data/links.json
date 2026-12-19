@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6044,
+      "next_id": 6045,
       "links": [
         {
           "id": 1,
@@ -98120,6 +98120,16 @@
           "title": "Home Tutorial የቤት ለቤት አስጠኚ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:24.993Z"
+        },
+        {
+          "id": 6044,
+          "code": "6044",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/cleaning-services/barok-cleaning-service-frtzGlN7b4DKs7yJZhUZ8zww.html",
+          "url_hash": "9b3a99954e23a55b71f43459ce52a924e11798f5eab99d97f426897e2c44ad7d",
+          "title": "Barok Cleaning Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:25.394Z"
         }
       ]
     }
