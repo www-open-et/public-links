@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 500,
+      "next_id": 501,
       "links": [
         {
           "id": 1,
@@ -42680,6 +42680,16 @@
           "title": "IYCF-E Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:53.202Z"
+        },
+        {
+          "id": 500,
+          "code": "0500",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/junior-accountant-16ff958c",
+          "url_hash": "12d5313ddc748449f735a3f6c5d79a01fb88bb60af586e25951bfab69580231a",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:53.363Z"
         }
       ]
     }
