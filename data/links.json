@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 925,
+      "next_id": 926,
       "links": [
         {
           "id": 1,
@@ -46930,6 +46930,16 @@
           "title": "Marketing and Branding Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:09.608Z"
+        },
+        {
+          "id": 925,
+          "code": "0925",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4mYtGycmIh-graphic-designer-brand-marketing-communications-tecno-ethiopia",
+          "url_hash": "9351f03c2447694f3a31005cdfb69706a87ec7896bfb6b0267dcad1aafa97c0e",
+          "title": "Graphic Designer – Brand & Marketing Communications (TECNO Ethiopia)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:09.805Z"
         }
       ]
     }
