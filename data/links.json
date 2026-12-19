@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2084,
+      "next_id": 2085,
       "links": [
         {
           "id": 1,
@@ -58520,6 +58520,16 @@
           "title": "PROCUREMENT REFERENCE NUMBER: WVIE/SCM/0025/27 Invitation to Bid for Provision of endline evaluation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:15.770Z"
+        },
+        {
+          "id": 2084,
+          "code": "2084",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/YR2NQHJjZ1-tor-consultancy-service-for-the-evaluation-of-the-facility-based-and-outreach-public-health-project",
+          "url_hash": "89c1ddbec65cc8e606286158550bf3aa4a89a39b2db3cbcf28aa350690a82ea6",
+          "title": "(TOR) Consultancy Service for the Evaluation of the Facility-Based and Outreach Public Health Projec",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:15.975Z"
         }
       ]
     }
