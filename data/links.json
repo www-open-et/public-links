@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6602,
+      "next_id": 6603,
       "links": [
         {
           "id": 1,
@@ -103700,6 +103700,16 @@
           "title": "Black Bulk Ink 1 Liter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:28.899Z"
+        },
+        {
+          "id": 6602,
+          "code": "6602",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/printing-services/islamic-wall-art-fTA2hi14Aw4xcgvcVkJMMbDz.html",
+          "url_hash": "bd51475c7087a5826ec4d42adb4038fc8ac071fed6cd2a379b1dd2beb78dfd95",
+          "title": "Islamic Wall Art",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:29.260Z"
         }
       ]
     }
