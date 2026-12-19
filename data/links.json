@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4215,
+      "next_id": 4216,
       "links": [
         {
           "id": 1,
@@ -79830,6 +79830,16 @@
           "title": "Flash Stamp Making Kit Alen Yidewulu",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:18.955Z"
+        },
+        {
+          "id": 4215,
+          "code": "4215",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/hudi-laaye-hetemate-enesaraane-7CztOQ3iQphBnyOPbMLoukUJ.html",
+          "url_hash": "fbd96145d2fb3c3e9bd1b4be44bab1bfd7ca5244daaf2828ccc04b70a1644877",
+          "title": "ሁዲ ላይ ህትመት እንሰራን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:19.309Z"
         }
       ]
     }
