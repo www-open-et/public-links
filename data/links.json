@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5205,
+      "next_id": 5206,
       "links": [
         {
           "id": 1,
@@ -89730,6 +89730,16 @@
           "title": "E.L.F. Camo Liquid Blush",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:34.577Z"
+        },
+        {
+          "id": 5205,
+          "code": "5205",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/e-l-f-halo-glow-beauty-wand-blush-g0EC9cLBG6kLuSUFpLfCbS84.html",
+          "url_hash": "83a01bc2d9647d5f19e8665a65ee2e1a9a24bae7afcd6a3e1b8de792baadcdcb",
+          "title": "E.L.F. Halo Glow Beauty Wand Blush",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:34.911Z"
         }
       ]
     }
