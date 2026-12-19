@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 448,
+      "next_id": 449,
       "links": [
         {
           "id": 1,
@@ -42160,6 +42160,16 @@
           "title": "Finance Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:44.625Z"
+        },
+        {
+          "id": 448,
+          "code": "0448",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/finance-officer-1e52f290",
+          "url_hash": "728e89984a3f5dfe99992157966717ac3178fd89612e57861738e99668b1d338",
+          "title": "Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:44.775Z"
         }
       ]
     }
