@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2660,
+      "next_id": 2661,
       "links": [
         {
           "id": 1,
@@ -64280,6 +64280,16 @@
           "title": "Plastic Manufacturing Assistant Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:38.952Z"
+        },
+        {
+          "id": 2660,
+          "code": "2660",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/llyuDusuqI-export-logistics-officer",
+          "url_hash": "d1d12ff56b09eada3ba2eb0f369f26be1a98a59e12127141f3e5845c9c8e858c",
+          "title": "EXPORT LOGISTICS OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:39.154Z"
         }
       ]
     }
