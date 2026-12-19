@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1960,
+      "next_id": 1961,
       "links": [
         {
           "id": 1,
@@ -57280,6 +57280,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:47.902Z"
+        },
+        {
+          "id": 1960,
+          "code": "1960",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/VOUs1eRh1A-software-engineer-ai-edtech-solutions",
+          "url_hash": "d9df5b446c607699a62af0f5cc933e3a87866974d167d6304a04eba41ac7809b",
+          "title": "Software Engineer (AI & EdTech Solutions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:48.111Z"
         }
       ]
     }
