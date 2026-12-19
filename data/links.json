@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2223,
+      "next_id": 2224,
       "links": [
         {
           "id": 1,
@@ -59910,6 +59910,16 @@
           "title": "Senior Marketing and Tender Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:51.676Z"
+        },
+        {
+          "id": 2223,
+          "code": "2223",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/biDXx9Kq9f-it-system-support-executive",
+          "url_hash": "1d1d7714c3bb3474fb8a37cc1358a3ce7c2d4890b1a4578228517df1cf63741b",
+          "title": "IT System Support Executive",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:51.893Z"
         }
       ]
     }
