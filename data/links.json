@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2310,
+      "next_id": 2311,
       "links": [
         {
           "id": 1,
@@ -60780,6 +60780,16 @@
           "title": "Manager, Business Development and Resource Mobilization",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:12.550Z"
+        },
+        {
+          "id": 2310,
+          "code": "2310",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/dhB5W65gh6-hr-officer",
+          "url_hash": "ec7442384c9815beff11dba0c2da07b7875997f4517c7cc5d0f728c79f26dc9b",
+          "title": "HR Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:12.782Z"
         }
       ]
     }
