@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6676,
+      "next_id": 6677,
       "links": [
         {
           "id": 1,
@@ -104440,6 +104440,16 @@
           "title": "Physicist.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:10.970Z"
+        },
+        {
+          "id": 6676,
+          "code": "6676",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nuer/teaching-cvs/buyers-products-dFLk3g1EQp3g4LQWBuFm8PL1.html",
+          "url_hash": "6f3c1b1cb3c03735775ec5008d4b94d3e1c774bf74dabd058de1e80ffc8530b3",
+          "title": "Buyers Products",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:11.414Z"
         }
       ]
     }
