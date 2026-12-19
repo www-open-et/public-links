@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 514,
+      "next_id": 515,
       "links": [
         {
           "id": 1,
@@ -42820,6 +42820,16 @@
           "title": "Junior Officers – Ethiopian Capital Market Authority (25 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:55.594Z"
+        },
+        {
+          "id": 514,
+          "code": "0514",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/junior-sales-officer-caf504c5",
+          "url_hash": "1be0cd89cbaf78f1b06b41720c9dceeffecc7fee75f4904305cee08f7611cf97",
+          "title": "Junior Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:55.758Z"
         }
       ]
     }
