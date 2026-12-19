@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5712,
+      "next_id": 5713,
       "links": [
         {
           "id": 1,
@@ -94800,6 +94800,16 @@
           "title": "Pull Up Bar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:58.138Z"
+        },
+        {
+          "id": 5712,
+          "code": "5712",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/sports-bicycles-and-fitness/teeth-protection-626Erh40xWp16Am8X24TBcOM.html",
+          "url_hash": "1e6cc5691879ea659565f1e0988b2668a3c8ac4f198cb606177f578aafd0cc63",
+          "title": "Teeth Protection",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:58.494Z"
         }
       ]
     }
