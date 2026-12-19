@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7046,
+      "next_id": 7047,
       "links": [
         {
           "id": 1,
@@ -108140,6 +108140,16 @@
           "title": "3bdrm Apartment in Cmc(Safari School, Yeka for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:55.814Z"
+        },
+        {
+          "id": 7046,
+          "code": "7046",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/houses-apartments-for-sale/3bdrm-apartment-in-eedi-raaleeseteete-yeka-for-sale-l97piDEtp9TBSbxnXGDfkuqT.html",
+          "url_hash": "971cd9e93ed597746f1e571c2ac389eb8d28cece0a7881d45c967e5d427e73b0",
+          "title": "3bdrm Apartment in ኤዲ ራልእስቴት, Yeka for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:56.303Z"
         }
       ]
     }
