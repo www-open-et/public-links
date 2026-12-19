@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7557,
+      "next_id": 7558,
       "links": [
         {
           "id": 1,
@@ -113250,6 +113250,16 @@
           "title": "Internship 133/2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:52.669Z"
+        },
+        {
+          "id": 7557,
+          "code": "7557",
+          "business": "yayehutmarket",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/?job=receptionist-giz-minaye-office-addis-ababa-118-2026-460d806927b8",
+          "url_hash": "372b25bb2316186d300a19f8132e0bcafba72405fca8e508ca97f324c0af0f96",
+          "title": "Receptionist-GIZ Minaye Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:53.188Z"
         }
       ]
     }
