@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3297,
+      "next_id": 3298,
       "links": [
         {
           "id": 1,
@@ -70650,6 +70650,16 @@
           "title": "Qualitative interviewer and analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:40.932Z"
+        },
+        {
+          "id": 3297,
+          "code": "3297",
+          "business": "yayehutmarket",
+          "url": "https://forms.cloud.microsoft/r/V08Yc4QLwr",
+          "url_hash": "360767b0c02f0cd08a784098f783dd0a0b5165d4f6787e15c2d9451a87891b27",
+          "title": "Logistics & Procurement Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:41.192Z"
         }
       ]
     }
