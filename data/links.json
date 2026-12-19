@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6094,
+      "next_id": 6095,
       "links": [
         {
           "id": 1,
@@ -98620,6 +98620,16 @@
           "title": "PQWT- S300 Automatic Mapping Water Detector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:46.536Z"
+        },
+        {
+          "id": 6094,
+          "code": "6094",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/measuring-and-layout-tools/pqwt-tc150-automatic-underground-water-detector-150m-borehole-5PTkRwDMMmkzVnaPu6cF5Qoq.html",
+          "url_hash": "7996c2df066e1c296805166c189ead56e7f9bafe3919f0b0789ccda205bef0df",
+          "title": "PQWT Tc150 Automatic Underground Water Detector | 150m Borehole",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:46.918Z"
         }
       ]
     }
