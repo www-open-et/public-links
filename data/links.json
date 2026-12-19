@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7029,
+      "next_id": 7030,
       "links": [
         {
           "id": 1,
@@ -107970,6 +107970,16 @@
           "title": "Kumtel Room Heater",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:47.484Z"
+        },
+        {
+          "id": 7029,
+          "code": "7029",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/lint-remover-fUGRdK6hf1lwxoaGK0MnY8kT.html",
+          "url_hash": "302116cd5a78fae4e337d0a4a1f9b62a912a403fc1b11c143da8c238c8b19163",
+          "title": "Lint Remover",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:47.944Z"
         }
       ]
     }
