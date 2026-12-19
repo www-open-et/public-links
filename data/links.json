@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3411,
+      "next_id": 3412,
       "links": [
         {
           "id": 1,
@@ -71790,6 +71790,16 @@
           "title": "Manager, Enterprise Solutions and Applications",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:12.632Z"
+        },
+        {
+          "id": 3411,
+          "code": "3411",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/i8dArvacZ3BgLdJu8",
+          "url_hash": "0a95fa2048ece8dc2ebec6189ba7f6c2747667f02e09d9873d80b304d7f20b5e",
+          "title": "Architect",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:12.941Z"
         }
       ]
     }
