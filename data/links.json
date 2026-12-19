@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2867,
+      "next_id": 2868,
       "links": [
         {
           "id": 1,
@@ -66350,6 +66350,16 @@
           "title": "General Maintenance Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:33.860Z"
+        },
+        {
+          "id": 2867,
+          "code": "2867",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qevDQj99Tm-market-system-development-advisor",
+          "url_hash": "cfb569092656a4de3ec7b46fd0fff696304d4312dfeaf0f7bf2c8f33388617c8",
+          "title": "Market System Development Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:34.180Z"
         }
       ]
     }
