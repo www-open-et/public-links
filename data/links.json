@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4512,
+      "next_id": 4513,
       "links": [
         {
           "id": 1,
@@ -82800,6 +82800,16 @@
           "title": "BYD Yuan Up 2025",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:06.443Z"
+        },
+        {
+          "id": 4512,
+          "code": "4512",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/dongfeng-glory-2020-yellow-b3mlxASou8VvMKLeZ4UGKArl.html",
+          "url_hash": "a93e85347c9658bf6fc45d45320e9c8080204a26f2b891c0facd12b0c3e4731e",
+          "title": "Dongfeng Glory 2020 Yellow",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:06.778Z"
         }
       ]
     }
