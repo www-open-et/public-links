@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3722,
+      "next_id": 3723,
       "links": [
         {
           "id": 1,
@@ -74900,6 +74900,16 @@
           "title": "Delliciano Chocolet ደሊሲያኖ ቸኮሌት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:46.077Z"
+        },
+        {
+          "id": 3722,
+          "code": "3722",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/medical-equipment/ancle-brace-yaegere-madagafiyaa-laseberaate-enaa-lahemame-q2czAZMXywKXnI7iPI2ayMkH.html",
+          "url_hash": "cc5e84137200a3a3c3b2de02f46acbd1c1f08783698ce316565d8e531733d993",
+          "title": "Ancle Brace-የእግር መደገፊያ ለስብራት እና ለህመም",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:46.411Z"
         }
       ]
     }
