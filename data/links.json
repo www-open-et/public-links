@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6531,
+      "next_id": 6532,
       "links": [
         {
           "id": 1,
@@ -102990,6 +102990,16 @@
           "title": "Remedan Gift Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:57.483Z"
+        },
+        {
+          "id": 6531,
+          "code": "6531",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/jewellery-and-watches/simple-jewelry-gift-set-eTV6dOlHOy2DrSDMU5F2cMqI.html",
+          "url_hash": "ae2ead2858049c45cb79b61eeb5e3f431d3cb0ee5d956d4d60201fa07f2522df",
+          "title": "Simple Jewelry Gift Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:57.950Z"
         }
       ]
     }
