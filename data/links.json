@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7156,
+      "next_id": 7157,
       "links": [
         {
           "id": 1,
@@ -109240,6 +109240,16 @@
           "title": "20 Minute Dental White Rx Teeth Whitening Kit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:43.136Z"
+        },
+        {
+          "id": 7156,
+          "code": "7156",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/oral-care/20-minute-teeth-whitening-yFdnt4Lwvw4Oz3d8e64oTsf4.html",
+          "url_hash": "68c9b2ebc7f554380368f1d5dead7206476b5117513e3b307f442f81957b0be9",
+          "title": "20 Minute Teeth Whitening",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:43.563Z"
         }
       ]
     }
