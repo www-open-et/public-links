@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5153,
+      "next_id": 5154,
       "links": [
         {
           "id": 1,
@@ -89210,6 +89210,16 @@
           "title": "Water Dispenser",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:14.530Z"
+        },
+        {
+          "id": 5153,
+          "code": "5153",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/westpoint-4-door-frige-fmbcT2wgFDcpFCtduIMP4VKb.html",
+          "url_hash": "d795114d6a2527b104c448ec62b39a5ed3cc8d477ff40125963d1892802c5146",
+          "title": "Westpoint 4 Door Frige",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:14.978Z"
         }
       ]
     }
