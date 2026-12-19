@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3797,
+      "next_id": 3798,
       "links": [
         {
           "id": 1,
@@ -75650,6 +75650,16 @@
           "title": "Fixer,Writing(ፊክሰር)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:08.635Z"
+        },
+        {
+          "id": 3797,
+          "code": "3797",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/stationery/laminating-a7-id-laminating-uJ0ZhzsZyXFRFvhBHzZQEW4I.html",
+          "url_hash": "eb937f8fe0c8a6f5afc6a74570a108082f1570b01c05e0507a9e7d827eeef3af",
+          "title": "Laminating A7,Id Laminating",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:08.924Z"
         }
       ]
     }
