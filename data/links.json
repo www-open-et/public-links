@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4535,
+      "next_id": 4536,
       "links": [
         {
           "id": 1,
@@ -83030,6 +83030,16 @@
           "title": "Toyota Hilux 2020",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:14.090Z"
+        },
+        {
+          "id": 4535,
+          "code": "4535",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-hilux-2021-xqej33Gk8SlMtAWMu3ERbong.html",
+          "url_hash": "d6a196b7cabaa72e98ad8aef970db63f71ff8a370629ea54212db34563d41770",
+          "title": "Toyota Hilux 2021",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:14.384Z"
         }
       ]
     }
