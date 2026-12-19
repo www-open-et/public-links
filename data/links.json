@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6468,
+      "next_id": 6469,
       "links": [
         {
           "id": 1,
@@ -102360,6 +102360,16 @@
           "title": "Dargaceramic Workers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:29.896Z"
+        },
+        {
+          "id": 6468,
+          "code": "6468",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/customer-service-cvs/contact-center-advisor-frtYqjfq0Kfqz7ek5NlOLkxA.html",
+          "url_hash": "9239e89296fe4538a1b2a6cf971f88e57dd88a55d19b1d88fba93746cf95d5e8",
+          "title": "Contact Center Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:30.316Z"
         }
       ]
     }
