@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6386,
+      "next_id": 6387,
       "links": [
         {
           "id": 1,
@@ -101540,6 +101540,16 @@
           "title": "Signature Display, 65 Inch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:52.971Z"
+        },
+        {
+          "id": 6386,
+          "code": "6386",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/watches/casual-digital-watch-tOtGsaYQUO1jfogLt8418xdw.html",
+          "url_hash": "f1965e91e4d99fdd15a8bbe1b9f6c1621294ad068488a8458b33c59020847187",
+          "title": "Casual Digital Watch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:53.371Z"
         }
       ]
     }
