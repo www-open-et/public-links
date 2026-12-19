@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3688,
+      "next_id": 3689,
       "links": [
         {
           "id": 1,
@@ -74560,6 +74560,16 @@
           "title": "Grill Charcoal",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:35.675Z"
+        },
+        {
+          "id": 3688,
+          "code": "3688",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-and-dining/hobby-lobby-4-litter-food-chopper-electric-manual-8FgNQUcQB5zPW79uS3oU9ikQ.html",
+          "url_hash": "811dfd9e94015b87ff79f62556ea180d7abbbe34611fe8808606f5387d7d1915",
+          "title": "Hobby Lobby 4 Litter Food Chopper Electric Manual",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:36.050Z"
         }
       ]
     }
