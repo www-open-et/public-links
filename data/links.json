@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 36,
+      "next_id": 37,
       "links": [
         {
           "id": 1,
@@ -38040,6 +38040,16 @@
           "title": "Quantity Surveyor (Tender & Estimation)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:37.051Z"
+        },
+        {
+          "id": 36,
+          "code": "0036",
+          "business": "yayehutmarket",
+          "url": "https://ats.ethiojobs.net/",
+          "url_hash": "d5bc8518b5dbb41cb20fc57c7a110b6282e9029d88facb2b8a6a0f8fefe11c91",
+          "title": "Laboratory Equipment and Commodities Procurement Liaison Officer(CDC)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:37.193Z"
         }
       ]
     }
