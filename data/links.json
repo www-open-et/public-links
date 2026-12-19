@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4209,
+      "next_id": 4210,
       "links": [
         {
           "id": 1,
@@ -79770,6 +79770,16 @@
           "title": "አንፀባራቂ ላይ ህትመት እንሰራለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:16.904Z"
+        },
+        {
+          "id": 4209,
+          "code": "4209",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/automatic-titer-enseralen-3HhGPbatChjxGWHZiaaF9O9D.html",
+          "url_hash": "ee7d17090090fb241990688b918c4b0467829013451358d3e607ad1dc48a1b7e",
+          "title": "Automatic Titer Enseralen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:17.205Z"
         }
       ]
     }
