@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5152,
+      "next_id": 5153,
       "links": [
         {
           "id": 1,
@@ -89200,6 +89200,16 @@
           "title": "Victory One Door Frige",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:14.093Z"
+        },
+        {
+          "id": 5152,
+          "code": "5152",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/water-dispenser-7EUWnAJLU4dbDLuAtFitXuOF.html",
+          "url_hash": "8aaa90ac2fdd438dfa3af0cc66fb24e105ba8cb8511a9a9e6a9ed429280de2eb",
+          "title": "Water Dispenser",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:14.530Z"
         }
       ]
     }
