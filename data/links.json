@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7125,
+      "next_id": 7126,
       "links": [
         {
           "id": 1,
@@ -108930,6 +108930,16 @@
           "title": "Birthday Bouquet And Chocolate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:29.509Z"
+        },
+        {
+          "id": 7125,
+          "code": "7125",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/meals-and-drinks/yamane-maare-yemen-with-delivery-867EkDPaEoNUn92YStE1rqe5.html",
+          "url_hash": "d054f211516b3d02e08f8dfeccb2e961efb3204c848d7752af1e882a2242d35e",
+          "title": "የመን ማር Yemen With Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:29.969Z"
         }
       ]
     }
