@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2525,
+      "next_id": 2526,
       "links": [
         {
           "id": 1,
@@ -62930,6 +62930,16 @@
           "title": "Social Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:05.286Z"
+        },
+        {
+          "id": 2525,
+          "code": "2525",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/iqpNE6mxID-community-facilitator-social-worker-2-positions",
+          "url_hash": "7c588a79702cd0ea9b8b0227a81c8d81192dae2b1f52ebdd93428278ecacb100",
+          "title": "Community Facilitator / Social Worker (2 positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:05.498Z"
         }
       ]
     }
