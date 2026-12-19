@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 935,
+      "next_id": 936,
       "links": [
         {
           "id": 1,
@@ -47030,6 +47030,16 @@
           "title": "Pharmacy Technician - for Roster",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:11.438Z"
+        },
+        {
+          "id": 935,
+          "code": "0935",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/544ok2GOaW-senior-cybersecurity-engineer",
+          "url_hash": "8cb460a11f9255f1ce495010106a36207227a784e2a256d100d7ee257127e2c2",
+          "title": "Senior Cybersecurity Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:11.610Z"
         }
       ]
     }
