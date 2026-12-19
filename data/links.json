@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4229,
+      "next_id": 4230,
       "links": [
         {
           "id": 1,
@@ -79970,6 +79970,16 @@
           "title": "Water Bottle Hitmet and Printing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:23.877Z"
+        },
+        {
+          "id": 4229,
+          "code": "4229",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/yabaaje-maanethalethayaa-rivan-enesaraalane-BJOI8JzjEuX3siLX304zElbS.html",
+          "url_hash": "c02ea3a236f740752a40df363d252a5b6d26dd28014aca81df5c4cdf572ca733",
+          "title": "የባጅ ማንጠልጠያ (Rivan) እንሰራለን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:24.188Z"
         }
       ]
     }
