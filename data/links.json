@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6987,
+      "next_id": 6988,
       "links": [
         {
           "id": 1,
@@ -107550,6 +107550,16 @@
           "title": "New ጥራታቸውን የጠበቁ ቁምሳጥን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:29.418Z"
+        },
+        {
+          "id": 6987,
+          "code": "6987",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/omega-furniture-bed-cqqkO1mSr0ugwxLenezpWG.html",
+          "url_hash": "68b6203c23b71a915e91826af418f93445e6aa304044a38952e077b093c3b01f",
+          "title": "Omega Furniture Bed",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:29.825Z"
         }
       ]
     }
