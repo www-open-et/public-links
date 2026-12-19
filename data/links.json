@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4481,
+      "next_id": 4482,
       "links": [
         {
           "id": 1,
@@ -82490,6 +82490,16 @@
           "title": "Hyundai Starex 2021 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:56.089Z"
+        },
+        {
+          "id": 4481,
+          "code": "4481",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/mercedes-benz-sprinter-2008-white-iHMX8vIcaUqGX9809gz2QU4H.html",
+          "url_hash": "91fc75eecae1d86ad6a37d8c6b42f55b58896528d2f5c8a7b3bf35b1598fc7e3",
+          "title": "Mercedes-Benz Sprinter 2008 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:56.385Z"
         }
       ]
     }
