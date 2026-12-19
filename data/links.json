@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5687,
+      "next_id": 5688,
       "links": [
         {
           "id": 1,
@@ -94550,6 +94550,16 @@
           "title": "Original Haino Teko Watch 4 Pro (Curved Amoled + 3 Straps)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:47.962Z"
+        },
+        {
+          "id": 5687,
+          "code": "5687",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/samsung-galaxy-watch-4-leIIhzjkiPhLJZCbVDaOG8Td.html",
+          "url_hash": "89ac98659fde891b8d79b2cdc86ada2bd59e90807034c3c759205870edc500ec",
+          "title": "Samsung Galaxy Watch 4",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:48.342Z"
         }
       ]
     }
