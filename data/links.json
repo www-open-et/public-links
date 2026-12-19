@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6278,
+      "next_id": 6279,
       "links": [
         {
           "id": 1,
@@ -100460,6 +100460,16 @@
           "title": "Home Tutor Around Mexico",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:04.851Z"
+        },
+        {
+          "id": 6278,
+          "code": "6278",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/child-care-and-education-services/tutoring-serve-yamaasethanaate-agalegelote-lawPtF7N522BD83DzdCfjEeQ.html",
+          "url_hash": "8b5c40b477cc3960be841b8ca080611c67a5b578a3626cf31ec2ff3ca6a31ac2",
+          "title": "Tutoring Serve/የማስጠናት አገልግሎት",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:05.209Z"
         }
       ]
     }
