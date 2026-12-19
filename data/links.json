@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4219,
+      "next_id": 4220,
       "links": [
         {
           "id": 1,
@@ -79870,6 +79870,16 @@
           "title": "መፅሔት እንሰራለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:20.534Z"
+        },
+        {
+          "id": 4219,
+          "code": "4219",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/menu-enseralen-grSicZqj4irWzPmrboK9w9xe.html",
+          "url_hash": "128d6cbac0bd473a6133a374bdc26d5615730fae0f8874354b9bf87b03a6e150",
+          "title": "Menu Enseralen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:20.849Z"
         }
       ]
     }
