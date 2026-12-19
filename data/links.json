@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4178,
+      "next_id": 4179,
       "links": [
         {
           "id": 1,
@@ -79460,6 +79460,16 @@
           "title": "Hilander Pheriferal Pump 0.5hp",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:06.961Z"
+        },
+        {
+          "id": 4178,
+          "code": "4178",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/plumbing-and-water-supply/hilander-shebeko-pump-2hp-8g6vuIFmqA6HC6vAQdZ6PdeM.html",
+          "url_hash": "87bbde682e7d99a439824752220a970a9ff7cd009a3fab8648b8cb123445780c",
+          "title": "Hilander Shebeko Pump 2hp",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:07.240Z"
         }
       ]
     }
