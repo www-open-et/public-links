@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1098,
+      "next_id": 1099,
       "links": [
         {
           "id": 1,
@@ -48660,6 +48660,16 @@
           "title": "Researcher – PANDA Unit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:42.459Z"
+        },
+        {
+          "id": 1098,
+          "code": "1098",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8r1IU6EBv8-audit-manager",
+          "url_hash": "88902570f0640bd715b13ca286f678bbaf8183e1181a8c50855584d8167260b4",
+          "title": "AUDIT MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:42.658Z"
         }
       ]
     }
