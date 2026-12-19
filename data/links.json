@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5547,
+      "next_id": 5548,
       "links": [
         {
           "id": 1,
@@ -93150,6 +93150,16 @@
           "title": "ብራዘርውድስ የሶፋና የእንጨት ውጤቶች ስራ ለኮንዶሚነየምና ለኪራይ ቤት የሚሆኑ ኤ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:50.104Z"
+        },
+        {
+          "id": 5547,
+          "code": "5547",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/repair-services/dish-satellite-installation-bwu66c8ScGiYT5czsojygFmc.html",
+          "url_hash": "8ea603dff4b7ca4628d03aca46ba239813b724b785ecfa6bf0b1f17f1b4f7cdf",
+          "title": "Dish Satellite Installation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:50.506Z"
         }
       ]
     }
