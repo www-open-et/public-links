@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3154,
+      "next_id": 3155,
       "links": [
         {
           "id": 1,
@@ -69220,6 +69220,16 @@
           "title": "Project Coordinator , Telemt Wereda Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:53.155Z"
+        },
+        {
+          "id": 3154,
+          "code": "3154",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xXApk3pInv-receptionist",
+          "url_hash": "62f074088aef8ef277aada695fa0885cd75d5c90f802142b98363cfdb0d2df45",
+          "title": "Receptionist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:53.413Z"
         }
       ]
     }
