@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7128,
+      "next_id": 7129,
       "links": [
         {
           "id": 1,
@@ -108960,6 +108960,16 @@
           "title": "Buy Wheel Chairs Online at Addis Ababa Ethiopia Medical",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:30.879Z"
+        },
+        {
+          "id": 7128,
+          "code": "7128",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/medical-equipment/medical-suction-machine-33upGE891yO2S9GRL2kIQHQY.html",
+          "url_hash": "8c01ed263a49ce317236abe6f49829c8ea907febbd38895d1f270d0f8f63c355",
+          "title": "Medical Suction Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:31.256Z"
         }
       ]
     }
