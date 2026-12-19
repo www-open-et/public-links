@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4592,
+      "next_id": 4593,
       "links": [
         {
           "id": 1,
@@ -83600,6 +83600,16 @@
           "title": "3D Cartoon Panda Costume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:35.541Z"
+        },
+        {
+          "id": 4592,
+          "code": "4592",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-clothing/3pc-set-kids-cloth-dwGl4xWoGWRxShHBlW1lTkTU.html",
+          "url_hash": "0c88cff5088c0d8c502efc2cde646b5396f4f53a6f919aa181bd9f600dc61a10",
+          "title": "3pc Set Kids Cloth",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:35.896Z"
         }
       ]
     }
