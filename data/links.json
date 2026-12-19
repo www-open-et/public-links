@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3228,
+      "next_id": 3229,
       "links": [
         {
           "id": 1,
@@ -69960,6 +69960,16 @@
           "title": "Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:15.848Z"
+        },
+        {
+          "id": 3228,
+          "code": "3228",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/zBaT7NyTvg-store-keeper-i",
+          "url_hash": "b25a811f7fd602000bbcbdbbc114ed7e33dcdf1aa0f8bc09a7da8f25110114a9",
+          "title": "Store Keeper I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:16.332Z"
         }
       ]
     }
