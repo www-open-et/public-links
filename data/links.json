@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5216,
+      "next_id": 5217,
       "links": [
         {
           "id": 1,
@@ -89840,6 +89840,16 @@
           "title": "Mac Foundation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:38.601Z"
+        },
+        {
+          "id": 5216,
+          "code": "5216",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/makeup-plate-eyeshadow-blusher-lipstick-eyebrow-highlighter-collectio-7ELZaS9NjYp2ROKLRKTbbERj.html",
+          "url_hash": "050fd424b0026f9857995081a69678f9afa78cffa7a14ada5ee8678c37082c6e",
+          "title": "Makeup Plate Eyeshadow /Blusher/Lipstick/Eyebrow/Highlighter Collectio",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:38.985Z"
         }
       ]
     }
