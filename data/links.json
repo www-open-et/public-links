@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6262,
+      "next_id": 6263,
       "links": [
         {
           "id": 1,
@@ -100300,6 +100300,16 @@
           "title": "Jetour X70+ Suspension (አሞርዛተር )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:57.887Z"
+        },
+        {
+          "id": 6262,
+          "code": "6262",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/jetour-x70plus-head-lamp-yafite-maaberaate-hSZG1O7lVIkiHd629KzzW30X.html",
+          "url_hash": "dcdb83ee8cd77e6732c94b0714069773c30729d5f0b81e7e9a3b5ca1425aacbe",
+          "title": "Jetour X70plus Head Lamp(የፊት ማብራት)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:58.251Z"
         }
       ]
     }
