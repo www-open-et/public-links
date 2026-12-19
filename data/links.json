@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 764,
+      "next_id": 765,
       "links": [
         {
           "id": 1,
@@ -45320,6 +45320,16 @@
           "title": "Senior Body Man",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:39.334Z"
+        },
+        {
+          "id": 764,
+          "code": "0764",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/0uYzinSTrq-sales-supervisor",
+          "url_hash": "14c4daa4ccb9f31ba170bd0757149787bb0d196e8efa954b0c04502ab1dc78ab",
+          "title": "Sales Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:39.532Z"
         }
       ]
     }
