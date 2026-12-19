@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4301,
+      "next_id": 4302,
       "links": [
         {
           "id": 1,
@@ -80690,6 +80690,16 @@
           "title": "ቦርጭ ማጥፊያ ቁምጣ , Body Shaper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:48.624Z"
+        },
+        {
+          "id": 4301,
+          "code": "4301",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/borechene-lamasabesabe-enaame-balaabe-amaakaanyenate-esekamacharashaawe-maathefiyaa-just-one-shaper-vcTMgWrtTx0CDwHAWxrhBLwL.html",
+          "url_hash": "dd8ef2f257db354a92ae840bca945b6c99512e4f58e38e051c504393b5d8ef6d",
+          "title": "ቦርጭን ለመሰብሰብ እናም በላብ አማካኝነት እስከመጨረሻው ማጥፊያ “JUST ONE SHAPER”",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:49.211Z"
         }
       ]
     }
