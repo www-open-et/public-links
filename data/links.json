@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 917,
+      "next_id": 918,
       "links": [
         {
           "id": 1,
@@ -46850,6 +46850,16 @@
           "title": "Radiology Technical Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:08.199Z"
+        },
+        {
+          "id": 917,
+          "code": "0917",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4dfFyYqCBC-logistics-and-supply-chain-expert",
+          "url_hash": "19df0147fd6fc4e5b6569124be1630e3d399406c6763c2d3c29bdd1de49a7617",
+          "title": "Logistics and Supply Chain Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:08.358Z"
         }
       ]
     }
