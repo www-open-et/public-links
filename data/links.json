@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3888,
+      "next_id": 3889,
       "links": [
         {
           "id": 1,
@@ -76560,6 +76560,16 @@
           "title": "Warehouse for Rentየሚከራይ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:36.044Z"
+        },
+        {
+          "id": 3888,
+          "code": "3888",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/commercial-property-for-rent/yakaraaye-magaazane-qaaliti-ijQcEPfUstwYFPMmbBDNvsLn.html",
+          "url_hash": "3e650c09b5e6ce0e35ae76db1ba70fac5cd31fb338aacdeb34cfe5e9d6453f7a",
+          "title": "የከራይ መጋዘን ቃሊቲ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:36.338Z"
         }
       ]
     }
