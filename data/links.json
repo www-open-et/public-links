@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4682,
+      "next_id": 4683,
       "links": [
         {
           "id": 1,
@@ -84500,6 +84500,16 @@
           "title": "Pants Pajama Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:07.893Z"
+        },
+        {
+          "id": 4682,
+          "code": "4682",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/portugal-jersey-m9yR6spqz18MAli1UOj3S3ZQ.html",
+          "url_hash": "a9109aef227b54ba4b76acd5ab3013ff6bce96aff88301aa84984e61871d2b8b",
+          "title": "Portugal Jersey",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:08.176Z"
         }
       ]
     }
