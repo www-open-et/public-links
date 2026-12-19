@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 99,
+      "next_id": 100,
       "links": [
         {
           "id": 1,
@@ -38670,6 +38670,16 @@
           "title": "Project Casher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:46.145Z"
+        },
+        {
+          "id": 99,
+          "code": "0099",
+          "business": "yayehutmarket",
+          "url": "https://careers-sos-kd.icims.com/jobs/search?ss=1&notFound=1&mobile=false&width=720&height=500&bga=true&needsRedirect=false&jan1offset=180&jun1offset=180",
+          "url_hash": "4459ba3bdc64ad3dc9f721d06c1697f79c6694f1aba074e965ba5ae790331343",
+          "title": "Re-Advertisement Project Facilitation Officer-Training and Workforce Development",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:46.303Z"
         }
       ]
     }
