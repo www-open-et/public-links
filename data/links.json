@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2207,
+      "next_id": 2208,
       "links": [
         {
           "id": 1,
@@ -59750,6 +59750,16 @@
           "title": "Junior Accountant - Junior Account Payable P2P",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:47.812Z"
+        },
+        {
+          "id": 2207,
+          "code": "2207",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/bHQ16gWTWt-midwife",
+          "url_hash": "ccc2986b013aed25c98d82668c19ff9883da20598e6394aaae1e099c37ba1549",
+          "title": "Midwife",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:48.068Z"
         }
       ]
     }
