@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3839,
+      "next_id": 3840,
       "links": [
         {
           "id": 1,
@@ -76070,6 +76070,16 @@
           "title": "Homeland 32 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:21.184Z"
+        },
+        {
+          "id": 3839,
+          "code": "3839",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/homeone-55-inch-tv-ijAhUhEzYASzEq53x4gyVfXN.html",
+          "url_hash": "44efee1229e83e378128073df82a8a927c840c045c416a89b675396b000098ae",
+          "title": "Homeone 55 Inch Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:21.500Z"
         }
       ]
     }
