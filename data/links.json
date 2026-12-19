@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 300,
+      "next_id": 301,
       "links": [
         {
           "id": 1,
@@ -40680,6 +40680,16 @@
           "title": "Associate Field Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:17.985Z"
+        },
+        {
+          "id": 300,
+          "code": "0300",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/associate-field-security-officer-ede4ee21",
+          "url_hash": "9f6c464f9c73f79a140fc059b6f7233ddd85b74e1d23c840adbb81b7f049860f",
+          "title": "Associate Field Security Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:18.156Z"
         }
       ]
     }
