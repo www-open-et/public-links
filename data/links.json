@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 104,
+      "next_id": 105,
       "links": [
         {
           "id": 1,
@@ -38720,6 +38720,16 @@
           "title": "Ethio Tebib General Hospital – 8 Job Vacancies | December 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:46.927Z"
+        },
+        {
+          "id": 104,
+          "code": "0104",
+          "business": "yayehutmarket",
+          "url": "https://careers.jarco.info/apply/communications-and-digital-media-intern",
+          "url_hash": "e34c6b9c0fe3de8168b9b706266d4b7f08d2d06b55ecfc1c240149b6ee976fbb",
+          "title": "Communications and Digital Media Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:47.064Z"
         }
       ]
     }
