@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3812,
+      "next_id": 3813,
       "links": [
         {
           "id": 1,
@@ -75800,6 +75800,16 @@
           "title": "Garbage 20liter Pedal Trash Can Box",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:12.952Z"
+        },
+        {
+          "id": 3812,
+          "code": "3812",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/storage-organization/garbage-240-liters-heavy-duty-waste-bin-wgkQCoUSrPYDHDeQ2IFke710.html",
+          "url_hash": "f9314994e3dc61e553547d6f5667a352289a1ca593ae0ffa4675dd75cb21bb91",
+          "title": "Garbage 240 Liters Heavy Duty Waste Bin",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:13.205Z"
         }
       ]
     }
