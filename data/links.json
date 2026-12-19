@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4805,
+      "next_id": 4806,
       "links": [
         {
           "id": 1,
@@ -85730,6 +85730,16 @@
           "title": "New Laptop Lenovo Ideapad 3 32GB Intel Core i9 SSD 1T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:52.273Z"
+        },
+        {
+          "id": 4805,
+          "code": "4805",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-lenovo-ideapad-330c-12gb-intel-core-i7-ssd-512gb-pHnawVc0kEbHDdl1o995Qhmf.html",
+          "url_hash": "d086705c484547b80af844a288c0d7600fa74a46f6352e3edd9f5d7e14f3cfbf",
+          "title": "New Laptop Lenovo IdeaPad 330C 12GB Intel Core I7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:52.765Z"
         }
       ]
     }
