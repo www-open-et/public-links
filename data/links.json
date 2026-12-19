@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 155,
+      "next_id": 156,
       "links": [
         {
           "id": 1,
@@ -39230,6 +39230,16 @@
           "title": "Program Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:55.226Z"
+        },
+        {
+          "id": 155,
+          "code": "0155",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSd70O7s91IBFwvmjjJb9iBHFjfIo0-5lHSCSYzQYQoeGHsw-w/viewform?usp=publish-editor",
+          "url_hash": "f51c417dbe0235f96c6b227d6e1c95c5392f5c6db000143ba1ab8c1f1d6c703c",
+          "title": "Project Officer – Multipurpose Cash Assistance (MPCA)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:55.384Z"
         }
       ]
     }
