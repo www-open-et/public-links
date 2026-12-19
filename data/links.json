@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7206,
+      "next_id": 7207,
       "links": [
         {
           "id": 1,
@@ -109740,6 +109740,16 @@
           "title": "Sales Agent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:06.248Z"
+        },
+        {
+          "id": 7206,
+          "code": "7206",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/sales-and-telemarketing-jobs/baonelaayene-yasheyaache-seraa-maseraate-lametefalegu-hulu-fathaane-enaa-nequ-shaache-enefalegaalane-d3Muw8sASV9VAEdItFrCpJfp.html",
+          "url_hash": "a4267b2ce5c4e5105614d44e24d34957cb1fc6d11ed135b00e14e9651f5f9e68",
+          "title": "በኦንላይን የሽያጭ ስራ መስራት ለምትፈልጉ ሁሉ ፈጣን እና ንቁ ሻጭ እንፈልጋለን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:06.724Z"
         }
       ]
     }
