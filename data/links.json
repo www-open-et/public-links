@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2767,
+      "next_id": 2768,
       "links": [
         {
           "id": 1,
@@ -65350,6 +65350,16 @@
           "title": "Mechanic/Mechanical Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:05.711Z"
+        },
+        {
+          "id": 2767,
+          "code": "2767",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/oQODgIHWnK-power-bi-data-analytics-intern",
+          "url_hash": "36aeaef5a206467f829ac2a4f0ad90c91982d5aaddb7aee9f0dbaaa470ed39ee",
+          "title": "Power BI & Data Analytics Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:05.992Z"
         }
       ]
     }
