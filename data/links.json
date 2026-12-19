@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3734,
+      "next_id": 3735,
       "links": [
         {
           "id": 1,
@@ -75020,6 +75020,16 @@
           "title": "Kids Trilcycle",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:49.591Z"
+        },
+        {
+          "id": 3734,
+          "code": "3734",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/personal-mobility/scooter-100kg-frLcYCjv1nxRvWX4WukoZr4q.html",
+          "url_hash": "5b8e8dd680af32e7bf6cef4a13cc565503f49e2982ffb69e449b1e25a3e84849",
+          "title": "Scooter 100kg",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:49.928Z"
         }
       ]
     }
