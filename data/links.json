@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2277,
+      "next_id": 2278,
       "links": [
         {
           "id": 1,
@@ -60450,6 +60450,16 @@
           "title": "Procurement Officer for Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:04.404Z"
+        },
+        {
+          "id": 2277,
+          "code": "2277",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/cxmVJF5xcw-wereda-education-supervisor",
+          "url_hash": "9f70fcbfdc3e78c730f6ef5f559e92135d16cf9437e868538eaea9627d1cbeb2",
+          "title": "Wereda Education Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:04.666Z"
         }
       ]
     }
