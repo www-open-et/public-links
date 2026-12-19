@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3988,
+      "next_id": 3989,
       "links": [
         {
           "id": 1,
@@ -77560,6 +77560,16 @@
           "title": "Landloper Brand Backpack Is Designed for Hiking, Trekking, and Camping",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:06.446Z"
+        },
+        {
+          "id": 3988,
+          "code": "3988",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/bags/louis-vuitton-travel-and-gym-bag-wBP1ClRuxwA6uBpO16zXfLL3.html",
+          "url_hash": "ece70378ad31a91b5b44bc757d3189de0e86e2b0c035c3f15178c09125681796",
+          "title": "Louis Vuitton Travel and Gym Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:06.745Z"
         }
       ]
     }
