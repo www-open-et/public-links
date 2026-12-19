@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3182,
+      "next_id": 3183,
       "links": [
         {
           "id": 1,
@@ -69500,6 +69500,16 @@
           "title": "Earthmoving Equipment Operator Level 3 (Wheel)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:00.978Z"
+        },
+        {
+          "id": 3182,
+          "code": "3182",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/yBXIw4dBDx-production-manager-furniture-manufacturing",
+          "url_hash": "59502282bc43d587e6df8da91204e03fb689ab4890a53259af005c6b2bf1627f",
+          "title": "Production Manager – Furniture Manufacturing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:01.217Z"
         }
       ]
     }
