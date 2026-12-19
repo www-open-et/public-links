@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 871,
+      "next_id": 872,
       "links": [
         {
           "id": 1,
@@ -46390,6 +46390,16 @@
           "title": "Project Cashier (Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:58.895Z"
+        },
+        {
+          "id": 871,
+          "code": "0871",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/3hupzhPEUh-senior-mechanic",
+          "url_hash": "8d4ca3bba12a83dd6bada4b0779b4ebfedc841a3c6643fcd28af0826a310e1be",
+          "title": "Senior Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:59.083Z"
         }
       ]
     }
