@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 255,
+      "next_id": 256,
       "links": [
         {
           "id": 1,
@@ -40230,6 +40230,16 @@
           "title": "HEAD OF FINANCE & STRATEGIC FINANCIAL MANAGEMENT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:10.831Z"
+        },
+        {
+          "id": 255,
+          "code": "0255",
+          "business": "yayehutmarket",
+          "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/38344/apply/email",
+          "url_hash": "76b3b8c4556035399881938723414e576cecae56fe9d39e77422297a4aae46d8",
+          "title": "Project Assistant - Investment Readiness – IFL(Four Positions)[Open to all applicants]",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:10.990Z"
         }
       ]
     }
