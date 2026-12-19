@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4809,
+      "next_id": 4810,
       "links": [
         {
           "id": 1,
@@ -85770,6 +85770,16 @@
           "title": "New Laptop Lenovo Legion Pro 7 64GB Intel Core Ultra 9 SSD 2T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:53.857Z"
+        },
+        {
+          "id": 4809,
+          "code": "4809",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-lenovo-thinkpad-p14s-16gb-amd-ryzen-7-ssd-512gb-iBmUFSP5TerGk3HGBwsA8EzW.html",
+          "url_hash": "7f5a45ef2da1aa178f5939753f0b50a5617aed36377fdb5e7ebeedb20e5ee331",
+          "title": "New Laptop Lenovo Thinkpad P14s 16GB AMD Ryzen 7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:54.171Z"
         }
       ]
     }
