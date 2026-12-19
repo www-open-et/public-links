@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7335,
+      "next_id": 7336,
       "links": [
         {
           "id": 1,
@@ -111030,6 +111030,16 @@
           "title": "Mini Projector (Smart Portable Projector) Pozzer Hy300",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:05.593Z"
+        },
+        {
+          "id": 7335,
+          "code": "7335",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/watches/brad-watch-gucci-mHXfFjR1aNT1fxNx7I7SFZK0.html",
+          "url_hash": "3461ebc10199441a4577bb19c7968446aff5b788feef9ab4c1d645963f00f870",
+          "title": "Brad Watch Gucci",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:06.082Z"
         }
       ]
     }
