@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5558,
+      "next_id": 5559,
       "links": [
         {
           "id": 1,
@@ -93260,6 +93260,16 @@
           "title": "ምን ተበላሸብዎ ?",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:54.626Z"
+        },
+        {
+          "id": 5558,
+          "code": "5558",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/repair-services/mobile-laptop-maintainance-pGeIVP9RiyHKYEQjqKV3Ujxq.html",
+          "url_hash": "25eb12b0496e956359d289e2c2f22a0d94083508239b3f43598d23d76489264e",
+          "title": "Mobile & Laptop Maintainance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:55.059Z"
         }
       ]
     }
