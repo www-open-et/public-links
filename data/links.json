@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1173,
+      "next_id": 1174,
       "links": [
         {
           "id": 1,
@@ -49410,6 +49410,16 @@
           "title": "Senior Credit Analyst Officer-Internal/External",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:57.058Z"
+        },
+        {
+          "id": 1173,
+          "code": "1173",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/AT5wmXsSTv-construction-engineer",
+          "url_hash": "27201f522e74781f56558844c2cbf887af5e4ddf42303d126283bb1b3855d261",
+          "title": "Construction Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:57.239Z"
         }
       ]
     }
