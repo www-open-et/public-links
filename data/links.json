@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4643,
+      "next_id": 4644,
       "links": [
         {
           "id": 1,
@@ -84110,6 +84110,16 @@
           "title": "PMP Certification Exam Prep Course 35 Pdu Contact Hours/Pdu",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:54.069Z"
+        },
+        {
+          "id": 4643,
+          "code": "4643",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/classes-and-courses/private-language-tutorial-english-france-amharic-afaan-oromo-pGgVqFiMpBJAIMKO2gJXqW4t.html",
+          "url_hash": "110b57df35a05f9294735b06cc88b90ffe6790468ca48eed294288b359cebac6",
+          "title": "Private Language Tutorial(English, France, Amharic, Afaan Oromo)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:54.392Z"
         }
       ]
     }
