@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4982,
+      "next_id": 4983,
       "links": [
         {
           "id": 1,
@@ -87500,6 +87500,16 @@
           "title": "Compactor Machine 120 Cc",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:59.228Z"
+        },
+        {
+          "id": 4982,
+          "code": "4982",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/heavy-equipments-machinery/concrete-block-machine-g7VScbOfU0uGWd4LgN7DUScp.html",
+          "url_hash": "ba99dcccb6be262c6263cc035481909f7c0d882e2049e34092c66ca679d2196c",
+          "title": "Concrete Block Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:59.656Z"
         }
       ]
     }
