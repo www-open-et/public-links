@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5862,
+      "next_id": 5863,
       "links": [
         {
           "id": 1,
@@ -96300,6 +96300,16 @@
           "title": "Original Derma Stamp",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:08.985Z"
+        },
+        {
+          "id": 5862,
+          "code": "5862",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/origional-derma-stamp-8FEDHplghlQX3T5nBspKXRh7.html",
+          "url_hash": "c52e1ed4810775bad90877d2a044547d028a30b9682e4d6d2457d19bbc9915b5",
+          "title": "Origional Derma Stamp",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:09.414Z"
         }
       ]
     }
