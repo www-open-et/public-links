@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3904,
+      "next_id": 3905,
       "links": [
         {
           "id": 1,
@@ -76720,6 +76720,16 @@
           "title": "ምርጥ ስንዴ Sinde",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:40.859Z"
+        },
+        {
+          "id": 3904,
+          "code": "3904",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/farm-animal-feed-supplements/qaye-sheneberaa-shinbers-rgDbTPOoDH7rjQMztzEjc66W.html",
+          "url_hash": "1096a14b4c4c945dac09063b1c5257078de78b3428dd68095cd07b658f5e883d",
+          "title": "ቀይ ሽንብራ Shinbers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:41.138Z"
         }
       ]
     }
