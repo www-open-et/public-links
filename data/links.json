@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 806,
+      "next_id": 807,
       "links": [
         {
           "id": 1,
@@ -45740,6 +45740,16 @@
           "title": "Junior ICT Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:47.001Z"
+        },
+        {
+          "id": 806,
+          "code": "0806",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/246YhWjZ4o-junior-sales-executive",
+          "url_hash": "83a8ffd979e54344bd768462faf37d350f28eab785dfeffb9d75afc94cc55c0f",
+          "title": "Junior Sales Executive",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:47.170Z"
         }
       ]
     }
