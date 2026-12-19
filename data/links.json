@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 785,
+      "next_id": 786,
       "links": [
         {
           "id": 1,
@@ -45530,6 +45530,16 @@
           "title": "Storekeeper / Warehouse Manager – Pharmaceutical",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:43.133Z"
+        },
+        {
+          "id": 785,
+          "code": "0785",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/1TXvE1fKPJ-sales-cashier",
+          "url_hash": "7260995890a2e606a3843a29272b2ffb6fb62eb8aab2bb91c421c710d2bc458c",
+          "title": "Sales & Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:43.311Z"
         }
       ]
     }
