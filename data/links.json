@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3467,
+      "next_id": 3468,
       "links": [
         {
           "id": 1,
@@ -72350,6 +72350,16 @@
           "title": "Principal Attorney and Branch Manager Positions 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:28.701Z"
+        },
+        {
+          "id": 3467,
+          "code": "3467",
+          "business": "yayehutmarket",
+          "url": "https://globalcareers-rtiinc.icims.com/jobs/14329/access-to-finance-officer---jimma/job?mode=view",
+          "url_hash": "b7396e057fcdb23dcb20a2f11fa354407ed6bf0f9946154c61314c33bdbbf945",
+          "title": "Access to Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:28.996Z"
         }
       ]
     }
