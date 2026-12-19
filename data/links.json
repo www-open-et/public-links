@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4765,
+      "next_id": 4766,
       "links": [
         {
           "id": 1,
@@ -85330,6 +85330,16 @@
           "title": "New Laptop Acer Predator Helios Neo 16 16GB Intel Core i9 SSD 1T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:37.838Z"
+        },
+        {
+          "id": 4765,
+          "code": "4765",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-apple-macbook-2010-4gb-intel-core-i7-ssd-512gb-l7DIWNb4q1zh3SEjSIKsBBLK.html",
+          "url_hash": "f79b50b7357343e6ccc2b0a1ad49307058c00ebec924c39dce884b49c0a26766",
+          "title": "New Laptop Apple MacBook 2010 4GB Intel Core i7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:38.210Z"
         }
       ]
     }
