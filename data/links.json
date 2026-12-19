@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4269,
+      "next_id": 4270,
       "links": [
         {
           "id": 1,
@@ -80370,6 +80370,16 @@
           "title": "የፀጉር መቁረጫ ቶንዶስ Geemy 6680 Hair Clipper Tondos",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:37.171Z"
+        },
+        {
+          "id": 4269,
+          "code": "4269",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/trucks-commercial-agricultiral/cinotruck-2021model-uLIGLUwPrAGUqBtk2XO4cKxb.html",
+          "url_hash": "37e2f5466363669f2fb02bc1fc3fb222a33296e04269a075a5996c67244f8df1",
+          "title": "Cinotruck. 2021model",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:37.492Z"
         }
       ]
     }
