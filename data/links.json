@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7053,
+      "next_id": 7054,
       "links": [
         {
           "id": 1,
@@ -108210,6 +108210,16 @@
           "title": "Furnished 3bdrm Villa in አያት ዞን አካባቢ, Yeka for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:58.710Z"
+        },
+        {
+          "id": 7053,
+          "code": "7053",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/houses-apartments-for-sale/furnished-4bdrm-villa-in-vilaa-sarevise-yeka-for-sale-zZfCAyAQuqnelMrCDhnPjt5J.html",
+          "url_hash": "f95b19e6dca45990cc26e3ec9ce76677ebdc817a1908173cab24008ebda63574",
+          "title": "Furnished 4bdrm Villa in ቪላ +ሰርቪስ, Yeka for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:59.193Z"
         }
       ]
     }
