@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3321,
+      "next_id": 3322,
       "links": [
         {
           "id": 1,
@@ -70890,6 +70890,16 @@
           "title": "Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:47.720Z"
+        },
+        {
+          "id": 3321,
+          "code": "3321",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/6QuUE2XSgBEAYhgM6",
+          "url_hash": "93293b36de32caac738f5202aec6ee9f5290dc4353a9d3562af8557c0396b523",
+          "title": "Outdoor Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:48.022Z"
         }
       ]
     }
