@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5551,
+      "next_id": 5552,
       "links": [
         {
           "id": 1,
@@ -93190,6 +93190,16 @@
           "title": "Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:51.781Z"
+        },
+        {
+          "id": 5551,
+          "code": "5551",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/repair-services/electronics-pcb-repair-tWBblb7x5aVIpTv1KJtWquNj.html",
+          "url_hash": "afbc627fa9079705e6b9760425e7be486077b4eec9f07c74635bdb8cf44bc60d",
+          "title": "Electronics PCB Repair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:52.186Z"
         }
       ]
     }
