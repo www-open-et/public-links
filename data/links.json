@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6247,
+      "next_id": 6248,
       "links": [
         {
           "id": 1,
@@ -100150,6 +100150,16 @@
           "title": "Byd Front Complete Bumper (የፊት ሙሉ ፓራኦልት)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:51.261Z"
+        },
+        {
+          "id": 6247,
+          "code": "6247",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/byd-seagull-alloy-rim-new-ywhfCf84xHxWXHO3xsiTiWPC.html",
+          "url_hash": "78e4cc094afdc31f88d3ffab6c8e088a5e74e149a7c0828d45706cf3e947c3a1",
+          "title": "Byd Seagull Alloy Rim New",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:51.648Z"
         }
       ]
     }
