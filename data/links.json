@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 915,
+      "next_id": 916,
       "links": [
         {
           "id": 1,
@@ -46830,6 +46830,16 @@
           "title": "SENIOR ACCOUNTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:07.495Z"
+        },
+        {
+          "id": 915,
+          "code": "0915",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4cGxUXzY3s-junior-commercial-specialist",
+          "url_hash": "1efa44f4b6469e58e3edd6a272b3171734fd23e7c2acac977a172d35e1c40e3d",
+          "title": "Junior Commercial Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:08.028Z"
         }
       ]
     }
