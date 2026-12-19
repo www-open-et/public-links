@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6980,
+      "next_id": 6981,
       "links": [
         {
           "id": 1,
@@ -107480,6 +107480,16 @@
           "title": "Inflatable Air Mattress",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:26.290Z"
+        },
+        {
+          "id": 6980,
+          "code": "6980",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/masaabeyaa-yaalawu-modern-bed-tE1M3uy54BphFRGeczboTGUv.html",
+          "url_hash": "2481d6174bca699b4e0c55f46cf326dab4eb68bfbdb0ec6f890061857b08968e",
+          "title": "መሳብያ ያለዉ Modern Bed",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:26.713Z"
         }
       ]
     }
