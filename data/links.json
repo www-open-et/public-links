@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4731,
+      "next_id": 4732,
       "links": [
         {
           "id": 1,
@@ -84990,6 +84990,16 @@
           "title": "Apple TV+ Subscription",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:25.476Z"
+        },
+        {
+          "id": 4731,
+          "code": "4731",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computer-and-it-services/avast-premium-security-10-devices-2-years-uOq75KDvsL6RAUwdEdRJntda.html",
+          "url_hash": "fba62ddb58b33bb25c99b15dce9dcfc1aa59bfa82b76dcc4d011e633b6ad9d92",
+          "title": "Avast Premium Security 10 Devices, 2 Years",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:25.804Z"
         }
       ]
     }
