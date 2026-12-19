@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6002,
+      "next_id": 6003,
       "links": [
         {
           "id": 1,
@@ -97700,6 +97700,16 @@
           "title": "Walker鉛筆walker受損walker政治walker榮譽walker炒房walker承認walker New",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:07.385Z"
+        },
+        {
+          "id": 6002,
+          "code": "6002",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/mobile-phones/apple-iphone-11-64-gb-black-BklHkNybrwRCfhzNGmaJU8CI.html",
+          "url_hash": "20c9632b7089ed49c2ec8e0e4efc910e691beea2cbc23956b6135141fbe97cb5",
+          "title": "Apple iPhone 11 64 GB Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:07.764Z"
         }
       ]
     }
