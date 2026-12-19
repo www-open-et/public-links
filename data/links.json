@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6555,
+      "next_id": 6556,
       "links": [
         {
           "id": 1,
@@ -103230,6 +103230,16 @@
           "title": "French Press Coffee Maker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:07.809Z"
+        },
+        {
+          "id": 6555,
+          "code": "6555",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/kitchen-and-dining/spider-protein-shaker-bottle-multi-purpose-gym-water-bottle-3Qx04cEMLg1HAAE6hNR14U0Z.html",
+          "url_hash": "a7cb94a6362cd976017214dedac7a1a6592777a25c4a2350bac9a243d513037f",
+          "title": "Spider Protein Shaker Bottle Multi-purpose Gym Water Bottle",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:08.231Z"
         }
       ]
     }
