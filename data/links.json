@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5333,
+      "next_id": 5334,
       "links": [
         {
           "id": 1,
@@ -91010,6 +91010,16 @@
           "title": "ቦሌ ቡልቡላ በካሬ 90ሺ ብር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:24.062Z"
+        },
+        {
+          "id": 5333,
+          "code": "5333",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/bolee-kadelux-properties-74-kaaree-ax6PT5m4VfmAXpGWmCf1FooV.html",
+          "url_hash": "06f4628bc411e105775fa97a7bcb46ce4e27e446630499001175eb2fb76cf87a",
+          "title": "ቦሌ ከdelux Properties 74 ካሬ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:24.415Z"
         }
       ]
     }
