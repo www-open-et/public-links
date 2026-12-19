@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4027,
+      "next_id": 4028,
       "links": [
         {
           "id": 1,
@@ -77950,6 +77950,16 @@
           "title": "Female Tutor (ሴት አስጠኚ)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:18.299Z"
+        },
+        {
+          "id": 4027,
+          "code": "4027",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/classes-and-courses/mechanical-sales-engineer-vkenZq9OJjJJObEK212g3sE.html",
+          "url_hash": "33fb8431439d2ec9eeae6ceeb03b5359a366ca1b951dd5f17291a42f7eda1deb",
+          "title": "Mechanical Sales Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:18.746Z"
         }
       ]
     }
