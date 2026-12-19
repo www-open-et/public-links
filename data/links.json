@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6559,
+      "next_id": 6560,
       "links": [
         {
           "id": 1,
@@ -103270,6 +103270,16 @@
           "title": "Kitchen Scale Upto 10 Kg",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:09.660Z"
+        },
+        {
+          "id": 6559,
+          "code": "6559",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/landscaping-and-gardening-services/fiber-pots-mWqCLAOPxosPX6h14lahcvAV.html",
+          "url_hash": "a24b692acab9935d4c53371024c78e863aa3343f374452152aa3b3019dc166a3",
+          "title": "Fiber Pots",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:10.360Z"
         }
       ]
     }
