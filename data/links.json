@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2924,
+      "next_id": 2925,
       "links": [
         {
           "id": 1,
@@ -66920,6 +66920,16 @@
           "title": "General Mechanics",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:49.344Z"
+        },
+        {
+          "id": 2924,
+          "code": "2924",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/rkJEb5j0vT-re-advertisement-project-facilitation-officer-training-and-workforce-development",
+          "url_hash": "3013b80253ed99c80f9328b0af863aec9f8671b5ecb18ff7e8004eea3c7e7880",
+          "title": "Re-Advertisement Project Facilitation Officer-Training and Workforce Development",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:49.612Z"
         }
       ]
     }
