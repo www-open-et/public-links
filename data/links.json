@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6342,
+      "next_id": 6343,
       "links": [
         {
           "id": 1,
@@ -101100,6 +101100,16 @@
           "title": "Women's Gift Set የሴት ስጦታዎች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:33.128Z"
+        },
+        {
+          "id": 6342,
+          "code": "6342",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/pet-services/animal-mobile-clinic-Bq1RIgkhstBVFLQQFTkv9lkq.html",
+          "url_hash": "3cc7cb787f6723ae2248593a3b732550186e3043a8e284a8c8fc08f605104b51",
+          "title": "Animal Mobile Clinic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:33.593Z"
         }
       ]
     }
