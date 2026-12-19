@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6606,
+      "next_id": 6607,
       "links": [
         {
           "id": 1,
@@ -103740,6 +103740,16 @@
           "title": "Wall Papers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:30.774Z"
+        },
+        {
+          "id": 6606,
+          "code": "6606",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/rental-services/7-seater-suzuki-rental-hG9KcMZgnQ4e1uPETZ5ajm69.html",
+          "url_hash": "cd43c0a22a43cdfe8514935fa05f7aba3ac2c636a833504bd3bb8a192d404150",
+          "title": "7 Seater Suzuki Rental",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:31.212Z"
         }
       ]
     }
