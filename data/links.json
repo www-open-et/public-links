@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1602,
+      "next_id": 1603,
       "links": [
         {
           "id": 1,
@@ -53700,6 +53700,16 @@
           "title": "School Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:30.308Z"
+        },
+        {
+          "id": 1602,
+          "code": "1602",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/LQ12SexNdQ-medical-doctor-team-lead",
+          "url_hash": "ec53cd0790e69b4c45b42de19a13db6d8b9e801006bb79b9a340ef8879357ecb",
+          "title": "Medical Doctor & Team Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:30.548Z"
         }
       ]
     }
