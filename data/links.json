@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3861,
+      "next_id": 3862,
       "links": [
         {
           "id": 1,
@@ -76290,6 +76290,16 @@
           "title": "Splitter 8 HDML Used",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:27.799Z"
+        },
+        {
+          "id": 3861,
+          "code": "3861",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/accessories/brand-socks-1lPKWZFQi8aY2drbW4exKzVN.html",
+          "url_hash": "2a7664f02e53ac4c0d324c1728664acf941cbcb0f25a4036db0dd19c0a0b4f90",
+          "title": "Brand Socks",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:28.142Z"
         }
       ]
     }
