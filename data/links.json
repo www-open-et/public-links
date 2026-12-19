@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5099,
+      "next_id": 5100,
       "links": [
         {
           "id": 1,
@@ -88670,6 +88670,16 @@
           "title": "3bdrm Villa in Cmc, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:52.403Z"
+        },
+        {
+          "id": 5099,
+          "code": "5099",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/5bdrm-house-in-bole-for-sale-BQ67AVvkYijcDsPvLkN19fFi.html",
+          "url_hash": "5ff6600aacb2cda2e9c77235d344c2055f07e7c6fd7005d9ccd90e99014f8bcc",
+          "title": "5bdrm House in Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:53.295Z"
         }
       ]
     }
