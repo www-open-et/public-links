@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6920,
+      "next_id": 6921,
       "links": [
         {
           "id": 1,
@@ -106880,6 +106880,16 @@
           "title": "Research Consulting and Supporting Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:00.167Z"
+        },
+        {
+          "id": 6920,
+          "code": "6920",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/computer-and-it-services/video-editor-graphics-designer-social-media-m-sales-agent-xojvrEY3lL2RyhHSyXir1vbm.html",
+          "url_hash": "a7a2b0c6bbd59f42ba256080229cb2424ea659771369644f344fc4eea6245f9e",
+          "title": "Video Editor Graphics Designer Social Media M. Sales Agent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:00.622Z"
         }
       ]
     }
