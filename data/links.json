@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6818,
+      "next_id": 6819,
       "links": [
         {
           "id": 1,
@@ -105860,6 +105860,16 @@
           "title": "Tent የጉዞ ድንኳን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:13.490Z"
+        },
+        {
+          "id": 6818,
+          "code": "6818",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/tent-yaguzo-denekwaane-frcl6nb7b5LgPPCwt5b2YCmg.html",
+          "url_hash": "ae3f888460f6981e0c940871e30742ead5081ef4ee5c5535cb9abc71a1fc6387",
+          "title": "Tent የጉዞ ድንኳን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:13.927Z"
         }
       ]
     }
