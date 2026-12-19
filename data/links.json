@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 822,
+      "next_id": 823,
       "links": [
         {
           "id": 1,
@@ -45900,6 +45900,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:50.086Z"
+        },
+        {
+          "id": 822,
+          "code": "0822",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2RfPq4g6j8-stock-controller",
+          "url_hash": "1571f8151242115233c15a619751c22a328b0346659989031ea7a7892f96568a",
+          "title": "Stock Controller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:50.263Z"
         }
       ]
     }
