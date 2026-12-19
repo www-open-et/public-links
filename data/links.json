@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3984,
+      "next_id": 3985,
       "links": [
         {
           "id": 1,
@@ -77520,6 +77520,16 @@
           "title": "Backpack Outdoor Hiking and Mountaineering Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:05.255Z"
+        },
+        {
+          "id": 3984,
+          "code": "3984",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/bags/feifanlituo-brand-duffel-bag-is-designed-for-travel-and-gym-use-unisex-mgyrvHNeVIWnSDLIPgXL8wkY.html",
+          "url_hash": "e4b25d308514eb099a86e44710849b1da37a5375d8acb787737f9ba533d50433",
+          "title": "Feifanlituo Brand Duffel Bag Is Designed for Travel and Gym Use Unisex",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:05.578Z"
         }
       ]
     }
