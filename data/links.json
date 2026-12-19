@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4745,
+      "next_id": 4746,
       "links": [
         {
           "id": 1,
@@ -85130,6 +85130,16 @@
           "title": "Iptv Pro Subscription",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:30.528Z"
+        },
+        {
+          "id": 4745,
+          "code": "4745",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computer-and-it-services/microsoft-365-personal-subscription-1-year-kTD9hW9uqWFq6jEO9CohNJ7V.html",
+          "url_hash": "c686ddd9a287791596cd2096f90f223e63378c974677d04c9a69596e330790c6",
+          "title": "Microsoft 365 Personal Subscription 1 Year",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:30.924Z"
         }
       ]
     }
