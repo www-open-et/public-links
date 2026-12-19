@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4397,
+      "next_id": 4398,
       "links": [
         {
           "id": 1,
@@ -81650,6 +81650,16 @@
           "title": "Saint Laurent Le 37",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:28.348Z"
+        },
+        {
+          "id": 4397,
+          "code": "4397",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/school-bag-zBu7zsEl93eJ6qr0QZPAEfvk.html",
+          "url_hash": "dd83b4f4bd5724fd42655c926fda7caa6b09d754afcb295d0e0f48cc2353ecab",
+          "title": "School Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:28.655Z"
         }
       ]
     }
