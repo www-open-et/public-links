@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4355,
+      "next_id": 4356,
       "links": [
         {
           "id": 1,
@@ -81230,6 +81230,16 @@
           "title": "Black and White Board",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:13.877Z"
+        },
+        {
+          "id": 4355,
+          "code": "4355",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/babies-and-kids-accessories/double-side-baby-play-mat-mMeHjRP3dz5rRNmY8Hf0yu6T.html",
+          "url_hash": "caa18f5391ba68c896729374c683950d0a5ff5d73a64e941a62e49f17ce3167d",
+          "title": "Double Side Baby Play Mat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:14.149Z"
         }
       ]
     }
