@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3853,
+      "next_id": 3854,
       "links": [
         {
           "id": 1,
@@ -76210,6 +76210,16 @@
           "title": "Ripu 5 Kg Waching Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:25.491Z"
+        },
+        {
+          "id": 3853,
+          "code": "3853",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/ronix-43-frameless-smart-tv-slim-design-super-clear-picture-vc0BYpoTmGJpqR5PeF492fyw.html",
+          "url_hash": "98b0f7e000b0a308f988af07ba980874c61abbf0e344d5b0433ae8d4fb9f662d",
+          "title": "Ronix 43\" Frameless Smart Tv – Slim Design Super Clear Picture",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:25.773Z"
         }
       ]
     }
