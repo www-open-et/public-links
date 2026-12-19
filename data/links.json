@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5931,
+      "next_id": 5932,
       "links": [
         {
           "id": 1,
@@ -96990,6 +96990,16 @@
           "title": "Gucci Bamboo Ladies Gold Fashion Watch - New Design Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:37.910Z"
+        },
+        {
+          "id": 5931,
+          "code": "5931",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/gucci-ladies-quartz-watch-with-braclet-4ZlcTqjxWkhusFnMptlspV6l.html",
+          "url_hash": "cb797f2bb99c24001f207ff0f059adc30692cdc62e41013f6f6124cf597a47a1",
+          "title": "Gucci Ladies Quartz Watch With Braclet",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:38.245Z"
         }
       ]
     }
