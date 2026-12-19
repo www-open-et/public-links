@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3836,
+      "next_id": 3837,
       "links": [
         {
           "id": 1,
@@ -76040,6 +76040,16 @@
           "title": "Goldy Gepas",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:20.247Z"
+        },
+        {
+          "id": 3836,
+          "code": "3836",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/happiness-32-inch-smart-android-tv-vcWAvP41gKhCpao0Ky9bUpRn.html",
+          "url_hash": "0f58ae1dc060a447d5472ad9ae527035b5885bb5b9628c0fd1d41f6a6146d4f7",
+          "title": "Happiness 32 Inch Smart Android Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:20.526Z"
         }
       ]
     }
