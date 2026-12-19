@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5641,
+      "next_id": 5642,
       "links": [
         {
           "id": 1,
@@ -94090,6 +94090,16 @@
           "title": "Cerave Moisturizing Cream With 3 Essential Ceramides",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:28.408Z"
+        },
+        {
+          "id": 5641,
+          "code": "5641",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/dr-rashel-anti-aging-60-spf-moisture-sun-cream-cw2KL8qClYAKRSp4ouezAKAC.html",
+          "url_hash": "769a18df66bcb0b8d638881e95c9b093f98a937170cc4d17a3a8678a4d77abb6",
+          "title": "Dr. Rashel Anti-Aging 60++ SPF Moisture Sun Cream.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:28.786Z"
         }
       ]
     }
