@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2505,
+      "next_id": 2506,
       "links": [
         {
           "id": 1,
@@ -62730,6 +62730,16 @@
           "title": "Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:00.358Z"
+        },
+        {
+          "id": 2505,
+          "code": "2505",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/iUDQHLzOrN-line-process-engineer",
+          "url_hash": "13efc81146d715ce06571e4ef24aca4c44163560dd790f985e7acaca87402b1f",
+          "title": "Line Process Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:00.656Z"
         }
       ]
     }
