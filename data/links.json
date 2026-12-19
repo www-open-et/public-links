@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1668,
+      "next_id": 1669,
       "links": [
         {
           "id": 1,
@@ -54360,6 +54360,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:44.430Z"
+        },
+        {
+          "id": 1668,
+          "code": "1668",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/NMUWzXadgs-export-documentation-expert",
+          "url_hash": "cffa2fd44da4950d1e5f739bad8abfbbf405fee0b66b3be0d83e8f2b9fa6eecf",
+          "title": "Export Documentation Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:44.629Z"
         }
       ]
     }
