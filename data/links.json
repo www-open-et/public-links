@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3464,
+      "next_id": 3465,
       "links": [
         {
           "id": 1,
@@ -72320,6 +72320,16 @@
           "title": "Cashier Accountant (Top Urgent)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:27.928Z"
+        },
+        {
+          "id": 3464,
+          "code": "3464",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/ztrCQ26XVKByGNfK6",
+          "url_hash": "13cc18ae0e19e940885f79c259e31b8b9fa816369f093ef4aaf14b81c7cfe3b7",
+          "title": "Tax and Statutory Payments Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:28.165Z"
         }
       ]
     }
