@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5700,
+      "next_id": 5701,
       "links": [
         {
           "id": 1,
@@ -94680,6 +94680,16 @@
           "title": "Smartbarry C90 Ultra Smart Watch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:53.406Z"
+        },
+        {
+          "id": 5700,
+          "code": "5700",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/smartbarry-c92-max-android-smart-watch-sim-12P4MnQtlBFm5LbtnxzrfFwC.html",
+          "url_hash": "5fe81753aebf5ccdc475ad5c1940c7fd5f065b373a3c492f95f863caba3dedfb",
+          "title": "Smartbarry C92 Max Android Smart Watch Sim",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:53.799Z"
         }
       ]
     }
