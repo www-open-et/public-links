@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6861,
+      "next_id": 6862,
       "links": [
         {
           "id": 1,
@@ -106290,6 +106290,16 @@
           "title": "Bilchita Tutor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:33.284Z"
+        },
+        {
+          "id": 6861,
+          "code": "6861",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/child-care-and-education-services/home-tutor-beete-labeete-asethanye-r2I8sWQmeqVtVHAXcFCxkVu2.html",
+          "url_hash": "60f872976d6db7cc082c2359e00905abd30f023d057bd3748bbb6b42d6926541",
+          "title": "Home Tutor ቤት ለቤት አስጠኝ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:33.768Z"
         }
       ]
     }
