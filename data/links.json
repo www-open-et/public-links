@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1984,
+      "next_id": 1985,
       "links": [
         {
           "id": 1,
@@ -57520,6 +57520,16 @@
           "title": "Junior Sales Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:53.301Z"
+        },
+        {
+          "id": 1984,
+          "code": "1984",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/W5CEA6GERm-human-resource-officer",
+          "url_hash": "c62c9c6ccbc5d7108905bbc9cba54af21071bdda315e1223a26230da420f4ca1",
+          "title": "Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:53.510Z"
         }
       ]
     }
