@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5013,
+      "next_id": 5014,
       "links": [
         {
           "id": 1,
@@ -87810,6 +87810,16 @@
           "title": "Elfbar Ice King Puff Vape",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:11.320Z"
+        },
+        {
+          "id": 5013,
+          "code": "5013",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hookah-and-vaporizers/elfbar-ice-king-vape-fJGDozeVJutxPnKn32qxo7ws.html",
+          "url_hash": "957822ed0810654ee51140dc5b8847c30e66b5ab780a9e068225fc6862ead0a1",
+          "title": "Elfbar Ice King Vape",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:11.731Z"
         }
       ]
     }
