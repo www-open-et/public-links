@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1100,
+      "next_id": 1101,
       "links": [
         {
           "id": 1,
@@ -48680,6 +48680,16 @@
           "title": "TOR: Consultancy Service for the Development of Eurika’s Environmental, Social and Governance (ESG) ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:42.833Z"
+        },
+        {
+          "id": 1100,
+          "code": "1100",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8tyctWvNRz-commercial-manager",
+          "url_hash": "c308cba9db3ff6a6d7aab26b176154b89a78e127e9e593f8bd7db5275ea9e67a",
+          "title": "Commercial Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:43.005Z"
         }
       ]
     }
