@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6928,
+      "next_id": 6929,
       "links": [
         {
           "id": 1,
@@ -106960,6 +106960,16 @@
           "title": "Ceramic Workers ሴራሚክ ባለሙያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:03.733Z"
+        },
+        {
+          "id": 6928,
+          "code": "6928",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/construction-and-skilled-trade-cvs/general-foreman-ubRP3IOXFFBX2h5NG53ZUm3t.html",
+          "url_hash": "cc7185f17b0e8e3744e7a175d19e13a226669a7dfad4f9469f3a4e5e5ea306de",
+          "title": "General Foreman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:04.136Z"
         }
       ]
     }
