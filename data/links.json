@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1644,
+      "next_id": 1645,
       "links": [
         {
           "id": 1,
@@ -54120,6 +54120,16 @@
           "title": "COMMUNITY PROGRAMME AND FINANCE SUPPORT OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:39.247Z"
+        },
+        {
+          "id": 1644,
+          "code": "1644",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MSMBKrpFUW-import-and-sales-department-manager",
+          "url_hash": "d2408f4a8100e99635329682d0be9debea85588393a3cb9802652b1c76c9123c",
+          "title": "Import and Sales Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:39.457Z"
         }
       ]
     }
