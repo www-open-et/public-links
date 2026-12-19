@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4949,
+      "next_id": 4950,
       "links": [
         {
           "id": 1,
@@ -87170,6 +87170,16 @@
           "title": "Hainoteko Ows-H2 TWS Head Phone",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:46.898Z"
+        },
+        {
+          "id": 4949,
+          "code": "4949",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/htc-ne19-ai-translator-earbuds-vaObybghP376ZShmn69nnzAZ.html",
+          "url_hash": "76b2423cf3cb187a4611db4d184ac643e3993c64ae642628517e13c36ad13f2a",
+          "title": "HTC Ne19 Ai Translator Earbuds",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:47.222Z"
         }
       ]
     }
