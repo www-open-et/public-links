@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5990,
+      "next_id": 5991,
       "links": [
         {
           "id": 1,
@@ -97580,6 +97580,16 @@
           "title": "ዘመናዊ አልጋዎች.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:02.368Z"
+        },
+        {
+          "id": 5990,
+          "code": "5990",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/furniture/zamanaawi-alegaawoce-jOcUGI48O5TWY97l7NWFeV2l.html",
+          "url_hash": "a19ed689c112bd7da383c7de8b98e9a222dae8080728c33d70463b8c1d24607f",
+          "title": "ዘመናዊ አልጋዎች.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:02.817Z"
         }
       ]
     }
