@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5632,
+      "next_id": 5633,
       "links": [
         {
           "id": 1,
@@ -94000,6 +94000,16 @@
           "title": "Vans Old School Vans Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:24.592Z"
+        },
+        {
+          "id": 5632,
+          "code": "5632",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/yaseete-brand-shoes-q2RMFxm9OdlxPe6u4YgHHdbw.html",
+          "url_hash": "642b74cd35fbbd48da6bca90d7741049910c0d9295a9e54c5e0173d5ed1787d4",
+          "title": "የሴት Brand Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:24.980Z"
         }
       ]
     }
