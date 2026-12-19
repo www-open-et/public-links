@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5114,
+      "next_id": 5115,
       "links": [
         {
           "id": 1,
@@ -88820,6 +88820,16 @@
           "title": "Unique Bracelets Stone",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:59.308Z"
+        },
+        {
+          "id": 5114,
+          "code": "5114",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/jewellery-and-watches/yaaho-yasethotaa-theqele-gift-package-pob9ZCVfqoNuA25NPiWuPKdN.html",
+          "url_hash": "108a7171d5fd75c532f3816179d6d7d6c0472a32a17d4a5bf10eed60feb3057a",
+          "title": "ያሆ የስጦታ ጥቅል(Gift Package )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:59.708Z"
         }
       ]
     }
