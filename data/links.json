@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5999,
+      "next_id": 6000,
       "links": [
         {
           "id": 1,
@@ -97670,6 +97670,16 @@
           "title": "Yaho Chocolate ,Flower Bracelet Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:06.216Z"
+        },
+        {
+          "id": 5999,
+          "code": "5999",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/land-and-plots-for-sale/yamishathe-beete-goro-akabaabi-ufE0XNbeFd6B5s7WgSiISzXt.html",
+          "url_hash": "979c44907ce4331864f50f2d62cf303d13161e8292ffc6767e54a9d8743640a6",
+          "title": "የሚሸጥ ቤት #ጎሮ አከባቢ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:06.626Z"
         }
       ]
     }
