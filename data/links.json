@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6952,
+      "next_id": 6953,
       "links": [
         {
           "id": 1,
@@ -107200,6 +107200,16 @@
           "title": "Super Absorbent Bathroom Rugs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:14.164Z"
+        },
+        {
+          "id": 6952,
+          "code": "6952",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/travel-neck-pillow-xxG8qlAgllkbEn81i4wn4zDO.html",
+          "url_hash": "5e02006c15aa6f63009e4a3ff1dca6b42b4898f12188fdd75cb550fcd17a9ba1",
+          "title": "Travel Neck Pillow",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:14.568Z"
         }
       ]
     }
