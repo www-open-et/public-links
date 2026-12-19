@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 304,
+      "next_id": 305,
       "links": [
         {
           "id": 1,
@@ -40720,6 +40720,16 @@
           "title": "Awash General Trading PLC (Awash Yango) – 7 Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:18.738Z"
+        },
+        {
+          "id": 304,
+          "code": "0304",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/awash-insurance-10-job-vacancies-2026-38dcbc53",
+          "url_hash": "4420163345c02ce7261089bde36e625e8f6bbf3b8c69cc60f3415761b95de218",
+          "title": "Awash Insurance – 10 Job Vacancies | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:18.915Z"
         }
       ]
     }
