@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3593,
+      "next_id": 3594,
       "links": [
         {
           "id": 1,
@@ -73610,6 +73610,16 @@
           "title": "Baby Carrier (Mazeya)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:06.135Z"
+        },
+        {
+          "id": 3593,
+          "code": "3593",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-gear-and-safety/baby-feeding-chair-51SWEj3KAurq59rzX0o7fFjA.html",
+          "url_hash": "c4425c75a75e129e8a9aa9959bfa05237ace2f6ce67e8f790f59ddf86ab0a73a",
+          "title": "Baby Feeding Chair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:06.399Z"
         }
       ]
     }
