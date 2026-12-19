@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6726,
+      "next_id": 6727,
       "links": [
         {
           "id": 1,
@@ -104940,6 +104940,16 @@
           "title": "Blender Professional 3d Artists",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:32.718Z"
+        },
+        {
+          "id": 6726,
+          "code": "6726",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/arts-and-entertainment-cvs/camera-man-fjdRDrrXrLHZxLbc0tfKNIgG.html",
+          "url_hash": "0f824416330b8d327fb0864b6c056c932b143a8670ca5d050bcbf30deeb53ad6",
+          "title": "Camera Man",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:33.200Z"
         }
       ]
     }
