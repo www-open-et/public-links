@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7169,
+      "next_id": 7170,
       "links": [
         {
           "id": 1,
@@ -109370,6 +109370,16 @@
           "title": "Online Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:49.063Z"
+        },
+        {
+          "id": 7169,
+          "code": "7169",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/party-catering-and-event-services/birthday-gift-flower-for-women-bzdlTteyqYWfGWPH6fR8mOSj.html",
+          "url_hash": "8ba0f9d368f7fcb0082f45c5a9ea6fe5b381fa6f97c449d8b4aef2de47eb9113",
+          "title": "Birthday Gift Flower For Women",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:49.463Z"
         }
       ]
     }
