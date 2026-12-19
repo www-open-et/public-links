@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7043,
+      "next_id": 7044,
       "links": [
         {
           "id": 1,
@@ -108110,6 +108110,16 @@
           "title": "2bdrm Apartment in 📍ሾላ መብራት አካባቢ 🎯እጅግ, Yeka for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:54.544Z"
+        },
+        {
+          "id": 7043,
+          "code": "7043",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/houses-apartments-for-sale/2bdrm-apartment-in-yemr-real-estate-yeka-for-sale-xcCXM6uQcgLtw4bCiTvQqnsj.html",
+          "url_hash": "037eebdc840d3d4461b824c03f006d5cc16e80382c8c54874fe87d3a7231ce70",
+          "title": "2bdrm Apartment in Yemr Real Estate, Yeka for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:54.930Z"
         }
       ]
     }
