@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 812,
+      "next_id": 813,
       "links": [
         {
           "id": 1,
@@ -45800,6 +45800,16 @@
           "title": "የቴክኒክና ጥገና ባለሙያ እና የማርከቲንግ ባለሙያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:48.045Z"
+        },
+        {
+          "id": 812,
+          "code": "0812",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2GrJvdsjdE-quality-assurance-lead",
+          "url_hash": "975b0703087bf24482f62dee01ce3b4d226f982e0d3bf980caec8a90bb99d210",
+          "title": "Quality Assurance Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:48.213Z"
         }
       ]
     }
