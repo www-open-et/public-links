@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3849,
+      "next_id": 3850,
       "links": [
         {
           "id": 1,
@@ -76170,6 +76170,16 @@
           "title": "Mewe Tv 55",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:24.157Z"
+        },
+        {
+          "id": 3849,
+          "code": "3849",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/new-2026-pozzer-smart-tv-box-128-gb-by-8-gb-ram-6COPbWise40PoBGoFnvyUpHv.html",
+          "url_hash": "1b239462154a3ecd0aa4da5f99a61b8e749016dcf3a2ea25cbd0a0753fad068b",
+          "title": "New 2026 Pozzer Smart Tv Box (128 Gb By 8 Gb Ram)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:24.493Z"
         }
       ]
     }
