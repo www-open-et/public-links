@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 454,
+      "next_id": 455,
       "links": [
         {
           "id": 1,
@@ -42220,6 +42220,16 @@
           "title": "Front Desk Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:45.536Z"
+        },
+        {
+          "id": 454,
+          "code": "0454",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/general-engineering-superintendent-g-e-s-06211e4a",
+          "url_hash": "874157aeadcbd3ae204a46b132325a05529dc43793f7a925862ef8725217de6f",
+          "title": "General Engineering Superintendent (G.E.S)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:45.690Z"
         }
       ]
     }
