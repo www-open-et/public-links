@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3712,
+      "next_id": 3713,
       "links": [
         {
           "id": 1,
@@ -74800,6 +74800,16 @@
           "title": "Touch Stove",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:43.122Z"
+        },
+        {
+          "id": 3712,
+          "code": "3712",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/land-and-plots-for-sale/artificial-grass-bafalagute-bezaate-alane-uYCUdB7ZGXhSaQuC9H3j4EAE.html",
+          "url_hash": "9d311b2c9843ebbe9983fd1798fee82a2aca146147e46823cacb4c2f54788c4e",
+          "title": "Artificial Grass በፈለጉት ብዛት አለን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:43.460Z"
         }
       ]
     }
