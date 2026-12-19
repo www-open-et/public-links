@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1824,
+      "next_id": 1825,
       "links": [
         {
           "id": 1,
@@ -55920,6 +55920,16 @@
           "title": "Request for Quotation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:18.074Z"
+        },
+        {
+          "id": 1824,
+          "code": "1824",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/RjQYzpDXJ4-finance-manager",
+          "url_hash": "141f7441f7d0b00c439e10fde061a5b23a3acbc4698b37b4040d79c633333d1d",
+          "title": "Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:18.300Z"
         }
       ]
     }
