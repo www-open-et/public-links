@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 310,
+      "next_id": 311,
       "links": [
         {
           "id": 1,
@@ -40780,6 +40780,16 @@
           "title": "BAN-DRCE Job Vacancies 2026 – Fresh Graduates and Experienced Professionals",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:19.686Z"
+        },
+        {
+          "id": 310,
+          "code": "0310",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/bank-trainee-fa7b0d24",
+          "url_hash": "568a5ae19d45447038a064d2ca18cc708b8eb604d96f2c963d8a487edb546aac",
+          "title": "Bank Trainee",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:19.860Z"
         }
       ]
     }
