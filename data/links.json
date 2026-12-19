@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4666,
+      "next_id": 4667,
       "links": [
         {
           "id": 1,
@@ -84340,6 +84340,16 @@
           "title": "Button-Up Women's Short Sleeve Striped Pajamas",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:02.306Z"
+        },
+        {
+          "id": 4666,
+          "code": "4666",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/dark-green-womens-sleepwear-pygma-5set-AXHvqVy3YNEXJ7fIyOovhcpN.html",
+          "url_hash": "57c6de0dd18c77bb0612db68549f2cf2def357792c99fb7d0caafe2efae428f5",
+          "title": "Dark Green Women's Sleepwear Pygma 5set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:02.696Z"
         }
       ]
     }
