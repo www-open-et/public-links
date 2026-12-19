@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2402,
+      "next_id": 2403,
       "links": [
         {
           "id": 1,
@@ -61700,6 +61700,16 @@
           "title": "Freight Price Evaluator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:35.496Z"
+        },
+        {
+          "id": 2402,
+          "code": "2402",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/g6HM60L56z-finance-head",
+          "url_hash": "eef805f38138450b3175f31e168c159861584dc3d8fd8b6eaa2b9de84d63b264",
+          "title": "Finance Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:35.758Z"
         }
       ]
     }
