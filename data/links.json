@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2031,
+      "next_id": 2032,
       "links": [
         {
           "id": 1,
@@ -57990,6 +57990,16 @@
           "title": "Head of Finance and Property Administration Department",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:03.789Z"
+        },
+        {
+          "id": 2031,
+          "code": "2031",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/XCqc1sh06H-driver",
+          "url_hash": "f96c1ca806b6d2afca02f843523475b81de4cdb6c4a26d1d4f360669adf436b5",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:04.039Z"
         }
       ]
     }
