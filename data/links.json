@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6820,
+      "next_id": 6821,
       "links": [
         {
           "id": 1,
@@ -105880,6 +105880,16 @@
           "title": "Tent የጉዞ ድንኳን ተመራጭ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:14.307Z"
+        },
+        {
+          "id": 6820,
+          "code": "6820",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/travel-camping-bed-8YLugmu8QzeRJpUebKGUqwRQ.html",
+          "url_hash": "fc745b5ad269e649dd4de500ced9cb28bbb79a2d6465786ed879cf65b4364253",
+          "title": "Travel Camping Bed",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:14.705Z"
         }
       ]
     }
