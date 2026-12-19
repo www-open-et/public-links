@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 802,
+      "next_id": 803,
       "links": [
         {
           "id": 1,
@@ -45700,6 +45700,16 @@
           "title": "Senior Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:46.194Z"
+        },
+        {
+          "id": 802,
+          "code": "0802",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/1y22ak5dRn-social-media-marketing-expert",
+          "url_hash": "054d05f90bfb19dc3b29a1564a755ad25c19399b69ea7035dbc2c0d96ee849d0",
+          "title": "Social Media Marketing Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:46.411Z"
         }
       ]
     }
