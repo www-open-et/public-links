@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 865,
+      "next_id": 866,
       "links": [
         {
           "id": 1,
@@ -46330,6 +46330,16 @@
           "title": "Marketing Officer – Digital Marketing & Growth",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:57.855Z"
+        },
+        {
+          "id": 865,
+          "code": "0865",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/3TyqOFUxcK-light-vehicle-driver",
+          "url_hash": "9a6c111fb269254f24976ec12d49ee469818e4a637120f109ab5729b4fb57918",
+          "title": "Light Vehicle Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:58.021Z"
         }
       ]
     }
