@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2337,
+      "next_id": 2338,
       "links": [
         {
           "id": 1,
@@ -61050,6 +61050,16 @@
           "title": "ADMINISTRATIVE ASSISTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:19.185Z"
+        },
+        {
+          "id": 2337,
+          "code": "2337",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/eLvkl4aNqX-enterprise-risk-management-service-manage",
+          "url_hash": "7ddc40b5cda948b7886756afc00f901ee2b2148788eb3cc1b9ed8f456a6c6681",
+          "title": "Enterprise Risk Management Service Manage",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:19.472Z"
         }
       ]
     }
