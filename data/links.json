@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6203,
+      "next_id": 6204,
       "links": [
         {
           "id": 1,
@@ -99710,6 +99710,16 @@
           "title": "Led Lights 5 M",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:32.420Z"
+        },
+        {
+          "id": 6203,
+          "code": "6203",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/stage-lighting-and-effects/stand-lights-lights-xphPYfd9cagzrNFreWzNpu6U.html",
+          "url_hash": "105cdd5f783d393037eb3a78db63a6656c7fe915cdba3a60c109c63e4f39874e",
+          "title": "Stand Lights Lights",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:32.819Z"
         }
       ]
     }
