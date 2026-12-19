@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3472,
+      "next_id": 3473,
       "links": [
         {
           "id": 1,
@@ -72400,6 +72400,16 @@
           "title": "Harbu Microfinance Institution 13 Job Vacancies in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:30.402Z"
+        },
+        {
+          "id": 3472,
+          "code": "3472",
+          "business": "yayehutmarket",
+          "url": "https://hris.ehrc.org/Vacancies/Create/4a14bc3a-0936-46b8-8434-bb8055cf325e",
+          "url_hash": "d52d103e3b14e25ee9009b6672edc08694234878410aa26116f9c0f1464e99aa",
+          "title": "Program Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:30.705Z"
         }
       ]
     }
