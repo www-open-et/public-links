@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7101,
+      "next_id": 7102,
       "links": [
         {
           "id": 1,
@@ -108690,6 +108690,16 @@
           "title": "Black Angel Vanilla Lipgloss",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:19.209Z"
+        },
+        {
+          "id": 7101,
+          "code": "7101",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/makeup/black-angle-chapstick-nJIuP3ZgIfvCy9ILKZH3vh8R.html",
+          "url_hash": "2906190ebdb1765fdb88f2c379418966cf7ee0c00bf449055e9bfc986c4aaae9",
+          "title": "Black Angle Chapstick",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:19.629Z"
         }
       ]
     }
