@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 191,
+      "next_id": 192,
       "links": [
         {
           "id": 1,
@@ -39590,6 +39590,16 @@
           "title": "Customer Relation Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:00.940Z"
+        },
+        {
+          "id": 191,
+          "code": "0191",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeQ_IvUKTPw_Fqd-tcZZiNgaXLoRJEB6Nmnia7M3Oa8s1QvbA/viewform",
+          "url_hash": "13bd3dbcacd198eb8a23da3783b3e1de876d6bdb4c05f0c2479410cceeeea3df",
+          "title": "Nutrition Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:01.103Z"
         }
       ]
     }
