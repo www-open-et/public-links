@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5879,
+      "next_id": 5880,
       "links": [
         {
           "id": 1,
@@ -96470,6 +96470,16 @@
           "title": "Kids Jewellery St",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:15.579Z"
+        },
+        {
+          "id": 5879,
+          "code": "5879",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/toys/kids-toy-drone-sbM5Bz0TbrYBXNSnWpTf1vLZ.html",
+          "url_hash": "8959c0bdce329c481a8a2d25bc70446b9ffbf04f320cbc82a6e4efbd0a8155a8",
+          "title": "Kids Toy Drone",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:16.018Z"
         }
       ]
     }
