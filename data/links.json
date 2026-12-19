@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5944,
+      "next_id": 5945,
       "links": [
         {
           "id": 1,
@@ -97120,6 +97120,16 @@
           "title": "Quartz Alarm Clock",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:42.999Z"
+        },
+        {
+          "id": 5944,
+          "code": "5944",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/rolex-cellini-6622-is-crafted-from-18ct-yellow-gold-and-features-jGvuzZAloqNUYrz7lmgTW707.html",
+          "url_hash": "b84455878b5b517aae01f3586d471dc77e3d34427f4240482e8d9b824e5bd7c7",
+          "title": "Rolex Cellini 6622 Is Crafted From 18ct Yellow Gold and Features",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:43.375Z"
         }
       ]
     }
