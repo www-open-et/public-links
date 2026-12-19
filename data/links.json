@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4286,
+      "next_id": 4287,
       "links": [
         {
           "id": 1,
@@ -80540,6 +80540,16 @@
           "title": "Insulating Tape / Plaster",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:42.836Z"
+        },
+        {
+          "id": 4286,
+          "code": "4286",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories-and-supplies-for-electronics/maxfree-laptop-screen-extender-dual-screen-setup-uBOxQsJo7UPgaZOr1JMDLaSb.html",
+          "url_hash": "0e9ecdb7b08ced5f1a137fa1ef689cdb40fd0b53ff7f7aaf928e9ac3721bf9f0",
+          "title": "Maxfree Laptop Screen Extender – Dual Screen Setup",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:43.168Z"
         }
       ]
     }
