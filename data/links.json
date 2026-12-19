@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1571,
+      "next_id": 1572,
       "links": [
         {
           "id": 1,
@@ -53390,6 +53390,16 @@
           "title": "TERMS OF REFERENCE  Engagement of a Media Production Company",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:23.739Z"
+        },
+        {
+          "id": 1571,
+          "code": "1571",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/KgAl0NhliU-placement-officer",
+          "url_hash": "a6f428086c191f0774809dc7c19ffd1ba133e2ec528fdb3b73c27c582829e89f",
+          "title": "Placement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:23.979Z"
         }
       ]
     }
