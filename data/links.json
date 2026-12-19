@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2246,
+      "next_id": 2247,
       "links": [
         {
           "id": 1,
@@ -60140,6 +60140,16 @@
           "title": "Senior Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:56.931Z"
+        },
+        {
+          "id": 2246,
+          "code": "2246",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/cH4CZUTYyC-accountant-english-language-is-mandatory",
+          "url_hash": "98ec0a57a654c7812c35235752fc5573c09d0a8b49da789c6827c9fa3ced9048",
+          "title": "Accountant ( English Language is mandatory)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:57.120Z"
         }
       ]
     }
