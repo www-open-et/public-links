@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2919,
+      "next_id": 2920,
       "links": [
         {
           "id": 1,
@@ -66870,6 +66870,16 @@
           "title": "Jr. Environmental Health Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:47.852Z"
+        },
+        {
+          "id": 2919,
+          "code": "2919",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/reFkCKXeEA-graphic-designer",
+          "url_hash": "7ec499e707b560566c245db5990dd8c51131844b8f28b9dbcb4eb49d5e3e4fe8",
+          "title": "Graphic Designer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:48.118Z"
         }
       ]
     }
