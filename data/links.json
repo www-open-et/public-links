@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6716,
+      "next_id": 6717,
       "links": [
         {
           "id": 1,
@@ -104840,6 +104840,16 @@
           "title": "Shoe Protector Crease Guard",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:28.394Z"
+        },
+        {
+          "id": 6716,
+          "code": "6716",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/accessories/womens-wide-brim-straw-sun-hat-with-black-ribbon-bow-beach-summer-hat-uPqT61suEV1pion5033yTdhm.html",
+          "url_hash": "5d07c1296585a332ed23de933935c16d45e1dd11667102bd16881bec3f4ca111",
+          "title": "Women’S Wide Brim Straw Sun Hat With Black Ribbon Bow Beach Summer Hat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:28.794Z"
         }
       ]
     }
