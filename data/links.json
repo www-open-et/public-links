@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6310,
+      "next_id": 6311,
       "links": [
         {
           "id": 1,
@@ -100780,6 +100780,16 @@
           "title": "Jewelry Gift Set for Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:18.598Z"
+        },
+        {
+          "id": 6310,
+          "code": "6310",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/jewellery-and-watches/yaho-flower-gift-birthday-gift-oGwRHasOCZvZU236DHU6ngVl.html",
+          "url_hash": "12522519fff7855f34bb0e18681eaebabec25d0edc27c2742f5e43a3ec7b8ad5",
+          "title": "Yaho Flower $Gift$Birthday $Gift",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:19.087Z"
         }
       ]
     }
