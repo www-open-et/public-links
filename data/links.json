@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3046,
+      "next_id": 3047,
       "links": [
         {
           "id": 1,
@@ -68140,6 +68140,16 @@
           "title": "Vehicle Senior Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:22.995Z"
+        },
+        {
+          "id": 3046,
+          "code": "3046",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vCONDYHRQG-business-development-coordinator",
+          "url_hash": "c4af83f8e8d9eced228bd993b83d07187be7c4f83779d8a027d1bb671c9c0ebc",
+          "title": "Business Development Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:23.280Z"
         }
       ]
     }
