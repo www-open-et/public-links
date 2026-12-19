@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 954,
+      "next_id": 955,
       "links": [
         {
           "id": 1,
@@ -47220,6 +47220,16 @@
           "title": "Property Administration",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:14.988Z"
+        },
+        {
+          "id": 954,
+          "code": "0954",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5YuXvHfkOf-cloud-business-development-cloud-bd",
+          "url_hash": "8b29d6afb134559fa2f0606f1f89ed521ae674b56cc5cea0b606fe4d2e0a8c3f",
+          "title": "Cloud Business Development (Cloud BD)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:15.153Z"
         }
       ]
     }
