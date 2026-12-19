@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3679,
+      "next_id": 3680,
       "links": [
         {
           "id": 1,
@@ -74470,6 +74470,16 @@
           "title": "Sanford Mini Washing Machine 2.5kg – Compact Powerful!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:32.926Z"
+        },
+        {
+          "id": 3679,
+          "code": "3679",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/home-appliances/sokany-handheld-garment-steamer-95NNmbd2dTCOODAoAeIKPovt.html",
+          "url_hash": "deff77899415cda8033b2cf198d857b677800584f020a6bdf6909a105d37f10c",
+          "title": "Sokany Handheld Garment Steamer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:33.298Z"
         }
       ]
     }
