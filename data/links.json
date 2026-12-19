@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7308,
+      "next_id": 7309,
       "links": [
         {
           "id": 1,
@@ -110760,6 +110760,16 @@
           "title": "Cinotruck. 2024. Model",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:53.230Z"
+        },
+        {
+          "id": 7308,
+          "code": "7308",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/cinotruck-2025-model-lgiRhTnBKo3Ww3TNbBlU7Vu5.html",
+          "url_hash": "602cc2cd2766f5fd4376abe348ebac4ed2b1bfee9073e4ff02b1c9a12f6f715b",
+          "title": "Cinotruck 2025 Model.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:53.742Z"
         }
       ]
     }
