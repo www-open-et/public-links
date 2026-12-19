@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3862,
+      "next_id": 3863,
       "links": [
         {
           "id": 1,
@@ -76300,6 +76300,16 @@
           "title": "Brand Socks",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:28.142Z"
+        },
+        {
+          "id": 3862,
+          "code": "3862",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/accounting-and-finance-cvs/accountant-and-payroll-sheet-work-g72fFTkvQ4n2iHoNltw1DecR.html",
+          "url_hash": "1530ef8a0481b3de0caaab15d2c97b7916930080f51def4f80555ad3d0165f3e",
+          "title": "Accountant and Payroll Sheet Work",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:28.474Z"
         }
       ]
     }
