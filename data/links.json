@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6947,
+      "next_id": 6948,
       "links": [
         {
           "id": 1,
@@ -107150,6 +107150,16 @@
           "title": "Rectangular Mosquito Net",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:11.935Z"
+        },
+        {
+          "id": 6947,
+          "code": "6947",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/retractable-clothesline-rope-7E8g2AcXcleeLKFrekEMS83z.html",
+          "url_hash": "41fcc4fd071df13eebc67346b8d72418a4982af215eb68cd91dcff25be1b898c",
+          "title": "Retractable Clothesline Rope",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:12.295Z"
         }
       ]
     }
