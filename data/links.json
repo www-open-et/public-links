@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3595,
+      "next_id": 3596,
       "links": [
         {
           "id": 1,
@@ -73630,6 +73630,16 @@
           "title": "Baby Walker Jerillo",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:06.693Z"
+        },
+        {
+          "id": 3595,
+          "code": "3595",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-gear-and-safety/electric-baby-high-chair-3iiEulXpve1IwX7l9AupjaHB.html",
+          "url_hash": "aafd6a8f85d301651a29eeab3d5ee945a3e8f13154ee41ff38317040436c66f2",
+          "title": "Electric Baby High Chair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:06.962Z"
         }
       ]
     }
