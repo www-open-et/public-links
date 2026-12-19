@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4028,
+      "next_id": 4029,
       "links": [
         {
           "id": 1,
@@ -77960,6 +77960,16 @@
           "title": "Mechanical Sales Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:18.746Z"
+        },
+        {
+          "id": 4028,
+          "code": "4028",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/cleaning-services/clean-service-fqstmiy9uuJJg720hoYGDD6i.html",
+          "url_hash": "e41830eccb6a94cdee5646f84ef7e290972cd6e4743dc35a932c27c9a6ac5136",
+          "title": "Clean Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:19.146Z"
         }
       ]
     }
