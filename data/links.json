@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5015,
+      "next_id": 5016,
       "links": [
         {
           "id": 1,
@@ -87830,6 +87830,16 @@
           "title": "Original Cuban Cigarette",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:12.110Z"
+        },
+        {
+          "id": 5015,
+          "code": "5015",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hookah-and-vaporizers/pablo-nicotine-pouches-snus-1uAyY7PHw4nuC8g9kQbUgO4N.html",
+          "url_hash": "6d16948dee40a046fc4f1dc0d33d4f582396f45641e230b635b98dc84b6ed85a",
+          "title": "Pablo Nicotine Pouches Şņúş",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:12.450Z"
         }
       ]
     }
