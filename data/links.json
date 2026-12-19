@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3536,
+      "next_id": 3537,
       "links": [
         {
           "id": 1,
@@ -73040,6 +73040,16 @@
           "title": "Chicco Multifunctional Bather",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:48.985Z"
+        },
+        {
+          "id": 3536,
+          "code": "3536",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/babies-and-kids-accessories/hooded-baby-bath-towel-wXNUSlcIuKi4OgB29IjjSMtn.html",
+          "url_hash": "02ef644e7390b084daccd01ed42f466719bd66b504a671ef76f5edaa4d80e362",
+          "title": "Hooded Baby Bath Towel",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:49.264Z"
         }
       ]
     }
