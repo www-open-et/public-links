@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7177,
+      "next_id": 7178,
       "links": [
         {
           "id": 1,
@@ -109450,6 +109450,16 @@
           "title": "Veterinary Clinic– Quality Care for Your Pets | Tom Vet Clinic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:52.458Z"
+        },
+        {
+          "id": 7177,
+          "code": "7177",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/pet-services/veterinary-doctor-5xeNQn7Tme6DbXxnZWsi99UX.html",
+          "url_hash": "da11cddaba733c041db72dc312e78c1409d66047e10224e2955141d6aae41194",
+          "title": "Veterinary Doctor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:52.932Z"
         }
       ]
     }
