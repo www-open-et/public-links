@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7104,
+      "next_id": 7105,
       "links": [
         {
           "id": 1,
@@ -108720,6 +108720,16 @@
           "title": "Eyebrow Brush With Spoolie Dual Angled Brow Brush",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:20.488Z"
+        },
+        {
+          "id": 7104,
+          "code": "7104",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/makeup/golour-lipgloss-v6ngxkE3xHTW0MLuOifKkvVn.html",
+          "url_hash": "e4aa494680a4aaaf171615aff47b357319f57ee03d1db7e1ebc88862d7741060",
+          "title": "Golour Lipgloss",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:20.934Z"
         }
       ]
     }
