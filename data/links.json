@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4690,
+      "next_id": 4691,
       "links": [
         {
           "id": 1,
@@ -84580,6 +84580,16 @@
           "title": "Waterproof Raincoat",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:10.623Z"
+        },
+        {
+          "id": 4690,
+          "code": "4690",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/yaseetoce-pijaamaa-batalayaaya-ayenate-kalare-f1nJtISoiVEMCYV2rmYlTWQm.html",
+          "url_hash": "067560b287487b0b679c5eb64ca403a45b39885523e7d1570e3b05023747c87c",
+          "title": "የሴቶች ፒጃማ በተለያየ አይነት ከለር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:10.978Z"
         }
       ]
     }
