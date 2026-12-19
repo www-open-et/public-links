@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4507,
+      "next_id": 4508,
       "links": [
         {
           "id": 1,
@@ -82750,6 +82750,16 @@
           "title": "BYD Seagull 2024",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:04.709Z"
+        },
+        {
+          "id": 4507,
+          "code": "4507",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/byd-seagull-2024-white-rG0mxd5X7k4PU7gsptPioTxq.html",
+          "url_hash": "5c7d1843722d1e59e518fc7f096c78a16fc1ee19f2506734234aec3693bcb5d9",
+          "title": "BYD Seagull 2024 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:05.106Z"
         }
       ]
     }
