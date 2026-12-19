@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6475,
+      "next_id": 6476,
       "links": [
         {
           "id": 1,
@@ -102430,6 +102430,16 @@
           "title": "Table Clocks",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:32.783Z"
+        },
+        {
+          "id": 6475,
+          "code": "6475",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/decor-accessories/table-mate-aEzypSadOxNQU2BGoNYmrBqe.html",
+          "url_hash": "082e43dbd84cb3c23017d3ff94101da35806db8a6994d45735125b135050a9e4",
+          "title": "Table Mate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:33.206Z"
         }
       ]
     }
