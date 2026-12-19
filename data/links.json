@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4465,
+      "next_id": 4466,
       "links": [
         {
           "id": 1,
@@ -82330,6 +82330,16 @@
           "title": "አዳማ ታይልስ ቆርቆሮ 28 ጌጅ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:50.578Z"
+        },
+        {
+          "id": 4465,
+          "code": "4465",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/building-materials/kafetanyaa-theraate-yaalaacawe-lucky-yakeebele-mashafanyaa-tuboce-cable-trunking-gsvuNN1dTW4VlRyhMCS3Pcof.html",
+          "url_hash": "efa285cdc8c931307a77a94362a08877e35459a8c144e2738f3a5ebc70b3ac2d",
+          "title": "ከፍተኛ ጥራት ያላቸው “Lucky” የኬብል መሸፈኛ ቱቦች (Cable Trunking)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:50.980Z"
         }
       ]
     }
