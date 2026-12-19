@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2238,
+      "next_id": 2239,
       "links": [
         {
           "id": 1,
@@ -60060,6 +60060,16 @@
           "title": "MPCA Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:55.146Z"
+        },
+        {
+          "id": 2238,
+          "code": "2238",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/c8waEXLrZJ-senior-accountant",
+          "url_hash": "d421da2f4ead2651153bd504273db17f94ff71db23a2e62f039289a60feea343",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:55.390Z"
         }
       ]
     }
