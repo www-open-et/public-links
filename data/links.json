@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4963,
+      "next_id": 4964,
       "links": [
         {
           "id": 1,
@@ -87310,6 +87310,16 @@
           "title": "Logitech Headset",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:51.941Z"
+        },
+        {
+          "id": 4963,
+          "code": "4963",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/monster-ac320-open-ear-earbuds-oBcIczscMiqf5O46jOeiUzIJ.html",
+          "url_hash": "f9ae75221a922843419bc35925d88cc5f8a2e70cc66d722f8c30049cb941c08b",
+          "title": "Monster Ac320 Open Ear Earbuds.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:52.304Z"
         }
       ]
     }
