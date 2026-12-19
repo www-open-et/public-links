@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1627,
+      "next_id": 1628,
       "links": [
         {
           "id": 1,
@@ -53950,6 +53950,16 @@
           "title": "Skilled Professional Welders - Fitters / (Male)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:35.570Z"
+        },
+        {
+          "id": 1627,
+          "code": "1627",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/M3v9I4z9qc-intern-hr-procurement-program-support-and-it",
+          "url_hash": "e61b7aae1ff9dcfc045b08a3bf30104321ffc9faa0aa4e41c1049a43ac05af0d",
+          "title": "Intern (HR, Procurement, Program Support, and IT)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:35.818Z"
         }
       ]
     }
