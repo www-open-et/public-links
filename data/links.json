@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5208,
+      "next_id": 5209,
       "links": [
         {
           "id": 1,
@@ -89760,6 +89760,16 @@
           "title": "Eyelash Adhesive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:35.659Z"
+        },
+        {
+          "id": 5208,
+          "code": "5208",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/fit-me-foundation-maybelling-new-yourk-v1DUWawJZBzybumQpSnR7Csw.html",
+          "url_hash": "0bdec57237d7e320392e57dd28e3ee232279240f15aee5c16fb4d896cb642c4d",
+          "title": "Fit Me Foundation Maybelling New Yourk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:36.084Z"
         }
       ]
     }
