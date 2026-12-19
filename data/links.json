@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5653,
+      "next_id": 5654,
       "links": [
         {
           "id": 1,
@@ -94210,6 +94210,16 @@
           "title": "Panoxyl Acne Treatment Bar Soap",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:33.633Z"
+        },
+        {
+          "id": 5653,
+          "code": "5653",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/panoxyl-foaming-wash-3ccIWxnpclAD7PgkM7juyUPH.html",
+          "url_hash": "7b410ddc8f2670d5c648028bcfa520cfac5d28d3011b59ddffca7e926bfc4d15",
+          "title": "Panoxyl Foaming Wash",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:34.122Z"
         }
       ]
     }
