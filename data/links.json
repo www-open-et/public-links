@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7011,
+      "next_id": 7012,
       "links": [
         {
           "id": 1,
@@ -107790,6 +107790,16 @@
           "title": "The Lenovo Thinkplus Th10",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:39.625Z"
+        },
+        {
+          "id": 7011,
+          "code": "7011",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/heavy-equipments-machinery/13-m-bank-loan-8RYmesV4qv97yENXQ4iPnmso.html",
+          "url_hash": "e7f4df0311302219daf2e44a92ee2f1b85f1bfb92eb06b73dc00aa1ec5f06a0e",
+          "title": "13. M Bank Loan",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:40.022Z"
         }
       ]
     }
