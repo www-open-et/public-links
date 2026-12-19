@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 328,
+      "next_id": 329,
       "links": [
         {
           "id": 1,
@@ -40960,6 +40960,16 @@
           "title": "Bunna Insurance S.C. – 4 Job Vacancies (December 2026)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:22.707Z"
+        },
+        {
+          "id": 328,
+          "code": "0328",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/business-and-financial-analysis-lead-vacancy-2026-0fbae8da",
+          "url_hash": "8885212d9e35ea0a89515646759709d4f609743af02ae6cb25eb1e0f5c09ce81",
+          "title": "Business and Financial Analysis Lead Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:22.860Z"
         }
       ]
     }
