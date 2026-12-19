@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4337,
+      "next_id": 4338,
       "links": [
         {
           "id": 1,
@@ -81050,6 +81050,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:08.088Z"
+        },
+        {
+          "id": 4337,
+          "code": "4337",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accounting-and-finance-cvs/accountant-dhNckzwS2NeyjCZc2ReEcHmj.html",
+          "url_hash": "4cf1d3006d96db37d89c8596388dbc6909ab07f6f923ada7f3d5f6497bebe23b",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:08.424Z"
         }
       ]
     }
