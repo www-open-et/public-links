@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5872,
+      "next_id": 5873,
       "links": [
         {
           "id": 1,
@@ -96400,6 +96400,16 @@
           "title": "1.2meter Teddy Bear With Color",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:12.883Z"
+        },
+        {
+          "id": 5872,
+          "code": "5872",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/toys/avengers-hero-ironman-rz5JlHMwdNJEBCHNc6zhFGDB.html",
+          "url_hash": "3bea2cc6bdd089c786196169642aae5e3c84939665c7d24c898ff0e2f5cab3b1",
+          "title": "Avengers Hero Ironman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:13.208Z"
         }
       ]
     }
