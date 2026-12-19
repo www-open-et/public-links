@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4531,
+      "next_id": 4532,
       "links": [
         {
           "id": 1,
@@ -82990,6 +82990,16 @@
           "title": "Toyota Corolla Verso Automatic 2003 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:12.854Z"
+        },
+        {
+          "id": 4531,
+          "code": "4531",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-fortuner-2-4-d-rwd-2019-white-7WIrZIXVSpiJj8k40qmZdQVA.html",
+          "url_hash": "189dd407ed98e6cf1f9194f069adcf54e43c00b743a207e5aad7e1c3346ed6f8",
+          "title": "Toyota Fortuner 2.4 D RWD 2019 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:13.149Z"
         }
       ]
     }
