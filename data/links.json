@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4951,
+      "next_id": 4952,
       "links": [
         {
           "id": 1,
@@ -87190,6 +87190,16 @@
           "title": "iPhone Earphone",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:47.562Z"
+        },
+        {
+          "id": 4951,
+          "code": "4951",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/jbl-520-headset-aDltMb114HZuexmeBx38lTkc.html",
+          "url_hash": "723f9e386f0b13502ca9d85a2a52667fa509dc1c697f3eb7cd19de06858dcfd8",
+          "title": "JBL 520 Headset",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:47.910Z"
         }
       ]
     }
