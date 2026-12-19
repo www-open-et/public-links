@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6771,
+      "next_id": 6772,
       "links": [
         {
           "id": 1,
@@ -105390,6 +105390,16 @@
           "title": "የተበላሸ ጥፍርን ወደ ተፈጥሮ ቦታው የሚመልስ Lanthome Nail Repair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:52.869Z"
+        },
+        {
+          "id": 6771,
+          "code": "6771",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/birds/abbysinian-parrots-gj3EbGt8HkeUpLD4MNAuy4aL.html",
+          "url_hash": "298eac6949d8d50317a7e4277acde99d400c84b099eb94aee2c8e07ffc27818b",
+          "title": "Abbysinian Parrots",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:53.221Z"
         }
       ]
     }
