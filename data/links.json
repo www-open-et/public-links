@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3633,
+      "next_id": 3634,
       "links": [
         {
           "id": 1,
@@ -74010,6 +74010,16 @@
           "title": "Gk Men Perfume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:18.358Z"
+        },
+        {
+          "id": 3633,
+          "code": "3633",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/kamrah-perfume-jO1CRTzSOiuh3BCrRsJzUWNP.html",
+          "url_hash": "52ee85786bd44eb7140e26b4684452c6c2a78936637d19da4238508fa465800e",
+          "title": "Kamrah Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:18.730Z"
         }
       ]
     }
