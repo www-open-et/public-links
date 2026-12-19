@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7225,
+      "next_id": 7226,
       "links": [
         {
           "id": 1,
@@ -109930,6 +109930,16 @@
           "title": "Seoul 1988 (30ml /1.01 Fl.Oz) Retinal Liposome 2% + Black Ginseng",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:14.519Z"
+        },
+        {
+          "id": 7225,
+          "code": "7225",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/skin-care/skin-aqua-sunscreen-spf50-mkoWiUVhOU9BPChykopFambl.html",
+          "url_hash": "b7e0a9944dd5fbd83310ab7ec429d59caf1606a6ccf267a03527481676011400",
+          "title": "Skin Aqua Sunscreen Spf50",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:14.970Z"
         }
       ]
     }
