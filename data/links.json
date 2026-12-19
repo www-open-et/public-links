@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5361,
+      "next_id": 5362,
       "links": [
         {
           "id": 1,
@@ -91290,6 +91290,16 @@
           "title": "3d Charcoal Whitening",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:35.138Z"
+        },
+        {
+          "id": 5361,
+          "code": "5361",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/4-soft-bristles-brush-heads-sonic-electric-toothbrush-pHyjrSVVl8WbQbBAFoKFyEXF.html",
+          "url_hash": "2bf0a479666b08ffe28ff32064717aaa0f33433e2cdc3fb3092c692d42ec8fa1",
+          "title": "4 Soft Bristles Brush Heads Sonic Electric Toothbrush",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:35.578Z"
         }
       ]
     }
