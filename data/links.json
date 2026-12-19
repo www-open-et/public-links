@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3759,
+      "next_id": 3760,
       "links": [
         {
           "id": 1,
@@ -75270,6 +75270,16 @@
           "title": "Satellite Dish Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:57.099Z"
+        },
+        {
+          "id": 3759,
+          "code": "3759",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/safety-equipment/american-safety-suit-dF5BPL8eniK2hYJhMr7oLsay.html",
+          "url_hash": "85abbb2024f84b00735f60794804533e0d94e8ff350d87dba988a4ea036cfbe9",
+          "title": "American Safety Suit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:57.418Z"
         }
       ]
     }
