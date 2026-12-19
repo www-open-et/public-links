@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1275,
+      "next_id": 1276,
       "links": [
         {
           "id": 1,
@@ -50430,6 +50430,16 @@
           "title": "Regional Immunization HIS specialist – Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:17.129Z"
+        },
+        {
+          "id": 1275,
+          "code": "1275",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/DKn9yzYzsb-pharmaceuticals-import-sales-office",
+          "url_hash": "57f0292001220d8dc040e0d6dd1ec0a4671274123d3cae90571a41b3ed787725",
+          "title": "Pharmaceuticals Import Sales Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:17.323Z"
         }
       ]
     }
