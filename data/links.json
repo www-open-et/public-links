@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5762,
+      "next_id": 5763,
       "links": [
         {
           "id": 1,
@@ -95300,6 +95300,16 @@
           "title": "Chia Seeds",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:19.096Z"
+        },
+        {
+          "id": 5762,
+          "code": "5762",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/creatine-monohydrate-250g-50-servings-32UvJNt4P7NnrqpDVV9RcJGy.html",
+          "url_hash": "330c9b5a8787f54f0a7e7eb7cb754a728b78874c88e414f3da13c0cbb9d50196",
+          "title": "Creatine Monohydrate 250g ( 50 Servings)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:19.490Z"
         }
       ]
     }
