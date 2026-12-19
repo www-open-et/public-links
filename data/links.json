@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4443,
+      "next_id": 4444,
       "links": [
         {
           "id": 1,
@@ -82110,6 +82110,16 @@
           "title": "ሴት የፈለፈለች ቢጫ ሪቨርስ ዊንግ ፖተር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:43.378Z"
+        },
+        {
+          "id": 4443,
+          "code": "4443",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/books-and-games/3-in-1-chess-game-rpJ0WVSxNxJHU38VGkmZNlz3.html",
+          "url_hash": "3d680eeb1d7bb420c2ab1a057a291ecde18ed7b3350f5f24592eff14225597e1",
+          "title": "3 In 1 CHESS GAME",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:43.732Z"
         }
       ]
     }
