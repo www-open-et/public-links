@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6811,
+      "next_id": 6812,
       "links": [
         {
           "id": 1,
@@ -105790,6 +105790,16 @@
           "title": "Folding Camping Chair /የጉዞ ወንበር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:10.441Z"
+        },
+        {
+          "id": 6811,
+          "code": "6811",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/linorowote-yamigabaa-folding-bed-dxO0crDwldGO6ZEakhEBrJqI.html",
+          "url_hash": "47eae881f80f37f2c5e5121ba37d56312237a167dc251746fa8d6271eeb7cc72",
+          "title": "ሊኖሮዎት የሚገባ Folding Bed",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:10.871Z"
         }
       ]
     }
