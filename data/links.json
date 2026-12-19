@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1561,
+      "next_id": 1562,
       "links": [
         {
           "id": 1,
@@ -53290,6 +53290,16 @@
           "title": "Food Court Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:21.601Z"
+        },
+        {
+          "id": 1561,
+          "code": "1561",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/KT4WbTmMW6-project-officer",
+          "url_hash": "826142a3bdadb6acbbb45c29c4578c5418ab553508f2f3405d89436ca238a773",
+          "title": "Project Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:21.796Z"
         }
       ]
     }
