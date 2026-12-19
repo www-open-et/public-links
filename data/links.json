@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 581,
+      "next_id": 582,
       "links": [
         {
           "id": 1,
@@ -43490,6 +43490,16 @@
           "title": "People and Culture Officer – HR Admin",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:07.048Z"
+        },
+        {
+          "id": 581,
+          "code": "0581",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/pharmaceutical-import-sales-logistics-coordinator-c50bc982",
+          "url_hash": "5efa53131e141a8138bf23d7ecac9c097dc78bc7ea9eed0dff666e776f6b7740",
+          "title": "Pharmaceutical Import Sales & Logistics Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:07.215Z"
         }
       ]
     }
