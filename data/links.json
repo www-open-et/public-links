@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1727,
+      "next_id": 1728,
       "links": [
         {
           "id": 1,
@@ -54950,6 +54950,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:56.898Z"
+        },
+        {
+          "id": 1727,
+          "code": "1727",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Ox7F0T3qqm-finance-intern-nunhems-ethiopia-plc",
+          "url_hash": "a3499e8d63fe73bf7658c229f40096a86f495e7643d15c21899b26c57709ed98",
+          "title": "Finance Intern - Nunhems Ethiopia Plc",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:57.086Z"
         }
       ]
     }
