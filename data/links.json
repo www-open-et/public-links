@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5339,
+      "next_id": 5340,
       "links": [
         {
           "id": 1,
@@ -91070,6 +91070,16 @@
           "title": "#ቡልቡላ ለንግድ ሴንተር በሆነ ቦታ ላይ_90% የተጠናቀቀ የንግድ ሱቆች ሽያጭ ከሪልስቴት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:26.478Z"
+        },
+        {
+          "id": 5339,
+          "code": "5339",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/compound-apartment-lovers-vf8JN9dq7ITp4Na2klSuns6.html",
+          "url_hash": "197fd19f7267b274843e4c797a57d893b4dd934a7e6873d318c6433b9efdd428",
+          "title": "Compound Apartment Lovers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:26.875Z"
         }
       ]
     }
