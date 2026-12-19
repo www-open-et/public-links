@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6860,
+      "next_id": 6861,
       "links": [
         {
           "id": 1,
@@ -106280,6 +106280,16 @@
           "title": "Alpha Home Tutors አልፋ ቤት ለቤት አስጠኚዎች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:32.912Z"
+        },
+        {
+          "id": 6860,
+          "code": "6860",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/child-care-and-education-services/bilchita-tutor-fYrQIZO8q44Mk6T8q5FINEI7.html",
+          "url_hash": "bb5ef239fba1e324ee22cba6f3262a318ee3188a66e19ecc581b7b0af067fd8d",
+          "title": "Bilchita Tutor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:33.284Z"
         }
       ]
     }
