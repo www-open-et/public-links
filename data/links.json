@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1480,
+      "next_id": 1481,
       "links": [
         {
           "id": 1,
@@ -52480,6 +52480,16 @@
           "title": "Physical Education Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:59.717Z"
+        },
+        {
+          "id": 1480,
+          "code": "1480",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Icj9eCHwhH-cylinder-machine-operator",
+          "url_hash": "477280b944a6ecc569cfb020893f5e165c417ac505419e6f58e5469278732c3f",
+          "title": "Cylinder machine Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:59.955Z"
         }
       ]
     }
