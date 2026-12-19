@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 940,
+      "next_id": 941,
       "links": [
         {
           "id": 1,
@@ -47080,6 +47080,16 @@
           "title": "Project Officer – Multipurpose Cash Assistance (MPCA)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:12.270Z"
+        },
+        {
+          "id": 940,
+          "code": "0940",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5Fwsmv27J0-site-engineer",
+          "url_hash": "4a123fde6e5d44df9baf699277c363e914ffcc06aeac0f02b56023f643049216",
+          "title": "Site Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:12.493Z"
         }
       ]
     }
