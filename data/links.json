@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3098,
+      "next_id": 3099,
       "links": [
         {
           "id": 1,
@@ -68660,6 +68660,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:37.465Z"
+        },
+        {
+          "id": 3098,
+          "code": "3098",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wFnr4Mg7yK-peace-and-conflict-transformation-officer",
+          "url_hash": "ef157535ecc89becd1b04bdfa5fab493028c47a066e431ae8ddb7ad2499502e9",
+          "title": "Peace and Conflict Transformation Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:37.718Z"
         }
       ]
     }
