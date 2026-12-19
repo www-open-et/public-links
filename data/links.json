@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3367,
+      "next_id": 3368,
       "links": [
         {
           "id": 1,
@@ -71350,6 +71350,16 @@
           "title": "Hygiene Promoter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:00.375Z"
+        },
+        {
+          "id": 3367,
+          "code": "3367",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/QBJLSWnkthvHGxnP9",
+          "url_hash": "076e46d62fa38edb4be0ebf8e43548d21c257e24429bef00d3203970bea6d659",
+          "title": "Senior Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:00.626Z"
         }
       ]
     }
