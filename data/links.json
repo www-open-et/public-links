@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6760,
+      "next_id": 6761,
       "links": [
         {
           "id": 1,
@@ -105280,6 +105280,16 @@
           "title": "Bag Under Armour Sport",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:48.026Z"
+        },
+        {
+          "id": 6760,
+          "code": "6760",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/bags/black-nike-gym-bag-lmbUM6nApE5HtBjpPmqyD2BR.html",
+          "url_hash": "0c46e0896f4590b75d5dcf863a64d62478ec94652f8459ff640b16a1d2567ad4",
+          "title": "Black Nike Gym Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:48.480Z"
         }
       ]
     }
