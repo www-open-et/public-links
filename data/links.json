@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4235,
+      "next_id": 4236,
       "links": [
         {
           "id": 1,
@@ -80030,6 +80030,16 @@
           "title": "Safe Box 10kg 19litre",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:25.745Z"
+        },
+        {
+          "id": 4235,
+          "code": "4235",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/sales-and-telemarketing-cvs/online-cv-seeking-wxCcYMrhl6feYscW9yU66Xb4.html",
+          "url_hash": "91ec657b3f6ce23fb71d8282e51a0186c255bfc9f8a2dbbd23223ca120cdda5a",
+          "title": "Online Cv Seeking",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:26.095Z"
         }
       ]
     }
