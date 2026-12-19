@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5320,
+      "next_id": 5321,
       "links": [
         {
           "id": 1,
@@ -90880,6 +90880,16 @@
           "title": "3bdrm Apartment In ሰሚት ዋይት ሀውስ የመኖሪያ, Bole For Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:18.953Z"
+        },
+        {
+          "id": 5320,
+          "code": "5320",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/6bdrm-house-in-hayaate-bole-for-sale-49XtK0LfMSsucyPvCmqAVv6Z.html",
+          "url_hash": "2cc0f09c2cecc04d8779cbcca630bc97b5573f7b27d79630217d6e360611bcf7",
+          "title": "6bdrm House In ሀያት, Bole For Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:19.361Z"
         }
       ]
     }
