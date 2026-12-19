@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4290,
+      "next_id": 4291,
       "links": [
         {
           "id": 1,
@@ -80580,6 +80580,16 @@
           "title": "Printer Ink",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:44.167Z"
+        },
+        {
+          "id": 4290,
+          "code": "4290",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories-and-supplies-for-electronics/printer-toner-85a-q4nPlDFbaprxcI0FFZkYGEY6.html",
+          "url_hash": "c4b469adb18ad981268e5681ee44a2b4029d8b16d980e21eb9f3cf834b9d5052",
+          "title": "Printer Toner 85a",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:44.531Z"
         }
       ]
     }
