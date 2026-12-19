@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5664,
+      "next_id": 5665,
       "links": [
         {
           "id": 1,
@@ -94320,6 +94320,16 @@
           "title": "The Ordinary Salicylic Acid 2% Solution",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:38.443Z"
+        },
+        {
+          "id": 5664,
+          "code": "5664",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/a58-plus-women-smart-watch-qbwUBTuGQ2BlmEyqqh4UTRdY.html",
+          "url_hash": "3e9d853161bd021500d6ce533aac65fe5435c46b1e5bfc2c1d24cc3699e89673",
+          "title": "A58 Plus Women Smart Watch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:38.861Z"
         }
       ]
     }
