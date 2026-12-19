@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7009,
+      "next_id": 7010,
       "links": [
         {
           "id": 1,
@@ -107770,6 +107770,16 @@
           "title": "Sefty Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:38.792Z"
+        },
+        {
+          "id": 7009,
+          "code": "7009",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/headphones/bose-quietcomfort-headphonesh-mhaAMrONwd5QAiatUpMNVsQK.html",
+          "url_hash": "0be3d0b9e41ff79afc543ad9fa864f34ae4a64e1dcadeeb23eca099c02a5ff77",
+          "title": "Bose Quietcomfort Headphonesh",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:39.229Z"
         }
       ]
     }
