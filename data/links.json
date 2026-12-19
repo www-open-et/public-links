@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5796,
+      "next_id": 5797,
       "links": [
         {
           "id": 1,
@@ -95640,6 +95640,16 @@
           "title": "New Apple iPad Pro 32 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:33.983Z"
+        },
+        {
+          "id": 5796,
+          "code": "5796",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-c-idea-cm513-pro-1-tb-black-eMilb5fxE3JTvemFGpjFe0UP.html",
+          "url_hash": "d608988504b053154d3dc9117d1ec50a152b1e0c08b523df48e1a81b7d1a3ebd",
+          "title": "New C idea CM513 Pro 1 TB Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:34.340Z"
         }
       ]
     }
