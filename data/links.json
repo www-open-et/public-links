@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3565,
+      "next_id": 3566,
       "links": [
         {
           "id": 1,
@@ -73330,6 +73330,16 @@
           "title": "Turkey Imported And Local Metal Products",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:57.745Z"
+        },
+        {
+          "id": 3565,
+          "code": "3565",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/building-materials/yashebo-meretoce-gabion-box-wire-mesh-barbed-wire-333pQioRY8KvV1rqMYUCi24T.html",
+          "url_hash": "717b912a77908e6c4a9dace27ff74fbf5b973843b4ef3da5c848db7bb33ee318",
+          "title": "የሽቦ ምርቶች, Gabion Box, Wire Mesh, Barbed Wire",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:58.079Z"
         }
       ]
     }
