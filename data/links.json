@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2662,
+      "next_id": 2663,
       "links": [
         {
           "id": 1,
@@ -64300,6 +64300,16 @@
           "title": "Customer Relation Manager I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:39.398Z"
+        },
+        {
+          "id": 2662,
+          "code": "2662",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/lqh9PSAICK-microbiologist",
+          "url_hash": "ca9ac789e602a4cc2565bae149d9378a0d923bbadd7c5d491d92e2b958aeff7a",
+          "title": "Microbiologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:39.639Z"
         }
       ]
     }
