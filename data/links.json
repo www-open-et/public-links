@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4333,
+      "next_id": 4334,
       "links": [
         {
           "id": 1,
@@ -81010,6 +81010,16 @@
           "title": "የቁምጣ ሼኘዌር ለ ሴቶች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:06.893Z"
+        },
+        {
+          "id": 4333,
+          "code": "4333",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/yaseetoce-pijaamaa-sleep-wear-in39tNi20jxA1XhMVs8tI9Ft.html",
+          "url_hash": "4be59bd37eed9e9b3bbbf88d5b8cc7a999bd4a20298392121bbd0f2eceafbe30",
+          "title": "የሴቶች ፒጃማ (Sleep Wear)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:07.163Z"
         }
       ]
     }
