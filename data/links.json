@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7298,
+      "next_id": 7299,
       "links": [
         {
           "id": 1,
@@ -110660,6 +110660,16 @@
           "title": "Cacion 371. Kena Tesabi. New",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:48.687Z"
+        },
+        {
+          "id": 7298,
+          "code": "7298",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/cacion-371-terga-a22-3f25ewW2PfuQ4SLYopBw8GOQ.html",
+          "url_hash": "b5fec874e1c4e7fdb9491d7a0208ae3dff3261759170e1a47c191c4a1fbaa442",
+          "title": "Cacion. 371.Terga A22",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:49.175Z"
         }
       ]
     }
