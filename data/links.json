@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 299,
+      "next_id": 300,
       "links": [
         {
           "id": 1,
@@ -40670,6 +40670,16 @@
           "title": "Associate Branch Sales & Customer Service Officer – Fresh Graduates",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:17.816Z"
+        },
+        {
+          "id": 299,
+          "code": "0299",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/associate-field-officer-eed01c24",
+          "url_hash": "4127f52b8b88399858ee7ed882a76dfd92893e61617961906e87b61cab069d29",
+          "title": "Associate Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:17.985Z"
         }
       ]
     }
