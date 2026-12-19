@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5767,
+      "next_id": 5768,
       "links": [
         {
           "id": 1,
@@ -95350,6 +95350,16 @@
           "title": "Gold Creatine 60 Serving – With Delivery (300g)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:21.186Z"
+        },
+        {
+          "id": 5767,
+          "code": "5767",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/l-arginine-100-veg-capsules-500-mg-per-capsules-r3WTepv6fd96t3djT4T7zqDv.html",
+          "url_hash": "72e1e2bf11b98225cbac63edd1f302e28b045e34042c83fdd402d207157fd5d8",
+          "title": "L-Arginine, 100 Veg Capsules (500 Mg Per Capsules)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:21.670Z"
         }
       ]
     }
