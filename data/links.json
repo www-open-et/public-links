@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2833,
+      "next_id": 2834,
       "links": [
         {
           "id": 1,
@@ -66010,6 +66010,16 @@
           "title": "Cupper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:24.007Z"
+        },
+        {
+          "id": 2833,
+          "code": "2833",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/pz1bGOf40H-ivf-nurse",
+          "url_hash": "2ab77a7e904e19c89018da3c66fa1e80954713106e9d8991b2e7affadea57df0",
+          "title": "IVF NURSE",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:24.276Z"
         }
       ]
     }
