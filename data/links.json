@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2852,
+      "next_id": 2853,
       "links": [
         {
           "id": 1,
@@ -66200,6 +66200,16 @@
           "title": "Product Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:29.395Z"
+        },
+        {
+          "id": 2852,
+          "code": "2852",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qE4hYimwdK-junior-coffee-operator-electrician",
+          "url_hash": "89a7422b763971cd2cb2b8197a972df938934fdf7fd3ea7faa3391b40f619a3a",
+          "title": "Junior Coffee Operator / Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:29.713Z"
         }
       ]
     }
