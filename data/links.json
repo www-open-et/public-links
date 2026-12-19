@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 247,
+      "next_id": 248,
       "links": [
         {
           "id": 1,
@@ -40150,6 +40150,16 @@
           "title": "Senior Auto Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:09.678Z"
+        },
+        {
+          "id": 247,
+          "code": "0247",
+          "business": "yayehutmarket",
+          "url": "https://erp.origintechnologies.org/jobs/detail/store-officer-1287",
+          "url_hash": "d0c30704925f3b930811658f8eda614757f0f4371fab7cc638e3fe83ced09c71",
+          "title": "Store Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:09.824Z"
         }
       ]
     }
