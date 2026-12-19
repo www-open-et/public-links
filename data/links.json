@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6083,
+      "next_id": 6084,
       "links": [
         {
           "id": 1,
@@ -98510,6 +98510,16 @@
           "title": "Water Bottle for Kid's",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:41.809Z"
+        },
+        {
+          "id": 6083,
+          "code": "6083",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/kitchen-and-dining/water-bottle-ucXOtJysKOm672Hjrp4pYq8b.html",
+          "url_hash": "ca277f07bfa1627a7c3e8fddd01013fbc9ab8b11e53d15523f07341f3a5c5337",
+          "title": "Water Bottle",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:42.237Z"
         }
       ]
     }
