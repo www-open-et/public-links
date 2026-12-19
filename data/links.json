@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7310,
+      "next_id": 7311,
       "links": [
         {
           "id": 1,
@@ -110780,6 +110780,16 @@
           "title": "Cinotruck Cacion 2023. Bank 4.1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:54.202Z"
+        },
+        {
+          "id": 7310,
+          "code": "7310",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/cinotruck-cacion-2024-model-zTI3eoSQM5Xa7oH0afiw3xUN.html",
+          "url_hash": "ae926abc036e8fbd410492d1bbf5757a6a9f4638b59bac88cd6679bab1c3328c",
+          "title": "Cinotruck Cacion. 2024 Model",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:54.617Z"
         }
       ]
     }
