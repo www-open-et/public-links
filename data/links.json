@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6793,
+      "next_id": 6794,
       "links": [
         {
           "id": 1,
@@ -105610,6 +105610,16 @@
           "title": "Landscape Lighting Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:02.714Z"
+        },
+        {
+          "id": 6793,
+          "code": "6793",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/building-and-trades-services/natural-stone-art-work-ll2EA73ISGBsGmGPJmJtSzSa.html",
+          "url_hash": "da2bac2bc2c7a49a2df50780445ce819bef3f485016351aeb6d9551d593224ed",
+          "title": "Natural Stone Art Work",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:03.115Z"
         }
       ]
     }
