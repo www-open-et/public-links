@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 965,
+      "next_id": 966,
       "links": [
         {
           "id": 1,
@@ -47330,6 +47330,16 @@
           "title": "Two-Roll, Calender  Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:17.016Z"
+        },
+        {
+          "id": 965,
+          "code": "0965",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5wlLtg8wN7-after-sales-service-coordinator",
+          "url_hash": "9f52487e8d31a5ea82a30d8da1877ee43a3f277fa6e7b906cafa0f7e68b42a95",
+          "title": "After Sales Service Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:17.225Z"
         }
       ]
     }
