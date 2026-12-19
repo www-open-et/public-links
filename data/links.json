@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4850,
+      "next_id": 4851,
       "links": [
         {
           "id": 1,
@@ -86180,6 +86180,16 @@
           "title": "Civil Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:09.334Z"
+        },
+        {
+          "id": 4850,
+          "code": "4850",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/engineering-and-architecture-cvs/company-sales-representative-oIuqfXKL2TUSYfNrEBL7PFt0.html",
+          "url_hash": "ec64f0444d1e618fb6c072b7873f49e1fba1598851bd6f2066f920daa1987d9a",
+          "title": "Company Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:09.710Z"
         }
       ]
     }
