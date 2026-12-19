@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5663,
+      "next_id": 5664,
       "links": [
         {
           "id": 1,
@@ -94310,6 +94310,16 @@
           "title": "The Ordinary Niacinamide 10% + Zinc 1%",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:38.023Z"
+        },
+        {
+          "id": 5663,
+          "code": "5663",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/the-ordinary-salicylic-acid-2-solution-3BuHzq7KBvZC9EGHtEkGluuP.html",
+          "url_hash": "6502379f0e3eb20cb6e0cc3eac43b352a639da5f3a4ac8bc502d1d1cfa5f4adc",
+          "title": "The Ordinary Salicylic Acid 2% Solution",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:38.443Z"
         }
       ]
     }
