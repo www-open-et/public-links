@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5992,
+      "next_id": 5993,
       "links": [
         {
           "id": 1,
@@ -97600,6 +97600,16 @@
           "title": "Minoxidil for Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:03.192Z"
+        },
+        {
+          "id": 5992,
+          "code": "5992",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/headphones/pro-6s-airpod-elevate-your-listening-pUrmFvAjEqfbg9eejCcrlcqK.html",
+          "url_hash": "2dd699901807a813f744c7589dc1904e21b4a6478b439d39c814c51d25105e2e",
+          "title": "Pro 6s Airpod Elevate Your Listening",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:03.633Z"
         }
       ]
     }
