@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 824,
+      "next_id": 825,
       "links": [
         {
           "id": 1,
@@ -45920,6 +45920,16 @@
           "title": "Food Security and Livelihood Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:50.435Z"
+        },
+        {
+          "id": 824,
+          "code": "0824",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2WocLQBy7H-customer-service-supervisoraccountant",
+          "url_hash": "36a63b96e44f78093b78f14816528223c621b843e25736c1d72453d3257d6ce9",
+          "title": "Customer service Supervisor(Accountant)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:50.613Z"
         }
       ]
     }
