@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 768,
+      "next_id": 769,
       "links": [
         {
           "id": 1,
@@ -45360,6 +45360,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:40.086Z"
+        },
+        {
+          "id": 768,
+          "code": "0768",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/1734f3LvnV-structural-design-engineer",
+          "url_hash": "78d701ed0e3b9cf7eab3e1b17f6c06aba631195c76d48f2ba9e5509ab9b96431",
+          "title": "STRUCTURAL DESIGN ENGINEER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:40.254Z"
         }
       ]
     }
