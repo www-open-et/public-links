@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3153,
+      "next_id": 3154,
       "links": [
         {
           "id": 1,
@@ -69210,6 +69210,16 @@
           "title": "Sr. Technical Sales Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:52.911Z"
+        },
+        {
+          "id": 3153,
+          "code": "3153",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xVoScyBg6K-project-coordinator-telemt-wereda-project",
+          "url_hash": "6540a1920bb1dbffe244d52e31eb881cd5428402cff34fdabea208010e717555",
+          "title": "Project Coordinator , Telemt Wereda Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:53.155Z"
         }
       ]
     }
