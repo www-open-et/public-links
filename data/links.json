@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5247,
+      "next_id": 5248,
       "links": [
         {
           "id": 1,
@@ -90150,6 +90150,16 @@
           "title": "Tommee Tippee Advanced Anti-Colic Newborn Baby Bottle",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:50.454Z"
+        },
+        {
+          "id": 5247,
+          "code": "5247",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/maternity-and-pregnancy/wearable-electric-breast-pump-cT5aS3kOtjZMXWXJflQNDBsm.html",
+          "url_hash": "79625b4cf4b8171bf4d9b41bf6f7eab087174140ad45d9c208c84b36d7bc544d",
+          "title": "Wearable Electric Breast Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:50.883Z"
         }
       ]
     }
