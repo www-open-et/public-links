@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6112,
+      "next_id": 6113,
       "links": [
         {
           "id": 1,
@@ -98800,6 +98800,16 @@
           "title": "A4 Laminator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:53.932Z"
+        },
+        {
+          "id": 6112,
+          "code": "6112",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/repair-services/kb-pump-and-motor-repair-yapaanepe-enaa-yamotare-theganaa-rsUCT4VvcQastQjgsDhfuhyV.html",
+          "url_hash": "44d3421fce22b94a258a52885d026cd1c04b30d62b6f292de17304fbf58526c1",
+          "title": "Kb Pump and Motor Repair የፓንፕ እና የሞተር ጥገና",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:54.272Z"
         }
       ]
     }
