@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6441,
+      "next_id": 6442,
       "links": [
         {
           "id": 1,
@@ -102090,6 +102090,16 @@
           "title": "Home Tutorial ቤት ለቤት አስጠኚ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:18.199Z"
+        },
+        {
+          "id": 6441,
+          "code": "6441",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/child-care-and-education-services/online-and-one-to-one-tutor-v9iwYbAWMhKki1nMtdnvPNKw.html",
+          "url_hash": "f53489a067c8dced03f5e802fe5d4df217e102b2c31e65233b2dfa0c4dbbfa99",
+          "title": "Online and One-to-One Tutor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:18.631Z"
         }
       ]
     }
