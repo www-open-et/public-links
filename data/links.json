@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6043,
+      "next_id": 6044,
       "links": [
         {
           "id": 1,
@@ -98110,6 +98110,16 @@
           "title": "Toyota Corolla 2003 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:24.592Z"
+        },
+        {
+          "id": 6043,
+          "code": "6043",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/child-care-and-education-services/home-tutorial-yabeete-labeete-asethanyi-1GsY73icjLLrAxDM4DORz2u1.html",
+          "url_hash": "795e77ffd24c064d6492b59e33c553e346af20a2046678f3b23ea24f33a62800",
+          "title": "Home Tutorial የቤት ለቤት አስጠኚ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:24.993Z"
         }
       ]
     }
