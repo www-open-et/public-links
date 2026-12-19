@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5071,
+      "next_id": 5072,
       "links": [
         {
           "id": 1,
@@ -88390,6 +88390,16 @@
           "title": "Furnished 3bdrm Apartment in Bole for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:34.273Z"
+        },
+        {
+          "id": 5071,
+          "code": "5071",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-rent/furnished-3bdrm-apartment-in-megenaga-bole-for-rent-3cB2x8CY1L3RzBLflkHnhamI.html",
+          "url_hash": "da96736c039f58c7c68683967aceb0409248fdd0b9d54c6050e344d6dc481c55",
+          "title": "Furnished 3bdrm Apartment in Megenaga, Bole for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:34.622Z"
         }
       ]
     }
