@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3203,
+      "next_id": 3204,
       "links": [
         {
           "id": 1,
@@ -69710,6 +69710,16 @@
           "title": "Deputy Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:06.945Z"
+        },
+        {
+          "id": 3203,
+          "code": "3203",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/yfOYA7gPcb-senior-auto-engineer",
+          "url_hash": "26e1aaeba34085d73a0d95084ed75700907790023ab862b8a6b418c2d9714609",
+          "title": "Senior Auto-Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:07.211Z"
         }
       ]
     }
