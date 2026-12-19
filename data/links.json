@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4426,
+      "next_id": 4427,
       "links": [
         {
           "id": 1,
@@ -81940,6 +81940,16 @@
           "title": "Palmer's Body Oils",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:37.856Z"
+        },
+        {
+          "id": 4426,
+          "code": "4426",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/palmers-cocoa-butter-cZPtxnvfI2OW4ctzhImiVsk1.html",
+          "url_hash": "4e7daa5afe1278aa3838307be6517ca2942e29363602abeb7a15e9bbc3b2b4bc",
+          "title": "Palmer's Cocoa Butter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:38.155Z"
         }
       ]
     }
