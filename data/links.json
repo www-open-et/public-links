@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3802,
+      "next_id": 3803,
       "links": [
         {
           "id": 1,
@@ -75700,6 +75700,16 @@
           "title": "Puncher,720(ፐንቸር)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:09.994Z"
+        },
+        {
+          "id": 3802,
+          "code": "3802",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/stationery/pvc-stationary-gassim-pivisi-kNSRVqO4mysbT8irxxthQ1Hg.html",
+          "url_hash": "b9776ef7622378915078567d683d805bb6ff0fe423ad05ba220ff95f5c12df6a",
+          "title": "PVC Stationary (Gassim)(ፒቪሲ)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:10.294Z"
         }
       ]
     }
