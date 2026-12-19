@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3426,
+      "next_id": 3427,
       "links": [
         {
           "id": 1,
@@ -71940,6 +71940,16 @@
           "title": "Livestock Procurement and Sourcing Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:16.859Z"
+        },
+        {
+          "id": 3426,
+          "code": "3426",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/n5ooizp3N4Z87xENA",
+          "url_hash": "71f221e71d3b79ca1d342da9bc149385a9898a40fbec8947b12fbad9e7ee94d2",
+          "title": "Insurance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:17.152Z"
         }
       ]
     }
