@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5490,
+      "next_id": 5491,
       "links": [
         {
           "id": 1,
@@ -92580,6 +92580,16 @@
           "title": "10kw Solar System = Full Home Backup!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:25.637Z"
+        },
+        {
+          "id": 5490,
+          "code": "5490",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/power-equipments/12kw-solar-panel-invertor-and-lithium-ion-batteries-n7mpmYVJF10FZWP0hpkdbnUX.html",
+          "url_hash": "61c9b1abb423c1e66aea2aab37410eb44b629ce5a8a94a5139cc88bb3ebb25cf",
+          "title": "12kw Solar Panel, Invertor and Lithium Ion Batteries",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:26.097Z"
         }
       ]
     }
