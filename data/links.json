@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3237,
+      "next_id": 3238,
       "links": [
         {
           "id": 1,
@@ -70050,6 +70050,16 @@
           "title": "Midwife Nurse Department: Health & Nutrition",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:20.697Z"
+        },
+        {
+          "id": 3237,
+          "code": "3237",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/zNx0XlZjmt-furnas-operator",
+          "url_hash": "7e3649b78822b09e851221e24b2b9c3c32f162b6164387f122c55fb08591f05b",
+          "title": "Furnas Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:21.220Z"
         }
       ]
     }
