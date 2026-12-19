@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2449,
+      "next_id": 2450,
       "links": [
         {
           "id": 1,
@@ -62170,6 +62170,16 @@
           "title": "Sales Representative - Code: 0003 (Animal Feed Processing)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:46.815Z"
+        },
+        {
+          "id": 2449,
+          "code": "2449",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/h2b16R1Sfb-lead-analyst",
+          "url_hash": "7e1bce833b9d45ad49bb759d6318b0a4e14c4f9f7443a544cc66a0988305c76a",
+          "title": "Lead Analyst",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:47.064Z"
         }
       ]
     }
