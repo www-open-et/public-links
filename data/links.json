@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6380,
+      "next_id": 6381,
       "links": [
         {
           "id": 1,
@@ -101480,6 +101480,16 @@
           "title": "Blue Teddy Bear",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:50.261Z"
+        },
+        {
+          "id": 6380,
+          "code": "6380",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/toys/dancing-cactus-toy-znQB7Om2qY3Io7MWelqv9RBy.html",
+          "url_hash": "60e3ffa0505752bd1cd3fc043cdf9c1c33c09d1fe47ead1fef5388f26b40b991",
+          "title": "Dancing Cactus Toy",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:50.763Z"
         }
       ]
     }
