@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3534,
+      "next_id": 3535,
       "links": [
         {
           "id": 1,
@@ -73020,6 +73020,16 @@
           "title": "Baby Play Mat",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:48.439Z"
+        },
+        {
+          "id": 3534,
+          "code": "3534",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/babies-and-kids-accessories/bsby-blanket-xAQAzyD3J4uPTKn8NtyQ0SH5.html",
+          "url_hash": "664c442aa3271c9871ab2f9ba62be64ee4e78ea8cb8dc145aaa9a8d82f502877",
+          "title": "Bsby Blanket",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:48.713Z"
         }
       ]
     }
