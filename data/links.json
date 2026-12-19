@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6724,
+      "next_id": 6725,
       "links": [
         {
           "id": 1,
@@ -104920,6 +104920,16 @@
           "title": "Sales, Promotion and Marketing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:31.932Z"
+        },
+        {
+          "id": 6724,
+          "code": "6724",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/advertising-and-marketing-jobs/marketing-senior-expert-eRztrjbCgRjcRXgU8nDazUrK.html",
+          "url_hash": "5aee1f1d46cffb9a5735fe1cf752a82c299b9fbc39fec5c6647b9dc636d35450",
+          "title": "Marketing Senior Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:32.291Z"
         }
       ]
     }
