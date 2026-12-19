@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7112,
+      "next_id": 7113,
       "links": [
         {
           "id": 1,
@@ -108800,6 +108800,16 @@
           "title": "8 in 1 Massager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:23.851Z"
+        },
+        {
+          "id": 7112,
+          "code": "7112",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/massagers/8in1-massage-gun-with-32-speed-levels-51K2Ib49AndPFQjmFh7PVaw0.html",
+          "url_hash": "339804d9cd88b1689d4a78591de920293cd9b0622b37d913cba9cea89773474a",
+          "title": "8in1 Massage Gun With 32 Speed Levels",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:24.303Z"
         }
       ]
     }
