@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4255,
+      "next_id": 4256,
       "links": [
         {
           "id": 1,
@@ -80230,6 +80230,16 @@
           "title": "300kg Digital Scale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:32.439Z"
+        },
+        {
+          "id": 4255,
+          "code": "4255",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/store-equipments/cash-counter-bere-maquthariyaa-tW6lVM2JdoD4rhMMlXd78nlY.html",
+          "url_hash": "7528a4268b22f082a8ea3559de22916d71e1862d07fc2ce6394a9d01de344f63",
+          "title": "Cash Counter(ብር መቁጠሪያ)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:32.740Z"
         }
       ]
     }
