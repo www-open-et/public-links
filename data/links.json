@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 491,
+      "next_id": 492,
       "links": [
         {
           "id": 1,
@@ -42590,6 +42590,16 @@
           "title": "Insurance Underwriting, Branch Management and Human Capital Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:51.802Z"
+        },
+        {
+          "id": 491,
+          "code": "0491",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/intern-d915e635",
+          "url_hash": "b9936a3fa987a16b510e558d214659b99dcfd3fd005d8e058965648a69ce5f30",
+          "title": "Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:51.977Z"
         }
       ]
     }
