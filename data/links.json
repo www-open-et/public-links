@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4650,
+      "next_id": 4651,
       "links": [
         {
           "id": 1,
@@ -84180,6 +84180,16 @@
           "title": "Golden Clean Series",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:56.704Z"
+        },
+        {
+          "id": 4650,
+          "code": "4650",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cleaning-services/professional-b2b-cleaning-solutions-7xIfpMt859x5ngeiesN91GQu.html",
+          "url_hash": "ef24c5cbe4f160b444abd157a5edb8395a8a37c598ee2ae3771d2d30b1b074fe",
+          "title": "Professional B2b Cleaning Solutions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:57.057Z"
         }
       ]
     }
