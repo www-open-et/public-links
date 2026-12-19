@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1841,
+      "next_id": 1842,
       "links": [
         {
           "id": 1,
@@ -56090,6 +56090,16 @@
           "title": "Creative and Digital Marketing Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:21.792Z"
+        },
+        {
+          "id": 1841,
+          "code": "1841",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/S6jQUdPbmP-nurse-professional",
+          "url_hash": "486f5d1fe530626ea22f382c245800a5979ba52fc77c399f49cfdd44c8d000ec",
+          "title": "Nurse Professional",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:21.993Z"
         }
       ]
     }
