@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 742,
+      "next_id": 743,
       "links": [
         {
           "id": 1,
@@ -45100,6 +45100,16 @@
           "title": "Clinical Nurse Department: Health & Nutrition",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:35.234Z"
+        },
+        {
+          "id": 742,
+          "code": "0742",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/0FayYfosMI-junior-electrical-or-electromechanical-engineer",
+          "url_hash": "d137ab3b4b7c9c4eb7448d7cc1eaad2815a0070507f9bf4724f70d93f5f91ece",
+          "title": "JUNIOR ELECTRICAL OR ELECTROMECHANICAL ENGINEER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:35.440Z"
         }
       ]
     }
