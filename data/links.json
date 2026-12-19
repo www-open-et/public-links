@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5991,
+      "next_id": 5992,
       "links": [
         {
           "id": 1,
@@ -97590,6 +97590,16 @@
           "title": "ዘመናዊ አልጋዎች.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:02.817Z"
+        },
+        {
+          "id": 5991,
+          "code": "5991",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/hair-beauty/minoxidil-for-ethiopia-5CSodo0l11yZPW4v1sH48uqk.html",
+          "url_hash": "562b82c7e896fbed06669490d90fc9a9d7a8562a752050b11924594414320b43",
+          "title": "Minoxidil for Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:03.192Z"
         }
       ]
     }
