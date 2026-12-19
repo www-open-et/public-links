@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7026,
+      "next_id": 7027,
       "links": [
         {
           "id": 1,
@@ -107940,6 +107940,16 @@
           "title": "Jl Niva Fan Heater",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:46.313Z"
+        },
+        {
+          "id": 7026,
+          "code": "7026",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/king-spin-mop-360deg-microfiber-mop-398XBoOr5xpqw6kAeioKSADW.html",
+          "url_hash": "eb4f1803b91b861c19e92022084c9e3781514b6b3363cc8299cdc1fe354e7bdf",
+          "title": "King Spin Mop 360° Microfiber Mop",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:46.704Z"
         }
       ]
     }
