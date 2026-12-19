@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2461,
+      "next_id": 2462,
       "links": [
         {
           "id": 1,
@@ -62290,6 +62290,16 @@
           "title": "Laboratory technician/technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:49.643Z"
+        },
+        {
+          "id": 2461,
+          "code": "2461",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/hLlhK9C9w1-sales-consultant",
+          "url_hash": "858162821bb028a0320ef852eabc7ebac5905becf6f59b92112c80c7e078cde1",
+          "title": "Sales Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:49.909Z"
         }
       ]
     }
