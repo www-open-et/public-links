@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5429,
+      "next_id": 5430,
       "links": [
         {
           "id": 1,
@@ -91970,6 +91970,16 @@
           "title": "Teacher's for All Subjects and for All Age's",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:01.796Z"
+        },
+        {
+          "id": 5429,
+          "code": "5429",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/part-time-and-weekend-cvs/teaching-and-tutor-q1CMTfCdpqB3P2Uj4AV1MwWS.html",
+          "url_hash": "8c2e3ccebcde3ee55b9e502316d66a1a66c7badf8e38e2284a80c3868ebcfd06",
+          "title": "Teaching and Tutor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:02.233Z"
         }
       ]
     }
