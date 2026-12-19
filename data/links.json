@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4305,
+      "next_id": 4306,
       "links": [
         {
           "id": 1,
@@ -80730,6 +80730,16 @@
           "title": "Corset Kursi for Women's",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:50.957Z"
+        },
+        {
+          "id": 4305,
+          "code": "4305",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/crease-protector-6xcvLEDmtjTiHhuBmTIpCRL5.html",
+          "url_hash": "ec966336fccc17b13412dc31893dc964f9a70f09034398dc883b1e7fa85e1f31",
+          "title": "Crease Protector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:51.545Z"
         }
       ]
     }
