@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1515,
+      "next_id": 1516,
       "links": [
         {
           "id": 1,
@@ -52830,6 +52830,16 @@
           "title": "Property Officer / Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:10.253Z"
+        },
+        {
+          "id": 1515,
+          "code": "1515",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/JRQXPtzLfj-production-supervisor",
+          "url_hash": "49b434e2f5a3df3c60c8927ccd72c51f135d89d4a0f42b390650229949c52de8",
+          "title": "Production Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:10.636Z"
         }
       ]
     }
