@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4096,
+      "next_id": 4097,
       "links": [
         {
           "id": 1,
@@ -78640,6 +78640,16 @@
           "title": "Aluminium Ladders",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:40.560Z"
+        },
+        {
+          "id": 4096,
+          "code": "4096",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/hand-and-power-tools/leather-hole-puncher-manegule-qabato-wareqate-chaamaa-qwaadaa-mabeshaa-phV5RoLkcidqV3VgC9HOt8KV.html",
+          "url_hash": "08f8d388b9f19063d646e0aa911dcb7adc053485dc9c453dc53dacd86bcaa30a",
+          "title": "Leather Hole Puncher (መንጉል) ቀበቶ, ወርቀት, ጫማ, ቋዳ መብሻ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:40.908Z"
         }
       ]
     }
