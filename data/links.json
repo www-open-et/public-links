@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2413,
+      "next_id": 2414,
       "links": [
         {
           "id": 1,
@@ -61810,6 +61810,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:38.156Z"
+        },
+        {
+          "id": 2413,
+          "code": "2413",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/gJaoSWepHf-it-officer",
+          "url_hash": "7855e0a3dd30c30a6cf3bf688fa0e3e4874bbddb7f7150c15199f09c4f8e9c36",
+          "title": "IT Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:38.374Z"
         }
       ]
     }
