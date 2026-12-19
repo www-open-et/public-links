@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5078,
+      "next_id": 5079,
       "links": [
         {
           "id": 1,
@@ -88460,6 +88460,16 @@
           "title": "13bdrm House in Adisabeba, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:37.210Z"
+        },
+        {
+          "id": 5078,
+          "code": "5078",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/1bdrm-apartment-in-ghion-homes-real-bole-for-sale-wwNVDTAgbVIpyxI4dCurtoAq.html",
+          "url_hash": "274908cd43ddcca92e91d48110affee5e56a74cab25b2b5be40c1633c73404b9",
+          "title": "1bdrm Apartment in Ghion Homes Real, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:37.662Z"
         }
       ]
     }
