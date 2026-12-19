@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7118,
+      "next_id": 7119,
       "links": [
         {
           "id": 1,
@@ -108860,6 +108860,16 @@
           "title": "የሰውነት መታሻ 4 በ 1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:26.437Z"
+        },
+        {
+          "id": 7118,
+          "code": "7118",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/massagers/yasawenate-mataashaa-9-ba-1-p0fm97eNwEP1DCG0Q2G91rtU.html",
+          "url_hash": "98627d08b837f894d25ccd5d24dd7c9001c754e2bc8154b2e0ba93b576d1d7ed",
+          "title": "የሰውነት መታሻ 9 በ 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:26.895Z"
         }
       ]
     }
