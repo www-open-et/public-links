@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1400,
+      "next_id": 1401,
       "links": [
         {
           "id": 1,
@@ -51680,6 +51680,16 @@
           "title": "Accountants",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:42.740Z"
+        },
+        {
+          "id": 1400,
+          "code": "1400",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/GfMLXWX8xP-monitoring-evaluation-and-learning-mel-lead",
+          "url_hash": "4178edfa248235cd589063068a78987732b37532fad9dae3d706c5bead618675",
+          "title": "Monitoring, Evaluation and Learning (MEL) Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:42.994Z"
         }
       ]
     }
