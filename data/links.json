@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 979,
+      "next_id": 980,
       "links": [
         {
           "id": 1,
@@ -47470,6 +47470,16 @@
           "title": "IT Specialist /ERP Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:19.617Z"
+        },
+        {
+          "id": 979,
+          "code": "0979",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/6JPkdUFEP0-system-and-cloud-presales-engineer",
+          "url_hash": "f142e8d2c01f6444dafc71061fcb1bfd9632103f8429bd59e71f0de3fb5b12c6",
+          "title": "System and Cloud Presales Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:19.820Z"
         }
       ]
     }
