@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4213,
+      "next_id": 4214,
       "links": [
         {
           "id": 1,
@@ -79810,6 +79810,16 @@
           "title": "እሪቫነ እንሰራለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:18.149Z"
+        },
+        {
+          "id": 4213,
+          "code": "4213",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/esetikare-bakwaaliti-enesaraalane-sticker-bequality-enseralen-lda8S1oZA2Z18mG1nAjjMEj4.html",
+          "url_hash": "1cc91630596ebf9e1e058352a70e817b2d58c744cbd359200fd93aa9f46c6dc7",
+          "title": "እስቲከር በኳሊቲ እንሰራለን (Sticker Bequality Enseralen)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:18.504Z"
         }
       ]
     }
