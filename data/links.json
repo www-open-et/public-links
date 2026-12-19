@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5895,
+      "next_id": 5896,
       "links": [
         {
           "id": 1,
@@ -96630,6 +96630,16 @@
           "title": "Epson Eb X31 Projector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:22.188Z"
+        },
+        {
+          "id": 5895,
+          "code": "5895",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/epson-s41-proj-vc74wqOeiu5pSs0fsOvgu99h.html",
+          "url_hash": "17ee7b5ed3fb5753fdbbe42e996a18839c3bf894489fc3439180ac40a0185247",
+          "title": "Epson S41 Proj",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:22.650Z"
         }
       ]
     }
