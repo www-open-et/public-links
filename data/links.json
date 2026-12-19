@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5793,
+      "next_id": 5794,
       "links": [
         {
           "id": 1,
@@ -95610,6 +95610,16 @@
           "title": "New Apple iPad Air 4 GB Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:32.844Z"
+        },
+        {
+          "id": 5793,
+          "code": "5793",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-apple-ipad-pro-128-gb-zdvdnkPNajtJCDSbBo0x8p6z.html",
+          "url_hash": "9fbedf20a5a8ad07e134c16a4b451f5bd6591d4e8c3dd0d0d6608d8d1f481b00",
+          "title": "New Apple iPad Pro 128 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:33.214Z"
         }
       ]
     }
