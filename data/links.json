@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3998,
+      "next_id": 3999,
       "links": [
         {
           "id": 1,
@@ -77660,6 +77660,16 @@
           "title": "Architect and Graphics Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:09.481Z"
+        },
+        {
+          "id": 3998,
+          "code": "3998",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/building-and-trades-services/ceiling-and-partition-interior-finishing-work-f672s8GYbGn4uXwDaUsfsxol.html",
+          "url_hash": "d12fd9cd146e5913dc397af9133170be5c20d9deb140e079334b5114a35e6cb8",
+          "title": "Ceiling and Partition Interior Finishing Work",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:09.776Z"
         }
       ]
     }
