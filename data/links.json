@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3513,
+      "next_id": 3514,
       "links": [
         {
           "id": 1,
@@ -72810,6 +72810,16 @@
           "title": "Teff ቀይ ጤፍ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:42.305Z"
+        },
+        {
+          "id": 3513,
+          "code": "3513",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/adama/hair-beauty/feg-plus-hair-growth-spray-kI2bMW2EphuOjoiyjD7zlmhH.html",
+          "url_hash": "706ee6776a10ee9d68f3c854730b0c902819f73873cd6a175d247988b38227d9",
+          "title": "Feg Plus+ Hair Growth Spray",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:42.566Z"
         }
       ]
     }
