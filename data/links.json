@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7181,
+      "next_id": 7182,
       "links": [
         {
           "id": 1,
@@ -109490,6 +109490,16 @@
           "title": "Dogs Dry Food 5kg",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:55.175Z"
+        },
+        {
+          "id": 7181,
+          "code": "7181",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/pets-accessories/dogs-leash-3Z3kSMXlJIpYqNiQcGcUS1Pu.html",
+          "url_hash": "4fcf8807f0cddf094834836c804dfa61bb62f4921daee74b85fba5b80ffd96f3",
+          "title": "Dogs Leash",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:55.746Z"
         }
       ]
     }
