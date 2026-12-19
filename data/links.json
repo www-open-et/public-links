@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7144,
+      "next_id": 7145,
       "links": [
         {
           "id": 1,
@@ -109120,6 +109120,16 @@
           "title": "Studio Mic Available",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:38.035Z"
+        },
+        {
+          "id": 7144,
+          "code": "7144",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/musical-instruments/studio-monitor-speaker-kustom-zSEvcGYzDrYxYYreTAB5oCMF.html",
+          "url_hash": "1e688850127a20e404f8a03fde8077479dc011da00a9a949a58a585b63852ca3",
+          "title": "Studio Monitor Speaker Kustom",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:38.446Z"
         }
       ]
     }
