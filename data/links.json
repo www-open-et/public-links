@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6797,
+      "next_id": 6798,
       "links": [
         {
           "id": 1,
@@ -105650,6 +105650,16 @@
           "title": "Toyota HiAce 2001 Blue",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:04.253Z"
+        },
+        {
+          "id": 6797,
+          "code": "6797",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/buses/toyota-hiace-2004-white-3csIpL1pjfZlBewwZXzYNJQ4.html",
+          "url_hash": "26f6f7d0e2b8db482eab9352aafe34b5be723cb4adf685a34990baee20b1e0f1",
+          "title": "Toyota HiAce 2004 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:04.681Z"
         }
       ]
     }
