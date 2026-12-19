@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1568,
+      "next_id": 1569,
       "links": [
         {
           "id": 1,
@@ -53360,6 +53360,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:23.048Z"
+        },
+        {
+          "id": 1568,
+          "code": "1568",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/KbIAp0lNjD-senior-architectural-engineer",
+          "url_hash": "053ed7e464f0f90f2e5a1cfe9488aa3b667420877f405fc4efb8e1bf00c2d590",
+          "title": "Senior Architectural Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:23.296Z"
         }
       ]
     }
