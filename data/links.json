@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5539,
+      "next_id": 5540,
       "links": [
         {
           "id": 1,
@@ -93070,6 +93070,16 @@
           "title": "የሚከራዩ Hyundai Creta 2023 አለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:46.889Z"
+        },
+        {
+          "id": 5539,
+          "code": "5539",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/yamikaraayu-hyundai-grand-starex-van-makinoce-alu-A0A8iJBAHKwgDZjOg4pXzYPX.html",
+          "url_hash": "2018a9f938bdb92254974f2fd62051133c407d2e9eb334bfddf84bb2aa4a33ec",
+          "title": "የሚከራዩ Hyundai Grand Starex Van መኪኖች አሉ!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:47.267Z"
         }
       ]
     }
