@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3856,
+      "next_id": 3857,
       "links": [
         {
           "id": 1,
@@ -76240,6 +76240,16 @@
           "title": "Samsung 65 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:26.351Z"
+        },
+        {
+          "id": 3856,
+          "code": "3856",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/samsung-tv-55-f7FpfzCurgFW6hfyvVmQo2LB.html",
+          "url_hash": "357ad77f3b7ac93f67aa616dc70202976abba78bde0392d85efc4548eff610ec",
+          "title": "Samsung Tv 55",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:26.624Z"
         }
       ]
     }
