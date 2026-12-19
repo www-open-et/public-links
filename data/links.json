@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2214,
+      "next_id": 2215,
       "links": [
         {
           "id": 1,
@@ -59820,6 +59820,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:49.451Z"
+        },
+        {
+          "id": 2214,
+          "code": "2214",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/bQiWiuhQz4-senior-strategic-partnerships-officer-ii",
+          "url_hash": "c8bd647e78ff61e92b5bd31123e7e4acaec27cadb71c1bd19534cd7249911dcb",
+          "title": "Senior Strategic Partnerships Officer II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:49.659Z"
         }
       ]
     }
