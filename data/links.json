@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2181,
+      "next_id": 2182,
       "links": [
         {
           "id": 1,
@@ -59490,6 +59490,16 @@
           "title": "Sales and Marketing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:41.925Z"
+        },
+        {
+          "id": 2181,
+          "code": "2181",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/anD1TmA1kf-director-youth-development-volunteers-and-members",
+          "url_hash": "169ed6b7ec86278eb2e448a6f89127be06ed6e1b3e93b06cfb5efb9c2739b037",
+          "title": "Director, Youth Development, Volunteers, and Members",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:42.112Z"
         }
       ]
     }
