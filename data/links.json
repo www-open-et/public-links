@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3921,
+      "next_id": 3922,
       "links": [
         {
           "id": 1,
@@ -76890,6 +76890,16 @@
           "title": "Mold Work for Any Machine Parts",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:46.028Z"
+        },
+        {
+          "id": 3921,
+          "code": "3921",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/massagers/4-in-1-yY9eUeHY9rU2LxLh7Y0P6ebR.html",
+          "url_hash": "dab4bbc12869eef3a01208a42a6c02bb63220a6b70d80ac5295b4cad68085fdb",
+          "title": "4 in 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:46.355Z"
         }
       ]
     }
