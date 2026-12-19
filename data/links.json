@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5265,
+      "next_id": 5266,
       "links": [
         {
           "id": 1,
@@ -90330,6 +90330,16 @@
           "title": "Apple iPhone 12 128 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:57.407Z"
+        },
+        {
+          "id": 5265,
+          "code": "5265",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/apple-iphone-12-128-gb-white-90mTBtoquTVbkwSgczHkhcV3.html",
+          "url_hash": "ffa639c2583ee24da4427a39ce0d703705f135f3dfd71902de3b68db1c9cfc81",
+          "title": "Apple iPhone 12 128 GB White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:57.841Z"
         }
       ]
     }
