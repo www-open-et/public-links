@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4509,
+      "next_id": 4510,
       "links": [
         {
           "id": 1,
@@ -82770,6 +82770,16 @@
           "title": "BYD Song Plus 2025",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:05.525Z"
+        },
+        {
+          "id": 4509,
+          "code": "4509",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/byd-song-plus-2025-tQ46zIfC59i67mScxllXrjkg.html",
+          "url_hash": "a0ff10bb217a8f0212aa7cdba95db1a75b4ac909e550e85a0653d84d33f679ee",
+          "title": "BYD Song Plus 2025",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:05.883Z"
         }
       ]
     }
