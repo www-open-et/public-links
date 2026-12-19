@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7233,
+      "next_id": 7234,
       "links": [
         {
           "id": 1,
@@ -110010,6 +110010,16 @@
           "title": "Molten Futbol 3200",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:18.089Z"
+        },
+        {
+          "id": 7233,
+          "code": "7233",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/sports-bicycles-and-fitness/upper-back-support-83XmrhkA675vig6BdyAdXZeq.html",
+          "url_hash": "c423f4d3d1cb05d99eda161afc88ab0e9e2e092ac7df514ec085f965feb8ccd6",
+          "title": "Upper Back Support",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:18.563Z"
         }
       ]
     }
