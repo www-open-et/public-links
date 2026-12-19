@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3502,
+      "next_id": 3503,
       "links": [
         {
           "id": 1,
@@ -72700,6 +72700,16 @@
           "title": "General Manager -Social Business",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:39.078Z"
+        },
+        {
+          "id": 3502,
+          "code": "3502",
+          "business": "yayehutmarket",
+          "url": "https://internal-sos-kd.icims.com/jobs/3321/meal-officer/job",
+          "url_hash": "3d5057cd5ffaa566ed13e19f50cbbfe2e518aaa38bbf8923da02cd755d707798",
+          "title": "Project MEAL Officer -Harar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:39.371Z"
         }
       ]
     }
