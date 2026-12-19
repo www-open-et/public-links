@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6959,
+      "next_id": 6960,
       "links": [
         {
           "id": 1,
@@ -107270,6 +107270,16 @@
           "title": "Personal Driver ,Driver Public Driving License",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:17.181Z"
+        },
+        {
+          "id": 6959,
+          "code": "6959",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/engineering-and-architecture-cvs/civil-engineer-8OGOseoxFV6y0W0TqpnwDt3C.html",
+          "url_hash": "345b1279ff60787813882a5fb484629c8fbb6f89942c5ddefae7b96b5249b943",
+          "title": "Civil Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:17.654Z"
         }
       ]
     }
