@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1029,
+      "next_id": 1030,
       "links": [
         {
           "id": 1,
@@ -47970,6 +47970,16 @@
           "title": "Terms of Reference to Hire a Consultant to Conduct a Comprehensive Participatory Assessment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:29.170Z"
+        },
+        {
+          "id": 1029,
+          "code": "1029",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7GIS8EscoB-reception-and-call-center",
+          "url_hash": "44a6f47cd6dc2e327a3186c532259cd6dc9cc79b2d781c7d7d3e6112df34a531",
+          "title": "Reception and call center",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:29.341Z"
         }
       ]
     }
