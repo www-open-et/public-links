@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5191,
+      "next_id": 5192,
       "links": [
         {
           "id": 1,
@@ -89590,6 +89590,16 @@
           "title": "የሚሸጥ መሬት አያት አካባቢ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:29.286Z"
+        },
+        {
+          "id": 5191,
+          "code": "5191",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/landscaping-and-gardening-services/landscaping-and-gardening-services-z4eM5KA3X2zW9MYA3kqgCSJH.html",
+          "url_hash": "b316fef90027f8777025bf9ce701119ed667a7c1e25603995fbc59252765bd56",
+          "title": "Landscaping and Gardening Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:29.704Z"
         }
       ]
     }
