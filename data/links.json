@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7187,
+      "next_id": 7188,
       "links": [
         {
           "id": 1,
@@ -109550,6 +109550,16 @@
           "title": "Photographer,Videographer,Dicoration",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:57.965Z"
+        },
+        {
+          "id": 7187,
+          "code": "7187",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/photography-and-video-services/professional-video-editor-8wLr2bpJdKutdv0cFLvLd7bW.html",
+          "url_hash": "5dbc9d8e1163804fa57a36f27ee6965e06dfb895d85bd26aefe6bf067b92f169",
+          "title": "Professional Video Editor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:58.337Z"
         }
       ]
     }
