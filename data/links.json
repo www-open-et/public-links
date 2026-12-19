@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1285,
+      "next_id": 1286,
       "links": [
         {
           "id": 1,
@@ -50530,6 +50530,16 @@
           "title": "THE NETWORK OF ETHIOPIAN WOMEN’S ASSOCIATIONS TERMS OF REFERENCE",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:19.162Z"
+        },
+        {
+          "id": 1285,
+          "code": "1285",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Dc32ajoGpX-corporate-finance-manager",
+          "url_hash": "12d357169b7f76724c5f8800084f2adbe16652b87f37dc6cc35c0747310b4414",
+          "title": "Corporate Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:19.401Z"
         }
       ]
     }
