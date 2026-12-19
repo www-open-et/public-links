@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 752,
+      "next_id": 753,
       "links": [
         {
           "id": 1,
@@ -45200,6 +45200,16 @@
           "title": "Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:37.162Z"
+        },
+        {
+          "id": 752,
+          "code": "0752",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/0YSsm7EZTz-call-for-applications-digital-marketing-trainer",
+          "url_hash": "c2a3189ec42a8c7c864318856af9b3761d337157a0539c5e474e8194cde749fc",
+          "title": "Call for Applications: Digital Marketing Trainer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:37.332Z"
         }
       ]
     }
