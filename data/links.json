@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7510,
+      "next_id": 7511,
       "links": [
         {
           "id": 1,
@@ -112780,6 +112780,16 @@
           "title": "Community Safety and Wellbeing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:29.185Z"
+        },
+        {
+          "id": 7510,
+          "code": "7510",
+          "business": "yayehutmarket",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Afar-Ethiopia/MPCA-Officer_JR54465",
+          "url_hash": "9f8cdd3fdb7a63128aa92d5f56bbaeaed61f59278e6c9b4280b7230261663af6",
+          "title": "Multi Purpose Cash Assistance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:29.682Z"
         }
       ]
     }
