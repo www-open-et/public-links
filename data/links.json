@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3031,
+      "next_id": 3032,
       "links": [
         {
           "id": 1,
@@ -67990,6 +67990,16 @@
           "title": "Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:18.770Z"
+        },
+        {
+          "id": 3031,
+          "code": "3031",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ud3OkkmcG7-customer-service-officer-i",
+          "url_hash": "a1582039d2cbb45714bfb9edb54c11748fe5540c5a3a748994d6b1ae9f97a0f7",
+          "title": "CUSTOMER SERVICE OFFICER I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:19.025Z"
         }
       ]
     }
