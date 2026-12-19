@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5202,
+      "next_id": 5203,
       "links": [
         {
           "id": 1,
@@ -89700,6 +89700,16 @@
           "title": "Boost Concealer-Shell",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:33.542Z"
+        },
+        {
+          "id": 5202,
+          "code": "5202",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/carmex-lip-balm-tEufBrjuk8F9antHJZo7w9VV.html",
+          "url_hash": "f4dd8e63c030c6095a21dcc276b9cd91872c3625e7591ce095a3e6bc8ffd814a",
+          "title": "Carmex Lip Balm",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:33.909Z"
         }
       ]
     }
