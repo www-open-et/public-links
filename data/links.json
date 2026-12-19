@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3829,
+      "next_id": 3830,
       "links": [
         {
           "id": 1,
@@ -75970,6 +75970,16 @@
           "title": "Vozol 10000 Puff Vape",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:18.214Z"
+        },
+        {
+          "id": 3829,
+          "code": "3829",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/toys/kids-play-mat-zhtdEMXnylp6BJNv3kfwpwwh.html",
+          "url_hash": "38145e12a0f98d2027bc53a86327a7c1bd2d4186da5abd061472cb069fb6679c",
+          "title": "Kids Play Mat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:18.550Z"
         }
       ]
     }
