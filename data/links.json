@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1021,
+      "next_id": 1022,
       "links": [
         {
           "id": 1,
@@ -47890,6 +47890,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:27.550Z"
+        },
+        {
+          "id": 1021,
+          "code": "1021",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/77JzoiP1VG-community-engagement-and-early-warning-officer",
+          "url_hash": "833816d56e9307a8e9bc94be7f27fc4c503ed27147c3cb3eb4a3f68ad1e9c98a",
+          "title": "Community Engagement and Early Warning Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:27.785Z"
         }
       ]
     }
