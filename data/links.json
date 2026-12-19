@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6413,
+      "next_id": 6414,
       "links": [
         {
           "id": 1,
@@ -101810,6 +101810,16 @@
           "title": "Female Indian Fountain Pigeon",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:05.543Z"
+        },
+        {
+          "id": 6413,
+          "code": "6413",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/books-and-games/multi-functional-chess-azlb6csREuKebwEP05ygtJ2Z.html",
+          "url_hash": "f63405b9c8bf25865065ea424507e9ba750656a1a4168b7c42d45c6abc77d1ff",
+          "title": "Multi Functional Chess",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:06.010Z"
         }
       ]
     }
