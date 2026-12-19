@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6409,
+      "next_id": 6410,
       "links": [
         {
           "id": 1,
@@ -101770,6 +101770,16 @@
           "title": "Gym Bag Medium Size",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:03.610Z"
+        },
+        {
+          "id": 6409,
+          "code": "6409",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/bags/under-armour-pro-gym-bags-tOAZB18gnL8AFLG8mXR4WJSk.html",
+          "url_hash": "4097dbe99bb048ac1571f17f4f47dfa3003b280a86561eaf86ee3c8036821429",
+          "title": "Under Armour Pro Gym Bags",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:04.006Z"
         }
       ]
     }
