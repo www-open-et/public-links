@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3798,
+      "next_id": 3799,
       "links": [
         {
           "id": 1,
@@ -75660,6 +75660,16 @@
           "title": "Laminating A7,Id Laminating",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:08.924Z"
+        },
+        {
+          "id": 3798,
+          "code": "3798",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/stationery/managerial-pens-rKJXdMIwIdTlbVO3DcJ9YeVT.html",
+          "url_hash": "faad27c953617b568cb6958f046b9d9f855513183e4504178534748af88ba1c4",
+          "title": "Managerial Pens",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:09.175Z"
         }
       ]
     }
