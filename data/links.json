@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4003,
+      "next_id": 4004,
       "links": [
         {
           "id": 1,
@@ -77710,6 +77710,16 @@
           "title": "Toyota HiAce 2000 Blue",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:10.924Z"
+        },
+        {
+          "id": 4003,
+          "code": "4003",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/car-parts-and-accessories/air-compressor-tsODGzPvcV7qko1jiWu0cSlt.html",
+          "url_hash": "af8d8c06a6cdaf0c743f16dcfc7616a2610f4718bbc2375afb4067d7dbf0b1a7",
+          "title": "Air Compressor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:11.187Z"
         }
       ]
     }
