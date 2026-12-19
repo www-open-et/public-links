@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6505,
+      "next_id": 6506,
       "links": [
         {
           "id": 1,
@@ -102730,6 +102730,16 @@
           "title": "Caterpillar 329d Lme Crawler Excavator for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:46.422Z"
+        },
+        {
+          "id": 6505,
+          "code": "6505",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/heavy-equipments-machinery/glarie-elevator-rXJpM7v4yRcDe7E3NCpm8PFU.html",
+          "url_hash": "4f42afa63163fb1893d09251754ae346efdc4946b21d67a97c96bdb1bdb20b95",
+          "title": "Glarie Elevator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:46.838Z"
         }
       ]
     }
