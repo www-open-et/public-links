@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5797,
+      "next_id": 5798,
       "links": [
         {
           "id": 1,
@@ -95650,6 +95650,16 @@
           "title": "New C idea CM513 Pro 1 TB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:34.340Z"
+        },
+        {
+          "id": 5797,
+          "code": "5797",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-c-idea-cm7000-plus-256-gb-2DXJY8JhycCKepOvP3lfkxW4.html",
+          "url_hash": "9ac082956eaf101792b7e250ecd9627279305312b7da869f3867bfc284748f7b",
+          "title": "New C idea CM7000 Plus 256 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:34.726Z"
         }
       ]
     }
