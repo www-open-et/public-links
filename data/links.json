@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5412,
+      "next_id": 5413,
       "links": [
         {
           "id": 1,
@@ -91800,6 +91800,16 @@
           "title": "Funeral Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:55.283Z"
+        },
+        {
+          "id": 5412,
+          "code": "5412",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/other-services/g-power-solar-inverter-and-lithium-ion-battery-zDGhCxkYczTf8dzFxsZdpizw.html",
+          "url_hash": "a1b1de74edcf5241cd9f2b235bd465cfdc764a44f922b2eac3e61a4a6e95f5b4",
+          "title": "G-Power Solar Inverter and Lithium Ion Battery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:55.700Z"
         }
       ]
     }
