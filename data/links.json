@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5157,
+      "next_id": 5158,
       "links": [
         {
           "id": 1,
@@ -89250,6 +89250,16 @@
           "title": "የውሃ ማፍ ያ ቦይለር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:16.183Z"
+        },
+        {
+          "id": 5157,
+          "code": "5157",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/27-000m2-land-for-sale-3cB2fGRc7z9h44AqXYeg7pfV.html",
+          "url_hash": "bf647dd4db3c6744c2eac5b69e4d57f8b3e16e02028655fc21f9143d35f8dd80",
+          "title": "27,000M2 Land For Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:16.541Z"
         }
       ]
     }
