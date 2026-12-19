@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6242,
+      "next_id": 6243,
       "links": [
         {
           "id": 1,
@@ -100100,6 +100100,16 @@
           "title": "Ashe Auto Spare Parts (Jetur Air Cleaner)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:49.177Z"
+        },
+        {
+          "id": 6242,
+          "code": "6242",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/ashe-auto-spare-parts-suzuki-dzire-arm-zuMcwiep5sbjze8TrvThmD2V.html",
+          "url_hash": "1eb0e08e840c7177ffecf297f53201f2682d36fb1e6adc188ff984eff3708269",
+          "title": "Ashe Auto Spare Parts (Suzuki Dzire Arm)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:49.642Z"
         }
       ]
     }
