@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4860,
+      "next_id": 4861,
       "links": [
         {
           "id": 1,
@@ -86280,6 +86280,16 @@
           "title": "9 Pm Afnan",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:13.017Z"
+        },
+        {
+          "id": 4860,
+          "code": "4860",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/fragrance/9-pm-afnan-rebel-hFkao5gyd1HVQhwQFIDCjOJE.html",
+          "url_hash": "9e691067fa3c1fcee9ca0b87145b8d1af58eef035c4738a1df2f2d3206640261",
+          "title": "9 Pm Afnan Rebel",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:13.428Z"
         }
       ]
     }
