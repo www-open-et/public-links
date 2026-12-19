@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6750,
+      "next_id": 6751,
       "links": [
         {
           "id": 1,
@@ -105180,6 +105180,16 @@
           "title": "አስደሳች የልጆች ፖፖ መኪና",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:43.446Z"
+        },
+        {
+          "id": 6750,
+          "code": "6750",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/baby-care/baalabezu-agalegelote-yahetzaanaate-watatenaa-wehaa-maathachaa-zX55y0jskWBaewLt0lZlLEia.html",
+          "url_hash": "d2b7a0f39d5854d4797997f8d174ee19e91a26e4d5b4adf62c7c86922231ad7f",
+          "title": "ባለብዙ አገልግሎት የህፃናት ወተትና ውሃ ማጠጫ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:43.965Z"
         }
       ]
     }
