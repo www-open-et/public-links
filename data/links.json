@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4411,
+      "next_id": 4412,
       "links": [
         {
           "id": 1,
@@ -81790,6 +81790,16 @@
           "title": "Avenoo Baby Lotion",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:32.811Z"
+        },
+        {
+          "id": 4411,
+          "code": "4411",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/baraka-jojoba-oil-for-skin-and-hair-pIUtzXUSPItMrJUfRT8GJsyT.html",
+          "url_hash": "436e42896fa29d6b9f1853a3121a8b43258a67adbde77886b81f6e1259a64f5d",
+          "title": "Baraka Jojoba Oil for Skin and Hair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:33.154Z"
         }
       ]
     }
