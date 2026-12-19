@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2999,
+      "next_id": 3000,
       "links": [
         {
           "id": 1,
@@ -67670,6 +67670,16 @@
           "title": "Community Safety and Wellbeing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:09.650Z"
+        },
+        {
+          "id": 2999,
+          "code": "2999",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/tjPQATBElY-senior-product-development-expert-retail-msme",
+          "url_hash": "4d2e9cd9cc3f25db681ebe2aa03017efe92361ee9f3c91ba01ceb0a1c1efee64",
+          "title": "Senior Product Development Expert - Retail & MSME",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:09.952Z"
         }
       ]
     }
