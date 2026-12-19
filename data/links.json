@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3323,
+      "next_id": 3324,
       "links": [
         {
           "id": 1,
@@ -70910,6 +70910,16 @@
           "title": "Electrical Engineer/Senior Electrical Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:48.312Z"
+        },
+        {
+          "id": 3323,
+          "code": "3323",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/73J8wUndEychobM47",
+          "url_hash": "12528f7cc8deb6e770c8d74e02286fcd4241d498a6fb2f49ec6a4c7fc81d44a9",
+          "title": "Bunna Bank – 3 Supply Chain Ecosystem Management Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:48.619Z"
         }
       ]
     }
