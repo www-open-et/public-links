@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 794,
+      "next_id": 795,
       "links": [
         {
           "id": 1,
@@ -45620,6 +45620,16 @@
           "title": "Cluster Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:44.714Z"
+        },
+        {
+          "id": 794,
+          "code": "0794",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/1jfKyrsDDD-marketing-manager",
+          "url_hash": "22058b6285fc7d0d58e1acb8d77f0251daf22c6a6d5fa548e409a69b68e35d6c",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:44.880Z"
         }
       ]
     }
