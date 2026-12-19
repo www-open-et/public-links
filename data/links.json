@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4134,
+      "next_id": 4135,
       "links": [
         {
           "id": 1,
@@ -79020,6 +79020,16 @@
           "title": "የዘይት መጭመቂያ ማሽን Oil Press Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:52.833Z"
+        },
+        {
+          "id": 4134,
+          "code": "4134",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/manufacturing-materials-and-tools/activated-carbon-kasale-mvcMD6GbWIvrUaCAyTQemLtL.html",
+          "url_hash": "743435640c4140d9fc47e963b5f2f265f706d839e18a78e2ea29617d2a53fd09",
+          "title": "Activated Carbon ከሰል",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:53.133Z"
         }
       ]
     }
