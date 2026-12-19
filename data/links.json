@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5897,
+      "next_id": 5898,
       "links": [
         {
           "id": 1,
@@ -96650,6 +96650,16 @@
           "title": "Flix 43 Inch Smart Android Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:23.138Z"
+        },
+        {
+          "id": 5897,
+          "code": "5897",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/genesis-22-inch-tv-qbl7tDFkYM2fN58A6cwvqW0w.html",
+          "url_hash": "bc47de207ccc31ec819687add82db1b2df54a6f33727aaebbbdae303c64c6614",
+          "title": "Genesis 22 Inch Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:23.670Z"
         }
       ]
     }
