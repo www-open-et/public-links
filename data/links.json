@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5647,
+      "next_id": 5648,
       "links": [
         {
           "id": 1,
@@ -94150,6 +94150,16 @@
           "title": "Garnier Skinactive Micellar Cleansing Water",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:31.244Z"
+        },
+        {
+          "id": 5647,
+          "code": "5647",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/la-roche-posay-invisible-fluid-spf50-sunscreen-bjxP2c5o59vuL5x8MQsajHZx.html",
+          "url_hash": "1434e21baa9b86c8ebf3e83a0d772fbb180156ab486ad784b547ee257c6bcff4",
+          "title": "La Roche-Posay Invisible Fluid Spf50+ Sunscreen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:31.655Z"
         }
       ]
     }
