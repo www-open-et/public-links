@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 240,
+      "next_id": 241,
       "links": [
         {
           "id": 1,
@@ -40080,6 +40080,16 @@
           "title": "Cashier Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:08.584Z"
+        },
+        {
+          "id": 240,
+          "code": "0240",
+          "business": "yayehutmarket",
+          "url": "https://erp.origintechnologies.org/jobs/detail/facility-and-property-manager-1150",
+          "url_hash": "dc8108453a83b852a44583bb96b91216a01f17c06eb78541218377ea0a826004",
+          "title": "Facility and Property Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:08.745Z"
         }
       ]
     }
