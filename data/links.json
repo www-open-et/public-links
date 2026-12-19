@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2786,
+      "next_id": 2787,
       "links": [
         {
           "id": 1,
@@ -65540,6 +65540,16 @@
           "title": "Call for Tender  Annual Auditing Services for NABU Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:10.648Z"
+        },
+        {
+          "id": 2786,
+          "code": "2786",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/opOgsD2cez-technical-assistant",
+          "url_hash": "1758dfce7aecb3493de90c3beae3c9f8ec1ab44a87a400a077d96524db0655f1",
+          "title": "Technical Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:10.890Z"
         }
       ]
     }
