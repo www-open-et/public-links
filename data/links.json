@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5118,
+      "next_id": 5119,
       "links": [
         {
           "id": 1,
@@ -88860,6 +88860,16 @@
           "title": "Yaho Gift Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:00.983Z"
+        },
+        {
+          "id": 5118,
+          "code": "5118",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/jewellery-and-watches/yaho-jewelry-gift-package-uVZ4UYDqtPVieQ1uYy9ix0jC.html",
+          "url_hash": "2ed625ae1f63e1f7ef33b9583cf168c9cf59b84871180d4a1a036271bd2269a9",
+          "title": "Yaho Jewelry Gift Package",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:01.377Z"
         }
       ]
     }
