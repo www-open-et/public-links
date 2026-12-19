@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4330,
+      "next_id": 4331,
       "links": [
         {
           "id": 1,
@@ -80980,6 +80980,16 @@
           "title": "Women Sponge Heel Cushion Pads",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:05.694Z"
+        },
+        {
+          "id": 4330,
+          "code": "4330",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/womens-shapewear-2thbfX5MIaPnlJbhfdo9Te7j.html",
+          "url_hash": "99997d333f5d3de4b9191f8544ef804f71033a80a22330fae91bf644773dabb2",
+          "title": "Womens Shapewear",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:06.132Z"
         }
       ]
     }
