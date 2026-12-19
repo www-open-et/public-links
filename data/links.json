@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6932,
+      "next_id": 6933,
       "links": [
         {
           "id": 1,
@@ -107000,6 +107000,16 @@
           "title": "45m/150ft Magic Hose",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:05.392Z"
+        },
+        {
+          "id": 6932,
+          "code": "6932",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/artificial-plants-iNVTBlhNRNLogzsVF9yc7joS.html",
+          "url_hash": "99dfb68a95b90bbe543fa8f9303b312a1e914af62ca3c06f115e823897ed3165",
+          "title": "Artificial Plants",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:05.878Z"
         }
       ]
     }
