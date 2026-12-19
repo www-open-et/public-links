@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 245,
+      "next_id": 246,
       "links": [
         {
           "id": 1,
@@ -40130,6 +40130,16 @@
           "title": "Legal Officer / Attorney",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:09.368Z"
+        },
+        {
+          "id": 245,
+          "code": "0245",
+          "business": "yayehutmarket",
+          "url": "https://erp.origintechnologies.org/jobs/detail/production-controller-1274",
+          "url_hash": "9e2905d10828ea4a10d0d5fa7d365aeb1d511f094f55f4d4cbef45ef0e32c8ce",
+          "title": "Production Controller (Readvertised)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:09.518Z"
         }
       ]
     }
