@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7322,
+      "next_id": 7323,
       "links": [
         {
           "id": 1,
@@ -110900,6 +110900,16 @@
           "title": "Mesfin Tesabi. Bicha",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:59.650Z"
+        },
+        {
+          "id": 7322,
+          "code": "7322",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/mesfin-tesabi-v5dIPTJZhVmNi7j809hCNQkV.html",
+          "url_hash": "43ca6235c0911be1746333f3e8c95b291d244e6e25196f18f4a61ba30d089b8d",
+          "title": "Mesfin Tesabi",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:00.150Z"
         }
       ]
     }
