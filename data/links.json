@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4808,
+      "next_id": 4809,
       "links": [
         {
           "id": 1,
@@ -85760,6 +85760,16 @@
           "title": "New Laptop Lenovo Legion 7 64GB AMD Ryzen 9 SSD 4T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:53.514Z"
+        },
+        {
+          "id": 4808,
+          "code": "4808",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-lenovo-legion-pro-7-64gb-intel-core-ultra-9-ssd-2t-nOI7s8azc2jmcjnltoQMM5qf.html",
+          "url_hash": "2576e2a59e26063317ffeaf436a55d75293a2bed510173465b7a6db68bfd0683",
+          "title": "New Laptop Lenovo Legion Pro 7 64GB Intel Core Ultra 9 SSD 2T",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:53.857Z"
         }
       ]
     }
