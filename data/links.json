@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6739,
+      "next_id": 6740,
       "links": [
         {
           "id": 1,
@@ -105070,6 +105070,16 @@
           "title": "Baby Playing Mat",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:38.577Z"
+        },
+        {
+          "id": 6739,
+          "code": "6739",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/babies-and-kids-accessories/baby-soft-sole-sock-shoes-r879MY57k8RC2n2n4P4yQCYZ.html",
+          "url_hash": "d6dc5f9be3ad2f36d1879d5d353022a854d2539f87241ffd5ceaa5a546af9d7e",
+          "title": "Baby Soft Sole Sock Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:39.006Z"
         }
       ]
     }
