@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 985,
+      "next_id": 986,
       "links": [
         {
           "id": 1,
@@ -47530,6 +47530,16 @@
           "title": "Information Technology Officer (IT Officer)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:20.850Z"
+        },
+        {
+          "id": 985,
+          "code": "0985",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/6OoBBPcxki-senior-accountant",
+          "url_hash": "a1898fc4083a13c392bd2ea1dcb9c5ab5da0da3755c41991bd7a1871aa626d39",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:21.052Z"
         }
       ]
     }
