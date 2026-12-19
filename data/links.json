@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2374,
+      "next_id": 2375,
       "links": [
         {
           "id": 1,
@@ -61420,6 +61420,16 @@
           "title": "Central Triage GP",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:28.629Z"
+        },
+        {
+          "id": 2374,
+          "code": "2374",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/fNZWr4Av86-salesperson",
+          "url_hash": "571cd6a90431d2c5ac58bb14a2c95e292cb7b3aa5a2c11d8edd5db32a13f690a",
+          "title": "Salesperson",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:28.924Z"
         }
       ]
     }
