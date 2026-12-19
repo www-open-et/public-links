@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5171,
+      "next_id": 5172,
       "links": [
         {
           "id": 1,
@@ -89390,6 +89390,16 @@
           "title": "House for Sale. It Has 206mq",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:21.428Z"
+        },
+        {
+          "id": 5171,
+          "code": "5171",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/joint-venture-land-wuAdduNcfkancHiWRLsFkkHt.html",
+          "url_hash": "8568c3c47a23292b3a4bd3e25ea063cdde5239c6b9c9a11ff826a34adfe4c1db",
+          "title": "Joint Venture Land",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:21.878Z"
         }
       ]
     }
