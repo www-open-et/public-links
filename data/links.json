@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6578,
+      "next_id": 6579,
       "links": [
         {
           "id": 1,
@@ -103460,6 +103460,16 @@
           "title": "አደገኛ አጥር Danger Fence",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:17.994Z"
+        },
+        {
+          "id": 6578,
+          "code": "6578",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/other-services/fire-alarm-system-sales-and-installation-C4XZDNXCTGNAlLacH8w6tXo8.html",
+          "url_hash": "2efb827fd41115deca2dfd6f2830d5c48693a5b62fbfce09b5c0c4b556159956",
+          "title": "Fire Alarm System Sales and Installation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:18.403Z"
         }
       ]
     }
