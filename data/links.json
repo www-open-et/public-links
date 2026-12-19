@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5987,
+      "next_id": 5988,
       "links": [
         {
           "id": 1,
@@ -97550,6 +97550,16 @@
           "title": "Kitchen Be Kare",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:00.995Z"
+        },
+        {
+          "id": 5987,
+          "code": "5987",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/furniture/mercury-foam-oMg9cCHfwMk1tSHVP5EPw7D9.html",
+          "url_hash": "0fe5702c1d4223257833bc842d10e1b6387e9cb8846c8fcdeb8e94b2a26ee7a1",
+          "title": "Mercury Foam",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:01.421Z"
         }
       ]
     }
