@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4701,
+      "next_id": 4702,
       "links": [
         {
           "id": 1,
@@ -84690,6 +84690,16 @@
           "title": "For Embassy and Ngo",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:14.562Z"
+        },
+        {
+          "id": 4701,
+          "code": "4701",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/furnished-full-office-xCCh89wrJH3rEUZ4340ZzmE9.html",
+          "url_hash": "f360fd45a0344312226f77f5207f5ff6562a529c762050be9aaf00e64afb436e",
+          "title": "Furnished Full Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:14.888Z"
         }
       ]
     }
