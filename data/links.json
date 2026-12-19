@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6593,
+      "next_id": 6594,
       "links": [
         {
           "id": 1,
@@ -103610,6 +103610,16 @@
           "title": "Special Bike",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:24.722Z"
+        },
+        {
+          "id": 6593,
+          "code": "6593",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/photography-and-video-services/photography-and-video-services-fTgkBuZuz9TCFtN8eEMmWpXX.html",
+          "url_hash": "53e741d342372d823b845018377148d890b0ff33052ac4c55c3fd92982cb3c00",
+          "title": "Photography and Video Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:25.128Z"
         }
       ]
     }
