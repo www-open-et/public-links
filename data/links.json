@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3217,
+      "next_id": 3218,
       "links": [
         {
           "id": 1,
@@ -69850,6 +69850,16 @@
           "title": "Sales and Marketing Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:10.787Z"
+        },
+        {
+          "id": 3217,
+          "code": "3217",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ysb6l5kTFx-quality-manager",
+          "url_hash": "64fa9c80755ed5550bbc2fc055afb5525e5955bddaff6eb6e629e8f53e123ecb",
+          "title": "Quality Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:11.055Z"
         }
       ]
     }
