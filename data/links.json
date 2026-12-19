@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4069,
+      "next_id": 4070,
       "links": [
         {
           "id": 1,
@@ -78370,6 +78370,16 @@
           "title": "Kitchen Be Kare Code 1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:31.810Z"
+        },
+        {
+          "id": 4069,
+          "code": "4069",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/furniture/kum-satin-free-3vtABvce3InmQLX4Wzd2SrW6.html",
+          "url_hash": "60191f3c7e7b43c3db928e3b49b2420e667a2aebb65a21d92112ac8ba86a8290",
+          "title": "Kum Satin Free",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:32.089Z"
         }
       ]
     }
