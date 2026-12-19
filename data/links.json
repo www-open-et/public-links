@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4352,
+      "next_id": 4353,
       "links": [
         {
           "id": 1,
@@ -81200,6 +81200,16 @@
           "title": "Baby Bathtub",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:12.959Z"
+        },
+        {
+          "id": 4352,
+          "code": "4352",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/babies-and-kids-accessories/baby-bedside-crib-yahhetzaanaate-alegaa-uQV9Mw9l4LielwqEQsJiMOma.html",
+          "url_hash": "17e915297933ef5bdeebaa3a84625684912e09507515f64d30874f3c529d1158",
+          "title": "Baby Bedside Crib የሕፃናት አልጋ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:13.243Z"
         }
       ]
     }
