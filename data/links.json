@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5456,
+      "next_id": 5457,
       "links": [
         {
           "id": 1,
@@ -92240,6 +92240,16 @@
           "title": "Bowl for Cats and Dogs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:12.112Z"
+        },
+        {
+          "id": 5456,
+          "code": "5456",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/pets-accessories/bowl-for-your-dogs-jVfVb2pberojZcAfNLgDhtbo.html",
+          "url_hash": "69560ffa56ddd251cf3e6fd7f55e8b2c9f19dcedc491695d1c3a0bc9833e57dd",
+          "title": "Bowl for Your Dogs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:12.541Z"
         }
       ]
     }
