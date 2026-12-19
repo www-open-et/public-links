@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1366,
+      "next_id": 1367,
       "links": [
         {
           "id": 1,
@@ -51340,6 +51340,16 @@
           "title": "casher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:35.598Z"
+        },
+        {
+          "id": 1366,
+          "code": "1366",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/FdvF1RAUTJ-accountant",
+          "url_hash": "d854630d915d8fa893a8b6db0deae302be2c146f92bc07ee346d49209fedb03b",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:35.823Z"
         }
       ]
     }
