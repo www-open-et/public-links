@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3235,
+      "next_id": 3236,
       "links": [
         {
           "id": 1,
@@ -70030,6 +70030,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:19.617Z"
+        },
+        {
+          "id": 3235,
+          "code": "3235",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/zKsiwinIlv-associate-procurement",
+          "url_hash": "41705a224d20fdbdca256a74a5a30f403eed52773b0fd778f4dd9b8ff2f9ce6b",
+          "title": "Associate, Procurement",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:20.145Z"
         }
       ]
     }
