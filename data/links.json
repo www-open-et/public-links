@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2724,
+      "next_id": 2725,
       "links": [
         {
           "id": 1,
@@ -64920,6 +64920,16 @@
           "title": "Senior Data Science Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:54.891Z"
+        },
+        {
+          "id": 2724,
+          "code": "2724",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/nDWwSFqeb9-grant-and-finance-specialist",
+          "url_hash": "b1d6b9335140b66cdd065592bb8e612650d1cdbb927b14686f6a7a9d35ed72e4",
+          "title": "Grant and Finance Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:55.131Z"
         }
       ]
     }
