@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6341,
+      "next_id": 6342,
       "links": [
         {
           "id": 1,
@@ -101090,6 +101090,16 @@
           "title": "Women’S Collection Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:32.631Z"
+        },
+        {
+          "id": 6341,
+          "code": "6341",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/party-catering-and-event-services/womens-gift-set-yaseete-sethotaawoce-a642CSktBfkvyRldsKnCIg1u.html",
+          "url_hash": "953faaab4d82fb2d3d59f1d00ac7fa676dc3a4e4beb7ba4db24bd09310c99b7f",
+          "title": "Women's Gift Set የሴት ስጦታዎች",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:33.128Z"
         }
       ]
     }
