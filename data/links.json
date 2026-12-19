@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3955,
+      "next_id": 3956,
       "links": [
         {
           "id": 1,
@@ -77230,6 +77230,16 @@
           "title": "Duracell Aaa Alkaline Batteries Featuring Power Boost Ingredients",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:56.465Z"
+        },
+        {
+          "id": 3955,
+          "code": "3955",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/accessories-and-supplies-for-electronics/energizer-rechargeable-digital-aa-batteries-1BP7PsBnTQuwnxpYimVO4HXo.html",
+          "url_hash": "819f9b3dcae38add8e65d6da3e5c88b05cb1067a7a677cee06aeef5bf8d5316e",
+          "title": "Energizer Rechargeable Digital Aa Batteries",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:56.765Z"
         }
       ]
     }
