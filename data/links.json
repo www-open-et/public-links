@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 813,
+      "next_id": 814,
       "links": [
         {
           "id": 1,
@@ -45810,6 +45810,16 @@
           "title": "Quality Assurance Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:48.213Z"
+        },
+        {
+          "id": 813,
+          "code": "0813",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2IbIl5y3of-social-media-management-experts",
+          "url_hash": "703239527f791f0619571e7f233fed1e847d6e59d84353a963703086a11f909a",
+          "title": "Social Media management Experts",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:48.385Z"
         }
       ]
     }
