@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4971,
+      "next_id": 4972,
       "links": [
         {
           "id": 1,
@@ -87390,6 +87390,16 @@
           "title": "Samsung Galaxy Buds2 Pro",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:55.091Z"
+        },
+        {
+          "id": 4971,
+          "code": "4971",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/sony-ult-power-sound-wh-ult900n-wireless-headset-uX1V63DcFnxaB8VmZCNgFooU.html",
+          "url_hash": "9e555eb04055f71126b96eeca3c1def54e1394346b777c4a3beb99e9a2e4e46b",
+          "title": "Sony Ult Power Sound Wh-Ult900n Wireless Headset",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:55.440Z"
         }
       ]
     }
