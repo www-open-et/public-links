@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4503,
+      "next_id": 4504,
       "links": [
         {
           "id": 1,
@@ -82710,6 +82710,16 @@
           "title": "Car Solar Aromatherapy",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:03.463Z"
+        },
+        {
+          "id": 4503,
+          "code": "4503",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/car-parts-and-accessories/dash-cam-super-hd-1296p-pX9Kp6EPiqYP8dbhRXOEKW2H.html",
+          "url_hash": "e0bc58c4866de983ac0411c36af8c3534502a18421cc4fb614333de35be5c91f",
+          "title": "Dash Cam Super Hd 1296p",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:03.769Z"
         }
       ]
     }
