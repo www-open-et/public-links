@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4912,
+      "next_id": 4913,
       "links": [
         {
           "id": 1,
@@ -86800,6 +86800,16 @@
           "title": "Mamaearth Baby Oil 200ml",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:32.998Z"
+        },
+        {
+          "id": 4912,
+          "code": "4912",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hair-beauty/melanix-lashebate-mafetehee-B82iUBUOz8Dp3ZbqUUK66yGK.html",
+          "url_hash": "bd839069ecb677b9ea8862af33c7ee2d405b28f43f2a8936cbc17338a7914e10",
+          "title": "Melanix): ለሽበት መፍትሄ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:33.352Z"
         }
       ]
     }
