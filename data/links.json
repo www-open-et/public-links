@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7142,
+      "next_id": 7143,
       "links": [
         {
           "id": 1,
@@ -109100,6 +109100,16 @@
           "title": "Flute/Recorder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:37.126Z"
+        },
+        {
+          "id": 7142,
+          "code": "7142",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/musical-instruments/keyboard-double-stand-rlfTdJERK723PHwyjDjHXw6j.html",
+          "url_hash": "f4f09c325b5980fc432ff66e3c77e50599e9ee5a4b7514e88cbaf356f0bac81d",
+          "title": "Keyboard Double Stand",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:37.617Z"
         }
       ]
     }
