@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7575,
+      "next_id": 7576,
       "links": [
         {
           "id": 1,
@@ -113430,6 +113430,16 @@
           "title": "Hub HRH Development and Regulation Advisor (Jigjiga and Bahir Dar)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:44:01.501Z"
+        },
+        {
+          "id": 7575,
+          "code": "7575",
+          "business": "yayehutmarket",
+          "url": "https://www.jobs-jhpiego.icims.com/",
+          "url_hash": "f1b1c1d070aa57b8c4c9977aa102705b0ddc6b6c22d09454b1b78026bf287aec",
+          "title": "Hub HRH Development and Regulation Advisor (Jigjiga and Bahir Dar)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:44:01.967Z"
         }
       ]
     }
