@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 530,
+      "next_id": 531,
       "links": [
         {
           "id": 1,
@@ -42980,6 +42980,16 @@
           "title": "Finance Coordinator (Arba Minch)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:58.354Z"
+        },
+        {
+          "id": 530,
+          "code": "0530",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/logistics-assistant-5bd1c529",
+          "url_hash": "b3c95c6fb92d33b4e87543cccb071709a46026f908c41861678315f87acb1e3f",
+          "title": "Logistics Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:58.527Z"
         }
       ]
     }
