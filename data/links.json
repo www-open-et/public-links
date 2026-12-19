@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6232,
+      "next_id": 6233,
       "links": [
         {
           "id": 1,
@@ -100000,6 +100000,16 @@
           "title": "Hyundai Starex 2021 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:44.845Z"
+        },
+        {
+          "id": 6232,
+          "code": "6232",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/buses/toyota-coaster-2011-white-2UBJwSoAuQlDcDxNLZzFCrjb.html",
+          "url_hash": "8e06d9639b52563c216b71d25506aa479dd1f391aabe111090ef08712abc93b6",
+          "title": "Toyota Coaster 2011 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:45.255Z"
         }
       ]
     }
