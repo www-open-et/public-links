@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4519,
+      "next_id": 4520,
       "links": [
         {
           "id": 1,
@@ -82870,6 +82870,16 @@
           "title": "Hyundai Tucson SE 2022 Burgundy",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:08.698Z"
+        },
+        {
+          "id": 4519,
+          "code": "4519",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/lifan-abay-2011-6fYxN94EfaStDZxxbGKffRvV.html",
+          "url_hash": "1bdcf53c2a05980474936ce338a2763619beeeb028ecfc46cc2d5093a3dce89e",
+          "title": "Lifan Abay 2011",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:09.104Z"
         }
       ]
     }
