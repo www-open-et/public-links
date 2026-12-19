@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2788,
+      "next_id": 2789,
       "links": [
         {
           "id": 1,
@@ -65560,6 +65560,16 @@
           "title": "Garment Technical Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:11.115Z"
+        },
+        {
+          "id": 2788,
+          "code": "2788",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/osqx3eU4lk-production-maintenance-supervisor",
+          "url_hash": "a01809e6507e2e738e38ddf62d3616a098044c68b23d958a50a3ffb1f5095bb7",
+          "title": "Production & Maintenance supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:11.393Z"
         }
       ]
     }
