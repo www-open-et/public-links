@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 869,
+      "next_id": 870,
       "links": [
         {
           "id": 1,
@@ -46370,6 +46370,16 @@
           "title": "CRM (CUSTOMER RELATIONSHIP MANAGEMENT) REPRESENTATIVE",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:58.537Z"
+        },
+        {
+          "id": 869,
+          "code": "0869",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/3dZSC2vd2q-senior-planning-monitoring-performance-officer",
+          "url_hash": "161438a22cfa8cb7ff88ddc3b641d3bf81b4b6f94f4daab2421fd220afc43e1f",
+          "title": "Senior Planning, Monitoring & Performance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:58.722Z"
         }
       ]
     }
