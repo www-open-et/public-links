@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2360,
+      "next_id": 2361,
       "links": [
         {
           "id": 1,
@@ -61280,6 +61280,16 @@
           "title": "Supervisors",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:25.100Z"
+        },
+        {
+          "id": 2360,
+          "code": "2360",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/f5TcY8lfQv-counsellor",
+          "url_hash": "0ba87178006a88d1f6e57eb430bee5e892527d444aa9fa6ba4149cca03944d96",
+          "title": "Counsellor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:25.383Z"
         }
       ]
     }
