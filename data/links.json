@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6471,
+      "next_id": 6472,
       "links": [
         {
           "id": 1,
@@ -102390,6 +102390,16 @@
           "title": "Sales and Customer Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:31.189Z"
+        },
+        {
+          "id": 6471,
+          "code": "6471",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/decor-accessories/rechargeable-emergency-light-eZbm0BFep7H5zfKZWHrX72hQ.html",
+          "url_hash": "de1473c10712af3912855521823d6ae81dd0dea459b5666acb7bb14b763f835b",
+          "title": "Rechargeable Emergency Light",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:31.607Z"
         }
       ]
     }
