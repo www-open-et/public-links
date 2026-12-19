@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7165,
+      "next_id": 7166,
       "links": [
         {
           "id": 1,
@@ -109330,6 +109330,16 @@
           "title": "Makeup Service for Your Occasions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:47.292Z"
+        },
+        {
+          "id": 7165,
+          "code": "7165",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/other-services/matako-magic-hip-up-lift-cream-kIVlS6twgm4k5oJgz6bZQnc9.html",
+          "url_hash": "4cf873b6835a092423dddd0a7960814f8808cf90658822f1dba3bddea0bc2f51",
+          "title": "Matako Magic Hip Up Lift Cream",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:47.697Z"
         }
       ]
     }
