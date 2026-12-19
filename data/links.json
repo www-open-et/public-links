@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6394,
+      "next_id": 6395,
       "links": [
         {
           "id": 1,
@@ -101620,6 +101620,16 @@
           "title": "Network Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:56.647Z"
+        },
+        {
+          "id": 6394,
+          "code": "6394",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/mekelle/other-cvs/education-and-storage-management-ipM229MYsrGRWtRolSdcCpni.html",
+          "url_hash": "e9024209c657b9e95c26d79decda6686b011587e09eaa669148b128494d24c9d",
+          "title": "Education and Storage Management",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:57.103Z"
         }
       ]
     }
