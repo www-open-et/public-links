@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6702,
+      "next_id": 6703,
       "links": [
         {
           "id": 1,
@@ -104700,6 +104700,16 @@
           "title": "Educational Leadership and Teaching",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:22.207Z"
+        },
+        {
+          "id": 6702,
+          "code": "6702",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/accessories-and-supplies-for-electronics/android-tv-smart-box-pozzer-tv-box-tivi-semaarete-maaderagiyaa-tv-smarter-unp1q4aTyjVGeYVA3hmQ3YI2.html",
+          "url_hash": "fd9d2fdc840bbbe821e58c54e8a4bcde5d0376df09a3f5e669166c914c456925",
+          "title": "Android Tv Smart Box Pozzer Tv Box ቲቪ ስማርት ማድረጊያ Tv Smarter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:22.688Z"
         }
       ]
     }
