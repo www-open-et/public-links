@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4466,
+      "next_id": 4467,
       "links": [
         {
           "id": 1,
@@ -82340,6 +82340,16 @@
           "title": "ከፍተኛ ጥራት ያላቸው “Lucky” የኬብል መሸፈኛ ቱቦች (Cable Trunking)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:50.980Z"
+        },
+        {
+          "id": 4466,
+          "code": "4466",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/hyundai-h1-2020-white-mP895ZPRAqNRwtJWTohkrsm4.html",
+          "url_hash": "29776bcdc8738fba3bc096e23113a90f90b370f3c578bdac937305afe6555605",
+          "title": "Hyundai H1 2020 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:51.338Z"
         }
       ]
     }
