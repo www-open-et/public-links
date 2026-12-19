@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6376,
+      "next_id": 6377,
       "links": [
         {
           "id": 1,
@@ -101440,6 +101440,16 @@
           "title": "New C idea CM8800 Plus 256 GB White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:48.580Z"
+        },
+        {
+          "id": 6376,
+          "code": "6376",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/tablets/new-c-idea-cm8800-plus-512-gb-black-soquM59GwxJgYbmlO6TMYoJ9.html",
+          "url_hash": "6fb8f9913c5a0afa97ea6c77cf8772fd329d684d44322ddcdf73fb563dfc8ae4",
+          "title": "New C idea CM8800 Plus 512 GB Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:48.986Z"
         }
       ]
     }
