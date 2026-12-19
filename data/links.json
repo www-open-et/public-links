@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5502,
+      "next_id": 5503,
       "links": [
         {
           "id": 1,
@@ -92700,6 +92700,16 @@
           "title": "Car Seat for Children",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:31.080Z"
+        },
+        {
+          "id": 5502,
+          "code": "5502",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/prams-and-strollers/car-seat-stroller-2in1-5ITqv0GOJEWYXuvUje8KWChw.html",
+          "url_hash": "b66c9be26d53375a7bbe19b423b5a010b94f3c0930471f4351369b3eb6719864",
+          "title": "Car Seat Stroller 2in1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:31.466Z"
         }
       ]
     }
