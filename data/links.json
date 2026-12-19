@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6414,
+      "next_id": 6415,
       "links": [
         {
           "id": 1,
@@ -101820,6 +101820,16 @@
           "title": "Multi Functional Chess",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:06.010Z"
+        },
+        {
+          "id": 6414,
+          "code": "6414",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/building-and-trades-services/finishing-works-gspSTr5dh2vchCJ3sIT1c8MA.html",
+          "url_hash": "f2abc0a3605bcc534fab4a56d859031ecd3bd88c17c6b5374db2321301e37bd6",
+          "title": "Finishing Works",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:06.439Z"
         }
       ]
     }
