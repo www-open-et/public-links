@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5009,
+      "next_id": 5010,
       "links": [
         {
           "id": 1,
@@ -87770,6 +87770,16 @@
           "title": "Starry Sky Top Humidifier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:09.672Z"
+        },
+        {
+          "id": 5009,
+          "code": "5009",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hookah-and-vaporizers/50000-puff-vape-vozol-mQoxlKS910dJd6eyrzERzU6W.html",
+          "url_hash": "baec31d4b58a9e7aa1691fc41a371acf7cd4f6e5f7dda5493d8bb73928ec0816",
+          "title": "50000 Puff Vape Vozol",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:10.061Z"
         }
       ]
     }
