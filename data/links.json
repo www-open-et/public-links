@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5840,
+      "next_id": 5841,
       "links": [
         {
           "id": 1,
@@ -96080,6 +96080,16 @@
           "title": "New Tablet 1 TB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:59.811Z"
+        },
+        {
+          "id": 5840,
+          "code": "5840",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-tablet-256-gb-6DSa2AOnGt9nQ1RdDUt0GXbw.html",
+          "url_hash": "1398f642a2763a5a3c4a8addf78f6cdb5f5e9b0728b8be2038f15e70cae7f0ef",
+          "title": "New Tablet 256 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:00.224Z"
         }
       ]
     }
