@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6673,
+      "next_id": 6674,
       "links": [
         {
           "id": 1,
@@ -104410,6 +104410,16 @@
           "title": "App Developer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:09.559Z"
+        },
+        {
+          "id": 6673,
+          "code": "6673",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/north-shewa/logistics-and-transportation-cvs/zemen-banks-share-3uIEspU6qXmNthQM2Ylee7Im.html",
+          "url_hash": "d1d11b137f3182ae157cd618912b6716cb9102b9dd698eed681290e58bd03e38",
+          "title": "Zemen Banks Share",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:10.043Z"
         }
       ]
     }
