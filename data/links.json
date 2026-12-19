@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 363,
+      "next_id": 364,
       "links": [
         {
           "id": 1,
@@ -41310,6 +41310,16 @@
           "title": "Data Encoder – Fresh Graduates",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:28.492Z"
+        },
+        {
+          "id": 363,
+          "code": "0363",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/data-meal-information-specialist-ii-8ae446a8",
+          "url_hash": "a016d26941e4cd51b616c1d2a1168669a3d7ddac2dab62d87db80e21e8f2ae56",
+          "title": "DATA & MEAL Information Specialist II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:28.674Z"
         }
       ]
     }
