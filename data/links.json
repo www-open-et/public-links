@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1577,
+      "next_id": 1578,
       "links": [
         {
           "id": 1,
@@ -53450,6 +53450,16 @@
           "title": "Sales Manager-Agricultural Machinery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:25.075Z"
+        },
+        {
+          "id": 1577,
+          "code": "1577",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/KncVTw5tcj-purchasing-officer",
+          "url_hash": "93bd3559de705355e222b90c42b4f89b4c2f3d3b4ede26abe2545290c23eb658",
+          "title": "Purchasing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:25.270Z"
         }
       ]
     }
