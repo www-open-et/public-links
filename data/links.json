@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 46,
+      "next_id": 47,
       "links": [
         {
           "id": 1,
@@ -38140,6 +38140,16 @@
           "title": "TECH & INNOVATION LEAD",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:38.442Z"
+        },
+        {
+          "id": 46,
+          "code": "0046",
+          "business": "yayehutmarket",
+          "url": "https://bit.ly/4iyLaOd",
+          "url_hash": "2e8fd8f9d7f51b10f1a872c9a34f0580a7cf3857ac122e5159791393c96e96b4",
+          "title": "Quality control officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:38.581Z"
         }
       ]
     }
