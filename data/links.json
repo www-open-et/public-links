@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2972,
+      "next_id": 2973,
       "links": [
         {
           "id": 1,
@@ -67400,6 +67400,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:02.371Z"
+        },
+        {
+          "id": 2972,
+          "code": "2972",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ssYQTDmbKs-purchaser-procurement-officer",
+          "url_hash": "a7eadd3225f5860f5f37c4cc7243299887b623501ec993a833f5f26e2ab93f1b",
+          "title": "Purchaser (Procurement Officer)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:02.635Z"
         }
       ]
     }
