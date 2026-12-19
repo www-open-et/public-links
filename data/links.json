@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 792,
+      "next_id": 793,
       "links": [
         {
           "id": 1,
@@ -45600,6 +45600,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:44.372Z"
+        },
+        {
+          "id": 792,
+          "code": "0792",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/1i0zdVjQDZ-senior-accountant-cost-accounting",
+          "url_hash": "9044e22fb6b6b688b1e743786ba92737677f367361f3adfcd7f530864aad9d5c",
+          "title": "Senior Accountant (Cost Accounting)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:44.538Z"
         }
       ]
     }
