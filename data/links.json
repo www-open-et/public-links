@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2795,
+      "next_id": 2796,
       "links": [
         {
           "id": 1,
@@ -65630,6 +65630,16 @@
           "title": "Sponsorship System & Data Management Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:13.165Z"
+        },
+        {
+          "id": 2795,
+          "code": "2795",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/p2tPzHa6zV-junior-hr-officer",
+          "url_hash": "895c7d560602a83564751046802550d4b422fa6963357e27b955886476247a89",
+          "title": "Junior HR Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:13.424Z"
         }
       ]
     }
