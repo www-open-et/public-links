@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7460,
+      "next_id": 7461,
       "links": [
         {
           "id": 1,
@@ -112280,6 +112280,16 @@
           "title": "Awash General Trading PLC (Awash Yango) – 7 Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:05.422Z"
+        },
+        {
+          "id": 7460,
+          "code": "7460",
+          "business": "yayehutmarket",
+          "url": "https://t.me/championcustomerservice",
+          "url_hash": "b863f2aa0f793cff60868903cdeaed7e4dd74237b4744d206df19a3660868022",
+          "title": "Senior Real Estate Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:05.846Z"
         }
       ]
     }
