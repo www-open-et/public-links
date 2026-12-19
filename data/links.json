@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6527,
+      "next_id": 6528,
       "links": [
         {
           "id": 1,
@@ -102950,6 +102950,16 @@
           "title": "Earring Holder for Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:55.943Z"
+        },
+        {
+          "id": 6527,
+          "code": "6527",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/jewellery-and-watches/graduation-gift-packages-5QEM97S9tHLjBfiBunqpbIiK.html",
+          "url_hash": "0c516709250fe91113ab7ac0e0c859a222d6d3d97ed11d0675b8c56c2130e19a",
+          "title": "Graduation Gift Packages",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:56.294Z"
         }
       ]
     }
