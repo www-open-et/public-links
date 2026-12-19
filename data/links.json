@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2468,
+      "next_id": 2469,
       "links": [
         {
           "id": 1,
@@ -62360,6 +62360,16 @@
           "title": "Director of Child Care",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:51.372Z"
+        },
+        {
+          "id": 2468,
+          "code": "2468",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/hZEEcIXBhV-monitoring-evaluation-accountability-research-and-learning-mearl-manager",
+          "url_hash": "de83460913ec666d1e1aa396c45fa08acc80010dbc5fd5c56b069ab703cddd55",
+          "title": "Monitoring, Evaluation, Accountability, Research, and Learning (MEARL) Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:51.592Z"
         }
       ]
     }
