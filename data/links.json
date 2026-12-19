@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4526,
+      "next_id": 4527,
       "links": [
         {
           "id": 1,
@@ -82940,6 +82940,16 @@
           "title": "Nissan Sunny 2011 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:11.012Z"
+        },
+        {
+          "id": 4526,
+          "code": "4526",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/peugeot-5008-2022-white-wd8csnKIWVj32sE7h5T8l19.html",
+          "url_hash": "447f5490ac205aa5b1ef11a6071b49b07e8ea57f4d995c7a22551e3975e63edf",
+          "title": "Peugeot 5008 2022 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:11.328Z"
         }
       ]
     }
