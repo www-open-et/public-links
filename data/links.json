@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6849,
+      "next_id": 6850,
       "links": [
         {
           "id": 1,
@@ -106170,6 +106170,16 @@
           "title": "New Wuling Hongguang S 2023 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:27.762Z"
+        },
+        {
+          "id": 6849,
+          "code": "6849",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/cell-phones-tablets-accessories/80000-mah-ruggas-power-bank-rzIJnr3gi2Jd5ZYZbNN6MRbQ.html",
+          "url_hash": "cac6551926c4fb5dee03754d6d5f3bbfceac3a54072c091a156ee18216316678",
+          "title": "80000 Mah Ruggas Power Bank",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:28.228Z"
         }
       ]
     }
