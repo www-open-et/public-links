@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2046,
+      "next_id": 2047,
       "links": [
         {
           "id": 1,
@@ -58140,6 +58140,16 @@
           "title": "General Practitioner (GP)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:07.134Z"
+        },
+        {
+          "id": 2046,
+          "code": "2046",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/XZfN6HQ3rE-senior-laboratory-technologist",
+          "url_hash": "89f606832afdfb4bdcecd0c1ac0ffec29d2da5986e145c50593b6577c4e2e6f2",
+          "title": "Senior Laboratory Technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:07.347Z"
         }
       ]
     }
