@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1016,
+      "next_id": 1017,
       "links": [
         {
           "id": 1,
@@ -47840,6 +47840,16 @@
           "title": "Jr. Civil Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:26.536Z"
+        },
+        {
+          "id": 1016,
+          "code": "1016",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/72YITxWUXr-safety-and-security-coordinatorreadvertised",
+          "url_hash": "3610603a04ab76edaef00c4942e42f5ceaa298ce5b9590c191a6ecbd734bac60",
+          "title": "Safety and Security Coordinator(Readvertised)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:26.753Z"
         }
       ]
     }
