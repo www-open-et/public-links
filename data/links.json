@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7188,
+      "next_id": 7189,
       "links": [
         {
           "id": 1,
@@ -109560,6 +109560,16 @@
           "title": "Professional Video Editor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:58.337Z"
+        },
+        {
+          "id": 7188,
+          "code": "7188",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/power-equipments/solar-pump-inverter-AXqLkTnPFOwTndw2PVNqEK71.html",
+          "url_hash": "10e0abd498f50173fe05a721ce360a13dcffd21013d1059593504f081c3587f3",
+          "title": "Solar Pump Inverter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:58.816Z"
         }
       ]
     }
