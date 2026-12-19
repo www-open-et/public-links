@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4954,
+      "next_id": 4955,
       "links": [
         {
           "id": 1,
@@ -87220,6 +87220,16 @@
           "title": "JBL Live Beam 3 Smart Case Wireless Earbuds",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:48.578Z"
+        },
+        {
+          "id": 4954,
+          "code": "4954",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/jbl-tour-pro-2-true-wireless-earbuds-with-smart-charging-case-avPKCe6tcF0Y4ikyuOisu7Nf.html",
+          "url_hash": "dc0373ec8891fdb72a0303b098571bc98224d71f5c25ce9ae29d9385ba0cd674",
+          "title": "JBL Tour Pro 2 True Wireless Earbuds With Smart Charging Case",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:48.981Z"
         }
       ]
     }
