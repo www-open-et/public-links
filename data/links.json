@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4091,
+      "next_id": 4092,
       "links": [
         {
           "id": 1,
@@ -78590,6 +78590,16 @@
           "title": "Trimmer Brush Cutter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:38.931Z"
+        },
+        {
+          "id": 4091,
+          "code": "4091",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/garden/video-grass-cutter-xoyAGnnVSFy5It6HEr9p3Teu.html",
+          "url_hash": "1d4faf20df37d81e0cd1759b97f2d4b82c4e22bfd04334fe83467184d3792b98",
+          "title": "Video Grass Cutter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:39.184Z"
         }
       ]
     }
