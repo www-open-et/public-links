@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4585,
+      "next_id": 4586,
       "links": [
         {
           "id": 1,
@@ -83530,6 +83530,16 @@
           "title": "Home Tutorial",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:32.847Z"
+        },
+        {
+          "id": 4585,
+          "code": "4585",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/child-care-and-education-services/private-tutor-for-kindergarten-lower-primary-students-dtcglGY8Y8A9hj320n16F5dJ.html",
+          "url_hash": "bbed3c9ae33d3d12cd224f19dcd6072b4d40e71f2ae617de1551974a8e5f59a7",
+          "title": "Private Tutor for Kindergarten Lower Primary Students",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:33.176Z"
         }
       ]
     }
