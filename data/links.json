@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5092,
+      "next_id": 5093,
       "links": [
         {
           "id": 1,
@@ -88600,6 +88600,16 @@
           "title": "3bdrm Apartment in \"Bulbula / 100%, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:47.224Z"
+        },
+        {
+          "id": 5092,
+          "code": "5092",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/3bdrm-apartment-in-ghion-homes-real-bole-for-sale-iNOm22qLAW18ugY3ZA14vmoR.html",
+          "url_hash": "128bba8d195e6c2870c07986aa29f268989819d48d2153ffc00b42a109e1595d",
+          "title": "3bdrm Apartment in Ghion Homes Real, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:47.957Z"
         }
       ]
     }
