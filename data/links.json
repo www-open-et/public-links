@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7481,
+      "next_id": 7482,
       "links": [
         {
           "id": 1,
@@ -112490,6 +112490,16 @@
           "title": "Natural Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:15.186Z"
+        },
+        {
+          "id": 7481,
+          "code": "7481",
+          "business": "yayehutmarket",
+          "url": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/details/Project-Officer_JR00005906",
+          "url_hash": "c18b8dc63d807cd6eaf72284feb9a7871759462e15d67c92941e6924cc7bab90",
+          "title": "Project Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:15.629Z"
         }
       ]
     }
