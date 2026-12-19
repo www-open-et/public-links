@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5254,
+      "next_id": 5255,
       "links": [
         {
           "id": 1,
@@ -90220,6 +90220,16 @@
           "title": "Kirkland Unsalted Mixed Nuts",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:53.131Z"
+        },
+        {
+          "id": 5254,
+          "code": "5254",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/meals-and-drinks/nutella-jam-1GCVoMgFqcWF8R7GKclhuyHZ.html",
+          "url_hash": "da5a2283c40c9527a1d7eb455f1125a2b95b6d4c6ba3c4aa526e64aa7203f58c",
+          "title": "Nutella Jam",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:53.600Z"
         }
       ]
     }
