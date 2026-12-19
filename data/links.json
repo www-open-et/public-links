@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1481,
+      "next_id": 1482,
       "links": [
         {
           "id": 1,
@@ -52490,6 +52490,16 @@
           "title": "Cylinder machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:59.955Z"
+        },
+        {
+          "id": 1481,
+          "code": "1481",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Ie4kImKDo1-cso-iii-accounts-for-wolkite-banking-center",
+          "url_hash": "8a61a96ee4a9f87addaeca91519c2a78e5e5f59eac823ad2c7b9ee18de7b4a48",
+          "title": "CSO III – Accounts (For Wolkite Banking Center)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:00.172Z"
         }
       ]
     }
