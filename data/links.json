@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7197,
+      "next_id": 7198,
       "links": [
         {
           "id": 1,
@@ -109650,6 +109650,16 @@
           "title": "ዊንች/ Winch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:02.308Z"
+        },
+        {
+          "id": 7197,
+          "code": "7197",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/repair-services/any-type-of-electrical-home-appliance-repair-service-59Bx9JVQ7GFCbYEa5NARo1eT.html",
+          "url_hash": "f420b37403810ebe17951f02c3db0ad7262037039345d7e7f0d8657a12e30714",
+          "title": "Any Type of Electrical Home Appliance Repair Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:02.777Z"
         }
       ]
     }
