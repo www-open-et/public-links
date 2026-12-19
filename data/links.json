@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4973,
+      "next_id": 4974,
       "links": [
         {
           "id": 1,
@@ -87410,6 +87410,16 @@
           "title": "Sony Ult Power Sound Wireless Headphones (Wh-Ult900n)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:55.832Z"
+        },
+        {
+          "id": 4973,
+          "code": "4973",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/soundcore-headphones-aKRho937FmReB8Al8V5UuHi9.html",
+          "url_hash": "220a44ca53feae41b0fd81d273e82e2f7a4e7f82c52248b68ff1d86835dca3d6",
+          "title": "Soundcore Headphones",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:56.205Z"
         }
       ]
     }
