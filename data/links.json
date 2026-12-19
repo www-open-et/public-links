@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7462,
+      "next_id": 7463,
       "links": [
         {
           "id": 1,
@@ -112300,6 +112300,16 @@
           "title": "Junior Accountant, Salesperson and Marketing Personnel Jobs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:06.331Z"
+        },
+        {
+          "id": 7462,
+          "code": "7462",
+          "business": "yayehutmarket",
+          "url": "https://t.me/dnzet21",
+          "url_hash": "831bf721708f433ce9299f3bae97b30f19de02446036da21e7461e42ebc531cc",
+          "title": "Human Resource Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:06.801Z"
         }
       ]
     }
