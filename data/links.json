@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7035,
+      "next_id": 7036,
       "links": [
         {
           "id": 1,
@@ -108030,6 +108030,16 @@
           "title": "Roon Heater",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:50.055Z"
+        },
+        {
+          "id": 7035,
+          "code": "7035",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/yaayare-maaqazeqazhaa-fan-tB52HbDiXOBPH0Ro0eT3VvGJ.html",
+          "url_hash": "7e2bd7dac2094a1aff454d99159601afe3ec62b46d18581d971eb6a1fa3011bb",
+          "title": "የአየር ማቀዝቀዣ Fan",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:50.471Z"
         }
       ]
     }
