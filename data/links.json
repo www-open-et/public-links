@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3018,
+      "next_id": 3019,
       "links": [
         {
           "id": 1,
@@ -67860,6 +67860,16 @@
           "title": "Communication Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:15.035Z"
+        },
+        {
+          "id": 3018,
+          "code": "3018",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/uH9jvoLJjB-senior-accountant",
+          "url_hash": "5d57c6d97a05997167072fd4df59f098441ff5401e87c52257da76d5cb460571",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:15.287Z"
         }
       ]
     }
