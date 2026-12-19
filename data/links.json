@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6943,
+      "next_id": 6944,
       "links": [
         {
           "id": 1,
@@ -107110,6 +107110,16 @@
           "title": "ለገና ስጦታ(Christmas Gift) Small Desktop World Globe",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:10.225Z"
+        },
+        {
+          "id": 6943,
+          "code": "6943",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/long-sewer-cleaning-wire-spring-ba0s5gVfIfEjB9q3HU0vSQF2.html",
+          "url_hash": "09d43f5136b600cc3c510ba0ba9a33da58b980eca648f38b9e6280e8432ba536",
+          "title": "Long Sewer Cleaning Wire Spring",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:10.683Z"
         }
       ]
     }
