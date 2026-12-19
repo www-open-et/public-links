@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5781,
+      "next_id": 5782,
       "links": [
         {
           "id": 1,
@@ -95490,6 +95490,16 @@
           "title": "Organic Spirulina Powder 500g | Certified Organic 100% Pure Natural",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:27.160Z"
+        },
+        {
+          "id": 5781,
+          "code": "5781",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/protien-powder-mix-2-27kg-whey-dRDF6RV07jBFD5TpJaxm2vHf.html",
+          "url_hash": "5cfbf9908b06f7544d7a885aacb6a9ed734daa99d0bd7ced7d27f36559d4bf50",
+          "title": "Protien Powder Mix 2.27kg(Whey)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:27.614Z"
         }
       ]
     }
