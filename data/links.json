@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4025,
+      "next_id": 4026,
       "links": [
         {
           "id": 1,
@@ -77930,6 +77930,16 @@
           "title": "An Interesting International Document ውሰዱት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:17.718Z"
+        },
+        {
+          "id": 4025,
+          "code": "4025",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/child-care-and-education-services/ethiopian-school-atlas-cUAGgSuRdV6kBHSU3Idyr566.html",
+          "url_hash": "79ddf31f8465e39d74e492e736d6c8fa2285d2ee6af9a5f26ffac753bff85cdf",
+          "title": "Ethiopian School Atlas",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:18.012Z"
         }
       ]
     }
