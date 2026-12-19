@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3103,
+      "next_id": 3104,
       "links": [
         {
           "id": 1,
@@ -68710,6 +68710,16 @@
           "title": "Online Tutors – E-Exam Prep City",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:38.877Z"
+        },
+        {
+          "id": 3103,
+          "code": "3103",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wN3KviNvao-1pharmaceutical-import-salesperson",
+          "url_hash": "8065f58dc1aabfdced82193cb624e8ada877189785c09ea4aa7526f7b0b9bbab",
+          "title": "1.Pharmaceutical Import Salesperson",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:39.119Z"
         }
       ]
     }
