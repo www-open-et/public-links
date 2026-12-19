@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3673,
+      "next_id": 3674,
       "links": [
         {
           "id": 1,
@@ -74410,6 +74410,16 @@
           "title": "Large 1 Litre Sports Water Bottle With Fast Flow Lid.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:31.050Z"
+        },
+        {
+          "id": 3673,
+          "code": "3673",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/home-appliances/mini-fan-ventilator-flSEDPiHmo90kCGg4djvtIiV.html",
+          "url_hash": "0689a8aae623c200f4c2b3f7166a9ce19552d1e2d9621af6d97fea26e6c73d30",
+          "title": "Mini Fan Ventilator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:31.345Z"
         }
       ]
     }
