@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 972,
+      "next_id": 973,
       "links": [
         {
           "id": 1,
@@ -47400,6 +47400,16 @@
           "title": "Logistics Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:18.415Z"
+        },
+        {
+          "id": 972,
+          "code": "0972",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/66cwg458Wp-quality-manager",
+          "url_hash": "6ac0a3e510e77a984e190b86db34f679f3b1074b2da6a89a74ffdc474928898a",
+          "title": "Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:18.602Z"
         }
       ]
     }
