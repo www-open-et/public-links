@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1234,
+      "next_id": 1235,
       "links": [
         {
           "id": 1,
@@ -50020,6 +50020,16 @@
           "title": "Earthmoving Equipment Operator Level 3 (Chain)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:09.182Z"
+        },
+        {
+          "id": 1234,
+          "code": "1234",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/CDJOYYIgyn-legal-officer-attorney",
+          "url_hash": "428f26482ed9ba651d1ab99eb56c70db5d88d0ec341240e5baf365411699df23",
+          "title": "Legal Officer / Attorney",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:09.401Z"
         }
       ]
     }
