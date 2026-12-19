@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 962,
+      "next_id": 963,
       "links": [
         {
           "id": 1,
@@ -47300,6 +47300,16 @@
           "title": "Officer for Canada’s Engagement with the African Union",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:16.381Z"
+        },
+        {
+          "id": 962,
+          "code": "0962",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5n0VYZ7Oiy-social-and-gender-based-violence-gbv-specialistsocial-expert",
+          "url_hash": "5e31f546a5fd540bf6d4d9cc4d57e2ef4486f5e464e3cb0abe126442b140ef14",
+          "title": "SOCIAL AND GENDER-BASED VIOLENCE (GBV) SPECIALIST/SOCIAL EXPERT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:16.600Z"
         }
       ]
     }
