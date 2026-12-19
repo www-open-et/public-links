@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4389,
+      "next_id": 4390,
       "links": [
         {
           "id": 1,
@@ -81570,6 +81570,16 @@
           "title": "Louis Vuitton ٠ Bags",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:25.467Z"
+        },
+        {
+          "id": 4389,
+          "code": "4389",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/mont-blanc-6vcUoh7YLELxefJR1weCqVSW.html",
+          "url_hash": "2b96916606d1210ff635422db7a11f170745f62b3fea4221e2b5f09d42c7f090",
+          "title": "Mont Blanc",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:25.788Z"
         }
       ]
     }
