@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 463,
+      "next_id": 464,
       "links": [
         {
           "id": 1,
@@ -42310,6 +42310,16 @@
           "title": "Government Liaison Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:47.016Z"
+        },
+        {
+          "id": 463,
+          "code": "0463",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/graduate-internship-program-8ae2a68f",
+          "url_hash": "6c430e02fcf9a44c3158ad4eb5c2f9ccbd6324a2244046b92a4b9a3eef188014",
+          "title": "Graduate Internship Program",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:47.193Z"
         }
       ]
     }
