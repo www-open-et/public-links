@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6796,
+      "next_id": 6797,
       "links": [
         {
           "id": 1,
@@ -105640,6 +105640,16 @@
           "title": "Hyundai Aero City 2003 Pink",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:03.910Z"
+        },
+        {
+          "id": 6796,
+          "code": "6796",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/buses/toyota-hiace-2001-blue-97ft0IWFJNf6hejMxfBoQwLS.html",
+          "url_hash": "c74f53d0b431cd4ded56e88a0e8b35345a91186bd7b8d019074027f9408271cb",
+          "title": "Toyota HiAce 2001 Blue",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:04.253Z"
         }
       ]
     }
