@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6992,
+      "next_id": 6993,
       "links": [
         {
           "id": 1,
@@ -107600,6 +107600,16 @@
           "title": "Solid Wood Bed",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:31.630Z"
+        },
+        {
+          "id": 6992,
+          "code": "6992",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/theraataacawene-yathabaqu-qumesaathene-q8vHqlutnwm3oQVz2RbXNztP.html",
+          "url_hash": "0cf0de323c385f594845ea08f72cef0799d3f9a87ce1a583f57b509f4e303075",
+          "title": "ጥራታቸውን የጠበቁ ቁምሳጥን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:32.044Z"
         }
       ]
     }
