@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4462,
+      "next_id": 4463,
       "links": [
         {
           "id": 1,
@@ -82300,6 +82300,16 @@
           "title": "Prayer Room Designers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:49.640Z"
+        },
+        {
+          "id": 4462,
+          "code": "4462",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/building-and-trades-services/secure-your-space-with-professional-cctv-camera-installation-5tfIl8pUXnjDuXAfdZk2LkaY.html",
+          "url_hash": "d674a5c5fbc0d8de28d037a29e1ae56307bf0416c6f812544948f797c220ec48",
+          "title": "Secure Your Space With Professional Cctv Camera Installation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:49.929Z"
         }
       ]
     }
