@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5943,
+      "next_id": 5944,
       "links": [
         {
           "id": 1,
@@ -97110,6 +97110,16 @@
           "title": "Pocket Watch and Key Holder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:42.629Z"
+        },
+        {
+          "id": 5943,
+          "code": "5943",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/quartz-alarm-clock-iclEM3l0rCDNKIhWVET16y1P.html",
+          "url_hash": "8fcba760c79bfc3ba7e5f12978aecab74c8d83437ca8c1650dbbcc71621d5b56",
+          "title": "Quartz Alarm Clock",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:42.999Z"
         }
       ]
     }
