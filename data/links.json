@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4153,
+      "next_id": 4154,
       "links": [
         {
           "id": 1,
@@ -79210,6 +79210,16 @@
           "title": "TTR Leser Levling",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:58.968Z"
+        },
+        {
+          "id": 4153,
+          "code": "4153",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/medical-equipment/medical-rechargable-blood-pressure-monitorguan-li-bp-monitorzhao-yin-bp-monitor-new-zkBZaxaylb1msEsDpdvItiWh.html",
+          "url_hash": "7bd54d91abd054dc5a37381bb6e7daa5461cfe8d9fb4c871344d1e40d1585a7b",
+          "title": "Medical Rechargable Blood Pressure Monitor管理bp Monitor肇因bp Monitor New",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:59.240Z"
         }
       ]
     }
