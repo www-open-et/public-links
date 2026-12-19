@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 342,
+      "next_id": 343,
       "links": [
         {
           "id": 1,
@@ -41100,6 +41100,16 @@
           "title": "Client Service Representative (Internship)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:24.881Z"
+        },
+        {
+          "id": 342,
+          "code": "0342",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/coca-cola-beverages-africa-east-africa-bottling-s-c-4-job-vacancies-december-2026-b96d8bff",
+          "url_hash": "d8884c9f60113cab2a07aa788d31ef06a245579e168006ea5b7703f880196c05",
+          "title": "Coca-Cola Beverages Africa (East Africa Bottling S.C.) – 4 Job Vacancies | December 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:25.067Z"
         }
       ]
     }
