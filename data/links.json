@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4364,
+      "next_id": 4365,
       "links": [
         {
           "id": 1,
@@ -81320,6 +81320,16 @@
           "title": "ለልጆችዎ ልዩ እና ከተለመደው ውጪ ምቾት ያለው ምንጣፍ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:16.824Z"
+        },
+        {
+          "id": 4364,
+          "code": "4364",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/babies-and-kids-accessories/lunch-box-yamesaa-eqaa-zaKzgBbfy1VQKOgHYiaoNI8g.html",
+          "url_hash": "f761a05e7ecaed6d8a584c516edab1b2f0d29de6a3f7c5eb6ba991d919a03121",
+          "title": "Lunch Box የምሳ እቃ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:17.146Z"
         }
       ]
     }
