@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1156,
+      "next_id": 1157,
       "links": [
         {
           "id": 1,
@@ -49240,6 +49240,16 @@
           "title": "Sr. Machinist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:53.799Z"
+        },
+        {
+          "id": 1156,
+          "code": "1156",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/A0YMUOTPX7-executive-secretary",
+          "url_hash": "b0bb6115db27579f259dfb13e68c545d0cf3d306fc839c1b4455f64a1ba5f5c6",
+          "title": "Executive Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:53.974Z"
         }
       ]
     }
