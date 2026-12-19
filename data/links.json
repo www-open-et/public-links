@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4324,
+      "next_id": 4325,
       "links": [
         {
           "id": 1,
@@ -80920,6 +80920,16 @@
           "title": "Shoe Crease Protector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:02.788Z"
+        },
+        {
+          "id": 4324,
+          "code": "4324",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/silicone-gel-moisturizing-socks-6oGqk2jD9ekISLhBO4KPCB4w.html",
+          "url_hash": "12e19c7f8d89f01dbcba3ea180c1ef37082361fa8374c3918c9d4e86c4ecf5de",
+          "title": "Silicone Gel Moisturizing Socks",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:03.298Z"
         }
       ]
     }
