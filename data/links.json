@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5044,
+      "next_id": 5045,
       "links": [
         {
           "id": 1,
@@ -88120,6 +88120,16 @@
           "title": "Furnished 1bdrm Apartment in 24, Bole for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:23.278Z"
+        },
+        {
+          "id": 5044,
+          "code": "5044",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-rent/furnished-1bdrm-apartment-in-bole-for-rent-5Qr1mBV0zMEOdpx3Q9x2IK74.html",
+          "url_hash": "cd7fc5254b3e7fca4100b5572157eefdfa665a80306438f52112073dcee643c4",
+          "title": "Furnished 1bdrm Apartment in Bole for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:23.632Z"
         }
       ]
     }
