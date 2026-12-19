@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7258,
+      "next_id": 7259,
       "links": [
         {
           "id": 1,
@@ -110260,6 +110260,16 @@
           "title": "ትልቁ ሳይዝ Rolling Cart Shelf/Storage Shelf",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:29.718Z"
+        },
+        {
+          "id": 7258,
+          "code": "7258",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/storage-organization/yabaanyo-beete-eqaa-maaseqamachaa-madaredariyaa-pegP4zKW3PBtqBUlDDMLLc1J.html",
+          "url_hash": "47a9c458b61087a8af9ff598e1caf723231ec254ba00b92e800fe720205c8478",
+          "title": "የባኞ ቤት ዕቃ ማስቀመጫ መደርደሪያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:30.166Z"
         }
       ]
     }
