@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4771,
+      "next_id": 4772,
       "links": [
         {
           "id": 1,
@@ -85390,6 +85390,16 @@
           "title": "New Laptop Asus ROG Zephyrus G14 24GB AMD Ryzen 9 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:40.043Z"
+        },
+        {
+          "id": 4771,
+          "code": "4771",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-asus-rog-zephyrus-g16-16gb-intel-core-i9-ssd-1t-aKVJKA4J2sL8kCc0TgFNYZzy.html",
+          "url_hash": "ea0f4bb42616ea38a56b663c147fa28d2561ae2d261f6e22ac40c8c48bb427ec",
+          "title": "New Laptop Asus ROG Zephyrus G16 16GB Intel Core I9 SSD 1T",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:40.382Z"
         }
       ]
     }
