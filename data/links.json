@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4830,
+      "next_id": 4831,
       "links": [
         {
           "id": 1,
@@ -85980,6 +85980,16 @@
           "title": "Eyfel Diffuser",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:01.771Z"
+        },
+        {
+          "id": 4830,
+          "code": "4830",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/decor-accessories/high-efficiency-lint-remover-cordless-and-rechargeable-oPnY3Z5EhqQgBrYxzAjN5STL.html",
+          "url_hash": "fa327ea5d9b42f053934b290d11d2e710adf1bda12d64b3440328227d7e6773d",
+          "title": "High-Efficiency Lint Remover, Cordless and Rechargeable",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:02.126Z"
         }
       ]
     }
