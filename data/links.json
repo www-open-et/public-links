@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 820,
+      "next_id": 821,
       "links": [
         {
           "id": 1,
@@ -45880,6 +45880,16 @@
           "title": "Admin & HR Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:49.637Z"
+        },
+        {
+          "id": 820,
+          "code": "0820",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2QgQCozGlN-communication-intern-re-advertisement",
+          "url_hash": "076cd3c94e053969a642b10d96e4c0f6064ba28760364b992064b4f2694dc863",
+          "title": "Communication Intern (Re-advertisement)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:49.889Z"
         }
       ]
     }
