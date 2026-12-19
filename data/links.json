@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4023,
+      "next_id": 4024,
       "links": [
         {
           "id": 1,
@@ -77910,6 +77910,16 @@
           "title": "Universal Stylus Pen",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:17.072Z"
+        },
+        {
+          "id": 4023,
+          "code": "4023",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/cell-phones-tablets-accessories/veger-powerbank-25000mah-uVXotmrafSQpJIrAKhUZzIHL.html",
+          "url_hash": "63d5e898a86363f762ea702b23d1baca30080cb8f0c4cc16f96f7d5fbfe20238",
+          "title": "Veger Powerbank 25000mah",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:17.411Z"
         }
       ]
     }
