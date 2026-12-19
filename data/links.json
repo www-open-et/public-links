@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4201,
+      "next_id": 4202,
       "links": [
         {
           "id": 1,
@@ -79690,6 +79690,16 @@
           "title": "Incco Jigsaw",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:14.296Z"
+        },
+        {
+          "id": 4201,
+          "code": "4201",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-tools/ingco-2200w-circular-saw-fEC99mrg0hLwKh27iASkTOaw.html",
+          "url_hash": "2a303ca8da1bf1da74018ddfc5646208453c3310927ab5ad0027c64784d9929d",
+          "title": "Ingco 2200w Circular Saw",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:14.588Z"
         }
       ]
     }
