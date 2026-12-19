@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7175,
+      "next_id": 7176,
       "links": [
         {
           "id": 1,
@@ -109430,6 +109430,16 @@
           "title": "Animal Clinic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:51.578Z"
+        },
+        {
+          "id": 7175,
+          "code": "7175",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/pet-services/doctor-of-animals-5AGMDVQkKR0qq3sicM7YHFZT.html",
+          "url_hash": "69b6f819ee7f95ea808008c5584bfff7108dce07d77504d44ed2c85736edd9b6",
+          "title": "Doctor of Animals",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:52.037Z"
         }
       ]
     }
