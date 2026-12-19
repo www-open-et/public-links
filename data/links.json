@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4157,
+      "next_id": 4158,
       "links": [
         {
           "id": 1,
@@ -79250,6 +79250,16 @@
           "title": "Apple iPhone 13 128 GB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:00.199Z"
+        },
+        {
+          "id": 4157,
+          "code": "4157",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/musical-instruments/washet-waashenete-utntVtFRY1miTN2rYPeUU4GO.html",
+          "url_hash": "a885ae9e9cb382eeb808369e2d67834cdbcf4e2013cc565660e7956b3ffa5114",
+          "title": "Washet (ዋሽንት)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:00.542Z"
         }
       ]
     }
