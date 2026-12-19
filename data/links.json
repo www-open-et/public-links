@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3398,
+      "next_id": 3399,
       "links": [
         {
           "id": 1,
@@ -71660,6 +71660,16 @@
           "title": "Social Media Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:09.031Z"
+        },
+        {
+          "id": 3398,
+          "code": "3398",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/bSLZYNfgYCEBwath9",
+          "url_hash": "8a6f424c75e77831e1ed644e847a2bc15fff9cf0c8e1f12c3d820733cdae34ce",
+          "title": "Legal Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:09.352Z"
         }
       ]
     }
