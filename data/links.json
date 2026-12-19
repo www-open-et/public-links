@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7132,
+      "next_id": 7133,
       "links": [
         {
           "id": 1,
@@ -109000,6 +109000,16 @@
           "title": "New Apple iPhone 17 Pro Max 256 GB Orange",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:32.691Z"
+        },
+        {
+          "id": 7132,
+          "code": "7132",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/mobile-phones/new-oneplus-13r-512-gb-silver-uR3i0b0UeoMLIEAtesZUh9Xj.html",
+          "url_hash": "203298901b0117209835ed0380b1f0d7fd2e879c75603152d9513f6810cae541",
+          "title": "New OnePlus 13R 512 GB Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:33.134Z"
         }
       ]
     }
