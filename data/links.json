@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6166,
+      "next_id": 6167,
       "links": [
         {
           "id": 1,
@@ -99340,6 +99340,16 @@
           "title": "Lezer Metr",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:16.756Z"
+        },
+        {
+          "id": 6166,
+          "code": "6166",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/measuring-and-layout-tools/pipe-bending-machine-5tnGRVjaJpNEHZbHtPYTsHqh.html",
+          "url_hash": "a09dc4b2b2def8f8eb74a715cc55f13f2968d0acf2ec22f2b133105609f8788f",
+          "title": "Pipe Bending Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:17.218Z"
         }
       ]
     }
