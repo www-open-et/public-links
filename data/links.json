@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7321,
+      "next_id": 7322,
       "links": [
         {
           "id": 1,
@@ -110890,6 +110890,16 @@
           "title": "Iveco. Trucker. Kena Tesabi",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:59.207Z"
+        },
+        {
+          "id": 7321,
+          "code": "7321",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/mesfin-tesabi-bicha-fJWe9J6IQRy088ybzPX1tU99.html",
+          "url_hash": "d02924980091269f9fa77c1b2cbcf9bd21f22be90dc7163e3c0360d74d11402f",
+          "title": "Mesfin Tesabi. Bicha",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:59.650Z"
         }
       ]
     }
