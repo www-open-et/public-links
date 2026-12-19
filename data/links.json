@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3944,
+      "next_id": 3945,
       "links": [
         {
           "id": 1,
@@ -77120,6 +77120,16 @@
           "title": "Crocs for Men and Women",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:53.137Z"
+        },
+        {
+          "id": 3944,
+          "code": "3944",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/smart-watches/smart-watch-i8-promax-ah0xtwHdeCZbpDbR5slCzeu6.html",
+          "url_hash": "25c44af838a8245b0c46e05419e7ea874e2040deadcd201fe3737cbb35d0d68c",
+          "title": "Smart Watch I8 Promax",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:53.429Z"
         }
       ]
     }
