@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6866,
+      "next_id": 6867,
       "links": [
         {
           "id": 1,
@@ -106340,6 +106340,16 @@
           "title": "1 Piece Jumpsuit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:35.604Z"
+        },
+        {
+          "id": 6866,
+          "code": "6866",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-clothing/2-piece-baby-outfit-set-CqikAOmmD7VqIpUZbPaaSYdB.html",
+          "url_hash": "2d5a513ce6c23e07cc3f136d12043737b9d30a6892e98a1fdf9c558e44bf7f88",
+          "title": "2-Piece Baby Outfit Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:35.999Z"
         }
       ]
     }
