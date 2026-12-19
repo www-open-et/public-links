@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5513,
+      "next_id": 5514,
       "links": [
         {
           "id": 1,
@@ -92810,6 +92810,16 @@
           "title": "Banner Print",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:35.808Z"
+        },
+        {
+          "id": 5513,
+          "code": "5513",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/printing-services/canvas-printing-glass-printing-nvfqmgviLcSScJ7MMF7qZKg2.html",
+          "url_hash": "b1e4c9acbb0d15bfac8f91f4e1d708a25adc7277f81b4c25e4d0c5d0f7d762d0",
+          "title": "Canvas Printing, Glass Printing,",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:36.221Z"
         }
       ]
     }
