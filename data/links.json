@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3765,
+      "next_id": 3766,
       "links": [
         {
           "id": 1,
@@ -75330,6 +75330,16 @@
           "title": "Safety Suit Tuta(Local)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:58.892Z"
+        },
+        {
+          "id": 3765,
+          "code": "3765",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/sales-and-telemarketing-cvs/senior-acountant-g1434OgzQmSP0HQdJPdTuwFm.html",
+          "url_hash": "41de4d3b6cb6bdd76acdc9563d7fd5761de021a053cec58d460abc0913840c13",
+          "title": "Senior Acountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:59.133Z"
         }
       ]
     }
