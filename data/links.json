@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1614,
+      "next_id": 1615,
       "links": [
         {
           "id": 1,
@@ -53820,6 +53820,16 @@
           "title": "Branch Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:32.850Z"
+        },
+        {
+          "id": 1614,
+          "code": "1614",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Lk4XSDS0oU-light-vehicle-driver",
+          "url_hash": "2905708a2b1ce856526e41bd7dfd331d842cbb515ff2a8de02a38319ab21f312",
+          "title": "Light Vehicle Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:33.055Z"
         }
       ]
     }
