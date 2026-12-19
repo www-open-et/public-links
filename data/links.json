@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4166,
+      "next_id": 4167,
       "links": [
         {
           "id": 1,
@@ -79340,6 +79340,16 @@
           "title": "Flower $$ With //Ferrero",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:03.157Z"
+        },
+        {
+          "id": 4166,
+          "code": "4166",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/party-catering-and-event-services/food-and-beverage-and-event-l7biYtdc7NOWt2fhRj9KA9Dj.html",
+          "url_hash": "31a68087f9d93716e8df75c73c821a6e3416682a8c61883c86e1ba3bdf583627",
+          "title": "Food And Beverage And Event",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:03.460Z"
         }
       ]
     }
