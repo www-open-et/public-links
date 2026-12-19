@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7500,
+      "next_id": 7501,
       "links": [
         {
           "id": 1,
@@ -112680,6 +112680,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:24.319Z"
+        },
+        {
+          "id": 7500,
+          "code": "7500",
+          "business": "yayehutmarket",
+          "url": "https://web.facebook.com/profile.php?id=61595621933293",
+          "url_hash": "32dc1446c68203cdf4c02a4f3372e8fc0cec345530f8f826da58930bb4123783",
+          "title": "354 Trainer and Instructor Job Vacancies at Addis Ababa TVET Bureau – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:24.794Z"
         }
       ]
     }
