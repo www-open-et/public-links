@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5144,
+      "next_id": 5145,
       "links": [
         {
           "id": 1,
@@ -89120,6 +89120,16 @@
           "title": "Orange 205 Model Frige",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:11.001Z"
+        },
+        {
+          "id": 5144,
+          "code": "5144",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/portable-rechargeable-juice-blender-kV44tlINzIz6MZytM686Iz6T.html",
+          "url_hash": "1363b35afe940c849a5cea75ea5d152c4447eb94153c84983311bb61025f6e7c",
+          "title": "Portable Rechargeable Juice Blender",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:11.455Z"
         }
       ]
     }
