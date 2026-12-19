@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1344,
+      "next_id": 1345,
       "links": [
         {
           "id": 1,
@@ -51120,6 +51120,16 @@
           "title": "Electrical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:31.130Z"
+        },
+        {
+          "id": 1344,
+          "code": "1344",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/F42KeWwKIi-social-media-content-creator-copywriter",
+          "url_hash": "4ce09536e11b2d3fd778aa5602ef25a37fc2b626110e37ab827b88ab4505f08d",
+          "title": "Social Media Content Creator & Copywriter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:31.315Z"
         }
       ]
     }
