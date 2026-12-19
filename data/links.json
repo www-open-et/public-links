@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5511,
+      "next_id": 5512,
       "links": [
         {
           "id": 1,
@@ -92790,6 +92790,16 @@
           "title": "Silkscreen Printing Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:35.023Z"
+        },
+        {
+          "id": 5511,
+          "code": "5511",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/printing-services/anetzabaaraaqi-eseka-hetematu-enesaraalane-yezazune-ro9Bb6kalkkFo5sVhcbXxPvG.html",
+          "url_hash": "956c5a737e0bd0c92bfac9d08b37fd500074007580bb53cc7501d20aee1ec9dc",
+          "title": "አንፀባራቂ እስከ ህትመቱ እንሰራለን ይዘዙን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:35.423Z"
         }
       ]
     }
