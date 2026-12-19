@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2336,
+      "next_id": 2337,
       "links": [
         {
           "id": 1,
@@ -61040,6 +61040,16 @@
           "title": "Chinese Translator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:18.926Z"
+        },
+        {
+          "id": 2336,
+          "code": "2336",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/eLLdLslLpp-administrative-assistant",
+          "url_hash": "8616474c45316ede386f3bb1c26bf47ec0b23b5d0064c49bf42294373ed6af34",
+          "title": "ADMINISTRATIVE ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:19.185Z"
         }
       ]
     }
