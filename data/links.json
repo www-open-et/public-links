@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1079,
+      "next_id": 1080,
       "links": [
         {
           "id": 1,
@@ -48470,6 +48470,16 @@
           "title": "Data Coordinator / Construction Materials Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:38.879Z"
+        },
+        {
+          "id": 1079,
+          "code": "1079",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8HKmUqy1SH-junior-warehouse-admin",
+          "url_hash": "82c53227ed108036f6e0e04329974ba52db19ac7c81831ee7059eeddb61fc2a3",
+          "title": "Junior Warehouse Admin",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:39.056Z"
         }
       ]
     }
