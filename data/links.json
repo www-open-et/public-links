@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1163,
+      "next_id": 1164,
       "links": [
         {
           "id": 1,
@@ -49310,6 +49310,16 @@
           "title": "Value Chain Portfolio Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:55.117Z"
+        },
+        {
+          "id": 1163,
+          "code": "1163",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ACuHNkRkHA-finance-and-administration-officer-female-candidates-only",
+          "url_hash": "ece3c88dac380b94b24e3929a06b04c1c852d8212eb148f1700265767bf0bfdd",
+          "title": "Finance and Administration Officer (Female Candidates only)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:55.322Z"
         }
       ]
     }
