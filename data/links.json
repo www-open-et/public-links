@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5515,
+      "next_id": 5516,
       "links": [
         {
           "id": 1,
@@ -92830,6 +92830,16 @@
           "title": "Flyer Printing High Quality",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:36.705Z"
+        },
+        {
+          "id": 5515,
+          "code": "5515",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/printing-services/light-box-laayete-bokese-u8YJ0xLQ6DEgV57kK8BdqhWg.html",
+          "url_hash": "8e56f1a8b9c35dfcc29614913ce4560ab3b742c8dc92b837f97c17d153cb293a",
+          "title": "Light Box/ላይት ቦክስ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:37.184Z"
         }
       ]
     }
