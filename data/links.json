@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5466,
+      "next_id": 5467,
       "links": [
         {
           "id": 1,
@@ -92340,6 +92340,16 @@
           "title": "Cameraman Video Editor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:16.037Z"
+        },
+        {
+          "id": 5466,
+          "code": "5466",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/photography-and-video-services/dji-vertical-mount-for-hRqsAuIYTeLGW9ByS0BFvdFA.html",
+          "url_hash": "cc1c836711e915af486341a0f28c7a0c5247486d6f034891a37b610fa24244d5",
+          "title": "Dji Vertical Mount For",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:16.424Z"
         }
       ]
     }
