@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5468,
+      "next_id": 5469,
       "links": [
         {
           "id": 1,
@@ -92360,6 +92360,16 @@
           "title": "Events Photo Studio",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:16.796Z"
+        },
+        {
+          "id": 5468,
+          "code": "5468",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/photography-and-video-services/food-photography-video-xanNKY6SXkk484ubt1GtMZRo.html",
+          "url_hash": "f6f46b1631668acfa283c569173e08ee870b7d675cf88068b57e6dd1615c1edd",
+          "title": "Food Photography Video",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:17.163Z"
         }
       ]
     }
