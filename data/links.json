@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1921,
+      "next_id": 1922,
       "links": [
         {
           "id": 1,
@@ -56890,6 +56890,16 @@
           "title": "Graduate Trainee Program (Local) – Finance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:39.242Z"
+        },
+        {
+          "id": 1921,
+          "code": "1921",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UO283Go0Ei-junior-sales",
+          "url_hash": "4e6988614fc111ddd5da3aa55eb94885a3495c9c775b172f3969e551a35f86b1",
+          "title": "Junior Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:39.450Z"
         }
       ]
     }
