@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5232,
+      "next_id": 5233,
       "links": [
         {
           "id": 1,
@@ -90000,6 +90000,16 @@
           "title": "Sephora Rouge Cream Lipstick (Cherry)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:44.802Z"
+        },
+        {
+          "id": 5232,
+          "code": "5232",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/sephora-stain-liquid-lipsticks-sCSWx0CU9u31QBXFPeFC7T8C.html",
+          "url_hash": "ca7907b5ccd6e4af3280fec777bba35654b172ff3a25b46dfa63f536619888cf",
+          "title": "Sephora Stain Liquid Lipsticks",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:45.139Z"
         }
       ]
     }
