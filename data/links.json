@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4981,
+      "next_id": 4982,
       "links": [
         {
           "id": 1,
@@ -87490,6 +87490,16 @@
           "title": "China Cxcavator for Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:58.873Z"
+        },
+        {
+          "id": 4981,
+          "code": "4981",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/heavy-equipments-machinery/compactor-machine-120-cc-3qqzHxTuAjJjSvqpdu37pZoM.html",
+          "url_hash": "fcd8cc74cada4b95ed9bfbfdb45342ada9cae79ad7fb198542c8e781744332dd",
+          "title": "Compactor Machine 120 Cc",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:59.228Z"
         }
       ]
     }
