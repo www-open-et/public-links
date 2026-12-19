@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5467,
+      "next_id": 5468,
       "links": [
         {
           "id": 1,
@@ -92350,6 +92350,16 @@
           "title": "Dji Vertical Mount For",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:16.424Z"
+        },
+        {
+          "id": 5467,
+          "code": "5467",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/photography-and-video-services/events-photo-studio-pww1J6gKOVFYW99llitTZpLC.html",
+          "url_hash": "a8bc1debc075960a8d1c9e4160cdc31baeb4eafdef46cb4575bcca894152c1aa",
+          "title": "Events Photo Studio",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:16.796Z"
         }
       ]
     }
