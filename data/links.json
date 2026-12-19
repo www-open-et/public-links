@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3768,
+      "next_id": 3769,
       "links": [
         {
           "id": 1,
@@ -75360,6 +75360,16 @@
           "title": "Barber Chair for Men የፀጉር ቤት ወንበር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:59.679Z"
+        },
+        {
+          "id": 3768,
+          "code": "3768",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/salon-equipment/barber-chair-rJv89Dk8pduO4WA9DEfazTHf.html",
+          "url_hash": "f2e49dd173a8024a6242d10f1eb047c238b3fe98a1fcee803fa2237dbe659fbf",
+          "title": "Barber Chair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:00.003Z"
         }
       ]
     }
