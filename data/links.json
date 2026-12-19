@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2419,
+      "next_id": 2420,
       "links": [
         {
           "id": 1,
@@ -61870,6 +61870,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:39.676Z"
+        },
+        {
+          "id": 2419,
+          "code": "2419",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/gPTVRFDICC-junior-accountant",
+          "url_hash": "8d1cdffaa2d971f9c7b7b7605828f98231a3d14ef26debced983971863f2a6eb",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:39.938Z"
         }
       ]
     }
