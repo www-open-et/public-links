@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4403,
+      "next_id": 4404,
       "links": [
         {
           "id": 1,
@@ -81710,6 +81710,16 @@
           "title": "የሴት Brand Bags",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:30.310Z"
+        },
+        {
+          "id": 4403,
+          "code": "4403",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/yatalayaayu-zamane-amathaashe-brand-ya-seetoce-boresaawoce-batamathaathaanye-waagaa-kanatzaa-delivery-gaare-5tQ2Na705mYP725wRK6jDAM4.html",
+          "url_hash": "878e5f70d051e40106fe50c744466dd4a73d30a55e2614dc7d6557df8e61cc75",
+          "title": "የተለያዩ ዘመን አመጣሽ Brand የ ሴቶች ቦርሳዎች በተመጣጣኝ ዋጋ ከነፃ Delivery ጋር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:30.677Z"
         }
       ]
     }
