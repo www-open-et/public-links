@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4174,
+      "next_id": 4175,
       "links": [
         {
           "id": 1,
@@ -79420,6 +79420,16 @@
           "title": "Photography,Photo Editing,Video Making",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:05.728Z"
+        },
+        {
+          "id": 4174,
+          "code": "4174",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/photography-and-video-services/social-media-content-and-advertisment-3QiNnZaLTEHLbcxCCJ1RdMoY.html",
+          "url_hash": "5cbb0c34a66f3c1a7d683b786ff830a6112bc3f770d24afc1ea2ae2b1684dc9d",
+          "title": "Social Media Content and Advertisment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:06.078Z"
         }
       ]
     }
