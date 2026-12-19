@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6872,
+      "next_id": 6873,
       "links": [
         {
           "id": 1,
@@ -106400,6 +106400,16 @@
           "title": "Baby Girls Skirt,T-Shirt Jacket",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:38.214Z"
+        },
+        {
+          "id": 6872,
+          "code": "6872",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-clothing/mamas-papas-3-piece-premium-quality-nf9ntKu16iHSUY5vcb5DvVvm.html",
+          "url_hash": "94912f42ac433546b8441a8fc43330bfdf70882c9dc56b1bdaf79245339eee3b",
+          "title": "Mamas Papas 3-Piece Premium Quality",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:38.632Z"
         }
       ]
     }
