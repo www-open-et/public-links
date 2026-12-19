@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2513,
+      "next_id": 2514,
       "links": [
         {
           "id": 1,
@@ -62810,6 +62810,16 @@
           "title": "Electric and ማኑዋል ባጃጅ መገጣጠም ሙያ ያለው መካኒክ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:02.324Z"
+        },
+        {
+          "id": 2513,
+          "code": "2513",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/idifbtJqPZ-office-engineer-i",
+          "url_hash": "66d88d7b7afafd538fe33973b3a3fd67bf7d9e97768c3a1b8c493723e98d51c0",
+          "title": "Office Engineer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:02.540Z"
         }
       ]
     }
