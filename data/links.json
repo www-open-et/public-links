@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6451,
+      "next_id": 6452,
       "links": [
         {
           "id": 1,
@@ -102190,6 +102190,16 @@
           "title": "Professional Office Cleaning Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:22.513Z"
+        },
+        {
+          "id": 6451,
+          "code": "6451",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/cleaning-services/pure-line-cleaning-service-dk7nE0yYiS8rq4wpF1ez33H0.html",
+          "url_hash": "f4047b3e08339e813fd804e21bdb4dfdba6f00098aaab1f7162340da0278607b",
+          "title": "Pure Line Cleaning Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:23.024Z"
         }
       ]
     }
