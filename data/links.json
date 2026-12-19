@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4102,
+      "next_id": 4103,
       "links": [
         {
           "id": 1,
@@ -78700,6 +78700,16 @@
           "title": "Total 4-Piece Wood Chisel Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:42.404Z"
+        },
+        {
+          "id": 4102,
+          "code": "4102",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/hand-and-power-tools/total-tool-set-uSt2mTFHy2foRFYbvLBYHzIq.html",
+          "url_hash": "83534b6dd2580e1997632d61dac338303ee52f2a0f44d41154ca3f70b1f8ff82",
+          "title": "Total Tool Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:42.707Z"
         }
       ]
     }
