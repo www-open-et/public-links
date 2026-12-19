@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6725,
+      "next_id": 6726,
       "links": [
         {
           "id": 1,
@@ -104930,6 +104930,16 @@
           "title": "Marketing Senior Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:32.291Z"
+        },
+        {
+          "id": 6725,
+          "code": "6725",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/arts-and-entertainment-cvs/blender-professional-3d-artists-wgKlzyUYUyhzMW6r8UQc9Bax.html",
+          "url_hash": "da205384e19514a5eab095c2a5b13f05862f9f17456fd4b94bb7509f27a5fd6e",
+          "title": "Blender Professional 3d Artists",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:32.718Z"
         }
       ]
     }
