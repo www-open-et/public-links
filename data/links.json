@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5477,
+      "next_id": 5478,
       "links": [
         {
           "id": 1,
@@ -92450,6 +92450,16 @@
           "title": "Video Editor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:20.439Z"
+        },
+        {
+          "id": 5477,
+          "code": "5477",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/photography-and-video-services/video-making-kit-nJL7u884bc7D3dCjMZFMIORp.html",
+          "url_hash": "89f22c4956065e05ae24e10ab27286630cf870cdb7ea0c7c55d702372dac4d73",
+          "title": "Video Making Kit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:20.843Z"
         }
       ]
     }
