@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5368,
+      "next_id": 5369,
       "links": [
         {
           "id": 1,
@@ -91360,6 +91360,16 @@
           "title": "Crest 3d White Advanced Whitening Toothpaste.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:38.086Z"
+        },
+        {
+          "id": 5368,
+          "code": "5368",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/crest-3d-white-pro-advanced-whitening-fluoride-toothpaste-oXpwncyu2u13xuAH5PZhSO6N.html",
+          "url_hash": "f457748bc5fe575d93370ed44306438d2c2e59d0ee7c98980c194a8f62289e4e",
+          "title": "Crest 3d White Pro Advanced Whitening Fluoride Toothpaste.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:38.470Z"
         }
       ]
     }
