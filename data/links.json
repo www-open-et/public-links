@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3176,
+      "next_id": 3177,
       "links": [
         {
           "id": 1,
@@ -69440,6 +69440,16 @@
           "title": "Spare Parts Manager or Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:59.295Z"
+        },
+        {
+          "id": 3176,
+          "code": "3176",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xySmS6WnGn-driver",
+          "url_hash": "bc590fe98eda4453879e847c1cd0941305f432427eea3ac67fca5faa6abd338c",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:59.543Z"
         }
       ]
     }
