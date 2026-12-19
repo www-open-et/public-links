@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4030,
+      "next_id": 4031,
       "links": [
         {
           "id": 1,
@@ -77980,6 +77980,16 @@
           "title": "Sofa Cleaner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:19.501Z"
+        },
+        {
+          "id": 4030,
+          "code": "4030",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/clothing/manchester-united-home-kit-ARizO05VN2res7lgd7iCXaku.html",
+          "url_hash": "33a5a2b6e4a35c045783072744495019df563732b1a37c8f7d96135a658ad342",
+          "title": "Manchester United Home Kit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:19.872Z"
         }
       ]
     }
