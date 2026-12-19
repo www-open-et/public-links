@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1914,
+      "next_id": 1915,
       "links": [
         {
           "id": 1,
@@ -56820,6 +56820,16 @@
           "title": "SPA Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:37.643Z"
+        },
+        {
+          "id": 1914,
+          "code": "1914",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UB4Mc0ZhGw-junior-assembly-technician",
+          "url_hash": "b7fbe09c3636fd280a5b55c22d73ae655aa7266ee96268ced48c65f6a6077d5d",
+          "title": "Junior Assembly Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:37.844Z"
         }
       ]
     }
