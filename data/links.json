@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6197,
+      "next_id": 6198,
       "links": [
         {
           "id": 1,
@@ -99650,6 +99650,16 @@
           "title": "Hair Washing Chair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:29.853Z"
+        },
+        {
+          "id": 6197,
+          "code": "6197",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/salon-equipment/kerome-wanebare-bagoledane-enaa-basilevare-plZHwzrVuhtTvgW60AY5Nc3I.html",
+          "url_hash": "6cc51d9cb097df970610d00b3e8e2635cbd39a5cb065a5f98eb0fe0380daddfc",
+          "title": "ክሮም ወንበር በጎልደን እና በሲልቨር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:30.186Z"
         }
       ]
     }
