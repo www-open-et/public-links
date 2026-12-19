@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5218,
+      "next_id": 5219,
       "links": [
         {
           "id": 1,
@@ -89860,6 +89860,16 @@
           "title": "Maybelline New York Fit Me Concealer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:39.416Z"
+        },
+        {
+          "id": 5218,
+          "code": "5218",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/maybelline-new-york-fit-me-tinted-moisturizer-w3fuURAKrDSJuEGHuYmk4onJ.html",
+          "url_hash": "a605e9c05a5d6830c6c74b1701c67fa4a5e870ce7caadd8348377c53baa503b3",
+          "title": "Maybelline New York Fit Me Tinted Moisturizer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:39.868Z"
         }
       ]
     }
