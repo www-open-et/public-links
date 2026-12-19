@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6851,
+      "next_id": 6852,
       "links": [
         {
           "id": 1,
@@ -106190,6 +106190,16 @@
           "title": "Anker Power Bank",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:28.664Z"
+        },
+        {
+          "id": 6851,
+          "code": "6851",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/cell-phones-tablets-accessories/iphone-cases-s9sqfofoPaO6v6Pt7zNDYX0J.html",
+          "url_hash": "5ab1ce3f080cbb0aeeabf229b122fff21932bc437e529e0c58b0729c2e37301c",
+          "title": "iPhone Cases",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:29.081Z"
         }
       ]
     }
