@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7317,
+      "next_id": 7318,
       "links": [
         {
           "id": 1,
@@ -110850,6 +110850,16 @@
           "title": "HOWO Sinotruk 2021 Red",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:57.463Z"
+        },
+        {
+          "id": 7317,
+          "code": "7317",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/iveco-2016-model-kena-tesabi-uh7ZvgkZWDHvXjzuQN7nuekW.html",
+          "url_hash": "aba53ec3f987a3bc5df40b18e717c3f9b6e5fb3a78c290dcae408e73a1c77a27",
+          "title": "Iveco. 2016 Model Kena Tesabi",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:57.867Z"
         }
       ]
     }
