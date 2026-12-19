@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 765,
+      "next_id": 766,
       "links": [
         {
           "id": 1,
@@ -45330,6 +45330,16 @@
           "title": "Sales Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:39.532Z"
+        },
+        {
+          "id": 765,
+          "code": "0765",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/0wJ4kcf8Rh-senior-auto-electrician",
+          "url_hash": "478758d9251728a726912a2f081f201a273978dbf3af522fb7dc963c49296d0f",
+          "title": "Senior Auto Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:39.718Z"
         }
       ]
     }
