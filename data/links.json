@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4527,
+      "next_id": 4528,
       "links": [
         {
           "id": 1,
@@ -82950,6 +82950,16 @@
           "title": "Peugeot 5008 2022 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:11.328Z"
+        },
+        {
+          "id": 4527,
+          "code": "4527",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/suzuki-dzire-2022-gray-nNNeefNqAu6WvTq0U1bgCL0l.html",
+          "url_hash": "4216a92ee76721fa160bba130d1cc165ff30c92f4ccc5f3b3cf210416e391645",
+          "title": "Suzuki Dzire 2022 Gray",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:11.689Z"
         }
       ]
     }
