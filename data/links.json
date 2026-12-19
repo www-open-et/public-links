@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6901,
+      "next_id": 6902,
       "links": [
         {
           "id": 1,
@@ -106690,6 +106690,16 @@
           "title": "Soffa Cleaning",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:51.295Z"
+        },
+        {
+          "id": 6901,
+          "code": "6901",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/clerical-and-administrative-cvs/procurment-w8WzDTz2jWKLtCxFQ97l4Nu9.html",
+          "url_hash": "a7901cc1e6a51d54df204f2a653b5d40ad32b6c74b84aacea0079e739fbf8be6",
+          "title": "Procurment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:52.078Z"
         }
       ]
     }
