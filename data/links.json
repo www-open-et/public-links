@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3843,
+      "next_id": 3844,
       "links": [
         {
           "id": 1,
@@ -76110,6 +76110,16 @@
           "title": "Leo 43” Smart Tv – A+ Panel | Android 14 | Smart Features",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:22.429Z"
+        },
+        {
+          "id": 3843,
+          "code": "3843",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/life-star-43-inch-tv-lnLnrVWV6GNcvVa1C3id7LxM.html",
+          "url_hash": "02d6c97a0018c0db55fdaec2de8761363f6e15cb5320fb1c235c6eb73ff37a0a",
+          "title": "Life Star 43 Inch Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:22.719Z"
         }
       ]
     }
