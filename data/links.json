@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 482,
+      "next_id": 483,
       "links": [
         {
           "id": 1,
@@ -42500,6 +42500,16 @@
           "title": "HR Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:50.135Z"
+        },
+        {
+          "id": 482,
+          "code": "0482",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/hseq-specialist-20424362",
+          "url_hash": "d83a33a35b2cff70612510367136644e4356ba8e7f6242deae49efe916cf70cd",
+          "title": "HSEQ Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:50.346Z"
         }
       ]
     }
