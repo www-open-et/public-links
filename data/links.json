@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6103,
+      "next_id": 6104,
       "links": [
         {
           "id": 1,
@@ -98710,6 +98710,16 @@
           "title": "Purchaser/Procurement Officer/Logistics Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:50.201Z"
+        },
+        {
+          "id": 6103,
+          "code": "6103",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/other-services/installation-and-reparation-yqXb3FRdtuHZzonbeedo7VAL.html",
+          "url_hash": "10f94df37bd9a69f8424855a085189c51c45c352533860617cd3c4d1da0a7c0b",
+          "title": "Installation and Reparation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:50.578Z"
         }
       ]
     }
