@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5374,
+      "next_id": 5375,
       "links": [
         {
           "id": 1,
@@ -91420,6 +91420,16 @@
           "title": "Dentek Floss Pick",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:40.435Z"
+        },
+        {
+          "id": 5374,
+          "code": "5374",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/dr-rashel-charcoal-whitening-toothpaste-Bf3G2gnTPUt56C4agrph4T6s.html",
+          "url_hash": "81130cb50229adfc3f3d210fbed37ea569f18058f1d76a6d8fa6df32150dd62a",
+          "title": "Dr Rashel Charcoal Whitening Toothpaste",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:40.876Z"
         }
       ]
     }
