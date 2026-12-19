@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4186,
+      "next_id": 4187,
       "links": [
         {
           "id": 1,
@@ -79540,6 +79540,16 @@
           "title": "30 Kva Generator ጄኔራተር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:09.530Z"
+        },
+        {
+          "id": 4186,
+          "code": "4186",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-equipments/300l-air-compressors-fsIGrsHYtxnst0anCyKKuQGO.html",
+          "url_hash": "7ee81db398303754edc62ad4bf95ec91b95734ed807513fad23c79e6ff0bcae5",
+          "title": "300l Air Compressors",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:09.820Z"
         }
       ]
     }
