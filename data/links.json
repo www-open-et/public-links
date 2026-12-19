@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5445,
+      "next_id": 5446,
       "links": [
         {
           "id": 1,
@@ -92130,6 +92130,16 @@
           "title": "Sofa Furniturs Mentenance Service Dor to Dor Selam Sela",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:07.983Z"
+        },
+        {
+          "id": 5445,
+          "code": "5445",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/party-catering-and-event-services/table-flower-hOH0aW5xJBUhr4LugEtlUz5i.html",
+          "url_hash": "97e27bf00b07daec48b7d3d2c531f982c4a11bf84dc445470406f1d26af6ac05",
+          "title": "Table Flower",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:08.388Z"
         }
       ]
     }
