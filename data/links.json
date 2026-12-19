@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7163,
+      "next_id": 7164,
       "links": [
         {
           "id": 1,
@@ -109310,6 +109310,16 @@
           "title": "Looking for Sales Women",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:46.439Z"
+        },
+        {
+          "id": 7163,
+          "code": "7163",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/other-services/finishing-work-5XjJhdsQZ811KdIUfK1ryVfz.html",
+          "url_hash": "285f496b16a36db9c4673791f9ac0af25f222c488cfe69cbfa2666d3d353c7d9",
+          "title": "Finishing Work",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:46.892Z"
         }
       ]
     }
