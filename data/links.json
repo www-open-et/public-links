@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5122,
+      "next_id": 5123,
       "links": [
         {
           "id": 1,
@@ -88900,6 +88900,16 @@
           "title": "12 Deli Glassware Highball Tumblers,",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:02.570Z"
+        },
+        {
+          "id": 5122,
+          "code": "5122",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-and-dining/2in1-oil-spary-and-dispenser-bottle-hEjDDf0ny58WOxAngoN1glwy.html",
+          "url_hash": "b2a596580bf1eb6dd32b167d04c41e03942215c4530f6c970e1b313610c569cb",
+          "title": "2in1 Oil Spary and Dispenser Bottle",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:02.978Z"
         }
       ]
     }
