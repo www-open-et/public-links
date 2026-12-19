@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2281,
+      "next_id": 2282,
       "links": [
         {
           "id": 1,
@@ -60490,6 +60490,16 @@
           "title": "senior auto electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:05.430Z"
+        },
+        {
+          "id": 2281,
+          "code": "2281",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/d7C9DDUpUK-senior-cost-and-budget-expert",
+          "url_hash": "12ae1713f6a6f1dc0938844bb6272747947b2c1b5afa83d8c22ba55d7d1e6519",
+          "title": "Senior Cost and Budget Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:05.683Z"
         }
       ]
     }
