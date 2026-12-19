@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7416,
+      "next_id": 7417,
       "links": [
         {
           "id": 1,
@@ -111840,6 +111840,16 @@
           "title": "Project Manager - DANIDA",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:43.626Z"
+        },
+        {
+          "id": 7416,
+          "code": "7416",
+          "business": "yayehutmarket",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55471&company=PlanInt",
+          "url_hash": "e4c50e492e63b82f3210ab5a5db4733d20e46fa634bef386c01555c8a99a31af",
+          "title": "Sanitation Marketing Specialist - HIBRET Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:44.117Z"
         }
       ]
     }
