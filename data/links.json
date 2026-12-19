@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5305,
+      "next_id": 5306,
       "links": [
         {
           "id": 1,
@@ -90730,6 +90730,16 @@
           "title": "Samsung Galaxy S23 128 GB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:13.164Z"
+        },
+        {
+          "id": 5305,
+          "code": "5305",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/samsung-galaxy-s24-256-gb-ATB8pEUhH7AtxKPISqSoTPtb.html",
+          "url_hash": "2999fd6a14d2d29ad408e00867c0dd63f2726e0a5414a779e3b769bc60d6a444",
+          "title": "Samsung Galaxy S24 256 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:13.517Z"
         }
       ]
     }
