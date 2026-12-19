@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5689,
+      "next_id": 5690,
       "links": [
         {
           "id": 1,
@@ -94570,6 +94570,16 @@
           "title": "Samsung Galaxy Watch 7 44mm",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:48.789Z"
+        },
+        {
+          "id": 5689,
+          "code": "5689",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/sedesete-baanede-yayaaza-yasethotaa-theqele-3X5S3uyrn9T3HcgT4ySoicDh.html",
+          "url_hash": "751ab10a3d927eafda7f34edfcc2ad9f7d1eb57d62c842d038379b68d7f04f31",
+          "title": "ስድስት በአንድ የያዘ የስጦታ ጥቅል",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:49.250Z"
         }
       ]
     }
