@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1722,
+      "next_id": 1723,
       "links": [
         {
           "id": 1,
@@ -54900,6 +54900,16 @@
           "title": "Deputy Chief of Party / Technical Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:55.848Z"
+        },
+        {
+          "id": 1722,
+          "code": "1722",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Or3bpVagfQ-welder",
+          "url_hash": "9843c95be4c3eb222aca98b5eba30839b8e91f5ccbcef8b75d0ed73a1885afb0",
+          "title": "welder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:56.085Z"
         }
       ]
     }
