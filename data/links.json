@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4329,
+      "next_id": 4330,
       "links": [
         {
           "id": 1,
@@ -80970,6 +80970,16 @@
           "title": "Waist Trimmer for Weight Loss",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:05.267Z"
+        },
+        {
+          "id": 4329,
+          "code": "4329",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/women-sponge-heel-cushion-pads-nP2eumTWhsOIdw2IBlcuCgu6.html",
+          "url_hash": "df426d936e86a750a2906a65e0164e2504ac6253b517fb33a779d8fc4cd5041d",
+          "title": "Women Sponge Heel Cushion Pads",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:05.694Z"
         }
       ]
     }
