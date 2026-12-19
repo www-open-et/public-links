@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5531,
+      "next_id": 5532,
       "links": [
         {
           "id": 1,
@@ -92990,6 +92990,16 @@
           "title": "Toyota Rush Fo Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:43.464Z"
+        },
+        {
+          "id": 5531,
+          "code": "5531",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/tucson-makinoce-enekaraayaalane-yedawelulene-mI6lq37cWDGeloAdmiugv4Cz.html",
+          "url_hash": "0270a347d6378e39d8ec7b9f02db377373fd0b40d0fc4c2d83cbb18e34503e95",
+          "title": "Tucson መኪኖች እንከራያለን! ይደውሉልን!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:43.928Z"
         }
       ]
     }
