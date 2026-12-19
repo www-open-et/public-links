@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2978,
+      "next_id": 2979,
       "links": [
         {
           "id": 1,
@@ -67460,6 +67460,16 @@
           "title": "Digital Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:04.005Z"
+        },
+        {
+          "id": 2978,
+          "code": "2978",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/t5ItumiCvc-education-project-officer-epo",
+          "url_hash": "1618814f9e9ed604e54cbd95afd0c1518c7709c8632494ad4fc15483e94a4047",
+          "title": "Education Project Officer (EPO)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:04.265Z"
         }
       ]
     }
