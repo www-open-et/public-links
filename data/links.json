@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2085,
+      "next_id": 2086,
       "links": [
         {
           "id": 1,
@@ -58530,6 +58530,16 @@
           "title": "(TOR) Consultancy Service for the Evaluation of the Facility-Based and Outreach Public Health Projec",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:15.975Z"
+        },
+        {
+          "id": 2085,
+          "code": "2085",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/YSjcoWmqoi-deputy-general-manager-for-construction",
+          "url_hash": "5e0c9beeab6a2f2792c90c51e41de203e12ac2470a9900a01c8cc5ab0ce9ebde",
+          "title": "Deputy General Manager for Construction",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:16.158Z"
         }
       ]
     }
