@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5624,
+      "next_id": 5625,
       "links": [
         {
           "id": 1,
@@ -93920,6 +93920,16 @@
           "title": "Heckel Stylish Safety Shoe ሴፍቲ ጫማ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:21.190Z"
+        },
+        {
+          "id": 5624,
+          "code": "5624",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/nike-air-force-1-shoes-jSAA6NujaPFSmwLxxv9KNhd5.html",
+          "url_hash": "aa211da7e79544c43612e64b54be474b1d0f067c9c61e18b3ae6b132edb0b766",
+          "title": "Nike Air Force 1 Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:21.584Z"
         }
       ]
     }
