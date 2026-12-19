@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 895,
+      "next_id": 896,
       "links": [
         {
           "id": 1,
@@ -46630,6 +46630,16 @@
           "title": "Site Inspector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:03.676Z"
+        },
+        {
+          "id": 895,
+          "code": "0895",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4EuFrROSbw-project-manager",
+          "url_hash": "9292ba6467e8941b2f5ff396f545630f3301d1a9c8c988bd46ebfe90c9f60617",
+          "title": "Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:03.901Z"
         }
       ]
     }
