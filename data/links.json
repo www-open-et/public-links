@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 411,
+      "next_id": 412,
       "links": [
         {
           "id": 1,
@@ -41790,6 +41790,16 @@
           "title": "Engineering Corporation of Oromia Job Vacancies 2026 (5 Positions – 11 Vacancies)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:38.593Z"
+        },
+        {
+          "id": 411,
+          "code": "0411",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/english-teacher-88990edf",
+          "url_hash": "4334287da38a5111bda8fc039db64f64295687900814742cfb0123df47a095d9",
+          "title": "English Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:38.786Z"
         }
       ]
     }
