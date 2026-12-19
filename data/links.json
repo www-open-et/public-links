@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 331,
+      "next_id": 332,
       "links": [
         {
           "id": 1,
@@ -40990,6 +40990,16 @@
           "title": "Call Centre Student Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:23.181Z"
+        },
+        {
+          "id": 331,
+          "code": "0331",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/cash-service-attendant-176f6eba",
+          "url_hash": "407c2f0708aa293e2958e1770577df71d85c33fbdf26cc47032f36019108b50e",
+          "title": "Cash Service Attendant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:23.345Z"
         }
       ]
     }
