@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3639,
+      "next_id": 3640,
       "links": [
         {
           "id": 1,
@@ -74070,6 +74070,16 @@
           "title": "Victory Man",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:20.338Z"
+        },
+        {
+          "id": 3639,
+          "code": "3639",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/furniture/4-tier-shoe-rack-with-coat-rack-hooks-yachaamaa-enaa-yalebese-maseqayaa-1JkkbQLWpx2UPnpKMs96Bsbs.html",
+          "url_hash": "b9c542c0880bf679109af2a45329ae330dd445684ab87e7c69005b8a8ddfb6f5",
+          "title": "4-tier Shoe Rack With Coat Rack Hooks የጫማ እና የልብስ መስቀያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:20.628Z"
         }
       ]
     }
