@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3769,
+      "next_id": 3770,
       "links": [
         {
           "id": 1,
@@ -75370,6 +75370,16 @@
           "title": "Barber Chair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:00.003Z"
+        },
+        {
+          "id": 3769,
+          "code": "3769",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/salon-equipment/facial-steam-baala-2-yafite-setime-B3GBBpGOJLCcONVEB0JW4N5b.html",
+          "url_hash": "8f09114521d79c0acea54d06c35fafa3f6314642a190be6d3dcacec72c6709a5",
+          "title": "Facial Steam ( ባለ 2 የፊት ስቲም )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:00.357Z"
         }
       ]
     }
