@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1763,
+      "next_id": 1764,
       "links": [
         {
           "id": 1,
@@ -55310,6 +55310,16 @@
           "title": "Senior Tax Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:04.730Z"
+        },
+        {
+          "id": 1763,
+          "code": "1763",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/PtEVhwkgQ0-supervision-coordinator-building",
+          "url_hash": "314d0b86043e0b0fff75231bf8617101599538f9095e0a07f4ccc3306aed29bd",
+          "title": "Supervision Coordinator (Building)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:04.927Z"
         }
       ]
     }
