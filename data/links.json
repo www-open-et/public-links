@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5844,
+      "next_id": 5845,
       "links": [
         {
           "id": 1,
@@ -96120,6 +96120,16 @@
           "title": "Accounting",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:01.649Z"
+        },
+        {
+          "id": 5844,
+          "code": "5844",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/teaching-cvs/looking-for-a-job-zw21hDjZ4HCwacsIGqR6h7uG.html",
+          "url_hash": "e4d66060ebfbabe766f80976b97b61efbd716df06f22ed2375d28ef324c4420f",
+          "title": "Looking for a Job",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:02.163Z"
         }
       ]
     }
