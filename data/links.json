@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1533,
+      "next_id": 1534,
       "links": [
         {
           "id": 1,
@@ -53010,6 +53010,16 @@
           "title": "Equipment Administration officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:15.401Z"
+        },
+        {
+          "id": 1533,
+          "code": "1533",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/JoyZSx80F8-front-office-supervisor",
+          "url_hash": "143635a103138b295cf7892c9425dbb42756eece38dc808b41b597bf2a15fe08",
+          "title": "Front Office Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:15.600Z"
         }
       ]
     }
