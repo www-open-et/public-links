@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 751,
+      "next_id": 752,
       "links": [
         {
           "id": 1,
@@ -45190,6 +45190,16 @@
           "title": "Call for Expressions of Interest: Members of CECOE's Electoral Reform Technical Reference Group (TRG",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:36.987Z"
+        },
+        {
+          "id": 751,
+          "code": "0751",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/0Xt80Mxb54-storekeeper",
+          "url_hash": "a1114d8ed6b4c6f652b1ac46abe03d6d7bd7533882604d6a83c34bd5682d85e5",
+          "title": "Storekeeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:37.162Z"
         }
       ]
     }
