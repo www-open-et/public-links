@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3027,
+      "next_id": 3028,
       "links": [
         {
           "id": 1,
@@ -67950,6 +67950,16 @@
           "title": "Consultancy Service to Support Emerging CSOs under the CSIF-II Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:17.638Z"
+        },
+        {
+          "id": 3027,
+          "code": "3027",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/uUkn9T8sI3-hatchery-officer",
+          "url_hash": "8316fb96a77c5af5677a90c00355774bc9af6b9fe7342a22316cfb6c2403a672",
+          "title": "Hatchery Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:17.958Z"
         }
       ]
     }
