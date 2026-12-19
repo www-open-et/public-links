@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5646,
+      "next_id": 5647,
       "links": [
         {
           "id": 1,
@@ -94140,6 +94140,16 @@
           "title": "Fixderma Shadow SPF 50+ Gel Sunscreen",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:30.689Z"
+        },
+        {
+          "id": 5646,
+          "code": "5646",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/garnier-skinactive-micellar-cleansing-water-yJxCo90GEyR5qjh3wfsBdRr3.html",
+          "url_hash": "2896b91ee0ddeb27362a133218d7262757d4afc392ce9681a5660f63f2ea3ed6",
+          "title": "Garnier Skinactive Micellar Cleansing Water",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:31.244Z"
         }
       ]
     }
