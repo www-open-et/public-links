@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4000,
+      "next_id": 4001,
       "links": [
         {
           "id": 1,
@@ -77680,6 +77680,16 @@
           "title": "Geomembrane Welding Work",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:10.068Z"
+        },
+        {
+          "id": 4000,
+          "code": "4000",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/building-materials/concrete-mixer-yEMDsEeLyQd2urjBV5m0zsTB.html",
+          "url_hash": "b9208888d72b8682692cbd0ea5ba19b820928a6f85ec997f09ad8646c9f74bba",
+          "title": "Concrete Mixer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:10.356Z"
         }
       ]
     }
