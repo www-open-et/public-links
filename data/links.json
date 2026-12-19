@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6313,
+      "next_id": 6314,
       "links": [
         {
           "id": 1,
@@ -100810,6 +100810,16 @@
           "title": "16in 1 Multipurpose Vegetable Cutter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:19.926Z"
+        },
+        {
+          "id": 6313,
+          "code": "6313",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/kitchen-and-dining/magic-silicone-dish-washing-gloves-stLTYZwcSN6KW5Hzr6ZeWx1y.html",
+          "url_hash": "8d3e295759104397151046c1ff848f103d6814ec169d31fa3857eef4ec123299",
+          "title": "Magic Silicone Dish Washing Gloves",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:20.264Z"
         }
       ]
     }
