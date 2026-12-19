@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5360,
+      "next_id": 5361,
       "links": [
         {
           "id": 1,
@@ -91280,6 +91280,16 @@
           "title": "30pair Nasal Dilator(የአፍንጫ መተንፈሻ ቀዳዳ ማስተካከያ)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:34.775Z"
+        },
+        {
+          "id": 5360,
+          "code": "5360",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/3d-charcoal-whitening-5VNnkzNKJZ6mWP5Sa9qs60xV.html",
+          "url_hash": "575165faa9ee1e45c060ea3a7e2e13d00cb61682c94739d82e6c7600d05df3b2",
+          "title": "3d Charcoal Whitening",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:35.138Z"
         }
       ]
     }
