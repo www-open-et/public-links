@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3298,
+      "next_id": 3299,
       "links": [
         {
           "id": 1,
@@ -70660,6 +70660,16 @@
           "title": "Logistics & Procurement Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:41.192Z"
+        },
+        {
+          "id": 3298,
+          "code": "3298",
+          "business": "yayehutmarket",
+          "url": "https://forms.cloud.microsoft/r/WKbJCKd8Xb",
+          "url_hash": "e7514ef0a3ef7fe9480b0d9a9486a034d3dfebb76304043991dd9e2a65703fc2",
+          "title": "Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:41.496Z"
         }
       ]
     }
