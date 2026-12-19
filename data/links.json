@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3509,
+      "next_id": 3510,
       "links": [
         {
           "id": 1,
@@ -72770,6 +72770,16 @@
           "title": "በኦንላይን የሽያጭ ስራ ፈጣን እና ንቁ ሻጭ እንፈልጋለን!!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:41.186Z"
+        },
+        {
+          "id": 3509,
+          "code": "3509",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/adama/building-and-trades-services/electric-instalation-home-building-bhAvg6f1ag3SVKP28JlZLuhH.html",
+          "url_hash": "5b7c762be9f8661a6e3e9bb7da2f88f658e4e8cfb3fb1dd7f151238d6bdc0608",
+          "title": "Electric Instalation Home Building",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:41.492Z"
         }
       ]
     }
