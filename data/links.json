@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1829,
+      "next_id": 1830,
       "links": [
         {
           "id": 1,
@@ -55970,6 +55970,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:19.143Z"
+        },
+        {
+          "id": 1829,
+          "code": "1829",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/RmoFUs1qmt-export-operations-department-manager",
+          "url_hash": "0d9eb2aeefba5589d90598c32af37dc7d51b03c9e20dd4d4023b2b173a9381f9",
+          "title": "Export Operations Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:19.375Z"
         }
       ]
     }
