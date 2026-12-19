@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5124,
+      "next_id": 5125,
       "links": [
         {
           "id": 1,
@@ -88920,6 +88920,16 @@
           "title": "4pcs Quality የማይዝና የማያሳርር Plate/Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:03.418Z"
+        },
+        {
+          "id": 5124,
+          "code": "5124",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-and-dining/8-pieces-kitchen-knife-set-zakPrP5hdGor26ZNiBBE9xIQ.html",
+          "url_hash": "8b1b2a3015bf2ce39cd42f0ee56b8b46011cdb3d572bb49dc435fabc4f6a43b6",
+          "title": "8 Pieces Kitchen Knife Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:03.900Z"
         }
       ]
     }
