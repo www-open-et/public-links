@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 163,
+      "next_id": 164,
       "links": [
         {
           "id": 1,
@@ -39310,6 +39310,16 @@
           "title": "Income Generating Activities (IGA) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:56.499Z"
+        },
+        {
+          "id": 163,
+          "code": "0163",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdHnTdib9zp8JZOobvnExudEw2iJdJRrcxSKrwKj0mTo5vbHQ/viewform",
+          "url_hash": "dbba4d52eb171f205742354c6ab0567260fc4c0fa7cab7c645d7abed1f612f2b",
+          "title": "Vehicle Senior Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:56.640Z"
         }
       ]
     }
