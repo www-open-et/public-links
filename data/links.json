@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 212,
+      "next_id": 213,
       "links": [
         {
           "id": 1,
@@ -39800,6 +39800,16 @@
           "title": "Laboratory technician/technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:04.079Z"
+        },
+        {
+          "id": 212,
+          "code": "0212",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfxRIlYwzxuKZogn9a4VcP6cgCA-OKphRSfKjP2yWUWR1_xyA/viewform",
+          "url_hash": "f35cf2c25cbb40d6c5a90b3af436ccfcc9f6eab3a3bb3dc91495047185988004",
+          "title": "Midwife Nurse Department: Health & Nutrition",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:04.239Z"
         }
       ]
     }
