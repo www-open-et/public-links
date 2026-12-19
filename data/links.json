@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7232,
+      "next_id": 7233,
       "links": [
         {
           "id": 1,
@@ -110000,6 +110000,16 @@
           "title": "Basketball Size 5",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:17.575Z"
+        },
+        {
+          "id": 7232,
+          "code": "7232",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/sports-bicycles-and-fitness/molten-futbol-3200-u1lgiPGdjW9yyGKl5NTduEA0.html",
+          "url_hash": "02226cba4816ba7847cfc222cd0ca80a6d9c8ffe31968ee261410eec50cd5cbd",
+          "title": "Molten Futbol 3200",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:18.089Z"
         }
       ]
     }
