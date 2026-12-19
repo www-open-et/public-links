@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7097,
+      "next_id": 7098,
       "links": [
         {
           "id": 1,
@@ -108650,6 +108650,16 @@
           "title": "የሚሸጥ ቤት ፊጋ አከባቢ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:17.529Z"
+        },
+        {
+          "id": 7097,
+          "code": "7097",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/land-and-plots-for-sale/yamishathe-beete-garede-sholaa-akabaabi-eLjj3lpO5JBfNefikmDayJgH.html",
+          "url_hash": "20ab29ddbc65a8f9a5c2146a539d86c585187b3f6f45b7f97c5bb3eb376b7df4",
+          "title": "የሚሸጥ ቤት #ገርድ_ሾላ አከባቢ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:17.994Z"
         }
       ]
     }
