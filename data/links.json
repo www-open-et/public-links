@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5716,
+      "next_id": 5717,
       "links": [
         {
           "id": 1,
@@ -94840,6 +94840,16 @@
           "title": "Globe Light",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:59.765Z"
+        },
+        {
+          "id": 5716,
+          "code": "5716",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/stage-lighting-and-effects/high-bay-light-jFKl8FGevk8AmXkSK5cl4AbK.html",
+          "url_hash": "e37b38abfc59bad321048df3a96856d804ede9d7655e9c40ee8749c1afa1db62",
+          "title": "High Bay Light",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:00.193Z"
         }
       ]
     }
