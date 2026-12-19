@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4857,
+      "next_id": 4858,
       "links": [
         {
           "id": 1,
@@ -86250,6 +86250,16 @@
           "title": "360° Rotating Irrigation Sprinkler",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:11.968Z"
+        },
+        {
+          "id": 4857,
+          "code": "4857",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/farm-machinery-equipment/v-belt-c95-6D6gFdmox6bWkLrsCmOWl1uQ.html",
+          "url_hash": "bf7c5e5df3860a0c65eaaf7c5046c6ebc153b04095c6b15d97af4ab07b28cefe",
+          "title": "V Belt C95",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:12.309Z"
         }
       ]
     }
