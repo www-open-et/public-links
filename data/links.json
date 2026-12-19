@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3548,
+      "next_id": 3549,
       "links": [
         {
           "id": 1,
@@ -73160,6 +73160,16 @@
           "title": "Body Splash + Lotion",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:52.633Z"
+        },
+        {
+          "id": 3548,
+          "code": "3548",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/bath-body/dead-skin-remover-rBUkOSbgQeRjTrsvNjTePKrq.html",
+          "url_hash": "1235a138bda0dd31e9711dbea6d28b3824b3318941f7b9c60e42fb180b206986",
+          "title": "Dead Skin Remover",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:52.895Z"
         }
       ]
     }
