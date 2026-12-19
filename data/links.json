@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1637,
+      "next_id": 1638,
       "links": [
         {
           "id": 1,
@@ -54050,6 +54050,16 @@
           "title": "Executive assistant & secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:37.720Z"
+        },
+        {
+          "id": 1637,
+          "code": "1637",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MGKGWANfmF-production-manager-furniture-manufacturing",
+          "url_hash": "7fd1acb38dfbd1901b82f18508b13693a042e5672c8eb6059576682db3cd3730",
+          "title": "Senior Designer – Furniture Manufacturing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:37.935Z"
         }
       ]
     }
