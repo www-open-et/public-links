@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5726,
+      "next_id": 5727,
       "links": [
         {
           "id": 1,
@@ -94940,6 +94940,16 @@
           "title": "Aprait Binding A4 Yd-cm1610 With Vat",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:04.466Z"
+        },
+        {
+          "id": 5726,
+          "code": "5726",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/stationery/cuter-a3-with-vat-7mRCTkXpLeszn1c363HysaKn.html",
+          "url_hash": "3e378fd986a7123aae2a3d7037b69e2b2986269589ce58e2b5ca1e4c15dfcadf",
+          "title": "Cuter A3 With Vat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:04.881Z"
         }
       ]
     }
