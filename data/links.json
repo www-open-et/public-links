@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6769,
+      "next_id": 6770,
       "links": [
         {
           "id": 1,
@@ -105370,6 +105370,16 @@
           "title": "Kirkland Coconut Oil",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:52.018Z"
+        },
+        {
+          "id": 6769,
+          "code": "6769",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/bath-body/pansly-hair-remover-8pzuUNgH4VwtTFnERkpkNwvU.html",
+          "url_hash": "a41bb908d9a094e4a3fc4652f7e0b2032fc769fa4e4733681c53a3b5216747eb",
+          "title": "Pansly Hair Remover",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:52.450Z"
         }
       ]
     }
