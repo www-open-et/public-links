@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6126,
+      "next_id": 6127,
       "links": [
         {
           "id": 1,
@@ -98940,6 +98940,16 @@
           "title": "Social Media Managment and Graphics Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:00.048Z"
+        },
+        {
+          "id": 6126,
+          "code": "6126",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/bags/tools-bag-all-tools-4aF4sxYFdHthZgwXKmPDGorF.html",
+          "url_hash": "687965a6d3cdee6d83d6b4d6ad3b039739c95362761e720d55c65033ad8a6fce",
+          "title": "Tools Bag All Tools",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:00.442Z"
         }
       ]
     }
