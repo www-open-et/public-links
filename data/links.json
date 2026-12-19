@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6981,
+      "next_id": 6982,
       "links": [
         {
           "id": 1,
@@ -107490,6 +107490,16 @@
           "title": "መሳብያ ያለዉ Modern Bed",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:26.713Z"
+        },
+        {
+          "id": 6981,
+          "code": "6981",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/modern-bed-3vy5SIuvzuy4QChHsvuruO1B.html",
+          "url_hash": "863bb8d9df06eaf1dec4cddc66168b315e863ce3fa0794ae4ba6d5001777f2eb",
+          "title": "Modern Bed",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:27.211Z"
         }
       ]
     }
