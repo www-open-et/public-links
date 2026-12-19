@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 178,
+      "next_id": 179,
       "links": [
         {
           "id": 1,
@@ -39460,6 +39460,16 @@
           "title": "Senior IT Security Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:58.829Z"
+        },
+        {
+          "id": 178,
+          "code": "0178",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtcE0dgEXYqbs3YVU-xDe6JaLqnsY5YHXnSEqKikR3uGiHLQ/viewform?usp=header",
+          "url_hash": "b2f7258245e58e967f77759e220c7da3bc89bc2fc4e805fc64edb57df0fe9f6e",
+          "title": "Procurement & Supply Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:58.979Z"
         }
       ]
     }
