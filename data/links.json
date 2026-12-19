@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3557,
+      "next_id": 3558,
       "links": [
         {
           "id": 1,
@@ -73250,6 +73250,16 @@
           "title": "High Quality Almunium Sheet",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:55.388Z"
+        },
+        {
+          "id": 3557,
+          "code": "3557",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/building-materials/metal-rhs-and-lamera-berataa-berate-lakanece-2tnRV7OJOa210UehmDaprsUM.html",
+          "url_hash": "cbbcd13b95fddfddb7061cf0e3c4305da09795ea3aa64a1549566cade0f63811",
+          "title": "Metal RHS and Lamera/ብረታ ብረት ለከንች",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:55.675Z"
         }
       ]
     }
