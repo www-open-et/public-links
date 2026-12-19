@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7034,
+      "next_id": 7035,
       "links": [
         {
           "id": 1,
@@ -108020,6 +108020,16 @@
           "title": "Rechargeable Lithium Electric Mosquito Swatter (Insect Killer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:49.654Z"
+        },
+        {
+          "id": 7034,
+          "code": "7034",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/roon-heater-aX68P4eWLC6B2a2muKs9Pql2.html",
+          "url_hash": "fed19189a6d032d64b149f7f6fa96948453da1e2716801510906797b5fed79fd",
+          "title": "Roon Heater",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:50.055Z"
         }
       ]
     }
