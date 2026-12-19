@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3619,
+      "next_id": 3620,
       "links": [
         {
           "id": 1,
@@ -73870,6 +73870,16 @@
           "title": "Water Proof",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:13.730Z"
+        },
+        {
+          "id": 3619,
+          "code": "3619",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/decor-accessories/waterproof-quilted-matress-protector-un4uomaOp97wTZ9ru51TeoCy.html",
+          "url_hash": "b4a7853ceae83cdea11104b1996ab96c53068b20e692996962fe38a4bd11d767",
+          "title": "Waterproof Quilted Matress Protector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:14.009Z"
         }
       ]
     }
