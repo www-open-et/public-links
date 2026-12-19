@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 105,
+      "next_id": 106,
       "links": [
         {
           "id": 1,
@@ -38730,6 +38730,16 @@
           "title": "Communications and Digital Media Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:47.064Z"
+        },
+        {
+          "id": 105,
+          "code": "0105",
+          "business": "yayehutmarket",
+          "url": "https://careers.smartrecruiters.com/Deloitte6/east-africa",
+          "url_hash": "d35d24f455aceee7c16172d64781ed56f985834195e5c60c505630cbf522572b",
+          "title": "Administrative Support",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:47.203Z"
         }
       ]
     }
