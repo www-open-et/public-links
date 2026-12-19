@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6176,
+      "next_id": 6177,
       "links": [
         {
           "id": 1,
@@ -99440,6 +99440,16 @@
           "title": "ቴዲ ዲጄ ዲኮር እና የድግስ እቃዎች ኪራይ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:21.093Z"
+        },
+        {
+          "id": 6176,
+          "code": "6176",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/personal-mobility/original-bicycle-7-marsh8bike1bicycle9bike9bicycle-iMwIUVeRG0rrdetM9rAa4OYh.html",
+          "url_hash": "dab05e6cf18bdf2aefd385d892a67f2494ce85cc990187aed6639c22c2117703",
+          "title": "Original Bicycle 7 Marsh8bike1bicycle9bike9bicycle",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:21.508Z"
         }
       ]
     }
