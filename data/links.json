@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3626,
+      "next_id": 3627,
       "links": [
         {
           "id": 1,
@@ -73940,6 +73940,16 @@
           "title": "Belu Vision Perfume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:16.104Z"
+        },
+        {
+          "id": 3626,
+          "code": "3626",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/brow-orchid-perfume-aG5c4g3meEz9PJaMi4ahAts8.html",
+          "url_hash": "c7523b31ae2805d19c1319a673c229f56b0aa168bd60688cff847786625df275",
+          "title": "Brow Orchid Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:16.468Z"
         }
       ]
     }
