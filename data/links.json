@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7367,
+      "next_id": 7368,
       "links": [
         {
           "id": 1,
@@ -111350,6 +111350,16 @@
           "title": "Marketing and Communications Assistant – Horti-LIFE Green Growth Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:20.226Z"
+        },
+        {
+          "id": 7367,
+          "code": "7367",
+          "business": "yayehutmarket",
+          "url": "https://jobs.worksimplehr.com/companies/belayab-motors-plc",
+          "url_hash": "ce2269f2679b067a3ca90ad6aeaaf3353b6f268f203439289a74dce916e3a5aa",
+          "title": "Belayab Motors PLC | Parts & Sales | After-Sales Service & Quality | Finance & Accounting | Purchasi",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:20.782Z"
         }
       ]
     }
