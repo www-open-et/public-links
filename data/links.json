@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4467,
+      "next_id": 4468,
       "links": [
         {
           "id": 1,
@@ -82350,6 +82350,16 @@
           "title": "Hyundai H1 2020 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:51.338Z"
+        },
+        {
+          "id": 4467,
+          "code": "4467",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/hyundai-starex-2014-grey-zdactXEpk6SHCvT79w4G45Sq.html",
+          "url_hash": "a13d2b6369abf408c6ba47aa376b310cc9fb9a3cb45c284ab57c0ce974a2c28a",
+          "title": "Hyundai Starex 2014 Grey",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:51.708Z"
         }
       ]
     }
