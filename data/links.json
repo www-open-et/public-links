@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6168,
+      "next_id": 6169,
       "links": [
         {
           "id": 1,
@@ -99360,6 +99360,16 @@
           "title": "Pump Disel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:17.696Z"
+        },
+        {
+          "id": 6168,
+          "code": "6168",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/musical-instruments/37-key-electronic-piano-usb-cable-mGwKfmFieFS7Ic5zWnIwPJwH.html",
+          "url_hash": "a29bc83b6432c6ac0ebd58542f3f614f69a32c2e143784a8dc79045398f8f738",
+          "title": "37 Key Electronic Piano Usb Cable",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:18.120Z"
         }
       ]
     }
