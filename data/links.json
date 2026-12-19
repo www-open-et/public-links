@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4300,
+      "next_id": 4301,
       "links": [
         {
           "id": 1,
@@ -80680,6 +80680,16 @@
           "title": "Borch Matfiya Kursi",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:48.052Z"
+        },
+        {
+          "id": 4300,
+          "code": "4300",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/boreche-maathefiyaa-qumethaa-body-shaper-reYEpHVzLiZt4eifaxG2ssUy.html",
+          "url_hash": "66be6098e04a51b085a6309ce2f4bc7870a404d6f854ac81d67dfdc66f3ace90",
+          "title": "ቦርጭ ማጥፊያ ቁምጣ , Body Shaper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:48.624Z"
         }
       ]
     }
