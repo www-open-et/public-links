@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1877,
+      "next_id": 1878,
       "links": [
         {
           "id": 1,
@@ -56450,6 +56450,16 @@
           "title": "Meat Export Sales and Marketing Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:29.616Z"
+        },
+        {
+          "id": 1877,
+          "code": "1877",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/T6jWVTP0xv-head-of-cross-selling-new-product-development",
+          "url_hash": "d26e73efb7d95fdf7faa9a32795bdde2a57362ed3085eb170b0657b561c3c2a7",
+          "title": "Head of Cross-Selling & New Product Development",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:29.828Z"
         }
       ]
     }
