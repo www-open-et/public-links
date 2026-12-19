@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3746,
+      "next_id": 3747,
       "links": [
         {
           "id": 1,
@@ -75140,6 +75140,16 @@
           "title": "Premium Baby Car Seat-መኪና ላይ የሚታሰር የልጆች ወንበር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:53.147Z"
+        },
+        {
+          "id": 3746,
+          "code": "3746",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/printing-equipment/8in1-heat-preas-size-a4-ragCBx0VntcejrFU1l5GBA3A.html",
+          "url_hash": "ff23e66181ff002b3f982c7cf7f5512f07dbfd85a6d0d8d9db6887299b060841",
+          "title": "8in1 Heat Preas Size A4",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:53.488Z"
         }
       ]
     }
