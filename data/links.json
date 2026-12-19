@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6024,
+      "next_id": 6025,
       "links": [
         {
           "id": 1,
@@ -97920,6 +97920,16 @@
           "title": "Phoenix Mountain Bike",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:16.445Z"
+        },
+        {
+          "id": 6024,
+          "code": "6024",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/hadiya/arts-and-entertainment-cvs/i-want-music-2uDVEoPBk3dJaFpvJwVNSbId.html",
+          "url_hash": "b8715961521bca67428550094ec087018651065df0b084720b3a7d4c59da89b2",
+          "title": "I Want Music",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:16.921Z"
         }
       ]
     }
