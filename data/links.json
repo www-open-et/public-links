@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 49,
+      "next_id": 50,
       "links": [
         {
           "id": 1,
@@ -38170,6 +38170,16 @@
           "title": "Transport and vehicle maintenance department head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:38.851Z"
+        },
+        {
+          "id": 49,
+          "code": "0049",
+          "business": "yayehutmarket",
+          "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177239&DepartmentId=19012&MediaId=5",
+          "url_hash": "3f553f93c4c40486d52a4d61f45098a1e88b74c2ba7e38422656d1a40e189660",
+          "title": "Protection Officer - RPA/Monitoring",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:38.989Z"
         }
       ]
     }
