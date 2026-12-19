@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6511,
+      "next_id": 6512,
       "links": [
         {
           "id": 1,
@@ -102790,6 +102790,16 @@
           "title": "XCMG Zl50gn Loader With Bank Option",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:49.088Z"
+        },
+        {
+          "id": 6511,
+          "code": "6511",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/home-appliances/fathaane-muqe-wehaa-maamoqiyaa-ae7Feux5nh7GMQtk959UHfd4.html",
+          "url_hash": "e08bbc8d28897ef315f71d62e061ebe36025129ad5a6aeba01fa7b636a40d077",
+          "title": "ፈጣን ሙቅ ውሃ ማሞቂያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:49.476Z"
         }
       ]
     }
