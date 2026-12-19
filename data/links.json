@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6590,
+      "next_id": 6591,
       "links": [
         {
           "id": 1,
@@ -103580,6 +103580,16 @@
           "title": "Mini Cake With Flower Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:23.357Z"
+        },
+        {
+          "id": 6590,
+          "code": "6590",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/party-catering-and-event-services/red-rose-flowers-addis-ababa-ra3FFRlcjYg8Ursm3LvTOPjz.html",
+          "url_hash": "4ba6e9e8596ef74f048529205b9ee1fc8b9e50e9099faf28d40fe772269ea66e",
+          "title": "Red Rose Flowers Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:23.858Z"
         }
       ]
     }
