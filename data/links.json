@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 826,
+      "next_id": 827,
       "links": [
         {
           "id": 1,
@@ -45940,6 +45940,16 @@
           "title": "Junior Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:50.797Z"
+        },
+        {
+          "id": 826,
+          "code": "0826",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2cYJN6QNTh-junior-import-officer",
+          "url_hash": "d959d9c024f85d225c7690276d6c936d593941eefedc8209082b0171f57d29bc",
+          "title": "Junior Import Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:50.961Z"
         }
       ]
     }
