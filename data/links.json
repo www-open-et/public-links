@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7217,
+      "next_id": 7218,
       "links": [
         {
           "id": 1,
@@ -109850,6 +109850,16 @@
           "title": "Nike Original Slippers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:11.040Z"
+        },
+        {
+          "id": 7217,
+          "code": "7217",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/shoes/nike-zoomx-gore-tex-original-running-shoes-ultra-comfort-edition-jEQE3d3lxspPYCrF5vMrhYS3.html",
+          "url_hash": "58b242d2b08a25cfd9c953e5186d0cb0ef029288719fecf4083bfee641e02038",
+          "title": "Nike Zoomx Gore-Tex Original Running Shoes – Ultra Comfort Edition",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:11.490Z"
         }
       ]
     }
