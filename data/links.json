@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 18,
+      "next_id": 19,
       "links": [
         {
           "id": 1,
@@ -37860,6 +37860,16 @@
           "title": "Area Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:34.519Z"
+        },
+        {
+          "id": 18,
+          "code": "0018",
+          "business": "yayehutmarket",
+          "url": "http://www.ethiojobs.com/",
+          "url_hash": "f3ce0f657d2a12dc55ee688c0f6a8d8d11306c8b2bd84b6fabcd7339063abf31",
+          "title": "Plant Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:34.644Z"
         }
       ]
     }
