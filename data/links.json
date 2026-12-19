@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5210,
+      "next_id": 5211,
       "links": [
         {
           "id": 1,
@@ -89780,6 +89780,16 @@
           "title": "Foundation by Maybelline",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:36.508Z"
+        },
+        {
+          "id": 5210,
+          "code": "5210",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/glide-matte-eyeliner-pencil-highly-pigmented-black-f7J7njjC26VH18915pmR8tAi.html",
+          "url_hash": "10bd5d52ff5d6d518edf156afa520e80cb1123d35bba252975e6271dd4c72e9a",
+          "title": "Glide Matte Eyeliner Pencil Highly Pigmented Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:36.906Z"
         }
       ]
     }
