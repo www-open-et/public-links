@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3682,
+      "next_id": 3683,
       "links": [
         {
           "id": 1,
@@ -74500,6 +74500,16 @@
           "title": "Jewellery Luxury",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:33.946Z"
+        },
+        {
+          "id": 3682,
+          "code": "3682",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/jewellery-and-watches/womens-gift-packages-hNvxKlGp2D85U6l1ARjTDTAE.html",
+          "url_hash": "59c4d2eb8825b7ff7d8106167670984da84c9f4b712d3b7da5819c66f9f0c842",
+          "title": "Women's Gift Packages",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:34.214Z"
         }
       ]
     }
