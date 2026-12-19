@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7274,
+      "next_id": 7275,
       "links": [
         {
           "id": 1,
@@ -110420,6 +110420,16 @@
           "title": "3in1one Stephair Dryer Styler",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:37.276Z"
+        },
+        {
+          "id": 7274,
+          "code": "7274",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/tools-accessories/bluetooth-keyboard-with-touchpad-f7JybQh1aoumdDNMZfI8yaZ3.html",
+          "url_hash": "8cb90553ab74aed0f11e4efde55ee94acaf6e0def1b12f7752101d95732f1be3",
+          "title": "Bluetooth Keyboard With Touchpad",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:37.765Z"
         }
       ]
     }
