@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5696,
+      "next_id": 5697,
       "links": [
         {
           "id": 1,
@@ -94640,6 +94640,16 @@
           "title": "Smart Watch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:51.704Z"
+        },
+        {
+          "id": 5696,
+          "code": "5696",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/smart-watch-semaarete-saate-seat-watch-saate-semaaretewace-t800-ultra-smart-watches-slBkUJCnRXdCFCGqfxqrfCDI.html",
+          "url_hash": "f159c654e3c893583c790215a5bf86053e1695fec2477fa3d0ec2a782363fa58",
+          "title": "Smart Watch ስማርት ሰአት Seat Watch ሰአት ስማርትወች T800 Ultra Smart Watches",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:52.162Z"
         }
       ]
     }
