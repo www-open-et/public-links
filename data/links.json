@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5168,
+      "next_id": 5169,
       "links": [
         {
           "id": 1,
@@ -89360,6 +89360,16 @@
           "title": "ፊጋ አስፓልት ዳር የሚሸጥ ምርጥ ቦታ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:20.350Z"
+        },
+        {
+          "id": 5168,
+          "code": "5168",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/figaa-magaabi-manegade-laaye-yamiganye-merethe-botaa-batalaye-laapaaretaamaa-ganebiwoce-merethe-botaa-nawe-pA8VWv2jXhGgbLhKpmPetDyP.html",
+          "url_hash": "5c38725fd50f38a15d9a563619a1b1139fe709d7b6d95f3ce1e0219cf153ef5d",
+          "title": "\"ፊጋ መጋቢ መንገድ ላይ የሚገኝ ምርጥ ቦታ በተለይ ለአፓርታማ ገንቢዎች ምርጥ ቦታ ነው",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:20.700Z"
         }
       ]
     }
