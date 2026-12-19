@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3659,
+      "next_id": 3660,
       "links": [
         {
           "id": 1,
@@ -74270,6 +74270,16 @@
           "title": "Lenovo Thinkplus Xt80 TWS Bluetooth Earbuds ‎",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:26.664Z"
+        },
+        {
+          "id": 3659,
+          "code": "3659",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/headphones/pro-5s-earbud-adl6MD2WZq6wk66O7T7csGA4.html",
+          "url_hash": "e1eced788defc89f0b1e385cef0e250e23f54ed5334788f0ae2e652ec6c7c7bf",
+          "title": "Pro 5s Earbud",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:26.961Z"
         }
       ]
     }
