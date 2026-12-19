@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1548,
+      "next_id": 1549,
       "links": [
         {
           "id": 1,
@@ -53160,6 +53160,16 @@
           "title": "Women Protection and Empowerment (WPE) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:18.738Z"
+        },
+        {
+          "id": 1548,
+          "code": "1548",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/K5FAv853t5-finance-and-administration-manager",
+          "url_hash": "de76d0de15d750c04d4001c63d9fea7bb76d7912f51c9ffd7acd21a9eba3b963",
+          "title": "Finance And Administration Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:18.949Z"
         }
       ]
     }
