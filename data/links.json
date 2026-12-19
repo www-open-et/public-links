@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4453,
+      "next_id": 4454,
       "links": [
         {
           "id": 1,
@@ -82210,6 +82210,16 @@
           "title": "Danger Fence",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:46.696Z"
+        },
+        {
+          "id": 4453,
+          "code": "4453",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/building-and-trades-services/epoxy-flooring-work-kWdnIVsLka9qN9rjbeLc1Nfa.html",
+          "url_hash": "8b91f86338c07f96d0c5e27738e53b0e27c8cf1d7a717e7c5b9ea38c682b45e6",
+          "title": "Epoxy Flooring Work",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:47.025Z"
         }
       ]
     }
