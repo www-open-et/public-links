@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5106,
+      "next_id": 5107,
       "links": [
         {
           "id": 1,
@@ -88740,6 +88740,16 @@
           "title": "Furnished 2bdrm Apartment in Legacy Real Estate, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:56.242Z"
+        },
+        {
+          "id": 5106,
+          "code": "5106",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/furnished-3bdrm-apartment-in-bole-for-sale-p2CCzuAIMC9ndUiaf4RjfFMl.html",
+          "url_hash": "ddd19ba695572e2aec7c351b17d81179f8e9a69864b5bda439841825f6eb7977",
+          "title": "Furnished 3bdrm Apartment in Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:56.739Z"
         }
       ]
     }
