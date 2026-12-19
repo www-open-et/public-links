@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3042,
+      "next_id": 3043,
       "links": [
         {
           "id": 1,
@@ -68100,6 +68100,16 @@
           "title": "Senior Fleet Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:21.851Z"
+        },
+        {
+          "id": 3042,
+          "code": "3042",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/v71Mg15niJ-manager-administration",
+          "url_hash": "f30b678538cc1617041cb54b619dbac092e344e52745f0a668f10f190b20cc0c",
+          "title": "Manager – Administration",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:22.106Z"
         }
       ]
     }
