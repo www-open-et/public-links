@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3318,
+      "next_id": 3319,
       "links": [
         {
           "id": 1,
@@ -70860,6 +70860,16 @@
           "title": "Senior Multimedia Designer (Video, Motion Graphics & Graphic Design)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:46.889Z"
+        },
+        {
+          "id": 3318,
+          "code": "3318",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/5Y63UwThz5EksrQ7A",
+          "url_hash": "425698ccb09c1257b90a984d729336dde4b5d1e6d564b47d6a962b0978600e4f",
+          "title": "Deputy General Manager, Business & Support Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:47.128Z"
         }
       ]
     }
