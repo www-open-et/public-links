@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6782,
+      "next_id": 6783,
       "links": [
         {
           "id": 1,
@@ -105500,6 +105500,16 @@
           "title": "Playing Plastic Cards",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:57.825Z"
+        },
+        {
+          "id": 6782,
+          "code": "6782",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/books-and-games/quality-chess-board-w3ALI78edrpfLDOD7Dn6T3TI.html",
+          "url_hash": "b618fd8120d393a11a69a48b930fd8caeae04ff8db6a55524b6855f2c38d4b18",
+          "title": "Quality Chess Board",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:58.253Z"
         }
       ]
     }
