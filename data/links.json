@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7530,
+      "next_id": 7531,
       "links": [
         {
           "id": 1,
@@ -112980,6 +112980,16 @@
           "title": "IYCF-E Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:39.122Z"
+        },
+        {
+          "id": 7530,
+          "code": "7530",
+          "business": "yayehutmarket",
+          "url": "https://wtcaddis.com/apply",
+          "url_hash": "b5a0515b735fbe3c78ad79e76fd8bf1eb3e6e7b52875ef498187690cd809981c",
+          "title": "Portfolio Manager – WTC Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:39.597Z"
         }
       ]
     }
