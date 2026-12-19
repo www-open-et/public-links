@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3675,
+      "next_id": 3676,
       "links": [
         {
           "id": 1,
@@ -74430,6 +74430,16 @@
           "title": "Pacific Standing Fan – White | Ceramic Motor | Powerful Quiet",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:31.630Z"
+        },
+        {
+          "id": 3675,
+          "code": "3675",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/home-appliances/pengcheng-14kg-twin-tub-washing-machine-uKKymVpbcah5PEkhGPf7AYwj.html",
+          "url_hash": "419103e81e4ff0e83a3a10d97b461d7e8d70b8874b6662c2a16e220a110dd44c",
+          "title": "Pengcheng 14kg Twin Tub Washing Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:31.952Z"
         }
       ]
     }
