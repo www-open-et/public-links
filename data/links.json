@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5222,
+      "next_id": 5223,
       "links": [
         {
           "id": 1,
@@ -89900,6 +89900,16 @@
           "title": "Nyx Fat Oil All Shades",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:40.972Z"
+        },
+        {
+          "id": 5222,
+          "code": "5222",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/nyx-matte-finish-and-dewy-finish-memMSwWfdbYrXYjWph8Rif6y.html",
+          "url_hash": "bd75f6dbc0158ea98aeeaaefc000abc0cda08085ad460e75eaf189b0ee9d2fbb",
+          "title": "Nyx Matte Finish and Dewy Finish",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:41.324Z"
         }
       ]
     }
