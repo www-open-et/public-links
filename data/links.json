@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4409,
+      "next_id": 4410,
       "links": [
         {
           "id": 1,
@@ -81770,6 +81770,16 @@
           "title": "Aquaphor Baby Wash Shampoo",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:32.182Z"
+        },
+        {
+          "id": 4409,
+          "code": "4409",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/aveeno-lotion-ckGvN9vL74U2W0jpkN7aMfq9.html",
+          "url_hash": "b3eeca13f71ef72727d36fe3e80e5ba78dc5d1442d45054ef52c236ffb461e32",
+          "title": "Aveeno Lotion",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:32.473Z"
         }
       ]
     }
