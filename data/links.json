@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2497,
+      "next_id": 2498,
       "links": [
         {
           "id": 1,
@@ -62650,6 +62650,16 @@
           "title": "Intern Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:58.346Z"
+        },
+        {
+          "id": 2497,
+          "code": "2497",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/iE14iJ5aQY-nanny",
+          "url_hash": "0070aa36ac7d69f1ef5bff9c8881a26fccd120dbc6199e08402fe6a72433884d",
+          "title": "Nanny",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:58.581Z"
         }
       ]
     }
