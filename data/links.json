@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4530,
+      "next_id": 4531,
       "links": [
         {
           "id": 1,
@@ -82980,6 +82980,16 @@
           "title": "Toyota Corolla 2007",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:12.453Z"
+        },
+        {
+          "id": 4530,
+          "code": "4530",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-corolla-verso-automatic-2003-silver-kIA71oIaX5jurixZ78sD8gm5.html",
+          "url_hash": "bad70d094fd03b772ed7f7e21abda103b77e7f36aef4ac100d8f4b8f868972d6",
+          "title": "Toyota Corolla Verso Automatic 2003 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:12.854Z"
         }
       ]
     }
