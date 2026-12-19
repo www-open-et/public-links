@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3578,
+      "next_id": 3579,
       "links": [
         {
           "id": 1,
@@ -73460,6 +73460,16 @@
           "title": "Baby Romper Jumpsuit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:01.699Z"
+        },
+        {
+          "id": 3578,
+          "code": "3578",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-clothing/mamas-papas-3-piece-premium-quality-92wBhp3CCfqQg9SfVst5MYjQ.html",
+          "url_hash": "20261ab1f4637ae145abd82d3394b5daa38344d27781d740b141d898c1068e1a",
+          "title": "Mamas Papas 3-Piece Premium Quality",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:02.010Z"
         }
       ]
     }
