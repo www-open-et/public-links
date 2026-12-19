@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7086,
+      "next_id": 7087,
       "links": [
         {
           "id": 1,
@@ -108540,6 +108540,16 @@
           "title": "Abrham Legese",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:12.831Z"
+        },
+        {
+          "id": 7086,
+          "code": "7086",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/land-and-plots-for-sale/asecakwaaye-asecakwaaye-yamishathe-500-kaaree-botaa-ayaate-akaabaabi-yCsSn4CiC3NLQxISXM5iu7Ld.html",
+          "url_hash": "056f6a269dd405fdaceb0507082c8699e82358c817a4826a91e0160a07afa51f",
+          "title": "አስቸኳይ አስቸኳይ የሚሸጥ 500 ካሬ ቦታ አያት አካባቢ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:13.233Z"
         }
       ]
     }
