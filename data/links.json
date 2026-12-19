@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6142,
+      "next_id": 6143,
       "links": [
         {
           "id": 1,
@@ -99100,6 +99100,16 @@
           "title": "Mr. Fitsum Tefera",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:06.871Z"
+        },
+        {
+          "id": 6142,
+          "code": "6142",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/driver-cvs/public-driver-2vQH4gfi5mUlqDfGNpruqgqk.html",
+          "url_hash": "86350e39b073b118e9f3611a9844ba64c323ff19d2ba34b3ff223fe50bfe546c",
+          "title": "Public Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:07.228Z"
         }
       ]
     }
