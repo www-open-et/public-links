@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5229,
+      "next_id": 5230,
       "links": [
         {
           "id": 1,
@@ -89970,6 +89970,16 @@
           "title": "Sephora 94",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:43.718Z"
+        },
+        {
+          "id": 5229,
+          "code": "5229",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/sephora-lipstick-qiWxy2NtBObx4yYxfcxmZPcd.html",
+          "url_hash": "988bfa5527c3612f7779fbdb1548dfbcc751f4df3d6ae910dc76da435edeacef",
+          "title": "Sephora Lipstick",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:44.077Z"
         }
       ]
     }
