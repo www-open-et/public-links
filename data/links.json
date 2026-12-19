@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6288,
+      "next_id": 6289,
       "links": [
         {
           "id": 1,
@@ -100560,6 +100560,16 @@
           "title": "Software Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:09.070Z"
+        },
+        {
+          "id": 6288,
+          "code": "6288",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/computing-and-it-cvs/ssoftware-engineering-A6zoiCay5SWjT1TcACJSvPgc.html",
+          "url_hash": "99e61bc603823a0f426646015d822c696388060e4b7117bb0ac7d4f80115f117",
+          "title": "Ssoftware Engineering",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:09.460Z"
         }
       ]
     }
