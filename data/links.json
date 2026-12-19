@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6837,
+      "next_id": 6838,
       "links": [
         {
           "id": 1,
@@ -106050,6 +106050,16 @@
           "title": "Car Covers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:22.020Z"
+        },
+        {
+          "id": 6837,
+          "code": "6837",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/car-parts-and-accessories/corolla-size-car-body-cover-CypP2UgPehqH9gIoyCtBpjDH.html",
+          "url_hash": "967260018ed7b4729e08a93e56ecab6b367dd2193ade25efa3288a8f53531d39",
+          "title": "Corolla Size Car Body Cover",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:22.510Z"
         }
       ]
     }
