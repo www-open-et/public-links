@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2963,
+      "next_id": 2964,
       "links": [
         {
           "id": 1,
@@ -67310,6 +67310,16 @@
           "title": "Call for Consultancy Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:59.914Z"
+        },
+        {
+          "id": 2963,
+          "code": "2963",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/siXKQlr0dn-senior-it-security-officer",
+          "url_hash": "a8e18b2d63ec051433c030feba38c82ed1729fe32115d5099e267d48669ef5b1",
+          "title": "Senior IT Security Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:00.158Z"
         }
       ]
     }
