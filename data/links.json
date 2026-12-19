@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5018,
+      "next_id": 5019,
       "links": [
         {
           "id": 1,
@@ -87860,6 +87860,16 @@
           "title": "Pouchs From Sweden",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:13.157Z"
+        },
+        {
+          "id": 5018,
+          "code": "5018",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hookah-and-vaporizers/vapes-in-addis-pJkH7QGhZHOQYwt80SxH4MwQ.html",
+          "url_hash": "5523de7b07a305c62dd8580b92f3b3bb62193f66c83b57eb34f06abee3ed32f7",
+          "title": "Vapes in Addis",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:13.541Z"
         }
       ]
     }
