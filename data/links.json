@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3328,
+      "next_id": 3329,
       "links": [
         {
           "id": 1,
@@ -70960,6 +70960,16 @@
           "title": "Senior Supply Chain & Logistics Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:49.673Z"
+        },
+        {
+          "id": 3328,
+          "code": "3328",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/9S8XHUk7mJRb2ei8A",
+          "url_hash": "9a2181835e48ea8d736b5916d08e317177b533616fd15ae64e9927133a538cc1",
+          "title": "Human Resources Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:49.925Z"
         }
       ]
     }
