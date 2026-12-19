@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2259,
+      "next_id": 2260,
       "links": [
         {
           "id": 1,
@@ -60270,6 +60270,16 @@
           "title": "General Forman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:00.076Z"
+        },
+        {
+          "id": 2259,
+          "code": "2259",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/cV6uCDca28-hr-officer-general-services",
+          "url_hash": "4fa690c06377562d9b644058a362c5cc228e1eee874f17ef11feba828b8de855",
+          "title": "HR Officer & General Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:00.308Z"
         }
       ]
     }
