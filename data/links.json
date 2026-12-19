@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 456,
+      "next_id": 457,
       "links": [
         {
           "id": 1,
@@ -42240,6 +42240,16 @@
           "title": "General Practitioner (Medical Doctor) Job",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:45.836Z"
+        },
+        {
+          "id": 456,
+          "code": "0456",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/gift-business-group-job-vacancy-2026-40-trainee-positions-4993ad1a",
+          "url_hash": "7a33d76a5fcc6ba2b0772686e6ceb7b1e29c0648ac90f52b191ca52f7b73c7ac",
+          "title": "Gift Business Group Job Vacancy 2026 – 40 Trainee Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:45.983Z"
         }
       ]
     }
