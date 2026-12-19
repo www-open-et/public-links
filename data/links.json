@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6040,
+      "next_id": 6041,
       "links": [
         {
           "id": 1,
@@ -98080,6 +98080,16 @@
           "title": "Toyota Yarisnz Low Milage Complete Engine With Gear",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:23.167Z"
+        },
+        {
+          "id": 6040,
+          "code": "6040",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/cars/suzuki-dzire-2021-silver-wCdDQgRxovmez5FsSDrCxDYe.html",
+          "url_hash": "e3948095156d58b87a3232eba31960d9c45a27a308dc3fe54613a06b4378d999",
+          "title": "Suzuki Dzire 2021 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:23.682Z"
         }
       ]
     }
