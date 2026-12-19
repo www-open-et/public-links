@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6852,
+      "next_id": 6853,
       "links": [
         {
           "id": 1,
@@ -106200,6 +106200,16 @@
           "title": "iPhone Cases",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:29.081Z"
+        },
+        {
+          "id": 6852,
+          "code": "6852",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/cell-phones-tablets-accessories/m1-merak-one-3-axis-smartphone-stabilizer-if1YiTWdCgEu1ejsYJ7HFfid.html",
+          "url_hash": "35302530a01500ec9b8a4d016ec763bf037010fc5f143ee96fcaa83944804ff3",
+          "title": "M1 Merak One 3-axis Smartphone Stabilizer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:29.501Z"
         }
       ]
     }
