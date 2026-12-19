@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1143,
+      "next_id": 1144,
       "links": [
         {
           "id": 1,
@@ -49110,6 +49110,16 @@
           "title": "Auto Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:51.244Z"
+        },
+        {
+          "id": 1143,
+          "code": "1143",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/9jAfWBeYdV-senior-electrical-engineer",
+          "url_hash": "f6c8cf02c3acbb9670557195471ab44adb58ed8a7f46f9cec96f2cbb27d110b0",
+          "title": "Senior Electrical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:51.456Z"
         }
       ]
     }
