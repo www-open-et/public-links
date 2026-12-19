@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2913,
+      "next_id": 2914,
       "links": [
         {
           "id": 1,
@@ -66810,6 +66810,16 @@
           "title": "OVC Service Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:46.385Z"
+        },
+        {
+          "id": 2913,
+          "code": "2913",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/rUTpg3Mm3M-administrative-assistant",
+          "url_hash": "e9e5d8a16c2c24ec9da09ce8fbb6195ec33f7893d982206c04427d00e6fa5db4",
+          "title": "Administrative Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:46.649Z"
         }
       ]
     }
