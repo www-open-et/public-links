@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2494,
+      "next_id": 2495,
       "links": [
         {
           "id": 1,
@@ -62620,6 +62620,16 @@
           "title": "Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:57.628Z"
+        },
+        {
+          "id": 2494,
+          "code": "2494",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/iAmZ7aecUb-finance-manager",
+          "url_hash": "ef8930c8c850c1ba4f9406598085c0a5ae44ce90b8b83df8ca7792aa05fc2942",
+          "title": "Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:57.846Z"
         }
       ]
     }
