@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1961,
+      "next_id": 1962,
       "links": [
         {
           "id": 1,
@@ -57290,6 +57290,16 @@
           "title": "Software Engineer (AI & EdTech Solutions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:48.111Z"
+        },
+        {
+          "id": 1961,
+          "code": "1961",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/VOZzBD2yoV-senior-excavator-operator",
+          "url_hash": "dd063913696481c1329abb2030809e94fd5d7886c5ebf0f830abacba2120e6f5",
+          "title": "Senior Excavator Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:48.344Z"
         }
       ]
     }
