@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 273,
+      "next_id": 274,
       "links": [
         {
           "id": 1,
@@ -40410,6 +40410,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:13.652Z"
+        },
+        {
+          "id": 273,
+          "code": "0273",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/accountant-ssa-cluster-2-f36ca0bb",
+          "url_hash": "7296a6bfa0cc64e2f7f57365a57b79a67f2ddcd19017de9ea75ed7bc9c84a0d0",
+          "title": "Accountant - SSA Cluster 2",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:13.795Z"
         }
       ]
     }
