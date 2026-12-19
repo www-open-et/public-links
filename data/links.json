@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6102,
+      "next_id": 6103,
       "links": [
         {
           "id": 1,
@@ -98700,6 +98700,16 @@
           "title": "Dentek Floss",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:49.858Z"
+        },
+        {
+          "id": 6102,
+          "code": "6102",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/other-cvs/purchaser-procurement-officer-logistics-officer-yMnJt8rrfHqf1CHjOISPGPlk.html",
+          "url_hash": "faf9402e4ce2c66adad89f0803e2665e46d27b376788ec882d21d66aa0d1e7b8",
+          "title": "Purchaser/Procurement Officer/Logistics Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:50.201Z"
         }
       ]
     }
