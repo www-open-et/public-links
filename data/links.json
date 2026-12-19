@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1729,
+      "next_id": 1730,
       "links": [
         {
           "id": 1,
@@ -54970,6 +54970,16 @@
           "title": "Senior cost accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:57.320Z"
+        },
+        {
+          "id": 1729,
+          "code": "1729",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/P1KkgWY0Ui-nurse-summit-72-branch",
+          "url_hash": "d6a07993a1a88f9a2155ca7be28836d9b2ba28c1aeaa32680296c5ec5b2a345b",
+          "title": "Nurse - Summit 72 Branch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:57.548Z"
         }
       ]
     }
