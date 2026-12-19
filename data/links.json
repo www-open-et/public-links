@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1074,
+      "next_id": 1075,
       "links": [
         {
           "id": 1,
@@ -48420,6 +48420,16 @@
           "title": "Admin Assistant – Project Zero",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:37.858Z"
+        },
+        {
+          "id": 1074,
+          "code": "1074",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8BJ81jnbBP-senior-tender-follow-up-officer-yekatit-paper-converting-plc",
+          "url_hash": "5e97482ed6fa555dec16675d223226f642f4aeace630ef57ef6e8c6dca423602",
+          "title": "Senior Tender Follow-up Officer - Yekatit Paper Converting PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:38.065Z"
         }
       ]
     }
