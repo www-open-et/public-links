@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3982,
+      "next_id": 3983,
       "links": [
         {
           "id": 1,
@@ -77500,6 +77500,16 @@
           "title": "Job Search",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:04.622Z"
+        },
+        {
+          "id": 3982,
+          "code": "3982",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/arts-and-entertainment-cvs/screenwriter-and-edit-aiybOYrCeZcF2zqVuQb0Wa2c.html",
+          "url_hash": "7529e99f5fcec24977a114beebea021ad1e6bb3dafd6d4cad5b355193cfff78a",
+          "title": "Screenwriter and Edit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:04.951Z"
         }
       ]
     }
