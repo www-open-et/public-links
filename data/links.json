@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6715,
+      "next_id": 6716,
       "links": [
         {
           "id": 1,
@@ -104830,6 +104830,16 @@
           "title": "Shoe Crease Protectors",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:28.012Z"
+        },
+        {
+          "id": 6715,
+          "code": "6715",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/accessories/shoe-protector-crease-guard-brgyZvvRczLfMxM2t9KiPGDN.html",
+          "url_hash": "4faaa3b3251a30eae835a33b5dd5b109d6c542bde337433701974c444751d74f",
+          "title": "Shoe Protector Crease Guard",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:28.394Z"
         }
       ]
     }
