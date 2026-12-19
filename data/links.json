@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 696,
+      "next_id": 697,
       "links": [
         {
           "id": 1,
@@ -44640,6 +44640,16 @@
           "title": "TSFP Facilitators",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:27.001Z"
+        },
+        {
+          "id": 696,
+          "code": "0696",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/tsfp-officer-22571e1e",
+          "url_hash": "553b6dd738b40a68d320dfaf74b757785873407e27221e826199b4e64b804bf5",
+          "title": "TSFP Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:27.174Z"
         }
       ]
     }
