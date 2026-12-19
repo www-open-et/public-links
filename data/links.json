@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5004,
+      "next_id": 5005,
       "links": [
         {
           "id": 1,
@@ -87720,6 +87720,16 @@
           "title": "Momcoc Kitchenware Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:07.948Z"
+        },
+        {
+          "id": 5004,
+          "code": "5004",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/home-appliances/philips-electric-iron-filipese-kaaweyaa-x36w2NvRts4zKykhj7rx1PBE.html",
+          "url_hash": "5b602e571881b6a600e03ecc1a601afd2f58a2537f377929ab089f975566c934",
+          "title": "Philips Electric Iron ፊሊፕስ ካውያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:08.265Z"
         }
       ]
     }
