@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3341,
+      "next_id": 3342,
       "links": [
         {
           "id": 1,
@@ -71090,6 +71090,16 @@
           "title": "Medical, Pharmaceutical, Accounting and IT Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:53.184Z"
+        },
+        {
+          "id": 3341,
+          "code": "3341",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/Fs1SvmWcfBScPVqP9",
+          "url_hash": "dcd98228c935b0d2fb8a695d64417f17b74d3df7b6b345a9f418a17fda2459dc",
+          "title": "WASH Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:53.444Z"
         }
       ]
     }
