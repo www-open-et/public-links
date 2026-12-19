@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6745,
+      "next_id": 6746,
       "links": [
         {
           "id": 1,
@@ -105130,6 +105130,16 @@
           "title": "የህጻናት ለስላሳ የጉልበት መከላከያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:41.431Z"
+        },
+        {
+          "id": 6745,
+          "code": "6745",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/babies-and-kids-accessories/yalejoce-piyaano-electronic-piano-s4fcfyM9LYP7xeXCa9J7HJ7W.html",
+          "url_hash": "a0b94d669a6263b5e77b0dc5d1c183d05f2c12e7dd034e12e5fec2c79aba29f6",
+          "title": "የልጆች ፒያኖ Electronic Piano",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:41.855Z"
         }
       ]
     }
