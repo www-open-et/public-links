@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2224,
+      "next_id": 2225,
       "links": [
         {
           "id": 1,
@@ -59920,6 +59920,16 @@
           "title": "IT System Support Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:51.893Z"
+        },
+        {
+          "id": 2224,
+          "code": "2224",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/bkcaJ0wVnR-chinese-interpreter",
+          "url_hash": "d3261f8ecbf0ebb95eeed0880a696eeb26b87ea68afe0daffd2d1b0cc249c6a8",
+          "title": "Chinese Interpreter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:52.096Z"
         }
       ]
     }
