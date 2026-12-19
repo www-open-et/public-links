@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2245,
+      "next_id": 2246,
       "links": [
         {
           "id": 1,
@@ -60130,6 +60130,16 @@
           "title": "Senior Welder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:56.706Z"
+        },
+        {
+          "id": 2245,
+          "code": "2245",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/cGdBpcuKV0-senior-human-resource-officer",
+          "url_hash": "673dee4085f7996eb2d1f969a66b10a65bf1a8b294cb655d6a2af9ee5bd32f39",
+          "title": "Senior Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:56.931Z"
         }
       ]
     }
