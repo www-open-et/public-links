@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7186,
+      "next_id": 7187,
       "links": [
         {
           "id": 1,
@@ -109540,6 +109540,16 @@
           "title": "Graphics Designer/Logo Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:57.541Z"
+        },
+        {
+          "id": 7186,
+          "code": "7186",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/photography-and-video-services/photographer-videographer-dicoration-5QaF1Ais7X4sok4gyigmgiZT.html",
+          "url_hash": "ab834693e69df41b8cac0e62a26a913f2e9fad566bceab8af509593829cda2b6",
+          "title": "Photographer,Videographer,Dicoration",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:57.965Z"
         }
       ]
     }
