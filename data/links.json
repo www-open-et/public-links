@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7102,
+      "next_id": 7103,
       "links": [
         {
           "id": 1,
@@ -108700,6 +108700,16 @@
           "title": "Black Angle Chapstick",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:19.629Z"
+        },
+        {
+          "id": 7102,
+          "code": "7102",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/makeup/carmex-lip-balm-fZeHxDd0YfJlMds2HHkOvO9G.html",
+          "url_hash": "1e9b0697b470e3c22b2eb58258862c11ebcbe8f179ac93ee3541ad7e97d30f13",
+          "title": "Carmex Lip Balm",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:20.028Z"
         }
       ]
     }
