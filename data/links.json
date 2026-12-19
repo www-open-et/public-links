@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6248,
+      "next_id": 6249,
       "links": [
         {
           "id": 1,
@@ -100160,6 +100160,16 @@
           "title": "Byd Seagull Alloy Rim New",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:51.648Z"
+        },
+        {
+          "id": 6248,
+          "code": "6248",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/byd-seagull-side-mirror-yagone-eseporekiwe-3KPt5BMovFkA6QOoDx4SMbKI.html",
+          "url_hash": "0a40a3631bb6b999648bb10504793aea2d83ca65fe0892615de59da410eaa946",
+          "title": "Byd Seagull Side Mirror(የጎን እስፖርኪው)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:52.047Z"
         }
       ]
     }
