@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5165,
+      "next_id": 5166,
       "links": [
         {
           "id": 1,
@@ -89330,6 +89330,16 @@
           "title": "Commercial 550 M2 Land Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:19.282Z"
+        },
+        {
+          "id": 5165,
+          "code": "5165",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/ejege-merethe-botaa-figaa-ayare-manegade-dijitaale-kaaretaa-wcdW7ID7lErdRhmbNyGweGbC.html",
+          "url_hash": "9709cc6869637427572b50ae657b15025e8f328eb8308184e6f29521e9d9375d",
+          "title": "እጅግ ምርጥ ቦታ ፊጋ አየር መንገድ ዲጂታል ካርታ!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:19.649Z"
         }
       ]
     }
