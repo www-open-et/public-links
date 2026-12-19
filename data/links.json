@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3561,
+      "next_id": 3562,
       "links": [
         {
           "id": 1,
@@ -73290,6 +73290,16 @@
           "title": "RHS/CHS and Other Building Materials",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:56.465Z"
+        },
+        {
+          "id": 3561,
+          "code": "3561",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/building-materials/rhs-chs-ltz-40x40-5oEijDCjcXBccyIgde3I9wE3.html",
+          "url_hash": "718373784ba38396e6744108cf726fbd265eaab684e9154fc4c6d381346f638d",
+          "title": "RHS /CHS/LTZ 40x40",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:56.743Z"
         }
       ]
     }
