@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1653,
+      "next_id": 1654,
       "links": [
         {
           "id": 1,
@@ -54210,6 +54210,16 @@
           "title": "Merchandizing Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:41.134Z"
+        },
+        {
+          "id": 1653,
+          "code": "1653",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MtXeaPIsww-sales-consultant",
+          "url_hash": "974e66b85d344b9d5f21b84ed741bf49d6cbccd74d8754e7d614f8255eecf853",
+          "title": "Sales Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:41.325Z"
         }
       ]
     }
