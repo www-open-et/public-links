@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5130,
+      "next_id": 5131,
       "links": [
         {
           "id": 1,
@@ -88980,6 +88980,16 @@
           "title": "Momcoc Nonstick Cookwares/Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:05.707Z"
+        },
+        {
+          "id": 5130,
+          "code": "5130",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-and-dining/ovane-wesethe-yamigabu-yamasetaawate-paateraawoce-ptAkiF2CqGEfC79VbQPnpDDz.html",
+          "url_hash": "5af06c21896a59e7bcd32f3f2919adb4e97f18c581a7100235516e27b54895db",
+          "title": "ኦቨን ውስጥ የሚገቡ የመስታወት ፓትራዎች",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:06.065Z"
         }
       ]
     }
