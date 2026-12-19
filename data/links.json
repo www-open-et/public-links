@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7270,
+      "next_id": 7271,
       "links": [
         {
           "id": 1,
@@ -110380,6 +110380,16 @@
           "title": "Tutoring Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:35.452Z"
+        },
+        {
+          "id": 7270,
+          "code": "7270",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/technology-cvs/electronics-5ZlAziOkeX4sl82EPXZlWQwD.html",
+          "url_hash": "4e64e2926a2c5b136247bba74ffcd4197279b022e9480f6d598cf6e96fdaa74a",
+          "title": "Electronics",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:35.978Z"
         }
       ]
     }
