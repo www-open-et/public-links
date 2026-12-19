@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 311,
+      "next_id": 312,
       "links": [
         {
           "id": 1,
@@ -40790,6 +40790,16 @@
           "title": "Bank Trainee",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:19.860Z"
+        },
+        {
+          "id": 311,
+          "code": "0311",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/banking-and-engineering-jobs-in-jijiga-2-positions-5fd86728",
+          "url_hash": "2e85e74963b0df3ec31a8136e3e763822d7c89ed5152e861e6ea0d530db460ff",
+          "title": "Banking and Engineering Jobs in Jijiga – 2 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:20.023Z"
         }
       ]
     }
