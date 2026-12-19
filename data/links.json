@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4678,
+      "next_id": 4679,
       "links": [
         {
           "id": 1,
@@ -84460,6 +84460,16 @@
           "title": "Occasional Dress for Birthday, Dinner, Weddings",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:06.574Z"
+        },
+        {
+          "id": 4678,
+          "code": "4678",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/orejenaale-yaseete-pijaamaa-mecote-enaa-webate-yaalaacawe-pijaamaawoce-zMjPY5lc7280gj4UaP3YZY21.html",
+          "url_hash": "8e5d6770fbcc2da16a1425e6e063199fd12b63b4347afe5d9614187c956ff1ec",
+          "title": "ኦርጅናል የሴት ፒጃማ ምቾት እና ውበት ያላቸው ፒጃማዎች",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:06.939Z"
         }
       ]
     }
