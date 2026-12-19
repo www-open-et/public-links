@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7066,
+      "next_id": 7067,
       "links": [
         {
           "id": 1,
@@ -108340,6 +108340,16 @@
           "title": "Momcoc Kitchenware Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:04.527Z"
+        },
+        {
+          "id": 7066,
+          "code": "7066",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-and-dining/portable-shake-n-take3-juice-blender-ksMz6n1z6BmAsIpAEl98YIDa.html",
+          "url_hash": "bee95e845d0c32dd748b44397365288dc9acb112fdfea8cc8c26ab4e66d5452d",
+          "title": "Portable Shake N' Take3 Juice Blender",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:04.922Z"
         }
       ]
     }
