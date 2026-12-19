@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5727,
+      "next_id": 5728,
       "links": [
         {
           "id": 1,
@@ -94950,6 +94950,16 @@
           "title": "Cuter A3 With Vat",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:04.881Z"
+        },
+        {
+          "id": 5727,
+          "code": "5727",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/stationery/dahle-40434-high-security-paper-shredder-p-7-nn8ZnbIjBx5bp94k6uJ1ScKb.html",
+          "url_hash": "36876741e4c724befeaa3dd5fbf9611e9632b877f950403b2eade9022bab24bb",
+          "title": "Dahle 40434 High Security Paper Shredder - P-7",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:05.194Z"
         }
       ]
     }
