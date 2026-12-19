@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2569,
+      "next_id": 2570,
       "links": [
         {
           "id": 1,
@@ -63370,6 +63370,16 @@
           "title": "Administrative Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:16.269Z"
+        },
+        {
+          "id": 2569,
+          "code": "2569",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/jorad9SeTp-digital-data-systems-and-meal-specialist",
+          "url_hash": "cfd9c17b54e19f445f62c079b14d49819f07c230efdc2e1a98f9f14312ff7bcd",
+          "title": "Digital Data Systems and MEAL Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:16.499Z"
         }
       ]
     }
