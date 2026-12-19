@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7223,
+      "next_id": 7224,
       "links": [
         {
           "id": 1,
@@ -109910,6 +109910,16 @@
           "title": "Centella Sunscreen",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:13.694Z"
+        },
+        {
+          "id": 7223,
+          "code": "7223",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/skin-care/pdrn-pink-peptide-serum-from-medicube-korea-original-AWPE4sBuwnFJaZKM8DDw38Dp.html",
+          "url_hash": "d48d0583c137144bf7d6b3043cc885110672f3ce0704632f53b01accfdc9fbf9",
+          "title": "PDRN Pink Peptide Serum From Medicube Korea(Original)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:14.115Z"
         }
       ]
     }
