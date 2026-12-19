@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 67,
+      "next_id": 68,
       "links": [
         {
           "id": 1,
@@ -38350,6 +38350,16 @@
           "title": "Dashen Bank Job Vacancies 2026 – 3 Specialist Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:41.360Z"
+        },
+        {
+          "id": 67,
+          "code": "0067",
+          "business": "yayehutmarket",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2511&company=dashenbank",
+          "url_hash": "be90d69181bd27815ca5435b367aaa42b1b1eed938fcf3cd8f05fbaef6c163bb",
+          "title": "Senior Service Quality Officer for Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:41.507Z"
         }
       ]
     }
