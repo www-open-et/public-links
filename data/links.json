@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4212,
+      "next_id": 4213,
       "links": [
         {
           "id": 1,
@@ -79800,6 +79800,16 @@
           "title": "Chrstiyal Award Enseralen Egna Gar Yagegnalu",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:17.846Z"
+        },
+        {
+          "id": 4212,
+          "code": "4212",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/erivaana-enesaraalane-rgHckaFpnvGDpddPLfiwD4YI.html",
+          "url_hash": "d6f27baefe9cff34c33e860899411c2cc5abf494d3c5901b70b534eb7523333a",
+          "title": "እሪቫነ እንሰራለን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:18.149Z"
         }
       ]
     }
