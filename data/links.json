@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1697,
+      "next_id": 1698,
       "links": [
         {
           "id": 1,
@@ -54650,6 +54650,16 @@
           "title": "General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:50.577Z"
+        },
+        {
+          "id": 1697,
+          "code": "1697",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/OD9eYTBBwk-cash-register-machine-operator",
+          "url_hash": "4a7d9e24e1d3fa01c70a9846a50128e083d74dd5d136410fb282067a3bd19490",
+          "title": "Cash Register Machine Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:50.776Z"
         }
       ]
     }
