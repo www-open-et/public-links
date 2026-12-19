@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6092,
+      "next_id": 6093,
       "links": [
         {
           "id": 1,
@@ -98600,6 +98600,16 @@
           "title": "Total 3kw Gasoline Generator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:45.652Z"
+        },
+        {
+          "id": 6092,
+          "code": "6092",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/meals-and-drinks/apple-cider-vinegar-1i6BCPfkn4IZALK9dwAiVyFi.html",
+          "url_hash": "1860632dc3dda05729f2a94d79870acfc7ce4e96c28aeff548b0457d011cdfa3",
+          "title": "Apple Cider Vinegar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:46.112Z"
         }
       ]
     }
