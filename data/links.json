@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5616,
+      "next_id": 5617,
       "links": [
         {
           "id": 1,
@@ -93840,6 +93840,16 @@
           "title": "Air Jordan3 Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:17.762Z"
+        },
+        {
+          "id": 5616,
+          "code": "5616",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/air-nike-shoes-ugRKZaeDuOBtWo34WFv3vJLq.html",
+          "url_hash": "71f774ccdb7b3f74110e08ae1edf2f88024ecbf9ddcad1f7d8913e8e863b6f79",
+          "title": "Air Nike Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:18.138Z"
         }
       ]
     }
