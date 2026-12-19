@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7080,
+      "next_id": 7081,
       "links": [
         {
           "id": 1,
@@ -108480,6 +108480,16 @@
           "title": "Sokany Meat Grinder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:10.325Z"
+        },
+        {
+          "id": 7080,
+          "code": "7080",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-appliances/water-dispenser-17QXKmGBxmOcKKjV2qQGtBNA.html",
+          "url_hash": "385d8a6fad82aa060a4ad929cf73819c2110915fd80ec609586d28189308f994",
+          "title": "Water Dispenser",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:10.788Z"
         }
       ]
     }
