@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6416,
+      "next_id": 6417,
       "links": [
         {
           "id": 1,
@@ -101840,6 +101840,16 @@
           "title": "Mb Interior Design and Wood Works",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:06.882Z"
+        },
+        {
+          "id": 6416,
+          "code": "6416",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/building-and-trades-services/tv-wall-mounting-service-C3FYyG5c5mizcjk8MkJWfJVA.html",
+          "url_hash": "f22d1da1def37c8dfcc9adf40d176e9f4f5fca1a24e6264112deebed5a5393be",
+          "title": "Tv Wall Mounting Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:07.248Z"
         }
       ]
     }
