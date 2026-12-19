@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7002,
+      "next_id": 7003,
       "links": [
         {
           "id": 1,
@@ -107700,6 +107700,16 @@
           "title": "Garden Umbrella",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:35.893Z"
+        },
+        {
+          "id": 7002,
+          "code": "7002",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/garden/garden-umbrella-zjnUR1jmhmNh1A0L5iacGYLM.html",
+          "url_hash": "f539091209597ce7872b87a25cc7228bf7a7f56141b56e639734a7688e73c7e2",
+          "title": "Garden Umbrella",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:36.234Z"
         }
       ]
     }
