@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5204,
+      "next_id": 5205,
       "links": [
         {
           "id": 1,
@@ -89720,6 +89720,16 @@
           "title": "Dual-Ended Makeup Tool Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:34.227Z"
+        },
+        {
+          "id": 5204,
+          "code": "5204",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/e-l-f-camo-liquid-blush-cYy4OrHJLXAVCxuIbiePlFOy.html",
+          "url_hash": "5ba5ba31f306f2a9ee922e297cd94a2a8e44cbb0b6239e29bdbf77abb04acc9a",
+          "title": "E.L.F. Camo Liquid Blush",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:34.577Z"
         }
       ]
     }
