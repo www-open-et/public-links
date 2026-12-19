@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3343,
+      "next_id": 3344,
       "links": [
         {
           "id": 1,
@@ -71110,6 +71110,16 @@
           "title": "Regional Sales Supervisor ( Buna Pen & Buna Plate)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:53.698Z"
+        },
+        {
+          "id": 3343,
+          "code": "3343",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/Gh9EZmKBD3niQjZ77",
+          "url_hash": "4929fc0734c071a07ee4c83e12273d081318d5680af8fa0900638e88cb629a28",
+          "title": "Best Paint Industry General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:53.951Z"
         }
       ]
     }
