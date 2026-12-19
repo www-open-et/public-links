@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4932,
+      "next_id": 4933,
       "links": [
         {
           "id": 1,
@@ -87000,6 +87000,16 @@
           "title": "Shine 'N Jam Conditioning Gel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:40.552Z"
+        },
+        {
+          "id": 4932,
+          "code": "4932",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hair-beauty/sulfur-8-conditioner-aqa6NTAO50rpy3iSxWW4pFL9.html",
+          "url_hash": "4e7e8286b611b036a910a26e59827b8a45279454c7c310ce918782fa5ef18f44",
+          "title": "Sulfur 8 Conditioner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:40.894Z"
         }
       ]
     }
