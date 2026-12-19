@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3385,
+      "next_id": 3386,
       "links": [
         {
           "id": 1,
@@ -71530,6 +71530,16 @@
           "title": "Community Trainer and Business Development Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:05.442Z"
+        },
+        {
+          "id": 3385,
+          "code": "3385",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/Xzu5DfFU2gTPX7WH6",
+          "url_hash": "10e965edca39718ad3042e67cba7d6fcba527cc27a10830b136a3a30bc467324",
+          "title": "Bunna Bank – 3 Supply Chain Ecosystem Management Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:05.741Z"
         }
       ]
     }
