@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7251,
+      "next_id": 7252,
       "links": [
         {
           "id": 1,
@@ -110190,6 +110190,16 @@
           "title": "Modern Shoe Rack",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:26.558Z"
+        },
+        {
+          "id": 7251,
+          "code": "7251",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/storage-organization/mop-broom-holder-CzoJTJu6vZe4Sy70XfJv2NIm.html",
+          "url_hash": "c99d8211e7ae5a66bd36b56c9a622abc027eb287ab43933c5bdb14d2cecd7bd5",
+          "title": "Mop/Broom Holder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:27.006Z"
         }
       ]
     }
