@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7360,
+      "next_id": 7361,
       "links": [
         {
           "id": 1,
@@ -111280,6 +111280,16 @@
           "title": "Pump Test Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:16.930Z"
+        },
+        {
+          "id": 7360,
+          "code": "7360",
+          "business": "yayehutmarket",
+          "url": "https://jobs.plan-international.org/job-invite/55443/",
+          "url_hash": "78815ea6b789f2d1d66bacd1acd3727d3443f2453763a6c020764bd2ccd19e66",
+          "title": "WASH Technical Lead - HIBRET Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:17.358Z"
         }
       ]
     }
