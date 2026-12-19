@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6764,
+      "next_id": 6765,
       "links": [
         {
           "id": 1,
@@ -105320,6 +105320,16 @@
           "title": "Gym Bag for Men and Women",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:49.703Z"
+        },
+        {
+          "id": 6764,
+          "code": "6764",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/bags/ladies-bag-d6JcxD0FMmbkX2gMi9GUMMlZ.html",
+          "url_hash": "00c1ccf21dfc09843c2ade201179328a3e1fe223741fa245db8e88a5489fc1ef",
+          "title": "Ladies Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:50.123Z"
         }
       ]
     }
