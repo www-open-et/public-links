@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4556,
+      "next_id": 4557,
       "links": [
         {
           "id": 1,
@@ -83240,6 +83240,16 @@
           "title": "Anker Maggo Magnetic Power Bank",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:21.526Z"
+        },
+        {
+          "id": 4556,
+          "code": "4556",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/anker-power-bank-96987QmO1gtR90JeXzfyuCMj.html",
+          "url_hash": "116bcdc823d690d48772f32e7b87d5893b64b47582f6ccb93b7b419b0159f9da",
+          "title": "Anker Power Bank",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:21.865Z"
         }
       ]
     }
