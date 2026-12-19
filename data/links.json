@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4967,
+      "next_id": 4968,
       "links": [
         {
           "id": 1,
@@ -87350,6 +87350,16 @@
           "title": "Original Apple Airpods Pro 2 (With Anc and Receipt)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:53.683Z"
+        },
+        {
+          "id": 4967,
+          "code": "4967",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/redmi-buds-6-play-zCGs9MUYlXhy3FjNWThHiwXr.html",
+          "url_hash": "a5cc687e332e2d00c369060ef041eed10234a360f7eea302a21be40b291cd57f",
+          "title": "Redmi Buds 6 Play",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:54.051Z"
         }
       ]
     }
