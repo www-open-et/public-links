@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6374,
+      "next_id": 6375,
       "links": [
         {
           "id": 1,
@@ -101420,6 +101420,16 @@
           "title": "Digital Scales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:47.664Z"
+        },
+        {
+          "id": 6374,
+          "code": "6374",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/supplements/whey-protein-nitrotech-1-8kg-8SxKcyQLuvZPT91yZtFLnYyr.html",
+          "url_hash": "f2e503f60bbe62bd33448b20893eab2a25e08a23cbf2da9c250b8ae64ded05be",
+          "title": "Whey Protein Nitrotech 1.8kg",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:48.136Z"
         }
       ]
     }
