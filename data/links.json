@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6448,
+      "next_id": 6449,
       "links": [
         {
           "id": 1,
@@ -102160,6 +102160,16 @@
           "title": "The Complete Javascript Course 2025: From Zero to Expert!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:21.283Z"
+        },
+        {
+          "id": 6448,
+          "code": "6448",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/cleaning-services/cleaning-service-iDGMdQ963UVntC5JX1lMdmjn.html",
+          "url_hash": "a3d1a282fa2308b6ed70a0c82d3ef53f7ccef84195c406e44cf3562d0373612f",
+          "title": "Cleaning Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:21.674Z"
         }
       ]
     }
