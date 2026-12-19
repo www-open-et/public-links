@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3268,
+      "next_id": 3269,
       "links": [
         {
           "id": 1,
@@ -70360,6 +70360,16 @@
           "title": "Invitation for Consultancy Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:32.734Z"
+        },
+        {
+          "id": 3268,
+          "code": "3268",
+          "business": "yayehutmarket",
+          "url": "https://eu.eu-supply.com/ctm/supplier/publictenders",
+          "url_hash": "aabf30edca86f5a01c4827b91b04a936c685dc8f1f549d1674b8c6959d92e189",
+          "title": "Invitation for Consultancy Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:32.997Z"
         }
       ]
     }
