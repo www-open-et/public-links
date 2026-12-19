@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 315,
+      "next_id": 316,
       "links": [
         {
           "id": 1,
@@ -40830,6 +40830,16 @@
           "title": "Banking Management, Operations, Security and Driver Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:20.492Z"
+        },
+        {
+          "id": 315,
+          "code": "0315",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/belayab-motors-12-job-vacancies-in-ethiopia-ffcee139",
+          "url_hash": "55e45d5c176d26c7c6e1bab40b395ff38d13378ac4a909db382a616fb2f5773b",
+          "title": "Belayab Motors – 12 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:20.635Z"
         }
       ]
     }
