@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6183,
+      "next_id": 6184,
       "links": [
         {
           "id": 1,
@@ -99510,6 +99510,16 @@
           "title": "Welding Cables",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:23.943Z"
+        },
+        {
+          "id": 6183,
+          "code": "6183",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/power-tools/chargebl-drill-dq6WxShav4lDrnaERpvMC8RW.html",
+          "url_hash": "964fc5db1ea596cd9c166df06cc430edb5fd7e966f0aade4cb26f1b82cbce855",
+          "title": "Chargebl Drill",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:24.370Z"
         }
       ]
     }
