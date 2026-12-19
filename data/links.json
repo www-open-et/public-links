@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5766,
+      "next_id": 5767,
       "links": [
         {
           "id": 1,
@@ -95340,6 +95340,16 @@
           "title": "Discount Offer for Optimum Nutrition Whey and Iso Dymatize",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:20.682Z"
+        },
+        {
+          "id": 5766,
+          "code": "5766",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/gold-creatine-60-serving-with-delivery-300g-8wpGUnqh6o3MA3RXzAAu6h65.html",
+          "url_hash": "8fe80aa6724bf9b56afbaf2f4f62fa0b9ffacab18f6f83ffa8e6a24279197953",
+          "title": "Gold Creatine 60 Serving – With Delivery (300g)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:21.186Z"
         }
       ]
     }
