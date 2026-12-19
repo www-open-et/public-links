@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4060,
+      "next_id": 4061,
       "links": [
         {
           "id": 1,
@@ -78280,6 +78280,16 @@
           "title": "Sprinkler High-quality Agricultural Rain Gun Sprinkler Up To 42meter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:28.948Z"
+        },
+        {
+          "id": 4060,
+          "code": "4060",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/farm-machinery-equipment/submersible-multistage-pump-8Z8nCh12sGSF38GwA0rq4VCB.html",
+          "url_hash": "959d9382742efbea0758062295b34cd0d677dc40bad387b93a1aefb0141825bb",
+          "title": "Submersible Multistage Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:29.248Z"
         }
       ]
     }
