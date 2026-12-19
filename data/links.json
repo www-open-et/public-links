@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6727,
+      "next_id": 6728,
       "links": [
         {
           "id": 1,
@@ -104950,6 +104950,16 @@
           "title": "Camera Man",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:33.200Z"
+        },
+        {
+          "id": 6727,
+          "code": "6727",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/arts-and-entertainment-cvs/cinematographer-photographer-u2oFNIDgeSCv04pVKtiMEGjw.html",
+          "url_hash": "56f8e870868e24191cf1846e4cf7076c3bf0d659d7dd2fdbe982829b256c367e",
+          "title": "Cinematographer Photographer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:33.686Z"
         }
       ]
     }
