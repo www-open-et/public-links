@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1257,
+      "next_id": 1258,
       "links": [
         {
           "id": 1,
@@ -50250,6 +50250,16 @@
           "title": "Civil Works Forman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:13.636Z"
+        },
+        {
+          "id": 1257,
+          "code": "1257",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/CqnpMGR24c-records-and-archives-clerk",
+          "url_hash": "780115b7bbe7bb2e046e60f76a9dcc477b0c0f3dca90e4d76a3a6ff530cfdaf3",
+          "title": "Records and Archives Clerk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:13.824Z"
         }
       ]
     }
