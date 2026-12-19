@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6196,
+      "next_id": 6197,
       "links": [
         {
           "id": 1,
@@ -99640,6 +99640,16 @@
           "title": "Hair Washing Bed",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:29.482Z"
+        },
+        {
+          "id": 6196,
+          "code": "6196",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/salon-equipment/hair-washing-chair-tre98PObr6nmRE2ibQMo2TT.html",
+          "url_hash": "999175bc2fb956d1a09115d04d245e3a53c04c6c78f586c0fe9ae47e1246e074",
+          "title": "Hair Washing Chair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:29.853Z"
         }
       ]
     }
