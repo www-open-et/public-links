@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3277,
+      "next_id": 3278,
       "links": [
         {
           "id": 1,
@@ -70450,6 +70450,16 @@
           "title": "Component Lead - Financial Inclusion and Access to Finance for women-led MSMEs in Ethiopia. (M/W)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:35.381Z"
+        },
+        {
+          "id": 3277,
+          "code": "3277",
+          "business": "yayehutmarket",
+          "url": "https://expertise-france.gestmax.fr/_expertise_france/public_files/component-lead-entrepreneurship-and-skills-development-wee-eth-v2.pdf",
+          "url_hash": "15f3010825a0e0841dffc8567f16714f74dd8d796e6d0d524b81236ea4bc04f8",
+          "title": "Component Lead – Skills Development, Entrepreneurship and TVET for Women in Ethiopia (M/W)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:35.664Z"
         }
       ]
     }
