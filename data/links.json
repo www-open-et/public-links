@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3324,
+      "next_id": 3325,
       "links": [
         {
           "id": 1,
@@ -70920,6 +70920,16 @@
           "title": "Bunna Bank – 3 Supply Chain Ecosystem Management Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:48.619Z"
+        },
+        {
+          "id": 3324,
+          "code": "3324",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/79yyWVNi11d7uqDX9",
+          "url_hash": "a0e8cdac679fa77597ae3cef0096b2de6452cb0c0bbd646cc08e2098170522b5",
+          "title": "Senior Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:48.918Z"
         }
       ]
     }
