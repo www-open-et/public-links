@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4790,
+      "next_id": 4791,
       "links": [
         {
           "id": 1,
@@ -85580,6 +85580,16 @@
           "title": "New Laptop HP Envy X360 8GB Intel Core i5 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:46.945Z"
+        },
+        {
+          "id": 4790,
+          "code": "4790",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-omen-15-16gb-intel-core-i7-ssd-512gb-mdH7TYcfYgybb6vLxiofbIjU.html",
+          "url_hash": "95c8732ba88fd54e90b328f92985e31791b5921acc55827b1f9d38463df51b8b",
+          "title": "New Laptop HP Omen 15 16GB Intel Core i7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:47.250Z"
         }
       ]
     }
