@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1183,
+      "next_id": 1184,
       "links": [
         {
           "id": 1,
@@ -49510,6 +49510,16 @@
           "title": "Fleet and Asset Management Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:59.145Z"
+        },
+        {
+          "id": 1183,
+          "code": "1183",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/AksVUWGSu6-civil-engineer",
+          "url_hash": "a1987d1e71b01e918e5bb10f4e3b1c211ba49bea51fe8bd20da1f18709b2ef1e",
+          "title": "Civil Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:59.332Z"
         }
       ]
     }
