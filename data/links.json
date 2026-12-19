@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 887,
+      "next_id": 888,
       "links": [
         {
           "id": 1,
@@ -46550,6 +46550,16 @@
           "title": "REINTEGRATION OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:01.908Z"
+        },
+        {
+          "id": 887,
+          "code": "0887",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/44WMQyRhtR-senior-accountant",
+          "url_hash": "94ce503744d4313badf83af6bb45280aa1c095151c4dcab5524e0e312bc44a62",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:02.128Z"
         }
       ]
     }
