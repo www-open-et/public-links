@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5340,
+      "next_id": 5341,
       "links": [
         {
           "id": 1,
@@ -91080,6 +91080,16 @@
           "title": "Compound Apartment Lovers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:26.875Z"
+        },
+        {
+          "id": 5340,
+          "code": "5340",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/ejige-qenethu-apaaretaamaa-bolee-meegaa-bolee-maatamiyaa-dQ70HiAiqJURTu0jjWQvczqB.html",
+          "url_hash": "6a0cc15ea593d470c8b45bb57f18fcb4d4985751475b0d84ce1ec9bd3622e929",
+          "title": "እጂግ ቅንጡ አፓርታማ ቦሌ ሜጋ/ ቦሌ ማተሚያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:27.272Z"
         }
       ]
     }
