@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 897,
+      "next_id": 898,
       "links": [
         {
           "id": 1,
@@ -46650,6 +46650,16 @@
           "title": "Senior Marketing Research Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:04.096Z"
+        },
+        {
+          "id": 897,
+          "code": "0897",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4GVUuzFOHH-cpie-and-gbv-case-worker",
+          "url_hash": "d1a7fabb57e3f8b406dc7a9dc832564dba8578496d94162a2af8c45e16a8a912",
+          "title": "CPiE and GBV Case Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:04.264Z"
         }
       ]
     }
