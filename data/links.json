@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3976,
+      "next_id": 3977,
       "links": [
         {
           "id": 1,
@@ -77440,6 +77440,16 @@
           "title": "Video Wall Controller 2x2",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:02.961Z"
+        },
+        {
+          "id": 3976,
+          "code": "3976",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/accessories/premium-shoes-crease-protector-for-all-shoes-shap-saver-dKpprr1S0SIt7HlsJCHju4Hk.html",
+          "url_hash": "6dfc92ed7f76c68c2b189a15cad290e713bc949bb652f47902e1ff84f8b823a7",
+          "title": "Premium Shoe's Crease Protector for All Shoes Shap Saver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:03.210Z"
         }
       ]
     }
