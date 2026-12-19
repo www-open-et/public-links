@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5670,
+      "next_id": 5671,
       "links": [
         {
           "id": 1,
@@ -94380,6 +94380,16 @@
           "title": "Haino Teko Fg-11 Smartwatch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:40.772Z"
+        },
+        {
+          "id": 5670,
+          "code": "5670",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/haino-teko-fg-2-smart-watch-5g-sim-support-dual-camera-4gb-64gb-nMv3x5tP4USEogcPGvPvbnKF.html",
+          "url_hash": "4ccc5b80379e0f87d7565f969c773322e7fb5f56980b3993a8fa2e56b0cd14e3",
+          "title": "Haino Teko Fg-2 Smart Watch | 5g Sim Support + Dual Camera |4gb + 64gb",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:41.238Z"
         }
       ]
     }
