@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3418,
+      "next_id": 3419,
       "links": [
         {
           "id": 1,
@@ -71860,6 +71860,16 @@
           "title": "Vehicle Senior Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:14.502Z"
+        },
+        {
+          "id": 3418,
+          "code": "3418",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/kbxg3Cyuz6Jdv1fMA",
+          "url_hash": "f6a76da7a4b28e77d19644ee73b5043ca288d5ed27fc63164bff80f48fe73de1",
+          "title": "Category  Brand Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:14.764Z"
         }
       ]
     }
