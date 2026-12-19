@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2787,
+      "next_id": 2788,
       "links": [
         {
           "id": 1,
@@ -65550,6 +65550,16 @@
           "title": "Technical Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:10.890Z"
+        },
+        {
+          "id": 2787,
+          "code": "2787",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/osUbTTiaPk-garment-technical-executive",
+          "url_hash": "f482a12aea2214963d1e036393a05837c0fa158f204f58169964d9665963eebf",
+          "title": "Garment Technical Executive",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:11.115Z"
         }
       ]
     }
