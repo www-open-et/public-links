@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6071,
+      "next_id": 6072,
       "links": [
         {
           "id": 1,
@@ -98390,6 +98390,16 @@
           "title": "2pcs Silicone Dish Washing Glove",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:36.780Z"
+        },
+        {
+          "id": 6071,
+          "code": "6071",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/kitchen-and-dining/7set-tea-pot-complet-637vlNbxlY2nX79TGmX7nnNb.html",
+          "url_hash": "2e2c1390ed25fa5ed7e57f49cddd79f0e8533774b3abb13e9ef229dc43b255d3",
+          "title": "7set Tea Pot Complet",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:37.170Z"
         }
       ]
     }
