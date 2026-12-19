@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3821,
+      "next_id": 3822,
       "links": [
         {
           "id": 1,
@@ -75890,6 +75890,16 @@
           "title": "ማንኛዉንም የዳታ እና ካሜራ ስራ እንሰራለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:15.636Z"
+        },
+        {
+          "id": 3821,
+          "code": "3821",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tools-accessories/2-ba-1-keemi-yatzagure-maasetakaakayaa-2-in-1-kemei-hair-trimmer-wDEcXMxwA0BwmOrVPDRKVFS3.html",
+          "url_hash": "7caf56d2e163291efbac81ece870d552b9334080666a4d01b3f500deba48ad13",
+          "title": "2 በ 1 ኬሚ የፀጉር ማስተካከያ 2 in 1 Kemei Hair Trimmer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:15.919Z"
         }
       ]
     }
