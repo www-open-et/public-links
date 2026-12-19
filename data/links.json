@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6363,
+      "next_id": 6364,
       "links": [
         {
           "id": 1,
@@ -101310,6 +101310,16 @@
           "title": "ሄክል ሴፍቲ ጫማ Heckel 炽热 Safety Shoe",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:42.614Z"
+        },
+        {
+          "id": 6363,
+          "code": "6363",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/shoes/new-balance-p0972PDu3RCkYRlE1DjlJFnY.html",
+          "url_hash": "90630cf7f66ded04ff72cef2fc9c38b0b456144483d995721b126bd4e8deb310",
+          "title": "New Balance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:43.080Z"
         }
       ]
     }
