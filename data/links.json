@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4079,
+      "next_id": 4080,
       "links": [
         {
           "id": 1,
@@ -78470,6 +78470,16 @@
           "title": "Super Quality Sofa New",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:35.076Z"
+        },
+        {
+          "id": 4079,
+          "code": "4079",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/garden/edon-gasoline-grass-cutter-trimmer-lego6Er7t3ehqiXYDm7aCsG9.html",
+          "url_hash": "2c24aeff374d55732288e1f3c017a399a06662dcf0d8debe720f505a3cc94e6c",
+          "title": "Edon Gasoline Grass Cutter Trimmer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:35.365Z"
         }
       ]
     }
