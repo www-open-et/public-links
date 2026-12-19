@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3094,
+      "next_id": 3095,
       "links": [
         {
           "id": 1,
@@ -68620,6 +68620,16 @@
           "title": "Legal aid Focal Person for Harar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:36.454Z"
+        },
+        {
+          "id": 3094,
+          "code": "3094",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/w21ukR2Axw-senior-accountant-female",
+          "url_hash": "2cf3ed99fda79feccdc9707ce4b73d49d4cd4a7c53d1ccdf1e460f0baeded10f",
+          "title": "Senior Accountant (Female)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:36.734Z"
         }
       ]
     }
