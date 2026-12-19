@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1520,
+      "next_id": 1521,
       "links": [
         {
           "id": 1,
@@ -52880,6 +52880,16 @@
           "title": "Regional Clinical Service Advisor - HIV Prevention, Care and Treatment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:12.017Z"
+        },
+        {
+          "id": 1520,
+          "code": "1520",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/JfethhnXxh-manager-finance",
+          "url_hash": "428a15dacdf52e2067dbd7a2249909b4c1d068fc63b344b96fb0bf123f80fb56",
+          "title": "Manager, Finance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:12.304Z"
         }
       ]
     }
