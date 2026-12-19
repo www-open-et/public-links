@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3173,
+      "next_id": 3174,
       "links": [
         {
           "id": 1,
@@ -69410,6 +69410,16 @@
           "title": "Virtual Assistant - (13K-70K+ Monthly ETB) Addis Global BPO Partners",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:58.405Z"
+        },
+        {
+          "id": 3173,
+          "code": "3173",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xtOIbXpIRO-internship-program",
+          "url_hash": "ca328a19c7e2188c7af1dd03cc2d2fd5a13efb057095b5ed63b85842b583185d",
+          "title": "Internship Program",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:58.729Z"
         }
       ]
     }
