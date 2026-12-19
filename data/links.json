@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1003,
+      "next_id": 1004,
       "links": [
         {
           "id": 1,
@@ -47710,6 +47710,16 @@
           "title": "Bid Advertising",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:24.199Z"
+        },
+        {
+          "id": 1003,
+          "code": "1003",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/6j3GiJtqRM-product-designer",
+          "url_hash": "9438545793a1c42d56df9036dd4cb56ec2c533da65d3d8c4bb636153314b4e7e",
+          "title": "Product Designer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:24.405Z"
         }
       ]
     }
