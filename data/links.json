@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 891,
+      "next_id": 892,
       "links": [
         {
           "id": 1,
@@ -46590,6 +46590,16 @@
           "title": "Senior Safety, Security and Access Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:02.798Z"
+        },
+        {
+          "id": 891,
+          "code": "0891",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4DTY5ozgcZ-legal-compliance-content-reviewer",
+          "url_hash": "cb8668b55bab276cc97845768dc6f5dd008394d2a5aa15f32869e14bbebe1ef9",
+          "title": "Legal & Compliance Content Reviewer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:03.009Z"
         }
       ]
     }
