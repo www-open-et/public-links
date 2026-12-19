@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5036,
+      "next_id": 5037,
       "links": [
         {
           "id": 1,
@@ -88040,6 +88040,16 @@
           "title": "4bdrm Apartment in Bole for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:20.087Z"
+        },
+        {
+          "id": 5036,
+          "code": "5036",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-rent/4bdrm-apartment-in-zema-bole-for-rent-pIuwUDxgsaeWIEmR6s9MEOFr.html",
+          "url_hash": "47cbf3065634d90e7cadc788fb15aafae8789f12b9310fc9c503dadaed04802d",
+          "title": "4bdrm Apartment in Zema, Bole for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:20.431Z"
         }
       ]
     }
