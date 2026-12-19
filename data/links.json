@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7418,
+      "next_id": 7419,
       "links": [
         {
           "id": 1,
@@ -111860,6 +111860,16 @@
           "title": "WASH, Sanitation, Hygiene and MERL Roster Positions in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:44.570Z"
+        },
+        {
+          "id": 7418,
+          "code": "7418",
+          "business": "yayehutmarket",
+          "url": "https://play.google.com/store/apps/details?id=io.circuscompany.dodoong",
+          "url_hash": "4fb8101e928f99541b6445ae2af453141bb8f73766a0ae0612c2e91e8ba42b44",
+          "title": "Global Marketing & Sales (AI-run team)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:45.064Z"
         }
       ]
     }
