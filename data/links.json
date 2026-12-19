@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6221,
+      "next_id": 6222,
       "links": [
         {
           "id": 1,
@@ -99890,6 +99890,16 @@
           "title": "Shoe Protector Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:40.256Z"
+        },
+        {
+          "id": 6221,
+          "code": "6221",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/accessories/sun-proof-ice-hand-sleeve-4Zfb576SpoI6gJJtF7eR7Gnm.html",
+          "url_hash": "38a447e4b3d0364386ec8bc7a8533adf4e911a5b763b7994881d609b199f4b87",
+          "title": "Sun-Proof Ice Hand Sleeve",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:40.650Z"
         }
       ]
     }
