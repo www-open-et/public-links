@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6194,
+      "next_id": 6195,
       "links": [
         {
           "id": 1,
@@ -99620,6 +99620,16 @@
           "title": "Hair Dryer ካስክ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:28.688Z"
+        },
+        {
+          "id": 6194,
+          "code": "6194",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/salon-equipment/hair-dryer-kaaseke-yX52tRqBdkQe63zBcQVaEr7v.html",
+          "url_hash": "e4f9be0e76617bbd01cdbffeed309b884e06ebd6af76a8cfbb2656a24c5b83d3",
+          "title": "Hair Dryer (ካስክ)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:29.092Z"
         }
       ]
     }
