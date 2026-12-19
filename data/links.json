@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3685,
+      "next_id": 3686,
       "links": [
         {
           "id": 1,
@@ -74530,6 +74530,16 @@
           "title": "110 Pcs Cook Ware Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:34.779Z"
+        },
+        {
+          "id": 3685,
+          "code": "3685",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-and-dining/delita-yamegebe-maabesayaa-ovene-ub32uowptP5G746sbsLgiORK.html",
+          "url_hash": "2c3821948530b19068a31a0565ba2b1312db3106b60b7817ee184a2271f01a86",
+          "title": "Delita የምግብ ማብሰያ ኦቭን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:35.063Z"
         }
       ]
     }
