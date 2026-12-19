@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 272,
+      "next_id": 273,
       "links": [
         {
           "id": 1,
@@ -40400,6 +40400,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:13.515Z"
+        },
+        {
+          "id": 272,
+          "code": "0272",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/accountant-f47c3e48",
+          "url_hash": "8d795b2e3a9bc7bea50b90d7f382d9b60d67a5db1ed141dda73d1b801423b23c",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:13.652Z"
         }
       ]
     }
