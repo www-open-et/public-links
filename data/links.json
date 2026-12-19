@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7392,
+      "next_id": 7393,
       "links": [
         {
           "id": 1,
@@ -111600,6 +111600,16 @@
           "title": "Partner Performance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:32.179Z"
+        },
+        {
+          "id": 7392,
+          "code": "7392",
+          "business": "yayehutmarket",
+          "url": "https://oas.reachet.org.et/job-application?uuid=ef901891-87e2-4bc7-bf19-9593d9011015",
+          "url_hash": "235712b03a3567a78bdc9cfa1fbaf902c8741710707e38a39b2c49e960a19100",
+          "title": "DOS TB LON III - Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:32.665Z"
         }
       ]
     }
