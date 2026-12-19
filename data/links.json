@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2984,
+      "next_id": 2985,
       "links": [
         {
           "id": 1,
@@ -67520,6 +67520,16 @@
           "title": "Store Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:05.502Z"
+        },
+        {
+          "id": 2984,
+          "code": "2984",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/t7txKuuAAO-manager-customer-support-service",
+          "url_hash": "0959d129d27bd0e0dd7039d4a145a88cfb8878df8fe976323e902764938a5879",
+          "title": "Manager - Customer Support & Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:05.782Z"
         }
       ]
     }
