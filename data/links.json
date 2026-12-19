@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6951,
+      "next_id": 6952,
       "links": [
         {
           "id": 1,
@@ -107190,6 +107190,16 @@
           "title": "Super Absorbant Bathroom Rugs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:13.686Z"
+        },
+        {
+          "id": 6951,
+          "code": "6951",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/super-absorbent-bathroom-rugs-idCRljAGBAeEtMzVfNGkfEzO.html",
+          "url_hash": "82237a65242a244a674ddb8f7c5ca7b5e560e44a9d3aa88b880d7c05f11746bc",
+          "title": "Super Absorbent Bathroom Rugs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:14.164Z"
         }
       ]
     }
