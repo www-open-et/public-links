@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6721,
+      "next_id": 6722,
       "links": [
         {
           "id": 1,
@@ -104890,6 +104890,16 @@
           "title": "Product Sales Promoter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:30.695Z"
+        },
+        {
+          "id": 6721,
+          "code": "6721",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/advertising-and-marketing-cvs/sales-and-advertisement-aX726rFMEGTk8kwnk90aD596.html",
+          "url_hash": "f85c897c8fae0e8fb067cdcaa492748c198c69fa8c9c488162f98b50768bd1a6",
+          "title": "Sales and Advertisement",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:31.127Z"
         }
       ]
     }
