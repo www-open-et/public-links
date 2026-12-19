@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3039,
+      "next_id": 3040,
       "links": [
         {
           "id": 1,
@@ -68070,6 +68070,16 @@
           "title": "Certification, Compliance and Traceability Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:21.076Z"
+        },
+        {
+          "id": 3039,
+          "code": "3039",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/v0tiZ4hXck-branch-laon-officer",
+          "url_hash": "8118bde52e5e0efe47fbf89c45d708c59426003863fc2f21484dbbeba1497445",
+          "title": "Branch Laon Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:21.333Z"
         }
       ]
     }
