@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5512,
+      "next_id": 5513,
       "links": [
         {
           "id": 1,
@@ -92800,6 +92800,16 @@
           "title": "አንፀባራቂ እስከ ህትመቱ እንሰራለን ይዘዙን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:35.423Z"
+        },
+        {
+          "id": 5512,
+          "code": "5512",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/printing-services/banner-print-C5zCGZMYv3zqlpMYgQK3tK2L.html",
+          "url_hash": "fd27d8fe39d7e340c94b634b8129276fd6e0d9fedc2b8424eeb28577c79736a6",
+          "title": "Banner Print",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:35.808Z"
         }
       ]
     }
