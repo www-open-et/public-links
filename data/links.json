@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7449,
+      "next_id": 7450,
       "links": [
         {
           "id": 1,
@@ -112170,6 +112170,16 @@
           "title": "Electric and ማኑዋል ባጃጅ መገጣጠም ሙያ ያለው መካኒክ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:00.077Z"
+        },
+        {
+          "id": 7449,
+          "code": "7449",
+          "business": "yayehutmarket",
+          "url": "https://t.me/Harmonypeanut",
+          "url_hash": "5a1fa4bbecc178c0ec8da74ce52ce472a08d0d57e045b3a3483fcbd76993029d",
+          "title": "Accountant and Sales Officer Jobs at DSA – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:00.556Z"
         }
       ]
     }
