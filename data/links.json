@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4807,
+      "next_id": 4808,
       "links": [
         {
           "id": 1,
@@ -85750,6 +85750,16 @@
           "title": "New Laptop Lenovo Legion 5 16GB AMD Ryzen 7 SSD 1T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:53.173Z"
+        },
+        {
+          "id": 4807,
+          "code": "4807",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-lenovo-legion-7-64gb-amd-ryzen-9-ssd-4t-saU7cGbCuaO9AgxBybTtzgKP.html",
+          "url_hash": "edde75bc4814cd39b2247347e6600d6159817a2f43eeb30d7bb56d35e12806e3",
+          "title": "New Laptop Lenovo Legion 7 64GB AMD Ryzen 9 SSD 4T",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:53.514Z"
         }
       ]
     }
