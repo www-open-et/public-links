@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6847,
+      "next_id": 6848,
       "links": [
         {
           "id": 1,
@@ -106150,6 +106150,16 @@
           "title": "የመኪና የወንበር ልብስ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:26.670Z"
+        },
+        {
+          "id": 6847,
+          "code": "6847",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/cars/chery-arrizo-5-2023-white-8qO9mgHTuo0qvuz71O0sTTaf.html",
+          "url_hash": "a5450f7f395401dd41882c99556465cb883f2f541312b272d561fc41b3859dec",
+          "title": "Chery Arrizo 5 2023 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:27.220Z"
         }
       ]
     }
