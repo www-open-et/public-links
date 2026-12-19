@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3106,
+      "next_id": 3107,
       "links": [
         {
           "id": 1,
@@ -68740,6 +68740,16 @@
           "title": "Asst. Manager- Maintenance Planning & Asset care",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:39.673Z"
+        },
+        {
+          "id": 3106,
+          "code": "3106",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wOrvjCVK4Z-content-creator-and-social-media-manager",
+          "url_hash": "f807f7c53c1727476caaaaab1546d4a25f27d7ee757afcb9820908edfa3cccc5",
+          "title": "Content Creator and Social Media Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:39.996Z"
         }
       ]
     }
