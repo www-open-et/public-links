@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5020,
+      "next_id": 5021,
       "links": [
         {
           "id": 1,
@@ -87880,6 +87880,16 @@
           "title": "Vozol Juices and Oils",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:13.968Z"
+        },
+        {
+          "id": 5020,
+          "code": "5020",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hookah-and-vaporizers/vozol-star-vape-40000-puff-x5rtSZ8MORKUlX6zp6WXxvaa.html",
+          "url_hash": "287aaef74493cc250fb57fb104d69ae1691e01b1f6b6e7a577c3fa5c0e882647",
+          "title": "Vozol Star Vape 40000 Puff",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:14.334Z"
         }
       ]
     }
