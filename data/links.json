@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7318,
+      "next_id": 7319,
       "links": [
         {
           "id": 1,
@@ -110860,6 +110860,16 @@
           "title": "Iveco. 2016 Model Kena Tesabi",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:57.867Z"
+        },
+        {
+          "id": 7318,
+          "code": "7318",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/iveco-2016-white-hZ9aY07kmFn7HEGsb4Y8gMlz.html",
+          "url_hash": "bf920b7cc936c92790e1452e3f22208d560e4e4f18cee7f8108ac5b4a5cbdde1",
+          "title": "Iveco 2016 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:58.332Z"
         }
       ]
     }
