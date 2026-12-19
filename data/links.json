@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4012,
+      "next_id": 4013,
       "links": [
         {
           "id": 1,
@@ -77800,6 +77800,16 @@
           "title": "Hyundai Elantra 2013 Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:13.694Z"
+        },
+        {
+          "id": 4012,
+          "code": "4012",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/cell-phones-tablets-accessories/80000-mah-power-bank-t-max-zMC5JEDrHRcRsjoVqobhZVjb.html",
+          "url_hash": "2a66d6ffb9abd4438545c045e1d0ff5ba2b38adb43f70d1efbb02772a2a02a25",
+          "title": "80000 Mah Power Bank T Max",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:13.983Z"
         }
       ]
     }
