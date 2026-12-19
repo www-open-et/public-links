@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1526,
+      "next_id": 1527,
       "links": [
         {
           "id": 1,
@@ -52940,6 +52940,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:13.865Z"
+        },
+        {
+          "id": 1526,
+          "code": "1526",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Jj8XKYNAQY-auxiliary-machine-operatorsmechanics",
+          "url_hash": "7a1d6b1bd7260d97da13e5c97adc42721c41995e0eb5bb4af0748b43902ba447",
+          "title": "Auxiliary machine Operators/Mechanics",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:14.117Z"
         }
       ]
     }
