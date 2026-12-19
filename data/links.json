@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3876,
+      "next_id": 3877,
       "links": [
         {
           "id": 1,
@@ -76440,6 +76440,16 @@
           "title": "Guitar Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:32.445Z"
+        },
+        {
+          "id": 3876,
+          "code": "3876",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/classes-and-courses/home-english-teaching-nHHOXw0EzyxHSSYK4f3ItC4.html",
+          "url_hash": "25d2e05cb27f0287e9982295d259802531b799a9004c225fe9ffb6cc4b0357b6",
+          "title": "Home English Teaching",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:32.719Z"
         }
       ]
     }
