@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5414,
+      "next_id": 5415,
       "links": [
         {
           "id": 1,
@@ -91820,6 +91820,16 @@
           "title": "Graphics Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:56.044Z"
+        },
+        {
+          "id": 5414,
+          "code": "5414",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/other-services/insurance-services-VZoLdmoQqMLgyZytc3uWLak.html",
+          "url_hash": "cb4e0baa69704328e880a14e39f86d1641716f0f428ef9783fd5c134090b6e51",
+          "title": "Insurance Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:56.409Z"
         }
       ]
     }
