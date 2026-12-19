@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 83,
+      "next_id": 84,
       "links": [
         {
           "id": 1,
@@ -38510,6 +38510,16 @@
           "title": "Family and Community Strengthening Project Coordinator (FCSP Coordinator, Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:43.631Z"
+        },
+        {
+          "id": 83,
+          "code": "0083",
+          "business": "yayehutmarket",
+          "url": "https://careers-sos-kd.icims.com/jobs/2958/fcsp-officer%2c-livelihood/job",
+          "url_hash": "90e041f60e3930ef53f977c1059af6883a4397a9cc2a89ffb67d943d2a5b0d37",
+          "title": "FCSP Officer, Livelihood (Jinka)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:43.775Z"
         }
       ]
     }
