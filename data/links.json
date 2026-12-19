@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7488,
+      "next_id": 7489,
       "links": [
         {
           "id": 1,
@@ -112560,6 +112560,16 @@
           "title": "Technician – Facility Maintenance Job details",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:18.498Z"
+        },
+        {
+          "id": 7488,
+          "code": "7488",
+          "business": "yayehutmarket",
+          "url": "https://uat.haronerp.com/job_details?name=HR-OPN-2026-0006",
+          "url_hash": "602aa6cef7b5b2443517fd537d133e950a64f8ab5dff2c0ac8cb6ecb541ba7bf",
+          "title": "Pre-Sales Support Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:18.990Z"
         }
       ]
     }
