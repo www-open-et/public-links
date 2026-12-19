@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6834,
+      "next_id": 6835,
       "links": [
         {
           "id": 1,
@@ -106020,6 +106020,16 @@
           "title": "Car Body Covers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:20.741Z"
+        },
+        {
+          "id": 6834,
+          "code": "6834",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/car-parts-and-accessories/car-body-covers-yamakinaa-shefaane-CcDEdb8Rf7X79MirOV94ClBX.html",
+          "url_hash": "9878a1b461bcd2ae96a31f8647db8fc89c517e74b06894d4ca2436910c1e2bfb",
+          "title": "Car Body Covers ,የመኪና ሽፋን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:21.197Z"
         }
       ]
     }
