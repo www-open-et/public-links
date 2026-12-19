@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5334,
+      "next_id": 5335,
       "links": [
         {
           "id": 1,
@@ -91020,6 +91020,16 @@
           "title": "ቦሌ ከdelux Properties 74 ካሬ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:24.415Z"
+        },
+        {
+          "id": 5334,
+          "code": "5334",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/bolee-madehaaniyaalame-akaabaabi-waanaa-asepaalete-laaye-2-manyetaa-1-tachamaari-yasaraatanyaa-kefeyaa-yaalawe-133-kaaree-s0OhJC2oTTQV4f7uvRhuh279.html",
+          "url_hash": "b32944730203cc16db6c9e8b02c6b6a84d6855891108a59ca34d0021d514dc96",
+          "title": "ቦሌ መድሃኒያለም አካባቢ ዋና አስፓልት ላይ 2 መኝታ+ 1 ተጨማሪ የሰራተኛ ክፍያ ያለው 133 ካሬ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:24.761Z"
         }
       ]
     }
