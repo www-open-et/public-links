@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 301,
+      "next_id": 302,
       "links": [
         {
           "id": 1,
@@ -40690,6 +40690,16 @@
           "title": "Associate Field Security Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:18.156Z"
+        },
+        {
+          "id": 301,
+          "code": "0301",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/attorney-5401a817",
+          "url_hash": "f109e01bdf3205e8e67cce7584e122cf0d077dc64a816e262ce0c729de4db7ac",
+          "title": "Attorney",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:18.357Z"
         }
       ]
     }
