@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5508,
+      "next_id": 5509,
       "links": [
         {
           "id": 1,
@@ -92760,6 +92760,16 @@
           "title": "Heat Press A2 Size",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:33.678Z"
+        },
+        {
+          "id": 5508,
+          "code": "5508",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/printing-equipment/hp-05a-toner-cartridge-black-wYqICdXDDIIEEXlFJTPWdNnn.html",
+          "url_hash": "98805e9e05f57d2065a8a55c18804bd285039ad4f0d8548e62b5415482d2c48c",
+          "title": "Hp 05A Toner Cartridge Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:34.186Z"
         }
       ]
     }
