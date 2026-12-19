@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5695,
+      "next_id": 5696,
       "links": [
         {
           "id": 1,
@@ -94630,6 +94630,16 @@
           "title": "Smart Watch G12 Mini for Ladies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:51.269Z"
+        },
+        {
+          "id": 5695,
+          "code": "5695",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/smart-watch-heuKE9Yhwpl4bQ2yyU0OaRqs.html",
+          "url_hash": "40f29c66361c7d3c6841cfa4453fbed58e3ac299bb7a9c770497bd0974f09e60",
+          "title": "Smart Watch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:51.704Z"
         }
       ]
     }
