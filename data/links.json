@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5674,
+      "next_id": 5675,
       "links": [
         {
           "id": 1,
@@ -94420,6 +94420,16 @@
           "title": "Hainoteko-14 Smart Watch Amoled Display •10-Day Battery +3 Straps",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:42.652Z"
+        },
+        {
+          "id": 5674,
+          "code": "5674",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/hainoteko-fg11-smart-watch-7q0HdYJtuDNcnWbE6FwSozxo.html",
+          "url_hash": "0f456386bb671945c6ae8e20b19ba7ff6a1385135564977d57a252262a38ff1c",
+          "title": "Hainoteko Fg11 Smart Watch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:43.076Z"
         }
       ]
     }
