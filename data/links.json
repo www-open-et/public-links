@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5190,
+      "next_id": 5191,
       "links": [
         {
           "id": 1,
@@ -89580,6 +89580,16 @@
           "title": "የሚሸጥ G+3 ጅምር ቤት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:28.849Z"
+        },
+        {
+          "id": 5190,
+          "code": "5190",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/yamishathe-mareete-ayaate-akaabaabi-5DL6LT49xb9MzFwAKKVLHTql.html",
+          "url_hash": "5b6a2c18a3523a50bbe6fc7f88711643c6c42cbab3b71db01f47f91e0d817b2f",
+          "title": "የሚሸጥ መሬት አያት አካባቢ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:29.286Z"
         }
       ]
     }
