@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7119,
+      "next_id": 7120,
       "links": [
         {
           "id": 1,
@@ -108870,6 +108870,16 @@
           "title": "የሰውነት መታሻ 9 በ 1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:26.895Z"
+        },
+        {
+          "id": 7119,
+          "code": "7119",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/maternity-and-pregnancy/bathute-maaseyaazhaa-wesethe-yamidarage-yathute-maalabiyaa-maashene-xvgdab10ieblTcfAVAQq04WZ.html",
+          "url_hash": "e80d753007004e93fe6a035ad19de9ff6f50d5d46ea0faecbce0a435687d85cf",
+          "title": "በጡት ማስያዣ ውስጥ የሚደረግ የጡት ማለቢያ ማሽን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:27.304Z"
         }
       ]
     }
