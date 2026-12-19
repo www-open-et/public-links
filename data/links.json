@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6923,
+      "next_id": 6924,
       "links": [
         {
           "id": 1,
@@ -106910,6 +106910,16 @@
           "title": "IT Support",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:01.449Z"
+        },
+        {
+          "id": 6923,
+          "code": "6923",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/computing-and-it-cvs/ok-i-basically-graduated-in-it-and-am-intersted-to-applay-tAHjMxxXvWWWIJ2QgKH5xDwS.html",
+          "url_hash": "e0b0264b9ddb55d1fd3ec817327c32b4804a324a85c5db9913a8dc056b083253",
+          "title": "Ok I Basically Graduated in It and Am Intersted to Applay",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:01.931Z"
         }
       ]
     }
