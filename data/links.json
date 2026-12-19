@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7265,
+      "next_id": 7266,
       "links": [
         {
           "id": 1,
@@ -110330,6 +110330,16 @@
           "title": "New Samsung Galaxy Tab A9+ 128 GB Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:33.162Z"
+        },
+        {
+          "id": 7265,
+          "code": "7265",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/tax-and-financial-services/online-etax-vat-pension-schedule-a-report-oON0NREGbU8837u7y6enso1Q.html",
+          "url_hash": "d7d337b802effdd63837535f3869aef044bf72809cc3dd4aa30ea6df007db101",
+          "title": "Online Etax Vat Pension Schedule a Report",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:33.598Z"
         }
       ]
     }
