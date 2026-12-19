@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6469,
+      "next_id": 6470,
       "links": [
         {
           "id": 1,
@@ -102370,6 +102370,16 @@
           "title": "Contact Center Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:30.316Z"
+        },
+        {
+          "id": 6469,
+          "code": "6469",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/customer-service-cvs/part-time-weekend-cv-1CcRw3dD7XsxAYszi7YF0IHV.html",
+          "url_hash": "60c0ca0ea957838bcb5010f8f5d19adebdc760be2a80f10fddaacb3b94606cb4",
+          "title": "Part-Time Weekend CV",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:30.815Z"
         }
       ]
     }
