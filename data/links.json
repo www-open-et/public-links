@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2256,
+      "next_id": 2257,
       "links": [
         {
           "id": 1,
@@ -60240,6 +60240,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:59.382Z"
+        },
+        {
+          "id": 2256,
+          "code": "2256",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/cSN0meL7gI-consultancy-for-transcription-and-translation-of-participatory-disaster-risk-management-drm-research-data",
+          "url_hash": "b53dc7e88d2d1bd5c69cdfdaf79747f200bbb197a4f385de4f6beea0771e1ade",
+          "title": "Consultancy for Transcription and Translation of Participatory Disaster Risk Management (DRM) Resear",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:59.592Z"
         }
       ]
     }
