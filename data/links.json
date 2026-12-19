@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7103,
+      "next_id": 7104,
       "links": [
         {
           "id": 1,
@@ -108710,6 +108710,16 @@
           "title": "Carmex Lip Balm",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:20.028Z"
+        },
+        {
+          "id": 7103,
+          "code": "7103",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/makeup/eyebrow-brush-with-spoolie-dual-angled-brow-brush-a7b4zFnx3ZFuk4JdGX5YsvMu.html",
+          "url_hash": "bf146d7a82a8c584de4637ddd92d9cffa812b92fc1e9d884cb60f76dc209dc7f",
+          "title": "Eyebrow Brush With Spoolie Dual Angled Brow Brush",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:20.488Z"
         }
       ]
     }
