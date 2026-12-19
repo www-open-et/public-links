@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4533,
+      "next_id": 4534,
       "links": [
         {
           "id": 1,
@@ -83010,6 +83010,16 @@
           "title": "Toyota Fortuner 2019",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:13.471Z"
+        },
+        {
+          "id": 4533,
+          "code": "4533",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-hilux-2012-l1OQVAj9F9Rd7HRac2RzrHKA.html",
+          "url_hash": "43d31d4b8aadd38cc82144469566760009026a478b7c3f09cd806e24109f305d",
+          "title": "Toyota Hilux 2012",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:13.790Z"
         }
       ]
     }
