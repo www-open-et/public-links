@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4119,
+      "next_id": 4120,
       "links": [
         {
           "id": 1,
@@ -78870,6 +78870,16 @@
           "title": "Addis Shisha Eka",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:47.950Z"
+        },
+        {
+          "id": 4119,
+          "code": "4119",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/hookah-and-vaporizers/hookah-shisha-eka-paYQFDvvPDJc9bmImQZfqU0g.html",
+          "url_hash": "e52c220398b0aecd278609ea58f094e7e497c76494d6e7f8d099ce30448abc14",
+          "title": "Hookah Shisha Eka",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:48.200Z"
         }
       ]
     }
