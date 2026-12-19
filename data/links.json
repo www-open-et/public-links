@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6452,
+      "next_id": 6453,
       "links": [
         {
           "id": 1,
@@ -102200,6 +102200,16 @@
           "title": "Pure Line Cleaning Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:23.024Z"
+        },
+        {
+          "id": 6452,
+          "code": "6452",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/clerical-and-administrative-cvs/receptionist-tZcmBvfnnZksthWyVXtp6bEu.html",
+          "url_hash": "5eda24f8fd0300afa5fd41e6b13ce68ecc68f22fb70a928158b6e77ca01a3bce",
+          "title": "Receptionist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:23.527Z"
         }
       ]
     }
