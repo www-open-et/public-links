@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4112,
+      "next_id": 4113,
       "links": [
         {
           "id": 1,
@@ -78800,6 +78800,16 @@
           "title": "አዲስ የቤት ማሞቅያ Room Heater",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:45.702Z"
+        },
+        {
+          "id": 4112,
+          "code": "4112",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/home-appliances/air-conditioner-split-types-ac-deliver-6k5pfeeExnlJllbmRdwQoSp2.html",
+          "url_hash": "93e958f22bddfdf412068d773a8dbb21126b77ce38db9ee0dd7b2e6c90eb8ac3",
+          "title": "Air Conditioner Split Types Ac Deliver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:45.984Z"
         }
       ]
     }
