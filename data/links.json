@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1513,
+      "next_id": 1514,
       "links": [
         {
           "id": 1,
@@ -52810,6 +52810,16 @@
           "title": "Procurement Officer – ERP & Procurement Documentation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:09.479Z"
+        },
+        {
+          "id": 1513,
+          "code": "1513",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/JKhc54oPlR-grade-4-branch-manager",
+          "url_hash": "5c366a558a1537559fa171119f5cfa5883587015db18af7a367480984bb781f0",
+          "title": "Grade 4 Branch Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:09.881Z"
         }
       ]
     }
