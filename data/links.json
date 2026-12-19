@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1647,
+      "next_id": 1648,
       "links": [
         {
           "id": 1,
@@ -54150,6 +54150,16 @@
           "title": "Midwife Mentor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:39.844Z"
+        },
+        {
+          "id": 1647,
+          "code": "1647",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Mjly1L3VGr-sales-executive-field-sales-software",
+          "url_hash": "f7c8ba5513144faa20b8e91c52bb8f6ed0123b798b1c948ed639c7f4bb8fa374",
+          "title": "Sales Executive – Field Sales (Software)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:40.065Z"
         }
       ]
     }
