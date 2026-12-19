@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6687,
+      "next_id": 6688,
       "links": [
         {
           "id": 1,
@@ -104550,6 +104550,16 @@
           "title": "የሚሸጥ 5000 ካሬ.ሜትር የእንቨስትመንት ቦታ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:15.706Z"
+        },
+        {
+          "id": 6687,
+          "code": "6687",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/oromia-finfinne/manufacturing-equipments/five-star-elevator-and-escalator-saBs15a64XG5LkLYTShmsGPh.html",
+          "url_hash": "07021f95663faa1d7682f98ddc614eecc3904f91bd50fc4862691f79dd7d37c3",
+          "title": "Five Star Elevator And Escalator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:16.152Z"
         }
       ]
     }
