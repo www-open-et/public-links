@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 421,
+      "next_id": 422,
       "links": [
         {
           "id": 1,
@@ -41890,6 +41890,16 @@
           "title": "Ethiopia Financial Advisory Services Specialist (Fixed-Term)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:40.307Z"
+        },
+        {
+          "id": 421,
+          "code": "0421",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/ethiopian-airlines-job-vacancy-2026-2-part-time-positions-d39ad4ba",
+          "url_hash": "e16bbac62efe61ae7bc188cbf9cf58a81cd3f6978c0505721f40712599cf02c7",
+          "title": "Ethiopian Airlines Job Vacancy 2026 – 2 Part-Time Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:40.491Z"
         }
       ]
     }
