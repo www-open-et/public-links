@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3128,
+      "next_id": 3129,
       "links": [
         {
           "id": 1,
@@ -68960,6 +68960,16 @@
           "title": "Production Controller (Readvertised)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:45.725Z"
+        },
+        {
+          "id": 3128,
+          "code": "3128",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/x1BGwtMwYk-marketing-and-business-development-coordinator",
+          "url_hash": "15e0d9d167df0246b3b1dc254fc8d569c5a46f368f8bd9c0f206428cc5ed3ce1",
+          "title": "Marketing and Business Development Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:46.056Z"
         }
       ]
     }
