@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5493,
+      "next_id": 5494,
       "links": [
         {
           "id": 1,
@@ -92610,6 +92610,16 @@
           "title": "Power Supply for Access Control Plus Backup Battery Zkteco",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:27.046Z"
+        },
+        {
+          "id": 5493,
+          "code": "5493",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/power-equipments/ruggas-rgs-150-mini-portable-power-station-5jVQSwubQxdA9dUsEA86cyCs.html",
+          "url_hash": "59b11a00180da347f753472a0acea18663f18e319d7437ee2cc9a9f1d6c5e5d0",
+          "title": "Rugga's Rgs-150 Mini Portable Power Station",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:27.470Z"
         }
       ]
     }
