@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7067,
+      "next_id": 7068,
       "links": [
         {
           "id": 1,
@@ -108350,6 +108350,16 @@
           "title": "Portable Shake N' Take3 Juice Blender",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:04.922Z"
+        },
+        {
+          "id": 7067,
+          "code": "7067",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-and-dining/saachi-ceramic-pizza-pan-yXabPpodqmtG6sLtlKMhvd97.html",
+          "url_hash": "c1b97ded70aa3dec8e538b8609cc454e42ff412f30c7f9ab20818d23b137f8a4",
+          "title": "Saachi Ceramic Pizza Pan",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:05.263Z"
         }
       ]
     }
