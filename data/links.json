@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6810,
+      "next_id": 6811,
       "links": [
         {
           "id": 1,
@@ -105780,6 +105780,16 @@
           "title": "Folding Camping Chair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:10.027Z"
+        },
+        {
+          "id": 6810,
+          "code": "6810",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/folding-camping-chair-yaguzo-wanebare-tZQIVnRhiJ2kfVXHCURhSq8.html",
+          "url_hash": "6c823512cd79b0a87b5211deff1484071257abd15bb5eb10502c08c294c9b2dd",
+          "title": "Folding Camping Chair /የጉዞ ወንበር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:10.441Z"
         }
       ]
     }
