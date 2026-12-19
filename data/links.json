@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 82,
+      "next_id": 83,
       "links": [
         {
           "id": 1,
@@ -38500,6 +38500,16 @@
           "title": "Location Finance Coordinator (Arba Minch)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:43.491Z"
+        },
+        {
+          "id": 82,
+          "code": "0082",
+          "business": "yayehutmarket",
+          "url": "https://careers-sos-kd.icims.com/jobs/2926/family-and-community-strengthening-project-coordinator-%28fcsp%29coordinator%2c-jinka%29/job",
+          "url_hash": "39f86477ae96e1b419c4db619ded68a0bb9ab1ea034cda3c309adb5212ea83d3",
+          "title": "Family and Community Strengthening Project Coordinator (FCSP Coordinator, Jinka)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:43.631Z"
         }
       ]
     }
