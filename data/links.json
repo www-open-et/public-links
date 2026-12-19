@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6871,
+      "next_id": 6872,
       "links": [
         {
           "id": 1,
@@ -106390,6 +106390,16 @@
           "title": "Available on Hand",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:37.732Z"
+        },
+        {
+          "id": 6871,
+          "code": "6871",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-clothing/baby-girls-skirt-t-shirt-jacket-kswvZIxyaU6QPnjqnJ9THgSs.html",
+          "url_hash": "47a6fc24e9052c3a80f89a92a07dda2fbcc36d1ce97a15433a3244a9a63b241c",
+          "title": "Baby Girls Skirt,T-Shirt Jacket",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:38.214Z"
         }
       ]
     }
