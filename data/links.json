@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2079,
+      "next_id": 2080,
       "links": [
         {
           "id": 1,
@@ -58470,6 +58470,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:14.551Z"
+        },
+        {
+          "id": 2079,
+          "code": "2079",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/YHjQ8Aw4pl-sales-person",
+          "url_hash": "b7be18e08ea1a5a5177a7e01c86e453bced1033eefb821350802f7303b47a734",
+          "title": "Sales person",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:14.804Z"
         }
       ]
     }
