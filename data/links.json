@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7266,
+      "next_id": 7267,
       "links": [
         {
           "id": 1,
@@ -110340,6 +110340,16 @@
           "title": "Online Etax Vat Pension Schedule a Report",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:33.598Z"
+        },
+        {
+          "id": 7266,
+          "code": "7266",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/teaching-cvs/accounting-and-finance-cvIiqKayKOKGW4ZVhQuLxV9o.html",
+          "url_hash": "e74d4097354b9aee6ab43f68887fd8e912e1fc301697ca72ab2213a5b7f60e89",
+          "title": "Accounting and Finance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:34.059Z"
         }
       ]
     }
