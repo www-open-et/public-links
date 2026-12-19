@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4346,
+      "next_id": 4347,
       "links": [
         {
           "id": 1,
@@ -81140,6 +81140,16 @@
           "title": "Sales and Promotion",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:11.011Z"
+        },
+        {
+          "id": 4346,
+          "code": "4346",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/advertising-and-marketing-cvs/translation-7QULsisCmrEGLi9je97OTT1X.html",
+          "url_hash": "553d88794bbde4032b10af91ad442c1d0a5baab5794167172b0777b9a9b91cc9",
+          "title": "Translation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:11.297Z"
         }
       ]
     }
