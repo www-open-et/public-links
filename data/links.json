@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6467,
+      "next_id": 6468,
       "links": [
         {
           "id": 1,
@@ -102350,6 +102350,16 @@
           "title": "Building Elictrican",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:29.408Z"
+        },
+        {
+          "id": 6467,
+          "code": "6467",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/construction-and-skilled-trade-cvs/dargaceramic-workers-5QkdAIGWJW1M1ab0jz2zZMiB.html",
+          "url_hash": "d799022aa58f100f5d51e664c98d191a484ba10fd8f6a33ca84b6a8d4eee5736",
+          "title": "Dargaceramic Workers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:29.896Z"
         }
       ]
     }
