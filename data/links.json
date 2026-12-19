@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6536,
+      "next_id": 6537,
       "links": [
         {
           "id": 1,
@@ -103040,6 +103040,16 @@
           "title": "Yaho at Women's Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:59.700Z"
+        },
+        {
+          "id": 6536,
+          "code": "6536",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/jewellery-and-watches/yaho-birthday-gift-package-2txDIikdvREWCUO2fbdJkVd3.html",
+          "url_hash": "d87b6a779115fdfda859e59724fc11a2e7bd487df8f91475fdc1cf29d2a94d1f",
+          "title": "Yaho Birthday Gift Package",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:00.135Z"
         }
       ]
     }
