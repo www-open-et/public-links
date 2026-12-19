@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6444,
+      "next_id": 6445,
       "links": [
         {
           "id": 1,
@@ -102120,6 +102120,16 @@
           "title": "Fantastic W Tutor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:19.577Z"
+        },
+        {
+          "id": 6444,
+          "code": "6444",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/classes-and-courses/graphic-design-masterclass-learn-great-design-baalubate-daawenelode-lineke-enelekaalane-g4sIwMryE0COmZuAdsiRWxyg.html",
+          "url_hash": "d3e9fc2d09aa5debc281503ff79a2d90db05a82032402a39151a138db2ea9499",
+          "title": "Graphic Design Masterclass | Learn Great Design ባሉበት ዳውንሎድ ሊንክ እንልካለን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:20.054Z"
         }
       ]
     }
