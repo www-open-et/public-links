@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3165,
+      "next_id": 3166,
       "links": [
         {
           "id": 1,
@@ -69330,6 +69330,16 @@
           "title": "FCSP Officer, Education",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:56.186Z"
+        },
+        {
+          "id": 3165,
+          "code": "3165",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xjLIQuIsYp-materials-and-production-senior-planner",
+          "url_hash": "c45ed35347b6ce7c4ed6a98e3fcec4b72e3ed51b699806c11a8b727bafa3431f",
+          "title": "Senior Materials and Production Planner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:56.455Z"
         }
       ]
     }
