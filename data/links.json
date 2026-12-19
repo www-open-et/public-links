@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6685,
+      "next_id": 6686,
       "links": [
         {
           "id": 1,
@@ -104530,6 +104530,16 @@
           "title": "Land for Sale 1000 M2 CCD Real State Compound",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:14.780Z"
+        },
+        {
+          "id": 6685,
+          "code": "6685",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/oromia-finfinne/land-and-plots-for-sale/land-foundation-B3mZvcHoEUw3IhPnpNklA19m.html",
+          "url_hash": "7a6a499b4f2ff34a43d547553d230f503697bd81f7e8e55b836777cc7f775534",
+          "title": "Land Foundation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:15.232Z"
         }
       ]
     }
