@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4647,
+      "next_id": 4648,
       "links": [
         {
           "id": 1,
@@ -84150,6 +84150,16 @@
           "title": "Cleaning Services ማፅጃ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:55.563Z"
+        },
+        {
+          "id": 4647,
+          "code": "4647",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cleaning-services/ed-sofa-and-carpet-cleaning-xgmH5v0xwI7weqkU6sUmGoqo.html",
+          "url_hash": "db58505f9c25fd0db87ce1b998ce97851092438882ec411813869d82b721d9b2",
+          "title": "Ed Sofa and Carpet Cleaning",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:56.003Z"
         }
       ]
     }
