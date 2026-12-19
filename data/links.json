@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3840,
+      "next_id": 3841,
       "links": [
         {
           "id": 1,
@@ -76080,6 +76080,16 @@
           "title": "Homeone 55 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:21.500Z"
+        },
+        {
+          "id": 3840,
+          "code": "3840",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/ibox-tv-43-inch-1msKOz0fL0sNJ250G7kGCvI0.html",
+          "url_hash": "84bb29bc85e8f32395bfbb7f5a5569bc942d16170496c9fc6be021d71210d006",
+          "title": "* Ibox*Tv 43 Inch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:21.856Z"
         }
       ]
     }
