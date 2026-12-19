@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6078,
+      "next_id": 6079,
       "links": [
         {
           "id": 1,
@@ -98460,6 +98460,16 @@
           "title": "Telford Granite Coated Cookwares/Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:39.732Z"
+        },
+        {
+          "id": 6078,
+          "code": "6078",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/kitchen-and-dining/this-is-a-delisoga-qing-ping-guo-7-piece-glass-water-set-BOTcsRYS6bzxzw8T7dmrIaz.html",
+          "url_hash": "5545f63c19f2576b2af96597779b64c6376d85aaeedb27aad09257270e074d97",
+          "title": "This Is A Delisoga (Qing Ping Guo) 7-piece Glass Water Set.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:40.105Z"
         }
       ]
     }
