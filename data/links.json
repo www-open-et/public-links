@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7199,
+      "next_id": 7200,
       "links": [
         {
           "id": 1,
@@ -109670,6 +109670,16 @@
           "title": "Computer Repair ኮምፒውተር ጥገና",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:03.203Z"
+        },
+        {
+          "id": 7199,
+          "code": "7199",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/repair-services/fridge-washing-machine-maintenance-repair-3bWLw7I4QVjXOVJMPhun7FEm.html",
+          "url_hash": "bc9238f9ff1b88205bdf9100f94f51ed090e1a3b71ad0a0b47d230fff6b5aee5",
+          "title": "Fridge Washing Machine Maintenance Repair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:03.688Z"
         }
       ]
     }
