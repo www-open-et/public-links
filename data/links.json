@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7072,
+      "next_id": 7073,
       "links": [
         {
           "id": 1,
@@ -108400,6 +108400,16 @@
           "title": "Vacuum Flask Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:07.025Z"
+        },
+        {
+          "id": 7072,
+          "code": "7072",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-appliances/48-ltr-yahonawe-yatureke-merete-delta-baalasetobe-mini-oven-free-delivery-bl9Tpf4Hk17EoTwjHxaNmxB0.html",
+          "url_hash": "94e84c80b8ca75bd5ebbbe972c64b981c8dc9c69cd83e0fc307793ff4ef303d8",
+          "title": "48 LTR የሆነው የቱርክ ምርት Delta ባለስቶብ Mini Oven/ Free Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:07.459Z"
         }
       ]
     }
