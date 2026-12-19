@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4393,
+      "next_id": 4394,
       "links": [
         {
           "id": 1,
@@ -81610,6 +81610,16 @@
           "title": "Nike Navy Gym Bags",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:27.029Z"
+        },
+        {
+          "id": 4393,
+          "code": "4393",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/nike-x-gray-spacious-gym-bag-454WWwVRwcRXFZiI6k26HUaJ.html",
+          "url_hash": "3f31646016d55a12347fe48eb6504ffeb48b6a5545d9b2898d6981ac08bd5033",
+          "title": "Nike X Gray Spacious Gym Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:27.393Z"
         }
       ]
     }
