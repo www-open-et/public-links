@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 250,
+      "next_id": 251,
       "links": [
         {
           "id": 1,
@@ -40180,6 +40180,16 @@
           "title": "Director, Youth Development, Volunteers, and Members",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:10.105Z"
+        },
+        {
+          "id": 250,
+          "code": "0250",
+          "business": "yayehutmarket",
+          "url": "https://erp.redcrosseth.org/job-opening?opening=e0unfn957s",
+          "url_hash": "bd8cfe1759e22f7e0f69c2aa8f6bec9ecb0386816c12a4cc7a96bdcfa941135d",
+          "title": "Heavy Truck Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:10.245Z"
         }
       ]
     }
