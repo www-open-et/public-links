@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3392,
+      "next_id": 3393,
       "links": [
         {
           "id": 1,
@@ -71600,6 +71600,16 @@
           "title": "Principal Attorney (Credit Department)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:07.365Z"
+        },
+        {
+          "id": 3392,
+          "code": "3392",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/ZoqC7xjpENL3JdrP7",
+          "url_hash": "37ee24214cb6fb9c19258bc458869489e8a1f4d1251dbee343e6844e29cefafc",
+          "title": "Regional Sales Supervisor ( Buna Pen & Buna Plate)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:07.612Z"
         }
       ]
     }
