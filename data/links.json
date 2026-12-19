@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5534,
+      "next_id": 5535,
       "links": [
         {
           "id": 1,
@@ -93020,6 +93020,16 @@
           "title": "የመከራይ Rav4 መኪኖች አሉ ይደውሉ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:44.912Z"
+        },
+        {
+          "id": 5534,
+          "code": "5534",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/yamikaraaye-hyundai-creta-makinoce-alune-yedawelulene-5mWOVqu5Y7gkzb36bH3XULF6.html",
+          "url_hash": "0f9ccda4deddd3c1ab271b11a9098243087f7c53a21cf6d4e250fc419bc453b4",
+          "title": "የሚከራይ Hyundai Creta መኪኖች አሉን!, ይደውሉልን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:45.273Z"
         }
       ]
     }
