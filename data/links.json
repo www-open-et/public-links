@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 686,
+      "next_id": 687,
       "links": [
         {
           "id": 1,
@@ -44540,6 +44540,16 @@
           "title": "TimeX Trading P.L.C – 5 Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:25.134Z"
+        },
+        {
+          "id": 686,
+          "code": "0686",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/titan-industrial-trading-plc-5-job-vacancies-in-ethiopia-2026-949bbf30",
+          "url_hash": "578120c2dbb3cf9030bc55355c325b946c847143b1b8816ff6f40c37bb29997a",
+          "title": "Titan Industrial Trading PLC – 5 Job Vacancies in Ethiopia | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:25.311Z"
         }
       ]
     }
