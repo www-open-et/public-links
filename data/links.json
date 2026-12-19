@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7151,
+      "next_id": 7152,
       "links": [
         {
           "id": 1,
@@ -109190,6 +109190,16 @@
           "title": "ኖህ Figa ግቢ ካርታ ያለው ባለ 2መኝታ በ8.2ሚሊዮን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:40.995Z"
+        },
+        {
+          "id": 7151,
+          "code": "7151",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/new-builds/samite-compound-appartment-93LHjk9Wtspz8F4YJ49gZXMA.html",
+          "url_hash": "fc9382070952d73e42f9f4cd6c228f13bce9a35590516bc7e9055ddadc1fd948",
+          "title": "ሰሚት Compound Appartment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:41.399Z"
         }
       ]
     }
