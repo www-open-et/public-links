@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3739,
+      "next_id": 3740,
       "links": [
         {
           "id": 1,
@@ -75070,6 +75070,16 @@
           "title": "Youtube,Tiktok and Reels Video Ediitor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:51.139Z"
+        },
+        {
+          "id": 3739,
+          "code": "3739",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/power-equipments/kama-generator-310Cx3B9LyqLwBrzHJF1EAgC.html",
+          "url_hash": "fe1ae9dbafb196ef02b96d712e4e0adbd9e68858c8342783ffbeedd3fa3903cd",
+          "title": "Kama Generator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:51.478Z"
         }
       ]
     }
