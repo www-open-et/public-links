@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3117,
+      "next_id": 3118,
       "links": [
         {
           "id": 1,
@@ -68850,6 +68850,16 @@
           "title": "Supply and Procurement Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:42.730Z"
+        },
+        {
+          "id": 3117,
+          "code": "3117",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wZucURLUEb-accountant-sales-and-inventory-control",
+          "url_hash": "375b86c78d3e77989a3cc4fe4e5f1c94ef78e1fd934db561270f9e56944becf6",
+          "title": "Accountant – Sales and Inventory Control",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:43.026Z"
         }
       ]
     }
