@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 958,
+      "next_id": 959,
       "links": [
         {
           "id": 1,
@@ -47260,6 +47260,16 @@
           "title": "የጠርሙስ ቢራ ማቀዝቀዣዎች ( ) ገጠማና ጥገና ባለሙያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:15.663Z"
+        },
+        {
+          "id": 958,
+          "code": "0958",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5cvdFeUsiw-resource-mobilization-and-fundraising-manager",
+          "url_hash": "83933bad13bd2bbfa6aef01700e298764313112abe50adfa94ea836eb1bfcf39",
+          "title": "Resource Mobilization and Fundraising Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:15.835Z"
         }
       ]
     }
