@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 832,
+      "next_id": 833,
       "links": [
         {
           "id": 1,
@@ -46000,6 +46000,16 @@
           "title": "Customer Service Officer II Batu Branch (Ziway)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:51.780Z"
+        },
+        {
+          "id": 832,
+          "code": "0832",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2kSChMcfYy-junior-office-admin",
+          "url_hash": "9fc9222ce66e970f1d0ec9f0a376f210ada470e5f40d32037edec52babff7cbe",
+          "title": "Junior Office Admin",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:51.948Z"
         }
       ]
     }
