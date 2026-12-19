@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5800,
+      "next_id": 5801,
       "links": [
         {
           "id": 1,
@@ -95680,6 +95680,16 @@
           "title": "New C idea CM8500 Plus 512 GB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:35.662Z"
+        },
+        {
+          "id": 5800,
+          "code": "5800",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-c-idea-cm8800-plus-1-tb-rAGRPnnL3DNiK7TzMzKN11n4.html",
+          "url_hash": "fc51713d7166101a81e6b6ed487b892e25beaffcc057a3e5e125c47a43036cfa",
+          "title": "New C idea CM8800 Plus 1 TB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:36.122Z"
         }
       ]
     }
