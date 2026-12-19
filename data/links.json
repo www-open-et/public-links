@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2973,
+      "next_id": 2974,
       "links": [
         {
           "id": 1,
@@ -67410,6 +67410,16 @@
           "title": "Purchaser (Procurement Officer)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:02.635Z"
+        },
+        {
+          "id": 2973,
+          "code": "2973",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ssrg7efhs5-vendor-management-officer",
+          "url_hash": "3dfb4e61a9690898fe49515cd3bac2ca3f866fcfed140fc0388ce62a7e07676c",
+          "title": "Vendor Management Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:02.937Z"
         }
       ]
     }
