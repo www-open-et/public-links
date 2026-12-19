@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6661,
+      "next_id": 6662,
       "links": [
         {
           "id": 1,
@@ -104290,6 +104290,16 @@
           "title": "Kemei Km-1113 Professional Hair Clipper.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:01.183Z"
+        },
+        {
+          "id": 6661,
+          "code": "6661",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/tools-accessories/kemei-professional-hair-trimmer-uxoifavXthoDLJy3AUFxGKSQ.html",
+          "url_hash": "12cfda394e69e10129b09d077a113ea605dbd944e1b06273f99b1c98ca7d74b0",
+          "title": "Kemei Professional Hair Trimmer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:02.053Z"
         }
       ]
     }
