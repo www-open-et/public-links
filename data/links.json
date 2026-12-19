@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5407,
+      "next_id": 5408,
       "links": [
         {
           "id": 1,
@@ -91750,6 +91750,16 @@
           "title": "አደገኛ አጥረ በጥራት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:53.217Z"
+        },
+        {
+          "id": 5407,
+          "code": "5407",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/other-services/al-company-fkxhQQhWFlBRlbxdQWbhavxm.html",
+          "url_hash": "cd12ea0d2f24ce68497ca4a325b2282b3aacd680f564f77711cae791ce5d9399",
+          "title": "Al Company",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:53.616Z"
         }
       ]
     }
