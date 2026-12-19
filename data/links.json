@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4950,
+      "next_id": 4951,
       "links": [
         {
           "id": 1,
@@ -87180,6 +87180,16 @@
           "title": "HTC Ne19 Ai Translator Earbuds",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:47.222Z"
+        },
+        {
+          "id": 4950,
+          "code": "4950",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/iphone-earphone-dUMapikMpR69OTyw7PphtOdT.html",
+          "url_hash": "7dc11f12ed25a4f40b290de973301a352355ac8a122a4b5d0c0ce583b8fdc5d4",
+          "title": "iPhone Earphone",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:47.562Z"
         }
       ]
     }
