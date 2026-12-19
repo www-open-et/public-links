@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5379,
+      "next_id": 5380,
       "links": [
         {
           "id": 1,
@@ -91470,6 +91470,16 @@
           "title": "Lanbena Teeth Whitening",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:42.292Z"
+        },
+        {
+          "id": 5379,
+          "code": "5379",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/light-sterlizer-toothbrush-holder-and-cleaner-biNmVqpBeJFxHfKgNqYgGI3F.html",
+          "url_hash": "d36e3817194a7b630cb74ee2ca72d6a6fc2929336a05281e9e62881f81b484bc",
+          "title": "Light Sterlizer Toothbrush Holder and Cleaner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:42.649Z"
         }
       ]
     }
