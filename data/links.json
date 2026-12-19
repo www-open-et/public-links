@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5220,
+      "next_id": 5221,
       "links": [
         {
           "id": 1,
@@ -89880,6 +89880,16 @@
           "title": "Micolor 2in1 Pressed Powder Perlite",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:40.262Z"
+        },
+        {
+          "id": 5220,
+          "code": "5220",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/micolor-matte-foundation-mLFbUUkrDyyqQzy7wxG0ue9r.html",
+          "url_hash": "868cdaf01358a8e3a0540638c13a4f688d39e6afb32d374f7db75efe0340d249",
+          "title": "Micolor Matte Foundation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:40.620Z"
         }
       ]
     }
