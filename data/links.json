@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 452,
+      "next_id": 453,
       "links": [
         {
           "id": 1,
@@ -42200,6 +42200,16 @@
           "title": "Foreign Affairs Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:45.237Z"
+        },
+        {
+          "id": 452,
+          "code": "0452",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/french-arabic-language-speaking-customer-service-associate-7e8de400",
+          "url_hash": "a0bab226dbb52207840707dba723326c093cd68c06d3636738f8cb1acb21e7e3",
+          "title": "French & Arabic Language Speaking Customer Service Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:45.386Z"
         }
       ]
     }
