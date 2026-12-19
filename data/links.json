@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1199,
+      "next_id": 1200,
       "links": [
         {
           "id": 1,
@@ -49670,6 +49670,16 @@
           "title": "Senior Customer Relationship Officer (Senior CRM)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:02.346Z"
+        },
+        {
+          "id": 1199,
+          "code": "1199",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/BE3l4A4aMG-human-resources-department-manager",
+          "url_hash": "0db3eb5aaa3e6126faed99609fdfe5a3df199b867e1a2562326c104fb7f33499",
+          "title": "Human Resources Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:02.563Z"
         }
       ]
     }
