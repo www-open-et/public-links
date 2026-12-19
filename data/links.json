@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 253,
+      "next_id": 254,
       "links": [
         {
           "id": 1,
@@ -40210,6 +40210,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:10.537Z"
+        },
+        {
+          "id": 253,
+          "code": "0253",
+          "business": "yayehutmarket",
+          "url": "https://erp.yenehealth.com/jobs/yenehealth/senior-accountant-",
+          "url_hash": "e18793d16631d5132c6645503aacaac22a91e5ac807a8d45f62c62ace600b159",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:10.682Z"
         }
       ]
     }
