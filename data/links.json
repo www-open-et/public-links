@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7454,
+      "next_id": 7455,
       "links": [
         {
           "id": 1,
@@ -112220,6 +112220,16 @@
           "title": "Senior Special Advisor for Infection Prevention and Control (IPC)  Program",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:02.544Z"
+        },
+        {
+          "id": 7454,
+          "code": "7454",
+          "business": "yayehutmarket",
+          "url": "https://t.me/MoHCareerOpportu%E2%80%9D",
+          "url_hash": "485f0d2f551ca9ba0e60bb014df4b19a49ea37f24f9af4ecf9f2947ef0b740ed",
+          "title": "Special Advisor for Human Resources for Health",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:03.064Z"
         }
       ]
     }
