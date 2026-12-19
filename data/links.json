@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5998,
+      "next_id": 5999,
       "links": [
         {
           "id": 1,
@@ -97660,6 +97660,16 @@
           "title": "Casio 5 Set Cooke Ware",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:05.681Z"
+        },
+        {
+          "id": 5998,
+          "code": "5998",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/jewellery-and-watches/yaho-chocolate-flower-bracelet-gift-yLcr42RhT33ouayRbDdZoCIK.html",
+          "url_hash": "0ce1c03ea12d9139c71c1180a3816f12c025abeacb2915d2009bea848c957eb2",
+          "title": "Yaho Chocolate ,Flower Bracelet Gift",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:06.216Z"
         }
       ]
     }
