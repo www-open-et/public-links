@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4839,
+      "next_id": 4840,
       "links": [
         {
           "id": 1,
@@ -86070,6 +86070,16 @@
           "title": "U-Shaped Baby Toothbrush",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:05.313Z"
+        },
+        {
+          "id": 4839,
+          "code": "4839",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/decor-accessories/versatile-kitchen-sticker-silver-color-fwvch3ff46KKW5SQek6Rjq0m.html",
+          "url_hash": "d5336597b39ed0c416a318100d9a64ca388f6439bc2b2026b7059da5d984ca54",
+          "title": "Versatile Kitchen Sticker(Silver Color)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:05.646Z"
         }
       ]
     }
