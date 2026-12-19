@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6128,
+      "next_id": 6129,
       "links": [
         {
           "id": 1,
@@ -98960,6 +98960,16 @@
           "title": "Footbath Salt",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:00.851Z"
+        },
+        {
+          "id": 6128,
+          "code": "6128",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/birds/parrot-discount-jMrVxVwRzQqowCAHzYh6wEtm.html",
+          "url_hash": "9b71dc5e0c847a3b5859c85a50f671f13d28b3cf6d087fd004aa2344fe877e72",
+          "title": "Parrot Discount",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:01.234Z"
         }
       ]
     }
