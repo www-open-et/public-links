@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 904,
+      "next_id": 905,
       "links": [
         {
           "id": 1,
@@ -46720,6 +46720,16 @@
           "title": "EEA-IGA – Invitation to Bid: Indoor P2.5 LED Video Wall",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:05.289Z"
+        },
+        {
+          "id": 904,
+          "code": "0904",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4PwgsAOWHy-biology-teacher",
+          "url_hash": "3785d8744345d752ab7626ace1c84fc26e5efd61c5f54600311976f0acc7a91b",
+          "title": "Biology Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:05.458Z"
         }
       ]
     }
