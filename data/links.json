@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2252,
+      "next_id": 2253,
       "links": [
         {
           "id": 1,
@@ -60200,6 +60200,16 @@
           "title": "Feeder Calender Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:58.440Z"
+        },
+        {
+          "id": 2252,
+          "code": "2252",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/cR14M1uHIi-occupational-health-and-safety",
+          "url_hash": "4da97f20d45abf485ff27edf181eabe1c49d42bb04146c8384d06204427d3f33",
+          "title": "Occupational Health and Safety",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:58.694Z"
         }
       ]
     }
