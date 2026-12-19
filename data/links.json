@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4875,
+      "next_id": 4876,
       "links": [
         {
           "id": 1,
@@ -86430,6 +86430,16 @@
           "title": "Ramz Lattafa Silver Men's Perfume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:18.760Z"
+        },
+        {
+          "id": 4875,
+          "code": "4875",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/fragrance/rave-now-a-woody-aromatic-fragrance-for-men-by-lattafa-BsUyek7fKrM8m3m27ponFywN.html",
+          "url_hash": "98c541e6eda69818250ef2e3b010c3c0cebe4e27b4da0fd4436f61abb1c9bf15",
+          "title": "Rave Now, a Woody Aromatic Fragrance for Men by Lattafa.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:19.124Z"
         }
       ]
     }
