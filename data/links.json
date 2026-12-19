@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4149,
+      "next_id": 4150,
       "links": [
         {
           "id": 1,
@@ -79170,6 +79170,16 @@
           "title": "Moisture Meter እርጥበት መለኪያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:57.668Z"
+        },
+        {
+          "id": 4149,
+          "code": "4149",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/measuring-and-layout-tools/new-mastech-multimeter-orejenaale-maaseteece-maletimeetere-cyS3LhHB9Gwb9XaUQUggRWP5.html",
+          "url_hash": "fae75fe52ffc23e05ed0eb875ab0641ebcceb56b760b6fab433188f588002942",
+          "title": "New Mastech Multimeter ኦርጅናል ማስቴች መልቲሜትር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:58.018Z"
         }
       ]
     }
