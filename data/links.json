@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 60,
+      "next_id": 61,
       "links": [
         {
           "id": 1,
@@ -38280,6 +38280,16 @@
           "title": "Dashen Bank Job Vacancies 2026 – 4 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:40.357Z"
+        },
+        {
+          "id": 60,
+          "code": "0060",
+          "business": "yayehutmarket",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2121&company=dashenbank",
+          "url_hash": "498d4fcf8e5b1d109cdc66815111af45f8a2468df23daf0c7005ff0926614ff0",
+          "title": "Dashen Bank Job Vacancies 2026 – 3 Specialist Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:40.502Z"
         }
       ]
     }
