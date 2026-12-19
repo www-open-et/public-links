@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6653,
+      "next_id": 6654,
       "links": [
         {
           "id": 1,
@@ -104210,6 +104210,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:54.293Z"
+        },
+        {
+          "id": 6653,
+          "code": "6653",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/teaching-cvs/mathematics-teacher-cZNPGWQzVL2oUOowmoIGMX7K.html",
+          "url_hash": "be2c07b55877e981205b6dc6ecc6f69607131ce13f09cc0b9566e03e66d4d647",
+          "title": "Mathematics Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:55.050Z"
         }
       ]
     }
