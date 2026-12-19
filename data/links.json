@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2267,
+      "next_id": 2268,
       "links": [
         {
           "id": 1,
@@ -60350,6 +60350,16 @@
           "title": "File Clerks",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:02.161Z"
+        },
+        {
+          "id": 2267,
+          "code": "2267",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ckjRm741FZ-cashier",
+          "url_hash": "e7698a73a9994455600a6480fcad7bcc67cc52bf14b7fd15f8b07ee6b6b8a292",
+          "title": "Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:02.392Z"
         }
       ]
     }
