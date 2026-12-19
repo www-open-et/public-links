@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3155,
+      "next_id": 3156,
       "links": [
         {
           "id": 1,
@@ -69230,6 +69230,16 @@
           "title": "Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:53.413Z"
+        },
+        {
+          "id": 3155,
+          "code": "3155",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xZFjC2SwlI-research-fellow-in-economics-and-financing-of-food-systems-in-africa",
+          "url_hash": "438a0579681fdcbe7a2167d07d21fcd7c7c40285570ee50f66c67e10fabbb333",
+          "title": "Research Fellow in Economics and Financing of Food Systems in Africa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:53.664Z"
         }
       ]
     }
