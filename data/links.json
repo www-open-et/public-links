@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 774,
+      "next_id": 775,
       "links": [
         {
           "id": 1,
@@ -45420,6 +45420,16 @@
           "title": "Senior Accountant (Wholesale & Commercial Operations)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:41.084Z"
+        },
+        {
+          "id": 774,
+          "code": "0774",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/1CkocFiQkK-livestock-productivity-lead",
+          "url_hash": "9da03e873f89dc243bea9592697e91368331264890139428ee2eefd6df6433f6",
+          "title": "Livestock Productivity Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:41.247Z"
         }
       ]
     }
