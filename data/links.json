@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6364,
+      "next_id": 6365,
       "links": [
         {
           "id": 1,
@@ -101320,6 +101320,16 @@
           "title": "New Balance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:43.080Z"
+        },
+        {
+          "id": 6364,
+          "code": "6364",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/shoes/stylish-safety-shoe-finder-from-adane-safety-a-dYd5KWeB5cnkkDR32OBSCExF.html",
+          "url_hash": "93d15300f46cb415f6e2b1f7ed838640262120e4cb37d52646be2aa3fa29ce7e",
+          "title": "Stylish Safety Shoe Finder From Adane Safety 阿",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:43.577Z"
         }
       ]
     }
