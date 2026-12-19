@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4770,
+      "next_id": 4771,
       "links": [
         {
           "id": 1,
@@ -85380,6 +85380,16 @@
           "title": "New Laptop Apple MacBook Neo 2026 8GB SSD 256GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:39.714Z"
+        },
+        {
+          "id": 4770,
+          "code": "4770",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-asus-rog-zephyrus-g14-24gb-amd-ryzen-9-ssd-512gb-bszj6FVGmPCASWNsO58ATx22.html",
+          "url_hash": "8e6e79f3a257974e75ffb76508efe6d5b0074c1b0c5abccff1925285d7fa35e2",
+          "title": "New Laptop Asus ROG Zephyrus G14 24GB AMD Ryzen 9 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:40.043Z"
         }
       ]
     }
