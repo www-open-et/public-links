@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 238,
+      "next_id": 239,
       "links": [
         {
           "id": 1,
@@ -40060,6 +40060,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:08.246Z"
+        },
+        {
+          "id": 238,
+          "code": "0238",
+          "business": "yayehutmarket",
+          "url": "https://erp.origintechnologies.org/jobs/detail/after-sales-service-coordinator-1285",
+          "url_hash": "836cf78ff71af2574ec6b5aa8bf9ee5b7b174a35b03b75f7c478fa1c6a3d37ea",
+          "title": "After Sales Service Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:08.422Z"
         }
       ]
     }
