@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7464,
+      "next_id": 7465,
       "links": [
         {
           "id": 1,
@@ -112320,6 +112320,16 @@
           "title": "CONSULTANCY ANNOUNCEMENT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:07.230Z"
+        },
+        {
+          "id": 7464,
+          "code": "7464",
+          "business": "yayehutmarket",
+          "url": "https://t.me/edu_2112",
+          "url_hash": "7ef87c0114abf7edb5f97dfacc62a58db211757a9c38b3dcbb8e80542114755a",
+          "title": "Outdoor Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:07.711Z"
         }
       ]
     }
