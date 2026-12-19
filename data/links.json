@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1613,
+      "next_id": 1614,
       "links": [
         {
           "id": 1,
@@ -53810,6 +53810,16 @@
           "title": "Productive Use and Livelihood Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:32.646Z"
+        },
+        {
+          "id": 1613,
+          "code": "1613",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Lh81WfDq2o-branch-manager",
+          "url_hash": "9c70a11347103487928d3b243ab76909412ca190e39ca87d06ebd54c43225e0e",
+          "title": "Branch Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:32.850Z"
         }
       ]
     }
