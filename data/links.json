@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 394,
+      "next_id": 395,
       "links": [
         {
           "id": 1,
@@ -41620,6 +41620,16 @@
           "title": "Driver III Vacancy at Siinqee Bank – Multiple Locations",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:34.169Z"
+        },
+        {
+          "id": 394,
+          "code": "0394",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/economic-affairs-intern-925ecc3c",
+          "url_hash": "05b2f892cb7b4d72a13d74a416305488dcb7ed54695dd76c13aa3b09c15c66a8",
+          "title": "Economic Affairs Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:34.383Z"
         }
       ]
     }
