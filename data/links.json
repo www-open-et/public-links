@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3729,
+      "next_id": 3730,
       "links": [
         {
           "id": 1,
@@ -74970,6 +74970,16 @@
           "title": "Voice Over",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:48.166Z"
+        },
+        {
+          "id": 3729,
+          "code": "3729",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/personal-mobility/bicycle-are-here-for-your-kids-iEv72puU2cFiVxXezpM9xmIS.html",
+          "url_hash": "f681236b16b9146804c0d17c0332867cf1516d64bfd85e8d3c95cebb56b9de25",
+          "title": "Bicycle Are Here for Your Kids",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:48.446Z"
         }
       ]
     }
