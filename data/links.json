@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3773,
+      "next_id": 3774,
       "links": [
         {
           "id": 1,
@@ -75410,6 +75410,16 @@
           "title": "Massage Bed ( የማሳጅ አልጋ )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:01.414Z"
+        },
+        {
+          "id": 3773,
+          "code": "3773",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/salon-equipment/pedicure-cink-yaegere-mazafezafiyaa-xngz7n82PGOzq4MCVSQ7aVZs.html",
+          "url_hash": "190715e6c65dd664f382417e1ad680e89492ecf0ff6a8aba2ce304da6a1b1344",
+          "title": "Pedicure Cink (የእግር መዘፍዘፊያ)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:01.738Z"
         }
       ]
     }
