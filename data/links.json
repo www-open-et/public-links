@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1430,
+      "next_id": 1431,
       "links": [
         {
           "id": 1,
@@ -51980,6 +51980,16 @@
           "title": "Light Vehicle Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:49.093Z"
+        },
+        {
+          "id": 1430,
+          "code": "1430",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/HRVor94p38-receptionist-and-cashier",
+          "url_hash": "c96c369b81a8edaac2f558cdfdf514c66a9058cf208a234d99e5b7bba10dbe40",
+          "title": "Receptionist and cashier.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:49.304Z"
         }
       ]
     }
