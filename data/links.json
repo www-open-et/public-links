@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1377,
+      "next_id": 1378,
       "links": [
         {
           "id": 1,
@@ -51450,6 +51450,16 @@
           "title": "Terms of Reference:  Consultancy Services for the Amharic Translation of NI's Safeguarding Policy an",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:37.928Z"
+        },
+        {
+          "id": 1377,
+          "code": "1377",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/G3iO8tnfZU-front-desk-service-reception",
+          "url_hash": "1760b81e19fa18472d4037fa4268c0997ebaaed9d53df300785b954fd5dbf3ab",
+          "title": "Front Desk (Service Reception)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:38.123Z"
         }
       ]
     }
