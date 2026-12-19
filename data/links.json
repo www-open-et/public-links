@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2217,
+      "next_id": 2218,
       "links": [
         {
           "id": 1,
@@ -59850,6 +59850,16 @@
           "title": "FINANCE AND HR MANAGER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:50.083Z"
+        },
+        {
+          "id": 2217,
+          "code": "2217",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/bVXsc8DN6Z-site-engineer-building-construction",
+          "url_hash": "70602c1576b4ad7c95481515c615668055d7260d4a4cbf56a91d77cf30d8e0cd",
+          "title": "Site Engineer – Building Construction",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:50.348Z"
         }
       ]
     }
