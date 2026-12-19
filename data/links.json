@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5182,
+      "next_id": 5183,
       "links": [
         {
           "id": 1,
@@ -89500,6 +89500,16 @@
           "title": "ሳሚት አትሌቶች መንደር 500 ካሬ ባዶ ቦታ ይሸምቱ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:25.671Z"
+        },
+        {
+          "id": 5182,
+          "code": "5182",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/vacant-space-for-sale-5ISgadNt2XwiMjsgdTAksQfn.html",
+          "url_hash": "83e8724bd148f694546416bea411306c9c7c489e5d37aebffbe6e1142a41522d",
+          "title": "Vacant Space for Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:26.165Z"
         }
       ]
     }
