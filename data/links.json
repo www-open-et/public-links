@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3911,
+      "next_id": 3912,
       "links": [
         {
           "id": 1,
@@ -76790,6 +76790,16 @@
           "title": "XCMG Excavator for Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:43.041Z"
+        },
+        {
+          "id": 3911,
+          "code": "3911",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/houses-apartments-for-sale/4bdrm-house-in-qaaliti-akaky-kaliti-for-sale-chST7F7HKz23v5THg03FVz6E.html",
+          "url_hash": "14e0a74f592f0a527183e0b5220ab0bacd3f189c981a5235e5769bc98fa70d9e",
+          "title": "4bdrm House in ቃሊቲ, Akaky Kaliti for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:43.342Z"
         }
       ]
     }
