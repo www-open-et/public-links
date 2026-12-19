@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6356,
+      "next_id": 6357,
       "links": [
         {
           "id": 1,
@@ -101240,6 +101240,16 @@
           "title": "Electrical,Fuel Machinery Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:39.558Z"
+        },
+        {
+          "id": 6356,
+          "code": "6356",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/safety-equipment/double-filter-mask-xtS7SYuZq8jRtXcmWcHbLOcf.html",
+          "url_hash": "1767fd1b0e25d3a8e4982b56ded1bbd931a581979b503e4616ac708ae89643ab",
+          "title": "Double Filter Mask",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:40.039Z"
         }
       ]
     }
