@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3292,
+      "next_id": 3293,
       "links": [
         {
           "id": 1,
@@ -70600,6 +70600,16 @@
           "title": "NURSING ACTIVITY MANAGER OUTREACH-KOREM",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:39.542Z"
+        },
+        {
+          "id": 3292,
+          "code": "3292",
+          "business": "yayehutmarket",
+          "url": "https://forms.cloud.microsoft/r/27gtVRHYvY",
+          "url_hash": "42af18febd9f94a142b71d9f6e5265ba093717531686420dc7d84b8e20be2ea6",
+          "title": "HR Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:39.794Z"
         }
       ]
     }
