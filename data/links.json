@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4687,
+      "next_id": 4688,
       "links": [
         {
           "id": 1,
@@ -84550,6 +84550,16 @@
           "title": "Spiderman Costume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:09.550Z"
+        },
+        {
+          "id": 4687,
+          "code": "4687",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/textile-waste-cJOFPdTMUqCMqhNdpcq7cv57.html",
+          "url_hash": "576de98fd5bbc151ee2efb0a0fb0fee34f5ebcddd14c812e7b3dad5f34bfba6f",
+          "title": "Textile Waste",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:09.942Z"
         }
       ]
     }
