@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6674,
+      "next_id": 6675,
       "links": [
         {
           "id": 1,
@@ -104420,6 +104420,16 @@
           "title": "Zemen Banks Share",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:10.043Z"
+        },
+        {
+          "id": 6674,
+          "code": "6674",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/north-wollo/photography-and-video-services/for-videography-and-video-editing-service-yWa1Urgd0wU1Fn6JRHrCuYyV.html",
+          "url_hash": "b7e3c9307a8757d845c0fee53367f452d74c89c8c801d60e94db7d28b91616c2",
+          "title": "For Videography and Video Editing Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:10.495Z"
         }
       ]
     }
