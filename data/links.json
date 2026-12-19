@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4517,
+      "next_id": 4518,
       "links": [
         {
           "id": 1,
@@ -82850,6 +82850,16 @@
           "title": "Hyundai I10 2013 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:08.013Z"
+        },
+        {
+          "id": 4517,
+          "code": "4517",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/hyundai-tucson-2023-ksMGmAMFlwbWcj5PAFWq80CJ.html",
+          "url_hash": "f85526a46f621959055f0d7f76325a9984eeeced4b44a754e86d073d4775c184",
+          "title": "Hyundai Tucson 2023",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:08.362Z"
         }
       ]
     }
