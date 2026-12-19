@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6144,
+      "next_id": 6145,
       "links": [
         {
           "id": 1,
@@ -99120,6 +99120,16 @@
           "title": "የመኪና ሹፌር የምትፈልጉ አለው",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:07.611Z"
+        },
+        {
+          "id": 6144,
+          "code": "6144",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/fragrance/creed-aventus-perfume-fGD6tYkQ2RrEWFKEU4ynwHK0.html",
+          "url_hash": "fd45b5dedd8c7f34b35bbd768958838b933047cd433390d79afe9f4e209c4a69",
+          "title": "Creed Aventus Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:08.007Z"
         }
       ]
     }
