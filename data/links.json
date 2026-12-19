@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4780,
+      "next_id": 4781,
       "links": [
         {
           "id": 1,
@@ -85480,6 +85480,16 @@
           "title": "New Laptop HP 16GB AMD Ryzen 5 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:43.342Z"
+        },
+        {
+          "id": 4780,
+          "code": "4780",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-elitebook-840-10-16gb-intel-core-i7-ssd-512gb-5gCiQJQTfeZnbjkRMs8CjcO5.html",
+          "url_hash": "1a3e2fd6447fc62f61a5e2b14548664f66a08dc0677b4e7348abb66e05ccaca2",
+          "title": "New Laptop HP EliteBook 840 10 16GB Intel Core i7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:43.667Z"
         }
       ]
     }
