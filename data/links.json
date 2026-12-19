@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6982,
+      "next_id": 6983,
       "links": [
         {
           "id": 1,
@@ -107500,6 +107500,16 @@
           "title": "Modern Bed",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:27.211Z"
+        },
+        {
+          "id": 6982,
+          "code": "6982",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/modern-chest-drawers-cC3KK7yEE4Se3eABgLg9cvlp.html",
+          "url_hash": "0736f9777523cf33151d4d451434139988b8ff35af8b5c2a1e26d8fab5f5aac8",
+          "title": "Modern Chest Drawers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:27.694Z"
         }
       ]
     }
