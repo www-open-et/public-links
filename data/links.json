@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 96,
+      "next_id": 97,
       "links": [
         {
           "id": 1,
@@ -38640,6 +38640,16 @@
           "title": "FCSP OFFICER, Economic Empowerment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:45.610Z"
+        },
+        {
+          "id": 96,
+          "code": "0096",
+          "business": "yayehutmarket",
+          "url": "https://careers-sos-kd.icims.com/jobs/3292/srhr-officer/job",
+          "url_hash": "d4d7b00ec9345272dfb20c73c80153bb51cacce2412c771e43c7e77d5e02ebc9",
+          "title": "Sexual and Reproductive Health and Right (SRHR) Project Officer(Jimma)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:45.783Z"
         }
       ]
     }
