@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5223,
+      "next_id": 5224,
       "links": [
         {
           "id": 1,
@@ -89910,6 +89910,16 @@
           "title": "Nyx Matte Finish and Dewy Finish",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:41.324Z"
+        },
+        {
+          "id": 5223,
+          "code": "5223",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/nyx-professional-makeup-fat-oil-lip-drip-glosses-w2SysyHkHKA2IZPWyghhqP9j.html",
+          "url_hash": "8134a98268e508b5e938dce3b9f33c011c1a26549bf893e8358dc205b5b46511",
+          "title": "Nyx Professional Makeup Fat Oil Lip Drip Glosses",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:41.670Z"
         }
       ]
     }
