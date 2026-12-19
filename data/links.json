@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4398,
+      "next_id": 4399,
       "links": [
         {
           "id": 1,
@@ -81660,6 +81660,16 @@
           "title": "School Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:28.655Z"
+        },
+        {
+          "id": 4398,
+          "code": "4398",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/shein-order-BaBW2pYqIT5ITwbVYLuUQmV3.html",
+          "url_hash": "9bb48cf26ca95033a84ad5a3fd27882f20baecb57abb70a86ba418ed3404ed31",
+          "title": "Shein Order",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:28.961Z"
         }
       ]
     }
