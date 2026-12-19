@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3475,
+      "next_id": 3476,
       "links": [
         {
           "id": 1,
@@ -72430,6 +72430,16 @@
           "title": "Human Rights Officer, Disabilities and Older Person Rights",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:31.248Z"
+        },
+        {
+          "id": 3475,
+          "code": "3475",
+          "business": "yayehutmarket",
+          "url": "https://hris.ehrc.org/Vacancies/VacancyDetails/30e6e314-8c55-45bf-9588-4e5dbf26a128",
+          "url_hash": "d3e75ab6b3438b83a4c19600102a51fd118621c23904536b52e8789959f93259",
+          "title": "Senior Human Rights Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:31.518Z"
         }
       ]
     }
