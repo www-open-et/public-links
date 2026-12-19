@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 809,
+      "next_id": 810,
       "links": [
         {
           "id": 1,
@@ -45770,6 +45770,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:47.537Z"
+        },
+        {
+          "id": 809,
+          "code": "0809",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2BWb0IZyZR-program-director",
+          "url_hash": "b1e1dec94bb1f599de1f06b7e0fdb7962640f4d7d3713a11ddca87bf7bc493c3",
+          "title": "PROGRAM DIRECTOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:47.706Z"
         }
       ]
     }
