@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5904,
+      "next_id": 5905,
       "links": [
         {
           "id": 1,
@@ -96720,6 +96720,16 @@
           "title": "Pozzer Hercules 2 Smart Tv Box | Make Your Tv Smart",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:26.204Z"
+        },
+        {
+          "id": 5904,
+          "code": "5904",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/pozzer-hercules-android-tv-box-smart-tv-box-oNZJJGURVJZgX0iRQNwPSfd5.html",
+          "url_hash": "cdcac1686ad3f4f663f5d5dd8ceb148bcc15fba84cdf1d99c428657118216c71",
+          "title": "Pozzer Hercules Android Tv Box (Smart Tv Box)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:26.687Z"
         }
       ]
     }
