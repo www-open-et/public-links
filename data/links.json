@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4459,
+      "next_id": 4460,
       "links": [
         {
           "id": 1,
@@ -82270,6 +82270,16 @@
           "title": "Interior Design and Finishing Work",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:48.749Z"
+        },
+        {
+          "id": 4459,
+          "code": "4459",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/building-and-trades-services/metal-and-aluminum-work-pQhvkZrxbe3XLkniE8SS75KN.html",
+          "url_hash": "36de99839146670f8537c76305f4970961e5bb4b3d48961bbfc7b3ee2008bc36",
+          "title": "Metal and Aluminum Work",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:49.055Z"
         }
       ]
     }
