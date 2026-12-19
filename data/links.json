@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2599,
+      "next_id": 2600,
       "links": [
         {
           "id": 1,
@@ -63670,6 +63670,16 @@
           "title": "Equipment Maintenance officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:23.666Z"
+        },
+        {
+          "id": 2599,
+          "code": "2599",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/kODs2Fhqy6-production-division-head-steel-melting-plant",
+          "url_hash": "78eaa8d98440b1727ef424314ff6e689083ec66dad82fcc5b13372d36149bb4c",
+          "title": "Production Division Head – Steel Melting Plant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:23.944Z"
         }
       ]
     }
