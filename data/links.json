@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6453,
+      "next_id": 6454,
       "links": [
         {
           "id": 1,
@@ -102210,6 +102210,16 @@
           "title": "Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:23.527Z"
+        },
+        {
+          "id": 6453,
+          "code": "6453",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/clerical-and-administrative-jobs/secretary-administrative-manager-tC2rTcf5XZwSCvmf3LfgKYAX.html",
+          "url_hash": "03d858654fe910aee24ab4dbd3c63224485cae88fd49da6e27879b71b132c58d",
+          "title": "Secretary Administrative Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:23.960Z"
         }
       ]
     }
