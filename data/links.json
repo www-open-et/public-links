@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7388,
+      "next_id": 7389,
       "links": [
         {
           "id": 1,
@@ -111560,6 +111560,16 @@
           "title": "Senior Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:30.288Z"
+        },
+        {
+          "id": 7388,
+          "code": "7388",
+          "business": "yayehutmarket",
+          "url": "https://oas.reachet.org.et/job-application?uuid=3ad289d9-7150-46a5-b4d0-cfb86e14010b",
+          "url_hash": "5cb65b454c6cf38e60d2468b45b24ba0920f5ca999fdd2bfccff9bfb3fe74444",
+          "title": "Urban TB Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:30.785Z"
         }
       ]
     }
