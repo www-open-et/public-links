@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4424,
+      "next_id": 4425,
       "links": [
         {
           "id": 1,
@@ -81920,6 +81920,16 @@
           "title": "Original DXN Aloe.V Aqua Gel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:37.106Z"
+        },
+        {
+          "id": 4424,
+          "code": "4424",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/original-dxn-massage-oil-BSlRLbmVa0zjeFDUOUCYQhPu.html",
+          "url_hash": "74859cb8403df2e1f6ec19986218628d89d77d238d2d2cd7a224be9314135d56",
+          "title": "Original Dxn Massage Oil",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:37.475Z"
         }
       ]
     }
