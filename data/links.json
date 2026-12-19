@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1296,
+      "next_id": 1297,
       "links": [
         {
           "id": 1,
@@ -50640,6 +50640,16 @@
           "title": "Head of Risk and Compliance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:21.404Z"
+        },
+        {
+          "id": 1296,
+          "code": "1296",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/DvwWVUaBpk-tax-compliance-accountant",
+          "url_hash": "78112ae9327b0e26fade378658227f729bc6c5b1a98007f2f5e18dcf01d793f3",
+          "title": "Tax compliance Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:21.585Z"
         }
       ]
     }
