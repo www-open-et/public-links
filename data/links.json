@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7092,
+      "next_id": 7093,
       "links": [
         {
           "id": 1,
@@ -108600,6 +108600,16 @@
           "title": "Land for Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:15.384Z"
+        },
+        {
+          "id": 7092,
+          "code": "7092",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/land-and-plots-for-sale/prime-2-000-m2-land-for-sale-excellent-mixed-use-opportunity-wnr1XumBbv3HPP5a6rvp1NUK.html",
+          "url_hash": "bc63a670efa20722000e172ed9f53e7b3085a5333ad41ec948ae382e3ddfd4a1",
+          "title": "Prime 2,000 M2 Land for Sale | Excellent Mixed-Use Opportunity",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:15.777Z"
         }
       ]
     }
