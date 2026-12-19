@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4977,
+      "next_id": 4978,
       "links": [
         {
           "id": 1,
@@ -87450,6 +87450,16 @@
           "title": "Soundcore R50i",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:57.447Z"
+        },
+        {
+          "id": 4977,
+          "code": "4977",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/soundcore-r50i-true-wireless-earbuds-spGxkUjAwrrI3Py4zpftxBlc.html",
+          "url_hash": "e4d5b238899656094cd7fecb2dcc6bc63a6d8efd1be4d93e52b7e244405127c7",
+          "title": "Soundcore R50i True Wireless Earbuds",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:57.824Z"
         }
       ]
     }
