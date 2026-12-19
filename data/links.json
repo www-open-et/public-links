@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2785,
+      "next_id": 2786,
       "links": [
         {
           "id": 1,
@@ -65530,6 +65530,16 @@
           "title": "Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:10.382Z"
+        },
+        {
+          "id": 2785,
+          "code": "2785",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/onCauC8cKl-call-for-tender-annual-auditing-services-for-nabu-ethiopia",
+          "url_hash": "673b831134c2a109c8f3b6b04cb01f744abf3bf671ab38a26242ea776098ac4e",
+          "title": "Call for Tender  Annual Auditing Services for NABU Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:10.648Z"
         }
       ]
     }
