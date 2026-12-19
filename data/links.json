@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6462,
+      "next_id": 6463,
       "links": [
         {
           "id": 1,
@@ -102300,6 +102300,16 @@
           "title": "Mobile Application Development",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:27.351Z"
+        },
+        {
+          "id": 6462,
+          "code": "6462",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/computer-and-it-services/website-creation-service-weebesaayete-fatharaa-agalegelote-8M80kKTKMZIQHHZ0xGswBjck.html",
+          "url_hash": "940c7f09600a99f02ca8d60c8187dd4df470c6bc0ffba163063ba6213bc656a1",
+          "title": "Website Creation Service | ዌብሳይት ፈጠራ አገልግሎት",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:27.786Z"
         }
       ]
     }
