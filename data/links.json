@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1608,
+      "next_id": 1609,
       "links": [
         {
           "id": 1,
@@ -53760,6 +53760,16 @@
           "title": "Project Administration Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:31.589Z"
+        },
+        {
+          "id": 1608,
+          "code": "1608",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Lbbhm9nXKC-plant-manager",
+          "url_hash": "bb86b72aca1f7f83819f7cc597ce16cce25976636359f1804787db9bfd6daa1e",
+          "title": "Plant Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:31.785Z"
         }
       ]
     }
