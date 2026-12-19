@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4437,
+      "next_id": 4438,
       "links": [
         {
           "id": 1,
@@ -82050,6 +82050,16 @@
           "title": "Japanese Bugeyes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:41.560Z"
+        },
+        {
+          "id": 4437,
+          "code": "4437",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/birds/kokitill-parrots-both-6nZvsg9aihJKzGX1ucVO8rRp.html",
+          "url_hash": "6aea8e902042151004b577dd80621ac88d0b0b85965305386cbd019deb9283db",
+          "title": "Kokitill Parrots Both",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:41.882Z"
         }
       ]
     }
