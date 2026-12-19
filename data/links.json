@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 691,
+      "next_id": 692,
       "links": [
         {
           "id": 1,
@@ -44590,6 +44590,16 @@
           "title": "Transport Bus Captain I and II Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:26.097Z"
+        },
+        {
+          "id": 691,
+          "code": "0691",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/transsion-manufacturing-plc-2-job-vacancies-in-ethiopia-cd4cfb1d",
+          "url_hash": "137420ccddbe0a85a3214375aab89ad200d371d4889fa24656d8fe6bd7daa4f2",
+          "title": "Transsion Manufacturing PLC – 2 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:26.288Z"
         }
       ]
     }
