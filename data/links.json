@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6123,
+      "next_id": 6124,
       "links": [
         {
           "id": 1,
@@ -98910,6 +98910,16 @@
           "title": "Philips Aqua Touch Shaver 1000 Wet or Dry Electric Shaver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:58.667Z"
+        },
+        {
+          "id": 6123,
+          "code": "6123",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/tv-dvd-equipment/counter-display-hEZuHYBjXVp6woHCWVjjRj8Y.html",
+          "url_hash": "b45ef82e830b06c9e330b8cd93c244fd6f0ea671d6383ddb965c054cf59b2e3f",
+          "title": "Counter Display",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:59.164Z"
         }
       ]
     }
