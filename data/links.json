@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1408,
+      "next_id": 1409,
       "links": [
         {
           "id": 1,
@@ -51760,6 +51760,16 @@
           "title": "Head of Investment and Advisory",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:44.482Z"
+        },
+        {
+          "id": 1408,
+          "code": "1408",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/GvLeikb6XK-cost-accountant",
+          "url_hash": "bf468a8562dcecc4b945bca99211c5e072830f0ac315ce79472e8413fe22381e",
+          "title": "Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:44.693Z"
         }
       ]
     }
