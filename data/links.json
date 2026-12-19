@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6904,
+      "next_id": 6905,
       "links": [
         {
           "id": 1,
@@ -106720,6 +106720,16 @@
           "title": "Arsenal Home Kit 1992/93",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:53.204Z"
+        },
+        {
+          "id": 6904,
+          "code": "6904",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/clothing/arsenal-premier-league-jerseys-CT2DFuNNf31hyC4Lc78RcMS.html",
+          "url_hash": "635fb0ab6604e2eb961ca07716c8e63d36b09bbb5f08385a77989b585f32b48f",
+          "title": "Arsenal Premier League Jerseys",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:53.623Z"
         }
       ]
     }
