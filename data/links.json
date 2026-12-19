@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 43,
+      "next_id": 44,
       "links": [
         {
           "id": 1,
@@ -38110,6 +38110,16 @@
           "title": "Machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:38.009Z"
+        },
+        {
+          "id": 43,
+          "code": "0043",
+          "business": "yayehutmarket",
+          "url": "https://bit.ly/4BGLdQN",
+          "url_hash": "4a4837f8756f54b0a74a51704fbd4b0e774508e33991b0b7997e26e3b61a5ea4",
+          "title": "Senior Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:38.155Z"
         }
       ]
     }
