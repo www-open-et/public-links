@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3915,
+      "next_id": 3916,
       "links": [
         {
           "id": 1,
@@ -76830,6 +76830,16 @@
           "title": "Yaho Jewelry Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:44.170Z"
+        },
+        {
+          "id": 3915,
+          "code": "3915",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/land-and-plots-for-sale/bacharataa-yatagazaa-yalize-mareete-sheyaache-p6ZBAQ5uqGx0Cp1JISiKTxTc.html",
+          "url_hash": "950a387386dbb076a5b4c6c6684e2388ca7eecda2166c4796f6ec165f70d5ca1",
+          "title": "በጨረታ የተገዛ የሊዝ መሬት ሽያጭ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:44.457Z"
         }
       ]
     }
