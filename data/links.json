@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 771,
+      "next_id": 772,
       "links": [
         {
           "id": 1,
@@ -45390,6 +45390,16 @@
           "title": "Social Media Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:40.598Z"
+        },
+        {
+          "id": 771,
+          "code": "0771",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/18kbYSqrSA-cashier",
+          "url_hash": "f2b9ba0f49ee917a8c6824299cf6e05b111f9dc2153f6c354ebf2027b79c6123",
+          "title": "Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:40.758Z"
         }
       ]
     }
