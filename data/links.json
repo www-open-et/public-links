@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4628,
+      "next_id": 4629,
       "links": [
         {
           "id": 1,
@@ -83960,6 +83960,16 @@
           "title": "High Quality Baby Clothes Storage Wardrobe",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:48.536Z"
+        },
+        {
+          "id": 4628,
+          "code": "4628",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-furniture/kids-learning-green-board-tUpd1GZjkSYSRb5syjvftGw1.html",
+          "url_hash": "2de202e1d2adbb3735ae755b3d192fd0adca711f49f81587e3007b736575f55c",
+          "title": "Kids Learning Green Board",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:48.943Z"
         }
       ]
     }
