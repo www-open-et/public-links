@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7162,
+      "next_id": 7163,
       "links": [
         {
           "id": 1,
@@ -109300,6 +109300,16 @@
           "title": "Housekeeper or Cooking",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:46.007Z"
+        },
+        {
+          "id": 7162,
+          "code": "7162",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/other-cvs/looking-for-sales-women-45BCUDltr4iZ2BIVjdnZn79X.html",
+          "url_hash": "dc3f85a24a5395d2547da1a304bb9bce294c471523480297cda3589e7e2eaa16",
+          "title": "Looking for Sales Women",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:46.439Z"
         }
       ]
     }
