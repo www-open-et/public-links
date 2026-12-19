@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5011,
+      "next_id": 5012,
       "links": [
         {
           "id": 1,
@@ -87790,6 +87790,16 @@
           "title": "Al Fakhr Vape 40000 Puff With All Flavors on Hand",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:10.483Z"
+        },
+        {
+          "id": 5011,
+          "code": "5011",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hookah-and-vaporizers/elfbar-ice-king-30-000-puffs-s42DacfC1X9V506cIjkw6eBl.html",
+          "url_hash": "c24988d19d192ed390e2af9f249967e1f864cb817a2d7b02e2b316e6fbf1e508",
+          "title": "Elfbar Ice King 30,000 Puffs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:10.895Z"
         }
       ]
     }
