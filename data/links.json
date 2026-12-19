@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6250,
+      "next_id": 6251,
       "links": [
         {
           "id": 1,
@@ -100180,6 +100180,16 @@
           "title": "Byd Song Plus Front Bumper (የፊት ፓራወልት )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:52.515Z"
+        },
+        {
+          "id": 6250,
+          "code": "6250",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/byd-song-plus-head-lamp-led-BpXRY0NHPsCleZWXgW4P4qyG.html",
+          "url_hash": "8cf759b61e858f0caf10796f794f074a61ab39beb02498d4177c76f630b45ea9",
+          "title": "Byd Song Plus Head Lamp(Led)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:52.981Z"
         }
       ]
     }
