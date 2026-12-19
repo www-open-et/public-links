@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6840,
+      "next_id": 6841,
       "links": [
         {
           "id": 1,
@@ -106080,6 +106080,16 @@
           "title": "Jz Battery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:23.511Z"
+        },
+        {
+          "id": 6840,
+          "code": "6840",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/car-parts-and-accessories/koreana-battery-CpdM5BLCOJlBLOU2lCWIJ0Gm.html",
+          "url_hash": "4b7cd29f05257ed2ba190557fa643d4053cdde2589a5a31869ce87810332f88a",
+          "title": "Koreana Battery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:24.017Z"
         }
       ]
     }
