@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3307,
+      "next_id": 3308,
       "links": [
         {
           "id": 1,
@@ -70750,6 +70750,16 @@
           "title": "Senior Project Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:43.686Z"
+        },
+        {
+          "id": 3307,
+          "code": "3307",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/1jHt532kJUi9pFw3A",
+          "url_hash": "7c21d80694f401c5f8988773eec47c3a3834f9970c98bffda95d13f00c6e876b",
+          "title": "Senior Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:43.956Z"
         }
       ]
     }
