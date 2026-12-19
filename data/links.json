@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7480,
+      "next_id": 7481,
       "links": [
         {
           "id": 1,
@@ -112480,6 +112480,16 @@
           "title": "Livelihood Project Officer - 2 positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:14.727Z"
+        },
+        {
+          "id": 7480,
+          "code": "7480",
+          "business": "yayehutmarket",
+          "url": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/details/Natural-Resource-Officer_JR00006092",
+          "url_hash": "fd98d1c85825832bd132226f003290ff23924d72b9784fa49d727d7f4ba33ad0",
+          "title": "Natural Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:15.186Z"
         }
       ]
     }
