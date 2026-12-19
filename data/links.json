@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3375,
+      "next_id": 3376,
       "links": [
         {
           "id": 1,
@@ -71430,6 +71430,16 @@
           "title": "Junior Environmental, Hygiene, Health and Safety (EHHS) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:02.722Z"
+        },
+        {
+          "id": 3375,
+          "code": "3375",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/UZrBJmKTyXskYasb9",
+          "url_hash": "5aa76de0bba6fb430cb6a95226874f311ac5ceb5e90ba2d17d87513bb3f67f9e",
+          "title": "WASH Program Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:02.990Z"
         }
       ]
     }
