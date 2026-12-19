@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7159,
+      "next_id": 7160,
       "links": [
         {
           "id": 1,
@@ -109270,6 +109270,16 @@
           "title": "Sonic Electrical Toothbrush",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:44.531Z"
+        },
+        {
+          "id": 7159,
+          "code": "7159",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/oral-care/water-dental-floss-grz4mbmL8Wxaet4UfEsbPvpQ.html",
+          "url_hash": "48cc2955d2316548c86be8bf6cd801a2db969c150f667b684d0a5441c46c389e",
+          "title": "Water Dental Floss",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:45.018Z"
         }
       ]
     }
