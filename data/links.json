@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3794,
+      "next_id": 3795,
       "links": [
         {
           "id": 1,
@@ -75620,6 +75620,16 @@
           "title": "Led Strip Lights",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:07.745Z"
+        },
+        {
+          "id": 3794,
+          "code": "3794",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/stationery/calculator-ds-2225-mz443vnDLx5MnHMA8HChjfBY.html",
+          "url_hash": "9cf2e4317714344bf510ab4d368ef44447ef565d87dc25238950f17968bf2c3a",
+          "title": "Calculator-Ds -2225",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:08.081Z"
         }
       ]
     }
