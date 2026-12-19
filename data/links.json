@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 963,
+      "next_id": 964,
       "links": [
         {
           "id": 1,
@@ -47310,6 +47310,16 @@
           "title": "SOCIAL AND GENDER-BASED VIOLENCE (GBV) SPECIALIST/SOCIAL EXPERT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:16.600Z"
+        },
+        {
+          "id": 963,
+          "code": "0963",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5rwayjoSeU-planning-controlling-engineer-i",
+          "url_hash": "36dcb01b639c4b51887ee8f834f660ca728e98e38cfeaa283b02d97eca5297f5",
+          "title": "Planning & Controlling Engineer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:16.826Z"
         }
       ]
     }
