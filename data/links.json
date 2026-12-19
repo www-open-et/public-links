@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6391,
+      "next_id": 6392,
       "links": [
         {
           "id": 1,
@@ -101590,6 +101590,16 @@
           "title": "Yaho Women's Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:55.404Z"
+        },
+        {
+          "id": 6391,
+          "code": "6391",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/watches/yaho-womens-gift-packages-eTKi4QF2yixP8wX4YicYLobq.html",
+          "url_hash": "aed6fc40409a75a5d99062d0b5059c3d450c6a46d825ec919202382c634928b1",
+          "title": "Yaho Women's Gift Packages",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:55.842Z"
         }
       ]
     }
