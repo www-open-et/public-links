@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7543,
+      "next_id": 7544,
       "links": [
         {
           "id": 1,
@@ -113110,6 +113110,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:45.584Z"
+        },
+        {
+          "id": 7543,
+          "code": "7543",
+          "business": "yayehutmarket",
+          "url": "https://www.engenderhealth.org/about/work-with-us/careers",
+          "url_hash": "74c4f6084d81019a66d0e49208dcc573e0225f22f50f6234e05a3b5829c7bae4",
+          "title": "SBC and GYSI Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:46.051Z"
         }
       ]
     }
