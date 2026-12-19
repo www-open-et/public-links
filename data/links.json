@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6251,
+      "next_id": 6252,
       "links": [
         {
           "id": 1,
@@ -100190,6 +100190,16 @@
           "title": "Byd Song Plus Head Lamp(Led)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:52.981Z"
+        },
+        {
+          "id": 6251,
+          "code": "6251",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/byd-toyota-suzuki-changan-glass-tK02J8XwZBeRFu8yUeElTJwQ.html",
+          "url_hash": "1c88b53a290f8346392d5441ce2d621c490807a6cfa5933290f02b5f5b3105aa",
+          "title": "Byd /Toyota/ Suzuki /Changan/Glass",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:53.455Z"
         }
       ]
     }
