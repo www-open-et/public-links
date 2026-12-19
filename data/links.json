@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5408,
+      "next_id": 5409,
       "links": [
         {
           "id": 1,
@@ -91760,6 +91760,16 @@
           "title": "Al Company",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:53.616Z"
+        },
+        {
+          "id": 5408,
+          "code": "5408",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/other-services/amazon-giftcard-any-amount-bdsShDlAyDCoIw2gAQAUoSCW.html",
+          "url_hash": "70158c4643d9467a4dedcda0632d74061aca8a6676d0b1ea57de3aa77bb658b8",
+          "title": "Amazon Giftcard Any Amount",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:54.063Z"
         }
       ]
     }
