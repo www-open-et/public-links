@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7155,
+      "next_id": 7156,
       "links": [
         {
           "id": 1,
@@ -109230,6 +109230,16 @@
           "title": "Villa ቤት 150ካሬ በ15ሚሊዮን ብር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:42.717Z"
+        },
+        {
+          "id": 7155,
+          "code": "7155",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/oral-care/20-minute-dental-white-rx-teeth-whitening-kit-3NMp9D7fBOIkVORsoZ09gRnL.html",
+          "url_hash": "479641224fb1400ef721174eeeb1f3bb39541c391f272afd3a9a3da4fe193c14",
+          "title": "20 Minute Dental White Rx Teeth Whitening Kit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:43.136Z"
         }
       ]
     }
