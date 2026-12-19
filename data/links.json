@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2437,
+      "next_id": 2438,
       "links": [
         {
           "id": 1,
@@ -62050,6 +62050,16 @@
           "title": "Office Manager (Female Applicants Only)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:43.969Z"
+        },
+        {
+          "id": 2437,
+          "code": "2437",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/gr3vPRNSJr-executive-secretaries",
+          "url_hash": "73b6e3ab1aedf2df471d526a7b6e992c943f0253aad9fe3b377d6da4fed267db",
+          "title": "Executive Secretaries",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:44.166Z"
         }
       ]
     }
