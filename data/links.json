@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1316,
+      "next_id": 1317,
       "links": [
         {
           "id": 1,
@@ -50840,6 +50840,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:25.427Z"
+        },
+        {
+          "id": 1316,
+          "code": "1316",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/EEroBHEctX-hr-and-administrative-supervisor",
+          "url_hash": "097eb2df9cb082e421b6692554b1106e2ff13a572d3a70ecb222d58dffd9a863",
+          "title": "HR and Administrative Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:25.647Z"
         }
       ]
     }
