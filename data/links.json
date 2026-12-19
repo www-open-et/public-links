@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3789,
+      "next_id": 3790,
       "links": [
         {
           "id": 1,
@@ -75570,6 +75570,16 @@
           "title": "Dr Rashal Sunscreen",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:06.143Z"
+        },
+        {
+          "id": 3789,
+          "code": "3789",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/skin-care/ordinary-serum-31kAuljeeVHYTXrgVCOrBkQ8.html",
+          "url_hash": "758331db24648a655b96e79f83432185f9594635537b645634369816201142b9",
+          "title": "Ordinary Serum",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:06.412Z"
         }
       ]
     }
