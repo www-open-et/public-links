@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3003,
+      "next_id": 3004,
       "links": [
         {
           "id": 1,
@@ -67710,6 +67710,16 @@
           "title": "Laundry Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:10.791Z"
+        },
+        {
+          "id": 3003,
+          "code": "3003",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/tvgv6WMTpB-finance-officer",
+          "url_hash": "31d8863b64b4aa045b972a97bc9deddd770fe6b13d60de47a77aac123c944d8a",
+          "title": "Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:11.059Z"
         }
       ]
     }
