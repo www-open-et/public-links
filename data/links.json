@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1725,
+      "next_id": 1726,
       "links": [
         {
           "id": 1,
@@ -54930,6 +54930,16 @@
           "title": "Mathematics Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:56.490Z"
+        },
+        {
+          "id": 1725,
+          "code": "1725",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/OvX6C0LcUO-senior-internal-auditor",
+          "url_hash": "7dd682316edaf0129f41fa7373a73a861c225ff533dac02bf5da952e5a93946c",
+          "title": "Senior Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:56.694Z"
         }
       ]
     }
