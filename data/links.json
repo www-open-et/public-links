@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 896,
+      "next_id": 897,
       "links": [
         {
           "id": 1,
@@ -46640,6 +46640,16 @@
           "title": "Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:03.901Z"
+        },
+        {
+          "id": 896,
+          "code": "0896",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4F6607kMBD-senior-marketing-research-officer",
+          "url_hash": "4428e11a34476b0504ceb593f3b4b8eff36d5a305ff0b967e0d5710e9a3f65f8",
+          "title": "Senior Marketing Research Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:04.096Z"
         }
       ]
     }
