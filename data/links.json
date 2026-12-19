@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 319,
+      "next_id": 320,
       "links": [
         {
           "id": 1,
@@ -40870,6 +40870,16 @@
           "title": "BGI Ethiopia – 6 Job Vacancies (December 2026)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:21.079Z"
+        },
+        {
+          "id": 319,
+          "code": "0319",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/bgi-ethiopia-junior-operator-job-vacancy-fresh-graduates-2026-f1161915",
+          "url_hash": "b23477ff1b9a4039ea613e8a5a9ccd9036eb350e2e16a39195f496ae51eb0b8c",
+          "title": "BGI Ethiopia – Junior Operator Job Vacancy (Fresh Graduates) | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:21.246Z"
         }
       ]
     }
