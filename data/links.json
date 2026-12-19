@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2886,
+      "next_id": 2887,
       "links": [
         {
           "id": 1,
@@ -66540,6 +66540,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:39.128Z"
+        },
+        {
+          "id": 2886,
+          "code": "2886",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/r25mktQVWC-cost-controller",
+          "url_hash": "046f1c90e26e101b2233df2311472e4f9d82ed5ddf6242d179c164ad8597e4c7",
+          "title": "Cost Controller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:39.369Z"
         }
       ]
     }
