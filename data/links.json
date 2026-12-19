@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1912,
+      "next_id": 1913,
       "links": [
         {
           "id": 1,
@@ -56800,6 +56800,16 @@
           "title": "Data Clerk & Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:37.209Z"
+        },
+        {
+          "id": 1912,
+          "code": "1912",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/U6bnD3qCzV-senior-outdoor-sales-executive-water-filter-products",
+          "url_hash": "75f34d7c9b0c0f6260ce000ebfec1bdc35871e6e914f3fdce32ef79adc62f62c",
+          "title": "Senior Outdoor Sales Executive – Water Filter Products",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:37.415Z"
         }
       ]
     }
