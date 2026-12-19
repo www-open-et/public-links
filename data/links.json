@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1789,
+      "next_id": 1790,
       "links": [
         {
           "id": 1,
@@ -55570,6 +55570,16 @@
           "title": "Regional Capacity Building Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:10.529Z"
+        },
+        {
+          "id": 1789,
+          "code": "1789",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/QgD1ZFi0jP-operations-manager",
+          "url_hash": "3a9192bb5e26f94b1efced5a4367e00ef4486a762a5c2a340951c67469c668a5",
+          "title": "Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:10.732Z"
         }
       ]
     }
