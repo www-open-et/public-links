@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4589,
+      "next_id": 4590,
       "links": [
         {
           "id": 1,
@@ -83570,6 +83570,16 @@
           "title": "3 in 1 Newborn Baby Hat,Gloves, Socks Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:34.441Z"
+        },
+        {
+          "id": 4589,
+          "code": "4589",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-clothing/3-pack-sleep-suit-reQLxzF5S9yTr23ANuleVz6u.html",
+          "url_hash": "0caaac6dd5c192f321740fc703097e833180d959116e177ecdc9e9876252e389",
+          "title": "3 Pack Sleep Suit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:34.855Z"
         }
       ]
     }
