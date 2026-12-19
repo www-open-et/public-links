@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5833,
+      "next_id": 5834,
       "links": [
         {
           "id": 1,
@@ -96010,6 +96010,16 @@
           "title": "New Samsung Galaxy Tab S9 128 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:56.917Z"
+        },
+        {
+          "id": 5833,
+          "code": "5833",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-samsung-galaxy-tab-s9-fe-128-gb-1j2gyAGN4Ut0vzwTFdXbGnPk.html",
+          "url_hash": "ddeb7631da919a20954a1be13bc019885e962904e9144069571145fde026745f",
+          "title": "New Samsung Galaxy Tab S9 FE+ 128 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:57.290Z"
         }
       ]
     }
