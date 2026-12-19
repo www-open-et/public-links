@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6340,
+      "next_id": 6341,
       "links": [
         {
           "id": 1,
@@ -101080,6 +101080,16 @@
           "title": "Table Flower Gift With Mentos",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:32.128Z"
+        },
+        {
+          "id": 6340,
+          "code": "6340",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/party-catering-and-event-services/womens-collection-gift-wSgfuNFImsoWxToL3sVnnjAi.html",
+          "url_hash": "d466ec8855242dbfa30b96f312162782903e82cfed5f361171c35b36a4c134fc",
+          "title": "Women’S Collection Gift",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:32.631Z"
         }
       ]
     }
