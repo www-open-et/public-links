@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5875,
+      "next_id": 5876,
       "links": [
         {
           "id": 1,
@@ -96430,6 +96430,16 @@
           "title": "Dancing Singing Duck Toy",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:13.962Z"
+        },
+        {
+          "id": 5875,
+          "code": "5875",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/toys/educational-building-toys-mCqECBEE1jETfQj47Ursxso8.html",
+          "url_hash": "5645f9588111e4ecc0fc62836cdd5335cc877ead6e67af88936429e6d30819b9",
+          "title": "Educational Building Toys",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:14.276Z"
         }
       ]
     }
