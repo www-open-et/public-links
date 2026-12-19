@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6942,
+      "next_id": 6943,
       "links": [
         {
           "id": 1,
@@ -107100,6 +107100,16 @@
           "title": "Kitchen Sticker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:09.741Z"
+        },
+        {
+          "id": 6942,
+          "code": "6942",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/laganaa-sethotaa-christmas-gift-small-desktop-world-globe-1zPpoUzsySWhUmQyKeBUFthl.html",
+          "url_hash": "082dbb509673f8c6528edce0c239b3e63446eea1c986c490cb34d6d37139313a",
+          "title": "ለገና ስጦታ(Christmas Gift) Small Desktop World Globe",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:10.225Z"
         }
       ]
     }
