@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6381,
+      "next_id": 6382,
       "links": [
         {
           "id": 1,
@@ -101490,6 +101490,16 @@
           "title": "Dancing Cactus Toy",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:50.763Z"
+        },
+        {
+          "id": 6381,
+          "code": "6381",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/toys/minnie-mouse-kIu2j383yABdCAPKSRUdMOoC.html",
+          "url_hash": "9628217548dab860a69a8832622d26a0f86fa6b359ca2c73ad54650d173c0a77",
+          "title": "Minnie Mouse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:51.255Z"
         }
       ]
     }
