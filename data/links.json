@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 34,
+      "next_id": 35,
       "links": [
         {
           "id": 1,
@@ -38020,6 +38020,16 @@
           "title": "29 Job Vacancies at Turk Gypsum PLC – Engineering, Manufacturing, Operations & Sales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:36.783Z"
+        },
+        {
+          "id": 34,
+          "code": "0034",
+          "business": "yayehutmarket",
+          "url": "https://application.eecproducts.com/apply/mep-coordinator-001-nw86iw",
+          "url_hash": "260f198a90702f6e8b02c65dcf533350d441085360d9d350d46b7bed4494966c",
+          "title": "MEP Coordinator-Mechanical",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:36.921Z"
         }
       ]
     }
