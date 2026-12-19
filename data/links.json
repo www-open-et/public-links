@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 54,
+      "next_id": 55,
       "links": [
         {
           "id": 1,
@@ -38220,6 +38220,16 @@
           "title": "Field Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:39.513Z"
+        },
+        {
+          "id": 54,
+          "code": "0054",
+          "business": "yayehutmarket",
+          "url": "https://career.peopleinneed.net/?pos=1308",
+          "url_hash": "2465806d2cc714b5bb3330c65c898e7df6f9f49ea909e7d706ed635beab7a00d",
+          "title": "HR and Admin Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:39.677Z"
         }
       ]
     }
