@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1197,
+      "next_id": 1198,
       "links": [
         {
           "id": 1,
@@ -49650,6 +49650,16 @@
           "title": "Terms of Reference (TOR) For Consultancy Service: Study on Legislative and Institutional Reforms to ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:01.806Z"
+        },
+        {
+          "id": 1197,
+          "code": "1197",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/BBgZHAmmLY-solar-systems-technician",
+          "url_hash": "4410b0c06dd3dfbf59bba9b53141cc9b67ed4656c4f1aa3259117afdc5007266",
+          "title": "Solar Systems Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:02.104Z"
         }
       ]
     }
