@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2026,
+      "next_id": 2027,
       "links": [
         {
           "id": 1,
@@ -57940,6 +57940,16 @@
           "title": "Social Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:02.758Z"
+        },
+        {
+          "id": 2026,
+          "code": "2026",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Wz7NdxLips-physiotherapist",
+          "url_hash": "3c226f9edd85f6e4c699e9186c8ef8c3db104b6d1679dcdbf12e405f30bf126d",
+          "title": "Physiotherapist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:02.968Z"
         }
       ]
     }
