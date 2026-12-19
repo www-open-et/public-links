@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6895,
+      "next_id": 6896,
       "links": [
         {
           "id": 1,
@@ -106630,6 +106630,16 @@
           "title": "Mini Folding Washing Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:48.286Z"
+        },
+        {
+          "id": 6895,
+          "code": "6895",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/cleaning-services/mulitfunctional-vaccum-cleaner-w44WEPybgmX0z1rkvnzpFuup.html",
+          "url_hash": "f87379dbb70e65b979474322211b99e687f7dc99cdf27da010daab2985c5080e",
+          "title": "Mulitfunctional Vaccum Cleaner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:48.778Z"
         }
       ]
     }
