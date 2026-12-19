@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6912,
+      "next_id": 6913,
       "links": [
         {
           "id": 1,
@@ -106800,6 +106800,16 @@
           "title": "Rain Coat የዝናብ ልብስ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:56.749Z"
+        },
+        {
+          "id": 6912,
+          "code": "6912",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/clothing/raincoat-waterproof-fqvPezppuoDKUggU1voDBqiU.html",
+          "url_hash": "650c7ad893fad3b55a15f0d7e4e30ba27e1635d2edeebbba5d96436cf78b8669",
+          "title": "Raincoat Waterproof",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:57.173Z"
         }
       ]
     }
