@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4741,
+      "next_id": 4742,
       "links": [
         {
           "id": 1,
@@ -85090,6 +85090,16 @@
           "title": "Graphic Designer (Instagram Boost Post)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:29.139Z"
+        },
+        {
+          "id": 4741,
+          "code": "4741",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computer-and-it-services/graphics-designer-social-media-promo-design-BXZUOXo0bWufOa7iAHu9Orlh.html",
+          "url_hash": "c7ac512ed4eeea3180937fc95178510105bfa17a38b5d1f350287acb71dc2bfe",
+          "title": "Graphics Designer (Social Media Promo Design)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:29.472Z"
         }
       ]
     }
