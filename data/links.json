@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5258,
+      "next_id": 5259,
       "links": [
         {
           "id": 1,
@@ -90260,6 +90260,16 @@
           "title": "Season Sardine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:54.853Z"
+        },
+        {
+          "id": 5258,
+          "code": "5258",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/meals-and-drinks/twix-2-pieces-checolate-hzNeLRsgl4Qmlie7EE6VC5Im.html",
+          "url_hash": "1fd6303e0de137ba0146c86a177bd25819b6377081ca653d1f0503137202fcc3",
+          "title": "TWIX 2 Pieces Checolate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:55.182Z"
         }
       ]
     }
