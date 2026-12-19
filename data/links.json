@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7343,
+      "next_id": 7344,
       "links": [
         {
           "id": 1,
@@ -111110,6 +111110,16 @@
           "title": "Manager – Regional Interest Free Banking",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:09.235Z"
+        },
+        {
+          "id": 7343,
+          "code": "7343",
+          "business": "yayehutmarket",
+          "url": "https://jobs.kalexmat.com/",
+          "url_hash": "28b2948a1b12e602e78bb6f3e3cb01c803054697011e36a1a80e5e94be8abb06",
+          "title": "CV and Cover Letter Checklist for Job Applicants",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:09.712Z"
         }
       ]
     }
