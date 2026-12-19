@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6678,
+      "next_id": 6679,
       "links": [
         {
           "id": 1,
@@ -104460,6 +104460,16 @@
           "title": "Female Tutor (ሴት አስጠኚ )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:11.901Z"
+        },
+        {
+          "id": 6678,
+          "code": "6678",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/oromia-finfinne/classes-and-courses/economics-tutor-zpl2FtBWXmiJ1sS3qJJxz6SE.html",
+          "url_hash": "3c0e6c153fb67a1651b290b006465e8a7fdc47c18ef1fa155c4935a6965958ff",
+          "title": "Economics Tutor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:12.311Z"
         }
       ]
     }
