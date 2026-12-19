@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6611,
+      "next_id": 6612,
       "links": [
         {
           "id": 1,
@@ -103790,6 +103790,16 @@
           "title": "Jetour For Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:32.872Z"
+        },
+        {
+          "id": 6611,
+          "code": "6611",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/rental-services/neta-pro-for-rent-2GsYh6AN7lzpaCBdAH2votPO.html",
+          "url_hash": "90a85066b769646208823404a3671538bfbccbe77118cbcfeb5ac9384f896f5f",
+          "title": "Neta Pro for Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:33.334Z"
         }
       ]
     }
