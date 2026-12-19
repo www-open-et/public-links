@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5856,
+      "next_id": 5857,
       "links": [
         {
           "id": 1,
@@ -96240,6 +96240,16 @@
           "title": "Kemei Professional Hair Straight Comb",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:06.571Z"
+        },
+        {
+          "id": 5856,
+          "code": "5856",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/kemi-profetional-hair-cliper-zrZ4pR0cv0paUgbGR7I53bk4.html",
+          "url_hash": "bdac61cadb3ba5e980bff1f5c5c9df72d7129bc206e5918074c160bc227bd2cc",
+          "title": "Kemi Profetional Hair Cliper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:06.925Z"
         }
       ]
     }
