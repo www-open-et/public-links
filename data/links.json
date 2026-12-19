@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2834,
+      "next_id": 2835,
       "links": [
         {
           "id": 1,
@@ -66020,6 +66020,16 @@
           "title": "IVF NURSE",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:24.276Z"
+        },
+        {
+          "id": 2834,
+          "code": "2834",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/pzC1oElcHg-warehouse-officer",
+          "url_hash": "f4eb64538d537a29db6031d5cc27cea6175a301a6163564b1a1680a0bf7b9fd6",
+          "title": "Warehouse Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:24.552Z"
         }
       ]
     }
