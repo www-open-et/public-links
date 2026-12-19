@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2439,
+      "next_id": 2440,
       "links": [
         {
           "id": 1,
@@ -62070,6 +62070,16 @@
           "title": "IYCF-E Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:44.405Z"
+        },
+        {
+          "id": 2439,
+          "code": "2439",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/gtQZqsck0r-junior-electrician-sebeta-plant",
+          "url_hash": "cd289fa86c78ec8fd5701af85ce4b7df032296dafa5b553f967fe24db8979d99",
+          "title": "Junior Electrician (Sebeta Plant)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:44.622Z"
         }
       ]
     }
