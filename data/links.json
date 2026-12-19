@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4794,
+      "next_id": 4795,
       "links": [
         {
           "id": 1,
@@ -85620,6 +85620,16 @@
           "title": "New Laptop HP Pavilion 15 16GB Intel Core i7 SSD 1T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:48.235Z"
+        },
+        {
+          "id": 4794,
+          "code": "4794",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-pavilion-15-8gb-intel-core-i5-ssd-512gb-vcjxUsybwPxajwwLj7AoaOPs.html",
+          "url_hash": "5e63e7e6390d4ada93cec9c8e114f2b2111c454e02ff29f1292505a6f1289e4c",
+          "title": "New Laptop HP Pavilion 15 8GB Intel Core i5 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:48.648Z"
         }
       ]
     }
