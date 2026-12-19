@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4996,
+      "next_id": 4997,
       "links": [
         {
           "id": 1,
@@ -87640,6 +87640,16 @@
           "title": "Beko Washing Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:04.935Z"
+        },
+        {
+          "id": 4996,
+          "code": "4996",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/home-appliances/cloud-14kg-waching-machine-9QA1WqYJo1pSvvKwsqqf5vn9.html",
+          "url_hash": "25a6bb919df998d52cd63813e1bc76995323bf67bb74a55fe4cc6d9c4622d203",
+          "title": "Cloud 14kg Waching Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:05.249Z"
         }
       ]
     }
