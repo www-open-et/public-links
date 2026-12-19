@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 152,
+      "next_id": 153,
       "links": [
         {
           "id": 1,
@@ -39200,6 +39200,16 @@
           "title": "General Service Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:54.781Z"
+        },
+        {
+          "id": 152,
+          "code": "0152",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScle7knz229nZLJgHsujtcnXzL8kgnj6GmiQFrLY3PRYkocPA/viewform?usp=sharing&ouid=110163270783689622274",
+          "url_hash": "bf607c506d4f38e9ec89ef6beb9831b9476093872447ef6fb72e0833cd0a4220",
+          "title": "Head of Finance and Property Administration Department",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:54.937Z"
         }
       ]
     }
