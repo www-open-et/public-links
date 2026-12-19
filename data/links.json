@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1917,
+      "next_id": 1918,
       "links": [
         {
           "id": 1,
@@ -56850,6 +56850,16 @@
           "title": "WASH Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:38.332Z"
+        },
+        {
+          "id": 1917,
+          "code": "1917",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UKFbriHk1N-transaction-and-finance-analyst",
+          "url_hash": "b84620bec86379d7a2ce5d8654b9bfefa9e1b4639a5bbd85446d35a7dc523cf8",
+          "title": "Transaction and Finance Analyst",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:38.597Z"
         }
       ]
     }
