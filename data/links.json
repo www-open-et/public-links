@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2652,
+      "next_id": 2653,
       "links": [
         {
           "id": 1,
@@ -64200,6 +64200,16 @@
           "title": "Finance Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:36.806Z"
+        },
+        {
+          "id": 2652,
+          "code": "2652",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/lZ7a66HNd9-junior-laboratory-technician",
+          "url_hash": "8a1a19b2c38d8f7b981a8c9611e4c2bb65625e3d25dc4c6850751936295ecb7e",
+          "title": "Junior laboratory technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:37.049Z"
         }
       ]
     }
