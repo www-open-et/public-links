@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4999,
+      "next_id": 5000,
       "links": [
         {
           "id": 1,
@@ -87670,6 +87670,16 @@
           "title": "Falcon 20 Kg Waching Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:05.931Z"
+        },
+        {
+          "id": 4999,
+          "code": "4999",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/home-appliances/garad-water-dispenser-jWyAtJUcTipxKjkwDm37kCN0.html",
+          "url_hash": "dbc796d63124d71ab421e7dadf2f341bbecd94bc07c5ecd218fc4b33df823433",
+          "title": "Garad Water Dispenser",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:06.236Z"
         }
       ]
     }
