@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1330,
+      "next_id": 1331,
       "links": [
         {
           "id": 1,
@@ -50980,6 +50980,16 @@
           "title": "Project Office Engineering Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:28.277Z"
+        },
+        {
+          "id": 1330,
+          "code": "1330",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/EfdfDljOdP-senior-human-rights-office",
+          "url_hash": "5dba46e23e78a6e4f63f95bdffcf4e81c1ffb4cf297b7d2a4ba1748a8af7aaa7",
+          "title": "Senior Human Rights Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:28.466Z"
         }
       ]
     }
