@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4404,
+      "next_id": 4405,
       "links": [
         {
           "id": 1,
@@ -81720,6 +81720,16 @@
           "title": "የተለያዩ ዘመን አመጣሽ Brand የ ሴቶች ቦርሳዎች በተመጣጣኝ ዋጋ ከነፃ Delivery ጋር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:30.677Z"
+        },
+        {
+          "id": 4404,
+          "code": "4404",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/ysl-ladies-bag-krfd6o8yNYSf37TKtlcFjchm.html",
+          "url_hash": "3da63a86ce85db84e2ba5f4022d9bba932452db6463456f0b1ef24af44f84ef3",
+          "title": "Ysl Ladies Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:30.994Z"
         }
       ]
     }
