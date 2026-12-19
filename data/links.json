@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3776,
+      "next_id": 3777,
       "links": [
         {
           "id": 1,
@@ -75440,6 +75440,16 @@
           "title": "Professional Salon Pedicure Massage Chair (Jacuzzi)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:02.319Z"
+        },
+        {
+          "id": 3776,
+          "code": "3776",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/salon-equipment/salon-spa-coloring-rolling-hair-color-trolley-cart-with-foil-dispenser-laeke2FL4ZJpang1UoiFAAZv.html",
+          "url_hash": "a3d4510672eff4ad51dc0e975f26639e4e3458eeb3d686ea322aacea2654eeab",
+          "title": "Salon Spa Coloring Rolling Hair Color Trolley Cart With Foil Dispenser",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:02.586Z"
         }
       ]
     }
