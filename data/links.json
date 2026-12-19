@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3256,
+      "next_id": 3257,
       "links": [
         {
           "id": 1,
@@ -70240,6 +70240,16 @@
           "title": "Senior Customer Service Officer  Batu Branch (Ziway)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:29.349Z"
+        },
+        {
+          "id": 3256,
+          "code": "3256",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/zoQZs0ftkZ-family-planning-epi-nurse-antenatal-care",
+          "url_hash": "f34da3c81ef3fa5d99b6047a8abaeddfd120f80b56eb5c440ad075b65d00a473",
+          "title": "Family Planning & EPI Nurse (Antenatal Care)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:29.614Z"
         }
       ]
     }
