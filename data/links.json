@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1221,
+      "next_id": 1222,
       "links": [
         {
           "id": 1,
@@ -49890,6 +49890,16 @@
           "title": "Resident Engineer / Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:06.669Z"
+        },
+        {
+          "id": 1221,
+          "code": "1221",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/BzwyZnwSRw-medical-data-officer",
+          "url_hash": "52ea0b27d86afcd61a42a07d47435525448948ba7c0be8fc3c14a5d789d91a56",
+          "title": "Medical Data Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:06.858Z"
         }
       ]
     }
