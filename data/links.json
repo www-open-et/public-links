@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6634,
+      "next_id": 6635,
       "links": [
         {
           "id": 1,
@@ -104020,6 +104020,16 @@
           "title": "Bellota$ ሴፍቲ ጫማ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:43.503Z"
+        },
+        {
+          "id": 6634,
+          "code": "6634",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/shoes/brand-safety-shoe-from-france-heckel-seefeti-chaamaaya-628uST04pSlkAuVFlC3sJaZ4.html",
+          "url_hash": "81671303378b1c8b78b27ab18b35941694a2aa5e29005748b2f893a970e443b5",
+          "title": "Brand Safety Shoe From France Heckel ሴፍቲ ጫማ牙",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:43.939Z"
         }
       ]
     }
