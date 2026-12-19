@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4759,
+      "next_id": 4760,
       "links": [
         {
           "id": 1,
@@ -85270,6 +85270,16 @@
           "title": "Desktop Computer Dell OptiPlex 3020 4GB Intel Pentium HDD 500GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:35.706Z"
+        },
+        {
+          "id": 4759,
+          "code": "4759",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/laptop-acer-nitro-5-16gb-intel-core-i5-ssd-256gb-uv0MsF6nF0LmWL0cVMPFjWkd.html",
+          "url_hash": "d0f21c8e9f04eae74ed47462725bc30a70bbf33a7a220151dbfe56ef94dc5543",
+          "title": "Laptop Acer Nitro 5 16GB Intel Core i5 SSD 256GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:36.099Z"
         }
       ]
     }
