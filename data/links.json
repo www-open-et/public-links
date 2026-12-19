@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7479,
+      "next_id": 7480,
       "links": [
         {
           "id": 1,
@@ -112470,6 +112470,16 @@
           "title": "Food Security and Livelihood Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:14.275Z"
+        },
+        {
+          "id": 7479,
+          "code": "7479",
+          "business": "yayehutmarket",
+          "url": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/details/Livelihood-Project-Officer_JR00006091",
+          "url_hash": "cfa2a30e446853d4106bff79a7a5a14c555425af44f590bc2349772eabc14e5f",
+          "title": "Livelihood Project Officer - 2 positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:14.727Z"
         }
       ]
     }
