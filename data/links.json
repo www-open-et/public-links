@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5238,
+      "next_id": 5239,
       "links": [
         {
           "id": 1,
@@ -90060,6 +90060,16 @@
           "title": "Ecoflow Lifepo4 Bp 100 12v 100 Ah Battery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:47.110Z"
+        },
+        {
+          "id": 5238,
+          "code": "5238",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/manufacturing-equipments/hydraulic-trainer-32ul5P4gvLkmIqsFwVJnDMjZ.html",
+          "url_hash": "ed20a780886622a158c79bd0a8e15a529278f2f0a463a6ab5a2eb756a1a01a7d",
+          "title": "Hydraulic Trainer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:47.487Z"
         }
       ]
     }
