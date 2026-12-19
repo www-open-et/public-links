@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4192,
+      "next_id": 4193,
       "links": [
         {
           "id": 1,
@@ -79600,6 +79600,16 @@
           "title": "Kama Disel Genenetor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:11.356Z"
+        },
+        {
+          "id": 4192,
+          "code": "4192",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-equipments/linosella-winch-1-ton-2QyYUYEkbZLS5pfi3A6vwzsW.html",
+          "url_hash": "ef89db6e03a8500e8d1d62820bf3d8d56960ed805d71f4accaa6fec17b753c92",
+          "title": "Linosella Winch 1 Ton!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:11.712Z"
         }
       ]
     }
