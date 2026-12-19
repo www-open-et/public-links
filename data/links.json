@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5471,
+      "next_id": 5472,
       "links": [
         {
           "id": 1,
@@ -92390,6 +92390,16 @@
           "title": "High Quality Pictures",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:17.886Z"
+        },
+        {
+          "id": 5471,
+          "code": "5471",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/photography-and-video-services/new-epson-co-w01-rUd4KOoVesT6UQ0NZ9Pq1x6f.html",
+          "url_hash": "b04ad225fa81aa371de0bafb18fcf9424d1c5647ab861cce633df53ebd267388",
+          "title": "NEW Epson Co W01",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:18.224Z"
         }
       ]
     }
