@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3805,
+      "next_id": 3806,
       "links": [
         {
           "id": 1,
@@ -75730,6 +75730,16 @@
           "title": "Stamp,ማህተም",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:10.901Z"
+        },
+        {
+          "id": 3805,
+          "code": "3805",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/stationery/sublimation-paper-vPku7figO4REJeLBXMNv3oA.html",
+          "url_hash": "166565bf800ca56221670c44e382f8f82a9aa7e6bdf84d29b27bf3548eaad3e1",
+          "title": "Sublimation Paper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:11.204Z"
         }
       ]
     }
