@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5676,
+      "next_id": 5677,
       "links": [
         {
           "id": 1,
@@ -94440,6 +94440,16 @@
           "title": "Hainoteko G9 Mini Smart Watch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:43.468Z"
+        },
+        {
+          "id": 5676,
+          "code": "5676",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/hainoteko-gp-17-smart-watch-combo-nGT85mKaH4lN6yqS1YIB53tU.html",
+          "url_hash": "94a952c47a6cd96905dd1214008435ca04bc98438139dc1c1d8a69b6f7b10daf",
+          "title": "Hainoteko Gp 17 Smart Watch Combo",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:43.834Z"
         }
       ]
     }
