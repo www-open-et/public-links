@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6042,
+      "next_id": 6043,
       "links": [
         {
           "id": 1,
@@ -98100,6 +98100,16 @@
           "title": "Suzuki Swift Sport 2021 Burgundy",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:24.157Z"
+        },
+        {
+          "id": 6042,
+          "code": "6042",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/cars/toyota-corolla-2003-silver-6Am0gMKpXsHKqxBFxSxqi3wB.html",
+          "url_hash": "fd05d39826e57f781026726fb02c7ca88a0bb8c89f3cce1b19eb2aa2495840b2",
+          "title": "Toyota Corolla 2003 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:24.592Z"
         }
       ]
     }
