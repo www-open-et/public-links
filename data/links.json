@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7587,
+      "next_id": 7588,
       "links": [
         {
           "id": 1,
@@ -113550,6 +113550,16 @@
           "title": "Livelihood Project Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:44:07.213Z"
+        },
+        {
+          "id": 7587,
+          "code": "7587",
+          "business": "yayehutmarket",
+          "url": "https://www.rti.org/current-opportunities",
+          "url_hash": "8fc60c20512ef105f90fad8a67809261bb12021cde0e53d4f2eb210b6e857751",
+          "title": "REQUEST FOR EXPRESSIONS OF INTEREST Digital Working-Capital Lending for Sunflower Smallholder Farmer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:44:07.698Z"
         }
       ]
     }
