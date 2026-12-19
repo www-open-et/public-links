@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5776,
+      "next_id": 5777,
       "links": [
         {
           "id": 1,
@@ -95440,6 +95440,16 @@
           "title": "Optimum Nutrition Creatine Monohydrate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:25.153Z"
+        },
+        {
+          "id": 5776,
+          "code": "5776",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/org-psyllium-extract-90-capsules-5000mg-mfZm4oiQehsRakfcPy5FmFzx.html",
+          "url_hash": "a739547d1475be12d588c5e5ca8c376a00a763c8cf582e6542d53970cf191fd3",
+          "title": "Org. Psyllium Extract 90 Capsules / 5000mg",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:25.632Z"
         }
       ]
     }
