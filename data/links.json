@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6814,
+      "next_id": 6815,
       "links": [
         {
           "id": 1,
@@ -105820,6 +105820,16 @@
           "title": "Outdoor Sleeping Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:11.658Z"
+        },
+        {
+          "id": 6814,
+          "code": "6814",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/outdoor-tent-yaguzo-denekwaane-snAw7WHbZ1Cp4tf73s3t8REa.html",
+          "url_hash": "674ec85721a6253b2ca63eb7032c1207b925db5748545d33d0170854045c176d",
+          "title": "Outdoor Tent / የጉዞ ድንኳን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:12.142Z"
         }
       ]
     }
