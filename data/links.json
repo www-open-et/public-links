@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3429,
+      "next_id": 3430,
       "links": [
         {
           "id": 1,
@@ -71970,6 +71970,16 @@
           "title": "Project Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:17.685Z"
+        },
+        {
+          "id": 3429,
+          "code": "3429",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/oVSCkeBsH7udGvxF7",
+          "url_hash": "a109b4adf5a7804729f9dd082ab89c8a833b36755fc9e7158696b33d639fe16b",
+          "title": "Export Documentation and Compliance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:17.947Z"
         }
       ]
     }
