@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6188,
+      "next_id": 6189,
       "links": [
         {
           "id": 1,
@@ -99560,6 +99560,16 @@
           "title": "ሽምግልና ላይት ኪራይ Shimglena Neon Light for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:26.014Z"
+        },
+        {
+          "id": 6188,
+          "code": "6188",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/rental-services/teddy-sound-system-rental-teedi-sepikare-kiraaye-hiE4zOtiKCrtEOrNfLCT0lx3.html",
+          "url_hash": "8ba05f88d7e0be8f0d51d08d091e79ed481efc471732795a74940c52d7ba6e12",
+          "title": "Teddy Sound System Rental /ቴዲ ስፒከር ኪራይ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:26.386Z"
         }
       ]
     }
