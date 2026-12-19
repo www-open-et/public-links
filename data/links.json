@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7541,
+      "next_id": 7542,
       "links": [
         {
           "id": 1,
@@ -113090,6 +113090,16 @@
           "title": "Warehouse Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:44.543Z"
+        },
+        {
+          "id": 7541,
+          "code": "7541",
+          "business": "yayehutmarket",
+          "url": "https://www.danfe-et.org/",
+          "url_hash": "86fcce0faa050a2f0768b8169c1954747b3bf81d91e536e621a8499501a09ff7",
+          "title": "MENTAL HEALTH AND PSYCHOSOCIAL SUPPORT (MHPSS) OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:45.075Z"
         }
       ]
     }
