@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6270,
+      "next_id": 6271,
       "links": [
         {
           "id": 1,
@@ -100380,6 +100380,16 @@
           "title": "Suzuki Swift Head Light ( የፊት ማብራት )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:01.358Z"
+        },
+        {
+          "id": 6270,
+          "code": "6270",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/toyota-invisible-head-lamp-yafite-maaberaate-acc5i4yDHg0Xyc5ocUAjoTm4.html",
+          "url_hash": "7f3a3947df29885104af74cbcdb305795e64ca128f73dffaf5df616f752c17ab",
+          "title": "Toyota Invisible Head Lamp (የፊት ማብራት )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:01.768Z"
         }
       ]
     }
