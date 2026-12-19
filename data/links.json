@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3708,
+      "next_id": 3709,
       "links": [
         {
           "id": 1,
@@ -74760,6 +74760,16 @@
           "title": "Sokany 1000 Watt Blender-የጁስ፣የስጋ እና የቡና መፍጫ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:41.944Z"
+        },
+        {
+          "id": 3708,
+          "code": "3708",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-appliances/sokany-10l-stand-mixer-2000w-powerful-kitchen-mixer-large-capacity-BNAzS9btAVguFek4GuudRHBE.html",
+          "url_hash": "cad3f4ed7a92c9202059b8f5f3073d5c268d98c02c9307bf93041337c32755e7",
+          "title": "Sokany 10l Stand Mixer | 2000w Powerful Kitchen Mixer | Large Capacity",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:42.184Z"
         }
       ]
     }
