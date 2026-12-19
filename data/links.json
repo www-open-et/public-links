@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4150,
+      "next_id": 4151,
       "links": [
         {
           "id": 1,
@@ -79180,6 +79180,16 @@
           "title": "New Mastech Multimeter ኦርጅናል ማስቴች መልቲሜትር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:58.018Z"
+        },
+        {
+          "id": 4150,
+          "code": "4150",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/measuring-and-layout-tools/tire-pressure-gauge-uP9ziOOCiKTaUiXqFrzTNuG4.html",
+          "url_hash": "8fa9cd64ba95e862af6237e113e164fd4f086caab2388fa62e62dc2723aa7a45",
+          "title": "Tire Pressure Gauge",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:58.337Z"
         }
       ]
     }
