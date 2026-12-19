@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6546,
+      "next_id": 6547,
       "links": [
         {
           "id": 1,
@@ -103140,6 +103140,16 @@
           "title": "Yaho Perfume,Toy Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:04.021Z"
+        },
+        {
+          "id": 6546,
+          "code": "6546",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/jewellery-and-watches/yaho-remedan-gift-package-2CquSW19a10Asqrvyw4eXmzn.html",
+          "url_hash": "4d9e132f82f1a99d16ff86b1caa24eb1764676d79a709f064383fe1e538d74cf",
+          "title": "Yaho Remedan Gift Package",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:04.407Z"
         }
       ]
     }
