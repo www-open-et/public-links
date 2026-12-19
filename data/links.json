@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1775,
+      "next_id": 1776,
       "links": [
         {
           "id": 1,
@@ -55430,6 +55430,16 @@
           "title": "Procurement & Supply Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:07.505Z"
+        },
+        {
+          "id": 1775,
+          "code": "1775",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/QD9k9QgyMh-data-encoder",
+          "url_hash": "22646ff49e2fa868d126a5880aa42eec6ea922783f95b950d9d750d08c111913",
+          "title": "Data Encoder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:07.696Z"
         }
       ]
     }
