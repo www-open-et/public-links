@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6574,
+      "next_id": 6575,
       "links": [
         {
           "id": 1,
@@ -103420,6 +103420,16 @@
           "title": "Kids Keyboard 37 Keys",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:16.199Z"
+        },
+        {
+          "id": 6574,
+          "code": "6574",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/new-builds/gofa-mebrat-hyal-gbIA8unIAfPWnppWKaIdVnFF.html",
+          "url_hash": "fdfa27cf75218c6a1d329eca0865943493d536d57364e1f5d0b3d9151cd1caad",
+          "title": "።Gofa Mebrat Hyal",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:16.693Z"
         }
       ]
     }
