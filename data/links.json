@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4247,
+      "next_id": 4248,
       "links": [
         {
           "id": 1,
@@ -80150,6 +80150,16 @@
           "title": "New Balance Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:29.794Z"
+        },
+        {
+          "id": 4247,
+          "code": "4247",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/shoes/safety-shoes-A7tB2CCODiXo92zL6ZEZw9cg.html",
+          "url_hash": "b09c62298170fe2b90f3762d4cfe7bf7215cfc064cfa587d7adc9b27c8d86744",
+          "title": "Safety Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:30.135Z"
         }
       ]
     }
