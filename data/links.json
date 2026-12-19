@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7551,
+      "next_id": 7552,
       "links": [
         {
           "id": 1,
@@ -113190,6 +113190,16 @@
           "title": "Internship 133/2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:49.788Z"
+        },
+        {
+          "id": 7551,
+          "code": "7551",
+          "business": "yayehutmarket",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/?job=advisor-access-to-finance-125-2026-qep-ii-deb789cedaec",
+          "url_hash": "21cb7cee550b6686e1e2240da3bfc477854dd976335b9f0864d54809f2d9507d",
+          "title": "Advisor, Access to Finance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:50.259Z"
         }
       ]
     }
