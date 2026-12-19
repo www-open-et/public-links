@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7130,
+      "next_id": 7131,
       "links": [
         {
           "id": 1,
@@ -108980,6 +108980,16 @@
           "title": "Oxygen Concentrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:31.704Z"
+        },
+        {
+          "id": 7130,
+          "code": "7130",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/mobile-phones/new-apple-iphone-13-pro-max-256-gb-u3xQ7Og4fv4kql2EK9O6fRZa.html",
+          "url_hash": "49bf061ea6824ca9b2e4fe2a80753ab9bf02701be6bb9e28bfd70693ec65fd90",
+          "title": "New Apple iPhone 13 Pro Max 256 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:32.172Z"
         }
       ]
     }
