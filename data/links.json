@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7070,
+      "next_id": 7071,
       "links": [
         {
           "id": 1,
@@ -108380,6 +108380,16 @@
           "title": "Stainless Steel Mugs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:06.105Z"
+        },
+        {
+          "id": 7070,
+          "code": "7070",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-and-dining/teeleforede-baala-5-desete-34C5uLOwHChw6iRWp6O2UpJr.html",
+          "url_hash": "d14f5015d44167c45cbee0a2fd09bbf9e48c269eb241f7c096a28484fa50a29f",
+          "title": "ቴልፎርድ ባለ 5 ድስት",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:06.560Z"
         }
       ]
     }
