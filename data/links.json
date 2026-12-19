@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 236,
+      "next_id": 237,
       "links": [
         {
           "id": 1,
@@ -40040,6 +40040,16 @@
           "title": "TERMS OF REFERENCE PROGRAMMES DIRECTOR– Addis Ababa, Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:07.969Z"
+        },
+        {
+          "id": 236,
+          "code": "0236",
+          "business": "yayehutmarket",
+          "url": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=rjzlrjv3pt0&returnToSearch=true&jnum=79027&orgId=79",
+          "url_hash": "8606f90583c0f2b1153960bc17719a74b29994750cfc2ab60e8e4f47d02cbf10",
+          "title": "Political/Labor Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:08.098Z"
         }
       ]
     }
