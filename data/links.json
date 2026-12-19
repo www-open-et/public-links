@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 50,
+      "next_id": 51,
       "links": [
         {
           "id": 1,
@@ -38180,6 +38180,16 @@
           "title": "Protection Officer - RPA/Monitoring",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:38.989Z"
+        },
+        {
+          "id": 50,
+          "code": "0050",
+          "business": "yayehutmarket",
+          "url": "https://career.peopleinneed.net/?pos=1209",
+          "url_hash": "ca081860cfcf7998154b6fa451e4296fc89db79fd6f32588e652755ca034eb04",
+          "title": "PIN Multiple Job Vacancies in Ethiopia 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:39.106Z"
         }
       ]
     }
