@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6304,
+      "next_id": 6305,
       "links": [
         {
           "id": 1,
@@ -100720,6 +100720,16 @@
           "title": "ጥላ Umbrella",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:15.929Z"
+        },
+        {
+          "id": 6304,
+          "code": "6304",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/headphones/jbl-neckband-3UwsgOwh59RHUztFxywkDKfb.html",
+          "url_hash": "931762bedbdfabfb8f2a5f38c984406cc55aa48dc6beabc4148679ca304161aa",
+          "title": "JBL Neckband",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:16.318Z"
         }
       ]
     }
