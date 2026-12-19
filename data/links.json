@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 945,
+      "next_id": 946,
       "links": [
         {
           "id": 1,
@@ -47130,6 +47130,16 @@
           "title": "CALL FOR PROPOSALS: CONSULTANCY SERVICES FOR AN AUTOMATED MEAL SYSTEM",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:13.286Z"
+        },
+        {
+          "id": 945,
+          "code": "0945",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5JzOUgNMYR-junior-human-resource-officer",
+          "url_hash": "7db070ab73f4bf8d5e0b8e604257a83b14e4eb13e0321e16ae563603b386feb1",
+          "title": "Junior Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:13.514Z"
         }
       ]
     }
