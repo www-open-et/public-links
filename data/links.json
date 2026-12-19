@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 201,
+      "next_id": 202,
       "links": [
         {
           "id": 1,
@@ -39690,6 +39690,16 @@
           "title": "Junior Customer Support Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:02.548Z"
+        },
+        {
+          "id": 201,
+          "code": "0201",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEArCvnMe2CPMoePRyCmQZoO78Jbfjduu_fWUevLgwOpMh9g/viewform?usp=sharing&ouid=103725463362891559433",
+          "url_hash": "0254513e74f20efc801d73b7ca318ac0efd38e67172ae55080dcd73ee3e0f227",
+          "title": "Sales Trainee",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:02.693Z"
         }
       ]
     }
