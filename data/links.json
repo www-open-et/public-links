@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4529,
+      "next_id": 4530,
       "links": [
         {
           "id": 1,
@@ -82970,6 +82970,16 @@
           "title": "Toyota C-HR 2017",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:12.063Z"
+        },
+        {
+          "id": 4529,
+          "code": "4529",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-corolla-2007-fxnZxoXGsyeUuZgYVOC8HyqU.html",
+          "url_hash": "62d8b8d662c9ddbf1b98049683a935b6dd30aff53b35ee69f03cb9b86eef28cf",
+          "title": "Toyota Corolla 2007",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:12.453Z"
         }
       ]
     }
