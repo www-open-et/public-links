@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7174,
+      "next_id": 7175,
       "links": [
         {
           "id": 1,
@@ -109420,6 +109420,16 @@
           "title": "Gitma Original Bicycle 7 Marsh8bike1bicycle9bike9",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:51.138Z"
+        },
+        {
+          "id": 7174,
+          "code": "7174",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/pet-services/animal-clinic-eLs4yUIpNUq0e72K8DgUicQJ.html",
+          "url_hash": "57b9ded7bd8fc92cca2a77f0f1e60ed4fa1ab3b2f2cd4119a3b427270a94e81f",
+          "title": "Animal Clinic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:51.578Z"
         }
       ]
     }
