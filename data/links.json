@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5166,
+      "next_id": 5167,
       "links": [
         {
           "id": 1,
@@ -89340,6 +89340,16 @@
           "title": "እጅግ ምርጥ ቦታ ፊጋ አየር መንገድ ዲጂታል ካርታ!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:19.649Z"
+        },
+        {
+          "id": 5166,
+          "code": "5166",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/faraashe-beete-yaalawe-botaa-oUYiSzl7pLzE97SSH1DxD3hu.html",
+          "url_hash": "093f95c6788f73f67f3c89708ecc5ffd42db023d4968bb85ce8f3be5ed76c211",
+          "title": "ፈራሽ ቤት ያለው ቦታ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:19.999Z"
         }
       ]
     }
