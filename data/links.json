@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6298,
+      "next_id": 6299,
       "links": [
         {
           "id": 1,
@@ -100660,6 +100660,16 @@
           "title": "Men’S Perfume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:13.205Z"
+        },
+        {
+          "id": 6298,
+          "code": "6298",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/fragrance/shaik-perfume-kB5VY0hyrmqNQPz6VyJZTJid.html",
+          "url_hash": "264b35be314f767600038b44522264ced5ea74b5d2c73055690f0567d885f93d",
+          "title": "Shaik Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:13.593Z"
         }
       ]
     }
