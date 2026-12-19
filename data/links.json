@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6779,
+      "next_id": 6780,
       "links": [
         {
           "id": 1,
@@ -105470,6 +105470,16 @@
           "title": "Duel 3 in 1 Chessboard",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:56.562Z"
+        },
+        {
+          "id": 6779,
+          "code": "6779",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/books-and-games/large-chess-board-3-in-1-BJdOb8K5WUH29xe9kWwTDmVJ.html",
+          "url_hash": "29fea4b045f2c024eb770b180325a1484fb27631df86a0293ba191ebc33b116e",
+          "title": "Large Chess Board 3 in 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:56.978Z"
         }
       ]
     }
