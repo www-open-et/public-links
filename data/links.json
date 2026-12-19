@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2456,
+      "next_id": 2457,
       "links": [
         {
           "id": 1,
@@ -62240,6 +62240,16 @@
           "title": "Factory Director - On behalf of our Client",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:48.361Z"
+        },
+        {
+          "id": 2456,
+          "code": "2456",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/hEEPQVWQ6H-human-resources-officer",
+          "url_hash": "75e5912f7ca446ca749175bbc6921c4a7c4ed55539d65cdf1d2c76b9a43103af",
+          "title": "Human Resources Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:48.588Z"
         }
       ]
     }
