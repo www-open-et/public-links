@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3818,
+      "next_id": 3819,
       "links": [
         {
           "id": 1,
@@ -75860,6 +75860,16 @@
           "title": "Elegance Display Refrigerator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:14.788Z"
+        },
+        {
+          "id": 3818,
+          "code": "3818",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/store-equipments/popular-display-refrigerator-480-pnHI9uEYBSWucSUKNloPQPOY.html",
+          "url_hash": "a149c94877b86d75f7be718cba4a69688c7ce4a84559d8f339b6985256d09522",
+          "title": "Popular Display Refrigerator 480",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:15.087Z"
         }
       ]
     }
