@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6714,
+      "next_id": 6715,
       "links": [
         {
           "id": 1,
@@ -104820,6 +104820,16 @@
           "title": "Rain Umbrellas",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:27.592Z"
+        },
+        {
+          "id": 6714,
+          "code": "6714",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/accessories/shoe-crease-protectors-7E4Frp2WFjXfdUEOikQHI6cW.html",
+          "url_hash": "97d44f44cf24787e3b571613e80b9587c42cb59f908f223ee0895bcd49c09d6f",
+          "title": "Shoe Crease Protectors",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:28.012Z"
         }
       ]
     }
