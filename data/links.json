@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1227,
+      "next_id": 1228,
       "links": [
         {
           "id": 1,
@@ -49950,6 +49950,16 @@
           "title": "Junior Construction Site Supervisor (Re-advertised)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:07.777Z"
+        },
+        {
+          "id": 1227,
+          "code": "1227",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/C6PWO6enX5-senior-accountant-i",
+          "url_hash": "5ba7fad74a9c5beb6d006d8977a60706d2287fe563c6e420fa31d94fe9989bb5",
+          "title": "Senior Accountant I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:07.953Z"
         }
       ]
     }
