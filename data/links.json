@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5211,
+      "next_id": 5212,
       "links": [
         {
           "id": 1,
@@ -89790,6 +89790,16 @@
           "title": "Glide Matte Eyeliner Pencil Highly Pigmented Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:36.906Z"
+        },
+        {
+          "id": 5211,
+          "code": "5211",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/handaiyan-12-different-colors-53p87FPOF4gKDbuwPQEOslCH.html",
+          "url_hash": "9e1e0848e8d2594f400ebdd3a51ec8d751e63b3010bd5b8d41535fbe212db9c2",
+          "title": "HANDAIYAN ( 12 Different Colors)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:37.224Z"
         }
       ]
     }
