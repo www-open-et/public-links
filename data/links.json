@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5161,
+      "next_id": 5162,
       "links": [
         {
           "id": 1,
@@ -89290,6 +89290,16 @@
           "title": "አያት አበበች ጉበና ጀርባ የሚሸጥ ድጂታል ካርታ ያለው ቦታ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:17.539Z"
+        },
+        {
+          "id": 5161,
+          "code": "5161",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/ayaate-lamanoriyaa-merethe-yahona-botaa-yaduro-dijitaale-kaaretaa-yaalawe-ozmS569RuAxNFn3DBqUiyOab.html",
+          "url_hash": "8cb76f9559f4bac87d244fb1883b79b83dea215e109448015f6166de6fd949f6",
+          "title": "አያት ለመኖሪያ ምርጥ የሆነ ቦታ የዱሮ ዲጂታል ካርታ ያለው",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:17.973Z"
         }
       ]
     }
