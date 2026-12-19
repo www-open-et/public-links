@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3001,
+      "next_id": 3002,
       "links": [
         {
           "id": 1,
@@ -67690,6 +67690,16 @@
           "title": "Senior Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:10.247Z"
+        },
+        {
+          "id": 3001,
+          "code": "3001",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/tsQINTt8Ih-brand-manager",
+          "url_hash": "08f616a06e9849bcb9e20aa0c9244d2396002b397381aaf62a9e89fa8ceb2d20",
+          "title": "Brand Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:10.533Z"
         }
       ]
     }
