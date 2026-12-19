@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7068,
+      "next_id": 7069,
       "links": [
         {
           "id": 1,
@@ -108360,6 +108360,16 @@
           "title": "Saachi Ceramic Pizza Pan",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:05.263Z"
+        },
+        {
+          "id": 7068,
+          "code": "7068",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-and-dining/sonifer-waffle-maker-1uk7Pl92eza28nsTwiGIuF2n.html",
+          "url_hash": "9ad3442b7dfdbd4f8f7deaf4253665fe108f4bcef7959f7d6625401502feea17",
+          "title": "Sonifer Waffle Maker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:05.660Z"
         }
       ]
     }
