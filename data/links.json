@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 687,
+      "next_id": 688,
       "links": [
         {
           "id": 1,
@@ -44550,6 +44550,16 @@
           "title": "Titan Industrial Trading PLC – 5 Job Vacancies in Ethiopia | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:25.311Z"
+        },
+        {
+          "id": 687,
+          "code": "0687",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/top-beverage-industries-job-vacancy-junior-accountant-12-fresh-graduates-cc04b849",
+          "url_hash": "b58905ae20c2e397029f0dd724f0fd657e4dc4f9ea08a93d738d8f6609fe64a1",
+          "title": "Top Beverage Industries Job Vacancy – Junior Accountant (12 Fresh Graduates)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:25.537Z"
         }
       ]
     }
