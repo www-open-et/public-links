@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1952,
+      "next_id": 1953,
       "links": [
         {
           "id": 1,
@@ -57200,6 +57200,16 @@
           "title": "Field Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:46.116Z"
+        },
+        {
+          "id": 1952,
+          "code": "1952",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/VAakeemAd7-internal-auditor",
+          "url_hash": "7337dd72d0584efca71016cac0ef3d3200cfe7036ef5b7520480863030d04da9",
+          "title": "Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:46.365Z"
         }
       ]
     }
