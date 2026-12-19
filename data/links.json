@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3148,
+      "next_id": 3149,
       "links": [
         {
           "id": 1,
@@ -69160,6 +69160,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:51.456Z"
+        },
+        {
+          "id": 3148,
+          "code": "3148",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xMw9KMuuqr-intern-qc-chemist",
+          "url_hash": "68fcfcb97b6fc7419bb11d7c5944950240f4b611668c603ac25e32dd66e109ce",
+          "title": "Intern - QC Chemist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:51.721Z"
         }
       ]
     }
