@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4299,
+      "next_id": 4300,
       "links": [
         {
           "id": 1,
@@ -80670,6 +80670,16 @@
           "title": "Aosi Rose Gel Bra",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:47.472Z"
+        },
+        {
+          "id": 4299,
+          "code": "4299",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/borch-matfiya-kursi-7BlynWqSnk74yRMecL0CRcs2.html",
+          "url_hash": "b3e8b186d65ea5baf26e829bc4ea0e777006c62597b00a089e3a970d1a9b2615",
+          "title": "Borch Matfiya Kursi",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:48.052Z"
         }
       ]
     }
