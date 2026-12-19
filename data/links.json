@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 706,
+      "next_id": 707,
       "links": [
         {
           "id": 1,
@@ -44740,6 +44740,16 @@
           "title": "VisionFund MicroFinance Job Vacancy 2026 – 3 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:28.803Z"
+        },
+        {
+          "id": 706,
+          "code": "0706",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/volunteer-and-internship-opportunities-at-let-me-be-a-child-e-v-fresh-graduates-5268fa14",
+          "url_hash": "1ef9aab1280bbc5af9807049b625f72d05b463d2e2c06bb420e2984ea098730a",
+          "title": "Volunteer and Internship Opportunities at Let Me Be A Child e.V. – Fresh Graduates",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:29.014Z"
         }
       ]
     }
