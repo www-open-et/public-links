@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6751,
+      "next_id": 6752,
       "links": [
         {
           "id": 1,
@@ -105190,6 +105190,16 @@
           "title": "ባለብዙ አገልግሎት የህፃናት ወተትና ውሃ ማጠጫ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:43.965Z"
+        },
+        {
+          "id": 6751,
+          "code": "6751",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/baby-care/fruit-feeder-5hgxi5Y6AOKt84BToVj28Ajm.html",
+          "url_hash": "fa033a41bb0b317a7d14e198921bc2825cdde5f8f091cc2c7fdaeae4ed022da1",
+          "title": "Fruit Feeder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:44.478Z"
         }
       ]
     }
