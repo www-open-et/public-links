@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5396,
+      "next_id": 5397,
       "links": [
         {
           "id": 1,
@@ -91640,6 +91640,16 @@
           "title": "Prokudent Anti-Bakteriell Mund-Spray",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:49.022Z"
+        },
+        {
+          "id": 5396,
+          "code": "5396",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/prokudent-mouth-sprays-nMtwKbeO8vkg29FTAnjPBcRV.html",
+          "url_hash": "d58f5b0d7bf4d7263c520f995ced99da441c27a85044be210407a17caa30281d",
+          "title": "Prokudent Mouth Sprays",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:49.373Z"
         }
       ]
     }
