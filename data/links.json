@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2313,
+      "next_id": 2314,
       "links": [
         {
           "id": 1,
@@ -60810,6 +60810,16 @@
           "title": "Group Head of Digital Growth and Commercialization",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:13.245Z"
+        },
+        {
+          "id": 2313,
+          "code": "2313",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/dlpr5afaPZ-medical-laboratory-instructor",
+          "url_hash": "71d11b7894a5ff075c0df4a0112db3addd579c2b281d0a0bdf88e8e823559920",
+          "title": "Medical Laboratory Instructor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:13.481Z"
         }
       ]
     }
