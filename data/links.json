@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6831,
+      "next_id": 6832,
       "links": [
         {
           "id": 1,
@@ -105990,6 +105990,16 @@
           "title": "Car Body Cover",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:19.251Z"
+        },
+        {
+          "id": 6831,
+          "code": "6831",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/car-parts-and-accessories/car-body-cover-ri8c7Wkki0Bk3mlkzIUCcFCe.html",
+          "url_hash": "638200dc34a4dbcf0936af1f94d9f6b868f2e7fbbbe0f63012227aa92889ddc8",
+          "title": "Car Body Cover",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:19.797Z"
         }
       ]
     }
