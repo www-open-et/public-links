@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 228,
+      "next_id": 229,
       "links": [
         {
           "id": 1,
@@ -39960,6 +39960,16 @@
           "title": "Protection from Violence Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:06.689Z"
+        },
+        {
+          "id": 228,
+          "code": "0228",
+          "business": "yayehutmarket",
+          "url": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/job/22048/share/300001461057512?utm_medium=jobshare&utm_source=Internal%20Job%20Share",
+          "url_hash": "d2085a555da6e9704f589640c497908b92431bf6ab22baedba8edd1e9516b1ec",
+          "title": "Education Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:06.839Z"
         }
       ]
     }
