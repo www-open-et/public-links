@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6241,
+      "next_id": 6242,
       "links": [
         {
           "id": 1,
@@ -100090,6 +100090,16 @@
           "title": "Ashe Auto Spare Parts (Hilux)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:48.700Z"
+        },
+        {
+          "id": 6241,
+          "code": "6241",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/ashe-auto-spare-parts-jetur-air-cleaner-3WgEU9SMJM41N2DxsNw83dMU.html",
+          "url_hash": "5318d1b4ce8a4ca61314187bcee7659972a86f2ddac6d044990b477bf5c4caaa",
+          "title": "Ashe Auto Spare Parts (Jetur Air Cleaner)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:49.177Z"
         }
       ]
     }
