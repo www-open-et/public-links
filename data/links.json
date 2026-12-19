@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6465,
+      "next_id": 6466,
       "links": [
         {
           "id": 1,
@@ -102330,6 +102330,16 @@
           "title": "Core Drilling",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:28.649Z"
+        },
+        {
+          "id": 6465,
+          "code": "6465",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/computing-and-it-cvs/kefete-yaseraa-maasetaawaqiyaa-5cefpSIiag64ZzApKOZ2u8iH.html",
+          "url_hash": "8f81c619748502b3ad3c8ab854202f327045685956e66ce5036ae5dd30d94851",
+          "title": "ክፍት የስራ ማስታወቂያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:29.018Z"
         }
       ]
     }
