@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6758,
+      "next_id": 6759,
       "links": [
         {
           "id": 1,
@@ -105260,6 +105260,16 @@
           "title": "ጥራት ያለው የህፃናት ወተት መጥቢያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:47.052Z"
+        },
+        {
+          "id": 6758,
+          "code": "6758",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/bags/adidas-minimalist-bag-um7giTaltfMJb02wVNFRBzpe.html",
+          "url_hash": "332c3f8f61f3bd2092b1dd872de53acd43ef94480da9e81c493d4973eed087dc",
+          "title": "Adidas Minimalist Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:47.533Z"
         }
       ]
     }
