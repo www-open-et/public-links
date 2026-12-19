@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2017,
+      "next_id": 2018,
       "links": [
         {
           "id": 1,
@@ -57850,6 +57850,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:00.590Z"
+        },
+        {
+          "id": 2017,
+          "code": "2017",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Wi4a08KLOl-tsfp-officer",
+          "url_hash": "213143b0459dbc157fb6e5e2d19c1e8e022c05cd8fe0b58bd92861acbee0f040",
+          "title": "TSFP Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:00.837Z"
         }
       ]
     }
