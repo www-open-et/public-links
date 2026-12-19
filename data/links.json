@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5460,
+      "next_id": 5461,
       "links": [
         {
           "id": 1,
@@ -92280,6 +92280,16 @@
           "title": "Dogs Leash",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:13.623Z"
+        },
+        {
+          "id": 5460,
+          "code": "5460",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/pets-accessories/half-leter-anti-fella-shampoo-for-dogs-cJhaojpUuOblRUMrHYCS40WP.html",
+          "url_hash": "e638ec979e6537a328d1255b644c5a7f9e4a0f6b49afd56e545a2ef08a0fe626",
+          "title": "Half Leter Anti Fella Shampoo for Dogs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:13.973Z"
         }
       ]
     }
