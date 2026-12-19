@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 290,
+      "next_id": 291,
       "links": [
         {
           "id": 1,
@@ -40580,6 +40580,16 @@
           "title": "Akufada MFI – 16 Job Vacancies in Ethiopia (2026)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:16.397Z"
+        },
+        {
+          "id": 290,
+          "code": "0290",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/amg-holdings-job-vacancies-13-positions-58318905",
+          "url_hash": "8d6e65835abc498cc6d2d0257088a436a245372fb4ec96f043ed8a3d4f05ea60",
+          "title": "AMG Holdings Job Vacancies – 13 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:16.558Z"
         }
       ]
     }
