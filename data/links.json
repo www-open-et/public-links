@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 373,
+      "next_id": 374,
       "links": [
         {
           "id": 1,
@@ -41410,6 +41410,16 @@
           "title": "Digital Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:30.222Z"
+        },
+        {
+          "id": 373,
+          "code": "0373",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/director-product-development-management-9f9de4a6",
+          "url_hash": "ad77afd7f30684dcfeaaba4b4c7161f391b88cedd3c44ebcfab6731c3a96ae59",
+          "title": "Director, Product Development/Management",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:30.385Z"
         }
       ]
     }
