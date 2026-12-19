@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1027,
+      "next_id": 1028,
       "links": [
         {
           "id": 1,
@@ -47950,6 +47950,16 @@
           "title": "Maintenance Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:28.809Z"
+        },
+        {
+          "id": 1027,
+          "code": "1027",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7EIvfJwyXB-accountant",
+          "url_hash": "d2f6790f16edd17aecc1901c05bf446ba39aee0dd42e2924c6fbe98917eaa8a4",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:28.995Z"
         }
       ]
     }
