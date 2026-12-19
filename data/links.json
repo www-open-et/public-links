@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4055,
+      "next_id": 4056,
       "links": [
         {
           "id": 1,
@@ -78230,6 +78230,16 @@
           "title": "Insecticide ፀረ-ነፍሳት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:27.370Z"
+        },
+        {
+          "id": 4055,
+          "code": "4055",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/farm-machinery-equipment/meakida-high-pressure-washiour-8vz1G57GiTH20iwfd0ZxJlvh.html",
+          "url_hash": "9221696841dc6e39136de494c2a2291128439aa45bd85c7e821c5fd5d8cbaeab",
+          "title": "Meakida High Pressure Washiour",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:27.724Z"
         }
       ]
     }
