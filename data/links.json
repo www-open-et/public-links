@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2745,
+      "next_id": 2746,
       "links": [
         {
           "id": 1,
@@ -65130,6 +65130,16 @@
           "title": "Monitoring and Evaluation Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:00.156Z"
+        },
+        {
+          "id": 2745,
+          "code": "2745",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ntCteJEQmx-medical-officer",
+          "url_hash": "202b82fd73cdba1be47a49258811ae0f93d8da3707ca2e299a8166626fba8e32",
+          "title": "Medical Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:00.402Z"
         }
       ]
     }
