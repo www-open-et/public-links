@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1270,
+      "next_id": 1271,
       "links": [
         {
           "id": 1,
@@ -50380,6 +50380,16 @@
           "title": "Liaison Officer (Affairs Executive)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:16.127Z"
+        },
+        {
+          "id": 1270,
+          "code": "1270",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/DBRI7XG1ew-site-foreman-building-construction",
+          "url_hash": "b6830f47dff81db74bf91bce825ab495f6b625708dce2712b1abb6a90502e1ff",
+          "title": "Site Foreman – Building Construction",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:16.337Z"
         }
       ]
     }
