@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5855,
+      "next_id": 5856,
       "links": [
         {
           "id": 1,
@@ -96230,6 +96230,16 @@
           "title": "Kemei Professional Hair Clipper Km-1113",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:06.202Z"
+        },
+        {
+          "id": 5855,
+          "code": "5855",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/kemei-professional-hair-straight-comb-xDSLCK4zdgaKHmaPq4uSp2jq.html",
+          "url_hash": "67b814269a2d1579c3db2a21fd64e06683f11fbc7560f7449a18da6b402c8bdc",
+          "title": "Kemei Professional Hair Straight Comb",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:06.571Z"
         }
       ]
     }
