@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1805,
+      "next_id": 1806,
       "links": [
         {
           "id": 1,
@@ -55730,6 +55730,16 @@
           "title": "Senior Auto Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:13.926Z"
+        },
+        {
+          "id": 1805,
+          "code": "1805",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/REr4Zakj3K-safety-officer",
+          "url_hash": "f5e1675a45f877e4645ecad86fae5f07bd31241a8bbee694fd38342f04a98328",
+          "title": "Safety Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:14.119Z"
         }
       ]
     }
