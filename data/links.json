@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2769,
+      "next_id": 2770,
       "links": [
         {
           "id": 1,
@@ -65370,6 +65370,16 @@
           "title": "Office Engineer - ASSEGA Construction",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:06.289Z"
+        },
+        {
+          "id": 2769,
+          "code": "2769",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/oW88KpOZvI-hr-officer",
+          "url_hash": "0cb06660061d07956614247587ab3e76abb6a6df4907114d02d1141f3b5322d0",
+          "title": "HR officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:06.536Z"
         }
       ]
     }
