@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2593,
+      "next_id": 2594,
       "links": [
         {
           "id": 1,
@@ -63610,6 +63610,16 @@
           "title": "EXPERIENCED ALL-ROUND CHEF",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:22.263Z"
+        },
+        {
+          "id": 2593,
+          "code": "2593",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/kFHRIKKa6s-invitation-to-bid-itb-procurement-and-supply-of-coffee-seeds-farm-and-nursery-tools-and-solar-powered-water-pump-system",
+          "url_hash": "47c09cfd8b815b906a56a985c110d3062a2d95dfe514596a51eb78ce0fb1aa0a",
+          "title": "INVITATION TO BID (ITB) Procurement and Supply of Coffee Seeds, Farm and Nursery Tools, and Solar-Po",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:22.497Z"
         }
       ]
     }
