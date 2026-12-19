@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3730,
+      "next_id": 3731,
       "links": [
         {
           "id": 1,
@@ -74980,6 +74980,16 @@
           "title": "Bicycle Are Here for Your Kids",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:48.446Z"
+        },
+        {
+          "id": 3730,
+          "code": "3730",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/personal-mobility/corse-bike-hECnAhaBhxoQ4so8BY6wP0LG.html",
+          "url_hash": "243e546e465bf305cc4d3a227aecf043b8465d0e2b26ff635d0519b30910631c",
+          "title": "Corse Bike",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:48.722Z"
         }
       ]
     }
