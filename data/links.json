@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3459,
+      "next_id": 3460,
       "links": [
         {
           "id": 1,
@@ -72270,6 +72270,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:26.462Z"
+        },
+        {
+          "id": 3459,
+          "code": "3459",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/yR7ERRqsPXFyaqVL9",
+          "url_hash": "05bce7300210a6ca37fcba6323d11db9f1bfee2dda0473f5ef919dd138c17184",
+          "title": "Berhan Bank S.C Job Vacancy 2026 – 2 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:26.796Z"
         }
       ]
     }
