@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7255,
+      "next_id": 7256,
       "links": [
         {
           "id": 1,
@@ -110230,6 +110230,16 @@
           "title": "Rolling Cart Shelf/Storage Shelf",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:28.339Z"
+        },
+        {
+          "id": 7255,
+          "code": "7255",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/storage-organization/stainless-steel-shoes-rack-wBPtjUpyrTzqbppERwuccCMS.html",
+          "url_hash": "2f697b2a919f7c0914d07be40f486ce6321efee7b05c985f7cb83517e12ee346",
+          "title": "Stainless Steel Shoes Rack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:28.826Z"
         }
       ]
     }
