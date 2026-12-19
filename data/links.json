@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6964,
+      "next_id": 6965,
       "links": [
         {
           "id": 1,
@@ -107320,6 +107320,16 @@
           "title": "Vido Water Pump",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:19.237Z"
+        },
+        {
+          "id": 6964,
+          "code": "6964",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/fragrance/acqua-di-gio-pour-homme-yDxxo100anSDmKBdhz1K9xBZ.html",
+          "url_hash": "a16f5e59cde4e669d826e2e6696e95d3c4cf51f3d1d81e115c385355ac0e345e",
+          "title": "Acqua Di Giò Pour Homme",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:19.683Z"
         }
       ]
     }
