@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4207,
+      "next_id": 4208,
       "links": [
         {
           "id": 1,
@@ -79750,6 +79750,16 @@
           "title": "Shooter Air",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:16.251Z"
+        },
+        {
+          "id": 4207,
+          "code": "4207",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-tools/total-mixer-l6sl4Ys0AYgnDPJ2fqraFlbJ.html",
+          "url_hash": "bac5709a52e321de945b476b4414f4fcef895a72ae5dcd671d9637060671b836",
+          "title": "Total Mixer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:16.590Z"
         }
       ]
     }
