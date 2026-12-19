@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3732,
+      "next_id": 3733,
       "links": [
         {
           "id": 1,
@@ -75000,6 +75000,16 @@
           "title": "High Quality Scooter's For You",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:48.990Z"
+        },
+        {
+          "id": 3732,
+          "code": "3732",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/personal-mobility/kids-scooter-1luAE5oE1qoQwUCUu1bc19jk.html",
+          "url_hash": "4cc98ad2759d90d5b264aec39af8cb2079e3948a9ccac2bde8836592a50d4710",
+          "title": "Kids Scooter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:49.261Z"
         }
       ]
     }
