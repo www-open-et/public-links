@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3470,
+      "next_id": 3471,
       "links": [
         {
           "id": 1,
@@ -72380,6 +72380,16 @@
           "title": "Branch Business Manager I for Jimma District",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:29.663Z"
+        },
+        {
+          "id": 3470,
+          "code": "3470",
+          "business": "yayehutmarket",
+          "url": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+          "url_hash": "a1295b976d3779743cd793459c9be8eb97140b95c196fdcaa265e664c686488e",
+          "title": "MEAL Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:30.023Z"
         }
       ]
     }
