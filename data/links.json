@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1286,
+      "next_id": 1287,
       "links": [
         {
           "id": 1,
@@ -50540,6 +50540,16 @@
           "title": "Corporate Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:19.401Z"
+        },
+        {
+          "id": 1286,
+          "code": "1286",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/DeYbEZ1h4Z-laboratory-technologists",
+          "url_hash": "21255117f5d7799a4571aa3da8654014233999370681fda32e74f39d967f5628",
+          "title": "Laboratory Technologists",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:19.663Z"
         }
       ]
     }
