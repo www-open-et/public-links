@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4461,
+      "next_id": 4462,
       "links": [
         {
           "id": 1,
@@ -82290,6 +82290,16 @@
           "title": "Plumbing,Pump Repair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:49.350Z"
+        },
+        {
+          "id": 4461,
+          "code": "4461",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/building-and-trades-services/prayer-room-designers-3v4tqfou4eVYlMn2i2OceBud.html",
+          "url_hash": "48e587c2d5cb07d12abd41fa74a6a56a184819137fe3e13d69267fd0e6f9ce5c",
+          "title": "Prayer Room Designers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:49.640Z"
         }
       ]
     }
