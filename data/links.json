@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5969,
+      "next_id": 5970,
       "links": [
         {
           "id": 1,
@@ -97370,6 +97370,16 @@
           "title": "Hotel Consultancy Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:53.393Z"
+        },
+        {
+          "id": 5969,
+          "code": "5969",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/accessories-and-supplies-for-electronics/dji-rs5-and-rs5-combo-available-7xaQq1nwcvWkMbfDJ5mra0jB.html",
+          "url_hash": "7ac408781fc0461ea1103bad4f155af644f990508f13adb5f0a441f0e0a9a903",
+          "title": "Dji Rs5 and Rs5 Combo Available",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:53.759Z"
         }
       ]
     }
