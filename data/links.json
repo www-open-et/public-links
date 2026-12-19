@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1606,
+      "next_id": 1607,
       "links": [
         {
           "id": 1,
@@ -53740,6 +53740,16 @@
           "title": "Graduate Product Advocacy & Sales Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:31.188Z"
+        },
+        {
+          "id": 1606,
+          "code": "1606",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/LWw0XBlz9T-project-livelihood-officer-abbiy-addi",
+          "url_hash": "abb60f4982d7ea8aec66bd45cae1284d3b7b8b28e8c09cbf55309899537d9c5a",
+          "title": "Project Livelihood Officer (Abbiy Addi)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:31.386Z"
         }
       ]
     }
