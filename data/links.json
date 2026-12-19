@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2250,
+      "next_id": 2251,
       "links": [
         {
           "id": 1,
@@ -60180,6 +60180,16 @@
           "title": "Best Paint Industry General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:57.925Z"
+        },
+        {
+          "id": 2250,
+          "code": "2250",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/cMcalunOTY-system-and-network-officer-junior-it-officer",
+          "url_hash": "f3679d8822bfee455df3e20b5f6351de6f5d8d31a01dfe3308a374074c955b00",
+          "title": "System and Network Officer / Junior IT Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:58.176Z"
         }
       ]
     }
