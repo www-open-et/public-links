@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 773,
+      "next_id": 774,
       "links": [
         {
           "id": 1,
@@ -45410,6 +45410,16 @@
           "title": "Branch Laon Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:40.926Z"
+        },
+        {
+          "id": 773,
+          "code": "0773",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/1AnIS4OmAi-senior-accountant-wholesale-commercial-operations",
+          "url_hash": "0c1013851713eb1785b22ce43dc45ad74717bc161c95d9b332c96e5c3fafa83a",
+          "title": "Senior Accountant (Wholesale & Commercial Operations)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:41.084Z"
         }
       ]
     }
