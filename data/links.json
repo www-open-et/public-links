@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4394,
+      "next_id": 4395,
       "links": [
         {
           "id": 1,
@@ -81620,6 +81620,16 @@
           "title": "Nike X Gray Spacious Gym Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:27.393Z"
+        },
+        {
+          "id": 4394,
+          "code": "4394",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/prada-milano-5BgPj8fx2dStpL9Ot5unTSVa.html",
+          "url_hash": "a1b0af99b937c768f1f7e419efc2854531a7a025fa56ad2be5c2d56489dc6426",
+          "title": "Prada Milano",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:27.700Z"
         }
       ]
     }
