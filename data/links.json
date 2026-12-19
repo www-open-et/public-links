@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7028,
+      "next_id": 7029,
       "links": [
         {
           "id": 1,
@@ -107960,6 +107960,16 @@
           "title": "Kumtel Room Heater",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:47.093Z"
+        },
+        {
+          "id": 7028,
+          "code": "7028",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/kumtel-room-heater-f6hqxPD7KMJi39YZH7NtyW2.html",
+          "url_hash": "94609b3346b3bc33c23a30454f1335101c69ba49249c1355156b618a4e27b74a",
+          "title": "Kumtel Room Heater",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:47.484Z"
         }
       ]
     }
