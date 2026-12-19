@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5882,
+      "next_id": 5883,
       "links": [
         {
           "id": 1,
@@ -96500,6 +96500,16 @@
           "title": "Toy Helicopter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:16.811Z"
+        },
+        {
+          "id": 5882,
+          "code": "5882",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/toys/valentine-teddy-bear-gift-f548Fc45N1DW7oVMynh27CPg.html",
+          "url_hash": "11c89bc6b52acb404066b70fad1449618a6ac23d68118d0301a2423a5445c663",
+          "title": "Valentine Teddy Bear Gift",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:17.195Z"
         }
       ]
     }
