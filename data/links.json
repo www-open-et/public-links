@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4723,
+      "next_id": 4724,
       "links": [
         {
           "id": 1,
@@ -84910,6 +84910,16 @@
           "title": "የሚከራይ ለባንክ እና ለካፌ ወይም ለፈርኒቸር የሚሆን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:22.361Z"
+        },
+        {
+          "id": 4723,
+          "code": "4723",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/yamikaraaye-magaazane-12Pnow8zjASVhH6sb07FkPlJ.html",
+          "url_hash": "16c7761256c75ddba8449a1909cf5c3d54630d2b9f8e3c26100c0a6a267b2df3",
+          "title": "የሚከራይ መጋዘን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:22.725Z"
         }
       ]
     }
