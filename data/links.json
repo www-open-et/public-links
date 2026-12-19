@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2380,
+      "next_id": 2381,
       "links": [
         {
           "id": 1,
@@ -61480,6 +61480,16 @@
           "title": "Senior Machine Mixer Operator.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:30.264Z"
+        },
+        {
+          "id": 2380,
+          "code": "2380",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/fVQnWIdaHB-sales-and-marketing-head",
+          "url_hash": "1ef1dce8f4abcd8dd869fdd3329cdf544ab25b9f5084b648e6886232498c6872",
+          "title": "Sales and Marketing Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:30.529Z"
         }
       ]
     }
