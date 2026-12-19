@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4423,
+      "next_id": 4424,
       "links": [
         {
           "id": 1,
@@ -81910,6 +81910,16 @@
           "title": "Nuba Shea Butter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:36.745Z"
+        },
+        {
+          "id": 4423,
+          "code": "4423",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/original-dxn-aloe-v-aqua-gel-7WZwjRv4zHOAcnV8aYDSvblB.html",
+          "url_hash": "dbd661f95a9d07294db64c045a0d0b80a1768e1fbe8a2fd5525d79f5a79e2917",
+          "title": "Original DXN Aloe.V Aqua Gel",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:37.106Z"
         }
       ]
     }
