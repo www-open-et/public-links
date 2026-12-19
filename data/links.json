@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1683,
+      "next_id": 1684,
       "links": [
         {
           "id": 1,
@@ -54510,6 +54510,16 @@
           "title": "Junior Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:47.547Z"
+        },
+        {
+          "id": 1683,
+          "code": "1683",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/NqebA3Palu-accountant-accounts-payable",
+          "url_hash": "9a77d65e3af05519ec1256e2c1eb4e3802cb53e07bf19116eb3dcf435015ad3c",
+          "title": "Accountant: Accounts Payable",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:47.741Z"
         }
       ]
     }
