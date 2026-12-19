@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3000,
+      "next_id": 3001,
       "links": [
         {
           "id": 1,
@@ -67680,6 +67680,16 @@
           "title": "Senior Product Development Expert - Retail & MSME",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:09.952Z"
+        },
+        {
+          "id": 3000,
+          "code": "3000",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/toPWPWspsb-senior-internal-auditor",
+          "url_hash": "209342e6cc77b2cbb9e829ef4f56ec60b7eef697f7742b92f22dd1d29282910d",
+          "title": "Senior Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:10.247Z"
         }
       ]
     }
