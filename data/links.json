@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 770,
+      "next_id": 771,
       "links": [
         {
           "id": 1,
@@ -45380,6 +45380,16 @@
           "title": "Junior Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:40.428Z"
+        },
+        {
+          "id": 770,
+          "code": "0770",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/18VktIDCrL-social-media-manager",
+          "url_hash": "af9099dd595dd9c1ba00b2923e609e23af8bec75014a1382acc6c3fd10070478",
+          "title": "Social Media Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:40.598Z"
         }
       ]
     }
