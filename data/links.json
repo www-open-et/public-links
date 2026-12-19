@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4242,
+      "next_id": 4243,
       "links": [
         {
           "id": 1,
@@ -80100,6 +80100,16 @@
           "title": "Durex Condoms",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:28.147Z"
+        },
+        {
+          "id": 4242,
+          "code": "4242",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/sexual-wellness/original-viga-delay-spray-for-premature-ejaculation-3oLEuAd5cHjm1CNUxYKqWwk2.html",
+          "url_hash": "17eaa0c43ca2172ff8860118981c255b1bd646da30cfb655ee53c37073aaa877",
+          "title": "Original Viga Delay Spray for Premature Ejaculation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:28.458Z"
         }
       ]
     }
