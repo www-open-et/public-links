@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6476,
+      "next_id": 6477,
       "links": [
         {
           "id": 1,
@@ -102440,6 +102440,16 @@
           "title": "Table Mate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:33.206Z"
+        },
+        {
+          "id": 6476,
+          "code": "6476",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/decor-accessories/truelove-teru-laave-berede-lebese-jTyFgWtFQkeCo7bp4BNTKr6p.html",
+          "url_hash": "5157827f9dc7ef71ee45e683385c8604e462dc6e1b9aace8cb65c9756cf49417",
+          "title": "Truelove ትሩ ላቭ ብርድ ልብስ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:33.671Z"
         }
       ]
     }
