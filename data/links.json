@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6472,
+      "next_id": 6473,
       "links": [
         {
           "id": 1,
@@ -102400,6 +102400,16 @@
           "title": "Rechargeable Emergency Light",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:31.607Z"
+        },
+        {
+          "id": 6472,
+          "code": "6472",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/decor-accessories/retractable-clothesline-rope-1mjVKfqzytCThTdkrhcGPFVZ.html",
+          "url_hash": "05749f007b80b5fd746d7a0be727a9caa2dcdbba720c995422df39abe3a02a1e",
+          "title": "Retractable Clothesline Rope",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:31.991Z"
         }
       ]
     }
