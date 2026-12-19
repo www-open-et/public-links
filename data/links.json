@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1541,
+      "next_id": 1542,
       "links": [
         {
           "id": 1,
@@ -53090,6 +53090,16 @@
           "title": "Business Information Systems (BIS) Officer – ERP/POS Administration & Support",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:17.060Z"
+        },
+        {
+          "id": 1541,
+          "code": "1541",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Jz8CluWnjO-shelter-and-operations-coordinator",
+          "url_hash": "e93cc65ad8019798ece98a40f6d8ba1edcaaafb8d152cb18a78547aac89c98cb",
+          "title": "SHELTER AND OPERATIONS COORDINATOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:17.273Z"
         }
       ]
     }
