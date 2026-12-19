@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4059,
+      "next_id": 4060,
       "links": [
         {
           "id": 1,
@@ -78270,6 +78270,16 @@
           "title": "Robin Gasoline Engine 9hp",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:28.626Z"
+        },
+        {
+          "id": 4059,
+          "code": "4059",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/farm-machinery-equipment/sprinkler-high-quality-agricultural-rain-gun-sprinkler-up-to-42meter-agAQ4BuVIjI1C0Xr56Gi0mjj.html",
+          "url_hash": "40ace93e720980cd34f8359ee2fc244f4845ac64b2076388e3bce14436e9e561",
+          "title": "Sprinkler High-quality Agricultural Rain Gun Sprinkler Up To 42meter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:28.948Z"
         }
       ]
     }
