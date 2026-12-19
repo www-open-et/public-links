@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 671,
+      "next_id": 672,
       "links": [
         {
           "id": 1,
@@ -44390,6 +44390,16 @@
           "title": "Sexual and Reproductive Health and Right (SRHR) Project Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:22.611Z"
+        },
+        {
+          "id": 671,
+          "code": "0671",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/siinqee-bank-13-job-vacancies-2026-6c9166b8",
+          "url_hash": "e8da26a2a5d00f97a7860998a3dc61bf157b0161778d76f7645d7da8a16eda20",
+          "title": "Siinqee Bank – 13 Job Vacancies | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:22.786Z"
         }
       ]
     }
