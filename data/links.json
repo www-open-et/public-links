@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1709,
+      "next_id": 1710,
       "links": [
         {
           "id": 1,
@@ -54770,6 +54770,16 @@
           "title": "SBC and GYSI Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:53.109Z"
+        },
+        {
+          "id": 1709,
+          "code": "1709",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/OboQ6K3emQ-mechanical-maintenance-technician",
+          "url_hash": "90083183f1acadce7f344023092eb82a26111c47602e49b818af36c2495087c9",
+          "title": "የሜካኒካል ጥገና ቴክኒሻን (Mechanical Maintenance Technician)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:53.315Z"
         }
       ]
     }
