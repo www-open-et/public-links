@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5623,
+      "next_id": 5624,
       "links": [
         {
           "id": 1,
@@ -93910,6 +93910,16 @@
           "title": "Finder Safety Shoes$$",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:20.811Z"
+        },
+        {
+          "id": 5623,
+          "code": "5623",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/heckel-stylish-safety-shoe-seefeti-chaamaa-wB7AmBQ5vu5jZuZyBLP6fEDD.html",
+          "url_hash": "35e535ea9f08bc5b9498c72bcbb1d3ad598fc2bf2145769b70283c1e20050d29",
+          "title": "Heckel Stylish Safety Shoe ሴፍቲ ጫማ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:21.190Z"
         }
       ]
     }
