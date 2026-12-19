@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4007,
+      "next_id": 4008,
       "links": [
         {
           "id": 1,
@@ -77750,6 +77750,16 @@
           "title": "Car Labor-Saving Jack Ratchet Wrench Scissor Jack",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:12.156Z"
+        },
+        {
+          "id": 4007,
+          "code": "4007",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/car-parts-and-accessories/engines-reliable-petrol-diesel-engines-for-every-job-O1ZOctILqfnN9CFp5uPu2tY.html",
+          "url_hash": "c518ae45d2cbe464d283198c8f2613854fda13acb1d40b9dd45c7c228c63792e",
+          "title": "Engines – Reliable Petrol Diesel Engines For Every Job",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:12.524Z"
         }
       ]
     }
