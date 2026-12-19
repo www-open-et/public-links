@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3193,
+      "next_id": 3194,
       "links": [
         {
           "id": 1,
@@ -69610,6 +69610,16 @@
           "title": "SENIOR ICT SYSTEM INTEGRATION & KEY ACCOUNT MANAGER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:04.164Z"
+        },
+        {
+          "id": 3193,
+          "code": "3193",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/yUI3WTIJ7Z-project-officer-coffee",
+          "url_hash": "ccfc9879b5e4b2755f0c516f15560d6de829c034a66f522254f17784bdee26e8",
+          "title": "Project Officer _ Coffee",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:04.420Z"
         }
       ]
     }
