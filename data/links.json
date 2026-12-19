@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5007,
+      "next_id": 5008,
       "links": [
         {
           "id": 1,
@@ -87750,6 +87750,16 @@
           "title": "Samsung 16kg Automatic Waching",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:08.981Z"
+        },
+        {
+          "id": 5007,
+          "code": "5007",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/home-appliances/sanford-clothes-shoes-washing-machine-yachaamaa-yakaalesi-enaa-yalebese-maathabiyaa-rhtkc0U7B9adiU5H0he9K0kT.html",
+          "url_hash": "37e324c81d3d6ecbf7846f31c427aac558c1a934069110743b29d085daa71225",
+          "title": "Sanford Clothes Shoes Washing Machine የጫማ፣ የካልሲ እና የልብስ ማጠቢያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:09.341Z"
         }
       ]
     }
