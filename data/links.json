@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7110,
+      "next_id": 7111,
       "links": [
         {
           "id": 1,
@@ -108780,6 +108780,16 @@
           "title": "4in1 Compact Power Massage",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:23.031Z"
+        },
+        {
+          "id": 7110,
+          "code": "7110",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/massagers/8-ba-1-yasawenate-maasaajare-1nFcCe3t91kfp1ClfJnUv2k9.html",
+          "url_hash": "817a9d3a75a8f64f2c677b23d5482538f2420dd20e0d54dd6fa3c253aada2289",
+          "title": "8 በ 1 የሰውነት ማሳጀር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:23.415Z"
         }
       ]
     }
