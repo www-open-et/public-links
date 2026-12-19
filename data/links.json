@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7032,
+      "next_id": 7033,
       "links": [
         {
           "id": 1,
@@ -108000,6 +108000,16 @@
           "title": "Mini Foldable Washing Machin",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:48.883Z"
+        },
+        {
+          "id": 7032,
+          "code": "7032",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/mini-sewing-machine-z0hzE5dEIQqIrdwMN9UA4JBf.html",
+          "url_hash": "b94674245eb8ce60a61f164aac7fbc0cf842eaa1e38a5c5821c862874a5dd815",
+          "title": "Mini Sewing Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:49.259Z"
         }
       ]
     }
