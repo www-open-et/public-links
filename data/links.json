@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2631,
+      "next_id": 2632,
       "links": [
         {
           "id": 1,
@@ -63990,6 +63990,16 @@
           "title": "Sales Representative /Equipment and Machinery/",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:31.580Z"
+        },
+        {
+          "id": 2631,
+          "code": "2631",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/lDsryap1qY-counsellor",
+          "url_hash": "4cae2b761063e624fca1d33682277e67cbd468f03b8b99da9b08ce5aa268e30a",
+          "title": "Counsellor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:31.858Z"
         }
       ]
     }
