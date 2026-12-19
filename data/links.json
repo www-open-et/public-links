@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4146,
+      "next_id": 4147,
       "links": [
         {
           "id": 1,
@@ -79140,6 +79140,16 @@
           "title": "Ingco Multi Meter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:56.628Z"
+        },
+        {
+          "id": 4146,
+          "code": "4146",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/measuring-and-layout-tools/leather-meter-royce-zcUfOk3H3di3keLniwLpHBZc.html",
+          "url_hash": "530940087327f73b1a05f9a48d10418e33cad49ba39650d144f4a7ce58f3df8d",
+          "title": "Leather Meter Royce",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:56.961Z"
         }
       ]
     }
