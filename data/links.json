@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3720,
+      "next_id": 3721,
       "links": [
         {
           "id": 1,
@@ -74880,6 +74880,16 @@
           "title": "Only Hands Free Electric Breast Pump",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:45.471Z"
+        },
+        {
+          "id": 3720,
+          "code": "3720",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/maternity-and-pregnancy/wearable-breast-milk-collector-l8XFYpqtwObKX6uprmnKnuEp.html",
+          "url_hash": "e26a9f614949e746f6bd9398c0013620ddfb96035310ee0f88d3b233c162ef50",
+          "title": "Wearable Breast Milk Collector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:45.770Z"
         }
       ]
     }
