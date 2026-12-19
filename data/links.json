@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 814,
+      "next_id": 815,
       "links": [
         {
           "id": 1,
@@ -45820,6 +45820,16 @@
           "title": "Social Media management Experts",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:48.385Z"
+        },
+        {
+          "id": 814,
+          "code": "0814",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2JpmGh7ua8-production-manager",
+          "url_hash": "d852e8f9279308ddeb895d1077b17f7b26c85d41176dc794dfd09eeb2a77c896",
+          "title": "Production Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:48.563Z"
         }
       ]
     }
