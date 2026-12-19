@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6744,
+      "next_id": 6745,
       "links": [
         {
           "id": 1,
@@ -105120,6 +105120,16 @@
           "title": "ምቾት ያለው የልጆች ፖፖ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:40.889Z"
+        },
+        {
+          "id": 6744,
+          "code": "6744",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/babies-and-kids-accessories/yahetsaanaate-laselaasaa-yagulebate-makalaakayaa-62FgbDSvZ8s6qx2pKQkyBNFc.html",
+          "url_hash": "1304993afd53e10a05678d0427d3e4ab3109c05e36e6737797fddb08ff31d856",
+          "title": "የህጻናት ለስላሳ የጉልበት መከላከያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:41.431Z"
         }
       ]
     }
