@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4968,
+      "next_id": 4969,
       "links": [
         {
           "id": 1,
@@ -87360,6 +87360,16 @@
           "title": "Redmi Buds 6 Play",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:54.051Z"
+        },
+        {
+          "id": 4968,
+          "code": "4968",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/samsung-galaxy-buds-3-pro-nc-cTxoKYycnycvSMNmpgfxFxw7.html",
+          "url_hash": "376cfdecaf23369db33fc8b7f35fd2e8b2680cb3f734017e72ea7b505f44fb0d",
+          "title": "Samsung Galaxy Buds 3 Pro Nc",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:54.411Z"
         }
       ]
     }
