@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4997,
+      "next_id": 4998,
       "links": [
         {
           "id": 1,
@@ -87650,6 +87650,16 @@
           "title": "Cloud 14kg Waching Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:05.249Z"
+        },
+        {
+          "id": 4997,
+          "code": "4997",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/home-appliances/evrest-9-kg-waching-machine-APTCXJ2HgBuxoNCd6KkEGl9J.html",
+          "url_hash": "0806799fd2cf04567ce6725da2abdef5b946f9c4b7763c939661f577b2696f79",
+          "title": "Evrest 9 Kg Waching Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:05.586Z"
         }
       ]
     }
