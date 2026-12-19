@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3901,
+      "next_id": 3902,
       "links": [
         {
           "id": 1,
@@ -76690,6 +76690,16 @@
           "title": "Private Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:40.018Z"
+        },
+        {
+          "id": 3901,
+          "code": "3901",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/engineering-and-architecture-cvs/mechanical-bdr5fC7Cp0ty1lTt2SLjrQW.html",
+          "url_hash": "021e131435ec5ac3063427255d8fe0b6da51cf51ea1be8d1f25fb75b054cbebf",
+          "title": "Mechanical",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:40.294Z"
         }
       ]
     }
