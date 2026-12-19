@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3356,
+      "next_id": 3357,
       "links": [
         {
           "id": 1,
@@ -71240,6 +71240,16 @@
           "title": "Manager, Internal Audit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:57.173Z"
+        },
+        {
+          "id": 3356,
+          "code": "3356",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/LuDPkYxj45zM9vq69",
+          "url_hash": "65eeda619521bb1ca086f23639060e9a35cc0f030bea302b219b2f118047fff1",
+          "title": "IT Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:57.424Z"
         }
       ]
     }
