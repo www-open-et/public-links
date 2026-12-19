@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3897,
+      "next_id": 3898,
       "links": [
         {
           "id": 1,
@@ -76650,6 +76650,16 @@
           "title": "Ato Beamlak Tesfaye",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:38.774Z"
+        },
+        {
+          "id": 3897,
+          "code": "3897",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/dogs-and-puppies/1-3-months-male-purebred-maltese-v60znjWXVmNJjzYZQJ47o9s6.html",
+          "url_hash": "90897d956b2bdbd4d67f628d53f776b9f8e213415013d019242a79e5e9786e39",
+          "title": "1-3 months Male Purebred Maltese",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:39.133Z"
         }
       ]
     }
