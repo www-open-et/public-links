@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 412,
+      "next_id": 413,
       "links": [
         {
           "id": 1,
@@ -41800,6 +41800,16 @@
           "title": "English Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:38.786Z"
+        },
+        {
+          "id": 412,
+          "code": "0412",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/enterprise-partner-manager-internal-external-50a55e5b",
+          "url_hash": "d6681f16e3a9bbc40ae0bce15bfc43d402bc748ab3f69093249a4f53b3ebaa89",
+          "title": "Enterprise Partner Manager ( Internal/External)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:38.964Z"
         }
       ]
     }
