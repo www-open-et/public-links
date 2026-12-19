@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3706,
+      "next_id": 3707,
       "links": [
         {
           "id": 1,
@@ -74740,6 +74740,16 @@
           "title": "Saachi Original Juicer – Double Container, Double Freshness!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:41.387Z"
+        },
+        {
+          "id": 3706,
+          "code": "3706",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-appliances/smart-water-filter-AZddj94uO2Povj0N0HmREfAa.html",
+          "url_hash": "bb26a2a615490f2f1176e0a855d53d2f0ea5b56d42ede5923d9cc035b44d65ce",
+          "title": "Smart Water Filter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:41.670Z"
         }
       ]
     }
