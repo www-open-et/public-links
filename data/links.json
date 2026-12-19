@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2930,
+      "next_id": 2931,
       "links": [
         {
           "id": 1,
@@ -66980,6 +66980,16 @@
           "title": "Civil Enginer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:50.919Z"
+        },
+        {
+          "id": 2930,
+          "code": "2930",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/rtuW2W7KzR-maintenance-worker",
+          "url_hash": "c3a0f89422571f955b5068f46c1f4229eb10ab003eead9680595ec3aecac8e11",
+          "title": "Maintenance Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:51.143Z"
         }
       ]
     }
