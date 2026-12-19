@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4751,
+      "next_id": 4752,
       "links": [
         {
           "id": 1,
@@ -85190,6 +85190,16 @@
           "title": "Steam Wallet Gift Card",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:32.749Z"
+        },
+        {
+          "id": 4751,
+          "code": "4751",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computer-and-it-services/the-elder-scrolls-iv-oblivion-remastered-xbox-series-x-s-pc-56cCJSBqH1U9IFYMJ4QF5adZ.html",
+          "url_hash": "223ad317dd77509ec07e3dcf791dc775cf4017ae5270051059a1721c776da08a",
+          "title": "The Elder Scrolls Iv: Oblivion Remastered Xbox Series X|s/Pc",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:33.084Z"
         }
       ]
     }
