@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4139,
+      "next_id": 4140,
       "links": [
         {
           "id": 1,
@@ -79070,6 +79070,16 @@
           "title": "Electiric Brust Pump",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:54.529Z"
+        },
+        {
+          "id": 4139,
+          "code": "4139",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/maternity-and-pregnancy/electric-breast-pump-snttaOKZ08fVBu4VWRIXVoab.html",
+          "url_hash": "094199446e36f1537e21889a310c4766f9825dc4f18bcacf6bdb41d589610db7",
+          "title": "Electric Breast Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:54.867Z"
         }
       ]
     }
