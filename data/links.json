@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6787,
+      "next_id": 6788,
       "links": [
         {
           "id": 1,
@@ -105550,6 +105550,16 @@
           "title": "From Old to New House | Renovation Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:00.027Z"
+        },
+        {
+          "id": 6787,
+          "code": "6787",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/building-and-trades-services/house-construction-9T5ARv4LPvXxLeufynEbyGyA.html",
+          "url_hash": "7d170878fb9b236296d8901bf81271f0e7ae551288c59a29695c6927b71d3566",
+          "title": "House Construction",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:00.414Z"
         }
       ]
     }
