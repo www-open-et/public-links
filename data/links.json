@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 938,
+      "next_id": 939,
       "links": [
         {
           "id": 1,
@@ -47060,6 +47060,16 @@
           "title": "Production Manager/Operation Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:11.950Z"
+        },
+        {
+          "id": 938,
+          "code": "0938",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/57YsagoCYl-communications-lead-iwork-programme",
+          "url_hash": "aed53141173ae2b1637dca42bd28217c6b0cba2cebc86ee8dbde1670a976c5d8",
+          "title": "Communications Lead - iWork Programme",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:12.102Z"
         }
       ]
     }
