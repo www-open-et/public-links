@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5705,
+      "next_id": 5706,
       "links": [
         {
           "id": 1,
@@ -94730,6 +94730,16 @@
           "title": "Brand New Molten Ball",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:55.354Z"
+        },
+        {
+          "id": 5705,
+          "code": "5705",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/sports-bicycles-and-fitness/molten-fiba-gg7x-glMLMfFnUxyfTFkfGLHHU4Hx.html",
+          "url_hash": "d6c418a1eaef379c396075b3dfcf47cfab351c57f270951c6f7d6db8491391e7",
+          "title": "Molten Fiba Gg7x.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:55.756Z"
         }
       ]
     }
