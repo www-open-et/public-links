@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5657,
+      "next_id": 5658,
       "links": [
         {
           "id": 1,
@@ -94250,6 +94250,16 @@
           "title": "Skin1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:35.493Z"
+        },
+        {
+          "id": 5657,
+          "code": "5657",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/skinoren-cream-20-azelaic-acid-1saSKbHKtW1I6E5tVOCRx1pw.html",
+          "url_hash": "229311c3211abc5cdfd9fca14c6fe3ebe7dc1a05737765505c94b97e241109f2",
+          "title": "Skinoren Cream 20% Azelaic Acid",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:35.868Z"
         }
       ]
     }
