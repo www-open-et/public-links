@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6172,
+      "next_id": 6173,
       "links": [
         {
           "id": 1,
@@ -99400,6 +99400,16 @@
           "title": "Personal Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:19.297Z"
+        },
+        {
+          "id": 6172,
+          "code": "6172",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/other-cvs/video-editing-BSUlCI5P7pPEg7KQ4zGv2ptl.html",
+          "url_hash": "4226b84cff4d85a3e214a2f8fdc016d6872b443ecabe843aaa74318cfd427b4d",
+          "title": "Video Editing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:19.687Z"
         }
       ]
     }
