@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7253,
+      "next_id": 7254,
       "links": [
         {
           "id": 1,
@@ -110210,6 +110210,16 @@
           "title": "Multifunctional Dirty Clothes/Laundry Baskets",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:27.414Z"
+        },
+        {
+          "id": 7253,
+          "code": "7253",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/storage-organization/non-bending-garbage-bin-storage-rack-aE090b4cc2ZjvLU941hLI8k4.html",
+          "url_hash": "699ee0fd0b013ef51a06223d4c059ff67aabecf85e45f5b059f20b8821db6962",
+          "title": "Non-bending Garbage Bin Storage Rack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:27.918Z"
         }
       ]
     }
