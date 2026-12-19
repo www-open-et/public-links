@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3916,
+      "next_id": 3917,
       "links": [
         {
           "id": 1,
@@ -76840,6 +76840,16 @@
           "title": "በጨረታ የተገዛ የሊዝ መሬት ሽያጭ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:44.457Z"
+        },
+        {
+          "id": 3916,
+          "code": "3916",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/land-and-plots-for-sale/yamishathe-lagebaataa-yamihone-botaa-hsF6lQTBlOiTJC8n8954LX12.html",
+          "url_hash": "03eb903062e98a4e77192842734fcec073a30835e827d7a6e4558169eecb0f68",
+          "title": "የሚሸጥ ለግባታ የሚሆን ቦታ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:44.783Z"
         }
       ]
     }
