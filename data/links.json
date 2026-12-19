@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2856,
+      "next_id": 2857,
       "links": [
         {
           "id": 1,
@@ -66240,6 +66240,16 @@
           "title": "Pre-Recorded Video Teachers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:30.703Z"
+        },
+        {
+          "id": 2856,
+          "code": "2856",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qMCgkk0UsA-sewing-supervisor",
+          "url_hash": "1a564fc5c02549c0de58331502f9188283b8230dbcd8109fce6b7c031229f96c",
+          "title": "Sewing Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:31.008Z"
         }
       ]
     }
