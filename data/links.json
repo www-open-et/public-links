@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5148,
+      "next_id": 5149,
       "links": [
         {
           "id": 1,
@@ -89160,6 +89160,16 @@
           "title": "Seven Star Juicer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:12.625Z"
+        },
+        {
+          "id": 5148,
+          "code": "5148",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/sokany-multi-purpose-blender-C3GWPvJTiQA33SEK5IWEwsnb.html",
+          "url_hash": "992caf809b394400c87b73ee19249d2cb1e6fec862b678118ec460e5c84b72ba",
+          "title": "Sokany Multi-purpose Blender",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:12.998Z"
         }
       ]
     }
