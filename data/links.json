@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3379,
+      "next_id": 3380,
       "links": [
         {
           "id": 1,
@@ -71470,6 +71470,16 @@
           "title": "General Manager-– Kerchanshe Equipment/ Construction Machineries Department",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:03.769Z"
+        },
+        {
+          "id": 3379,
+          "code": "3379",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/Vh7Q1jPovaYa3pix9",
+          "url_hash": "0320fce018c59436fc0b84e46f90f42c33eaa8511b1b1e11788b6da080e4e06c",
+          "title": "Tsehai Young Leaders Fellow",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:04.013Z"
         }
       ]
     }
