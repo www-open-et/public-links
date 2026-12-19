@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6743,
+      "next_id": 6744,
       "links": [
         {
           "id": 1,
@@ -105110,6 +105110,16 @@
           "title": "ለገና ስጦታ(Christmas Gift) Baby Play Mat",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:40.383Z"
+        },
+        {
+          "id": 6743,
+          "code": "6743",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/babies-and-kids-accessories/mecote-yaalawe-yalejoce-popo-eKtM6duSqkYAJI9EsXCElKxD.html",
+          "url_hash": "f6422f4963881c47021a3d480194c21a59631a0b3f96e5b5bc0cc4673a813081",
+          "title": "ምቾት ያለው የልጆች ፖፖ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:40.889Z"
         }
       ]
     }
