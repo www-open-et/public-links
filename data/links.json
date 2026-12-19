@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5556,
+      "next_id": 5557,
       "links": [
         {
           "id": 1,
@@ -93240,6 +93240,16 @@
           "title": "Led TVS Repair (Led,Lcd)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:53.740Z"
+        },
+        {
+          "id": 5556,
+          "code": "5556",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/repair-services/lighting-repair-and-fixture-service-CqvxvmGzmUK09nfErwANwUeE.html",
+          "url_hash": "c06efea9efb0b9336748ff11e0ff329a3c125fa6ef0cb79d560da6f0909b6f8c",
+          "title": "Lighting Repair and Fixture Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:54.174Z"
         }
       ]
     }
