@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6073,
+      "next_id": 6074,
       "links": [
         {
           "id": 1,
@@ -98410,6 +98410,16 @@
           "title": "8pcs Knife Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:37.600Z"
+        },
+        {
+          "id": 6073,
+          "code": "6073",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/kitchen-and-dining/delisoga-branded-glass-whiskey-decanter-and-tumbler-set-giEfPngtEUMOic94NtjeoyIX.html",
+          "url_hash": "bacdccf34b68fa1a0be9d80212a5d7fc92040c35f81e319be5df0220f2e6864d",
+          "title": "Delisoga Branded Glass Whiskey Decanter And Tumbler Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:38.088Z"
         }
       ]
     }
