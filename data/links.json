@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3413,
+      "next_id": 3414,
       "links": [
         {
           "id": 1,
@@ -71810,6 +71810,16 @@
           "title": "Senior IT Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:13.194Z"
+        },
+        {
+          "id": 3413,
+          "code": "3413",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/ikpi4a7F5qaDRsid6",
+          "url_hash": "4bdf253b454d71190483952e8904d93e84b7d71f14071df1f9f48c6d468e9b9e",
+          "title": "Communications and Digital Media Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:13.452Z"
         }
       ]
     }
