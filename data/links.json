@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5909,
+      "next_id": 5910,
       "links": [
         {
           "id": 1,
@@ -96770,6 +96770,16 @@
           "title": "Sunlife 43 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:28.224Z"
+        },
+        {
+          "id": 5909,
+          "code": "5909",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/synix-32-slim-disigne-smart-android-tv-w4bL0u1If9L4vy2yCBT2jmMW.html",
+          "url_hash": "b8d9bc8a0f94de86329333c8fa66f30bca2ec569ecf3ed78996503460bb32edf",
+          "title": "Synix 32 Slim Disigne Smart Android Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:28.627Z"
         }
       ]
     }
