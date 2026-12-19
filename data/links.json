@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 24,
+      "next_id": 25,
       "links": [
         {
           "id": 1,
@@ -37920,6 +37920,16 @@
           "title": "Project Logistics, Administration & Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:35.367Z"
+        },
+        {
+          "id": 24,
+          "code": "0024",
+          "business": "yayehutmarket",
+          "url": "http://www.standby.me/",
+          "url_hash": "f9dec1b55d737ba5f21d7eb79d0931efac91b00594a5fa0d822a9f5628d46888",
+          "title": "General Service Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:35.503Z"
         }
       ]
     }
