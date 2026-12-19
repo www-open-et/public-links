@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 38,
+      "next_id": 39,
       "links": [
         {
           "id": 1,
@@ -38060,6 +38060,16 @@
           "title": "General Manager - Great Abyssinia PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:37.325Z"
+        },
+        {
+          "id": 38,
+          "code": "0038",
+          "business": "yayehutmarket",
+          "url": "https://ats.rippling.com/splash-international/jobs/9c85e087-b1c5-4fbd-9273-5477ec970e73",
+          "url_hash": "2bca7105cc823bfa3bb909510c86a449f4230f35c912d94adc7283b8e82b5586",
+          "title": "Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:37.462Z"
         }
       ]
     }
