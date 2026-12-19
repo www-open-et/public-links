@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3992,
+      "next_id": 3993,
       "links": [
         {
           "id": 1,
@@ -77600,6 +77600,16 @@
           "title": "Pc Back Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:07.579Z"
+        },
+        {
+          "id": 3992,
+          "code": "3992",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/bags/plen-size-shaanethaa-7uxDp7TpUCy0TIzPdEMWMXvk.html",
+          "url_hash": "02766077d1d2f618604247a3ad3f5396b924bc5a6c6d729e08f7a9bc516d4b7a",
+          "title": "Plen Size ሻንጣ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:07.863Z"
         }
       ]
     }
