@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6423,
+      "next_id": 6424,
       "links": [
         {
           "id": 1,
@@ -101910,6 +101910,16 @@
           "title": "Brach Bokola(Link Bush Kit Km) PRT No 101",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:10.116Z"
+        },
+        {
+          "id": 6423,
+          "code": "6423",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/car-parts-and-accessories/brake-oil-for-sale-xwbMJQ3VsS84GrTznm33D9Fl.html",
+          "url_hash": "10b4204dd5b6dd1a7f3172861e9013dcfb42565412a73ab9355ef5f8eb1e0792",
+          "title": "Brake Oil For Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:10.522Z"
         }
       ]
     }
