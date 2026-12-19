@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3123,
+      "next_id": 3124,
       "links": [
         {
           "id": 1,
@@ -68910,6 +68910,16 @@
           "title": "HSE Engineer (Health, Safety & Environment)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:44.354Z"
+        },
+        {
+          "id": 3123,
+          "code": "3123",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wsLCE0OtAt-procurement-team-leader",
+          "url_hash": "7bb89dd77daee877b56b3a7b15778bfbc9ce0a05e3d39eb2e6391d0e67b23bec",
+          "title": "Procurement Team leader",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:44.668Z"
         }
       ]
     }
