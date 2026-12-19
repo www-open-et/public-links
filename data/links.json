@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5207,
+      "next_id": 5208,
       "links": [
         {
           "id": 1,
@@ -89750,6 +89750,16 @@
           "title": "Ever Beauty Bb",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:35.229Z"
+        },
+        {
+          "id": 5207,
+          "code": "5207",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/eyelash-adhesive-zoPzXknV2jdp2nopElQndZjv.html",
+          "url_hash": "79e45ae3263f200e0ebebb777b916106ae85005c32c778359bede51d0d980e4e",
+          "title": "Eyelash Adhesive",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:35.659Z"
         }
       ]
     }
