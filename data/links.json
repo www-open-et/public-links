@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6552,
+      "next_id": 6553,
       "links": [
         {
           "id": 1,
@@ -103200,6 +103200,16 @@
           "title": "Yaho Women's Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:06.630Z"
+        },
+        {
+          "id": 6552,
+          "code": "6552",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/jewellery-and-watches/yaho-womens-gift-z4YZNDJ1jXxQsVL0o86Py9q1.html",
+          "url_hash": "8fedfb42810b67259f79eeb291e811f1d33ac2b9d64e6c07b0e9d50cb95b61d2",
+          "title": "Yaho Women's Gift",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:07.041Z"
         }
       ]
     }
