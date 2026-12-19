@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4249,
+      "next_id": 4250,
       "links": [
         {
           "id": 1,
@@ -80170,6 +80170,16 @@
           "title": "Sefaty Shoes Finder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:30.501Z"
+        },
+        {
+          "id": 4249,
+          "code": "4249",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/smart-watches/oteeto-ks2-kids-smart-watch-original-with-sim-card-insert-axgNo25BMA1DgR78vWdyuvsH.html",
+          "url_hash": "9d50b8e3f7232ad25ad3ba7622307708a02d61feef57261ba73dc1519300121e",
+          "title": "OTEETO KS2 Kids Smart Watch Original With SIM Card Insert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:30.866Z"
         }
       ]
     }
