@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3358,
+      "next_id": 3359,
       "links": [
         {
           "id": 1,
@@ -71260,6 +71260,16 @@
           "title": "Forklift Truck Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:57.672Z"
+        },
+        {
+          "id": 3358,
+          "code": "3358",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/M8syLF8TCjou4DCC6",
+          "url_hash": "c904e80402b95c98ae8a5a47500d893ee9763854cdc952e73aaaf7eed89e2f36",
+          "title": "Zemen Insurance S.C Job Vacancy 2026 – 3 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:57.969Z"
         }
       ]
     }
