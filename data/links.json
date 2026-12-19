@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6281,
+      "next_id": 6282,
       "links": [
         {
           "id": 1,
@@ -100490,6 +100490,16 @@
           "title": "Professional Deep Cleaning Services|Homes,Offices Commercial Spaces",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:06.014Z"
+        },
+        {
+          "id": 6281,
+          "code": "6281",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/cleaning-services/professional-sofa-arabian-majlis-cleaning-service-z0zfjfl3DiUwQ7y1jEhPEV5R.html",
+          "url_hash": "e149780e0a658718833b39144d3300caeb7fc4f142d1ead8cfc084677ad721ef",
+          "title": "Professional Sofa Arabian Majlis Cleaning Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:06.400Z"
         }
       ]
     }
