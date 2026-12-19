@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5563,
+      "next_id": 5564,
       "links": [
         {
           "id": 1,
@@ -93310,6 +93310,16 @@
           "title": "Professional Zkteco Time Attendance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:56.670Z"
+        },
+        {
+          "id": 5563,
+          "code": "5563",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/safety-equipment/zkt-time-attendance-device-with-backup-battery-k40-pro-oVjISpjFg7Fsq5eOQUBNfXGp.html",
+          "url_hash": "1c1820e2d4ab662fb585fe4304d531a8108c616aff0cdd0a44efeb14dccaab43",
+          "title": "Zkt Time Attendance Device With Backup Battery K40 Pro",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:57.034Z"
         }
       ]
     }
