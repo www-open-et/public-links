@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4627,
+      "next_id": 4628,
       "links": [
         {
           "id": 1,
@@ -83950,6 +83950,16 @@
           "title": "Baby Study Desk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:48.090Z"
+        },
+        {
+          "id": 4627,
+          "code": "4627",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-furniture/high-quality-baby-clothes-storage-wardrobe-gjeHbV7tXHDkg1PDRMUvnMuV.html",
+          "url_hash": "5819710fe527c9ec510a7934a07b83f6e9728d05de5781dd3ab002cbb6e01e5a",
+          "title": "High Quality Baby Clothes Storage Wardrobe",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:48.536Z"
         }
       ]
     }
