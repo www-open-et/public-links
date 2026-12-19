@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1204,
+      "next_id": 1205,
       "links": [
         {
           "id": 1,
@@ -49720,6 +49720,16 @@
           "title": "TRAINING AND DEVELOPMENT OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:03.350Z"
+        },
+        {
+          "id": 1204,
+          "code": "1204",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/BQaaMxf2r2-citizenship-teacher",
+          "url_hash": "7f8a3b126464cfbcad746ce1955f17a92b005cbee51f67aa5c3c8c523b90816d",
+          "title": "Citizenship Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:03.538Z"
         }
       ]
     }
