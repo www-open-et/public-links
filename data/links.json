@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 968,
+      "next_id": 969,
       "links": [
         {
           "id": 1,
@@ -47360,6 +47360,16 @@
           "title": "Gender and Safeguarding Manager -i work program",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:17.658Z"
+        },
+        {
+          "id": 968,
+          "code": "0968",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/65aJ6CZQnk-assistant-structural-engineer-bridges-culverts-location-city-project-site",
+          "url_hash": "335c7276598d23ad9cf9a85d1f02fb123937f2cff7977192c9bef1ae5487d903",
+          "title": "Assistant Structural Engineer (Bridges & Culverts) Location: City / Project Site",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:17.840Z"
         }
       ]
     }
