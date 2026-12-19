@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6336,
+      "next_id": 6337,
       "links": [
         {
           "id": 1,
@@ -101040,6 +101040,16 @@
           "title": "የተለያዩ የቤት እቃዎችን እና የተማሪዎች ምሳ እቃና ኮዳበመርካቶ ዋጋ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:30.414Z"
+        },
+        {
+          "id": 6336,
+          "code": "6336",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/party-catering-and-event-services/flower-for-beloved-ones-hmKep0e0zgzch3osJRlX4JE3.html",
+          "url_hash": "895767038ef8fb63562681333e6436b1206b27c8df2fdf1621f88f50022ea8eb",
+          "title": "Flower for Beloved Ones",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:30.820Z"
         }
       ]
     }
