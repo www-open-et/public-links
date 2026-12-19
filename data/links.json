@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 293,
+      "next_id": 294,
       "links": [
         {
           "id": 1,
@@ -40610,6 +40610,16 @@
           "title": "Assistant Accountant - FMD",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:16.869Z"
+        },
+        {
+          "id": 293,
+          "code": "0293",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/assistant-gse-operator-ethiopian-airlines-job-vacancy-2026-39176fee",
+          "url_hash": "81289cdaf9880df25c801403a7ece6cdd51882175a399226abbd1ae28e664663",
+          "title": "Assistant GSE Operator – Ethiopian Airlines Job Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:17.029Z"
         }
       ]
     }
