@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1127,
+      "next_id": 1128,
       "links": [
         {
           "id": 1,
@@ -48950,6 +48950,16 @@
           "title": "Data Encoder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:48.092Z"
+        },
+        {
+          "id": 1127,
+          "code": "1127",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/9H5h50KDMS-senior-research-and-project-management-assistant",
+          "url_hash": "27e7b857b029d47879d4bfffa5c6868462aac9bbed06a9cd57b0bf992c339720",
+          "title": "Senior Research and Project Management Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:48.290Z"
         }
       ]
     }
