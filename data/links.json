@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4520,
+      "next_id": 4521,
       "links": [
         {
           "id": 1,
@@ -82880,6 +82880,16 @@
           "title": "Lifan Abay 2011",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:09.104Z"
+        },
+        {
+          "id": 4520,
+          "code": "4520",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/lifan-abay-2012-gray-aoiZkBLfxlAOKDziTWOUvZFp.html",
+          "url_hash": "e08d59aad5f0915306834e1cd2cd1d29519edf94132f44857584f113b64b8f86",
+          "title": "Lifan Abay 2012 Gray",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:09.465Z"
         }
       ]
     }
