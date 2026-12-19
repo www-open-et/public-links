@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7042,
+      "next_id": 7043,
       "links": [
         {
           "id": 1,
@@ -108100,6 +108100,16 @@
           "title": "2bdrm Apartment in ሀይራይዝ ሪል እስቴት, Yeka for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:54.129Z"
+        },
+        {
+          "id": 7042,
+          "code": "7042",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/houses-apartments-for-sale/2bdrm-apartment-in-sholaa-maberaate-akaabaabi-ejege-yeka-for-sale-BR7S4YsMuLLaUDOcR79gRkKx.html",
+          "url_hash": "b39080cae37f18d56f744af76f22bea7223b095951b2a1a8041f8be2180bd33d",
+          "title": "2bdrm Apartment in 📍ሾላ መብራት አካባቢ 🎯እጅግ, Yeka for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:54.544Z"
         }
       ]
     }
