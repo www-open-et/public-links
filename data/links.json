@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4539,
+      "next_id": 4540,
       "links": [
         {
           "id": 1,
@@ -83070,6 +83070,16 @@
           "title": "Toyota Land Cruiser 2012 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:15.400Z"
+        },
+        {
+          "id": 4539,
+          "code": "4539",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-land-cruiser-prado-2-8-2017-white-b0F4bhYvLVNPfuiD05ymsCTm.html",
+          "url_hash": "dca73bad292099bef06a9bfd46e6133d7783de490a2c6c48801dc0cb8575082b",
+          "title": "Toyota Land Cruiser Prado 2.8 2017 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:15.766Z"
         }
       ]
     }
