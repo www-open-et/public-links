@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7363,
+      "next_id": 7364,
       "links": [
         {
           "id": 1,
@@ -111310,6 +111310,16 @@
           "title": "Sanitation Marketing Specialist - HIBRET Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:18.301Z"
+        },
+        {
+          "id": 7363,
+          "code": "7363",
+          "business": "yayehutmarket",
+          "url": "https://jobs.plan-international.org/job/Oromia-PA-%2CMoyalle-Project-Officer%2C-Future4Binti-project-Countering-Harmful-Practices/1454580733/",
+          "url_hash": "cbcdf78704df6724442ed71099ed9e19d75ca6c05b22dad3a902424ebc951166",
+          "title": "Project Officer – Future4Binti Project Job",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:18.790Z"
         }
       ]
     }
