@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6969,
+      "next_id": 6970,
       "links": [
         {
           "id": 1,
@@ -107370,6 +107370,16 @@
           "title": "Carolina Herrera Bad Boy Le Parfum",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:21.632Z"
+        },
+        {
+          "id": 6969,
+          "code": "6969",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/fragrance/creed-aventus-z5UzZbb2fG0cDMHSECET2JFF.html",
+          "url_hash": "bee34dea7f3cb990e12f289f28f2112230721d524a58bc4bf280e48392db742d",
+          "title": "Creed Aventus",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:22.048Z"
         }
       ]
     }
