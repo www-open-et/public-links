@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1209,
+      "next_id": 1210,
       "links": [
         {
           "id": 1,
@@ -49770,6 +49770,16 @@
           "title": "Credit Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:04.263Z"
+        },
+        {
+          "id": 1209,
+          "code": "1209",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/BfV9BFMuKK-logistics-and-procurement-officer",
+          "url_hash": "493eee49ccf8457fec9ec031708b909c9d36d5ff7aa019a37abaef7bc1bf40f5",
+          "title": "Logistics and Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:04.485Z"
         }
       ]
     }
