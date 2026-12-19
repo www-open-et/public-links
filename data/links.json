@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 695,
+      "next_id": 696,
       "links": [
         {
           "id": 1,
@@ -44630,6 +44630,16 @@
           "title": "Tsehay Insurance S.C. Job Vacancy 2026 – 6 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:26.831Z"
+        },
+        {
+          "id": 695,
+          "code": "0695",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/tsfp-facilitators-1de798eb",
+          "url_hash": "4280510e85e87469fa7e43bb4ab049dbd26c6cc9272035a3d4a7a227a550b45e",
+          "title": "TSFP Facilitators",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:27.001Z"
         }
       ]
     }
