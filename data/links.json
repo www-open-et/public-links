@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4360,
+      "next_id": 4361,
       "links": [
         {
           "id": 1,
@@ -81280,6 +81280,16 @@
           "title": "Kids Makeup Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:15.401Z"
+        },
+        {
+          "id": 4360,
+          "code": "4360",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/babies-and-kids-accessories/kids-play-tent-cXm3CILBZR7n9AjGjL0lxLit.html",
+          "url_hash": "a95afe068e1fd6673a3dc549cc99f5eaa68d5d14cd9fd323081e43878f4b2a3a",
+          "title": "Kid's Play Tent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:15.734Z"
         }
       ]
     }
