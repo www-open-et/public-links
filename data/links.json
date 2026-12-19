@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6908,
+      "next_id": 6909,
       "links": [
         {
           "id": 1,
@@ -106760,6 +106760,16 @@
           "title": "Liverpool 1993/94 Kit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:54.787Z"
+        },
+        {
+          "id": 6908,
+          "code": "6908",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/clothing/liverpool-away-kit1996-97-1B7d3o1CX7YszYKNIXI4Mugs.html",
+          "url_hash": "5090c86296846d51fdf2a05566ee1dbdece32368663e92b9040fd8529ce59e81",
+          "title": "Liverpool Away Kit1996/97",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:55.238Z"
         }
       ]
     }
