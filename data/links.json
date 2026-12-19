@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3287,
+      "next_id": 3288,
       "links": [
         {
           "id": 1,
@@ -70550,6 +70550,16 @@
           "title": "ADMINISTRATIVE ASSISTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:38.141Z"
+        },
+        {
+          "id": 3287,
+          "code": "3287",
+          "business": "yayehutmarket",
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=K-qPwVmLHEikU3LK3T1ufVWuZaoUqbxBrsp5Dgw8EjtUOUZKVVpBTVpRQ1VFS1hVM0FPVlcwNTJVMy4u",
+          "url_hash": "d75c02dd9ea10492bd966ac492a04c1194cc472ecd1d94734cf6ef69bfe73cdf",
+          "title": "MEAL ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:38.460Z"
         }
       ]
     }
