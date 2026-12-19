@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5357,
+      "next_id": 5358,
       "links": [
         {
           "id": 1,
@@ -91250,6 +91250,16 @@
           "title": "የሚሸጥ ዘመናዊ ባለ 3 መኝታ ዱፕሌክስ (Duplex)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:33.616Z"
+        },
+        {
+          "id": 5357,
+          "code": "5357",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/yanegede-suqe-sheyaache-babolee-madehaaniyaalame-16-8-kaaree-jamero-7y6G4oAzMzXHKLYABaXzvXPi.html",
+          "url_hash": "65806f217c8ffaf238b0c958a85b5c19a9734715a81b6a42a64f4fd0eda050cb",
+          "title": "የንግድ ሱቅ ሽያጭ በቦሌ መድሃኒያለም 16.8 ካሬ ጀምሮ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:34.031Z"
         }
       ]
     }
