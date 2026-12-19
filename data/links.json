@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1271,
+      "next_id": 1272,
       "links": [
         {
           "id": 1,
@@ -50390,6 +50390,16 @@
           "title": "Site Foreman – Building Construction",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:16.337Z"
+        },
+        {
+          "id": 1271,
+          "code": "1271",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/DFELYfyToJ-business-development-project-office-department-manager",
+          "url_hash": "3fa291ee9e8fff0649c1ed4160b2fac35b6c03d2885e3e10f85418474d8e0566",
+          "title": "Business Development & Project Office Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:16.553Z"
         }
       ]
     }
