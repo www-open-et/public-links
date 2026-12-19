@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1710,
+      "next_id": 1711,
       "links": [
         {
           "id": 1,
@@ -54780,6 +54780,16 @@
           "title": "የሜካኒካል ጥገና ቴክኒሻን (Mechanical Maintenance Technician)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:53.315Z"
+        },
+        {
+          "id": 1710,
+          "code": "1710",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Oczpt6eekD-intelligence-risk-analysis-management-and-field-operations-senior-officer",
+          "url_hash": "d73999f24ca907f2f59e5b48b1d4d1716ebce678dc6bd0d75df21fe1c1fc1bd1",
+          "title": "Intelligence, Risk Analysis Management, and Field Operations Senior Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:53.515Z"
         }
       ]
     }
