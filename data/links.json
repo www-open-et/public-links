@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3644,
+      "next_id": 3645,
       "links": [
         {
           "id": 1,
@@ -74120,6 +74120,16 @@
           "title": "20l Garbage / Trash Can – Compact, Durable Hygienic!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:21.872Z"
+        },
+        {
+          "id": 3644,
+          "code": "3644",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/garden/30l-trash-can-compact-strong-stylish-n08G8pb5B5K0Q4RS90h9K6Uc.html",
+          "url_hash": "2b81ce69833491c814fbdbfcf178e7111ea9c0bed48cfd4c8234e14b1ef66da3",
+          "title": "30l Trash Can – Compact, Strong Stylish",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:22.225Z"
         }
       ]
     }
