@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3602,
+      "next_id": 3603,
       "links": [
         {
           "id": 1,
@@ -73700,6 +73700,16 @@
           "title": "Mastela 4-in-1 Baby Bassinet Rocker Boucer የልጆች ማስተኛ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:08.814Z"
+        },
+        {
+          "id": 3602,
+          "code": "3602",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-gear-and-safety/mastela-baby-rocker-for-your-kids-nhW6w7B8jP9ISKsnbDjblPiq.html",
+          "url_hash": "438a5389e49e1e94cb62a09269d2c91e0861b8bf1818c822e4e0cc23b44187a1",
+          "title": "Mastela Baby Rocker for Your Kids",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:09.084Z"
         }
       ]
     }
