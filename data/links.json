@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5618,
+      "next_id": 5619,
       "links": [
         {
           "id": 1,
@@ -93860,6 +93860,16 @@
           "title": "All Star Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:18.547Z"
+        },
+        {
+          "id": 5618,
+          "code": "5618",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/balenciaga-shoes-yS7jNClLZmaKEVtEV1gndu5Z.html",
+          "url_hash": "567411a4c2a7ce330dbeb25f8fbbfea53c9ad1700b4f18aadbd12f45ee6fad18",
+          "title": "Balenciaga Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:19.008Z"
         }
       ]
     }
