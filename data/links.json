@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6677,
+      "next_id": 6678,
       "links": [
         {
           "id": 1,
@@ -104450,6 +104450,16 @@
           "title": "Buyers Products",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:11.414Z"
+        },
+        {
+          "id": 6677,
+          "code": "6677",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/oromia-finfinne/child-care-and-education-services/female-tutor-seete-asethanyi-BXndQntHdf3atZgWrBV2dqGB.html",
+          "url_hash": "b3baf57a8f4946d0c434d86ea47c971ccd5ec39487a40dfdf56281f74885499f",
+          "title": "Female Tutor (ሴት አስጠኚ )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:11.901Z"
         }
       ]
     }
