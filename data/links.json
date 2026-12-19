@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1122,
+      "next_id": 1123,
       "links": [
         {
           "id": 1,
@@ -48900,6 +48900,16 @@
           "title": "Finance and Administration Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:47.052Z"
+        },
+        {
+          "id": 1122,
+          "code": "1122",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/9ESMssEbAr-safety-and-security-assistant",
+          "url_hash": "7caa18fabefacc5f2a97b5b3e6efb480e62e444d36802e18cdfc0013022c79e6",
+          "title": "SAFETY AND SECURITY ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:47.248Z"
         }
       ]
     }
