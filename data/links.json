@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3655,
+      "next_id": 3656,
       "links": [
         {
           "id": 1,
@@ -74230,6 +74230,16 @@
           "title": "Bigodin Hair Tretment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:25.265Z"
+        },
+        {
+          "id": 3655,
+          "code": "3655",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/hair-beauty/condit-hair-tretment-8QAuXSNWvU1GalNOkQSOIW7i.html",
+          "url_hash": "adf25205898cb9f274f5e92be32f5632d253c392b403944c931ddb4cd7bd405f",
+          "title": "Condit Hair Tretment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:25.647Z"
         }
       ]
     }
