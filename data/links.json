@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 993,
+      "next_id": 994,
       "links": [
         {
           "id": 1,
@@ -47610,6 +47610,16 @@
           "title": "Chief Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:22.312Z"
+        },
+        {
+          "id": 993,
+          "code": "0993",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/6bMuqy9tZH-machine-operator",
+          "url_hash": "5a0525cda5cd3b8d741710c66bf5787dd99c531e86bbe0cc2b8c9b0416ec9d87",
+          "title": "Machine Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:22.481Z"
         }
       ]
     }
