@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6712,
+      "next_id": 6713,
       "links": [
         {
           "id": 1,
@@ -104800,6 +104800,16 @@
           "title": "Fashion Stockings",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:26.684Z"
+        },
+        {
+          "id": 6712,
+          "code": "6712",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/accessories/plastic-umbrella-ClCosnDDv7bCDFAnjmjbU9EW.html",
+          "url_hash": "9b7f733d38672fd5c8dbb5b5d10b72e8c387c9b09f791b70c1bf66b30ed2d29e",
+          "title": "Plastic Umbrella",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:27.181Z"
         }
       ]
     }
