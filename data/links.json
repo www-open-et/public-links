@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2483,
+      "next_id": 2484,
       "links": [
         {
           "id": 1,
@@ -62510,6 +62510,16 @@
           "title": "HR Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:54.970Z"
+        },
+        {
+          "id": 2483,
+          "code": "2483",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/hrfKJ6qUSp-senior-finance-expertofficer",
+          "url_hash": "a6604b2023a29a79bc28c9619decf59632d7a62095d066fc6407759e8df00617",
+          "title": "Senior Finance Expert/Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:55.184Z"
         }
       ]
     }
