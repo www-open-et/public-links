@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 697,
+      "next_id": 698,
       "links": [
         {
           "id": 1,
@@ -44650,6 +44650,16 @@
           "title": "TSFP Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:27.174Z"
+        },
+        {
+          "id": 697,
+          "code": "0697",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/ttk-plc-4-job-vacancies-for-fresh-graduates-and-experienced-professionals-74b1fa2a",
+          "url_hash": "ae88647d8c0a08211dbd974f817867e8ac6cdd0254775a1636e44f54bb509f68",
+          "title": "TTK PLC – 4 Job Vacancies for Fresh Graduates and Experienced Professionals",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:27.340Z"
         }
       ]
     }
