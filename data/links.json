@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6038,
+      "next_id": 6039,
       "links": [
         {
           "id": 1,
@@ -98060,6 +98060,16 @@
           "title": "Toyota HiAce 2021 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:22.227Z"
+        },
+        {
+          "id": 6038,
+          "code": "6038",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/car-parts-and-accessories/marcedes-m-class-fuel-filter-part-number-nMxXcIBfspFdzSJqL1q9COVm.html",
+          "url_hash": "7aad155a4d1d4a19aa90a7f4da45230a1b996632d1e25d7ab11ee2e3208b41b8",
+          "title": "Marcedes M Class Fuel Filter Part Number",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:22.624Z"
         }
       ]
     }
