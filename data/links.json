@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4184,
+      "next_id": 4185,
       "links": [
         {
           "id": 1,
@@ -79520,6 +79520,16 @@
           "title": "የላብያጆ ሆዝ 12",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:08.878Z"
+        },
+        {
+          "id": 4184,
+          "code": "4184",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/plumbing-and-water-supply/yashaaware-maamoqeyaa-shower-heater-sterling-32ztHJMbLkow3LrkltRY6rap.html",
+          "url_hash": "7fc59cfc2d4ecbfc19db5591b0ed0d628d2bd488fdc9f7de33dd318ec30ddcc6",
+          "title": "የሻወር ማሞቅያ Shower Heater Sterling",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:09.218Z"
         }
       ]
     }
