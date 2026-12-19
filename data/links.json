@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6839,
+      "next_id": 6840,
       "links": [
         {
           "id": 1,
@@ -106070,6 +106070,16 @@
           "title": "Extra Large Premium Car Body Cover Xl",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:22.993Z"
+        },
+        {
+          "id": 6839,
+          "code": "6839",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/car-parts-and-accessories/jz-battery-rz86besCW1nY3VQpN12DVluK.html",
+          "url_hash": "006ffc7dc8fa70cbc4af56a4808f86c96e800def490789779adf9ea172a8c93b",
+          "title": "Jz Battery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:23.511Z"
         }
       ]
     }
