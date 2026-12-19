@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7179,
+      "next_id": 7180,
       "links": [
         {
           "id": 1,
@@ -109470,6 +109470,16 @@
           "title": "Veterinary Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:53.635Z"
+        },
+        {
+          "id": 7179,
+          "code": "7179",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/pet-services/yaenesesaate-kelinike-8p9ClOH2BHpgU0SFNY88YAPY.html",
+          "url_hash": "430527f9dfbd6943c5ff5ede8006225b1431605436c01e6a1a91ead8e9d53ec6",
+          "title": "የእንስሳት ክሊኒክ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:54.437Z"
         }
       ]
     }
