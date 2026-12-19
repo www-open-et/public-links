@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4343,
+      "next_id": 4344,
       "links": [
         {
           "id": 1,
@@ -81110,6 +81110,16 @@
           "title": "Senior Project Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:10.112Z"
+        },
+        {
+          "id": 4343,
+          "code": "4343",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/advertising-and-marketing-cvs/online-sells-and-marketing-aq3RewC345YUVL92EjNAKUaW.html",
+          "url_hash": "8cc3911b5dc02d21b8e67427db0cd041d0cdfd34450ad8c14c581ecb60d5d345",
+          "title": "Online Sells and Marketing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:10.417Z"
         }
       ]
     }
