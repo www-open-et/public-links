@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6662,
+      "next_id": 6663,
       "links": [
         {
           "id": 1,
@@ -104300,6 +104300,16 @@
           "title": "Kemei Professional Hair Trimmer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:02.053Z"
+        },
+        {
+          "id": 6662,
+          "code": "6662",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/tools-accessories/oils-in-quantity-and-quality-kz4Yif5TvcNjEjYIHfvVyi87.html",
+          "url_hash": "3a6a9336042eb4a286304d4a18e8992dbca71e1a8ab7372c9ad790c245c447e3",
+          "title": "Oils in Quantity and Quality",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:02.788Z"
         }
       ]
     }
