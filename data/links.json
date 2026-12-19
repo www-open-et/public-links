@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4138,
+      "next_id": 4139,
       "links": [
         {
           "id": 1,
@@ -79060,6 +79060,16 @@
           "title": "V-Belt Pully(ቦለጃ)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:54.170Z"
+        },
+        {
+          "id": 4138,
+          "code": "4138",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/maternity-and-pregnancy/electiric-brust-pump-viMeFwNSMhPpndWWK6RiB5K.html",
+          "url_hash": "ffbea73a02117c6436daa7c3007cacd343ba8b0d9413c85d7934757df2d10094",
+          "title": "Electiric Brust Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:54.529Z"
         }
       ]
     }
