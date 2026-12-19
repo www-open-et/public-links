@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4726,
+      "next_id": 4727,
       "links": [
         {
           "id": 1,
@@ -84940,6 +84940,16 @@
           "title": "የሚከራይ መጋዘን 60sqm,50sqm ለመድኃኒት ማስቀመጫ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:23.540Z"
+        },
+        {
+          "id": 4726,
+          "code": "4726",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/yamikaraaye-magaazane-goro-bolee-kefela-katamaa-warehouse-for-rent-goro-bole-sub-city-1wtFrxujcwiKMFIFCJmxe1sl.html",
+          "url_hash": "809f1d15789101e6384c9726a676a44c6f355dbbe719a9a5fe132b3e9e0b6068",
+          "title": "የሚከራይ መጋዘን ጎሮ /ቦሌ ክፍለ ከተማ/ Warehouse for Rent Goro (Bole Sub-City)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:23.986Z"
         }
       ]
     }
