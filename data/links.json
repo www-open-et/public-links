@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7339,
+      "next_id": 7340,
       "links": [
         {
           "id": 1,
@@ -111070,6 +111070,16 @@
           "title": "ROLEX For Men (የወንዶች ሠዐት ) Arabic Numerals 12 Hr",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:07.470Z"
+        },
+        {
+          "id": 7339,
+          "code": "7339",
+          "business": "yayehutmarket",
+          "url": "https://job.kadiscohospital.com/",
+          "url_hash": "2f0b6409dda5b0f290e529d03f8221309c4151adbc7aa9dd69c4b273af0afde1",
+          "title": "Senior Human Resources Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:07.939Z"
         }
       ]
     }
