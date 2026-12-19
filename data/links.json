@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5620,
+      "next_id": 5621,
       "links": [
         {
           "id": 1,
@@ -93880,6 +93880,16 @@
           "title": "ብረንድ ጫማ ከፈለጉ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:19.487Z"
+        },
+        {
+          "id": 5620,
+          "code": "5620",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/crocs-shoes-eRHqUqgBPTsX5puic3mFoRFs.html",
+          "url_hash": "4792a1490733b57bc5e80fb82e7fce1c7c66afce34db680d9ae050240e411143",
+          "title": "Crocs Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:19.968Z"
         }
       ]
     }
