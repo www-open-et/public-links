@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4532,
+      "next_id": 4533,
       "links": [
         {
           "id": 1,
@@ -83000,6 +83000,16 @@
           "title": "Toyota Fortuner 2.4 D RWD 2019 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:13.149Z"
+        },
+        {
+          "id": 4532,
+          "code": "4532",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-fortuner-2019-tA2B4lfwU7hqLd6xUywG1C49.html",
+          "url_hash": "f44918d75b0544200d6bfc97a4c5f67d6ad077c0e672ad7eaf02ae7db3a9b7e7",
+          "title": "Toyota Fortuner 2019",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:13.471Z"
         }
       ]
     }
