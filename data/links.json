@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6378,
+      "next_id": 6379,
       "links": [
         {
           "id": 1,
@@ -101460,6 +101460,16 @@
           "title": "Become a Tutor - Temari Le Temari App",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:49.415Z"
+        },
+        {
+          "id": 6378,
+          "code": "6378",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/tools-accessories/back-scratcher-u9ZOlFT5vNAuGK9SY7zLInMv.html",
+          "url_hash": "5d335f75e1c601ea9be461505acb9d586b622ad5e79111d62952726f6f73230d",
+          "title": "Back Scratcher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:49.841Z"
         }
       ]
     }
