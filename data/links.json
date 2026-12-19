@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3124,
+      "next_id": 3125,
       "links": [
         {
           "id": 1,
@@ -68920,6 +68920,16 @@
           "title": "Procurement Team leader",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:44.668Z"
+        },
+        {
+          "id": 3124,
+          "code": "3124",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wv2TgPmWZG-terms-of-reference-tor-consultancy-services-to-conduct-an-organizational-capacity-assessment-oca-of-women-led-organizations-wlos-in-five-target-regions-of-ethiopia",
+          "url_hash": "372af11654678847c2a88a3beedf8931da31c6def40e61f4c7c03a1ae1694741",
+          "title": "Terms of Reference (ToR):  Consultancy Services to Conduct an Organizational Capacity Assessment (OC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:44.936Z"
         }
       ]
     }
