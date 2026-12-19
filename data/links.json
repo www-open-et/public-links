@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5206,
+      "next_id": 5207,
       "links": [
         {
           "id": 1,
@@ -89740,6 +89740,16 @@
           "title": "E.L.F. Halo Glow Beauty Wand Blush",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:34.911Z"
+        },
+        {
+          "id": 5206,
+          "code": "5206",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/ever-beauty-bb-tvDkJV3PDKzhcu46p2yRBm6j.html",
+          "url_hash": "0e00fa2595f4165ffd12f70e04b8bbd5fc1b09f69218766288767518ef4549b3",
+          "title": "Ever Beauty Bb",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:35.229Z"
         }
       ]
     }
