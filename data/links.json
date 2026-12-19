@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1885,
+      "next_id": 1886,
       "links": [
         {
           "id": 1,
@@ -56530,6 +56530,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:31.351Z"
+        },
+        {
+          "id": 1885,
+          "code": "1885",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/TOnl77JD9C-accountant-office-assistant",
+          "url_hash": "9b668e4ac595037e42ccd7347e63767bd4be9f9db8391aa88221572e580e0e94",
+          "title": "Accountant & Office Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:31.551Z"
         }
       ]
     }
