@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4562,
+      "next_id": 4563,
       "links": [
         {
           "id": 1,
@@ -83300,6 +83300,16 @@
           "title": "Anker Prime 20000mah",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:23.964Z"
+        },
+        {
+          "id": 4562,
+          "code": "4562",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/anker-zolo-25000-mha-power-bank-1EdUdO7gHvosn12YMBXhSZJ.html",
+          "url_hash": "44d3ecafc0f7c4e9a008fa2d3457046309f242959f77844168e13a3f30079b93",
+          "title": "Anker Zolo 25000 Mha Power Bank",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:24.616Z"
         }
       ]
     }
