@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6397,
+      "next_id": 6398,
       "links": [
         {
           "id": 1,
@@ -101650,6 +101650,16 @@
           "title": "Abro Electronic Contact Cleaner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:58.154Z"
+        },
+        {
+          "id": 6397,
+          "code": "6397",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/accessories-and-supplies-for-electronics/sandisk-extreme-pro-128gb-memory-jLKEo5H0OmkJ0EGAbOBaORyl.html",
+          "url_hash": "ec51f4eebb6088803309a76b101fb02b32dc9ed5b3c25ab4e2cb0d9dc6ee612a",
+          "title": "Sandisk Extreme Pro 128gb Memory",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:58.656Z"
         }
       ]
     }
