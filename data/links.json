@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4245,
+      "next_id": 4246,
       "links": [
         {
           "id": 1,
@@ -80130,6 +80130,16 @@
           "title": "Heckel ሴፍቲ ጫማ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:29.056Z"
+        },
+        {
+          "id": 4245,
+          "code": "4245",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/shoes/jordan-4-shoes-iMcnnALg0lTBUeh8bI9ZND7I.html",
+          "url_hash": "9d108da103eb3d7d3126e4757133c48113455336282578ea12d029eca490284c",
+          "title": "Jordan 4 Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:29.435Z"
         }
       ]
     }
