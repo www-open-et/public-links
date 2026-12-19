@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5983,
+      "next_id": 5984,
       "links": [
         {
           "id": 1,
@@ -97510,6 +97510,16 @@
           "title": "Home Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:59.471Z"
+        },
+        {
+          "id": 5983,
+          "code": "5983",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/engineering-and-architecture-cvs/is-officer-at-cbe-bk4GGwMbvfRDo8Gcu3FaZHZ8.html",
+          "url_hash": "0a5f8f4a7d9c507fa901fa1be18da764a0910f0661958ef07e2076022093e30d",
+          "title": "IS Officer at CBE",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:59.876Z"
         }
       ]
     }
