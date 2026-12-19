@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4056,
+      "next_id": 4057,
       "links": [
         {
           "id": 1,
@@ -78240,6 +78240,16 @@
           "title": "Meakida High Pressure Washiour",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:27.724Z"
+        },
+        {
+          "id": 4056,
+          "code": "4056",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/farm-machinery-equipment/perkins-diesel-generator-7tZHWvHKLPRk2hhk5APktdSP.html",
+          "url_hash": "f2515846b35caaa5e4562d100f7efbd16dc9336a605e4fd4bf58ad3de84ef3d6",
+          "title": "Perkins Diesel Generator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:28.043Z"
         }
       ]
     }
