@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6312,
+      "next_id": 6313,
       "links": [
         {
           "id": 1,
@@ -100800,6 +100800,16 @@
           "title": "Yaho Watch and Chocolate Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:19.511Z"
+        },
+        {
+          "id": 6312,
+          "code": "6312",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/kitchen-and-dining/16in-1-multipurpose-vegetable-cutter-b4trpVys9t5zyMleQzbznFpm.html",
+          "url_hash": "5a03ccd8a635d620e33041e5621441e17cd7970a45815238a749cb0bbb514736",
+          "title": "16in 1 Multipurpose Vegetable Cutter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:19.926Z"
         }
       ]
     }
