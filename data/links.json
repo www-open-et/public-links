@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6906,
+      "next_id": 6907,
       "links": [
         {
           "id": 1,
@@ -106740,6 +106740,16 @@
           "title": "Chiffon/ሽፎን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:54.007Z"
+        },
+        {
+          "id": 6906,
+          "code": "6906",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/clothing/eva-rain-coat-2JEwHaDq7It1QeHPkCBZLIh8.html",
+          "url_hash": "be0a558f17c405c74401ca5c93fc58f64a4d3babfb03945d89b26a4a461d98b8",
+          "title": "Eva Rain Coat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:54.392Z"
         }
       ]
     }
