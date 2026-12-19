@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3441,
+      "next_id": 3442,
       "links": [
         {
           "id": 1,
@@ -72090,6 +72090,16 @@
           "title": "Senior Mechanic (Light Vehicles & Heavy Trucks)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:21.164Z"
+        },
+        {
+          "id": 3441,
+          "code": "3441",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/tpHPp4mwke3nL1jN8",
+          "url_hash": "df71f514dee6d2572188ebf7fe55a5001701eb4d49e91bb19836b4b8876a3159",
+          "title": "CPiE and GBV Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:21.437Z"
         }
       ]
     }
