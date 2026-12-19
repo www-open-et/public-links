@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2684,
+      "next_id": 2685,
       "links": [
         {
           "id": 1,
@@ -64520,6 +64520,16 @@
           "title": "Senior Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:44.845Z"
+        },
+        {
+          "id": 2684,
+          "code": "2684",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/mO1yDPM3Ue-senior-machinist-factory-adama",
+          "url_hash": "f049506e1f1a041fc8fb6555a0f5a4b44b5a969f4d6562aff0ef480915d3169f",
+          "title": "Senior Machinist (Factory Adama)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:45.097Z"
         }
       ]
     }
