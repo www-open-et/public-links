@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6869,
+      "next_id": 6870,
       "links": [
         {
           "id": 1,
@@ -106370,6 +106370,16 @@
           "title": "9pc (3 Caps 3 Mitten 3 Pairs of Socks",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:36.816Z"
+        },
+        {
+          "id": 6869,
+          "code": "6869",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-clothing/available-on-hand-2udmLH5RdnXwiBfHEdlT5qku.html",
+          "url_hash": "5f9968e55d102155189cb58b221a4a81a7300b29b1b6af7e8ae281542f6b704b",
+          "title": "Available on Hand",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:37.279Z"
         }
       ]
     }
