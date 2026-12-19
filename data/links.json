@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4410,
+      "next_id": 4411,
       "links": [
         {
           "id": 1,
@@ -81780,6 +81780,16 @@
           "title": "Aveeno Lotion",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:32.473Z"
+        },
+        {
+          "id": 4410,
+          "code": "4410",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/avenoo-baby-lotion-mLIqbXmEXU29yY5KX1amoswQ.html",
+          "url_hash": "ece2e8b84b1f618f49302444c56c90e9031f4519b6b96289573ad13ad89a13e0",
+          "title": "Avenoo Baby Lotion",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:32.811Z"
         }
       ]
     }
