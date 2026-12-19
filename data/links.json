@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6275,
+      "next_id": 6276,
       "links": [
         {
           "id": 1,
@@ -100430,6 +100430,16 @@
           "title": "Toyota Hilux 2.5 D-4D 4X4 SRX 2010 Gold",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:03.525Z"
+        },
+        {
+          "id": 6275,
+          "code": "6275",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/cell-phones-tablets-accessories/mi-120w-super-fast-charge-dM6c4AzCuGMtTGeZszk20O4W.html",
+          "url_hash": "53692dfb3cdadce9292d07ada9fc3c0f3b9146d1cde9ec85149545008013bc1f",
+          "title": "Mi 120w Super Fast Charge",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:03.961Z"
         }
       ]
     }
