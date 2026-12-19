@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6917,
+      "next_id": 6918,
       "links": [
         {
           "id": 1,
@@ -106850,6 +106850,16 @@
           "title": "ለከራይ የቀራበ ቢሮ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:58.790Z"
+        },
+        {
+          "id": 6917,
+          "code": "6917",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/commercial-property-for-rent/shop-for-rent-iFjpoRgJbH1lMEYQh2s3Anx.html",
+          "url_hash": "f8a74455c6ea81c8370e81c8243bcb3e07a154202ed5d63f3496e55279be0182",
+          "title": "Shop for Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:59.228Z"
         }
       ]
     }
