@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7020,
+      "next_id": 7021,
       "links": [
         {
           "id": 1,
@@ -107880,6 +107880,16 @@
           "title": "Loaders. 2025. Model",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:43.534Z"
+        },
+        {
+          "id": 7020,
+          "code": "7020",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/heavy-equipments-machinery/zxcmg-loader-v3tCIAzQH89by4qSZtqC7SuW.html",
+          "url_hash": "7c27007c9affe8c29ce91208bb843d43fe177bf6d2a6e9a2626d13edebd3b96b",
+          "title": "Zxcmg. Loader",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:44.030Z"
         }
       ]
     }
