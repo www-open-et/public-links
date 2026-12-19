@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1931,
+      "next_id": 1932,
       "links": [
         {
           "id": 1,
@@ -56990,6 +56990,16 @@
           "title": "Senior Video Editor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:41.481Z"
+        },
+        {
+          "id": 1931,
+          "code": "1931",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UcR0Ixiao0-senior-digital-marketing-manager",
+          "url_hash": "4431d00052a285efa1830751d5f1774fe8718c85eb94f14753e7e785d998e4fc",
+          "title": "SENIOR DIGITAL MARKETING MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:41.711Z"
         }
       ]
     }
