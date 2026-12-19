@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4143,
+      "next_id": 4144,
       "links": [
         {
           "id": 1,
@@ -79110,6 +79110,16 @@
           "title": "Dt9205a Handheld Digital Multimeter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:55.772Z"
+        },
+        {
+          "id": 4143,
+          "code": "4143",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/measuring-and-layout-tools/edon-leveling-8pBLKRaWadCljuRVtCmWcI1I.html",
+          "url_hash": "4df82fc7500f049b6d36fdc9d6074f6a5f8859ac5be9e80117db56d37fae119a",
+          "title": "Edon Leveling",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:56.062Z"
         }
       ]
     }
