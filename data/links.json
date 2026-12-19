@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3956,
+      "next_id": 3957,
       "links": [
         {
           "id": 1,
@@ -77240,6 +77240,16 @@
           "title": "Energizer Rechargeable Digital Aa Batteries",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:56.765Z"
+        },
+        {
+          "id": 3956,
+          "code": "3956",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/accessories-and-supplies-for-electronics/hdmi-to-hdmi-cable-iTki3E4hNjYwo9Pb7FpAwlhK.html",
+          "url_hash": "f899bae5c7ba7a51634a4119e51e5ccc0ce2964185e67775ec213811f5ddb44c",
+          "title": "Hdmi to Hdmi Cable",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:57.037Z"
         }
       ]
     }
