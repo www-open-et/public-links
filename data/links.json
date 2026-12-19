@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2853,
+      "next_id": 2854,
       "links": [
         {
           "id": 1,
@@ -66210,6 +66210,16 @@
           "title": "Junior Coffee Operator / Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:29.713Z"
+        },
+        {
+          "id": 2853,
+          "code": "2853",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qGU2VPb1t5-head-chef",
+          "url_hash": "e381dd424acd6a297a7dfc36dde60d7fe6da04dc3c6acd3f04699349600c65f8",
+          "title": "HEAD CHEF",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:30.041Z"
         }
       ]
     }
