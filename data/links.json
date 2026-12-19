@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1797,
+      "next_id": 1798,
       "links": [
         {
           "id": 1,
@@ -55650,6 +55650,16 @@
           "title": "Junior Contract Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:12.227Z"
+        },
+        {
+          "id": 1797,
+          "code": "1797",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/QxxwzDOgdA-financial-reporting-manager",
+          "url_hash": "05ef1ab3034d413a18931b9ac0840a1b6c1caba09d9b64c28cfa483f1bb966b8",
+          "title": "Financial Reporting Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:12.437Z"
         }
       ]
     }
