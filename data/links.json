@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 235,
+      "next_id": 236,
       "links": [
         {
           "id": 1,
@@ -40030,6 +40030,16 @@
           "title": "Terms of reference for Regional Manager – South Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:07.802Z"
+        },
+        {
+          "id": 235,
+          "code": "0235",
+          "business": "yayehutmarket",
+          "url": "https://empleoayudaenaccion.talentclue.com/en/node/131098012/12623479",
+          "url_hash": "50248b9e5a60029693d23119032d1f6747380cc1a74bc1babce6885a01a746df",
+          "title": "TERMS OF REFERENCE PROGRAMMES DIRECTOR– Addis Ababa, Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:07.969Z"
         }
       ]
     }
