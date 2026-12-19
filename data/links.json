@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4504,
+      "next_id": 4505,
       "links": [
         {
           "id": 1,
@@ -82720,6 +82720,16 @@
           "title": "Dash Cam Super Hd 1296p",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:03.769Z"
+        },
+        {
+          "id": 4504,
+          "code": "4504",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/car-parts-and-accessories/gps-vehicle-tracker-yamakinaa-makataatayaa-masaariyaa-8YvvuTq1cyK9fNaL7upLDn9I.html",
+          "url_hash": "cb56ab379725a913545f65a0b157fcf1a3eaa196dd3f7712e40fa60c0f298013",
+          "title": "GPS Vehicle Tracker – የመኪና መከታተያ መሳሪያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:04.064Z"
         }
       ]
     }
