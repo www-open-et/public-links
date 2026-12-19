@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5907,
+      "next_id": 5908,
       "links": [
         {
           "id": 1,
@@ -96750,6 +96750,16 @@
           "title": "Rolex 32 Smart Android Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:27.483Z"
+        },
+        {
+          "id": 5907,
+          "code": "5907",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/ronex-50-inch-tv-fV1qZUz3NMWZyAyfdX71aqNN.html",
+          "url_hash": "1a22edf27036da2503fe666765ee4321a2f8a082a247c742e4bca563cc75c9ee",
+          "title": "Ronex 50 Inch Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:27.903Z"
         }
       ]
     }
