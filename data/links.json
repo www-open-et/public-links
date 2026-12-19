@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5739,
+      "next_id": 5740,
       "links": [
         {
           "id": 1,
@@ -95070,6 +95070,16 @@
           "title": "Brand New 3 Tier Rotating Spice and Cosmotic Orgnizer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:09.610Z"
+        },
+        {
+          "id": 5739,
+          "code": "5739",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/storage-organization/cloth-cabinet-wardrobe-i8ToIMohwM8Eg1MI3WD2IgR2.html",
+          "url_hash": "41e9bfca1c341d75076c4b1975ecb8469c68512868aaa83e4c96bf1e799358e4",
+          "title": "Cloth Cabinet/Wardrobe",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:10.058Z"
         }
       ]
     }
