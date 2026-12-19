@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2967,
+      "next_id": 2968,
       "links": [
         {
           "id": 1,
@@ -67350,6 +67350,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:00.921Z"
+        },
+        {
+          "id": 2967,
+          "code": "2967",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/smHTcN0zMt-manager-operations-support",
+          "url_hash": "7a089d1dd7c31f1a94830a2d0345b56b684fe337d37dcb0876ab6dd0dda446c7",
+          "title": "Manager, Operations Support",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:01.144Z"
         }
       ]
     }
