@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3681,
+      "next_id": 3682,
       "links": [
         {
           "id": 1,
@@ -74490,6 +74490,16 @@
           "title": "F B Control",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:33.647Z"
+        },
+        {
+          "id": 3681,
+          "code": "3681",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/jewellery-and-watches/jewellery-luxury-iGc6lrTU1S1lVLcOiBgRf56B.html",
+          "url_hash": "d8e727add5c896fa218351aa2bdf4f69746a164a55e082d900628421812c0099",
+          "title": "Jewellery Luxury",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:33.946Z"
         }
       ]
     }
