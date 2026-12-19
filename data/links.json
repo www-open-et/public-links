@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6688,
+      "next_id": 6689,
       "links": [
         {
           "id": 1,
@@ -104560,6 +104560,16 @@
           "title": "Five Star Elevator And Escalator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:16.152Z"
+        },
+        {
+          "id": 6688,
+          "code": "6688",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/oromia-finfinne/new-builds/6bdrm-townhouse-terrace-in-ccd-real-state-oromia-finfinne-for-sale-CraZfujRpVFyg1KdhQ2chS7V.html",
+          "url_hash": "0ac6722f9f48910be6a6fe590a5d0c93e7e02cf63b9ef5bcc5ed1abcb41cc0c6",
+          "title": "6bdrm Townhouse/Terrace In Ccd Real State, Oromia-finfinne For Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:16.580Z"
         }
       ]
     }
