@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1228,
+      "next_id": 1229,
       "links": [
         {
           "id": 1,
@@ -49960,6 +49960,16 @@
           "title": "Senior Accountant I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:07.953Z"
+        },
+        {
+          "id": 1228,
+          "code": "1228",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/C8uhza6ueR-junior-customer-experience-officer",
+          "url_hash": "d0688d58c3a1867d50e9cdbb9543143506820647b74acc7383d2b18ac31be5be",
+          "title": "Junior Customer Experience Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:08.130Z"
         }
       ]
     }
