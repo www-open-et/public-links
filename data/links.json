@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4359,
+      "next_id": 4360,
       "links": [
         {
           "id": 1,
@@ -81270,6 +81270,16 @@
           "title": "Kids Coloring Book",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:15.052Z"
+        },
+        {
+          "id": 4359,
+          "code": "4359",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/babies-and-kids-accessories/kids-makeup-set-93bnkDBZE86bprs1ZVDUEOLX.html",
+          "url_hash": "d60828fafe78bcb7631f1e3343ec1ffd33f9968509f328b2da6826e14a87778b",
+          "title": "Kids Makeup Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:15.401Z"
         }
       ]
     }
