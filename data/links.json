@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1251,
+      "next_id": 1252,
       "links": [
         {
           "id": 1,
@@ -50190,6 +50190,16 @@
           "title": "Financing Appraisal Officer II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:12.454Z"
+        },
+        {
+          "id": 1251,
+          "code": "1251",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/CYx537JgYR-pre-sales-product-manager-datacom",
+          "url_hash": "188fc3148b81d851ca0ea94d17d9b93610d73b5fe6c2c7252c0cfbc8a0edc7df",
+          "title": "Pre-Sales Product Manager – Datacom",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:12.677Z"
         }
       ]
     }
