@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7545,
+      "next_id": 7546,
       "links": [
         {
           "id": 1,
@@ -113130,6 +113130,16 @@
           "title": "Media and Communications Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:46.604Z"
+        },
+        {
+          "id": 7545,
+          "code": "7545",
+          "business": "yayehutmarket",
+          "url": "https://www.ethioiobs.net/",
+          "url_hash": "e035755ad39d61d402c1b8720e70e2e34faa9c1f32635dda61b44ef227caf077",
+          "title": "Logistics Finance and Admin Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:47.100Z"
         }
       ]
     }
