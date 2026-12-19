@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3832,
+      "next_id": 3833,
       "links": [
         {
           "id": 1,
@@ -76000,6 +76000,16 @@
           "title": "Adore 32 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:19.120Z"
+        },
+        {
+          "id": 3832,
+          "code": "3832",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/benze-32-inch-GQB9Zmk9TPFnaHV3IVJvEYJ.html",
+          "url_hash": "db37096305deac9766d5cd4c9efd798d4934d12c7cb0a54b3a489e21d3379c3b",
+          "title": "Benze 32 Inch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:19.413Z"
         }
       ]
     }
