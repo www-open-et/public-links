@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3754,
+      "next_id": 3755,
       "links": [
         {
           "id": 1,
@@ -75220,6 +75220,16 @@
           "title": "Laminate Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:55.560Z"
+        },
+        {
+          "id": 3754,
+          "code": "3754",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/printing-equipment/printing-powder-magic-g4Nv9GrTMB42nIz6U4azjXBN.html",
+          "url_hash": "e62493b1ca8fa80c72522600cf1f959912bd5bba45fb7b13e19b5ea700c5ab44",
+          "title": "Printing, Powder Magic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:55.826Z"
         }
       ]
     }
