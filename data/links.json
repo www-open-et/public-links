@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5137,
+      "next_id": 5138,
       "links": [
         {
           "id": 1,
@@ -89050,6 +89050,16 @@
           "title": "Black + Decker Food Processor/Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:08.475Z"
+        },
+        {
+          "id": 5137,
+          "code": "5137",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/deep-fryer-BQOzUzpYmI6trHZuqviyumpo.html",
+          "url_hash": "ad6f09e64a2c9becf180204879d724a2bcb8aaa2cf74a853b4bfdc09fc37c626",
+          "title": "Deep Fryer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:08.847Z"
         }
       ]
     }
