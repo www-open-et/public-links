@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1050,
+      "next_id": 1051,
       "links": [
         {
           "id": 1,
@@ -48180,6 +48180,16 @@
           "title": "Project Finance and Admin Officer (Kebribeyah)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:33.168Z"
+        },
+        {
+          "id": 1050,
+          "code": "1050",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7lTKbKVDNf-senior-auto-electrician",
+          "url_hash": "e1fbff65d72b62a07dda16c71c38ce981ba37c52eebd2acde55680a50e389845",
+          "title": "Senior Auto Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:33.341Z"
         }
       ]
     }
