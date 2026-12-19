@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6582,
+      "next_id": 6583,
       "links": [
         {
           "id": 1,
@@ -103500,6 +103500,16 @@
           "title": "Steam and Sauna ሥቲም እና ሳውና",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:19.829Z"
+        },
+        {
+          "id": 6582,
+          "code": "6582",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/other-services/yaho-mens-gift-package-kE4MPsevmaBOzBZskY0sTA2E.html",
+          "url_hash": "a10f3c83fe7642e5eda450167309454f8fde66d7f03cf143aaa06b69408d9aba",
+          "title": "Yaho Men's Gift Package",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:20.308Z"
         }
       ]
     }
