@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 402,
+      "next_id": 403,
       "links": [
         {
           "id": 1,
@@ -41700,6 +41700,16 @@
           "title": "Electrical Graduate Trainee",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:36.203Z"
+        },
+        {
+          "id": 402,
+          "code": "0402",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/elon-academy-job-vacancy-2026-4-positions-7f0530d3",
+          "url_hash": "13612bb6e6192ceda5686527259e5e936b3155879a94f15f35632935ec591693",
+          "title": "Elon Academy Job Vacancy 2026 (4 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:36.498Z"
         }
       ]
     }
