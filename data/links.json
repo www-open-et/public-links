@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7382,
+      "next_id": 7383,
       "links": [
         {
           "id": 1,
@@ -111500,6 +111500,16 @@
           "title": "M&E Accountability Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:27.539Z"
+        },
+        {
+          "id": 7382,
+          "code": "7382",
+          "business": "yayehutmarket",
+          "url": "https://netorgft10157995-my.sharepoint.com/personal/solomon_a_hamlinfistula_org/_layouts/15/Doc.aspx?sourcedoc={A4D6DF53-EFE4-473A-960C-AAD6F600A243}&file=HFE-Procurement",
+          "url_hash": "f0093eb9f54a4412ab452466033b93b4f160c05db8e8028de22f9dc1ae54d137",
+          "title": "Procurement Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:27.980Z"
         }
       ]
     }
