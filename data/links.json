@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3143,
+      "next_id": 3144,
       "links": [
         {
           "id": 1,
@@ -69110,6 +69110,16 @@
           "title": "Truck Maintenance Inspector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:49.987Z"
+        },
+        {
+          "id": 3143,
+          "code": "3143",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xIJtS8JH0z-saleswoman",
+          "url_hash": "936d076d86f4f1a628d89ac841ad13fd50a6aaf847726c923813083488e019ec",
+          "title": "Saleswoman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:50.246Z"
         }
       ]
     }
