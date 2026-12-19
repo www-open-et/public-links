@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 84,
+      "next_id": 85,
       "links": [
         {
           "id": 1,
@@ -38520,6 +38520,16 @@
           "title": "FCSP Officer, Livelihood (Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:43.775Z"
+        },
+        {
+          "id": 84,
+          "code": "0084",
+          "business": "yayehutmarket",
+          "url": "https://careers-sos-kd.icims.com/jobs/2959/fcsp-officer%2c-education/job",
+          "url_hash": "5923f9624cf816365c849a8517a4e5a1546a9e5fa044ce2a3c6e9d0f785368c2",
+          "title": "FCSP Officer, Education",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:43.948Z"
         }
       ]
     }
