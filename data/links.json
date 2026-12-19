@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3657,
+      "next_id": 3658,
       "links": [
         {
           "id": 1,
@@ -74250,6 +74250,16 @@
           "title": "Airpod Pro Love Your Music? You’Ll Love Airpods",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:26.015Z"
+        },
+        {
+          "id": 3657,
+          "code": "3657",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/headphones/headphones-AFSOoX616ZJXynrBhuZjjQe.html",
+          "url_hash": "d59dbf35300665bc1f7af878421dec51b86b0a020e69e462f5c571a9ec491233",
+          "title": "Headphones",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:26.357Z"
         }
       ]
     }
