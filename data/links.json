@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2991,
+      "next_id": 2992,
       "links": [
         {
           "id": 1,
@@ -67590,6 +67590,16 @@
           "title": "Junior Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:07.526Z"
+        },
+        {
+          "id": 2991,
+          "code": "2991",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/tIeGQ3gQ7b-electric-vehicle-technician",
+          "url_hash": "df65eb3ae5ebf22c8a5d475303b638b169254b4c2464b408aa8234642d3e1fb1",
+          "title": "Electric Vehicle Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:07.781Z"
         }
       ]
     }
