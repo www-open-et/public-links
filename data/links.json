@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1250,
+      "next_id": 1251,
       "links": [
         {
           "id": 1,
@@ -50180,6 +50180,16 @@
           "title": "Senior Auto Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:12.224Z"
+        },
+        {
+          "id": 1250,
+          "code": "1250",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/CYqm1RniEM-financing-appraisal-officer-ii",
+          "url_hash": "eb99bbe18beb33b7cd5c5c449f5d91ae7ca470de28297876a7563779c385bca6",
+          "title": "Financing Appraisal Officer II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:12.454Z"
         }
       ]
     }
