@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5994,
+      "next_id": 5995,
       "links": [
         {
           "id": 1,
@@ -97620,6 +97620,16 @@
           "title": "Excavator. Develon",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:04.006Z"
+        },
+        {
+          "id": 5994,
+          "code": "5994",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/heavy-equipments-machinery/excavator-hitach-BShuaKMMoBEyqjahQ8FlEVWX.html",
+          "url_hash": "cb690988acde5eda3d126e1d846391c5adb9bda565912d83abd01bbf4934df8d",
+          "title": "Excavator. Hitach",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:04.385Z"
         }
       ]
     }
