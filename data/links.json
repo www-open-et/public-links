@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3220,
+      "next_id": 3221,
       "links": [
         {
           "id": 1,
@@ -69880,6 +69880,16 @@
           "title": "Project Coordinator – HRH Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:11.640Z"
+        },
+        {
+          "id": 3220,
+          "code": "3220",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/z1hkan4Sx4-chief-technology-officer-cto",
+          "url_hash": "76ef870bbf415b1401bc1fde8c87cc1e200a595e3c94ce8c854e98f667000572",
+          "title": "Chief Technology Officer (CTO)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:12.111Z"
         }
       ]
     }
