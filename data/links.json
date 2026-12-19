@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7090,
+      "next_id": 7091,
       "links": [
         {
           "id": 1,
@@ -108580,6 +108580,16 @@
           "title": "አያት ዞን ኮምፋውንድ ውስጥ የሚሸጥ 500 ካሬ ቦታ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:14.574Z"
+        },
+        {
+          "id": 7090,
+          "code": "7090",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/land-and-plots-for-sale/empty-bata-dyew0MbtJoiQxgrl1nLhX1qx.html",
+          "url_hash": "c8304fdc637b4f336b2aeff22cab1fcc55c334a2a22e7702f79425abef368ccc",
+          "title": "Empty Bata",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:14.979Z"
         }
       ]
     }
