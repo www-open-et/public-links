@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5027,
+      "next_id": 5028,
       "links": [
         {
           "id": 1,
@@ -87950,6 +87950,16 @@
           "title": "2bdrm Apartment in Bole for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:16.545Z"
+        },
+        {
+          "id": 5027,
+          "code": "5027",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-rent/2bdrm-apartment-in-bole-for-rent-kkIrt8MrR7VRp5FGg9rXq1f9.html",
+          "url_hash": "f9b0751b3ffeb9a7cc7b69dfaac2b4dd371bb6ea03ca358b459c9bf43acbda0d",
+          "title": "2bdrm Apartment in Bole for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:16.892Z"
         }
       ]
     }
