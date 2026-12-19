@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3744,
+      "next_id": 3745,
       "links": [
         {
           "id": 1,
@@ -75120,6 +75120,16 @@
           "title": "Electrical Baby High Chair-ባለሪሞት የልጆች መመገቢያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:52.567Z"
+        },
+        {
+          "id": 3744,
+          "code": "3744",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/prams-and-strollers/mastella-3-in-1-bassinet-swing-uXSfDWdIu1iRVwJst2VAWO4q.html",
+          "url_hash": "2ae9ff2a1d338f8349a2c227768a0ad0e0585e9af44ee3db598185787284cae4",
+          "title": "Mastella 3 In 1 Bassinet Swing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:52.834Z"
         }
       ]
     }
