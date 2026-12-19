@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 133,
+      "next_id": 134,
       "links": [
         {
           "id": 1,
@@ -39010,6 +39010,16 @@
           "title": "Consultancy Service for Gender Mainstreaming Training Facilitation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:51.900Z"
+        },
+        {
+          "id": 133,
+          "code": "0133",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/document/d/1s9Q5IeRuxJ68NtmEhDxfr12uBIvqeP2v/edit",
+          "url_hash": "78dc4b26c7bca1ba1486f6205d59c01c5b5ed1d2a44da8e679333cc742156863",
+          "title": "Call for Project Concept Note Proposal Funding Opportunities in Smallholder Farmers Inclusive Projec",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:52.056Z"
         }
       ]
     }
