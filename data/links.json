@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2890,
+      "next_id": 2891,
       "links": [
         {
           "id": 1,
@@ -66580,6 +66580,16 @@
           "title": "Warehouse Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:40.152Z"
+        },
+        {
+          "id": 2890,
+          "code": "2890",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/r4QERAb3Jc-mhpss-coordinator",
+          "url_hash": "86bbf40cc430af07f8bcc9d96fa26c30373cce1c3475dac1a99bd4c314c63e4d",
+          "title": "MHPSS Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:40.447Z"
         }
       ]
     }
