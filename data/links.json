@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4217,
+      "next_id": 4218,
       "links": [
         {
           "id": 1,
@@ -79850,6 +79850,16 @@
           "title": "ማግ እና የውሀ ኮዳ ላይ ሎጎ ህትመት እንሰራለን::",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:19.748Z"
+        },
+        {
+          "id": 4217,
+          "code": "4217",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/maananyaaweneme-maahetamenaa-titare-enesaraalane-stamp-hkpU621TusmwiL5lX7MU74mH.html",
+          "url_hash": "c8c450233cd891bd6d4e0e3024d106748334859904d2129095a1765764e903a4",
+          "title": "ማነኛውንም ማህተምና ቲተር እንሰራለን (Stamp)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:20.182Z"
         }
       ]
     }
