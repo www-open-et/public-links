@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2590,
+      "next_id": 2591,
       "links": [
         {
           "id": 1,
@@ -63580,6 +63580,16 @@
           "title": "Production Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:21.558Z"
+        },
+        {
+          "id": 2590,
+          "code": "2590",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/kChN6C8pMD-senior-structural-engineer",
+          "url_hash": "0708e40ef86ae5dc43b5e305f4cf1afa9c7ed3d5c778ac688ae9d83b40793cbe",
+          "title": "Senior Structural Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:21.780Z"
         }
       ]
     }
