@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7196,
+      "next_id": 7197,
       "links": [
         {
           "id": 1,
@@ -109640,6 +109640,16 @@
           "title": "Volkswagen Id6 for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:01.827Z"
+        },
+        {
+          "id": 7196,
+          "code": "7196",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/rental-services/winece-winch-ypShd7mXK32NZdDQYSqRorZK.html",
+          "url_hash": "fff5205ee359924558a909582fd7265fcbcd67961654f0a2a5392d35794cb47a",
+          "title": "ዊንች/ Winch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:02.308Z"
         }
       ]
     }
