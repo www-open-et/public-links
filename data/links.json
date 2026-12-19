@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4408,
+      "next_id": 4409,
       "links": [
         {
           "id": 1,
@@ -81760,6 +81760,16 @@
           "title": "American Dream Cocoa Butter Lemon Cream Products",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:31.917Z"
+        },
+        {
+          "id": 4408,
+          "code": "4408",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/aquaphor-baby-wash-shampoo-zh2j6IcAJ7mjtCahIL9onLBr.html",
+          "url_hash": "c36871105c016726fec71a4b33cf3932e9ae164ca34d13641e87010483306457",
+          "title": "Aquaphor Baby Wash Shampoo",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:32.182Z"
         }
       ]
     }
