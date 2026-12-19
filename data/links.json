@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3549,
+      "next_id": 3550,
       "links": [
         {
           "id": 1,
@@ -73170,6 +73170,16 @@
           "title": "Dead Skin Remover",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:52.895Z"
+        },
+        {
+          "id": 3549,
+          "code": "3549",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/bath-body/hera-shea-butter-cold-pressed-300g-7tDHL8nWdcgRgLCxn5jvqdcD.html",
+          "url_hash": "5956f4f780a33ea317722e73ce20ccc1a450b924a55aaf6f1671984e24a1e914",
+          "title": "Hera Shea Butter Cold Pressed 300g —",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:53.144Z"
         }
       ]
     }
