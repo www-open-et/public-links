@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2415,
+      "next_id": 2416,
       "links": [
         {
           "id": 1,
@@ -61830,6 +61830,16 @@
           "title": "Safety Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:38.600Z"
+        },
+        {
+          "id": 2415,
+          "code": "2415",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/gKgvlVWfOP-procurement-manager",
+          "url_hash": "02c321be7c7e727f6d51b56ad40b4e678a05a02231b98ae30c1a3801b6192ef7",
+          "title": "Procurement Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:38.875Z"
         }
       ]
     }
