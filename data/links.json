@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3835,
+      "next_id": 3836,
       "links": [
         {
           "id": 1,
@@ -76030,6 +76030,16 @@
           "title": "Emasif 32 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:19.984Z"
+        },
+        {
+          "id": 3835,
+          "code": "3835",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/goldy-gepas-mHhM5VZ1IUipRcjgh93ctLSA.html",
+          "url_hash": "eca585fd54611e717020776598e49bfa0b19f3e62aca0858cbf638fd7b5c0cac",
+          "title": "Goldy Gepas",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:20.247Z"
         }
       ]
     }
