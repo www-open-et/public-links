@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5876,
+      "next_id": 5877,
       "links": [
         {
           "id": 1,
@@ -96440,6 +96440,16 @@
           "title": "Educational Building Toys",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:14.276Z"
+        },
+        {
+          "id": 5876,
+          "code": "5876",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/toys/gifts-for-girls-jUW3nZ2UwErFfhUlVgxyInpm.html",
+          "url_hash": "f887a38f6b098147ce74898c71450f6880b42e09f3d31a4232e840d2b182921c",
+          "title": "Gifts for Girls",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:14.645Z"
         }
       ]
     }
