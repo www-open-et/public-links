@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7489,
+      "next_id": 7490,
       "links": [
         {
           "id": 1,
@@ -112570,6 +112570,16 @@
           "title": "Pre-Sales Support Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:18.990Z"
+        },
+        {
+          "id": 7489,
+          "code": "7489",
+          "business": "yayehutmarket",
+          "url": "https://vacancy.cbe.com.et/",
+          "url_hash": "9d98491688ed25ce618f2a42f594bccb6eb5898dd5eccff8fa5111389df83605",
+          "title": "CBE Job Vacancy in Ethiopia – Multiple Fresh Graduates for National ID Registration Officer Position",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:19.537Z"
         }
       ]
     }
