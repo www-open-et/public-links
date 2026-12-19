@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2727,
+      "next_id": 2728,
       "links": [
         {
           "id": 1,
@@ -64950,6 +64950,16 @@
           "title": "Administrative Assistant (Male Chinese-Speaking Applicants Only)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:55.712Z"
+        },
+        {
+          "id": 2727,
+          "code": "2727",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/nINwqe7a1F-general-manager",
+          "url_hash": "2b53700ab3f332edf15adc3d0cac93a6b1bd82338f6b3dbd0be551847ae56644",
+          "title": "General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:55.967Z"
         }
       ]
     }
