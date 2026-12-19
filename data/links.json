@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1191,
+      "next_id": 1192,
       "links": [
         {
           "id": 1,
@@ -49590,6 +49590,16 @@
           "title": "Fixed Asset Management Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:00.626Z"
+        },
+        {
+          "id": 1191,
+          "code": "1191",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/B3KyN6A4nq-junior-sales-representative-traditional-trade-modern-trade",
+          "url_hash": "008d0721f28c5ebb2474147e911a75130fe34c2d8311e65507b2dd617394e582",
+          "title": "Junior Sales Representative (Traditional Trade & Modern Trade)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:00.804Z"
         }
       ]
     }
