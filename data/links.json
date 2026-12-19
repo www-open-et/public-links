@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7071,
+      "next_id": 7072,
       "links": [
         {
           "id": 1,
@@ -108390,6 +108390,16 @@
           "title": "ቴልፎርድ ባለ 5 ድስት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:06.560Z"
+        },
+        {
+          "id": 7071,
+          "code": "7071",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-and-dining/vacuum-flask-set-nJoISgjISS40WrXjr3Oys7G9.html",
+          "url_hash": "7df5f5bfabe4c731fb454eb6dd124d1c03e9397ec31a92225759cf88abe78cde",
+          "title": "Vacuum Flask Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:07.025Z"
         }
       ]
     }
