@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6945,
+      "next_id": 6946,
       "links": [
         {
           "id": 1,
@@ -107130,6 +107130,16 @@
           "title": "Orignal Blanket",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:11.121Z"
+        },
+        {
+          "id": 6945,
+          "code": "6945",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/pva-sponge-mop-roller-clISuovSvJSrorfDVqVgj7C9.html",
+          "url_hash": "176ac3ef6262194bacd36d942cfa3f0eba18953b3465df79f8bdbd844655a4d7",
+          "title": "Pva Sponge Mop Roller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:11.534Z"
         }
       ]
     }
