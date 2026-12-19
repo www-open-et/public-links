@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4271,
+      "next_id": 4272,
       "links": [
         {
           "id": 1,
@@ -80390,6 +80390,16 @@
           "title": "Cinotruck. 400hp.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:37.869Z"
+        },
+        {
+          "id": 4271,
+          "code": "4271",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/trucks-commercial-agricultiral/cinotruck-fuel-tana-botte-tDzcjGQ6GgqfOK1UYeXfKvnP.html",
+          "url_hash": "26781a0effa46dfffb966509df0abf3a6f41c93aa82120eadcc9a13612f7a5d8",
+          "title": "Cinotruck. Fuel. Tana. Botte",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:38.227Z"
         }
       ]
     }
