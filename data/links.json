@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4101,
+      "next_id": 4102,
       "links": [
         {
           "id": 1,
@@ -78690,6 +78690,16 @@
           "title": "Total 3 Pc Wire Brush",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:42.087Z"
+        },
+        {
+          "id": 4101,
+          "code": "4101",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/hand-and-power-tools/total-4-piece-wood-chisel-set-ikKWzKLKqLfYmInOHTstRfFL.html",
+          "url_hash": "cf28419cd8a74a190d9da9ad455fc33571eb7456602bfd84da215cf62e38bebd",
+          "title": "Total 4-Piece Wood Chisel Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:42.404Z"
         }
       ]
     }
