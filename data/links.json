@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6375,
+      "next_id": 6376,
       "links": [
         {
           "id": 1,
@@ -101430,6 +101430,16 @@
           "title": "Whey Protein Nitrotech 1.8kg",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:48.136Z"
+        },
+        {
+          "id": 6375,
+          "code": "6375",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/tablets/new-c-idea-cm8800-plus-256-gb-white-g4R2FUAQbcEqlCMTFKHfICBL.html",
+          "url_hash": "86cbd41f89d18373cf44e3d3a20a6c7d4e8c7a3a97dbe37d89befccffaef7e8b",
+          "title": "New C idea CM8800 Plus 256 GB White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:48.580Z"
         }
       ]
     }
