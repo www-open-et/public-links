@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3008,
+      "next_id": 3009,
       "links": [
         {
           "id": 1,
@@ -67760,6 +67760,16 @@
           "title": "Senior Auto Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:12.120Z"
+        },
+        {
+          "id": 3008,
+          "code": "3008",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/tzJ93euJ9e-store-coordinator",
+          "url_hash": "6309700b88ed1b58e14f8c4dad69c9f0895af7e41eebc8f495b7da98729cb116",
+          "title": "Store Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:12.365Z"
         }
       ]
     }
