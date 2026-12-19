@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1225,
+      "next_id": 1226,
       "links": [
         {
           "id": 1,
@@ -49930,6 +49930,16 @@
           "title": "Foreman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:07.416Z"
+        },
+        {
+          "id": 1225,
+          "code": "1225",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/C4EfG298FF-senior-midwife-mch-gyn-ward",
+          "url_hash": "b1f7523fa9dc1cde8aa21911e0621d676760bad8beb51f0f7214a36a0b77746d",
+          "title": "Senior Midwife (MCH /GYN Ward)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:07.594Z"
         }
       ]
     }
