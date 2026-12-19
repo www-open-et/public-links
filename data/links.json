@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 578,
+      "next_id": 579,
       "links": [
         {
           "id": 1,
@@ -43460,6 +43460,16 @@
           "title": "Packaging Operator – Kilinto",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:06.574Z"
+        },
+        {
+          "id": 578,
+          "code": "0578",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/papda-internship-opportunities-in-4-functional-areas-2026-a86c952b",
+          "url_hash": "c48b7a4b120cc2a96d6b18dab31a51a57525b8d3b3374350be22e5e02b153418",
+          "title": "PAPDA – Internship Opportunities in 4 Functional Areas | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:06.735Z"
         }
       ]
     }
