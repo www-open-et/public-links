@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3063,
+      "next_id": 3064,
       "links": [
         {
           "id": 1,
@@ -68310,6 +68310,16 @@
           "title": "After sales engineer(fresh graduates)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:27.842Z"
+        },
+        {
+          "id": 3063,
+          "code": "3063",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vQgRoaW6eu-call-for-proposals-external-audit-services",
+          "url_hash": "023dc6212e35aa955c968ecfa9ea7d3ff03182ad923f97535de11ba49e15f427",
+          "title": "CALL FOR PROPOSALS: EXTERNAL AUDIT SERVICES",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:28.091Z"
         }
       ]
     }
