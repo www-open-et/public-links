@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6458,
+      "next_id": 6459,
       "links": [
         {
           "id": 1,
@@ -102260,6 +102260,16 @@
           "title": "Real Madrid Player’S Kit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:25.523Z"
+        },
+        {
+          "id": 6458,
+          "code": "6458",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/clothing/womens-dress-6xw3LgIsfie7JnqJpwzZNerZ.html",
+          "url_hash": "a47e92891b75b810871f4adee38a37b17a9b478498b7d16f5bd1242c5c300ad8",
+          "title": "WOMEN'S Dress",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:25.985Z"
         }
       ]
     }
