@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 867,
+      "next_id": 868,
       "links": [
         {
           "id": 1,
@@ -46350,6 +46350,16 @@
           "title": "Junior Electrical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:58.203Z"
+        },
+        {
+          "id": 867,
+          "code": "0867",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/3a6erkhT47-meat-live-animal-export-operations",
+          "url_hash": "2d504390424f69a312ddd0dd9bd325e0fba6d3eab6a2233d5658878a285bce5e",
+          "title": "Meat & Live Animal Export Operations Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:58.371Z"
         }
       ]
     }
