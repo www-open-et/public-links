@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3653,
+      "next_id": 3654,
       "links": [
         {
           "id": 1,
@@ -74210,6 +74210,16 @@
           "title": "የአበባ መትከያ Polar Fiberglass",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:24.623Z"
+        },
+        {
+          "id": 3653,
+          "code": "3653",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/garden/yaqoshaashaa-maatharaaqamiyaa-taanekare-yaqoshaashaa-mathaayaa-dust-bin-tzahhaye-enaa-zenaabe-makalaakale-yamicele-uOqXq4OUYbyJIjBU7EOApFtp.html",
+          "url_hash": "0348a98bc3098bfb5798e175d9539b2a74f595dba5171a2a81f7a987ddd65cac",
+          "title": "የቆሻሻ ማጠራቀሚያ ታንከር የቆሻሻ መጣያ Dust Bin ፀሐይ እና ዝናብ መከላከል የሚችል",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:24.954Z"
         }
       ]
     }
