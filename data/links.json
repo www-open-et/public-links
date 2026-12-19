@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4395,
+      "next_id": 4396,
       "links": [
         {
           "id": 1,
@@ -81630,6 +81630,16 @@
           "title": "Prada Milano",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:27.700Z"
+        },
+        {
+          "id": 4395,
+          "code": "4395",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/prada-original-authentic-bag-high-quality-fMM0nEc50L7e9feixfHhnXLg.html",
+          "url_hash": "0f028c262d6ec17654c3731c2e04884f666556761eaa486cf2f385524db84121",
+          "title": "PRADA Original Authentic Bag High Quality",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:28.029Z"
         }
       ]
     }
