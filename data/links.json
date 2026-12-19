@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6206,
+      "next_id": 6207,
       "links": [
         {
           "id": 1,
@@ -99740,6 +99740,16 @@
           "title": "Industrial Material for Company",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:33.570Z"
+        },
+        {
+          "id": 6206,
+          "code": "6206",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/store-equipments/pallet-any-purpose-plasticand-wooden-1uS4ZBAF5wWhhWCGAqCAhEx3.html",
+          "url_hash": "8cb90b6ecdb876ac19c3f84bab361a2d45082f5e94129dd230d83a7b722bb71f",
+          "title": "Pallet Any Purpose Plasticand Wooden",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:33.965Z"
         }
       ]
     }
