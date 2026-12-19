@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3927,
+      "next_id": 3928,
       "links": [
         {
           "id": 1,
@@ -76950,6 +76950,16 @@
           "title": "G+3akaiki Kaliti",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:47.766Z"
+        },
+        {
+          "id": 3927,
+          "code": "3927",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/oral-care/all-in-one-sonic-toothbrush-set-rechargeable-waterproof-5qyO46CxGab3FQ5zZ2JRgL2k.html",
+          "url_hash": "0362efffb57cb4d8b62a3dedd0a0e179d541daeee619d1817526662c499d2e4c",
+          "title": "All-in-One Sonic Toothbrush Set: Rechargeable Waterproof",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:48.115Z"
         }
       ]
     }
