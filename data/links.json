@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 701,
+      "next_id": 702,
       "links": [
         {
           "id": 1,
@@ -44690,6 +44690,16 @@
           "title": "UNDP Internship 2026 – National Intern, Regional Trade Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:27.850Z"
+        },
+        {
+          "id": 701,
+          "code": "0701",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/unity-university-18-job-vacancies-in-ethiopia-540ddffb",
+          "url_hash": "4197fd9603a7f26da21fea9583793fafd65e0bbf8dabc360297f09c22ba21ba9",
+          "title": "Unity University – 18 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:28.030Z"
         }
       ]
     }
