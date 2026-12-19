@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6919,
+      "next_id": 6920,
       "links": [
         {
           "id": 1,
@@ -106870,6 +106870,16 @@
           "title": "የሚከራይ መጋዘን አለ ጎ Is a Warehouse for Rent in Goro Area",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:59.723Z"
+        },
+        {
+          "id": 6919,
+          "code": "6919",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/computer-and-it-services/research-consulting-and-supporting-services-tR1CMydTIZ6xEkzxnOyMUz9V.html",
+          "url_hash": "6a7b022ea6d2aaeb61f96d944a5783751237d5698b99b4cfd150ee119b3c6acc",
+          "title": "Research Consulting and Supporting Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:00.167Z"
         }
       ]
     }
