@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7259,
+      "next_id": 7260,
       "links": [
         {
           "id": 1,
@@ -110270,6 +110270,16 @@
           "title": "የባኞ ቤት ዕቃ ማስቀመጫ መደርደሪያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:30.166Z"
+        },
+        {
+          "id": 7259,
+          "code": "7259",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/supplements/creatine-monohydrate-50-serving-applied-nutrition-brand-wi4pirZl5j1AY6E7kAZ9xNnm.html",
+          "url_hash": "5ae02abdfb7550cec6c06255e1b18aa86f05f947f4558b38d174b7f11b07e2bd",
+          "title": "Creatine Monohydrate 50 Serving (Applied Nutrition Brand )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:30.638Z"
         }
       ]
     }
