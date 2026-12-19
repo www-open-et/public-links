@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 819,
+      "next_id": 820,
       "links": [
         {
           "id": 1,
@@ -45870,6 +45870,16 @@
           "title": "Anesthetist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:49.418Z"
+        },
+        {
+          "id": 819,
+          "code": "0819",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2Q6MRgMP4V-admin-hr-secretary",
+          "url_hash": "ddaf3d5397f3672d9a3d466d0410b98dd7678006d3524a9d6071775b03eaff14",
+          "title": "Admin & HR Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:49.637Z"
         }
       ]
     }
