@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4668,
+      "next_id": 4669,
       "links": [
         {
           "id": 1,
@@ -84360,6 +84360,16 @@
           "title": "Elegant Women Dress",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:03.085Z"
+        },
+        {
+          "id": 4668,
+          "code": "4668",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/glitter-rhinestone-decor-fashion-fishnet-tights-a0I34sGeHHSVM2nU1qk3vyRH.html",
+          "url_hash": "e8ee51831b98355a96a877f29d39b6f7997ffd1d806cd8ac547cbbaa829b6eeb",
+          "title": "Glitter Rhinestone Decor Fashion Fishnet Tights",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:03.456Z"
         }
       ]
     }
