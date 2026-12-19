@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5561,
+      "next_id": 5562,
       "links": [
         {
           "id": 1,
@@ -93290,6 +93290,16 @@
           "title": "Weigh Bridge Installation Providers, Maintenance, Software Providers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:55.946Z"
+        },
+        {
+          "id": 5561,
+          "code": "5561",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/safety-equipment/fire-extinguisher-powder-1kg-iH9Sg08xNmJs8w8BR7wYoilx.html",
+          "url_hash": "3be1ce4b3d1118664537546c75eed753a9b792c253e3f93bd970faeb4819faee",
+          "title": "Fire Extinguisher Powder 1kg",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:56.285Z"
         }
       ]
     }
