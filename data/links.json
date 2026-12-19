@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3868,
+      "next_id": 3869,
       "links": [
         {
           "id": 1,
@@ -76360,6 +76360,16 @@
           "title": "Paper Bags With Different Color",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:29.961Z"
+        },
+        {
+          "id": 3868,
+          "code": "3868",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/birds/best-pigeon-6xUpKmQ8IHWkB9gfrqKM16cS.html",
+          "url_hash": "e6d32ea71a1beff9247fa1af069b877f43b6f49518ef0daef036b69bef532368",
+          "title": "Best Pigeon",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:30.197Z"
         }
       ]
     }
