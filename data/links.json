@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4872,
+      "next_id": 4873,
       "links": [
         {
           "id": 1,
@@ -86400,6 +86400,16 @@
           "title": "My Way Perfume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:17.378Z"
+        },
+        {
+          "id": 4872,
+          "code": "4872",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/fragrance/perfume-ladies-p4nCMk2AduUoGjyzvI5MK4cT.html",
+          "url_hash": "cb3f99baa708fe53e49fc028eb8b665fd210dc1fa26a0295a1677c97f476b269",
+          "title": "Perfume Ladies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:17.954Z"
         }
       ]
     }
