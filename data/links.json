@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2489,
+      "next_id": 2490,
       "links": [
         {
           "id": 1,
@@ -62570,6 +62570,16 @@
           "title": "Senior Quantity Surveyor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:56.407Z"
+        },
+        {
+          "id": 2489,
+          "code": "2489",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/i2ZVDuDPFW-group-general-manager-gm",
+          "url_hash": "2af0df189090b2cc5e875ed5c5b6235d66df3685e73d410254c7bbf98e10aec4",
+          "title": "Group General Manager (GM)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:56.680Z"
         }
       ]
     }
