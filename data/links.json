@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6122,
+      "next_id": 6123,
       "links": [
         {
           "id": 1,
@@ -98900,6 +98900,16 @@
           "title": "Hair Steamer Cap",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:58.203Z"
+        },
+        {
+          "id": 6122,
+          "code": "6122",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/tools-accessories/philips-aqua-touch-shaver-1000-wet-or-dry-electric-shaver-zyfMj3siuBoveO9DvrayBfI0.html",
+          "url_hash": "71904707bf2636109837cd66b403510d690df5ae10402f27c9f933caadbcf8a7",
+          "title": "Philips Aqua Touch Shaver 1000 Wet or Dry Electric Shaver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:58.667Z"
         }
       ]
     }
