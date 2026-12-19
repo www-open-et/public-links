@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2689,
+      "next_id": 2690,
       "links": [
         {
           "id": 1,
@@ -64570,6 +64570,16 @@
           "title": "Security Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:46.118Z"
+        },
+        {
+          "id": 2689,
+          "code": "2689",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/mRwjLFHGvD-junior-import-and-export-officer",
+          "url_hash": "1891dcafe5dbac3e623a1b9cb84ef155725e55c823777fd45ad84d3270479219",
+          "title": "Junior Import and Export Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:46.357Z"
         }
       ]
     }
