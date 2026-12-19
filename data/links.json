@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4638,
+      "next_id": 4639,
       "links": [
         {
           "id": 1,
@@ -84060,6 +84060,16 @@
           "title": "Excel Training",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:52.253Z"
+        },
+        {
+          "id": 4638,
+          "code": "4638",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/classes-and-courses/expert-international-tutor-for-igcse-a-levels-ib-uojpQtnoKgetCwv1ROgbqsm0.html",
+          "url_hash": "a1db9017f28f7b21acbd4e91512d03940a801832bb2a26bc7872466a2166d4b8",
+          "title": "Expert International Tutor for Igcse, a-Levels Ib",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:52.727Z"
         }
       ]
     }
