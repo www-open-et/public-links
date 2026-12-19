@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6752,
+      "next_id": 6753,
       "links": [
         {
           "id": 1,
@@ -105200,6 +105200,16 @@
           "title": "Fruit Feeder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:44.478Z"
+        },
+        {
+          "id": 6752,
+          "code": "6752",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/baby-care/in-1-baby-feeding-bottle-sippy-cup-se-laNT0ZOiaVhM0XuaDtlkSfj.html",
+          "url_hash": "942162a49e642ee604e20310104f676c74f6dad333819a13f06cb27c82f5cf8d",
+          "title": "In-1 Baby Feeding Bottle Sippy Cup Se",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:44.956Z"
         }
       ]
     }
