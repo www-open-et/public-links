@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6018,
+      "next_id": 6019,
       "links": [
         {
           "id": 1,
@@ -97860,6 +97860,16 @@
           "title": "Biology Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:13.981Z"
+        },
+        {
+          "id": 6018,
+          "code": "6018",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/teaching-cvs/mr-kifilu-birhanu-gelete-kapWzZ5bqdy9YXa8XvPtpkQ3.html",
+          "url_hash": "24e2ae3cdbdcdf0bade593f6ac42cbc089a1efbf925500413545a1a8b6fc21c9",
+          "title": "Mr Kifilu Birhanu Gelete",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:14.376Z"
         }
       ]
     }
