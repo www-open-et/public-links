@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 718,
+      "next_id": 719,
       "links": [
         {
           "id": 1,
@@ -44860,6 +44860,16 @@
           "title": "Yegna Microfinance Institution – 5 Job Vacancies in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:30.920Z"
+        },
+        {
+          "id": 718,
+          "code": "0718",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/yegna-microfinance-institution-job-vacancies-2026-4-positions-3bea418e",
+          "url_hash": "eea6ea52f7948ee31e66a05e115070850dd51e403e80586f0ee956f68a8ab223",
+          "title": "Yegna Microfinance Institution Job Vacancies 2026 (4 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:31.079Z"
         }
       ]
     }
