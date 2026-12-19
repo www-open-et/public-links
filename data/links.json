@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4118,
+      "next_id": 4119,
       "links": [
         {
           "id": 1,
@@ -78860,6 +78860,16 @@
           "title": "የአረቄ ኮዳ ባለ አልሙንየም/Cooler Bottle/",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:47.622Z"
+        },
+        {
+          "id": 4118,
+          "code": "4118",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/hookah-and-vaporizers/addis-shisha-eka-BRIMDSnp1C6igZxo0og5K1RZ.html",
+          "url_hash": "39e6736ca8fdb7be17662dbe5eb56e1e7c327b0e456b64cb7d976fdf02159ce5",
+          "title": "Addis Shisha Eka",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:47.950Z"
         }
       ]
     }
