@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6598,
+      "next_id": 6599,
       "links": [
         {
           "id": 1,
@@ -103660,6 +103660,16 @@
           "title": "Infrared Ray Lamp 250watt",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:27.048Z"
+        },
+        {
+          "id": 6598,
+          "code": "6598",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/power-equipments/mono-crystalline-solar-panel-solar-panel-ra3paLKY1utBzWcAXS1iUljs.html",
+          "url_hash": "3899b2d303d74fa150765495de5a2724d6c9bdad9941d1cba77473ace01a48e5",
+          "title": "Mono Crystalline Solar Panel (Solar Panel)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:27.556Z"
         }
       ]
     }
