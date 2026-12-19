@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6755,
+      "next_id": 6756,
       "links": [
         {
           "id": 1,
@@ -105230,6 +105230,16 @@
           "title": "Premium Baby Food Masher Bowl Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:45.778Z"
+        },
+        {
+          "id": 6755,
+          "code": "6755",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/baby-care/premium-silicone-baby-feeding-set-lux-A6yykXKqzSDwyiPpeQhMzO5g.html",
+          "url_hash": "91c54d7a595e1429f721f4f2d68c32b312221b0a3bd38696fe52cd6f6d09ceb6",
+          "title": "Premium Silicone Baby Feeding Set Lux",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:46.175Z"
         }
       ]
     }
