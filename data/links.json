@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3095,
+      "next_id": 3096,
       "links": [
         {
           "id": 1,
@@ -68630,6 +68630,16 @@
           "title": "Senior Accountant (Female)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:36.734Z"
+        },
+        {
+          "id": 3095,
+          "code": "3095",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/w6aP6c7DeV-admin-and-finance-assistant",
+          "url_hash": "98021bc28a81d3b5c6b66d714be5016be6f80d0f8dd4cc9980c194fde41db64d",
+          "title": "Admin and Finance Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:36.982Z"
         }
       ]
     }
