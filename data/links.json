@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5852,
+      "next_id": 5853,
       "links": [
         {
           "id": 1,
@@ -96200,6 +96200,16 @@
           "title": "Geemy Professional Hair Clipper- Model 6668",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:04.955Z"
+        },
+        {
+          "id": 5852,
+          "code": "5852",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/kemei-2272-hair-clipper-200mins-9RdO701jiuIN8z5rKKyrqnEf.html",
+          "url_hash": "e2d6b0ae1672ec39eead56e5df02906415ce72a421b1b416f7fc88050febaa0c",
+          "title": "Kemei 2272 Hair Clipper - 200mins",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:05.401Z"
         }
       ]
     }
