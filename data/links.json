@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4385,
+      "next_id": 4386,
       "links": [
         {
           "id": 1,
@@ -81530,6 +81530,16 @@
           "title": "Laptop Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:24.156Z"
+        },
+        {
+          "id": 4385,
+          "code": "4385",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/lenovo-backpack-aMQO1TBRVAp7ELFxsV8Cluf5.html",
+          "url_hash": "5e9929300ff84bcf37750c106daae6ed032dc67bd6d57e2f3b5a32b8e8b0b330",
+          "title": "Lenovo Backpack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:24.534Z"
         }
       ]
     }
