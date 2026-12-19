@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4125,
+      "next_id": 4126,
       "links": [
         {
           "id": 1,
@@ -78930,6 +78930,16 @@
           "title": "Automatic Gas Cutting Machine ከፊል አውቶማቲክ የጋዝ ብረት መቁረጫ ማሽን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:49.674Z"
+        },
+        {
+          "id": 4125,
+          "code": "4125",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/manufacturing-equipments/chain-bloke-oVDZz4fvzyNwhDMorq5A1gwW.html",
+          "url_hash": "3f6ecfe66f9a30d8430ca48af3acacf12d3ab9780daa3e9fc4567c50890e2930",
+          "title": "Chain Bloke",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:50.007Z"
         }
       ]
     }
