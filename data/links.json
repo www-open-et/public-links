@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5061,
+      "next_id": 5062,
       "links": [
         {
           "id": 1,
@@ -88290,6 +88290,16 @@
           "title": "Furnished 2bdrm Apartment in ፊጋ ኖህ ባለ 2 መኝታ ገስት, Bole for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:30.363Z"
+        },
+        {
+          "id": 5061,
+          "code": "5061",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-rent/furnished-2bdrm-villa-in-bole-bolbula-for-rent-mHwbE0pDBUNzKFXtHmOyIsWI.html",
+          "url_hash": "76280f2a7b6bdd3331be0a433adda0cb8fd5646eaeee01a0d2ae83b50b7cd1b4",
+          "title": "Furnished 2bdrm Villa in Bole Bolbula for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:30.716Z"
         }
       ]
     }
