@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6213,
+      "next_id": 6214,
       "links": [
         {
           "id": 1,
@@ -99810,6 +99810,16 @@
           "title": "Teaching CV",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:36.867Z"
+        },
+        {
+          "id": 6213,
+          "code": "6213",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/technology-cvs/cctv-camera-technichian-pbB77DPm73SaBLcf6vWqzwOb.html",
+          "url_hash": "34a202b40f91dcf095dd4bfa51864bdaa7656cb5aab12b07ddc0d0bec9ec9e8a",
+          "title": "CCTV Camera Technichian",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:37.229Z"
         }
       ]
     }
