@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1979,
+      "next_id": 1980,
       "links": [
         {
           "id": 1,
@@ -57470,6 +57470,16 @@
           "title": "TOR: Enterprise Resource Planning (ERP) & Digital Infrastructure Transformation Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:52.163Z"
+        },
+        {
+          "id": 1979,
+          "code": "1979",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/VvmIp2Rnez-cybersecurity-specialist",
+          "url_hash": "475033c98dcc12fffafc8ebed87449bcb6330a4fcb14209e4e52c5e53dc39ede",
+          "title": "Cybersecurity Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:52.416Z"
         }
       ]
     }
