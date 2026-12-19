@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4208,
+      "next_id": 4209,
       "links": [
         {
           "id": 1,
@@ -79760,6 +79760,16 @@
           "title": "Total Mixer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:16.590Z"
+        },
+        {
+          "id": 4208,
+          "code": "4208",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/anetzabaaraaqi-laaye-hetemate-enesaraalane-fAfw5ix8slvzWpH5qb8Yo7UZ.html",
+          "url_hash": "67913bc077d61b788cc3f5831fabae36905382182d6a2b003c91989f6028c593",
+          "title": "አንፀባራቂ ላይ ህትመት እንሰራለን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:16.904Z"
         }
       ]
     }
