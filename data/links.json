@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6455,
+      "next_id": 6456,
       "links": [
         {
           "id": 1,
@@ -102230,6 +102230,16 @@
           "title": "Liverpool Away 3rd Kits",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:24.318Z"
+        },
+        {
+          "id": 6455,
+          "code": "6455",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/clothing/luxury-cimfortable-night-sleep-wears-Cy1UXNVYjnv7H4sASiqzqZYg.html",
+          "url_hash": "c797bb17f3f542336cacb539e9f923710b519691c6bf80a7f411788bbddf8073",
+          "title": "Luxury Cimfortable Night Sleep Wears",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:24.747Z"
         }
       ]
     }
