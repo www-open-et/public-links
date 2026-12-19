@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 374,
+      "next_id": 375,
       "links": [
         {
           "id": 1,
@@ -41420,6 +41420,16 @@
           "title": "Director, Product Development/Management",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:30.385Z"
+        },
+        {
+          "id": 374,
+          "code": "0374",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/driver-09683f34",
+          "url_hash": "3bc208b6612a2b28bafc4d584e521d93e9f83906e0b1d982065b4a36f02aac79",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:30.537Z"
         }
       ]
     }
