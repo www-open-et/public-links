@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7013,
+      "next_id": 7014,
       "links": [
         {
           "id": 1,
@@ -107810,6 +107810,16 @@
           "title": "Develon. 50% Bank Loan",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:40.421Z"
+        },
+        {
+          "id": 7013,
+          "code": "7013",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/heavy-equipments-machinery/doosasan-excavator-5CYtq6oMbIbUslpRtWoyCxs4.html",
+          "url_hash": "eaafb63f79c7e9caea16e90c54e47f5e83743587b51dd970afa2d5f10287a522",
+          "title": "Doosasan Excavator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:40.856Z"
         }
       ]
     }
