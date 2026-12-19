@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3335,
+      "next_id": 3336,
       "links": [
         {
           "id": 1,
@@ -71030,6 +71030,16 @@
           "title": "Case Management Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:51.589Z"
+        },
+        {
+          "id": 3335,
+          "code": "3335",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/E6dGwifkDLjmpYPL7",
+          "url_hash": "99c1a4a1975bdb1a1c13b81758c0efe762090d220a5b5af77f6e803e47a01fd8",
+          "title": "General Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:51.882Z"
         }
       ]
     }
