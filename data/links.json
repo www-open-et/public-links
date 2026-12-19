@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5746,
+      "next_id": 5747,
       "links": [
         {
           "id": 1,
@@ -95140,6 +95140,16 @@
           "title": "Plastic Cube Shoe Rack/Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:12.455Z"
+        },
+        {
+          "id": 5746,
+          "code": "5746",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/storage-organization/quality-shoe-rack-hjTAGY5AbIuOjOuLetrDXlr8.html",
+          "url_hash": "1428af19c64dc05f626ff946e5e7bdc04fcf9de721c0a374143dcc6199348d94",
+          "title": "Quality Shoe Rack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:12.833Z"
         }
       ]
     }
