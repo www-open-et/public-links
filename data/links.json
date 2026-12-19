@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6370,
+      "next_id": 6371,
       "links": [
         {
           "id": 1,
@@ -101380,6 +101380,16 @@
           "title": "Hook Coat Hanging Stand",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:45.709Z"
+        },
+        {
+          "id": 6370,
+          "code": "6370",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/storage-organization/multifunctional-storage-rack-wqUHlEaZTlUq8gUXDjFBoCWR.html",
+          "url_hash": "39384293572159d481039c43b028cfbe37e5db9d9456652824ed53dd459a9863",
+          "title": "Multifunctional Storage Rack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:46.118Z"
         }
       ]
     }
