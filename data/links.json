@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3983,
+      "next_id": 3984,
       "links": [
         {
           "id": 1,
@@ -77510,6 +77510,16 @@
           "title": "Screenwriter and Edit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:04.951Z"
+        },
+        {
+          "id": 3983,
+          "code": "3983",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/bags/backpack-outdoor-hiking-and-mountaineering-bag-A7sPTfTIV5HWBv8kKwHEgxWB.html",
+          "url_hash": "3ad495a26b933bcc8559c001717f2f79ff9676bdb3c771a3134f353b45d20b5c",
+          "title": "Backpack Outdoor Hiking and Mountaineering Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:05.255Z"
         }
       ]
     }
