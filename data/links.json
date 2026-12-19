@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3052,
+      "next_id": 3053,
       "links": [
         {
           "id": 1,
@@ -68200,6 +68200,16 @@
           "title": "Cluster Coordinator - Axum",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:24.716Z"
+        },
+        {
+          "id": 3052,
+          "code": "3052",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vJe0flxxQj-intern-civil-engineer",
+          "url_hash": "43c10e62d846e02f5300decb837058b0d3dc301bc8fecb07fe33f52bf3934663",
+          "title": "Intern - Civil Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:24.998Z"
         }
       ]
     }
