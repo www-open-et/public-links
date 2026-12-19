@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1478,
+      "next_id": 1479,
       "links": [
         {
           "id": 1,
@@ -52460,6 +52460,16 @@
           "title": "Sales Agronomist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:59.310Z"
+        },
+        {
+          "id": 1478,
+          "code": "1478",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/IZ5IwyDMSa-corporate-planning-officer",
+          "url_hash": "32ef3721a021e328896b64018614024b8a82671d3a6fa715820e1ff0a9c83405",
+          "title": "Corporate Planning Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:59.511Z"
         }
       ]
     }
