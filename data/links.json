@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7149,
+      "next_id": 7150,
       "links": [
         {
           "id": 1,
@@ -109170,6 +109170,16 @@
           "title": "40/60 ሙሉ ለሙሉ የተሰራ 72ካሬ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:40.096Z"
+        },
+        {
+          "id": 7149,
+          "code": "7149",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/new-builds/kaasaanece-laaye-90-balaaye-yatathanaaqaqu-qenethu-apaaretemanete-beetocene-ba25-qedema-kefeyaa-becaa-n76uLBJ2TwKDZGyQ3Hi3d8vm.html",
+          "url_hash": "d0524f811d30292f2692668613d699ebc2236d6b648cbea5e7408f75ec67f756",
+          "title": "ካሳንች ላይ 90% በላይ የተጠናቀቁ ቅንጡ አፓርትመንት ቤቶችን በ25% ቅድመ ክፍያ ብቻ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:40.542Z"
         }
       ]
     }
