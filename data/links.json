@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3750,
+      "next_id": 3751,
       "links": [
         {
           "id": 1,
@@ -75180,6 +75180,16 @@
           "title": "A3 Laminter Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:54.443Z"
+        },
+        {
+          "id": 3750,
+          "code": "3750",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/printing-equipment/anti-blocking-powder-jFOPadt5Ud6C9Mt6I5YXsMZJ.html",
+          "url_hash": "312973d09bd605fd2cc3d86978c71aa5e191a74e3b6175a97bf86a8b6862e05c",
+          "title": "Anti-Blocking Powder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:54.720Z"
         }
       ]
     }
