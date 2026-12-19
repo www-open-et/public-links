@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2444,
+      "next_id": 2445,
       "links": [
         {
           "id": 1,
@@ -62120,6 +62120,16 @@
           "title": "Data Analyst/Research Assistance in Economics and Financing of Food Systems Policy in Africa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:45.490Z"
+        },
+        {
+          "id": 2444,
+          "code": "2444",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/gw9jD0rNsQ-auto-electrician",
+          "url_hash": "81ab53bd9757723309ccb3393ef34bc42775482525f28c8d81225b365bcb6e96",
+          "title": "Auto Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:45.746Z"
         }
       ]
     }
