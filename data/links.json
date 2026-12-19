@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2881,
+      "next_id": 2882,
       "links": [
         {
           "id": 1,
@@ -66490,6 +66490,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:37.806Z"
+        },
+        {
+          "id": 2881,
+          "code": "2881",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qvmmtSXBtb-farm-manager",
+          "url_hash": "33663bf087f0c4ccbbbb0cabd669a0cd97d0f1c1a32e6078323f3cc60f470e0c",
+          "title": "Farm Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:38.072Z"
         }
       ]
     }
