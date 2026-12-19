@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3428,
+      "next_id": 3429,
       "links": [
         {
           "id": 1,
@@ -71960,6 +71960,16 @@
           "title": "Nutrition Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:17.414Z"
+        },
+        {
+          "id": 3428,
+          "code": "3428",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/o2FcPiTZUL6bdTx79",
+          "url_hash": "da32811da3e87ee84c9c2cd389eb4e99792cd6a48135e599fd0cca7b02badd92",
+          "title": "Project Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:17.685Z"
         }
       ]
     }
