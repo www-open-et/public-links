@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 668,
+      "next_id": 669,
       "links": [
         {
           "id": 1,
@@ -44360,6 +44360,16 @@
           "title": "Senior Strategic Sourcing Analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:22.027Z"
+        },
+        {
+          "id": 668,
+          "code": "0668",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/senior-warehouse-officer-4b457ae4",
+          "url_hash": "d7bbf91be6ef437ff1cce888608754e1ee26701853c52dfe9a31b16a8ca33425",
+          "title": "Senior Warehouse Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:22.234Z"
         }
       ]
     }
