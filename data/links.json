@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6328,
+      "next_id": 6329,
       "links": [
         {
           "id": 1,
@@ -100960,6 +100960,16 @@
           "title": "Portable Oxygen Concentrator, Small Oxygen Device Nt-05",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:26.800Z"
+        },
+        {
+          "id": 6328,
+          "code": "6328",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/mobile-phones/apple-iphone-15-pro-128-gb-iqaNY9rSVmBgQM4dsSeIHNG5.html",
+          "url_hash": "e121b7b048d077d80c158e5d5721cf1ffbc6cf198281c102970d134efdcc4b2d",
+          "title": "Apple iPhone 15 Pro 128 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:27.207Z"
         }
       ]
     }
