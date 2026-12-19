@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1064,
+      "next_id": 1065,
       "links": [
         {
           "id": 1,
@@ -48320,6 +48320,16 @@
           "title": "Chief Steward.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:35.878Z"
+        },
+        {
+          "id": 1064,
+          "code": "1064",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7z50LdV0nu-ehs-intern",
+          "url_hash": "740aef71a2ef7b150112d4ee9c452b9470b7e08601c28d8810d09af1a34fa64a",
+          "title": "EHS Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:36.067Z"
         }
       ]
     }
