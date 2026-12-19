@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2364,
+      "next_id": 2365,
       "links": [
         {
           "id": 1,
@@ -61320,6 +61320,16 @@
           "title": "Project Financing, Cost Planning & Controlling Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:26.230Z"
+        },
+        {
+          "id": 2364,
+          "code": "2364",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/fA2hv6XEsr-program-manager",
+          "url_hash": "4f274b35971ec6d06a84f900eb5ce9d12925a122b607a26f49782a9fccce97f5",
+          "title": "Program Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:26.492Z"
         }
       ]
     }
