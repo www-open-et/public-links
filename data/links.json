@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5865,
+      "next_id": 5866,
       "links": [
         {
           "id": 1,
@@ -96330,6 +96330,16 @@
           "title": "Push Up Borad With Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:10.143Z"
+        },
+        {
+          "id": 5865,
+          "code": "5865",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/snuss-nicotine-pouches-8CvrQ4jhBVqmaWa8IQErh06G.html",
+          "url_hash": "773e6be8064140dffc753897c221dd792f20a5f52b39483bd38ec9a0c33862bf",
+          "title": "Snuss Nicotine Pouches",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:10.517Z"
         }
       ]
     }
