@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7580,
+      "next_id": 7581,
       "links": [
         {
           "id": 1,
@@ -113480,6 +113480,16 @@
           "title": "Construction Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:44:03.954Z"
+        },
+        {
+          "id": 7580,
+          "code": "7580",
+          "business": "yayehutmarket",
+          "url": "https://www.marakisoft.com/apply",
+          "url_hash": "309fad891cc52776619567670f41369ec2c1111a9c46fe45c53384d02f14ab90",
+          "title": "Office Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:44:04.492Z"
         }
       ]
     }
