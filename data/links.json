@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2711,
+      "next_id": 2712,
       "links": [
         {
           "id": 1,
@@ -64790,6 +64790,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:51.673Z"
+        },
+        {
+          "id": 2711,
+          "code": "2711",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/myAuUR8Z3q-environmental-health-officer",
+          "url_hash": "a180e1c9b97ab41280d57b708fac460bc0e3be4cb897e84cb8e03cfedaffda24",
+          "title": "Environmental Health Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:51.926Z"
         }
       ]
     }
