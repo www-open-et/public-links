@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6318,
+      "next_id": 6319,
       "links": [
         {
           "id": 1,
@@ -100860,6 +100860,16 @@
           "title": "ግንባታ ቦታ ሽያጭ Apartment Land Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:22.195Z"
+        },
+        {
+          "id": 6318,
+          "code": "6318",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/land-and-plots-for-sale/lasheyaache-yaqaraba-mareete-7BgfX9cFmpQeQvTARSJxfUiB.html",
+          "url_hash": "90cf2fc695b743d5641eae679d6e9c7e875fb3e6f4bb30f13d94d8ff9b77015f",
+          "title": "ለሽያጭ የቀረበ መሬት",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:22.701Z"
         }
       ]
     }
