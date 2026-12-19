@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7222,
+      "next_id": 7223,
       "links": [
         {
           "id": 1,
@@ -109900,6 +109900,16 @@
           "title": "Aloe Vera Gel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:13.272Z"
+        },
+        {
+          "id": 7222,
+          "code": "7222",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/skin-care/centella-sunscreen-z7o61T44BZgvCzhy1arTvCPX.html",
+          "url_hash": "ff61d954e7d14db8e209322933ed3d3eecb9a1ca74fc9199b5b1c56fdf7ec016",
+          "title": "Centella Sunscreen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:13.694Z"
         }
       ]
     }
