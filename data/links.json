@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4061,
+      "next_id": 4062,
       "links": [
         {
           "id": 1,
@@ -78290,6 +78290,16 @@
           "title": "Submersible Multistage Pump",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:29.248Z"
+        },
+        {
+          "id": 4061,
+          "code": "4061",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/farm-machinery-equipment/water-pump-2-inch-ffhe8X0majv9s8xH8gBBSCjr.html",
+          "url_hash": "75e6e37b70cb4c4d018d0450b9a036fe43235b1852fe1f2e48a3de29e43024b9",
+          "title": "Water Pump 2 Inch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:29.600Z"
         }
       ]
     }
