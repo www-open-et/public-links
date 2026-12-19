@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6823,
+      "next_id": 6824,
       "links": [
         {
           "id": 1,
@@ -105910,6 +105910,16 @@
           "title": "Travel Chair / የመስክ ወንበር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:15.597Z"
+        },
+        {
+          "id": 6823,
+          "code": "6823",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/yaguzo-denekwaane-tent-5usXpE3SFR0XXsOeGKGICcSA.html",
+          "url_hash": "f51143572c6cf7dabfec97e8f2d7b38025ee52d75612b1fedb7a87c8ab1c28fd",
+          "title": "የጉዞ ድንኳን Tent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:16.089Z"
         }
       ]
     }
