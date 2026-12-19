@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2894,
+      "next_id": 2895,
       "links": [
         {
           "id": 1,
@@ -66620,6 +66620,16 @@
           "title": "Junior Materials and Production Planner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:41.314Z"
+        },
+        {
+          "id": 2894,
+          "code": "2894",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/rC51V18YCo-radiology-technologist-radiographer",
+          "url_hash": "0b3bc3c69af048b9393a1dc0644b27f88dcdd2e8f6c5acde27b0db49418f692e",
+          "title": "Radiology Technologist / Radiographer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:41.582Z"
         }
       ]
     }
