@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4639,
+      "next_id": 4640,
       "links": [
         {
           "id": 1,
@@ -84070,6 +84070,16 @@
           "title": "Expert International Tutor for Igcse, a-Levels Ib",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:52.727Z"
+        },
+        {
+          "id": 4639,
+          "code": "4639",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/classes-and-courses/ielts-international-english-examination-scheduling-advisory-8WX3y0hCgUtHVjiCby6Q7pkX.html",
+          "url_hash": "4c5cab12fe4ffd275f7c01d107c79ded891325fe32d3044405564839f5f499a5",
+          "title": "Ielts International English Examination Scheduling Advisory",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:53.075Z"
         }
       ]
     }
