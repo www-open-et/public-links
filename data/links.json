@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2932,
+      "next_id": 2933,
       "links": [
         {
           "id": 1,
@@ -67000,6 +67000,16 @@
           "title": "Customer Service Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:51.385Z"
+        },
+        {
+          "id": 2932,
+          "code": "2932",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/rxooCO508h-senior-banking-business-officer",
+          "url_hash": "7c8d16f353b87dfbb40f5f098ec36962e1a3deca63cc8574d0c99f7c41dc2d3d",
+          "title": "Senior Banking Business Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:51.674Z"
         }
       ]
     }
