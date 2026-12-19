@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4943,
+      "next_id": 4944,
       "links": [
         {
           "id": 1,
@@ -87110,6 +87110,16 @@
           "title": "Abingo Bt70 Gaming Headset",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:44.555Z"
+        },
+        {
+          "id": 4943,
+          "code": "4943",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/abingo-gaming-headset-n8kWMVYoC9tFtDXpRjBuFs4S.html",
+          "url_hash": "d1333329f24d6ef9e9eeabe04f63bd470842b3a262d1f4b5ec7784decd94f779",
+          "title": "Abingo Gaming Headset",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:44.902Z"
         }
       ]
     }
