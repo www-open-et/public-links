@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4273,
+      "next_id": 4274,
       "links": [
         {
           "id": 1,
@@ -80410,6 +80410,16 @@
           "title": "Graduation Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:38.586Z"
+        },
+        {
+          "id": 4273,
+          "code": "4273",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/watches/yaho-womens-gift-package-4ce7xkwPmvHAOTzYtSFQcpCC.html",
+          "url_hash": "41cfbf0c0396eb0561f12618119dd69af6c0f1e21dc3b3803e69272ed17cc918",
+          "title": "Yaho Women's Gift Package",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:38.909Z"
         }
       ]
     }
