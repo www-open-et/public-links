@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3864,
+      "next_id": 3865,
       "links": [
         {
           "id": 1,
@@ -76320,6 +76320,16 @@
           "title": "Project Management",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:28.805Z"
+        },
+        {
+          "id": 3864,
+          "code": "3864",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/accounting-and-finance-jobs/accountant-nedded-OZflVrfh6CYeRfg75y64eSU.html",
+          "url_hash": "f733ad2cc32ba70ee3f6afaa7c9e15d249e57e6696b76d076932e0d4cf49d501",
+          "title": "Accountant Nedded",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:29.099Z"
         }
       ]
     }
