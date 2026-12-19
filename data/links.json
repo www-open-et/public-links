@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6813,
+      "next_id": 6814,
       "links": [
         {
           "id": 1,
@@ -105810,6 +105810,16 @@
           "title": "Outdoor Camping Tent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:11.235Z"
+        },
+        {
+          "id": 6813,
+          "code": "6813",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/outdoor-sleeping-bag-s4cYQOWCCYMvpJ1WFuLRVlW1.html",
+          "url_hash": "b20dd8761f09d2ca36f831f6903c1bb7ee1a7f3385d392bb5aa996be6b3a394c",
+          "title": "Outdoor Sleeping Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:11.658Z"
         }
       ]
     }
