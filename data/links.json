@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3731,
+      "next_id": 3732,
       "links": [
         {
           "id": 1,
@@ -74990,6 +74990,16 @@
           "title": "Corse Bike",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:48.722Z"
+        },
+        {
+          "id": 3731,
+          "code": "3731",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/personal-mobility/high-quality-scooters-for-you-bpHS2t1bNlivYKCEpj59TCLF.html",
+          "url_hash": "d3213de6e3437b26f8b9fd1377ea2dcf376176c60348a2720de0822d62231297",
+          "title": "High Quality Scooter's For You",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:48.990Z"
         }
       ]
     }
