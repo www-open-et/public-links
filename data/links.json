@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 332,
+      "next_id": 333,
       "links": [
         {
           "id": 1,
@@ -41000,6 +41000,16 @@
           "title": "Cash Service Attendant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:23.345Z"
+        },
+        {
+          "id": 332,
+          "code": "0332",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/cash-service-attendant-1d28fa58",
+          "url_hash": "3a35a41b25b882797a79e2d842a9e3adbb257411c6dd38914884656637c002ee",
+          "title": "Cash Service Attendant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:23.497Z"
         }
       ]
     }
