@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5843,
+      "next_id": 5844,
       "links": [
         {
           "id": 1,
@@ -96110,6 +96110,16 @@
           "title": "New Tablet 512 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:01.128Z"
+        },
+        {
+          "id": 5843,
+          "code": "5843",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tax-and-financial-services/accounting-kUPVUslbAvcl1HqQKyRaeut.html",
+          "url_hash": "a57f56b1d7679ae463136fe805d5c57c87b14e0931b7d091b95be3c0dccf586a",
+          "title": "Accounting",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:01.649Z"
         }
       ]
     }
