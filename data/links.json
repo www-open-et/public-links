@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3913,
+      "next_id": 3914,
       "links": [
         {
           "id": 1,
@@ -76810,6 +76810,16 @@
           "title": "All In One Gift Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:43.630Z"
+        },
+        {
+          "id": 3913,
+          "code": "3913",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/jewellery-and-watches/necklace-new-b5gSqGyL1IaUjnVE66pOLxYP.html",
+          "url_hash": "1678b43f3d9157a24f787e488f09de1173b4d1cf5e429ce8d97d954c80b268b5",
+          "title": "Necklace New",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:43.910Z"
         }
       ]
     }
