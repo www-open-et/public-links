@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3388,
+      "next_id": 3389,
       "links": [
         {
           "id": 1,
@@ -71560,6 +71560,16 @@
           "title": "QA Analyst/Re-Advert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:06.341Z"
+        },
+        {
+          "id": 3388,
+          "code": "3388",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/Z4vgemJ8oiyr1pV28",
+          "url_hash": "774de0cdb169a19c848e6c6f19370f7fce48b8f5c10017697e027c6b326d5a9b",
+          "title": "213+ Job Vacancies in Sales, Human Resources, Coffee and Automotive Fields",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:06.594Z"
         }
       ]
     }
