@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4293,
+      "next_id": 4294,
       "links": [
         {
           "id": 1,
@@ -80610,6 +80610,16 @@
           "title": "Sandisk Ultra 128gb Memory",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:45.241Z"
+        },
+        {
+          "id": 4293,
+          "code": "4293",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories-and-supplies-for-electronics/sandisk-ultra-flair-64gb-usb-3-0-flash-drive-auvltj4zxmitCdPfhPY1Nxl0.html",
+          "url_hash": "21458348781b842efd03f52d5501e824b76598cdd47ddbaee7e06d3f1bddb4f2",
+          "title": "Sandisk Ultra Flair 64gb Usb 3.0 Flash Drive",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:45.561Z"
         }
       ]
     }
