@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4171,
+      "next_id": 4172,
       "links": [
         {
           "id": 1,
@@ -79390,6 +79390,16 @@
           "title": "Dog Leash for Ur Dog",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:04.727Z"
+        },
+        {
+          "id": 4171,
+          "code": "4171",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/photography-and-video-services/camera-man-lahulume-qaretsaa-8v9YlzHDOIQS6QmBF8yoxXAR.html",
+          "url_hash": "178af9599e246ee966ce050f2db0bbac62d6329a3793bac74d0ba5e3f6c6254f",
+          "title": "Camera Man ለሁሉም ቀርጻ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:05.098Z"
         }
       ]
     }
