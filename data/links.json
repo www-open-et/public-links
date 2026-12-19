@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3898,
+      "next_id": 3899,
       "links": [
         {
           "id": 1,
@@ -76660,6 +76660,16 @@
           "title": "1-3 months Male Purebred Maltese",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:39.133Z"
+        },
+        {
+          "id": 3898,
+          "code": "3898",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/driver-cvs/driver-bike-YdGRWQpvM8NZHSXuyuLI4Em.html",
+          "url_hash": "2c9aa9b3e8b1b36706080f4a3426bbee0641dea8eaa5e19dacd0f69319a160c1",
+          "title": "Driver Bike",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:39.432Z"
         }
       ]
     }
