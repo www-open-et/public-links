@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5977,
+      "next_id": 5978,
       "links": [
         {
           "id": 1,
@@ -97450,6 +97450,16 @@
           "title": "Sofa Cleaning Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:56.950Z"
+        },
+        {
+          "id": 5977,
+          "code": "5977",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/computers-and-laptops/laptop-hp-elitebook-840-g6-16gb-intel-core-i7-ssd-512gb-ikLNHw2zLkSvh9EMqoDuZXsT.html",
+          "url_hash": "fcce4f13b51f5538fa76affc8f1eb46f347bfd1364f9f27f472529c148a63cc5",
+          "title": "Laptop HP EliteBook 840 G6 16GB Intel Core i7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:57.260Z"
         }
       ]
     }
