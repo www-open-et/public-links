@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6330,
+      "next_id": 6331,
       "links": [
         {
           "id": 1,
@@ -100980,6 +100980,16 @@
           "title": "Harmonicas",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:27.640Z"
+        },
+        {
+          "id": 6330,
+          "code": "6330",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/new-builds/furnished-lexury-4bdrm-apartment-in-sarbet-for-sale-uagzRTzTeMfQ13NP44oq6eaZ.html",
+          "url_hash": "c2424700b34e618ab1d0012595d83ec7accb8c70d7dbf44e35684d67eee4a613",
+          "title": "Furnished Lexury 4bdrm Apartment in Sarbet for Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:28.026Z"
         }
       ]
     }
