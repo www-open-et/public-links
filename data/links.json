@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6026,
+      "next_id": 6027,
       "links": [
         {
           "id": 1,
@@ -97940,6 +97940,16 @@
           "title": "Sgni Regasa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:17.290Z"
+        },
+        {
+          "id": 6026,
+          "code": "6026",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/jimma/advertising-and-marketing-cvs/digital-marketer-uiWhipqLPqct1xWtWWXwH95X.html",
+          "url_hash": "6071860c1be52fc30e8c55a7c05bc65a4980f870d36d00a5a1edde3659a81e0b",
+          "title": "Digital Marketer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:17.699Z"
         }
       ]
     }
