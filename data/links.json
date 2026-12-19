@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3741,
+      "next_id": 3742,
       "links": [
         {
           "id": 1,
@@ -75090,6 +75090,16 @@
           "title": "Incho Demolition Hammer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:51.760Z"
+        },
+        {
+          "id": 3741,
+          "code": "3741",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/prams-and-strollers/360-degree-rotating-car-seat-aSX7G6CPcPcaiBWnegLV2I2O.html",
+          "url_hash": "8ad8579c3b94987e0a9165e908d42f0e5d8ea7321fd09641d0fc703818f20d36",
+          "title": "360 Degree Rotating Car Seat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:52.035Z"
         }
       ]
     }
