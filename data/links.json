@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 509,
+      "next_id": 510,
       "links": [
         {
           "id": 1,
@@ -42770,6 +42770,16 @@
           "title": "Junior IT Officer – Fresh Graduate Vacancy in Ethiopia 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:54.799Z"
+        },
+        {
+          "id": 509,
+          "code": "0509",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/junior-legal-advisor-c2012444",
+          "url_hash": "8b73ab93a6e04ad239a5b0cfae7a07edaf1a56ce73a91e4b66b6758a3d17a509",
+          "title": "Junior Legal Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:54.955Z"
         }
       ]
     }
