@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1479,
+      "next_id": 1480,
       "links": [
         {
           "id": 1,
@@ -52470,6 +52470,16 @@
           "title": "Corporate Planning Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:59.511Z"
+        },
+        {
+          "id": 1479,
+          "code": "1479",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Iaw3LOd0p0-physical-education-teacher",
+          "url_hash": "44d766d49b4f9a177db5906ba4223efc7a416a6e1b9b2f1e96d4c0ff772e5821",
+          "title": "Physical Education Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:59.717Z"
         }
       ]
     }
