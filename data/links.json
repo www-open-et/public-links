@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2554,
+      "next_id": 2555,
       "links": [
         {
           "id": 1,
@@ -63220,6 +63220,16 @@
           "title": "Medical Data Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:12.640Z"
+        },
+        {
+          "id": 2554,
+          "code": "2554",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/jRy6twK4Cn-construction-site-foreman",
+          "url_hash": "37a76fcb6dc92bfcc94ec815791fffdd0ecd685e95241cee647738f4bd1520b1",
+          "title": "Construction Site Foreman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:12.862Z"
         }
       ]
     }
