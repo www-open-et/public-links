@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 961,
+      "next_id": 962,
       "links": [
         {
           "id": 1,
@@ -47290,6 +47290,16 @@
           "title": "Transformation Project Manager & Executive Advisor to the CEO",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:16.191Z"
+        },
+        {
+          "id": 961,
+          "code": "0961",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5lefTSzpvV-officer-for-canadas-engagement-with-the-african-union",
+          "url_hash": "e9c3e35f3da3eda36b651fac4b570c256602c861089e74797e7e1b571b40d214",
+          "title": "Officer for Canada’s Engagement with the African Union",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:16.381Z"
         }
       ]
     }
