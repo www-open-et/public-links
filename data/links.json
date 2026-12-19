@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7100,
+      "next_id": 7101,
       "links": [
         {
           "id": 1,
@@ -108680,6 +108680,16 @@
           "title": "6-Color Glitter Eyeshadow Palette With Mirror Brush",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:18.822Z"
+        },
+        {
+          "id": 7100,
+          "code": "7100",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/makeup/black-angel-vanilla-lipgloss-9XoKep7HxKToPBqV5kKW9qJJ.html",
+          "url_hash": "0305e89866945d290fe31b9d0a53039917c08cab020019a094daab8c7e0f8ce3",
+          "title": "Black Angel Vanilla Lipgloss",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:19.209Z"
         }
       ]
     }
