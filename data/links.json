@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4419,
+      "next_id": 4420,
       "links": [
         {
           "id": 1,
@@ -81870,6 +81870,16 @@
           "title": "Korean Rice Cream",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:35.495Z"
+        },
+        {
+          "id": 4419,
+          "code": "4419",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/lubriderm-daily-moisture-lotion-3-pack-bundle-oFXCKoBAMPORS2vRmiZIRDgI.html",
+          "url_hash": "59206c9aa3fe5790dfe3d33662396de8e122c2f6bed06aa82c9e40a6512d7b03",
+          "title": "Lubriderm Daily Moisture Lotion 3-Pack Bundle",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:35.792Z"
         }
       ]
     }
