@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5510,
+      "next_id": 5511,
       "links": [
         {
           "id": 1,
@@ -92780,6 +92780,16 @@
           "title": "Hp Laster Get 2055model",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:34.614Z"
+        },
+        {
+          "id": 5510,
+          "code": "5510",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/printing-equipment/silkscreen-printing-machine-bsbMZirTrx8uLZZbW13940PB.html",
+          "url_hash": "054083d648f173d3a00e6b5a558c72816ea3a0b72b491441834c407b9affb043",
+          "title": "Silkscreen Printing Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:35.023Z"
         }
       ]
     }
