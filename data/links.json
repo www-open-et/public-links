@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7483,
+      "next_id": 7484,
       "links": [
         {
           "id": 1,
@@ -112510,6 +112510,16 @@
           "title": "Senior Safety, Security and Access Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:16.145Z"
+        },
+        {
+          "id": 7483,
+          "code": "7483",
+          "business": "yayehutmarket",
+          "url": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/details/Women-Protection-and-Empowerment-and-Child-Protection-Assistant_JR00005891",
+          "url_hash": "dab5bafdccf929b26e96e2f078ca1da340e2ac95f4f86b1202bad8aa672705dd",
+          "title": "Women Protection and Empowerment and Child Protection Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:16.602Z"
         }
       ]
     }
