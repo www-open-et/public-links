@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5469,
+      "next_id": 5470,
       "links": [
         {
           "id": 1,
@@ -92370,6 +92370,16 @@
           "title": "Food Photography Video",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:17.163Z"
+        },
+        {
+          "id": 5469,
+          "code": "5469",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/photography-and-video-services/free-video-editing-wWUl1bM6QxVaDSGuzZqB9AHx.html",
+          "url_hash": "059cf7e6f652f5552e20bf739641c0ae24c5decebbedda8d3062083d32a87a30",
+          "title": "Free Video Editing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:17.533Z"
         }
       ]
     }
