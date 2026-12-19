@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 429,
+      "next_id": 430,
       "links": [
         {
           "id": 1,
@@ -41970,6 +41970,16 @@
           "title": "Executive Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:41.651Z"
+        },
+        {
+          "id": 429,
+          "code": "0429",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/executive-assistant-to-the-ambassador-f7410023",
+          "url_hash": "80646a0508e0bafa0e85167c267b06b66977af43502b8262185f501fc61f1c88",
+          "title": "Executive Assistant to the Ambassador",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:41.803Z"
         }
       ]
     }
