@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1655,
+      "next_id": 1656,
       "links": [
         {
           "id": 1,
@@ -54230,6 +54230,16 @@
           "title": "Cashier Accountant (Top Urgent)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:41.544Z"
+        },
+        {
+          "id": 1655,
+          "code": "1655",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MuOXhfzgEO-it-applications-data-quality-auditor",
+          "url_hash": "3f7e93cd9dcf2892147d3c4e8102aff5fcb9cf9de132dae1d72099cde6df1ed1",
+          "title": "IT Applications & Data Quality Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:41.767Z"
         }
       ]
     }
