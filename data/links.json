@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5530,
+      "next_id": 5531,
       "links": [
         {
           "id": 1,
@@ -92980,6 +92980,16 @@
           "title": "ሳሊ ኮምፕረሰር | Sali Oil Free Air Compressor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:43.041Z"
+        },
+        {
+          "id": 5530,
+          "code": "5530",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/toyota-rush-fo-rent-cPQjljyQ0mgoJEDWfdzXAan0.html",
+          "url_hash": "0b34c84f97417527cde0afcaa2bcf481ddf1478e79a58b0dad9332bdd2abdea5",
+          "title": "Toyota Rush Fo Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:43.464Z"
         }
       ]
     }
