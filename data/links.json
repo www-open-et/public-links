@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5198,
+      "next_id": 5199,
       "links": [
         {
           "id": 1,
@@ -89660,6 +89660,16 @@
           "title": "3 by 1 Three by One Eyelash",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:31.853Z"
+        },
+        {
+          "id": 5198,
+          "code": "5198",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/8-in-1-travel-brush-set-l1LrgPDBRNKLxbFYpkX4zylY.html",
+          "url_hash": "573c98ece040de97d39fceb619b914f000a36c2df32bf285be1d2d89ae7c34fd",
+          "title": "8-in-1 Travel Brush Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:32.252Z"
         }
       ]
     }
