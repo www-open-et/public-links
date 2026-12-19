@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7425,
+      "next_id": 7426,
       "links": [
         {
           "id": 1,
@@ -111930,6 +111930,16 @@
           "title": "16 Job Vacancies in Banking, IT, Audit and Management – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:48.243Z"
+        },
+        {
+          "id": 7425,
+          "code": "7425",
+          "business": "yayehutmarket",
+          "url": "https://rb.gy/3rtgvg",
+          "url_hash": "08a633650cfe009787be7e3261bc98145d627976e1571c5024eee6ee2f52729e",
+          "title": "Customer Service Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:48.762Z"
         }
       ]
     }
