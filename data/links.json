@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2202,
+      "next_id": 2203,
       "links": [
         {
           "id": 1,
@@ -59700,6 +59700,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:46.581Z"
+        },
+        {
+          "id": 2202,
+          "code": "2202",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/bCKxu6tIuq-senior-manager-finance",
+          "url_hash": "3aa2ed62109f62567543e4057dae36584b6c1fce3753a2286d418fd6c39a17ed",
+          "title": "Senior Manager, Finance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:46.819Z"
         }
       ]
     }
