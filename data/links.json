@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5913,
+      "next_id": 5914,
       "links": [
         {
           "id": 1,
@@ -96810,6 +96810,16 @@
           "title": "2in1 Hainoteko Smart Watch With Wireless Earbuds",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:30.035Z"
+        },
+        {
+          "id": 5913,
+          "code": "5913",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/apple-watch-ultra-usa-iMnG1PeeC0Vg3GzwP5E0A86J.html",
+          "url_hash": "fec94a309f22cf2dcf4ac198a5265d688b467ff9d3239d4f98be9666b0923cce",
+          "title": "Apple Watch Ultra Usa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:30.505Z"
         }
       ]
     }
