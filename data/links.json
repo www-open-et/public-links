@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4502,
+      "next_id": 4503,
       "links": [
         {
           "id": 1,
@@ -82700,6 +82700,16 @@
           "title": "Toyota HiAce 2023 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:03.155Z"
+        },
+        {
+          "id": 4502,
+          "code": "4502",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/car-parts-and-accessories/car-solar-aromatherapy-znBTAnj9kN6mqWRcevjaKc3u.html",
+          "url_hash": "3a659336c50749eb841e8d15b6afa531d417ae597ea02f2f5e5ebcd4f3630c16",
+          "title": "Car Solar Aromatherapy",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:03.463Z"
         }
       ]
     }
