@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3305,
+      "next_id": 3306,
       "links": [
         {
           "id": 1,
@@ -70730,6 +70730,16 @@
           "title": "Finance Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:43.176Z"
+        },
+        {
+          "id": 3305,
+          "code": "3305",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/13G6S8MbcNgu6Jvd6",
+          "url_hash": "e10dd7ac02b4858c0e46654d1ce43f8172008f0c9aa44e1a38ecffe1861879fd",
+          "title": "Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:43.436Z"
         }
       ]
     }
