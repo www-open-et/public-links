@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2737,
+      "next_id": 2738,
       "links": [
         {
           "id": 1,
@@ -65050,6 +65050,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:58.123Z"
+        },
+        {
+          "id": 2737,
+          "code": "2737",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ngb1P3NnLO-storekeeper",
+          "url_hash": "36b70a3516c700a0ef51ff5bee21d33a237c73e397b6b13fad41a818413c17f5",
+          "title": "Storekeeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:58.397Z"
         }
       ]
     }
