@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3928,
+      "next_id": 3929,
       "links": [
         {
           "id": 1,
@@ -76960,6 +76960,16 @@
           "title": "All-in-One Sonic Toothbrush Set: Rechargeable Waterproof",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:48.115Z"
+        },
+        {
+          "id": 3928,
+          "code": "3928",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/oral-care/dental-floss-3uwV6VFdfgsgAVvYojd1dQlP.html",
+          "url_hash": "e90de9d357fa7a104a4ff6d0df9ce4b8ffa54b67ec13fa4942b538a49b7fe265",
+          "title": "Dental Floss",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:48.444Z"
         }
       ]
     }
