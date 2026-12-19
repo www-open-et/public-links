@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2160,
+      "next_id": 2161,
       "links": [
         {
           "id": 1,
@@ -59280,6 +59280,16 @@
           "title": "MEAL Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:37.007Z"
+        },
+        {
+          "id": 2160,
+          "code": "2160",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/a9fTRLjAsF-software-engineer",
+          "url_hash": "dcf39b2e42337a6ac7bf53b8f68987289e4636260d223c100f87499e56090caf",
+          "title": "Software Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:37.271Z"
         }
       ]
     }
