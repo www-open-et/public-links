@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3212,
+      "next_id": 3213,
       "links": [
         {
           "id": 1,
@@ -69800,6 +69800,16 @@
           "title": "Crane operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:09.383Z"
+        },
+        {
+          "id": 3212,
+          "code": "3212",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ypzjA8yrfT-haramaya-university-project-management-foundation-online-short-course",
+          "url_hash": "4bb11acb0515ff91960439d774a58f58ee8bf3e0a805b13000734383348c9f9e",
+          "title": "Haramaya University Project Management Foundation Online Short Course",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:09.654Z"
         }
       ]
     }
