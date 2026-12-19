@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6450,
+      "next_id": 6451,
       "links": [
         {
           "id": 1,
@@ -102180,6 +102180,16 @@
           "title": "Mk Car Wash and Detailing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:22.056Z"
+        },
+        {
+          "id": 6450,
+          "code": "6450",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/cleaning-services/professional-office-cleaning-service-xfZfPfiS4NreCRT35TGD6aGk.html",
+          "url_hash": "772402beb5dbeeb46e8592709c2f993bdb62ba6560b08d7926fdce106fd1a3fe",
+          "title": "Professional Office Cleaning Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:22.513Z"
         }
       ]
     }
