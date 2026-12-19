@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4792,
+      "next_id": 4793,
       "links": [
         {
           "id": 1,
@@ -85600,6 +85600,16 @@
           "title": "New Laptop HP OmniBook X Flip 14\" 8GB AMD Ryzen 5 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:47.576Z"
+        },
+        {
+          "id": 4792,
+          "code": "4792",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-pavilion-15-16gb-intel-core-i5-ssd-512gb-OR7XaZiO1xvO3amI9yy5qFa.html",
+          "url_hash": "805d2b05ed4fa00e157a5d8b50bb30a84ab9895f13834de160028e629fbec137",
+          "title": "New Laptop HP Pavilion 15 16GB Intel Core i5 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:47.906Z"
         }
       ]
     }
