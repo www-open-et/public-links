@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4226,
+      "next_id": 4227,
       "links": [
         {
           "id": 1,
@@ -79940,6 +79940,16 @@
           "title": "Titer Ena Mahtem Yifelgalu Yidewulu",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:22.783Z"
+        },
+        {
+          "id": 4226,
+          "code": "4226",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/top-hitmet-AZhQo8n2kWhzMqUDAjgJmMf5.html",
+          "url_hash": "549aefae66fc913360e3252b04770973218a9895c6d8c75af7e0c48921f01c51",
+          "title": "Top Hitmet",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:23.146Z"
         }
       ]
     }
