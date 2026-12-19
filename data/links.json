@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 42,
+      "next_id": 43,
       "links": [
         {
           "id": 1,
@@ -38100,6 +38100,16 @@
           "title": "Junior mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:37.872Z"
+        },
+        {
+          "id": 42,
+          "code": "0042",
+          "business": "yayehutmarket",
+          "url": "https://bit.ly/487RhnZ",
+          "url_hash": "d431468c602aa49e56d08e80993a9e777aa672e9ac63d6814c3af1a4325db243",
+          "title": "Machine Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:38.009Z"
         }
       ]
     }
