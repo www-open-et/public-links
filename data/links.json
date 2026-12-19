@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 112,
+      "next_id": 113,
       "links": [
         {
           "id": 1,
@@ -38800,6 +38800,16 @@
           "title": "Coca-Cola Beverages Africa (East Africa Bottling S.C.) – 7 Job Vacancies | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:48.147Z"
+        },
+        {
+          "id": 112,
+          "code": "0112",
+          "business": "yayehutmarket",
+          "url": "https://cecoe.org/download/special-voting-arrangements-in-ethiopia-lessons-to-be-learnt-from-international-standards-and-other-jurisdictions/",
+          "url_hash": "69e032f49bdeb89e1f3be090d6cc2b098ba83ccbc1390b18d0ad612f544fc869",
+          "title": "Terms of Reference: Study on Special Voting Arrangements and Disability-Inclusive Electoral Particip",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:48.291Z"
         }
       ]
     }
