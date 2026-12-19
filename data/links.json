@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7539,
+      "next_id": 7540,
       "links": [
         {
           "id": 1,
@@ -113070,6 +113070,16 @@
           "title": "BAN-DRCE Job Vacancies 2026 – Fresh Graduates and Experienced Professionals",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:43.592Z"
+        },
+        {
+          "id": 7539,
+          "code": "7539",
+          "business": "yayehutmarket",
+          "url": "https://www.cimmyt.org/",
+          "url_hash": "67004b00fa8a50f403072fb686d92ebffe00e54e25f69812f30ad96431b5cd3a",
+          "title": "Research Officer III – Agricultural Economics and Quantitative Analysis",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:44.080Z"
         }
       ]
     }
