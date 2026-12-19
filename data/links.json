@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2780,
+      "next_id": 2781,
       "links": [
         {
           "id": 1,
@@ -65480,6 +65480,16 @@
           "title": "Senior Operation Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:08.999Z"
+        },
+        {
+          "id": 2780,
+          "code": "2780",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/oftCP7E1gm-senior-safty-engineer",
+          "url_hash": "2718934559d601ca5af4a727a40e6c070bc32d2591c2f087eb40023c9044e6e5",
+          "title": "Senior Safty Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:09.270Z"
         }
       ]
     }
