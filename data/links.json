@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6825,
+      "next_id": 6826,
       "links": [
         {
           "id": 1,
@@ -105930,6 +105930,16 @@
           "title": "Autel Maxicheck 900-Ts",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:16.587Z"
+        },
+        {
+          "id": 6825,
+          "code": "6825",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/car-parts-and-accessories/booster-violent-turbo-tf64-fan-aiAY43b1wuZDlsRQ0RCO4N3R.html",
+          "url_hash": "f46c8321fba6bee5f17b5f0f3b93bba1928c0a73e4d3a72a78acdc4b4e501729",
+          "title": "Booster Violent Turbo Tf64 Fan",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:16.998Z"
         }
       ]
     }
