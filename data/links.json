@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4491,
+      "next_id": 4492,
       "links": [
         {
           "id": 1,
@@ -82590,6 +82590,16 @@
           "title": "Toyota HiAce 2007 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:59.431Z"
+        },
+        {
+          "id": 4491,
+          "code": "4491",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/toyota-hiace-2007-white-av9B6RiUyJ4GOOOhjtWdx7o5.html",
+          "url_hash": "7b9b0faf231c4dab683bd53758e7b23345e6f00da9a050b6745f62a2e6ce744e",
+          "title": "Toyota HiAce 2007 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:59.740Z"
         }
       ]
     }
