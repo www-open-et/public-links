@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3151,
+      "next_id": 3152,
       "links": [
         {
           "id": 1,
@@ -69190,6 +69190,16 @@
           "title": "Talent Acquisition Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:52.351Z"
+        },
+        {
+          "id": 3151,
+          "code": "3151",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xS1SRTwq73-senior-accountant",
+          "url_hash": "1427e9bd69d16d6ab3c75dc73a2a8826c3d180801e3d7c56a72baa2cfa358251",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:52.652Z"
         }
       ]
     }
