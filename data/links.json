@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2938,
+      "next_id": 2939,
       "links": [
         {
           "id": 1,
@@ -67060,6 +67060,16 @@
           "title": "Team Leader of Project Zero",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:53.140Z"
+        },
+        {
+          "id": 2938,
+          "code": "2938",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/s66eawlafL-marketing-and-brand-lead",
+          "url_hash": "b5edaf776afa0b731b3c8788987fc2b052f476e3b4e13d1fe48f24dcb7c8c142",
+          "title": "Marketing and Brand Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:53.403Z"
         }
       ]
     }
