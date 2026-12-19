@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5634,
+      "next_id": 5635,
       "links": [
         {
           "id": 1,
@@ -94020,6 +94020,16 @@
           "title": "Advanced Clinicals Vitamin C Anti-Aging Serum",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:25.356Z"
+        },
+        {
+          "id": 5634,
+          "code": "5634",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/axis-y-complete-mineral-sunscreen-vaJCiFwy371QLFUiRLkHCobI.html",
+          "url_hash": "b02512416e5c03bd2fb8b260fbe86793403025cb47fa5ffd42237503ab8ea8b5",
+          "title": "Axis-Y Complete Mineral Sunscreen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:25.749Z"
         }
       ]
     }
