@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6683,
+      "next_id": 6684,
       "links": [
         {
           "id": 1,
@@ -104510,6 +104510,16 @@
           "title": "8bdrm House in ሸገር ሲቲ, Oromia-Finfinne for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:14.018Z"
+        },
+        {
+          "id": 6683,
+          "code": "6683",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/oromia-finfinne/land-and-plots-for-sale/250-kaaree-meetere-maszarate-yawathaalate-legetafo-area-for-sale-BRWXVWOKySaOpG6iP9SFVorV.html",
+          "url_hash": "89b0fbc3d6402480796a519a4b97d86d2307bc093558d7f111972bb551584843",
+          "title": "250 ካሬ.ሜትር መሠረት የወጣለት Legetafo Area for Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:14.394Z"
         }
       ]
     }
