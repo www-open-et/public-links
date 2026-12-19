@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3890,
+      "next_id": 3891,
       "links": [
         {
           "id": 1,
@@ -76580,6 +76580,16 @@
           "title": "የሚከራይ ቢሮ አአ ቃሊቲ አከባቢ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:36.617Z"
+        },
+        {
+          "id": 3890,
+          "code": "3890",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/commercial-property-for-rent/yamikaraaye-magaazane-kaleegezheeriwu-manedare-ayRbox8SUbxPBGAOXcVSEaua.html",
+          "url_hash": "5fc964f490cc35b24422dbc3c23fd17987360eb131fe810a5da668ead22eb311",
+          "title": "የሚከራይ መጋዘን ከሌግዤሪዉ መንደር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:36.883Z"
         }
       ]
     }
