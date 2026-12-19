@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1641,
+      "next_id": 1642,
       "links": [
         {
           "id": 1,
@@ -54090,6 +54090,16 @@
           "title": "Marketing Manager – Dairy & Consumer Products",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:38.583Z"
+        },
+        {
+          "id": 1641,
+          "code": "1641",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MPveRDNiBq-physical-education-pe-teachers",
+          "url_hash": "e49ce966d69a237fd2be509e34ee5b3a62e7cbf7b68bba6c4d3a34566415ffd8",
+          "title": "Physical Education [PE] Teachers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:38.825Z"
         }
       ]
     }
