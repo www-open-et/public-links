@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1348,
+      "next_id": 1349,
       "links": [
         {
           "id": 1,
@@ -51160,6 +51160,16 @@
           "title": "Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:31.872Z"
+        },
+        {
+          "id": 1348,
+          "code": "1348",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/FFJ6F7XNfR-finance-officer",
+          "url_hash": "923353b984908107b33b4de6dd1259f566e313eb7ffe690afc9d54f6c315cbf7",
+          "title": "Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:32.057Z"
         }
       ]
     }
