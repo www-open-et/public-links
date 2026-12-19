@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6289,
+      "next_id": 6290,
       "links": [
         {
           "id": 1,
@@ -100570,6 +100570,16 @@
           "title": "Ssoftware Engineering",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:09.460Z"
+        },
+        {
+          "id": 6289,
+          "code": "6289",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/decor-accessories/kumtel-electric-heater-3-tubes-lx-2832-sIxq37UWuC5G8mMHI91EeIqw.html",
+          "url_hash": "234fcc8802ef02e1dde370ee34e7fd536ec36b171326470b3716b59bf51c2a5c",
+          "title": "Kumtel Electric Heater 3 Tubes Lx-2832",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:09.836Z"
         }
       ]
     }
