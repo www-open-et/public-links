@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6855,
+      "next_id": 6856,
       "links": [
         {
           "id": 1,
@@ -106230,6 +106230,16 @@
           "title": "Power Adapter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:30.578Z"
+        },
+        {
+          "id": 6855,
+          "code": "6855",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/cell-phones-tablets-accessories/power-bank-mnsjkvbGKr7Cymxx9Y9gL0FU.html",
+          "url_hash": "4d6b376646ef5f681ac97f4d67c1132bce8385b7d8fa0da7d70584ec59c55660",
+          "title": "Power Bank",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:31.115Z"
         }
       ]
     }
