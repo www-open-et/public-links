@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4557,
+      "next_id": 4558,
       "links": [
         {
           "id": 1,
@@ -83250,6 +83250,16 @@
           "title": "Anker Power Bank",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:21.865Z"
+        },
+        {
+          "id": 4557,
+          "code": "4557",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/anker-power-bank-f59CuN66lk4qR3G00GDhOZMY.html",
+          "url_hash": "3b482cff502ef1bdaa570feeb5c8f73eaccbf40e4839c51125c83f6a48897c45",
+          "title": "Anker Power Bank",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:22.293Z"
         }
       ]
     }
