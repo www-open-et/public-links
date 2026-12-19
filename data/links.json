@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6585,
+      "next_id": 6586,
       "links": [
         {
           "id": 1,
@@ -103530,6 +103530,16 @@
           "title": "Marketing Sales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:21.156Z"
+        },
+        {
+          "id": 6585,
+          "code": "6585",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/part-time-and-weekend-cvs/part-time-weekend-cv-bj6fkKEaETcIFJA7UdxUZ5HS.html",
+          "url_hash": "5e0bcd6079495eda5c4c780c97d6fd030bad0119d4b5cb1e476769f33c58d47c",
+          "title": "Part-Time Weekend CV",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:21.564Z"
         }
       ]
     }
