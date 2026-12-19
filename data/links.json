@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3269,
+      "next_id": 3270,
       "links": [
         {
           "id": 1,
@@ -70370,6 +70370,16 @@
           "title": "Invitation for Consultancy Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:32.997Z"
+        },
+        {
+          "id": 3269,
+          "code": "3269",
+          "business": "yayehutmarket",
+          "url": "https://eu.eu-supply.com/login.asp?B=Welthungerhilfe",
+          "url_hash": "2c66a05847ac76612a3013614440303eb426b93e69ae0e7be2f0f615d5e0edde",
+          "title": "Invitation for Consultancy Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:33.271Z"
         }
       ]
     }
