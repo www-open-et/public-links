@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3700,
+      "next_id": 3701,
       "links": [
         {
           "id": 1,
@@ -74680,6 +74680,16 @@
           "title": "Enat Electric Mitad 46cm – እናት የእንጀራ ምጣድ | Best Price in Addis!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:39.520Z"
+        },
+        {
+          "id": 3700,
+          "code": "3700",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-appliances/gelinjie-built-in-ceramic-digital-stove-luxury-cooking-experience-rK6Zm3Mm2YiSEE8UkQjQgeMT.html",
+          "url_hash": "0d61f5001214824f4092f2cc04e087f082c7aae99ba00cc34918a930f38a8c6a",
+          "title": "Gelinjie Built-in Ceramic Digital Stove Luxury Cooking Experience!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:39.859Z"
         }
       ]
     }
