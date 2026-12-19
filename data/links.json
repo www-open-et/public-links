@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3188,
+      "next_id": 3189,
       "links": [
         {
           "id": 1,
@@ -69560,6 +69560,16 @@
           "title": "Finance and Control Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:02.786Z"
+        },
+        {
+          "id": 3188,
+          "code": "3188",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/yJkxhY3jKs-senior-public-relation-expert",
+          "url_hash": "1f51738922165c24a54e468d3af0e4687f2007aac7a1d3c35396b1ea5388b28e",
+          "title": "Senior Public Relation Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:03.041Z"
         }
       ]
     }
