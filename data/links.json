@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5521,
+      "next_id": 5522,
       "links": [
         {
           "id": 1,
@@ -92890,6 +92890,16 @@
           "title": "ቲተር እና ማህተም እንሰራለን ይደውሉ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:39.187Z"
+        },
+        {
+          "id": 5521,
+          "code": "5521",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/printing-services/uv-dtf-print-cza16diteEHuFvgWvEvC8olD.html",
+          "url_hash": "a28f3a419e1b34839664a48438a16c1f1a43758614e3773c977fc7d43997045b",
+          "title": "Uv DTF Print",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:39.544Z"
         }
       ]
     }
