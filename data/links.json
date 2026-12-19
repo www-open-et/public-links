@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5390,
+      "next_id": 5391,
       "links": [
         {
           "id": 1,
@@ -91580,6 +91580,16 @@
           "title": "Marvis Whitening የጥርስ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:46.582Z"
+        },
+        {
+          "id": 5390,
+          "code": "5390",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/marvis-whitning-ment-ye-trs-zKv62sFe1UyRQdOu8sZbUpfp.html",
+          "url_hash": "8fd8b5f688d276232ec52166747105976714b0e7dacd839d30fd3209eafa1915",
+          "title": "Marvis Whitning Ment Ye TRS",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:47.013Z"
         }
       ]
     }
