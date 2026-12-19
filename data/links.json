@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4974,
+      "next_id": 4975,
       "links": [
         {
           "id": 1,
@@ -87420,6 +87420,16 @@
           "title": "Soundcore Headphones",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:56.205Z"
+        },
+        {
+          "id": 4974,
+          "code": "4974",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/soundcore-q20i-high-quality-headset-cR1xxUO4NdbB5nAz1hY9AB1L.html",
+          "url_hash": "54fe1f2b4e0c294e30c63223f8ecacdd1979499e2342fd7fbfd0c2d4881f5d28",
+          "title": "Soundcore Q20i High Quality Headset",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:56.656Z"
         }
       ]
     }
