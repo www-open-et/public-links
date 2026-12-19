@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1454,
+      "next_id": 1455,
       "links": [
         {
           "id": 1,
@@ -52220,6 +52220,16 @@
           "title": "Junior Laboratory Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:54.310Z"
+        },
+        {
+          "id": 1454,
+          "code": "1454",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/HnZ0zEEXdB-band-building-assistant-operator",
+          "url_hash": "44d657e2efb636108af627994a9c78e16bc11a2fa9b99c57b2db66d65aba0068",
+          "title": "Band Building  Assistant Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:54.504Z"
         }
       ]
     }
