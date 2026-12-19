@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3760,
+      "next_id": 3761,
       "links": [
         {
           "id": 1,
@@ -75280,6 +75280,16 @@
           "title": "American Safety Suit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:57.418Z"
+        },
+        {
+          "id": 3760,
+          "code": "3760",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/safety-equipment/bichaa-qodaa-gwaanete-leather-yellow-glove-gj3BxZn7CvyqcAtlLcd3as8B.html",
+          "url_hash": "1c326ed778ea3aa1233d1c71a47e753a55dedf81f6e9b8302225a8c6ab918b8d",
+          "title": "ቢጫ ቆዳ ጓንት(Leather Yellow Glove)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:57.756Z"
         }
       ]
     }
