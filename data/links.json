@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5914,
+      "next_id": 5915,
       "links": [
         {
           "id": 1,
@@ -96820,6 +96820,16 @@
           "title": "Apple Watch Ultra Usa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:30.505Z"
+        },
+        {
+          "id": 5914,
+          "code": "5914",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/automatic-mechanical-business-watch-similar-to-models-like-tuiN3fPFaJU6FwzPl1UWRPx8.html",
+          "url_hash": "6a8caf5ed0be259660a48713d32f2e66eb081304c8686f1e67352adccf1ff600",
+          "title": "Automatic Mechanical Business Watch Similar to Models Like",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:30.895Z"
         }
       ]
     }
