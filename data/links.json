@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2424,
+      "next_id": 2425,
       "links": [
         {
           "id": 1,
@@ -61920,6 +61920,16 @@
           "title": "Engineering Team Leader",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:40.870Z"
+        },
+        {
+          "id": 2424,
+          "code": "2424",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/gWctElPoXT-bid-announcement-supply-of-postpartum-bleeding-training-simulators",
+          "url_hash": "4ac198537cf25fe3760a2f6afb043495a0e9da7cad06e6d0728b725a05b7f544",
+          "title": "BID ANNOUNCEMENT Supply of Postpartum Bleeding Training Simulators",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:41.095Z"
         }
       ]
     }
