@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 672,
+      "next_id": 673,
       "links": [
         {
           "id": 1,
@@ -44400,6 +44400,16 @@
           "title": "Siinqee Bank – 13 Job Vacancies | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:22.786Z"
+        },
+        {
+          "id": 672,
+          "code": "0672",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/siinqee-bank-job-vacancy-2026-47-positions-54fcd740",
+          "url_hash": "e1e2a9f328c8d6487c8f6143bda9dad8648fe04066c4f377b3ab4a8bd24091f1",
+          "title": "Siinqee Bank Job Vacancy 2026 – 47 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:22.946Z"
         }
       ]
     }
