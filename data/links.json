@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3958,
+      "next_id": 3959,
       "links": [
         {
           "id": 1,
@@ -77260,6 +77260,16 @@
           "title": "Hongli 14500 Lithium-Ion Rechargeable Batteries",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:57.335Z"
+        },
+        {
+          "id": 3958,
+          "code": "3958",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/accessories-and-supplies-for-electronics/maxday-brand-d-size-alkaline-batteries-8Fz2h1wrIVmgTLFGCtzdG4mu.html",
+          "url_hash": "6475264386ca6fcd6c808613fce8c03f4f2f64db314fad68c6a6d92cd7d51130",
+          "title": "Maxday Brand D Size Alkaline Batteries",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:57.660Z"
         }
       ]
     }
