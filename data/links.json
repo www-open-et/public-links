@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6506,
+      "next_id": 6507,
       "links": [
         {
           "id": 1,
@@ -102740,6 +102740,16 @@
           "title": "Glarie Elevator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:46.838Z"
+        },
+        {
+          "id": 6506,
+          "code": "6506",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/heavy-equipments-machinery/kereene-enaakaraayaalane-konetateenare-eneshathaalane-enegazaalane-agenyune-ATMq5f2gY4QmDTGfz47rXqoa.html",
+          "url_hash": "0aa9501ad40d0959690f7114cddddf7a9da1fe4acaafce378aabeb305602de14",
+          "title": "ክሬን እናከራያለን/ ኮንተቴነር እንሸጣለን እንገዛለን አግኙን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:47.235Z"
         }
       ]
     }
