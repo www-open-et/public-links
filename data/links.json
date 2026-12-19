@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1332,
+      "next_id": 1333,
       "links": [
         {
           "id": 1,
@@ -51000,6 +51000,16 @@
           "title": "Sales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:28.656Z"
+        },
+        {
+          "id": 1332,
+          "code": "1332",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/EhkzS5I7zX-student-support-service-coordinator",
+          "url_hash": "dd54f6461245f7e942688db2488b9a016fd249ab146a06a85c1610aa026496fa",
+          "title": "Student Support Service/ coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:28.869Z"
         }
       ]
     }
