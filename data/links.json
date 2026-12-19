@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6915,
+      "next_id": 6916,
       "links": [
         {
           "id": 1,
@@ -106830,6 +106830,16 @@
           "title": "Clinic for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:57.958Z"
+        },
+        {
+          "id": 6915,
+          "code": "6915",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/commercial-property-for-rent/hospital-floor-for-rent-zp4Jp0caVq4EViCCTErqj6XF.html",
+          "url_hash": "3cbce425c94dcb5defc37688e14a97ed28992f2ed78a3fc85d77ea1614da8406",
+          "title": "Hospital Floor for Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:58.316Z"
         }
       ]
     }
