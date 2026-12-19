@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5245,
+      "next_id": 5246,
       "links": [
         {
           "id": 1,
@@ -90130,6 +90130,16 @@
           "title": "3in 1 Postpartum Recovery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:49.583Z"
+        },
+        {
+          "id": 5245,
+          "code": "5245",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/maternity-and-pregnancy/breast-milk-storage-bags-8ujIOMTHDUHs3Wqy8mETAsrX.html",
+          "url_hash": "585bb2c9e64a586f52eae58b4e8e0017b95ce6f6876eddf973247b34e9042615",
+          "title": "Breast Milk Storage Bags",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:50.009Z"
         }
       ]
     }
