@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4234,
+      "next_id": 4235,
       "links": [
         {
           "id": 1,
@@ -80020,6 +80020,16 @@
           "title": "ምን ተበላሸብዎ ምንም ቢበላሽ አይጨነቁ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:25.409Z"
+        },
+        {
+          "id": 4234,
+          "code": "4234",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/safety-equipment/safe-box-10kg-19litre-s3B3q2nJ44DNEu8L8HaqWsWY.html",
+          "url_hash": "d51858901474cfe851e6861bac9c956c7e7802f93b2df2a545a2d4d6d30021b0",
+          "title": "Safe Box 10kg 19litre",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:25.745Z"
         }
       ]
     }
