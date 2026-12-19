@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4126,
+      "next_id": 4127,
       "links": [
         {
           "id": 1,
@@ -78940,6 +78940,16 @@
           "title": "Chain Bloke",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:50.007Z"
+        },
+        {
+          "id": 4126,
+          "code": "4126",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/manufacturing-equipments/dream-turf-gold-mininig-5star-iteSu2GrXTB6bJOV2nTIhknE.html",
+          "url_hash": "f5bdb9a58a35c6bd0e7b39f06e66bf821c5769c8765149203c5a21703690b467",
+          "title": "Dream Turf Gold Mininig 5star",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:50.384Z"
         }
       ]
     }
