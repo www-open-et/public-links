@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5262,
+      "next_id": 5263,
       "links": [
         {
           "id": 1,
@@ -90300,6 +90300,16 @@
           "title": "Original Littman Classic Iii (3) Stethoscope",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:56.212Z"
+        },
+        {
+          "id": 5262,
+          "code": "5262",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/apple-iphone-12-128-gb-black-hNXcCfUcUxPiyIWYaKIZ0cC9.html",
+          "url_hash": "f68f9f3248e1dfdbe713ba58b0416119d82e0da42e0d803c5b2685217bbe7837",
+          "title": "Apple iPhone 12 128 GB Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:56.573Z"
         }
       ]
     }
