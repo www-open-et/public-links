@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7334,
+      "next_id": 7335,
       "links": [
         {
           "id": 1,
@@ -111020,6 +111020,16 @@
           "title": "Tx 336. Bank. 6m. Available",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:05.168Z"
+        },
+        {
+          "id": 7334,
+          "code": "7334",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/tv-dvd-equipment/mini-projector-smart-portable-projector-pozzer-hy300-fcoaEf3GgqFV5mBHKINT5rSV.html",
+          "url_hash": "cde9ffb5aaff5128dce80896ae63f8edf4785309efac71e06c6d8a6e4cf16c27",
+          "title": "Mini Projector (Smart Portable Projector) Pozzer Hy300",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:05.593Z"
         }
       ]
     }
