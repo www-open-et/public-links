@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6728,
+      "next_id": 6729,
       "links": [
         {
           "id": 1,
@@ -104960,6 +104960,16 @@
           "title": "Cinematographer Photographer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:33.686Z"
+        },
+        {
+          "id": 6728,
+          "code": "6728",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/arts-and-entertainment-cvs/i-am-a-professional-graphic-designer-i-will-make-your-poster-uI9UfARxKREH3eVLuUVQBP4i.html",
+          "url_hash": "54cd2a589bb8491724364a38ad8e528abe2e892b7c57b6ea67c398a09ef09e46",
+          "title": "I Am a Professional Graphic Designer I Will Make Your Poster",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:34.166Z"
         }
       ]
     }
