@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7377,
+      "next_id": 7378,
       "links": [
         {
           "id": 1,
@@ -111450,6 +111450,16 @@
           "title": "Invitation for Bids-Printing of Training Bulletins and Toolkits",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:25.084Z"
+        },
+        {
+          "id": 7377,
+          "code": "7377",
+          "business": "yayehutmarket",
+          "url": "https://maps.app.goo.gl/Jsi4ySZhqAoP9oMP9",
+          "url_hash": "c0fb567ef72c12ebc9c5774b3abaa5876d1861bf0814519f72c3aa9b8e1fd40c",
+          "title": "Main Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:25.540Z"
         }
       ]
     }
