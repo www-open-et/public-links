@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1713,
+      "next_id": 1714,
       "links": [
         {
           "id": 1,
@@ -54810,6 +54810,16 @@
           "title": "WASH Technical Lead - HIBRET Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:53.925Z"
+        },
+        {
+          "id": 1713,
+          "code": "1713",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/OfrDeHMaE9-environmental-health-officer",
+          "url_hash": "daa7fe1d494e3814119971365b77aef69644915a56435e36f1277270b88a91f8",
+          "title": "Environmental Health Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:54.110Z"
         }
       ]
     }
