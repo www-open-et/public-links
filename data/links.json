@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6924,
+      "next_id": 6925,
       "links": [
         {
           "id": 1,
@@ -106920,6 +106920,16 @@
           "title": "Ok I Basically Graduated in It and Am Intersted to Applay",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:01.931Z"
+        },
+        {
+          "id": 6924,
+          "code": "6924",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/computing-and-it-cvs/social-media-manager-and-graphic-designer-aMnvNKyv0MHjqQ27Cf6zwnL3.html",
+          "url_hash": "ff607be59fe7545ceea26b2b0acf99f3cdd4cae6edf85a163db2d5da710a0391",
+          "title": "Social Media Manager and Graphic Designer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:02.380Z"
         }
       ]
     }
