@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6007,
+      "next_id": 6008,
       "links": [
         {
           "id": 1,
@@ -97750,6 +97750,16 @@
           "title": "Self-cleaning Pet Brush",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:09.487Z"
+        },
+        {
+          "id": 6007,
+          "code": "6007",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/plumbing-and-water-supply/highlander-1-5hp-borhole-pump-ngzttOKkuJpLx8DBW91669HF.html",
+          "url_hash": "b91b08d247167c7dae548fb8583d90d220512e1eca8ed978e0f5688923edef18",
+          "title": "Highlander 1.5hp Borhole Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:09.918Z"
         }
       ]
     }
