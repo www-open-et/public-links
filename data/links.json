@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7312,
+      "next_id": 7313,
       "links": [
         {
           "id": 1,
@@ -110800,6 +110800,16 @@
           "title": "Cinotruck Gilbaci",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:55.059Z"
+        },
+        {
+          "id": 7312,
+          "code": "7312",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/dump-truck-2023-5m-bank-loan-iBrOLxOxrUpUAPoqpRHxLaX1.html",
+          "url_hash": "8c03a397687aef5611876c4d939ba1a8c8dc5a0cd0b476f7f7e9aeca22f308ae",
+          "title": "Dump Truck. 2023. 5m Bank Loan",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:55.539Z"
         }
       ]
     }
