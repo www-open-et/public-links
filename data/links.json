@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3847,
+      "next_id": 3848,
       "links": [
         {
           "id": 1,
@@ -76150,6 +76150,16 @@
           "title": "Mewe 43 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:23.566Z"
+        },
+        {
+          "id": 3847,
+          "code": "3847",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/mewe-85-inch-tv-hDKdos02Owf29YY0jHOyONVQ.html",
+          "url_hash": "fb2e46f52fa20d76596e84421be937630bc123098c1909e61153325e6b07b87f",
+          "title": "Mewe 85 Inch Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:23.840Z"
         }
       ]
     }
