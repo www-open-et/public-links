@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4407,
+      "next_id": 4408,
       "links": [
         {
           "id": 1,
@@ -81750,6 +81750,16 @@
           "title": "African Shea Butter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:31.606Z"
+        },
+        {
+          "id": 4407,
+          "code": "4407",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/american-dream-cocoa-butter-lemon-cream-products-jVGqRo47kjxwmU2gIJ1e5b.html",
+          "url_hash": "e83e670653ceb3d116ce6404c166e31c975b292420ea34bb6d8fbd1ecc6c3873",
+          "title": "American Dream Cocoa Butter Lemon Cream Products",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:31.917Z"
         }
       ]
     }
