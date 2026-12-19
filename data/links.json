@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3293,
+      "next_id": 3294,
       "links": [
         {
           "id": 1,
@@ -70610,6 +70610,16 @@
           "title": "HR Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:39.794Z"
+        },
+        {
+          "id": 3293,
+          "code": "3293",
+          "business": "yayehutmarket",
+          "url": "https://forms.cloud.microsoft/r/2EskLH11aa",
+          "url_hash": "abc1cb3c14e67a22f1033e527c55b6328004d0044961e273d1caf5191f28c831",
+          "title": "Communication Intern (Re-advertisement)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:40.056Z"
         }
       ]
     }
