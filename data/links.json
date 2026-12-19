@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6592,
+      "next_id": 6593,
       "links": [
         {
           "id": 1,
@@ -103600,6 +103600,16 @@
           "title": "Free Style Bike Free",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:24.254Z"
+        },
+        {
+          "id": 6592,
+          "code": "6592",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/personal-mobility/special-bike-5d1s2RPs34uFPA7ZPcTMI69I.html",
+          "url_hash": "d8a4b5216d7e57f01a1cc369e7eb042d8bfe6d598698d114580aa163370025d3",
+          "title": "Special Bike",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:24.722Z"
         }
       ]
     }
