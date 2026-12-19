@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1598,
+      "next_id": 1599,
       "links": [
         {
           "id": 1,
@@ -53660,6 +53660,16 @@
           "title": "Senior Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:29.484Z"
+        },
+        {
+          "id": 1598,
+          "code": "1598",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/LOKyRLNj85-cleaner",
+          "url_hash": "7e329770c6fba6158c1180485ac8cae6c3df9b5393906f268ef8e05dad143386",
+          "title": "Cleaner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:29.702Z"
         }
       ]
     }
