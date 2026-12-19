@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4575,
+      "next_id": 4576,
       "links": [
         {
           "id": 1,
@@ -83430,6 +83430,16 @@
           "title": "Samsung S Pen",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:29.036Z"
+        },
+        {
+          "id": 4575,
+          "code": "4575",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/selfie-stick-tripod-sIFGfnpWKPdWyxPl0dRlzklT.html",
+          "url_hash": "d4c276d9725190c93843ee8aaa8fc076c2f8c438675c7e6006abbb71d3ee077b",
+          "title": "Selfie Stick Tripod",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:29.382Z"
         }
       ]
     }
