@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1896,
+      "next_id": 1897,
       "links": [
         {
           "id": 1,
@@ -56640,6 +56640,16 @@
           "title": "General Practitioner (GP)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:33.735Z"
+        },
+        {
+          "id": 1896,
+          "code": "1896",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/TdJCqLhS7o-emergency-project-coordinator",
+          "url_hash": "c433c39a03281c9416f30ef8bc724c97d1e8db39e76830c2ee2e9335ca4cbed0",
+          "title": "Emergency Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:33.962Z"
         }
       ]
     }
