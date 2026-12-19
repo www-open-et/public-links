@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4006,
+      "next_id": 4007,
       "links": [
         {
           "id": 1,
@@ -77740,6 +77740,16 @@
           "title": "Battery For Car",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:11.806Z"
+        },
+        {
+          "id": 4006,
+          "code": "4006",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/car-parts-and-accessories/car-labor-saving-jack-ratchet-wrench-scissor-jack-NMPEHJnRdvLxXP2Z1MYH66C.html",
+          "url_hash": "1d4838264cc3a2c0ac82da277fc35412142bb31763892e7185c15abbbd791ca7",
+          "title": "Car Labor-Saving Jack Ratchet Wrench Scissor Jack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:12.156Z"
         }
       ]
     }
