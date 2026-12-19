@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3175,
+      "next_id": 3176,
       "links": [
         {
           "id": 1,
@@ -69430,6 +69430,16 @@
           "title": "Civil Engineer / Construction Management",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:59.032Z"
+        },
+        {
+          "id": 3175,
+          "code": "3175",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xwqOASajWs-spare-parts-manager-or-mechanic",
+          "url_hash": "18ea4f76588b2fd431718fa2b69f160ff21c2e979736d10b446b832a091b40b2",
+          "title": "Spare Parts Manager or Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:59.295Z"
         }
       ]
     }
