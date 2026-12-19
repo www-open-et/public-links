@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 97,
+      "next_id": 98,
       "links": [
         {
           "id": 1,
@@ -38650,6 +38650,16 @@
           "title": "Sexual and Reproductive Health and Right (SRHR) Project Officer(Jimma)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:45.783Z"
+        },
+        {
+          "id": 97,
+          "code": "0097",
+          "business": "yayehutmarket",
+          "url": "https://careers-sos-kd.icims.com/jobs/3293/fcsp-officer%2c-gender-and-social-norm-officer/job",
+          "url_hash": "0e992a41aecf5ec05a684bd36d3ce110c854e7339d7c511dd3a39cba062e9a7a",
+          "title": "FCSP Officer, Gender and Social Norm",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:45.981Z"
         }
       ]
     }
