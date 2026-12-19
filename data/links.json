@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 227,
+      "next_id": 228,
       "links": [
         {
           "id": 1,
@@ -39950,6 +39950,16 @@
           "title": "Lead – Corporate Secretariat",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:06.523Z"
+        },
+        {
+          "id": 227,
+          "code": "0227",
+          "business": "yayehutmarket",
+          "url": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/job/22042/share/300001461972397?utm_medium=jobshare&utm_source=Internal%20Job%20Share",
+          "url_hash": "4d626a13f2e108233f0d5dcc7bdde825afbe3a05512566e819c9d68eed0e044f",
+          "title": "Protection from Violence Project Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:06.689Z"
         }
       ]
     }
