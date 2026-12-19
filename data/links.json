@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5780,
+      "next_id": 5781,
       "links": [
         {
           "id": 1,
@@ -95480,6 +95480,16 @@
           "title": "Organic Spiriluna 90 Capsule 2000mg",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:26.790Z"
+        },
+        {
+          "id": 5780,
+          "code": "5780",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/organic-spirulina-powder-500g-certified-organic-100-pure-natural-6nbemKa9CoscEsK4I9kidVRM.html",
+          "url_hash": "6ece91965e2090c1878d8ec0e2e2ee974a16c4f95dfacf55be3dcac0ae118a02",
+          "title": "Organic Spirulina Powder 500g | Certified Organic 100% Pure Natural",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:27.160Z"
         }
       ]
     }
