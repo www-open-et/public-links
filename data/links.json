@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 52,
+      "next_id": 53,
       "links": [
         {
           "id": 1,
@@ -38200,6 +38200,16 @@
           "title": "PIN Multiple Job Vacancies in Ethiopia 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:39.246Z"
+        },
+        {
+          "id": 52,
+          "code": "0052",
+          "business": "yayehutmarket",
+          "url": "https://career.peopleinneed.net/?pos=1232until",
+          "url_hash": "0ccc552ec0ccc96416c3317f6841f1bf2b57fc71f9a81cb35b2cb698e91c20ed",
+          "title": "Finance Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:39.381Z"
         }
       ]
     }
