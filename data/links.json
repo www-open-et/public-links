@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3541,
+      "next_id": 3542,
       "links": [
         {
           "id": 1,
@@ -73090,6 +73090,16 @@
           "title": "Premium Multi ‒ Function Baby Diaper Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:50.441Z"
+        },
+        {
+          "id": 3541,
+          "code": "3541",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/babies-and-kids-accessories/tathaathaafi-yalejoce-maathabiyaa-fNN92oBpSifjWv2YoJv8Okmv.html",
+          "url_hash": "deb4bf70bbefe528f2ce2c2557dc820a27253d1fda763d3fb55e6f64efa0951e",
+          "title": "ተጣጣፊ የልጆች ማጠቢያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:50.776Z"
         }
       ]
     }
