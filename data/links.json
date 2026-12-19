@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4145,
+      "next_id": 4146,
       "links": [
         {
           "id": 1,
@@ -79130,6 +79130,16 @@
           "title": "Fluke Original Multimeter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:56.343Z"
+        },
+        {
+          "id": 4145,
+          "code": "4145",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/measuring-and-layout-tools/ingco-multi-meter-eZpwpIpWY2XelLWssamkEJZz.html",
+          "url_hash": "0f0bc25125f7e28b884fb7ff85ad4377d0c8eb9a872a77b138352a642a9074e9",
+          "title": "Ingco Multi Meter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:56.628Z"
         }
       ]
     }
