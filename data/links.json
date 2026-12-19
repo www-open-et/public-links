@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4942,
+      "next_id": 4943,
       "links": [
         {
           "id": 1,
@@ -87100,6 +87100,16 @@
           "title": "Abingo Bt40nc Pro High Quality Headset",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:44.212Z"
+        },
+        {
+          "id": 4942,
+          "code": "4942",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/abingo-bt70-gaming-headset-aTXQ94oWrIrRsi1Ked6aoVyp.html",
+          "url_hash": "27235133bb3e2b27d5d822a8d2d20a66f1f3c43c5a00cfaf4209c7a594137372",
+          "title": "Abingo Bt70 Gaming Headset",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:44.555Z"
         }
       ]
     }
