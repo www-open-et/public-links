@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6835,
+      "next_id": 6836,
       "links": [
         {
           "id": 1,
@@ -106030,6 +106030,16 @@
           "title": "Car Body Covers ,የመኪና ሽፋን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:21.197Z"
+        },
+        {
+          "id": 6835,
+          "code": "6835",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/car-parts-and-accessories/car-covers-for-medium-sized-cars-yDXhMVSGXJady03KtTCki4VK.html",
+          "url_hash": "b746df9a4677a397f4a1d48cbd0f3497a4c01c9ad9b8a2c97e644cc12e1d93dc",
+          "title": "Car Covers for Medium Sized Cars",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:21.619Z"
         }
       ]
     }
