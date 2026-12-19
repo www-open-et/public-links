@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3446,
+      "next_id": 3447,
       "links": [
         {
           "id": 1,
@@ -72140,6 +72140,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:22.590Z"
+        },
+        {
+          "id": 3446,
+          "code": "3446",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/usqGB8iAmCKBp2Ta6",
+          "url_hash": "c572be83f403e79d75a9784db95176073fe79338dbda82cdfe6a358443e497ba",
+          "title": "Tsehai Young Leaders Fellowship — Paid",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:22.933Z"
         }
       ]
     }
