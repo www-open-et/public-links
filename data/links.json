@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2231,
+      "next_id": 2232,
       "links": [
         {
           "id": 1,
@@ -59990,6 +59990,16 @@
           "title": "Senior Campaign Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:53.412Z"
+        },
+        {
+          "id": 2231,
+          "code": "2231",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/bwPUCjQ98W-general-service-officer-i",
+          "url_hash": "61131923116e0f7064e753ae6b39a796956b49aaf0305a32f7988c2ec997c385",
+          "title": "General Service Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:53.642Z"
         }
       ]
     }
