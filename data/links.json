@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5378,
+      "next_id": 5379,
       "links": [
         {
           "id": 1,
@@ -91460,6 +91460,16 @@
           "title": "Hailicare 6-in-1 Electric Toothbrush",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:41.942Z"
+        },
+        {
+          "id": 5378,
+          "code": "5378",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/lanbena-teeth-whitening-seUa90hpI0XnRob4TaZXz7hB.html",
+          "url_hash": "233010b715a32ab1f78c3a443b5d2bff1a518511a72e0bdc86195a01e9d6cd7b",
+          "title": "Lanbena Teeth Whitening",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:42.292Z"
         }
       ]
     }
