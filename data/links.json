@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5006,
+      "next_id": 5007,
       "links": [
         {
           "id": 1,
@@ -87740,6 +87740,16 @@
           "title": "Qurtz 16 Kg Waching Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:08.637Z"
+        },
+        {
+          "id": 5006,
+          "code": "5006",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/home-appliances/samsung-16kg-automatic-waching-dfdv7ll2eg0tvctPFGn5paDd.html",
+          "url_hash": "30c9d95c9c12e3d5a807cf663a1fbc93f90714fa9e44d55c10df17ef5848ad87",
+          "title": "Samsung 16kg Automatic Waching",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:08.981Z"
         }
       ]
     }
