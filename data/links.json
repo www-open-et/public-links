@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3163,
+      "next_id": 3164,
       "links": [
         {
           "id": 1,
@@ -69310,6 +69310,16 @@
           "title": "Business Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:55.680Z"
+        },
+        {
+          "id": 3163,
+          "code": "3163",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xf7wJ6Grbs-invitation-to-bid-consultancy-for-market-systems-development-msd-research-in-south-omo-borena-tigray-and-addis-ababa-challenges-and-opportunities-for-inclusive-livelihoods",
+          "url_hash": "857a1db092a992d71a83a8fa6982e04cdbb9e77bda8fdeebefce53159a2611e7",
+          "title": "INVITATION TO BID CONSULTANCY FOR MARKET SYSTEMS DEVELOPMENT (MSD) RESEARCH IN SOUTH OMO, BORENA, TI",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:55.947Z"
         }
       ]
     }
