@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5409,
+      "next_id": 5410,
       "links": [
         {
           "id": 1,
@@ -91770,6 +91770,16 @@
           "title": "Amazon Giftcard Any Amount",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:54.063Z"
+        },
+        {
+          "id": 5409,
+          "code": "5409",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/other-services/ereso-seraawone-yeseru-neberatewone-enyaa-enaasetadaaderaalane-BzOCza1n1rtaJGqARmoYkuLQ.html",
+          "url_hash": "d22d5c52f09c8118ac9c9016ab62c7e22b7d312d2888ded77fe738c60cc1effd",
+          "title": "እርሶ ስራዎን ይስሩ ንብረትዎን እኛ እናስተዳድራለን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:54.503Z"
         }
       ]
     }
