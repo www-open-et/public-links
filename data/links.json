@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5859,
+      "next_id": 5860,
       "links": [
         {
           "id": 1,
@@ -96270,6 +96270,16 @@
           "title": "Mora Electric Facial Cleansing Brush Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:07.635Z"
+        },
+        {
+          "id": 5859,
+          "code": "5859",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/nova-hair-strighitner-fUF9LK4I3wdkyjcaS3cdl5Zq.html",
+          "url_hash": "da73195557068bafc20fd8bf0d671e01b025a5044c0d629c2d12b61c71970a11",
+          "title": "Nova Hair Strighitner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:08.085Z"
         }
       ]
     }
