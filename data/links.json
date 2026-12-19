@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5533,
+      "next_id": 5534,
       "links": [
         {
           "id": 1,
@@ -93010,6 +93010,16 @@
           "title": "የድርጅት Jetour መኪኖች እንከራያለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:44.428Z"
+        },
+        {
+          "id": 5533,
+          "code": "5533",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/yamakaraaye-rav4-makinoce-alu-yedawelu-xnHfgGqzrpvoveXoBhOkuoie.html",
+          "url_hash": "a2e601efda4cde39f21f20da3d94fc179c15efc352315cb144fee4ad965fea5b",
+          "title": "የመከራይ Rav4 መኪኖች አሉ ይደውሉ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:44.912Z"
         }
       ]
     }
