@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2686,
+      "next_id": 2687,
       "links": [
         {
           "id": 1,
@@ -64540,6 +64540,16 @@
           "title": "Finance and Economy Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:45.385Z"
+        },
+        {
+          "id": 2686,
+          "code": "2686",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/mR6E0IZhCp-senior-store-keeper",
+          "url_hash": "29242fbfd0ae99c891bd2ef2d04d097fc231704638cca87288614431691e5625",
+          "title": "Senior Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:45.663Z"
         }
       ]
     }
