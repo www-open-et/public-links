@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5230,
+      "next_id": 5231,
       "links": [
         {
           "id": 1,
@@ -89980,6 +89980,16 @@
           "title": "Sephora Lipstick",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:44.077Z"
+        },
+        {
+          "id": 5230,
+          "code": "5230",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/sephora-quality-cream-lip-stain-nAkPdwyeqY2uq0BoADDXM9Xu.html",
+          "url_hash": "0c1167afff773349d97d443e51c2e4cb16b624123221b87e9496abc2e290320f",
+          "title": "Sephora Quality Cream Lip Stain",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:44.431Z"
         }
       ]
     }
