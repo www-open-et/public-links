@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6680,
+      "next_id": 6681,
       "links": [
         {
           "id": 1,
@@ -104480,6 +104480,16 @@
           "title": "Electrical Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:12.811Z"
+        },
+        {
+          "id": 6680,
+          "code": "6680",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/oromia-finfinne/engineering-and-architecture-cvs/site-engineer-mop0KqprXuivHtv8tmfSHhAq.html",
+          "url_hash": "388cae26e00d509ed79de63b3ec28a6af2a374601532e5738b2c4dc2ad376455",
+          "title": "Site Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:13.206Z"
         }
       ]
     }
