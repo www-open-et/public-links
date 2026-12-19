@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6327,
+      "next_id": 6328,
       "links": [
         {
           "id": 1,
@@ -100950,6 +100950,16 @@
           "title": "First Aid Kit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:26.335Z"
+        },
+        {
+          "id": 6327,
+          "code": "6327",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/medical-equipment/portable-oxygen-concentrator-small-oxygen-device-nt-05-vB57JemAWiaH57Ui0DplJDk.html",
+          "url_hash": "f07a69373e0e8e488676b2bb2bc66a8621464bd0abf587546e30798adc90bcde",
+          "title": "Portable Oxygen Concentrator, Small Oxygen Device Nt-05",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:26.800Z"
         }
       ]
     }
