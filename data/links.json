@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3133,
+      "next_id": 3134,
       "links": [
         {
           "id": 1,
@@ -69010,6 +69010,16 @@
           "title": "Freight Price Evaluator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:47.120Z"
+        },
+        {
+          "id": 3133,
+          "code": "3133",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/x9Vs4WZy3S-regional-immunization-his-specialist-consultant",
+          "url_hash": "4ed56117fe49c9951f5799c34097dda358078de565afba5f72e87ccbd44469c4",
+          "title": "Regional Immunization HIS specialist – Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:47.423Z"
         }
       ]
     }
