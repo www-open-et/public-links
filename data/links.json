@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 914,
+      "next_id": 915,
       "links": [
         {
           "id": 1,
@@ -46820,6 +46820,16 @@
           "title": "STRIDES Ethiopia Zonal Polio Surveillance Consultants",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:07.313Z"
+        },
+        {
+          "id": 914,
+          "code": "0914",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4aqZKZwycJ-senior-accountant",
+          "url_hash": "32c975b95c8652e8a2627e0712edc59f1b30273517b27451bc13ad2bc5d7d4c9",
+          "title": "SENIOR ACCOUNTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:07.495Z"
         }
       ]
     }
