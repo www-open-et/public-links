@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5221,
+      "next_id": 5222,
       "links": [
         {
           "id": 1,
@@ -89890,6 +89890,16 @@
           "title": "Micolor Matte Foundation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:40.620Z"
+        },
+        {
+          "id": 5221,
+          "code": "5221",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/nyx-fat-oil-all-shades-dviw1n8hcWsUpOHrqQQ5Xpxf.html",
+          "url_hash": "a5527ac4c90802be223d780fde1371a5e50c3945701169b2413ac317c7bc5354",
+          "title": "Nyx Fat Oil All Shades",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:40.972Z"
         }
       ]
     }
