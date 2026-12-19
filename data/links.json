@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7021,
+      "next_id": 7022,
       "links": [
         {
           "id": 1,
@@ -107890,6 +107890,16 @@
           "title": "Zxcmg. Loader",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:44.030Z"
+        },
+        {
+          "id": 7021,
+          "code": "7021",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/air-conditions-fan-yamuqate-maaqazeqazhaa-kGnQieDtb3knaCm2pJ8wvvbQ.html",
+          "url_hash": "c4f89785ee67184d3f92ba144497e069495d6dda22dc6e7cb802071db4ae1f69",
+          "title": "Air Conditions Fan /የሙቀት ማቀዝቀዣ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:44.504Z"
         }
       ]
     }
