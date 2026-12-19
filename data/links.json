@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5307,
+      "next_id": 5308,
       "links": [
         {
           "id": 1,
@@ -90750,6 +90750,16 @@
           "title": "Samsung Galaxy S24 Ultra 512 GB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:13.873Z"
+        },
+        {
+          "id": 5307,
+          "code": "5307",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/musical-instruments/acoustuc-guitar-nAy60AV2WZ9Z8PXRjDlKl7HZ.html",
+          "url_hash": "0b6e690fa1448c8256472aeb15d75193b7923cf88b13099e2d060ef813b0064d",
+          "title": "Acoustuc Guitar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:14.186Z"
         }
       ]
     }
