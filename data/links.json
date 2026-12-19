@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5538,
+      "next_id": 5539,
       "links": [
         {
           "id": 1,
@@ -93060,6 +93060,16 @@
           "title": "የሚከራዩ Byd E2መኪኖች አሉ። ይደውሉልን!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:46.495Z"
+        },
+        {
+          "id": 5538,
+          "code": "5538",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/yamikaraayu-hyundai-creta-2023-alane-BFoh1ASqUp3kKqVNGsr1zrJW.html",
+          "url_hash": "acf04f32e39f44ca63e8bb09c5d6c73ab74a26118fff14a466828dba9c8e05fd",
+          "title": "የሚከራዩ Hyundai Creta 2023 አለን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:46.889Z"
         }
       ]
     }
