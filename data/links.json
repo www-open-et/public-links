@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1412,
+      "next_id": 1413,
       "links": [
         {
           "id": 1,
@@ -51800,6 +51800,16 @@
           "title": "Junior and senior Sales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:45.281Z"
+        },
+        {
+          "id": 1412,
+          "code": "1412",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/H1p4CGWM2x-forman",
+          "url_hash": "2f832366716f0cd3f0fd3e1c50e58b844d763640bf77c3920cf46ac757845b29",
+          "title": "Forman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:45.472Z"
         }
       ]
     }
