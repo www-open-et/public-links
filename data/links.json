@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1051,
+      "next_id": 1052,
       "links": [
         {
           "id": 1,
@@ -48190,6 +48190,16 @@
           "title": "Senior Auto Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:33.341Z"
+        },
+        {
+          "id": 1051,
+          "code": "1051",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7n2s7i14uc-accountant",
+          "url_hash": "7890c804804c83a64a209471e678e085863464c158fff107e63332ffb2767695",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:33.517Z"
         }
       ]
     }
