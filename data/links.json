@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7273,
+      "next_id": 7274,
       "links": [
         {
           "id": 1,
@@ -110410,6 +110410,16 @@
           "title": "3in1 One Step Hair Dryer Styler",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:36.899Z"
+        },
+        {
+          "id": 7273,
+          "code": "7273",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/tools-accessories/3in1one-stephair-dryer-styler-yIDb0zTCc0ryppKGV3VQFOCh.html",
+          "url_hash": "fc1761891350aa2277c4531f42b8c1771232d70472264fd9f74a6d274223ea23",
+          "title": "3in1one Stephair Dryer Styler",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:37.276Z"
         }
       ]
     }
