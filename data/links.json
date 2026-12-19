@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3775,
+      "next_id": 3776,
       "links": [
         {
           "id": 1,
@@ -75430,6 +75430,16 @@
           "title": "Professional Rolling Hair Steamer (የፀጉር ስቲም)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:02.038Z"
+        },
+        {
+          "id": 3775,
+          "code": "3775",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/salon-equipment/professional-salon-pedicure-massage-chair-jacuzzi-qbGtpqMnSEGQRFj3SpF9wycG.html",
+          "url_hash": "be770f07e35afd9dba79c08b185e8872df79bf8cb34e00a0eff99f70c7faf8f2",
+          "title": "Professional Salon Pedicure Massage Chair (Jacuzzi)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:02.319Z"
         }
       ]
     }
