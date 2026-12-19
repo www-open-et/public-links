@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7124,
+      "next_id": 7125,
       "links": [
         {
           "id": 1,
@@ -108920,6 +108920,16 @@
           "title": "Wearable and Hands-Free Breast Pump",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:29.059Z"
+        },
+        {
+          "id": 7124,
+          "code": "7124",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/meals-and-drinks/birthday-bouquet-and-chocolate-hqHqZZonEE55uk02A4z2ngaS.html",
+          "url_hash": "d49c39267d6c01c9824c87ea867de72b87fda6a3c47493c4b6e8d926cb812482",
+          "title": "Birthday Bouquet And Chocolate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:29.509Z"
         }
       ]
     }
