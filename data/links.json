@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4629,
+      "next_id": 4630,
       "links": [
         {
           "id": 1,
@@ -83970,6 +83970,16 @@
           "title": "Kids Learning Green Board",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:48.943Z"
+        },
+        {
+          "id": 4629,
+          "code": "4629",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-furniture/multifunction-baby-feeding-chair-foldable-high-chair-dQN2PaA0nWCni8Mf2QVP4jXM.html",
+          "url_hash": "e44c5130b98617b8af89d5fe2f97158b4911ee51c1aa0f48a6d6bbd26498f95f",
+          "title": "Multifunction Baby Feeding Chair Foldable High Chair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:49.310Z"
         }
       ]
     }
