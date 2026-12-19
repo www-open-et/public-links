@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5187,
+      "next_id": 5188,
       "links": [
         {
           "id": 1,
@@ -89550,6 +89550,16 @@
           "title": "የሚሸጥ ቦታ አያት ዞን ውስጥ 500 ካሬ ጥግ ይዞ ሰርቪስ ያለው ለሁለት የሚቆረጥ 32 M",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:27.668Z"
+        },
+        {
+          "id": 5187,
+          "code": "5187",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/yamishathe-botaa-feegaa-akaabaabi-waanaa-asepaalete-manegade-laaye-NNexZt8JbCxQwyJkJhjhtb4.html",
+          "url_hash": "674de0e98a2324e689a8f465c884c3e9eae74478342f2e0ccb4dd8e02b3d4c82",
+          "title": "የሚሸጥ ቦታ ፌጋ አካባቢ ዋና አስፓልት መንገድ ላይ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:28.005Z"
         }
       ]
     }
