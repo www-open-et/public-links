@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1168,
+      "next_id": 1169,
       "links": [
         {
           "id": 1,
@@ -49360,6 +49360,16 @@
           "title": "Office Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:56.117Z"
+        },
+        {
+          "id": 1168,
+          "code": "1168",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ALahD8z5i2-drilling-operator",
+          "url_hash": "fb89ca13931bb613e131a2c77dde82dc04e4d8dccfd83d8a0ca99870543ed6b8",
+          "title": "Drilling Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:56.304Z"
         }
       ]
     }
