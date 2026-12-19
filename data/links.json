@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4760,
+      "next_id": 4761,
       "links": [
         {
           "id": 1,
@@ -85280,6 +85280,16 @@
           "title": "Laptop Acer Nitro 5 16GB Intel Core i5 SSD 256GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:36.099Z"
+        },
+        {
+          "id": 4760,
+          "code": "4760",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/laptop-hp-stream-notebook-8gb-intel-core-i5-hdd-1t-dTOG6dbcCqNfNgwRS9nziH8m.html",
+          "url_hash": "2f8368963a34790392077e3e84c69de02699ede057450891cf0206d87077a955",
+          "title": "Laptop HP Stream Notebook 8GB Intel Core i5 HDD 1T",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:36.431Z"
         }
       ]
     }
