@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3981,
+      "next_id": 3982,
       "links": [
         {
           "id": 1,
@@ -77490,6 +77490,16 @@
           "title": "Film and Theater and Also Now Iam Journalist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:04.329Z"
+        },
+        {
+          "id": 3981,
+          "code": "3981",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/arts-and-entertainment-cvs/job-search-3UdK06hj7PdOftj6KTeNdpVb.html",
+          "url_hash": "a7d1fe59b6d9932f4fcfd696c4926ffc0cc26ca8ed7bbe53ec6520f3aed4c7a6",
+          "title": "Job Search",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:04.622Z"
         }
       ]
     }
