@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5518,
+      "next_id": 5519,
       "links": [
         {
           "id": 1,
@@ -92860,6 +92860,16 @@
           "title": "Printing High Quality",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:38.016Z"
+        },
+        {
+          "id": 5518,
+          "code": "5518",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/printing-services/seela-adeheno-saviour-of-the-world-abfDp0q7FBWSeP9P526ggIRw.html",
+          "url_hash": "b51010655c1fed06194857d9330710df5aafdee66a85b06453f10e6a1df36338",
+          "title": "ስእለ አድህኖ(Saviour of the World)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:38.401Z"
         }
       ]
     }
