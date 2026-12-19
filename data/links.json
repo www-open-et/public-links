@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4537,
+      "next_id": 4538,
       "links": [
         {
           "id": 1,
@@ -83050,6 +83050,16 @@
           "title": "Toyota Land Cruiser 100 4.2 2008 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:14.684Z"
+        },
+        {
+          "id": 4537,
+          "code": "4537",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-land-cruiser-2010-white-rGDsbfeIZ7BC5oa7jrk5feP1.html",
+          "url_hash": "df32a3b9e10af325c74c1bb1918e952b4a68221fb01fd0b10b3f16299716115e",
+          "title": "Toyota Land Cruiser 2010 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:15.025Z"
         }
       ]
     }
