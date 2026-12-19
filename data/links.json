@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1717,
+      "next_id": 1718,
       "links": [
         {
           "id": 1,
@@ -54850,6 +54850,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:54.787Z"
+        },
+        {
+          "id": 1717,
+          "code": "1717",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Oo7c6OmAcT-social-studies-teacher",
+          "url_hash": "3ff2181d062e3700e7e12ba88821fb6566b40e2ca02a60a49b833f822e983569",
+          "title": "Social Studies Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:54.993Z"
         }
       ]
     }
