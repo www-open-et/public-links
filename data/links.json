@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6255,
+      "next_id": 6256,
       "links": [
         {
           "id": 1,
@@ -100230,6 +100230,16 @@
           "title": "Byd Yuan Up Taillights",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:54.660Z"
+        },
+        {
+          "id": 6255,
+          "code": "6255",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/bz4x-head-light-yafite-maberaate-fXxwaHZDa2dMDsORmVzTv2bj.html",
+          "url_hash": "f4e1dc1d971e3807cac1862137878a4f4339edf28a514c10d15dc30bc0d8b5ac",
+          "title": "Bz4x Head Light (የፊት መብራት)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:55.158Z"
         }
       ]
     }
