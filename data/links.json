@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3973,
+      "next_id": 3974,
       "links": [
         {
           "id": 1,
@@ -77410,6 +77410,16 @@
           "title": "Toply Super Alkaline C Batteries (Model Lr14, 1.5v).",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:01.985Z"
+        },
+        {
+          "id": 3973,
+          "code": "3973",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/accessories-and-supplies-for-electronics/usb-to-mini-8-pin-data-transfer-and-charging-cable-blF9TrfB9ND6T7ZSA0WNgPcp.html",
+          "url_hash": "b562deee882e11629747f29917a09a06cf53339e78f77a7c1258360abd2ca91f",
+          "title": "Usb To Mini 8-pin Data Transfer And Charging Cable",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:02.344Z"
         }
       ]
     }
