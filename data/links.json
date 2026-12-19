@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2056,
+      "next_id": 2057,
       "links": [
         {
           "id": 1,
@@ -58240,6 +58240,16 @@
           "title": "Procurement Officer – Foreign Procurement",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:09.541Z"
+        },
+        {
+          "id": 2056,
+          "code": "2056",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/XpvOWhLYdU-marketing-officer",
+          "url_hash": "afd60d7cafabeb8ff8ffe7e0ca5bd24422271c41ca4c4d0501c34608d5216b35",
+          "title": "Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:09.760Z"
         }
       ]
     }
