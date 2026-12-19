@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5846,
+      "next_id": 5847,
       "links": [
         {
           "id": 1,
@@ -96140,6 +96140,16 @@
           "title": "Online Tutor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:02.582Z"
+        },
+        {
+          "id": 5846,
+          "code": "5846",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/teaching-cvs/teaching-cv-6BV3IYAmHJk76JFRMJgYqetE.html",
+          "url_hash": "8474819e6ed725aefff5891ba9e9a37ef390b9bfc43934b435d1e4d0a37fbfd1",
+          "title": "Teaching CV",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:02.969Z"
         }
       ]
     }
