@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7598,
+      "next_id": 7599,
       "links": [
         {
           "id": 1,
@@ -113660,6 +113660,16 @@
           "title": "Operations Manager [Open to Tier 0, 1 & 2 applicants]",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:44:14.989Z"
+        },
+        {
+          "id": 7598,
+          "code": "7598",
+          "business": "yayehutmarket",
+          "url": "https://www.vitalstrategies.org/",
+          "url_hash": "8c5141d36682fd8a02cabdb28bf5dbe3ead3573b4b81856be0ccf0172a637f5a",
+          "title": "Senior Technical Advisor, Tobacco Control, Eastern and Central Africa Region",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:44:16.017Z"
         }
       ]
     }
