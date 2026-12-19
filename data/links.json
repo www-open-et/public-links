@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 560,
+      "next_id": 561,
       "links": [
         {
           "id": 1,
@@ -43280,6 +43280,16 @@
           "title": "New Life Training and Event Center – 150+ Job Vacancies in Hawassa | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:03.604Z"
+        },
+        {
+          "id": 560,
+          "code": "0560",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/nib-insurance-job-vacancy-2026-6-positions-c72523d5",
+          "url_hash": "5a1f068036c23d0671c9955b859f034edffc7d387fb94edcaa428ac6db1d8eb8",
+          "title": "Nib Insurance Job Vacancy 2026 – 6 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:03.780Z"
         }
       ]
     }
