@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7401,
+      "next_id": 7402,
       "links": [
         {
           "id": 1,
@@ -111690,6 +111690,16 @@
           "title": "CPiE and GBV Case Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:36.507Z"
+        },
+        {
+          "id": 7401,
+          "code": "7401",
+          "business": "yayehutmarket",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55236&company=PlanInt",
+          "url_hash": "bf0fa6a96fb1d3b2b73f515e5d6aa5f1b5a22028d6b0ef363c08ec740fae1276",
+          "title": "Project Officer - Future4Binti project - Countering Harmful Practices",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:37.009Z"
         }
       ]
     }
