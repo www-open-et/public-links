@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5253,
+      "next_id": 5254,
       "links": [
         {
           "id": 1,
@@ -90210,6 +90210,16 @@
           "title": "Kirkland Signature Organic Raw And Unfiltered Apple Cider Vinegar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:52.699Z"
+        },
+        {
+          "id": 5253,
+          "code": "5253",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/meals-and-drinks/kirkland-unsalted-mixed-nuts-1wuvCVpnq7z1MS8xkfkIRZZi.html",
+          "url_hash": "c48847633d9818bb482341e61ae49cb594e318e232b9d6c5a034618d6caf8a34",
+          "title": "Kirkland Unsalted Mixed Nuts",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:53.131Z"
         }
       ]
     }
