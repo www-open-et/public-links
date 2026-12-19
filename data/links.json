@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6940,
+      "next_id": 6941,
       "links": [
         {
           "id": 1,
@@ -107080,6 +107080,16 @@
           "title": "Handheld Vacuum Cleaner High Quality",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:08.857Z"
+        },
+        {
+          "id": 6940,
+          "code": "6940",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/home-wall-decor-sign-wooden-hanging-for-living-room-afaet8tZBNiZJ7TrkGD11mH.html",
+          "url_hash": "8addbb1d13c65e9c3bdc7cfaa7767e30b5394760851ef5f9ac2015b587169a91",
+          "title": "Home Wall Decor Sign Wooden Hanging for Living Room",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:09.252Z"
         }
       ]
     }
