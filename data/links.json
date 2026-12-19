@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1962,
+      "next_id": 1963,
       "links": [
         {
           "id": 1,
@@ -57300,6 +57300,16 @@
           "title": "Senior Excavator Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:48.344Z"
+        },
+        {
+          "id": 1962,
+          "code": "1962",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/VOnmqs4JDv-lead-ehs-head-on-behalf-of-our-clients",
+          "url_hash": "9085ed3f1cab7b0469bb6b43a3f1d9aa0e6b52ca54c991cb1024ab83c918839a",
+          "title": "Lead EHS Head- On behalf of our Clients",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:48.564Z"
         }
       ]
     }
