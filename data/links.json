@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7091,
+      "next_id": 7092,
       "links": [
         {
           "id": 1,
@@ -108590,6 +108590,16 @@
           "title": "Empty Bata",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:14.979Z"
+        },
+        {
+          "id": 7091,
+          "code": "7091",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/land-and-plots-for-sale/land-for-sale-2ApT4pPij5ryDBWLBcsTuT8L.html",
+          "url_hash": "421dfc95b80fe0308b68aa90ee96313081c5034ca28c02b2992fb3959e43d5d3",
+          "title": "Land for Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:15.384Z"
         }
       ]
     }
