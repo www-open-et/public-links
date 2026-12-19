@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5343,
+      "next_id": 5344,
       "links": [
         {
           "id": 1,
@@ -91110,6 +91110,16 @@
           "title": "ካሳንች ላይ ቅንጡ አፓርትመንት በ14% ታላቅ ቅናሽ ለሽያጭ አቅርበንላችኋል።",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:28.018Z"
+        },
+        {
+          "id": 5343,
+          "code": "5343",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/kaasaanecese-laaye-bakafetanyaa-qenaashe-asecekwaaye-sheyaache-126-kaaree-baala-2-manyetaa-14-490-000-bere-8th-wXhX8OsTlMTUrBCC9usNZAhs.html",
+          "url_hash": "4fafe2ee8abba21dd525a86bc75e4a730e38bd03a97a8338d78fd8a8204e399c",
+          "title": "ካሳንችስ ላይ በከፍተኛ ቅናሽ አስችኳይ ሽያጭ 126 ካሬ ባለ 2 መኝታ 14,490,000 ብር 8th",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:28.419Z"
         }
       ]
     }
