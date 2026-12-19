@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4432,
+      "next_id": 4433,
       "links": [
         {
           "id": 1,
@@ -82000,6 +82000,16 @@
           "title": "Vaseline Intensive Care Cocoa Radiant Body Gel Oil",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:39.718Z"
+        },
+        {
+          "id": 4432,
+          "code": "4432",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/vaseline-intensive-care-cocoa-radiant-vitalizing-body-oil-AUbwjM6ZBfohG6AasOCHKynz.html",
+          "url_hash": "a756a46cb87feec7df634a66a14013f5fde916dee031cd69f1d817585beee443",
+          "title": "Vaseline Intensive Care Cocoa Radiant Vitalizing Body Oil.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:40.086Z"
         }
       ]
     }
