@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6930,
+      "next_id": 6931,
       "links": [
         {
           "id": 1,
@@ -106980,6 +106980,16 @@
           "title": "Businesses Developer and Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:04.569Z"
+        },
+        {
+          "id": 6930,
+          "code": "6930",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/customer-service-cvs/customer-service-2NJnCEnDHWAgU8oCvZfXPuyR.html",
+          "url_hash": "c60844760e3c377544985142e081db208ffe45c60b7cb42859e5db5282426135",
+          "title": "Customer Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:04.969Z"
         }
       ]
     }
