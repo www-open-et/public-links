@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1277,
+      "next_id": 1278,
       "links": [
         {
           "id": 1,
@@ -50450,6 +50450,16 @@
           "title": "Transport Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:17.522Z"
+        },
+        {
+          "id": 1277,
+          "code": "1277",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/DQ6tQXqUz8-facility-and-property-manager",
+          "url_hash": "72b3e37485fac13876638309176a8d1fbaa33c919439843f993758b05802bfc4",
+          "title": "Facility and Property Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:17.717Z"
         }
       ]
     }
