@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4778,
+      "next_id": 4779,
       "links": [
         {
           "id": 1,
@@ -85460,6 +85460,16 @@
           "title": "New Laptop Dell XPS 15 16GB Intel Core i7 SSD 1T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:42.670Z"
+        },
+        {
+          "id": 4778,
+          "code": "4778",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-dell-xps-15-32gb-intel-core-i7-ssd-1t-jYAHGgCZzf0JtbUry0GjViPh.html",
+          "url_hash": "97d184681de565c9a096c191d4781208057c2de2c041801f64bfa1e9307c6f5e",
+          "title": "New Laptop Dell XPS 15 32GB Intel Core I7 SSD 1T",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:43.009Z"
         }
       ]
     }
