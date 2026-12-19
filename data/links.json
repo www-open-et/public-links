@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 848,
+      "next_id": 849,
       "links": [
         {
           "id": 1,
@@ -46160,6 +46160,16 @@
           "title": "Human Resource & Facility Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:54.695Z"
+        },
+        {
+          "id": 848,
+          "code": "0848",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/34T286tI0G-driver",
+          "url_hash": "9797df7b4148618a0efd7361a2fd6e88fcb5002fac98e100551ae732d4f29b0c",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:54.859Z"
         }
       ]
     }
