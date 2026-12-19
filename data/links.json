@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3919,
+      "next_id": 3920,
       "links": [
         {
           "id": 1,
@@ -76870,6 +76870,16 @@
           "title": "Candle Mold (የሻማ ሞልድ)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:45.381Z"
+        },
+        {
+          "id": 3919,
+          "code": "3919",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/manufacturing-equipments/yashaamaa-mode-candle-mold-8vPE3Aw9qzte9NGZfICZ7N6d.html",
+          "url_hash": "bea8bfdba2586386ac3f1d88fbed514d33f15fd339f8b593eaabce6ee2d06803",
+          "title": "የሻማ ሞድ ( Candle Mold )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:45.694Z"
         }
       ]
     }
