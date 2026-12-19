@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6949,
+      "next_id": 6950,
       "links": [
         {
           "id": 1,
@@ -107170,6 +107170,16 @@
           "title": "Silica Gel Insole",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:12.750Z"
+        },
+        {
+          "id": 6949,
+          "code": "6949",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/sturdy-ironing-board-b6gjz6sEZnfaC4EWVGcw3Y6l.html",
+          "url_hash": "11b2050a94b3be8948b6340b62921ff8fd9b08e3fc7802fdb2c1af82aa007c09",
+          "title": "Sturdy Ironing Board",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:13.211Z"
         }
       ]
     }
