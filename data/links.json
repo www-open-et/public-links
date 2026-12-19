@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6684,
+      "next_id": 6685,
       "links": [
         {
           "id": 1,
@@ -104520,6 +104520,16 @@
           "title": "250 ካሬ.ሜትር መሠረት የወጣለት Legetafo Area for Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:14.394Z"
+        },
+        {
+          "id": 6684,
+          "code": "6684",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/oromia-finfinne/land-and-plots-for-sale/land-for-sale-1000-m2-ccd-real-state-compound-C7zIa9dKtL84uRs1przzBiys.html",
+          "url_hash": "232d270f16fb49d9fe881d35f39b52c0fff1795437c84bf8f58db0d94b27b7b7",
+          "title": "Land for Sale 1000 M2 CCD Real State Compound",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:14.780Z"
         }
       ]
     }
