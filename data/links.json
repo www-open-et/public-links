@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3786,
+      "next_id": 3787,
       "links": [
         {
           "id": 1,
@@ -75540,6 +75540,16 @@
           "title": "Samba Adidas",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:05.318Z"
+        },
+        {
+          "id": 3786,
+          "code": "3786",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/shoes/skecher-shoes-giHeBPjh1ndBgRJSgBkZ9hXl.html",
+          "url_hash": "2617c48685fc3dd9446dd9505b7af105fd0e1048ad0ee468c9b9087bb6b992ba",
+          "title": "Skecher Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:05.590Z"
         }
       ]
     }
