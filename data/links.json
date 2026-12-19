@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7025,
+      "next_id": 7026,
       "links": [
         {
           "id": 1,
@@ -107930,6 +107930,16 @@
           "title": "Home Standing Fan",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:45.944Z"
+        },
+        {
+          "id": 7025,
+          "code": "7025",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/jl-niva-fan-heater-r9og1B5Ou8fvoGzm1OsHBsN8.html",
+          "url_hash": "5c87613194ce2cf01fd790496605b2663d70ce0db126b38171edf1296a7af1fe",
+          "title": "Jl Niva Fan Heater",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:46.313Z"
         }
       ]
     }
