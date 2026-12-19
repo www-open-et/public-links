@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3870,
+      "next_id": 3871,
       "links": [
         {
           "id": 1,
@@ -76380,6 +76380,16 @@
           "title": "Light Installation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:30.466Z"
+        },
+        {
+          "id": 3870,
+          "code": "3870",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/cell-phones-tablets-accessories/ipad-pro-12-9-case-fro-pitaka-g12Ns4Yy0I81mhYBkwY03gd8.html",
+          "url_hash": "f3cd9fedb84f5fea47581d201daea52919cb7f44b33a89f005eaa3f28f049a65",
+          "title": "iPad Pro 12.9 Case Fro Pitaka",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:30.783Z"
         }
       ]
     }
