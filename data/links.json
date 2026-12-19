@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 759,
+      "next_id": 760,
       "links": [
         {
           "id": 1,
@@ -45270,6 +45270,16 @@
           "title": "Sr. Electrical Engineer -II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:38.372Z"
+        },
+        {
+          "id": 759,
+          "code": "0759",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/0lxcnsJrL6-senior-finance-admin-officer",
+          "url_hash": "a61e43089d01c22c8abb1565adbab26217d42537e425b056943e404912e55fc6",
+          "title": "RE-Advertise Senior Finance & Admin Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:38.564Z"
         }
       ]
     }
