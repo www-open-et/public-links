@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 983,
+      "next_id": 984,
       "links": [
         {
           "id": 1,
@@ -47510,6 +47510,16 @@
           "title": "Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:20.423Z"
+        },
+        {
+          "id": 983,
+          "code": "0983",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/6Nuw8zLvZA-veterinary-drug-technical-assistant",
+          "url_hash": "377a4b82b7ce72083894d705461f1855f997eb6e036d157a7a3d5477179ec0be",
+          "title": "Veterinary  Drug Technical Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:20.650Z"
         }
       ]
     }
