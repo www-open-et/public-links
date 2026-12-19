@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2450,
+      "next_id": 2451,
       "links": [
         {
           "id": 1,
@@ -62180,6 +62180,16 @@
           "title": "Lead Analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:47.064Z"
+        },
+        {
+          "id": 2450,
+          "code": "2450",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/h3IlTxeBOx-public-relations-head",
+          "url_hash": "ac05d51e8b63562ccd3b0d012faf39822f75f1b07fe506859c18ba0c501138d1",
+          "title": "Public Relations Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:47.287Z"
         }
       ]
     }
