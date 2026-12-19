@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3724,
+      "next_id": 3725,
       "links": [
         {
           "id": 1,
@@ -74920,6 +74920,16 @@
           "title": "Electrical Wheelchair የኤሌክትሪክ ዊልቸር Wheelchair የሚታጠፍ ባለ ቻርጅ ዊልቸር አዲስ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:46.737Z"
+        },
+        {
+          "id": 3724,
+          "code": "3724",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/mobile-phones/new-apple-iphone-16-pro-256-gb-BQLXiavkOMSUCnXPNXrT7qT9.html",
+          "url_hash": "8f080ee8b2b1b41d8d1b9956cf0c3312d294a8875960b5b73c65c2873f781e2f",
+          "title": "New Apple iPhone 16 Pro 256 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:47.056Z"
         }
       ]
     }
