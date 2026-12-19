@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1413,
+      "next_id": 1414,
       "links": [
         {
           "id": 1,
@@ -51810,6 +51810,16 @@
           "title": "Forman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:45.472Z"
+        },
+        {
+          "id": 1413,
+          "code": "1413",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/H1rVceAVxp-reintegration-officer",
+          "url_hash": "1d7ed4a923fb873e8ae848563030ce4aaf6397db2ab7411b518a435d2b915746",
+          "title": "REINTEGRATION OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:45.673Z"
         }
       ]
     }
