@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1560,
+      "next_id": 1561,
       "links": [
         {
           "id": 1,
@@ -53280,6 +53280,16 @@
           "title": "Head of Finance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:21.385Z"
+        },
+        {
+          "id": 1560,
+          "code": "1560",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/KRq2d8IQZF-food-court-supervisor",
+          "url_hash": "d304df9f236f4bb4193ef3cf385b69dbfa0215e2f80558567904ce605d477e7d",
+          "title": "Food Court Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:21.601Z"
         }
       ]
     }
