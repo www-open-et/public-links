@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2458,
+      "next_id": 2459,
       "links": [
         {
           "id": 1,
@@ -62260,6 +62260,16 @@
           "title": "Staff Nurse for Immunization",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:48.808Z"
+        },
+        {
+          "id": 2458,
+          "code": "2458",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/hHXu9l1BGr-junior-cost-accountant",
+          "url_hash": "da3f49c27ab0c365c52d7d29beca956b0df39ff1f7465f241d1ff1551216c891",
+          "title": "Junior Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:49.077Z"
         }
       ]
     }
