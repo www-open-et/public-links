@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4590,
+      "next_id": 4591,
       "links": [
         {
           "id": 1,
@@ -83580,6 +83580,16 @@
           "title": "3 Pack Sleep Suit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:34.855Z"
+        },
+        {
+          "id": 4590,
+          "code": "4590",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-clothing/3-piece-newborn-baby-foot-yadubaaye-wrapped-jumpsuit-fGCZ4fOBWcRUZzx12bH1rjzQ.html",
+          "url_hash": "41b28cd49921f85cb56bb410dce46bd3a9f74de18ddd14912dd4beca64f1396f",
+          "title": "3-Piece Newborn Baby Foot(የዱባይ) Wrapped Jumpsuit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:35.182Z"
         }
       ]
     }
