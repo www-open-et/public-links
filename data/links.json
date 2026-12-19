@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3609,
+      "next_id": 3610,
       "links": [
         {
           "id": 1,
@@ -73770,6 +73770,16 @@
           "title": "Website Development (Basic Package)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:10.766Z"
+        },
+        {
+          "id": 3609,
+          "code": "3609",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/construction-and-skilled-trade-cvs/general-office-assistant-r4herUBefuxfRNf7jQTMqhiV.html",
+          "url_hash": "60dcf284ed25c446271c16160b019ce7e64f6726c8942ca2914c9e330c3f95a9",
+          "title": "General Office Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:11.094Z"
         }
       ]
     }
