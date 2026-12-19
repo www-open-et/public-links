@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1327,
+      "next_id": 1328,
       "links": [
         {
           "id": 1,
@@ -50950,6 +50950,16 @@
           "title": "Senior Head Office Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:27.729Z"
+        },
+        {
+          "id": 1327,
+          "code": "1327",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Ec10fXhhI0-banking-center-manager-grade-c-for-alemgena-banking-center",
+          "url_hash": "519d304aec68a53bbdd4c484468247e2bdb8ca722d39670a3c748fd0a170214b",
+          "title": "Banking Center Manager, Grade C (For Alemgena Banking Center)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:27.922Z"
         }
       ]
     }
