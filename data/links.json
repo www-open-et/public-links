@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4969,
+      "next_id": 4970,
       "links": [
         {
           "id": 1,
@@ -87370,6 +87370,16 @@
           "title": "Samsung Galaxy Buds 3 Pro Nc",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:54.411Z"
+        },
+        {
+          "id": 4969,
+          "code": "4969",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/samsung-galaxy-buds-3-pro-uZ3VFQdo39ZBu6ArkcnIanDJ.html",
+          "url_hash": "61201f9d1242e00843b8fab9a5c8b330b65c6905e28ee64280f23dafdec830da",
+          "title": "Samsung Galaxy Buds 3 Pro",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:54.751Z"
         }
       ]
     }
