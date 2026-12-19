@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6829,
+      "next_id": 6830,
       "links": [
         {
           "id": 1,
@@ -105970,6 +105970,16 @@
           "title": "Car Battery X-pro 45,55,60,70,90ah",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:18.259Z"
+        },
+        {
+          "id": 6829,
+          "code": "6829",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/car-parts-and-accessories/car-body-cover-95C2pTcYDlh5fiuU0SqaJ0LV.html",
+          "url_hash": "d503440e7c804d62c27d62605d148a31e7cb023a3d1d9fa8bbb1e6f1a705d98a",
+          "title": "Car Body Cover",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:18.763Z"
         }
       ]
     }
