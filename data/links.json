@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1404,
+      "next_id": 1405,
       "links": [
         {
           "id": 1,
@@ -51720,6 +51720,16 @@
           "title": "Ground Support Equipment (GSE) Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:43.660Z"
+        },
+        {
+          "id": 1404,
+          "code": "1404",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/GlbUtEw73J-building-electrical-forman",
+          "url_hash": "f2e456e8c4c9075431cd3414017ec2dcec401c79aee7f82969ae2527fcfc96b8",
+          "title": "Building Electrical Forman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:43.879Z"
         }
       ]
     }
