@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2149,
+      "next_id": 2150,
       "links": [
         {
           "id": 1,
@@ -59170,6 +59170,16 @@
           "title": "Graduate Trainee Program (Local) – Commerce",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:33.317Z"
+        },
+        {
+          "id": 2149,
+          "code": "2149",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ZuPNeqLaBW-director-of-sales-and-marketing",
+          "url_hash": "89e4201f0f4e051d1981570ff1d5c15a07f2c69149d9e0f81a7fa681c1371917",
+          "title": "Director of Sales and Marketing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:33.903Z"
         }
       ]
     }
