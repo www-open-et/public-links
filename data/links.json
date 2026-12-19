@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1036,
+      "next_id": 1037,
       "links": [
         {
           "id": 1,
@@ -48040,6 +48040,16 @@
           "title": "Inclusion, Safeguarding and Environmental & Social Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:30.412Z"
+        },
+        {
+          "id": 1036,
+          "code": "1036",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7TRNXBLALC-senior-cost-and-payment-follow-up-engineer",
+          "url_hash": "8106f77764a9ec10ffc2a9965e7971d64f14aaf33103b3f9dba4ca5b31a133ed",
+          "title": "Senior Cost and Payment Follow-up Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:30.625Z"
         }
       ]
     }
