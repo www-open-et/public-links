@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4552,
+      "next_id": 4553,
       "links": [
         {
           "id": 1,
@@ -83200,6 +83200,16 @@
           "title": "Toyota Yaris 2014 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:20.039Z"
+        },
+        {
+          "id": 4552,
+          "code": "4552",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/20000mah-ruggas-power-bank-22-5w-portable-phone-charger-pP1JZVbBK9ufluW06tWUX8o1.html",
+          "url_hash": "46b1dbdfde56474390127fba91e8c7d92162c81f79ece98525f9b2d1ddfc28db",
+          "title": "20000mah Rugga's Power Bank 22.5w (Portable Phone Charger)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:20.389Z"
         }
       ]
     }
