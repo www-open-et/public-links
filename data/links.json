@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 531,
+      "next_id": 532,
       "links": [
         {
           "id": 1,
@@ -42990,6 +42990,16 @@
           "title": "Logistics Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:58.527Z"
+        },
+        {
+          "id": 531,
+          "code": "0531",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/logistics-officer-workshop-spare-parts-store-manager-cst-1-adama-ethiopia-b92500b0",
+          "url_hash": "5972957fba21f71292e7f37cf83a6887b686c445f868645340416a21f6c5df34",
+          "title": "Logistics Officer (Workshop & Spare Parts Store Manager), CST 1, Adama, Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:58.696Z"
         }
       ]
     }
