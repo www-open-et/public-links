@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1893,
+      "next_id": 1894,
       "links": [
         {
           "id": 1,
@@ -56610,6 +56610,16 @@
           "title": "ንብረት ተቆጣጣሪ (Storekeeper)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:33.034Z"
+        },
+        {
+          "id": 1893,
+          "code": "1893",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Tb36P8aKC0-branch-manager",
+          "url_hash": "c69c88de9a99b34deb867d8aff6bf4bf85763ce90279292d9f23612f16c387e0",
+          "title": "Branch Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:33.238Z"
         }
       ]
     }
