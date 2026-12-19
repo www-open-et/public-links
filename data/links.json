@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5160,
+      "next_id": 5161,
       "links": [
         {
           "id": 1,
@@ -89280,6 +89280,16 @@
           "title": "< >አስቸኳይ የሚሸጥ ምርጥ ቦታ ከአከባቢው የተለያዩ የቢዝነስ ህንፃዎች አሉት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:17.181Z"
+        },
+        {
+          "id": 5160,
+          "code": "5160",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/ayaate-ababace-gubanaa-jarebaa-yamishathe-dejitaale-kaaretaa-yaalawe-botaa-uvDAjFttAiaERrwZhC33Va0.html",
+          "url_hash": "29261d0fa8eb300ebf901cac9ae10813ea13ee336b6c53c8f44f60b46838ce67",
+          "title": "አያት አበበች ጉበና ጀርባ የሚሸጥ ድጂታል ካርታ ያለው ቦታ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:17.539Z"
         }
       ]
     }
