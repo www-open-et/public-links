@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3588,
+      "next_id": 3589,
       "links": [
         {
           "id": 1,
@@ -73560,6 +73560,16 @@
           "title": "Comfortable Laminated Baby Bed",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:04.633Z"
+        },
+        {
+          "id": 3588,
+          "code": "3588",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-furniture/high-chair-for-your-kids-8ynzsSLrPuv2CzZWVzbwySJr.html",
+          "url_hash": "0e4886770642ac2db8d19d6fc7f3c3b5f9d872c854aab1d503d7d925cd3922ae",
+          "title": "High Chair For Your Kids",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:04.973Z"
         }
       ]
     }
