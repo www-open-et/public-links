@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4634,
+      "next_id": 4635,
       "links": [
         {
           "id": 1,
@@ -84020,6 +84020,16 @@
           "title": "የልጆች መማሪያ ወንበር እና ጠረቤዛ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:50.677Z"
+        },
+        {
+          "id": 4634,
+          "code": "4634",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-gear-and-safety/walker-four-mini-wheels-medical-walkerqing-yi-with-lateral-support-walker-31DK1bOvhXPsRMtQrbkp5mTc.html",
+          "url_hash": "ca61ad0e1583ab165298ea5ededdcf65bacb6ea789826602782172abe574d096",
+          "title": "Walker Four Mini Wheels Medical Walker輕易with Lateral Support Walker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:51.017Z"
         }
       ]
     }
