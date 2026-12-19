@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4791,
+      "next_id": 4792,
       "links": [
         {
           "id": 1,
@@ -85590,6 +85590,16 @@
           "title": "New Laptop HP Omen 15 16GB Intel Core i7 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:47.250Z"
+        },
+        {
+          "id": 4791,
+          "code": "4791",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-omnibook-x-flip-14-8gb-amd-ryzen-5-ssd-512gb-djP8O9ezM3Po3cxhXBWO2ipc.html",
+          "url_hash": "1f865a5e32cd470cd96c9e055888c7c5a03e2fa85c9f3ba1610bbd707f0eb4ee",
+          "title": "New Laptop HP OmniBook X Flip 14\" 8GB AMD Ryzen 5 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:47.576Z"
         }
       ]
     }
