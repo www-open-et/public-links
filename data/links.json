@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1908,
+      "next_id": 1909,
       "links": [
         {
           "id": 1,
@@ -56760,6 +56760,16 @@
           "title": "Mechanical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:36.310Z"
+        },
+        {
+          "id": 1908,
+          "code": "1908",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Tzk09541wt-protection-from-violence-programme-development-manager",
+          "url_hash": "8a183245c44b3a750527b839b7fca181fac51940d1836bfcf4934afb55c4c6ff",
+          "title": "Protection from Violence Programme Development Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:36.539Z"
         }
       ]
     }
