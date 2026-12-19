@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2849,
+      "next_id": 2850,
       "links": [
         {
           "id": 1,
@@ -66170,6 +66170,16 @@
           "title": "Junior Customer Service Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:28.602Z"
+        },
+        {
+          "id": 2849,
+          "code": "2849",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qBFPlieNfd-junior-electrician",
+          "url_hash": "0653164dd86c783a01e872626501a10716c049c9d57dcf345fb363f575ffd78e",
+          "title": "Junior Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:28.864Z"
         }
       ]
     }
