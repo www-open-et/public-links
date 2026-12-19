@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4992,
+      "next_id": 4993,
       "links": [
         {
           "id": 1,
@@ -87600,6 +87600,16 @@
           "title": "Shantui Wheel Loader 50% Bank",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:03.320Z"
+        },
+        {
+          "id": 4992,
+          "code": "4992",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/heavy-equipments-machinery/xcmg-wheel-loader-2026-bank50-6-5m-birr-7vumWUPUgTd5Llksw2by20QO.html",
+          "url_hash": "4a0f8497e508d843a2ece1d7297715482f7391da1d2de95c996ce85a2a3a9d78",
+          "title": "XCMG Wheel Loader 2026 (Bank50%)6.5m Birr",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:03.770Z"
         }
       ]
     }
