@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4406,
+      "next_id": 4407,
       "links": [
         {
           "id": 1,
@@ -81740,6 +81740,16 @@
           "title": "7 Days Nail Treatment – የጥፍር እንክብካቤ ዘይት 30ml",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:31.302Z"
+        },
+        {
+          "id": 4406,
+          "code": "4406",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/african-shea-butter-3uwjdwl0tpF6C8wIrky54jWd.html",
+          "url_hash": "ddce44dc1431b05e61b6c5d80572e1b6e04146ab09695f75fff5909490b91000",
+          "title": "African Shea Butter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:31.606Z"
         }
       ]
     }
