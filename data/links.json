@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7211,
+      "next_id": 7212,
       "links": [
         {
           "id": 1,
@@ -109790,6 +109790,16 @@
           "title": "Adidas American Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:08.506Z"
+        },
+        {
+          "id": 7211,
+          "code": "7211",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/shoes/air-jordan-1-shiner-unisex-mtPKIL8rT48vV8Y1BH6XVkqX.html",
+          "url_hash": "baebd2079e079a422544b0e21ebcdb10c4f370e8c48df6c55cf9c91443a6931e",
+          "title": "Air Jordan 1 Shiner Unisex",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:08.922Z"
         }
       ]
     }
