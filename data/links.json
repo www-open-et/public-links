@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 497,
+      "next_id": 498,
       "links": [
         {
           "id": 1,
@@ -42650,6 +42650,16 @@
           "title": "IT Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:52.744Z"
+        },
+        {
+          "id": 497,
+          "code": "0497",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/it-network-support-intern-425f4ca8",
+          "url_hash": "ad0b6fa89937d47399fd347da565320f7908acce365a847ffab0c5590c46c1b2",
+          "title": "IT & Network Support Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:52.892Z"
         }
       ]
     }
