@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4524,
+      "next_id": 4525,
       "links": [
         {
           "id": 1,
@@ -82920,6 +82920,16 @@
           "title": "New Toyota RAV4 TRD Off Road AWD 2024 Blue",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:10.402Z"
+        },
+        {
+          "id": 4524,
+          "code": "4524",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/nissan-juke-2016-xgMTL5m3zEkG81yObfPoGIZW.html",
+          "url_hash": "6d349eaf1a8c7010b3226f5c69cefbaf8675775742494846d0420f7462023988",
+          "title": "Nissan Juke 2016",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:10.717Z"
         }
       ]
     }
