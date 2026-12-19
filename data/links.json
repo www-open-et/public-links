@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6773,
+      "next_id": 6774,
       "links": [
         {
           "id": 1,
@@ -105410,6 +105410,16 @@
           "title": "ለገና ስጦታ(Christmas Gift) Abissina Parrots",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:53.602Z"
+        },
+        {
+          "id": 6773,
+          "code": "6773",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/birds/parrot-with-amazing-sound-520WZFgmR7rpm6XsNGJN49Ul.html",
+          "url_hash": "b9cd9ade520f025caa5af86271c46dbecbfd5110ebf53634240a902d2c13aa85",
+          "title": "Parrot With Amazing Sound",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:54.026Z"
         }
       ]
     }
