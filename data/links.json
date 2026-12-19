@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 845,
+      "next_id": 846,
       "links": [
         {
           "id": 1,
@@ -46130,6 +46130,16 @@
           "title": "Senior Mechanical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:54.181Z"
+        },
+        {
+          "id": 845,
+          "code": "0845",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2u0uGy83nA-professional-mechanical-engineer-supervisor",
+          "url_hash": "a2a70c34ce60bd28e2172dadd46ff71f4fbc1558d96ad35b184712827a00406b",
+          "title": "Professional Mechanical Engineer (Supervisor)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:54.362Z"
         }
       ]
     }
