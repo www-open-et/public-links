@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4277,
+      "next_id": 4278,
       "links": [
         {
           "id": 1,
@@ -80450,6 +80450,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:39.844Z"
+        },
+        {
+          "id": 4277,
+          "code": "4277",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bahir-dar/classes-and-courses/teaching-childrens-up-to-1-8-A5cvFQ7fNdtJZlIiQQVdBzl7.html",
+          "url_hash": "581c8123796f2a28f83d75f0f6c79b069c4b27940fe064ef65cfadbc2153c29f",
+          "title": "Teaching Children's Up to 1_8",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:40.209Z"
         }
       ]
     }
