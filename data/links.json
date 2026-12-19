@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1093,
+      "next_id": 1094,
       "links": [
         {
           "id": 1,
@@ -48610,6 +48610,16 @@
           "title": "Site Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:41.486Z"
+        },
+        {
+          "id": 1093,
+          "code": "1093",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8fQ2Wx5vPe-electrical-engineer",
+          "url_hash": "2dd54255ae9b02bee914a70628f664dfb34c15b21e3bed0d46f57a95eec6888a",
+          "title": "Electrical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:41.703Z"
         }
       ]
     }
