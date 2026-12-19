@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4598,
+      "next_id": 4599,
       "links": [
         {
           "id": 1,
@@ -83660,6 +83660,16 @@
           "title": "Bibcartoon Zipper Pocket Trousers Short Sleeve T-shirt 2 Pcs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:37.692Z"
+        },
+        {
+          "id": 4598,
+          "code": "4598",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-clothing/bole-bolbula-dlAW5JhtEB0O6uZ6WcOMMdLj.html",
+          "url_hash": "3607270ba3281498830bef671074ebb96ae2238cce7aac9d1b1de13f76bf1d9e",
+          "title": "Bole Bolbula",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:38.102Z"
         }
       ]
     }
