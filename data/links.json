@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1453,
+      "next_id": 1454,
       "links": [
         {
           "id": 1,
@@ -52210,6 +52210,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:54.080Z"
+        },
+        {
+          "id": 1453,
+          "code": "1453",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/HlKh9e0muL-junior-laboratory-technician",
+          "url_hash": "365018043d2c58d773c2fc912101dc3ed522d789230f2432b9670665ece6aa71",
+          "title": "Junior Laboratory Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:54.310Z"
         }
       ]
     }
