@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3265,
+      "next_id": 3266,
       "links": [
         {
           "id": 1,
@@ -70330,6 +70330,16 @@
           "title": "Registration Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:31.970Z"
+        },
+        {
+          "id": 3265,
+          "code": "3265",
+          "business": "yayehutmarket",
+          "url": "https://ethiotalent.com/job/jobdetails/389",
+          "url_hash": "e13426676b75102a224bede0b801fc22e2ddb772b8cd3b2a84bd23c0f55b9ed1",
+          "title": "Senior Health Economist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:32.207Z"
         }
       ]
     }
