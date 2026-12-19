@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 838,
+      "next_id": 839,
       "links": [
         {
           "id": 1,
@@ -46060,6 +46060,16 @@
           "title": "Senior Marketing and Communications Officer II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:52.889Z"
+        },
+        {
+          "id": 838,
+          "code": "0838",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2n7dBr9wH1-finance-supervisor",
+          "url_hash": "9e9d5259a0b434619dd7423d2f6f56935f13818b483b31683e551547e8509c50",
+          "title": "Finance supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:53.092Z"
         }
       ]
     }
