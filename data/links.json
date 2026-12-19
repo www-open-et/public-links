@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3363,
+      "next_id": 3364,
       "links": [
         {
           "id": 1,
@@ -71310,6 +71310,16 @@
           "title": "Resident Engineer / Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:59.173Z"
+        },
+        {
+          "id": 3363,
+          "code": "3363",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/NsX4ndx2R4kCzYXo7",
+          "url_hash": "0120fb8e3b20d00778a52089ef2d22712d6c69eac6386a9e035a5d80db0144b1",
+          "title": "Project Financing, Cost Planning & Controlling Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:59.438Z"
         }
       ]
     }
