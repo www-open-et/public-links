@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7133,
+      "next_id": 7134,
       "links": [
         {
           "id": 1,
@@ -109010,6 +109010,16 @@
           "title": "New OnePlus 13R 512 GB Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:33.134Z"
+        },
+        {
+          "id": 7133,
+          "code": "7133",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/mobile-phones/new-samsung-galaxy-a36-128-gb-jNnWqc5k3m811fPUG4EEvakW.html",
+          "url_hash": "4db958db882dcacaf79c5c170fc99fc133a69ac26eb5dcc9c617d36fce7b8f9a",
+          "title": "New Samsung Galaxy A36 128 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:33.536Z"
         }
       ]
     }
