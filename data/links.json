@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5142,
+      "next_id": 5143,
       "links": [
         {
           "id": 1,
@@ -89100,6 +89100,16 @@
           "title": "Media Frige",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:10.204Z"
+        },
+        {
+          "id": 5142,
+          "code": "5142",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/one-door-victory-frige-7DONb5YJ4T6xzKmRxm2ZcfqU.html",
+          "url_hash": "2b6ec8512d05d04e40e6acf1557dfd60fa9e99df64cdbef52355a6d4fdca03b9",
+          "title": "One Door Victory Frige",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:10.579Z"
         }
       ]
     }
