@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6189,
+      "next_id": 6190,
       "links": [
         {
           "id": 1,
@@ -99570,6 +99570,16 @@
           "title": "Teddy Sound System Rental /ቴዲ ስፒከር ኪራይ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:26.386Z"
+        },
+        {
+          "id": 6189,
+          "code": "6189",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/rental-services/toyota-corolla-1Ba1Phd5afq9oTByDetj6qsO.html",
+          "url_hash": "a69314e09fa7dc41071468279db66731451c533c6692c9de4878914560b4e6a7",
+          "title": "Toyota Corolla",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:26.816Z"
         }
       ]
     }
