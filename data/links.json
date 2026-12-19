@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2418,
+      "next_id": 2419,
       "links": [
         {
           "id": 1,
@@ -61860,6 +61860,16 @@
           "title": "WASH Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:39.406Z"
+        },
+        {
+          "id": 2418,
+          "code": "2418",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/gOyfp6IgZM-sales-representative",
+          "url_hash": "c1c3a336a09b7b84766ee6d0a143df5aa0b7ca736ff0851a9eab6add3775c54a",
+          "title": "Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:39.676Z"
         }
       ]
     }
