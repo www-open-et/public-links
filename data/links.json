@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 198,
+      "next_id": 199,
       "links": [
         {
           "id": 1,
@@ -39660,6 +39660,16 @@
           "title": "HIV Services Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:02.106Z"
+        },
+        {
+          "id": 198,
+          "code": "0198",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf-1hiVtSYp4NAQk_EE1Z7UUJS-fs_63ZRbI4H-qUM15h1CWA/viewform",
+          "url_hash": "45855ed2869613154244e784fe63287b1a67af0aa334732d07c5922d801af91c",
+          "title": "Auto-Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:02.261Z"
         }
       ]
     }
