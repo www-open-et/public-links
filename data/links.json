@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3389,
+      "next_id": 3390,
       "links": [
         {
           "id": 1,
@@ -71570,6 +71570,16 @@
           "title": "213+ Job Vacancies in Sales, Human Resources, Coffee and Automotive Fields",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:06.594Z"
+        },
+        {
+          "id": 3389,
+          "code": "3389",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/ZZU5TweTSPn5kZoWA",
+          "url_hash": "10b6eda9ea18087646eaffa20f56a1de75840573726c17d8396d722959ad0a95",
+          "title": "Senior Electrical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:06.852Z"
         }
       ]
     }
