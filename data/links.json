@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4427,
+      "next_id": 4428,
       "links": [
         {
           "id": 1,
@@ -81950,6 +81950,16 @@
           "title": "Palmer's Cocoa Butter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:38.155Z"
+        },
+        {
+          "id": 4427,
+          "code": "4427",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/palmers-cocoa-butter-formula-daily-skin-body-lotion-AWnQurdKFPxnv2OARv9AkkHQ.html",
+          "url_hash": "cf785e55065c3ce533b71fe01682b407755dbc845b893132cca8ea5d3be29c2a",
+          "title": "Palmer's Cocoa Butter Formula Daily Skin Body Lotion",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:38.471Z"
         }
       ]
     }
