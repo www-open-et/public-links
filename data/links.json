@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6495,
+      "next_id": 6496,
       "links": [
         {
           "id": 1,
@@ -102630,6 +102630,16 @@
           "title": "Beats Solo Pro Anc High Quality Headset",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:42.126Z"
+        },
+        {
+          "id": 6495,
+          "code": "6495",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/headphones/beats-studio-pro-quality-headset-oCZkZUCzLCfTNHSdVdCDPNL3.html",
+          "url_hash": "4b887b2b0eb3cef93953110d8601767ba415ca04cbbd5e92a1d745200663a769",
+          "title": "Beats Studio Pro Quality Headset",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:42.612Z"
         }
       ]
     }
