@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4367,
+      "next_id": 4368,
       "links": [
         {
           "id": 1,
@@ -81350,6 +81350,16 @@
           "title": "Multi-Functional Kids Smart Phone",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:17.743Z"
+        },
+        {
+          "id": 4367,
+          "code": "4367",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/babies-and-kids-accessories/princess-lunch-box-2CIFAtSByC0AW1UGMwyPvLui.html",
+          "url_hash": "219669db04106ab5a6a0e8490edaadd61a198488ea22294e392f6044a58ec790",
+          "title": "Princess Lunch Box",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:18.060Z"
         }
       ]
     }
