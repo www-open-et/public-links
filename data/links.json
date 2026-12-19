@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3096,
+      "next_id": 3097,
       "links": [
         {
           "id": 1,
@@ -68640,6 +68640,16 @@
           "title": "Admin and Finance Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:36.982Z"
+        },
+        {
+          "id": 3096,
+          "code": "3096",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wBbN7GG99J-project-driver-jinka",
+          "url_hash": "0c1b563f0a15b530e0d95c5436774cd39e1d5ff74861dc16c76717178ff9e17b",
+          "title": "Project Driver (Jinka)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:37.205Z"
         }
       ]
     }
