@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4075,
+      "next_id": 4076,
       "links": [
         {
           "id": 1,
@@ -78430,6 +78430,16 @@
           "title": "Smart and Modern Shoe Rack",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:33.868Z"
+        },
+        {
+          "id": 4075,
+          "code": "4075",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/furniture/smart-cupboard-nEXcooKUCh7Hl96KyARdiXvI.html",
+          "url_hash": "c37fe0edcfd8791879c4210167d8f4e921c0fe66632aa64f36883c6a3578fa42",
+          "title": "Smart Cupboard",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:34.162Z"
         }
       ]
     }
