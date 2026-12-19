@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6509,
+      "next_id": 6510,
       "links": [
         {
           "id": 1,
@@ -102770,6 +102770,16 @@
           "title": "Used Saga Jackhammer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:48.193Z"
+        },
+        {
+          "id": 6509,
+          "code": "6509",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/heavy-equipments-machinery/xcmg-xe-380-excavator-n1tpPWrMUTP1LvG9Ry5qgVOM.html",
+          "url_hash": "f1ed5d76c330a7bedb220e9eada9abc285ba974c5c8dfeec67e8f913fb99ffbc",
+          "title": "XCMG Xe 380 Excavator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:48.677Z"
         }
       ]
     }
