@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3159,
+      "next_id": 3160,
       "links": [
         {
           "id": 1,
@@ -69270,6 +69270,16 @@
           "title": "Store Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:54.542Z"
+        },
+        {
+          "id": 3159,
+          "code": "3159",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xaECwy2e7t-customs-clearance-site-managers",
+          "url_hash": "89b3dc58e46d3168ed04f8472af82f091104f23d0e740110bc926347f85c9b28",
+          "title": "Customs Clearance Site Managers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:54.801Z"
         }
       ]
     }
