@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1741,
+      "next_id": 1742,
       "links": [
         {
           "id": 1,
@@ -55090,6 +55090,16 @@
           "title": "Executive Assistance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:59.901Z"
+        },
+        {
+          "id": 1741,
+          "code": "1741",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/PDb0zJi7Pl-call-for-consultancy-proposals-development-of-a-practical-peacebuilding-training-manual-and-afaan-oromoo-pocket-toolkit",
+          "url_hash": "ee06136a8b4c7473bedd3ee9696cdd42615a296d5c1ac7f71eaf72a4390d308d",
+          "title": "CALL FOR CONSULTANCY PROPOSALS Development of a Practical Peacebuilding Training Manual and Afaan Or",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:00.103Z"
         }
       ]
     }
