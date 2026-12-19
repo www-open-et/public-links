@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3889,
+      "next_id": 3890,
       "links": [
         {
           "id": 1,
@@ -76570,6 +76570,16 @@
           "title": "የከራይ መጋዘን ቃሊቲ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:36.338Z"
+        },
+        {
+          "id": 3889,
+          "code": "3889",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/commercial-property-for-rent/yamikaraaye-biro-aa-qaaliti-akabaabi-s5Z3cqsnsRyzoZOl2Mh5owV.html",
+          "url_hash": "3134bc36de054e95d4c92dfea2dd258ec7b2fb00d2b19ce72d0cff62f9941b16",
+          "title": "የሚከራይ ቢሮ አአ ቃሊቲ አከባቢ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:36.617Z"
         }
       ]
     }
