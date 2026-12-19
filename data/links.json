@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 793,
+      "next_id": 794,
       "links": [
         {
           "id": 1,
@@ -45610,6 +45610,16 @@
           "title": "Senior Accountant (Cost Accounting)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:44.538Z"
+        },
+        {
+          "id": 793,
+          "code": "0793",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/1jFWAvOTV7-cluster-coordinator",
+          "url_hash": "8126d10aad97ae9d0898a59afb81e2c20e8bff1146787b8a7340c5e6531f42ec",
+          "title": "Cluster Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:44.714Z"
         }
       ]
     }
