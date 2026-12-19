@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7316,
+      "next_id": 7317,
       "links": [
         {
           "id": 1,
@@ -110840,6 +110840,16 @@
           "title": "Dumptruck. 5m Bank Loan",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:57.003Z"
+        },
+        {
+          "id": 7316,
+          "code": "7316",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/howo-sinotruk-2021-red-C7tBiCJg0Mr54CAlJA6W1d6M.html",
+          "url_hash": "9584378833496efd72e9bffe91909f4c55d2a29f03f54908c522c1bd7975220b",
+          "title": "HOWO Sinotruk 2021 Red",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:57.463Z"
         }
       ]
     }
