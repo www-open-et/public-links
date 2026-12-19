@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1635,
+      "next_id": 1636,
       "links": [
         {
           "id": 1,
@@ -54030,6 +54030,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:37.292Z"
+        },
+        {
+          "id": 1635,
+          "code": "1635",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MEOFd4dfnX-import-documentation-expert",
+          "url_hash": "05471d47982e3ed2a4e2cfef2afc0b3779b80d4d3429c6322ef36b994712d2b5",
+          "title": "Import Documentation Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:37.517Z"
         }
       ]
     }
