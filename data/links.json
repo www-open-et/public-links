@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6477,
+      "next_id": 6478,
       "links": [
         {
           "id": 1,
@@ -102450,6 +102450,16 @@
           "title": "Truelove ትሩ ላቭ ብርድ ልብስ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:33.671Z"
+        },
+        {
+          "id": 6477,
+          "code": "6477",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/decor-accessories/wall-clock-metal-3uxmhfPqX8BbxePXOGw59wMM.html",
+          "url_hash": "777aa2c54f9e28a3173e659b73aed7de68826059a012b5ed43c02c311953d324",
+          "title": "Wall Clock (Metal)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:34.174Z"
         }
       ]
     }
