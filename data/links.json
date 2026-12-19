@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4955,
+      "next_id": 4956,
       "links": [
         {
           "id": 1,
@@ -87230,6 +87230,16 @@
           "title": "JBL Tour Pro 2 True Wireless Earbuds With Smart Charging Case",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:48.981Z"
+        },
+        {
+          "id": 4955,
+          "code": "4955",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/kotion-each-g9000-pro-wired-gaming-headset-box-blue-accent-mEIbQZTTqlQGPhmsG9wJMtcB.html",
+          "url_hash": "3447fcb7d3078730c4e9573a75a883f0e7632ed1e0835f949de342d1c138e1b3",
+          "title": "Kotion Each G9000 Pro Wired Gaming Headset Box – Blue Accent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:49.397Z"
         }
       ]
     }
