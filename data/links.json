@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7328,
+      "next_id": 7329,
       "links": [
         {
           "id": 1,
@@ -110960,6 +110960,16 @@
           "title": "Sinotruk 2024 Red",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:02.487Z"
+        },
+        {
+          "id": 7328,
+          "code": "7328",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/tesabi-na-sponda-k7fbQa5I3JoN71Oc5TNyc2rf.html",
+          "url_hash": "6a17f5435f0e6a4977058c976f7241dd6ca11958927ef47e802a5506e7aa73b6",
+          "title": "Tesabi. Na Sponda",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:02.946Z"
         }
       ]
     }
