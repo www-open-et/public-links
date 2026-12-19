@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1073,
+      "next_id": 1074,
       "links": [
         {
           "id": 1,
@@ -48410,6 +48410,16 @@
           "title": "Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:37.637Z"
+        },
+        {
+          "id": 1073,
+          "code": "1073",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/89YbbPZhEz-admin-assistant-project-zero",
+          "url_hash": "b7f7c36d3b3f08de1507515208bdbcb8e1423653aa5eb6dcf55860c0a26b1d60",
+          "title": "Admin Assistant – Project Zero",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:37.858Z"
         }
       ]
     }
