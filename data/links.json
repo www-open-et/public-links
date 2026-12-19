@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4001,
+      "next_id": 4002,
       "links": [
         {
           "id": 1,
@@ -77690,6 +77690,16 @@
           "title": "Concrete Mixer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:10.356Z"
+        },
+        {
+          "id": 4001,
+          "code": "4001",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/building-materials/hdp-water-pipe-8FJ4Zqf1UGgopOpVVkQBB2A2.html",
+          "url_hash": "d5cf4fe424f7310b8234ea08a1d22de07d5714404b36ab8feefe9e4eba9f5817",
+          "title": "Hdp Water Pipe",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:10.648Z"
         }
       ]
     }
