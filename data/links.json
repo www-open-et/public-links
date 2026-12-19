@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5524,
+      "next_id": 5525,
       "links": [
         {
           "id": 1,
@@ -92920,6 +92920,16 @@
           "title": "Camera Tripod Mic Light Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:40.445Z"
+        },
+        {
+          "id": 5524,
+          "code": "5524",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/dji-min-2-drone-renting-doYOF82dVoUFLi6tc56Qu9dX.html",
+          "url_hash": "01d4c1ab857f46675abb3c731559e2d61a592799144dbdfb93e74c7eb3633a32",
+          "title": "Dji Min 2 Drone Renting",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:40.973Z"
         }
       ]
     }
