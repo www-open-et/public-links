@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2288,
+      "next_id": 2289,
       "links": [
         {
           "id": 1,
@@ -60560,6 +60560,16 @@
           "title": "Amharic Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:07.009Z"
+        },
+        {
+          "id": 2288,
+          "code": "2288",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/dFntivtQkt-web-design-and-development-ict",
+          "url_hash": "f659b099d69051996d82a46ed724e1d281e3655869f7aad0ad7f10aa843fc5f8",
+          "title": "Web design and Development, ICT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:07.235Z"
         }
       ]
     }
