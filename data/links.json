@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1933,
+      "next_id": 1934,
       "links": [
         {
           "id": 1,
@@ -57010,6 +57010,16 @@
           "title": "Assistant Veterinarian",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:41.937Z"
+        },
+        {
+          "id": 1933,
+          "code": "1933",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UfBeadNtW3-senior-welder",
+          "url_hash": "7ccb6cf49c2e3405c118e4a857f6a1934875adcf84bbd2cfb56f9e3b95a756f6",
+          "title": "Senior Welder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:42.115Z"
         }
       ]
     }
