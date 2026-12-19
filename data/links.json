@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4347,
+      "next_id": 4348,
       "links": [
         {
           "id": 1,
@@ -81150,6 +81150,16 @@
           "title": "Translation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:11.297Z"
+        },
+        {
+          "id": 4347,
+          "code": "4347",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/advertising-and-marketing-jobs/asetadaadaarinaa-sheyaache-baalamuyaa-tQLl0QWHLFnCHNn0v5qvnW7E.html",
+          "url_hash": "ed7a3a39e4abe6c367bc881bb623e5addab0c90e4388e75b8513428bb3500148",
+          "title": "አስተዳዳሪና ሽያጭ ባለሙያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:11.584Z"
         }
       ]
     }
