@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3625,
+      "next_id": 3626,
       "links": [
         {
           "id": 1,
@@ -73930,6 +73930,16 @@
           "title": "1million Perfume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:15.750Z"
+        },
+        {
+          "id": 3625,
+          "code": "3625",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/belu-vision-perfume-xgAAGyUgyuXQ4FZaNWIqcbT1.html",
+          "url_hash": "a359953eec4feb2d57dab3f118854632098ff47efd4421c30f29809311fa31e4",
+          "title": "Belu Vision Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:16.104Z"
         }
       ]
     }
