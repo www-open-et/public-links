@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6408,
+      "next_id": 6409,
       "links": [
         {
           "id": 1,
@@ -101760,6 +101760,16 @@
           "title": "ያሆ የአራስ ቤት ስጦታ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:03.210Z"
+        },
+        {
+          "id": 6408,
+          "code": "6408",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/bags/gym-bag-medium-size-kBFHZxsXl7e0DPGmF7JCjH8R.html",
+          "url_hash": "1eb783b3a349b342d1626cb847279858693bc7028c1cfb7d96e58de9f9747bdf",
+          "title": "Gym Bag Medium Size",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:03.610Z"
         }
       ]
     }
