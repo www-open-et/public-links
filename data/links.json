@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4179,
+      "next_id": 4180,
       "links": [
         {
           "id": 1,
@@ -79470,6 +79470,16 @@
           "title": "Hilander Shebeko Pump 2hp",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:07.240Z"
+        },
+        {
+          "id": 4179,
+          "code": "4179",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/plumbing-and-water-supply/labiyajo-pump-uciUYtV6CYt1K57bsVqRYLbM.html",
+          "url_hash": "5df80a0b4c4957f8644a1e78549ef809f6be0de0a92e05be78dad37b9fbfcf7d",
+          "title": "Labiyajo Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:07.532Z"
         }
       ]
     }
