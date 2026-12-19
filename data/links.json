@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6741,
+      "next_id": 6742,
       "links": [
         {
           "id": 1,
@@ -105090,6 +105090,16 @@
           "title": "Curious Baby Hip Seat Carrier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:39.415Z"
+        },
+        {
+          "id": 6741,
+          "code": "6741",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/babies-and-kids-accessories/head-support-cushion-8gb4P140UvwNF3LNfG3msnRX.html",
+          "url_hash": "0f0e50fc2846b37373e3217cf82f65e2bcc59f20098bf4f887113c125c0ce6ab",
+          "title": "Head Support Cushion",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:39.919Z"
         }
       ]
     }
