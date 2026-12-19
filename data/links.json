@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3704,
+      "next_id": 3705,
       "links": [
         {
           "id": 1,
@@ -74720,6 +74720,16 @@
           "title": "Orbit Refrigerator 365l – Strong Cooling, Spacious Reliable!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:40.815Z"
+        },
+        {
+          "id": 3704,
+          "code": "3704",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-appliances/saachi-mini-oven-bake-grill-toast-8ZahY8dsHLubSQH1A0O1GkI0.html",
+          "url_hash": "d662421a518aafa1f7667be72cdfaf5ccb5e3d8322362447ccf35fcb78caa0cb",
+          "title": "Saachi Mini Oven – Bake, Grill Toast",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:41.101Z"
         }
       ]
     }
