@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4514,
+      "next_id": 4515,
       "links": [
         {
           "id": 1,
@@ -82820,6 +82820,16 @@
           "title": "Ford Ranger 2001 Gray",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:07.083Z"
+        },
+        {
+          "id": 4514,
+          "code": "4514",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/hyundai-creta-2024-gn4lmPFBHtaKav7WNXaPNKOt.html",
+          "url_hash": "49e1f36640ced85259dcb2dff10cae25808feec99e614018b4a7ad648be7addc",
+          "title": "Hyundai Creta 2024",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:07.380Z"
         }
       ]
     }
