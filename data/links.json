@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7,
+      "next_id": 8,
       "links": [
         {
           "id": 1,
@@ -37750,6 +37750,16 @@
           "title": "TERMS OF REFERENCE (ToR)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:32.976Z"
+        },
+        {
+          "id": 7,
+          "code": "0007",
+          "business": "yayehutmarket",
+          "url": "http://oas.reachet.org.et/job-application?uuid=3ad289d9-7150-46a5-b4d0-cfb86e14010b",
+          "url_hash": "923acbc1a7c975d4383345d15d2a43095a006418aea14e2f84f0fb8d4b796915",
+          "title": "Urban TB Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:33.097Z"
         }
       ]
     }
