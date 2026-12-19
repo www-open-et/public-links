@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6212,
+      "next_id": 6213,
       "links": [
         {
           "id": 1,
@@ -99800,6 +99800,16 @@
           "title": "BSC Civil Engineer | Home Tutor | Quran Tutor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:36.453Z"
+        },
+        {
+          "id": 6212,
+          "code": "6212",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/teaching-cvs/teaching-cv-xDEdSihgIJ7f3DGNcJ8mb8PI.html",
+          "url_hash": "f147e736696c13108732a7348c083b82ae1c3407ea241a8c254c06d2e36e82b4",
+          "title": "Teaching CV",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:36.867Z"
         }
       ]
     }
