@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5857,
+      "next_id": 5858,
       "links": [
         {
           "id": 1,
@@ -96250,6 +96250,16 @@
           "title": "Kemi Profetional Hair Cliper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:06.925Z"
+        },
+        {
+          "id": 5857,
+          "code": "5857",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/liposoluble-hair-removal-wax-banana-dUAEaWiThRnEBGbMoUWwB4IR.html",
+          "url_hash": "feb60851be1a9931e7593802d782f9d67eec04e52f650b39d822ce7acb1a9119",
+          "title": "Liposoluble Hair Removal Wax (Banana)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:07.254Z"
         }
       ]
     }
