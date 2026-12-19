@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6025,
+      "next_id": 6026,
       "links": [
         {
           "id": 1,
@@ -97930,6 +97930,16 @@
           "title": "I Want Music",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:16.921Z"
+        },
+        {
+          "id": 6025,
+          "code": "6025",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/illubabor/accounting-and-finance-cvs/sgni-regasa-65wGITqSrUA4BIKv4pmYWO9P.html",
+          "url_hash": "2995edeaeee923ecca783a545485cb7ae4773346d0d107cc1a2a2ab5331909d0",
+          "title": "Sgni Regasa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:17.290Z"
         }
       ]
     }
