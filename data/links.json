@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7519,
+      "next_id": 7520,
       "links": [
         {
           "id": 1,
@@ -112870,6 +112870,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:33.622Z"
+        },
+        {
+          "id": 7519,
+          "code": "7519",
+          "business": "yayehutmarket",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Gazgibla-Ethiopia/Child-Protection-and-Gender-Based-Violence-Officer_JR54684",
+          "url_hash": "a5fdf7f314ce3eedf9df3050b4b367ce8434495ba27feac099d267a0e5166dc5",
+          "title": "Child Protection and Gender Based Violence Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:34.166Z"
         }
       ]
     }
