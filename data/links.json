@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 572,
+      "next_id": 573,
       "links": [
         {
           "id": 1,
@@ -43400,6 +43400,16 @@
           "title": "Operations Manager-Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:05.628Z"
+        },
+        {
+          "id": 572,
+          "code": "0572",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/operations-manager-open-to-tier-0-1-2-applicants-83be4bcc",
+          "url_hash": "67eb41b11b293a23c65d72907c3a417891b54d51cfa26d9465e70aed537564dc",
+          "title": "Operations Manager [Open to Tier 0, 1 & 2 applicants]",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:05.808Z"
         }
       ]
     }
