@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7024,
+      "next_id": 7025,
       "links": [
         {
           "id": 1,
@@ -107920,6 +107920,16 @@
           "title": "Home Heater",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:45.521Z"
+        },
+        {
+          "id": 7024,
+          "code": "7024",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/home-standing-fan-mtrMvk140rFKUvkRSYGQv8d5.html",
+          "url_hash": "492dc97fd2eada0546cb354beebda78c63c52581f429a7f9a4faa69509d72fe9",
+          "title": "Home Standing Fan",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:45.944Z"
         }
       ]
     }
