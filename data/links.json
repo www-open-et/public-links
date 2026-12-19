@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1450,
+      "next_id": 1451,
       "links": [
         {
           "id": 1,
@@ -52180,6 +52180,16 @@
           "title": "Senior Accountant & Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:53.382Z"
+        },
+        {
+          "id": 1450,
+          "code": "1450",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/HhvOI5e04Q-project-officer-smart-agriculture",
+          "url_hash": "ed33f6ea547c242b6f39fc2ac7814a7b2ac070328fb048fc6564e4a6252df71e",
+          "title": "Project Officer – Smart Agriculture",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:53.629Z"
         }
       ]
     }
