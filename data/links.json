@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1589,
+      "next_id": 1590,
       "links": [
         {
           "id": 1,
@@ -53570,6 +53570,16 @@
           "title": "Sales and Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:27.578Z"
+        },
+        {
+          "id": 1589,
+          "code": "1589",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/L5iXlbDFve-junior-finance-officer",
+          "url_hash": "fa9b9ff6c2e812987819a86799b22154fb8a565fd940c1e2887a238fea13ab3d",
+          "title": "Junior Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:27.807Z"
         }
       ]
     }
