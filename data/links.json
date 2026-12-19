@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1807,
+      "next_id": 1808,
       "links": [
         {
           "id": 1,
@@ -55750,6 +55750,16 @@
           "title": "Project Technical Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:14.348Z"
+        },
+        {
+          "id": 1807,
+          "code": "1807",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/RLOrWoXydg-deputy-executive-director-program-manager",
+          "url_hash": "11391d5b6f32cb4f80b695b9dae6bf4b7da60b4409f3f86c5e4959795a26912c",
+          "title": "Deputy Executive Director / Program Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:14.583Z"
         }
       ]
     }
