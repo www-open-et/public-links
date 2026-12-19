@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 603,
+      "next_id": 604,
       "links": [
         {
           "id": 1,
@@ -43710,6 +43710,16 @@
           "title": "Project Associate & Digital Publisher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:10.740Z"
+        },
+        {
+          "id": 603,
+          "code": "0603",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/project-casher-fc875f88",
+          "url_hash": "e61d46b5592ef6a4a2ec81cee466643c49a4806f40a1b8c18e6c44a3724e8a83",
+          "title": "Project Casher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:10.924Z"
         }
       ]
     }
