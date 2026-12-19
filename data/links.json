@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4401,
+      "next_id": 4402,
       "links": [
         {
           "id": 1,
@@ -81690,6 +81690,16 @@
           "title": "የላፕቶፕ እና ዶክመት መያዣ ቦርሳ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:29.607Z"
+        },
+        {
+          "id": 4401,
+          "code": "4401",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/yaseete-brand-bags-dvKLHKJZO8wlRZqGTV87Nvev.html",
+          "url_hash": "067cbd6089a91bc60b65ada5096c0d75d9dfae7d40bfe23b1141e1a05d06c3df",
+          "title": "የሴት Brand Bags",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:29.973Z"
         }
       ]
     }
