@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7271,
+      "next_id": 7272,
       "links": [
         {
           "id": 1,
@@ -110390,6 +110390,16 @@
           "title": "Electronics",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:35.978Z"
+        },
+        {
+          "id": 7271,
+          "code": "7271",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/technology-cvs/video-editor-for-tiktok-and-youtube-tKqTyt3mMxMRJ4eesYW5pMHs.html",
+          "url_hash": "0a7d8bdc2e81dcf1f1b1e880b48725508e9996cb6b38596d281d108bee370c8d",
+          "title": "Video Editor for Tiktok and Youtube",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:36.443Z"
         }
       ]
     }
