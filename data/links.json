@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6708,
+      "next_id": 6709,
       "links": [
         {
           "id": 1,
@@ -104760,6 +104760,16 @@
           "title": "The Anker Fast Charging Power Bank",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:24.909Z"
+        },
+        {
+          "id": 6708,
+          "code": "6708",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/accessories-and-supplies-for-electronics/video-making-kit-855a2xrnSSBY9trtxLA988Ha.html",
+          "url_hash": "8f89d17127640788c2ac984aea2ba1e1872cc767eb70ec995cbd76ae153b930c",
+          "title": "Video - Making Kit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:25.258Z"
         }
       ]
     }
