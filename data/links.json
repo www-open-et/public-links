@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7069,
+      "next_id": 7070,
       "links": [
         {
           "id": 1,
@@ -108370,6 +108370,16 @@
           "title": "Sonifer Waffle Maker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:05.660Z"
+        },
+        {
+          "id": 7069,
+          "code": "7069",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-and-dining/stainless-steel-mugs-uLfnNMp18ZDk4QVWzaAiNDjK.html",
+          "url_hash": "700532c58432b3b116372c60e32cc5ec2a4a931ddd047cb3ba1435e9b752f9d5",
+          "title": "Stainless Steel Mugs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:06.105Z"
         }
       ]
     }
