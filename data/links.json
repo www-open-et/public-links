@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6557,
+      "next_id": 6558,
       "links": [
         {
           "id": 1,
@@ -103250,6 +103250,16 @@
           "title": "ጥራት ያለው የጥሪ ደወል (Call Bell) በሽያጭ ላይ!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:08.731Z"
+        },
+        {
+          "id": 6557,
+          "code": "6557",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/kitchen-appliances/87-l-refrigerator-with-free-delivery-BJ2J8R1bX0YRisch77Uj7zWx.html",
+          "url_hash": "54cab19351b8ea8a5809c36adb9076d719c5572e4d8e364eaad04ba50865217f",
+          "title": "87 L Refrigerator With Free Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:09.190Z"
         }
       ]
     }
