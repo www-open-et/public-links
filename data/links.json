@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4525,
+      "next_id": 4526,
       "links": [
         {
           "id": 1,
@@ -82930,6 +82930,16 @@
           "title": "Nissan Juke 2016",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:10.717Z"
+        },
+        {
+          "id": 4525,
+          "code": "4525",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/nissan-sunny-2011-silver-uX2ZH4p2CqW35oWnwAKp2rks.html",
+          "url_hash": "26851e14eb74638d98d38e0483e0496358338344f3dde933c98521a229043643",
+          "title": "Nissan Sunny 2011 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:11.012Z"
         }
       ]
     }
