@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6420,
+      "next_id": 6421,
       "links": [
         {
           "id": 1,
@@ -101880,6 +101880,16 @@
           "title": "ጂብሰም ቦርድ Gypsum Board",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:08.689Z"
+        },
+        {
+          "id": 6420,
+          "code": "6420",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/camping-gear/spool-of-toughlon-camou-extra-super-nylon-3mjL81YG1yoheR25AGQexx36.html",
+          "url_hash": "57075a81dae1a38fabc388d9fa3c6071912cb4bc53a0f41aab51a88ded4e1c9d",
+          "title": "Spool Of Toughlon Camou Extra Super Nylon",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:09.192Z"
         }
       ]
     }
