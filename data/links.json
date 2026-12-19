@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4429,
+      "next_id": 4430,
       "links": [
         {
           "id": 1,
@@ -81970,6 +81970,16 @@
           "title": "Pure Shea Beater",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:38.803Z"
+        },
+        {
+          "id": 4429,
+          "code": "4429",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/silicone-scar-gel-scar-care-gel-30g-bpLuKHHSJ8fIrlJDy7GwVJKS.html",
+          "url_hash": "b3e9b43f6044057d4cf18c6ced8a71176669025cff8234489275bd51bd2a864d",
+          "title": "Silicone Scar Gel – Scar Care Gel (30g)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:39.112Z"
         }
       ]
     }
