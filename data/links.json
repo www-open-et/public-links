@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7556,
+      "next_id": 7557,
       "links": [
         {
           "id": 1,
@@ -113240,6 +113240,16 @@
           "title": "Advisor for Regional Government Cooperation, Community-based MHPSS and Peacebuilding",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:52.178Z"
+        },
+        {
+          "id": 7556,
+          "code": "7556",
+          "business": "yayehutmarket",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/?job=internship-120-2026-465802a48d2a",
+          "url_hash": "fc5ca38e0698a19ea15f947c9ad72ceea3592b10951b5fdf33115e5342b4206f",
+          "title": "Internship 133/2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:52.669Z"
         }
       ]
     }
