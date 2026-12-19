@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6303,
+      "next_id": 6304,
       "links": [
         {
           "id": 1,
@@ -100710,6 +100710,16 @@
           "title": "Kumsatin to Free Delivery Addiss",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:15.509Z"
+        },
+        {
+          "id": 6303,
+          "code": "6303",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/garden/thelaa-umbrella-db8HWNTbPSV1rYTKXlyqv24Y.html",
+          "url_hash": "bbbe81b81b3ab0f5d901ad84011d81cc1facf12bb1fc54402b64efddc2aa82a2",
+          "title": "ጥላ Umbrella",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:15.929Z"
         }
       ]
     }
