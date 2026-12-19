@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5346,
+      "next_id": 5347,
       "links": [
         {
           "id": 1,
@@ -91140,6 +91140,16 @@
           "title": "ካሳንችስ ዋና አስፓልት ላይ በካሬ 115 ሺ ብር ሆቴል ስታንዳርድ አፓርትመንት ከባለ 1 መኝታ- ባለ 3 መኝታ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:29.265Z"
+        },
+        {
+          "id": 5346,
+          "code": "5346",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/kazanchis-yamiganyu-kaaretaacawe-yaalaqalaacawe-ejege-zamanaawinaa-baala-mulu-magalegayaa-yaqenethote-apaaretaamaawoce-5K4LJLwpl3Ddnj5QzlA74pXd.html",
+          "url_hash": "aace306d0b9c92c6f6cf92e67748f736640ec8251d9f32d7f5aad5a327f07392",
+          "title": "Kazanchis) የሚገኙ፣ ካርታቸው ያለቀላቸው እጅግ ዘመናዊና ባለ ሙሉ መገልገያ የቅንጦት አፓርታማዎች",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:29.718Z"
         }
       ]
     }
