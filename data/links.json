@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5963,
+      "next_id": 5964,
       "links": [
         {
           "id": 1,
@@ -97310,6 +97310,16 @@
           "title": "Online Work",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:50.856Z"
+        },
+        {
+          "id": 5963,
+          "code": "5963",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/east-welega/sales-and-telemarketing-cvs/telemarketing-z55doGOriaVrs2riKS91pN6u.html",
+          "url_hash": "3d272ba33e48b5b8087c984f35264af41a30944815fe08ff87fed496ed9be909",
+          "title": "Telemarketing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:51.280Z"
         }
       ]
     }
