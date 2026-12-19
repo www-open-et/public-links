@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 98,
+      "next_id": 99,
       "links": [
         {
           "id": 1,
@@ -38660,6 +38660,16 @@
           "title": "FCSP Officer, Gender and Social Norm",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:45.981Z"
+        },
+        {
+          "id": 98,
+          "code": "0098",
+          "business": "yayehutmarket",
+          "url": "https://careers-sos-kd.icims.com/jobs/3294/project-casher/job",
+          "url_hash": "f3e3f370d3da80a7ab388b5daa24ca31eb23ce39f204c36a53273cfbad7990fc",
+          "title": "Project Casher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:46.145Z"
         }
       ]
     }
