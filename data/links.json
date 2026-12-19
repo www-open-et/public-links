@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7168,
+      "next_id": 7169,
       "links": [
         {
           "id": 1,
@@ -109360,6 +109360,16 @@
           "title": "Proposal, Research and Business Plan and Data Entry Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:48.648Z"
+        },
+        {
+          "id": 7168,
+          "code": "7168",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/part-time-and-weekend-cvs/online-assistant-C6HnC7GH1hNw80J2S00nPKE7.html",
+          "url_hash": "e812d1b662b3ff73c0b253fb6209cd7b437fd5f7c1a5f32934b642fbe7c6fee5",
+          "title": "Online Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:49.063Z"
         }
       ]
     }
