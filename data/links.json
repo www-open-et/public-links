@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3047,
+      "next_id": 3048,
       "links": [
         {
           "id": 1,
@@ -68150,6 +68150,16 @@
           "title": "Business Development Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:23.280Z"
+        },
+        {
+          "id": 3047,
+          "code": "3047",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vFaxxWefJM-senior-sanitary-engineer",
+          "url_hash": "06f81b0153c454cfeac6f38e474799375a5a6625489073a80ec764ebc909bcf0",
+          "title": "Senior Sanitary Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:23.579Z"
         }
       ]
     }
