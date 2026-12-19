@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2863,
+      "next_id": 2864,
       "links": [
         {
           "id": 1,
@@ -66310,6 +66310,16 @@
           "title": "3D Printing and Orthotic professional",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:32.654Z"
+        },
+        {
+          "id": 2863,
+          "code": "2863",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qZT9bndeK0-internal-auditor",
+          "url_hash": "1a198ccf783bd0a2fcf53d8087eff115628973fea773d450ef64f42b4dad6adb",
+          "title": "Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:32.945Z"
         }
       ]
     }
