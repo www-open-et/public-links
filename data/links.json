@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2573,
+      "next_id": 2574,
       "links": [
         {
           "id": 1,
@@ -63410,6 +63410,16 @@
           "title": "Retail and Credit Officer (Temenos T24/Transact, Techno-Functional)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:17.290Z"
+        },
+        {
+          "id": 2573,
+          "code": "2573",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/jxQwtzVkR0-finance-and-hr-assistant",
+          "url_hash": "fcbeb16be1783b3f22dd85bad0e2e6df2c50bb8cd7a2e057e70091d8527424b0",
+          "title": "FINANCE AND HR ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:17.574Z"
         }
       ]
     }
