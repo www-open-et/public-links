@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5661,
+      "next_id": 5662,
       "links": [
         {
           "id": 1,
@@ -94290,6 +94290,16 @@
           "title": "The Ordinary Glycolic Acid 7% Toning Soln With Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:37.075Z"
+        },
+        {
+          "id": 5661,
+          "code": "5661",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/the-ordinary-hyaluronic-acid-2-b5-8pD4ki1wsHn2Xd4Sfk7jzjfm.html",
+          "url_hash": "e881eca495c0e6ef6c7f0e96a1afb622e89d74fb93a7896806705ca7020d04f1",
+          "title": "The Ordinary Hyaluronic Acid 2% + B5",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:37.557Z"
         }
       ]
     }
