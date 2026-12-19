@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1341,
+      "next_id": 1342,
       "links": [
         {
           "id": 1,
@@ -51090,6 +51090,16 @@
           "title": "Cashier / Accounting Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:30.570Z"
+        },
+        {
+          "id": 1341,
+          "code": "1341",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Eysz1yw8JE-store-keeper",
+          "url_hash": "205588ea3177762ba2ce170f9a2c50627cd95d98595319aafda6a9c0659ef6a7",
+          "title": "Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:30.769Z"
         }
       ]
     }
