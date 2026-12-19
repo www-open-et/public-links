@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6731,
+      "next_id": 6732,
       "links": [
         {
           "id": 1,
@@ -104990,6 +104990,16 @@
           "title": "20 በ 1 የልጆች መንከባከቢያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:35.127Z"
+        },
+        {
+          "id": 6731,
+          "code": "6731",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/babies-and-kids-accessories/3-ba-1-yalaaqa-theraate-yaalawe-yalejoce-maabathariyaa-sebesebe-wEhSWLXw7WxnOOwT0z01tbQT.html",
+          "url_hash": "8cd2f6f64ee15e50fa2336d43d889c28b78a7458841a92982fabe46511c2bcb0",
+          "title": "3 በ 1 የላቀ ጥራት ያለው የልጆች ማበጠሪያ ስብስብ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:35.533Z"
         }
       ]
     }
