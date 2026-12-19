@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1091,
+      "next_id": 1092,
       "links": [
         {
           "id": 1,
@@ -48590,6 +48590,16 @@
           "title": "Help Desk Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:41.087Z"
+        },
+        {
+          "id": 1091,
+          "code": "1091",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8dnTXgu49E-accountant",
+          "url_hash": "4acccc6a01646b56a71fdb95786128ae6805e6568772ef04431bea2ed804824d",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:41.280Z"
         }
       ]
     }
