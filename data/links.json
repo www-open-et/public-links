@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6316,
+      "next_id": 6317,
       "links": [
         {
           "id": 1,
@@ -100840,6 +100840,16 @@
           "title": "Saachi 3-in-1 ብሌንደር እና ግራይንደር (Nl-Bl-4376)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:21.159Z"
+        },
+        {
+          "id": 6316,
+          "code": "6316",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/kitchen-appliances/sonifer-3-in-1-multi-snacks-maker-tJNzLq0rkvtuXLrARxuN8U76.html",
+          "url_hash": "807c858ce6882c2c32a03771c906c5a3c8a9f54d7b37e20c23cebe5afe7a1f70",
+          "title": "Sonifer 3 in 1 Multi Snacks Maker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:21.669Z"
         }
       ]
     }
