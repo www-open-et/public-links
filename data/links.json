@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3420,
+      "next_id": 3421,
       "links": [
         {
           "id": 1,
@@ -71880,6 +71880,16 @@
           "title": "Komari Beverage PLC – 47 Brand Promoters & Event Facilitators | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:15.087Z"
+        },
+        {
+          "id": 3420,
+          "code": "3420",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/kkm62qWz8vKwK8uf9",
+          "url_hash": "87f2676e64ce2f18061189c8242d19e2ecb80822299b1008f8024366603b6905",
+          "title": "Research Fellow Postdoctoral Fellow on Food System Metrics & Data Analytics",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:15.395Z"
         }
       ]
     }
