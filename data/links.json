@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5128,
+      "next_id": 5129,
       "links": [
         {
           "id": 1,
@@ -88960,6 +88960,16 @@
           "title": "Meat Tenderizer With Axe",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:04.980Z"
+        },
+        {
+          "id": 5128,
+          "code": "5128",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-and-dining/momcoc-kitchenware-set-hOhVz7wZyyXEarCdLeKvsngg.html",
+          "url_hash": "67541bdef97f7c548bc03bb09aebf32d0870fdc0208d7c9e439f5ba9e9b6831f",
+          "title": "Momcoc Kitchenware Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:05.354Z"
         }
       ]
     }
