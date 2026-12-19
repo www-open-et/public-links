@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1811,
+      "next_id": 1812,
       "links": [
         {
           "id": 1,
@@ -55790,6 +55790,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:15.237Z"
+        },
+        {
+          "id": 1811,
+          "code": "1811",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/RSqbC0ZXgY-property-administration-department-manager",
+          "url_hash": "13ec025789324a3eff6f321d604a6f11ea38a469dcfc591ad5ebf79256265681",
+          "title": "Property Administration Department Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:15.446Z"
         }
       ]
     }
