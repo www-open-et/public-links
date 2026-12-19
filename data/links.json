@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6137,
+      "next_id": 6138,
       "links": [
         {
           "id": 1,
@@ -99050,6 +99050,16 @@
           "title": "Proficiency Exam Mentorship And Exam Room Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:04.654Z"
+        },
+        {
+          "id": 6137,
+          "code": "6137",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/classes-and-courses/solidworks-designing-tutoring-and-3d-printing-x6B54uLmeA8dXLw6xinLhE59.html",
+          "url_hash": "9feb5e7edb8c9c702d24012169a6e78e0fcafe051e7f2bb742e84b0e57710835",
+          "title": "Solidworks Designing, Tutoring And 3d Printing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:05.035Z"
         }
       ]
     }
