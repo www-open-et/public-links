@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7126,
+      "next_id": 7127,
       "links": [
         {
           "id": 1,
@@ -108940,6 +108940,16 @@
           "title": "የመን ማር Yemen With Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:29.969Z"
+        },
+        {
+          "id": 7126,
+          "code": "7126",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/medical-equipment/bed-medical-bed-aZpsC1IX6Y359S4MjfGNkl19.html",
+          "url_hash": "bee598d036d7eb56542079dcb42ff3f557317156feb4b3a7ef74354ed366dfff",
+          "title": "Bed Medical Bed",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:30.397Z"
         }
       ]
     }
