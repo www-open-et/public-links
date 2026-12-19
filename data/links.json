@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4501,
+      "next_id": 4502,
       "links": [
         {
           "id": 1,
@@ -82690,6 +82690,16 @@
           "title": "Toyota HiAce 2017 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:02.872Z"
+        },
+        {
+          "id": 4501,
+          "code": "4501",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/toyota-hiace-2023-white-Bj1bsYps1ciddCa0vG5lwW4P.html",
+          "url_hash": "3270c11e5929ae05b21ed9e77fd9f0df8337e6600689d80123dd1469686b3913",
+          "title": "Toyota HiAce 2023 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:03.155Z"
         }
       ]
     }
