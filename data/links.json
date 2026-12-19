@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5111,
+      "next_id": 5112,
       "links": [
         {
           "id": 1,
@@ -88790,6 +88790,16 @@
           "title": "Multi-Layer Black Leather Bracelet and a Magnetic Clasp.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:58.201Z"
+        },
+        {
+          "id": 5111,
+          "code": "5111",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/jewellery-and-watches/tigray-map-necklace-p3y29war1bitZTdJ6kSF5rb5.html",
+          "url_hash": "c596526f8800a31f23bb1c085f6021520b3262535f34daa3755e186e856c8bce",
+          "title": "Tigray Map Necklace",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:58.551Z"
         }
       ]
     }
