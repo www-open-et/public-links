@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 425,
+      "next_id": 426,
       "links": [
         {
           "id": 1,
@@ -41930,6 +41930,16 @@
           "title": "Ethiopian Railways Corporation – 17 Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:41.029Z"
+        },
+        {
+          "id": 425,
+          "code": "0425",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/ethiopian-skylight-hospitality-group-23-job-vacancies-at-arba-minch-conference-resort-b1c7c3d8",
+          "url_hash": "4d078ddbd2e49c1fae2d4ff33842370a86b949c31d6114cda3579d6ff619a2be",
+          "title": "Ethiopian Skylight Hospitality Group – 23 Job Vacancies at Arba Minch Conference Resort",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:41.199Z"
         }
       ]
     }
