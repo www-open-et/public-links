@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4316,
+      "next_id": 4317,
       "links": [
         {
           "id": 1,
@@ -80840,6 +80840,16 @@
           "title": "Kursi Body Shaper for You (ቦርጭ ማጥፊያ )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:57.924Z"
+        },
+        {
+          "id": 4316,
+          "code": "4316",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/kursi-shape-wear-CqRHxx3xzw1CfAl8Xnrw3AYu.html",
+          "url_hash": "2d4f47f8ce4c2029c9457d8d2f479e4a86b292b3aa5162ace33aca2fa5ad9e41",
+          "title": "Kursi Shape Wear",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:58.435Z"
         }
       ]
     }
