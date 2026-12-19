@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1752,
+      "next_id": 1753,
       "links": [
         {
           "id": 1,
@@ -55200,6 +55200,16 @@
           "title": "Sales person",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:02.398Z"
+        },
+        {
+          "id": 1752,
+          "code": "1752",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/PY6gecgN4j-senior-legal-officer",
+          "url_hash": "748e3c43a0ade5e25915fb874b2e7629ed2078193e4658bdce2f80c92a7892ca",
+          "title": "Senior Legal Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:02.611Z"
         }
       ]
     }
