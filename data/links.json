@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7150,
+      "next_id": 7151,
       "links": [
         {
           "id": 1,
@@ -109180,6 +109180,16 @@
           "title": "ካሳንች ላይ 90% በላይ የተጠናቀቁ ቅንጡ አፓርትመንት ቤቶችን በ25% ቅድመ ክፍያ ብቻ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:40.542Z"
+        },
+        {
+          "id": 7150,
+          "code": "7150",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/new-builds/nohe-figa-gebi-kaaretaa-yaalawe-baala-2manyetaa-ba8-2miliyone-5Wnm8370lQ5dTSmkB2X0fZlA.html",
+          "url_hash": "ea36a323647cc015f76737b34af8e56c8cfeea95c434a0552caae194711559b9",
+          "title": "ኖህ Figa ግቢ ካርታ ያለው ባለ 2መኝታ በ8.2ሚሊዮን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:40.995Z"
         }
       ]
     }
