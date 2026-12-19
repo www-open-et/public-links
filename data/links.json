@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4338,
+      "next_id": 4339,
       "links": [
         {
           "id": 1,
@@ -81060,6 +81060,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:08.424Z"
+        },
+        {
+          "id": 4338,
+          "code": "4338",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accounting-and-finance-cvs/accountant-finance-officer-and-internal-auditor-ARNaQxc2HaYUak2soKY0MMfA.html",
+          "url_hash": "f7eb58baa684344a0dbffd316eb7d3ebd34a2efa75c4e53638743e76922fc350",
+          "title": "Accountant, Finance Officer and Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:08.766Z"
         }
       ]
     }
