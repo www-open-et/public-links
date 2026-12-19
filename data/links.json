@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3917,
+      "next_id": 3918,
       "links": [
         {
           "id": 1,
@@ -76850,6 +76850,16 @@
           "title": "የሚሸጥ ለግባታ የሚሆን ቦታ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:44.783Z"
+        },
+        {
+          "id": 3917,
+          "code": "3917",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/logistics-and-transportation-cvs/sales-person-5A106ysHIpM1QpDKjmhzLo7Z.html",
+          "url_hash": "743d6fc67ae835feca243c9be346638b3aa9111172a200cab3bfa0d100255926",
+          "title": "Sales Person",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:45.096Z"
         }
       ]
     }
