@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2187,
+      "next_id": 2188,
       "links": [
         {
           "id": 1,
@@ -59550,6 +59550,16 @@
           "title": "Insurance, Safety and Compliance Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:43.148Z"
+        },
+        {
+          "id": 2187,
+          "code": "2187",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/b47tPISZ1L-teacher",
+          "url_hash": "5b43d36d2ef488f307ee369c5b87db55415c58e43d379ba6443b1e75552768ac",
+          "title": "Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:43.392Z"
         }
       ]
     }
