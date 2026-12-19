@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4447,
+      "next_id": 4448,
       "links": [
         {
           "id": 1,
@@ -82150,6 +82150,16 @@
           "title": "Foldable Chess: Your Pocket-sized Strategy",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:44.812Z"
+        },
+        {
+          "id": 4447,
+          "code": "4447",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/books-and-games/full-set-dominoes-z2HsJ2SE4LEPpzjIXsC2xcnC.html",
+          "url_hash": "0e3ad24019d1b96fbb66c7d1db5816eb548f01f5c862ec431040dea2ecd6b001",
+          "title": "Full Set Dominoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:45.132Z"
         }
       ]
     }
