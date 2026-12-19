@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5890,
+      "next_id": 5891,
       "links": [
         {
           "id": 1,
@@ -96580,6 +96580,16 @@
           "title": "Ciro 43 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:20.181Z"
+        },
+        {
+          "id": 5890,
+          "code": "5890",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/crown-43-inch-tv-b78sgttlXBK7OvyFQrFgKkqs.html",
+          "url_hash": "7d1960da92568065a02764d21d73d3b8af3765ec02a5546da074c91ccfe890fc",
+          "title": "Crown 43 Inch Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:20.609Z"
         }
       ]
     }
