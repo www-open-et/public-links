@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1972,
+      "next_id": 1973,
       "links": [
         {
           "id": 1,
@@ -57400,6 +57400,16 @@
           "title": "MEAL Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:50.665Z"
+        },
+        {
+          "id": 1972,
+          "code": "1972",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/VhyPBNPe48-human-rights-officer-early-warning-risk-management",
+          "url_hash": "a8b11ffe055eb609aeae88bda8b844b7d5abf7d4208d4a4f52ec06aa8d1dbc85",
+          "title": "Human Rights Officer, Early warning & Risk Management",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:50.912Z"
         }
       ]
     }
