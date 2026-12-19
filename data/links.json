@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6929,
+      "next_id": 6930,
       "links": [
         {
           "id": 1,
@@ -106970,6 +106970,16 @@
           "title": "General Foreman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:04.136Z"
+        },
+        {
+          "id": 6929,
+          "code": "6929",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/consulting-and-strategy-cvs/businesses-developer-and-consultant-kduTm8V5aqCxKTq1GcdImV3D.html",
+          "url_hash": "553b0fb0225977ebff8d6359a93a0bc17ac73978c7bd6a4b6ab6c32d0729a3b5",
+          "title": "Businesses Developer and Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:04.569Z"
         }
       ]
     }
