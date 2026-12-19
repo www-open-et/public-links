@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4303,
+      "next_id": 4304,
       "links": [
         {
           "id": 1,
@@ -80710,6 +80710,16 @@
           "title": "Brand Eye Glass",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:49.760Z"
+        },
+        {
+          "id": 4303,
+          "code": "4303",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/classic-wide-brim-hat-rtMd5jEwQGNuryIlwaBUm4oI.html",
+          "url_hash": "ccc9cc7f4dbd3a4e6067842aa3016f27872aea6cf7170e92f5b9ac01c1ee3b63",
+          "title": "Classic Wide-Brim Hat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:50.278Z"
         }
       ]
     }
