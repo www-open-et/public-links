@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4788,
+      "next_id": 4789,
       "links": [
         {
           "id": 1,
@@ -85560,6 +85560,16 @@
           "title": "New Laptop HP EliteBook X360 1030 G2 8GB Intel Core I5 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:46.251Z"
+        },
+        {
+          "id": 4788,
+          "code": "4788",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-elitebook-x360-1040-g7-16gb-intel-core-i7-ssd-512gb-s33CTVaYLQElg3rxZM376zO4.html",
+          "url_hash": "8ec3cc4a09a3ca96d9b371ff7dc18273e13a7f99b62a427b7970cf573bc3ef8b",
+          "title": "New Laptop HP EliteBook X360 1040 G7 16GB Intel Core I7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:46.607Z"
         }
       ]
     }
