@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5809,
+      "next_id": 5810,
       "links": [
         {
           "id": 1,
@@ -95770,6 +95770,16 @@
           "title": "New Lenovo Tab P11 64 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:40.374Z"
+        },
+        {
+          "id": 5809,
+          "code": "5809",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-lenovo-tab-p11-pro-128-gb-fO8TL0GIOpiLbMDet4sfOugF.html",
+          "url_hash": "54a23dd7c58538c205d82ce5604721d1bbb983589d8ead6abfc09eaca23e457c",
+          "title": "New Lenovo Tab P11 Pro 128 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:41.137Z"
         }
       ]
     }
