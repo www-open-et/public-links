@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5329,
+      "next_id": 5330,
       "links": [
         {
           "id": 1,
@@ -90970,6 +90970,16 @@
           "title": "ቦሌ አትላስ 90% የተጠናቀቀ አፓርትመንት ባለ 1 መኝታ 94 ካሬ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:22.516Z"
+        },
+        {
+          "id": 5329,
+          "code": "5329",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/bolee-atelaase-bakaaree-120-shi-bere-bamerethe-ba25-qedema-kefeyaa-cPQIVNGUbYX2yEhM9gCGXjId.html",
+          "url_hash": "496a32d7686552e51b59eb22f9b09f9e4a5052288d0e3d34dd79e1345d8e0fd5",
+          "title": "ቦሌ አትላስ በካሬ 120 ሺ ብር በምርጥ በ25% ቅድመ ክፍያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:22.957Z"
         }
       ]
     }
