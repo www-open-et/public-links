@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5002,
+      "next_id": 5003,
       "links": [
         {
           "id": 1,
@@ -87700,6 +87700,16 @@
           "title": "Lx-2820 Ketak Heater Quartz Tube",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:07.089Z"
+        },
+        {
+          "id": 5002,
+          "code": "5002",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/home-appliances/maximan-yalebese-matakoshaa-kaaweyaa-steam-iron-original-1-year-warranty-zvNmCJSBvHEeR6ygnvsP0sNZ.html",
+          "url_hash": "f94010b9b6453eb9832b7e08faa9a5e91378f37d78444c24725158ab9b7305e5",
+          "title": "Maximan የልብስ መተኮሻ ካውያ Steam Iron Original 1 Year Warranty",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:07.527Z"
         }
       ]
     }
