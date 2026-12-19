@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4697,
+      "next_id": 4698,
       "links": [
         {
           "id": 1,
@@ -84650,6 +84650,16 @@
           "title": "Apartment Building for Rent in Addis Ababa Bole",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:13.170Z"
+        },
+        {
+          "id": 4697,
+          "code": "4697",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/building-for-office-l2CKDcPS3SoyZyrA2fAVnOnP.html",
+          "url_hash": "df2d0a35cf68e1a90943cba6dc999c8bf94179a40ee94960f88412915be8bf81",
+          "title": "Building for Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:13.550Z"
         }
       ]
     }
