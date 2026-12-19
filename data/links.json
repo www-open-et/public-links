@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4262,
+      "next_id": 4263,
       "links": [
         {
           "id": 1,
@@ -80300,6 +80300,16 @@
           "title": "Amharic and English Language Teacher ( Tutor )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:34.935Z"
+        },
+        {
+          "id": 4262,
+          "code": "4262",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/teaching-cvs/computer-skill-and-coding-teacher-programming-tutor-mNCbyFQ7PIJ4zy4SbqPLidkQ.html",
+          "url_hash": "ef25272d40b4756ef77784f7a924e4340fbd77874ceb33dde462de0e4717c3d8",
+          "title": "Computer Skill and Coding Teacher | Programming Tutor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:35.213Z"
         }
       ]
     }
