@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 755,
+      "next_id": 756,
       "links": [
         {
           "id": 1,
@@ -45230,6 +45230,16 @@
           "title": "Marketing and Social Media Management Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:37.675Z"
+        },
+        {
+          "id": 755,
+          "code": "0755",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/0audh6gaup-community-health-coordinator",
+          "url_hash": "7bbb477ffc3055b6046316c1b964ac10744258167228409e01f45bd1868635a1",
+          "title": "Community Health Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:37.841Z"
         }
       ]
     }
