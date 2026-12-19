@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5016,
+      "next_id": 5017,
       "links": [
         {
           "id": 1,
@@ -87840,6 +87840,16 @@
           "title": "Pablo Nicotine Pouches Şņúş",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:12.450Z"
+        },
+        {
+          "id": 5016,
+          "code": "5016",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hookah-and-vaporizers/pouch-with-different-mg-nicotines-s5cY1k1QIBLagpux4DZScOQI.html",
+          "url_hash": "908063ee62aa3df4142b4811c5de3c053e8abaff7b114a6aee08e760a6802622",
+          "title": "Pouch With Different Mg Nicotines",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:12.798Z"
         }
       ]
     }
