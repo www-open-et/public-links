@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2113,
+      "next_id": 2114,
       "links": [
         {
           "id": 1,
@@ -58810,6 +58810,16 @@
           "title": "Utility Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:22.483Z"
+        },
+        {
+          "id": 2113,
+          "code": "2113",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Z6wqDN7CVj-terms-of-reference-tor-engagement-of-a-social-media-promotion-and-boosting-service-provider",
+          "url_hash": "467b492e529c3b187d08ca7c1e924a9c7d213b83fc126e5f5deb483799ff2afd",
+          "title": "TERMS OF REFERENCE (ToR): Engagement of a Social Media Promotion and Boosting Service Provider",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:22.723Z"
         }
       ]
     }
