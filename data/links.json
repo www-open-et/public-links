@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7055,
+      "next_id": 7056,
       "links": [
         {
           "id": 1,
@@ -108230,6 +108230,16 @@
           "title": "Furnished 5bdrm Villa in ሰሚት, Yeka for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:59.700Z"
+        },
+        {
+          "id": 7055,
+          "code": "7055",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/houses-apartments-for-sale/furnished-9bdrm-house-in-saalita-meherate-akaabaabi-yeka-for-sale-gm6XT52KU5PoQ5zfoKKq3HPQ.html",
+          "url_hash": "432e926df2cae3249a4e16ee9aa0ac0834d219d8fa0c0dbe34e2e716366fa840",
+          "title": "Furnished 9bdrm House in ሰአሊተ ምህረት አካባቢ, Yeka for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:00.163Z"
         }
       ]
     }
