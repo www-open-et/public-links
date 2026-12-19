@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2323,
+      "next_id": 2324,
       "links": [
         {
           "id": 1,
@@ -60910,6 +60910,16 @@
           "title": "Cashier Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:15.675Z"
+        },
+        {
+          "id": 2323,
+          "code": "2323",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/e3mgvFSX8B-micro-insurance-underwriting-officer-ii",
+          "url_hash": "a9ca7ffac00489f8e8b13c006c54589750c560885a30782cf4c3e2911614a551",
+          "title": "Micro Insurance Underwriting Officer II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:15.951Z"
         }
       ]
     }
