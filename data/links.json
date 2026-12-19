@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3780,
+      "next_id": 3781,
       "links": [
         {
           "id": 1,
@@ -75480,6 +75480,16 @@
           "title": "Air Force Shose",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:03.469Z"
+        },
+        {
+          "id": 3780,
+          "code": "3780",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/shoes/campus-adidas-CqV8ncSioxeyWAmQTSDywAJW.html",
+          "url_hash": "45f5559cf5fa07ce9ea59baae7df3a575dd140adc46eb8eee0b69f7ab3c519c3",
+          "title": "Campus Adidas",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:03.799Z"
         }
       ]
     }
