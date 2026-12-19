@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5869,
+      "next_id": 5870,
       "links": [
         {
           "id": 1,
@@ -96370,6 +96370,16 @@
           "title": "Wahl Electric Hair Clipper የፀጉር መቁረጫ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:11.618Z"
+        },
+        {
+          "id": 5869,
+          "code": "5869",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/wahl-professional-hair-clipper-original-made-in-usa-hOLJDqV7BQsrqCaCi1ZLguRP.html",
+          "url_hash": "57ad0074ed6682e37d1fa3c2d3ff3985ada4b168b664ed676aaa44918bf88e0f",
+          "title": "Wahl Professional Hair Clipper( Original Made in Usa)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:12.048Z"
         }
       ]
     }
