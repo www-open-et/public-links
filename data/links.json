@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6778,
+      "next_id": 6779,
       "links": [
         {
           "id": 1,
@@ -105460,6 +105460,16 @@
           "title": "Chess 22cm Wooden 3 in 1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:56.135Z"
+        },
+        {
+          "id": 6778,
+          "code": "6778",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/books-and-games/duel-3-in-1-chessboard-dTfuhheKnpiTY62PDoWgGOKK.html",
+          "url_hash": "1670d209a5421b7042b8cfdbfd92f9ca86ca6729b1b2caec7710f281df89bd5e",
+          "title": "Duel 3 in 1 Chessboard",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:56.562Z"
         }
       ]
     }
