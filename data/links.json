@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4241,
+      "next_id": 4242,
       "links": [
         {
           "id": 1,
@@ -80090,6 +80090,16 @@
           "title": "Body Massager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:27.833Z"
+        },
+        {
+          "id": 4241,
+          "code": "4241",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/sexual-wellness/durex-condoms-bNy7m7DjGyYcX1bTEdFyDva.html",
+          "url_hash": "e079903ccc4174108df7b92e0ea8c8204c04026ffd3c409723ab0699625e267a",
+          "title": "Durex Condoms",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:28.147Z"
         }
       ]
     }
