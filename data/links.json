@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 688,
+      "next_id": 689,
       "links": [
         {
           "id": 1,
@@ -44560,6 +44560,16 @@
           "title": "Top Beverage Industries Job Vacancy – Junior Accountant (12 Fresh Graduates)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:25.537Z"
+        },
+        {
+          "id": 688,
+          "code": "0688",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/trainee-banker-global-bank-ethiopia-15-positions-5a7fb547",
+          "url_hash": "d8722c7b9f082f29afa57cd07056e929346f80377cc449d451b9499423dc9c7e",
+          "title": "Trainee Banker – Global Bank Ethiopia (15 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:25.742Z"
         }
       ]
     }
