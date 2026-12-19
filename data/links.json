@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 239,
+      "next_id": 240,
       "links": [
         {
           "id": 1,
@@ -40070,6 +40070,16 @@
           "title": "After Sales Service Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:08.422Z"
+        },
+        {
+          "id": 239,
+          "code": "0239",
+          "business": "yayehutmarket",
+          "url": "https://erp.origintechnologies.org/jobs/detail/cashier-accountant-1291",
+          "url_hash": "cac7be57c2c350680251bf7e8e7f77d122e9d3b5728a4cb78970b9797d27ee5b",
+          "title": "Cashier Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:08.584Z"
         }
       ]
     }
