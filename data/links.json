@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6225,
+      "next_id": 6226,
       "links": [
         {
           "id": 1,
@@ -99930,6 +99930,16 @@
           "title": "Jimmy Choo Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:41.944Z"
+        },
+        {
+          "id": 6225,
+          "code": "6225",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/bags/laptop-nuoxiya-backpack-bag-with-vat-xjhgNTPiYsO4ueVG0L26MJdS.html",
+          "url_hash": "c9c59f1345d80ce89e931549431dff6c4e18b83979803f34fe978988ae427206",
+          "title": "Laptop Nuoxiya Backpack Bag With Vat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:42.352Z"
         }
       ]
     }
