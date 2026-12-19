@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1621,
+      "next_id": 1622,
       "links": [
         {
           "id": 1,
@@ -53890,6 +53890,16 @@
           "title": "CSO III – Accounts (For Batu Banking Center)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:34.369Z"
+        },
+        {
+          "id": 1621,
+          "code": "1621",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Lvi5C3pUWr-office-manager-executive-secretary",
+          "url_hash": "19e6417a3a1d3b8cd90abc6688893972eb2a98aad1c61f9db8d75841f917a9cc",
+          "title": "Office Manager/ Executive Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:34.562Z"
         }
       ]
     }
