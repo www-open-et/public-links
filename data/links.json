@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5350,
+      "next_id": 5351,
       "links": [
         {
           "id": 1,
@@ -91180,6 +91180,16 @@
           "title": "መሀል ካሳንችስ ላይ 90% የተጠናቀቁ አፓርትመንት ቤቶችንና የንግድ ሱቆችን በ25% ቅድመ ክፍያ ብቻ !!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:30.915Z"
+        },
+        {
+          "id": 5350,
+          "code": "5350",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/piyaasaa-ceereceere-godaanaa-monaareke-hoteele-gone-bakaaree-97-shi-bere-qenethu-apaaretemanete-ba15-qedema-kefeyaa-becaa-1tYjCVsoJJh2L58CkT9PlrwH.html",
+          "url_hash": "ad9e98430ed649505cb74c59aa5452b29b935ab8d6442fa148fa8b6cb3460662",
+          "title": "ፒያሳ ቼርቼር ጎዳና ሞናርክ ሆቴል ጎን በካሬ 97 ሺ ብር ቅንጡ አፓርትመንት በ15% ቅድመ ክፍያ ብቻ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:31.238Z"
         }
       ]
     }
