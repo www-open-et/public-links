@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5933,
+      "next_id": 5934,
       "links": [
         {
           "id": 1,
@@ -97010,6 +97010,16 @@
           "title": "Gucci Watches for Women",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:38.640Z"
+        },
+        {
+          "id": 5933,
+          "code": "5933",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/gucci-womens-diamond-bezel-gold-watch-blue-dial-zicKubALREwehNZCDeb1NW4P.html",
+          "url_hash": "3ea1f1c8c39196e369171e75ee90c92518fa07b7cee78441f164ba73f403b75f",
+          "title": "Gucci Women's Diamond Bezel Gold Watch - Blue Dial",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:39.023Z"
         }
       ]
     }
