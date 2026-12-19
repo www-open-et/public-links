@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3621,
+      "next_id": 3622,
       "links": [
         {
           "id": 1,
@@ -73890,6 +73890,16 @@
           "title": "ህዝብ አንድ መንጃ ፈቃድ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:14.330Z"
+        },
+        {
+          "id": 3621,
+          "code": "3621",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/farm-animal-feed-supplements/ear-tag-large-Bz6JRrLlq7Q4G2WZELVjoTHp.html",
+          "url_hash": "22305e8c450ac160b0eb43d4f2b279999a201fb5046f6df2be3800df44a7ac7a",
+          "title": "Ear Tag Large",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:14.643Z"
         }
       ]
     }
