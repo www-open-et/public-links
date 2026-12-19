@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5287,
+      "next_id": 5288,
       "links": [
         {
           "id": 1,
@@ -90550,6 +90550,16 @@
           "title": "New Apple iPhone 13 Pro Max 256 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:06.170Z"
+        },
+        {
+          "id": 5287,
+          "code": "5287",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/new-apple-iphone-16-pro-max-256-gb-yKgTOcLz4BXW9ZNMjlklaQzB.html",
+          "url_hash": "77877a63be39bd926d8658514d6fd3f5fed27eaf7aa0ef090002c20055276871",
+          "title": "New Apple iPhone 16 Pro Max 256 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:06.521Z"
         }
       ]
     }
