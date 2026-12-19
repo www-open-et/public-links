@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3476,
+      "next_id": 3477,
       "links": [
         {
           "id": 1,
@@ -72440,6 +72440,16 @@
           "title": "Senior Human Rights Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:31.518Z"
+        },
+        {
+          "id": 3476,
+          "code": "3476",
+          "business": "yayehutmarket",
+          "url": "https://hris.ehrc.org/Vacancies/VacancyDetails/39c71ad9-b33d-43dd-a162-df041504ca3b",
+          "url_hash": "dded823672a51ed9213ebd7694907d51bf2bbbaad5b24e2b6cc31bac2312becd",
+          "title": "Human Rights Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:31.784Z"
         }
       ]
     }
