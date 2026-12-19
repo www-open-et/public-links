@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7098,
+      "next_id": 7099,
       "links": [
         {
           "id": 1,
@@ -108660,6 +108660,16 @@
           "title": "የሚሸጥ ቤት #ገርድ_ሾላ አከባቢ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:17.994Z"
+        },
+        {
+          "id": 7098,
+          "code": "7098",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/landscaping-and-gardening-services/natural-plants-BWCUb6LoJaUT5w736DJF0cfd.html",
+          "url_hash": "01ae3f4f24b024d35e5487247637eedbab8e81ce570253fe2c8f27d705046fed",
+          "title": "Natural Plants",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:18.414Z"
         }
       ]
     }
