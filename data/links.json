@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3910,
+      "next_id": 3911,
       "links": [
         {
           "id": 1,
@@ -76780,6 +76780,16 @@
           "title": "Wheel Excavator ታየር ኤክስካቫተር ብለው ጎማ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:42.703Z"
+        },
+        {
+          "id": 3910,
+          "code": "3910",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/heavy-equipments-machinery/xcmg-excavator-for-sale-aXHppKHBYwHU6Sp6rSkz4IL1.html",
+          "url_hash": "13b26bfd9d37e6d35a9b382f02f4f6ee81b0fd507af716eab6a91415797b6c76",
+          "title": "XCMG Excavator for Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:43.041Z"
         }
       ]
     }
