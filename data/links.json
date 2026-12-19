@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7533,
+      "next_id": 7534,
       "links": [
         {
           "id": 1,
@@ -113010,6 +113010,16 @@
           "title": "IT, Banking Operations and Branch Management Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:40.638Z"
+        },
+        {
+          "id": 7533,
+          "code": "7533",
+          "business": "yayehutmarket",
+          "url": "https://www.aee.com.et/",
+          "url_hash": "1043683076b85e19a5f6e3c8732ed76f740621270fcf3049156ab2d80926390e",
+          "title": "Junior BIM & CAD Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:41.093Z"
         }
       ]
     }
