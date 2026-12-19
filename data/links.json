@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4311,
+      "next_id": 4312,
       "links": [
         {
           "id": 1,
@@ -80790,6 +80790,16 @@
           "title": "High Quality Polarized Shades",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:55.013Z"
+        },
+        {
+          "id": 4311,
+          "code": "4311",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/high-waisted-womens-body-shaping-leggings-1Ike44AlbjxK1b5fYeCRT0C0.html",
+          "url_hash": "c9c04d6cb68e1be7f30f1af618c35b7f47a79d41fa019de3867e85ac4f240ebb",
+          "title": "High-Waisted Women's Body-Shaping Leggings",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:55.585Z"
         }
       ]
     }
