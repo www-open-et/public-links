@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2527,
+      "next_id": 2528,
       "links": [
         {
           "id": 1,
@@ -62950,6 +62950,16 @@
           "title": "City Operations Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:05.734Z"
+        },
+        {
+          "id": 2527,
+          "code": "2527",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/irUBu2j6cD-driverwork-as-an-office-transport-service-driver",
+          "url_hash": "d226424988de37fae3a686d40fcfa365f88f3ba41cdf3b4f57d08c3d8509b2ed",
+          "title": "Driver/Work as an office transport service driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:05.965Z"
         }
       ]
     }
