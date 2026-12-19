@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7438,
+      "next_id": 7439,
       "links": [
         {
           "id": 1,
@@ -112060,6 +112060,16 @@
           "title": "Project Officer _ Coffee",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:54.620Z"
+        },
+        {
+          "id": 7438,
+          "code": "7438",
+          "business": "yayehutmarket",
+          "url": "https://ssaktane.com/",
+          "url_hash": "128e2c5a1c36dd8732ea7673dd87df0c477d053f512fbaae681d803768c523a8",
+          "title": "Global Marketing & Sales (AI-run team)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:55.114Z"
         }
       ]
     }
