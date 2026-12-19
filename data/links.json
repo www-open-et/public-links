@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5244,
+      "next_id": 5245,
       "links": [
         {
           "id": 1,
@@ -90120,6 +90120,16 @@
           "title": "1pcs Belly Wrap Postpartum Belt",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:49.173Z"
+        },
+        {
+          "id": 5244,
+          "code": "5244",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/maternity-and-pregnancy/3in-1-postpartum-recovery-dRzAFJnW2cQVgt05xdoXYFKa.html",
+          "url_hash": "5c484b51da884a04bb3870ef439bb54da681515171cbea5f2de9c3fba5101870",
+          "title": "3in 1 Postpartum Recovery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:49.583Z"
         }
       ]
     }
