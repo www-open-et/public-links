@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1559,
+      "next_id": 1560,
       "links": [
         {
           "id": 1,
@@ -53270,6 +53270,16 @@
           "title": "Emergency Surgeon(IESO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:21.128Z"
+        },
+        {
+          "id": 1559,
+          "code": "1559",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/KN0Yal3HPR-head-of-finance",
+          "url_hash": "708be951772e9b2bfc8aa891c825c41b679c0491a4f619d689d66c0aba722af5",
+          "title": "Head of Finance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:21.385Z"
         }
       ]
     }
