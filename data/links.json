@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4693,
+      "next_id": 4694,
       "links": [
         {
           "id": 1,
@@ -84610,6 +84610,16 @@
           "title": "100qm Office Space",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:11.746Z"
+        },
+        {
+          "id": 4693,
+          "code": "4693",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/313-sqm-office-space-3Rncss7iLFaRoUsHYOQTbDj5.html",
+          "url_hash": "37dbb5449972e4ed2f12af1d1730deecbcec929b0f205a755bf572afad804654",
+          "title": "313 SQM Office Space",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:12.068Z"
         }
       ]
     }
