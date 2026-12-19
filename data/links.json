@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1324,
+      "next_id": 1325,
       "links": [
         {
           "id": 1,
@@ -50920,6 +50920,16 @@
           "title": "Senior Supply Chain & Logistics Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:27.128Z"
+        },
+        {
+          "id": 1324,
+          "code": "1324",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/EVoD5SKXKa-senior-warehouse-officer",
+          "url_hash": "df36f1a0c875d8d722a50459d92c9579b5f071624647757822e3113e73b379e9",
+          "title": "Senior Warehouse Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:27.328Z"
         }
       ]
     }
