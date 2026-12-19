@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5105,
+      "next_id": 5106,
       "links": [
         {
           "id": 1,
@@ -88730,6 +88730,16 @@
           "title": "Furnished 1bdrm Condo in Bole Bolbula for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:55.754Z"
+        },
+        {
+          "id": 5105,
+          "code": "5105",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/furnished-2bdrm-apartment-in-legacy-real-estate-bole-for-sale-r8s23pEJShWnE4CfMYHDMF2Q.html",
+          "url_hash": "cea4b4e5fa74fa45c44299b61d91793d59dcdb53d6322ef4ee51966be8bfc872",
+          "title": "Furnished 2bdrm Apartment in Legacy Real Estate, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:56.242Z"
         }
       ]
     }
