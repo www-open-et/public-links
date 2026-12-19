@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5389,
+      "next_id": 5390,
       "links": [
         {
           "id": 1,
@@ -91570,6 +91570,16 @@
           "title": "Marvis Whitening Toothpaste",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:46.186Z"
+        },
+        {
+          "id": 5389,
+          "code": "5389",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/marvis-whitening-yatherese-18UEkqVVH42jm5EzcdiHT1UY.html",
+          "url_hash": "4d38cb81907b31d44237c0c4824124169fd64f6ae7b128469437e51fa4b7c808",
+          "title": "Marvis Whitening የጥርስ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:46.582Z"
         }
       ]
     }
