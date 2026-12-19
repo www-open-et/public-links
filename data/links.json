@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5789,
+      "next_id": 5790,
       "links": [
         {
           "id": 1,
@@ -95570,6 +95570,16 @@
           "title": "የተፈጥሯዊ ክብደት ጨምሪ እና ምግብ ፍላጎት አሳዳጊ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:30.745Z"
+        },
+        {
+          "id": 5789,
+          "code": "5789",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-apple-ipad-2022-128-gb-ffjIGfcdZ8VvY36xWBXYUQMK.html",
+          "url_hash": "61071a19d5e9bee73f239c8530c03569fee9de1c6458dac4b57b617fe986ee5b",
+          "title": "New Apple iPad (2022) 128 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:31.180Z"
         }
       ]
     }
