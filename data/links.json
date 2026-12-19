@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4464,
+      "next_id": 4465,
       "links": [
         {
           "id": 1,
@@ -82320,6 +82320,16 @@
           "title": "55 Hd Ok Electrode",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:50.222Z"
+        },
+        {
+          "id": 4464,
+          "code": "4464",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/building-materials/adaamaa-taayelese-qoreqoro-28-geeje-bI0zNhVg75a5CY1aljqXr9m.html",
+          "url_hash": "248a059f66d8a012216db1a0a46271fbddab7acc668df34bda10c177a8480f6d",
+          "title": "አዳማ ታይልስ ቆርቆሮ 28 ጌጅ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:50.578Z"
         }
       ]
     }
