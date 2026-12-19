@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2568,
+      "next_id": 2569,
       "links": [
         {
           "id": 1,
@@ -63360,6 +63360,16 @@
           "title": "Senior API Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:16.050Z"
+        },
+        {
+          "id": 2568,
+          "code": "2568",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/jnYtYOtcaZ-administrative-assistant",
+          "url_hash": "5443d9f6b8d5a9a57ae3a98737c7c5af1991a1bfac9a5ffda3a2f00554c7a9c7",
+          "title": "Administrative Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:16.269Z"
         }
       ]
     }
