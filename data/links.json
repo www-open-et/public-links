@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6307,
+      "next_id": 6308,
       "links": [
         {
           "id": 1,
@@ -100750,6 +100750,16 @@
           "title": "Pro 5s Airpod",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:17.115Z"
+        },
+        {
+          "id": 6307,
+          "code": "6307",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/heavy-equipments-machinery/xcmg-wheel-loader-50-50-5WOOc0MMfK5171be7xFaaYth.html",
+          "url_hash": "9d39942019406412ed2abdda4fd464662dca7e72f99e07b786f2317636c37bbe",
+          "title": "XCMG Wheel Loader 50/50",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:17.606Z"
         }
       ]
     }
