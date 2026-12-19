@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6636,
+      "next_id": 6637,
       "links": [
         {
           "id": 1,
@@ -104040,6 +104040,16 @@
           "title": "ፋይንደር ሴፍቲ ጫማ Finder ከ አዳነ ሴፍቲ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:44.371Z"
+        },
+        {
+          "id": 6636,
+          "code": "6636",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/shoes/h-m-shoes-slip-on-size-42-zqrpkTN2Eo2G1waT3NMxNEKC.html",
+          "url_hash": "96e9089e7fa1919a4712af031528b4e1ff3b3f7b25e5db397b37332d55aecd45",
+          "title": "H M Shoes Slip-on Size 42",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:44.918Z"
         }
       ]
     }
