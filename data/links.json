@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7275,
+      "next_id": 7276,
       "links": [
         {
           "id": 1,
@@ -110430,6 +110430,16 @@
           "title": "Bluetooth Keyboard With Touchpad",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:37.765Z"
+        },
+        {
+          "id": 7275,
+          "code": "7275",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/tools-accessories/capacitive-pen-lk3kNJRX1YqKqdeiVa899gFa.html",
+          "url_hash": "2dc95280b3fb75e5bdfe11334ece5486fb2745c01c306162159a6fa08d2cb209",
+          "title": "Capacitive Pen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:38.229Z"
         }
       ]
     }
