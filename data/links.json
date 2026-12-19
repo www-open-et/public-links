@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 523,
+      "next_id": 524,
       "links": [
         {
           "id": 1,
@@ -42910,6 +42910,16 @@
           "title": "Lead – Merchant Usage and Retention ( Internal/External)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:57.118Z"
+        },
+        {
+          "id": 523,
+          "code": "0523",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/lead-technican-01cf3669",
+          "url_hash": "c2e2dd218dd440f050910b4a9253dc8c9136ab3b4bb3f6434792ccce751bdb8b",
+          "title": "Lead Technican",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:57.296Z"
         }
       ]
     }
