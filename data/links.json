@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5622,
+      "next_id": 5623,
       "links": [
         {
           "id": 1,
@@ -93900,6 +93900,16 @@
           "title": "Crocs Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:20.408Z"
+        },
+        {
+          "id": 5622,
+          "code": "5622",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/finder-safety-shoes-5BqweYeuGEqzaWENKsw16wGm.html",
+          "url_hash": "a1d36e410d174bbcc4dc3b68dcbc43dde0bd334dba3926a666b92137513be570",
+          "title": "Finder Safety Shoes$$",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:20.811Z"
         }
       ]
     }
