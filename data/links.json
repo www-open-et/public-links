@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5901,
+      "next_id": 5902,
       "links": [
         {
           "id": 1,
@@ -96690,6 +96690,16 @@
           "title": "Life Star 98 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:24.845Z"
+        },
+        {
+          "id": 5901,
+          "code": "5901",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/lifestar-8080-model-riciver-eZRMI9TZHjX1PvtgMGG0Mbff.html",
+          "url_hash": "94d48e7e5228d19dff4493cbb6c0a265e0ac78196d2f866d1c2ab70486336952",
+          "title": "Lifestar 8080 Model Riciver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:25.215Z"
         }
       ]
     }
