@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 999,
+      "next_id": 1000,
       "links": [
         {
           "id": 1,
@@ -47670,6 +47670,16 @@
           "title": "Program Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:23.386Z"
+        },
+        {
+          "id": 999,
+          "code": "0999",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/6gQPP6BpJS-branch-manager-i",
+          "url_hash": "7ed389df622e44b6d825c4e8909d1779e67b40b9cd2b1e00e03c04d3eebbbd29",
+          "title": "BRANCH MANAGER I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:23.586Z"
         }
       ]
     }
