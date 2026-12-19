@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6396,
+      "next_id": 6397,
       "links": [
         {
           "id": 1,
@@ -101640,6 +101640,16 @@
           "title": "English Translator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:57.600Z"
+        },
+        {
+          "id": 6396,
+          "code": "6396",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/accessories-and-supplies-for-electronics/abro-electronic-contact-cleaner-ddWefVY4ZPT1hVQnLMIkLtkU.html",
+          "url_hash": "9592362e07bccd7404070e9e36c5ca136a03398d3662d8060cdf1985b7074212",
+          "title": "Abro Electronic Contact Cleaner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:58.154Z"
         }
       ]
     }
