@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6454,
+      "next_id": 6455,
       "links": [
         {
           "id": 1,
@@ -102220,6 +102220,16 @@
           "title": "Secretary Administrative Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:23.960Z"
+        },
+        {
+          "id": 6454,
+          "code": "6454",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/clothing/liverpool-away-3rd-kits-gbolX9ZWCiZjla2rRIcvGNt9.html",
+          "url_hash": "1712cbdc8d09e17caf8f422daafa0c97a5507ac7382432ad534ff307304e700c",
+          "title": "Liverpool Away 3rd Kits",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:24.318Z"
         }
       ]
     }
