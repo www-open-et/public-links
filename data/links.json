@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5041,
+      "next_id": 5042,
       "links": [
         {
           "id": 1,
@@ -88090,6 +88090,16 @@
           "title": "5bdrm Villa in Bole for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:22.192Z"
+        },
+        {
+          "id": 5041,
+          "code": "5041",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-rent/7bdrm-house-in-bole-rwandan-for-rent-cFpfzqkHqJ4T0YvilvUbtt1j.html",
+          "url_hash": "57e52ae9a0aef403c6840b1eec90f6c306020220c274094ed38737e8fae174cd",
+          "title": "7bdrm House in Bole Rwandan for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:22.571Z"
         }
       ]
     }
