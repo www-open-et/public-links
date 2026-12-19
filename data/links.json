@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6049,
+      "next_id": 6050,
       "links": [
         {
           "id": 1,
@@ -98170,6 +98170,16 @@
           "title": "አስቸኳይ የሚከራይ ለመድኃኒት ስቶር ወይም ለማንኛውም ዕቃ ማስቀመጫ የሚሆን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:27.155Z"
+        },
+        {
+          "id": 6049,
+          "code": "6049",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/commercial-property-for-rent/g-8latemerete-beete-keraaye-mFm6dLzlgRsZuWBd5snQVFMG.html",
+          "url_hash": "056d65cb8b4c620b6d9ad0afa5e0f9d195a166f206d63731347d16055435bffc",
+          "title": "G+8ለትምርት ቤት ክራይ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:27.636Z"
         }
       ]
     }
