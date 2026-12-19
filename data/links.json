@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3204,
+      "next_id": 3205,
       "links": [
         {
           "id": 1,
@@ -69720,6 +69720,16 @@
           "title": "Senior Auto-Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:07.211Z"
+        },
+        {
+          "id": 3204,
+          "code": "3204",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ygqPTQvgKS-machine-operator-paint-tinter",
+          "url_hash": "19c9052c5efda6e9a71ec470753695c61147092b67f42790ad194188e8d3a837",
+          "title": "– Machine Operator- Paint Tinter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:07.472Z"
         }
       ]
     }
