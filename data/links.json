@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 627,
+      "next_id": 628,
       "links": [
         {
           "id": 1,
@@ -43950,6 +43950,16 @@
           "title": "Research Officer III – Agricultural Economics and Quantitative Analysis",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:14.721Z"
+        },
+        {
+          "id": 627,
+          "code": "0627",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/research-officer-iii-livestock-and-feed-economics-ebe05f04",
+          "url_hash": "7c4d94890f9967bf0ff784f057491540fa822f4b7f753b374e51e0f76bfe093f",
+          "title": "Research Officer III – Livestock and Feed Economics",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:14.900Z"
         }
       ]
     }
