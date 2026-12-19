@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2200,
+      "next_id": 2201,
       "links": [
         {
           "id": 1,
@@ -59680,6 +59680,16 @@
           "title": "Request for Proposals (RFP) & Terms of Reference (ToR)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:46.171Z"
+        },
+        {
+          "id": 2200,
+          "code": "2200",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/bAjNSqXSuK-human-resource-facility-officer",
+          "url_hash": "cf687ae873f1a6fb5063ca51b6f669e66be5425a6714ffda08b16ec29bd32899",
+          "title": "Human Resource & Facility Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:46.375Z"
         }
       ]
     }
