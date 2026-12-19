@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6060,
+      "next_id": 6061,
       "links": [
         {
           "id": 1,
@@ -98280,6 +98280,16 @@
           "title": "Furniture Sofa New",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:31.864Z"
+        },
+        {
+          "id": 6060,
+          "code": "6060",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/furniture/grace-furniture-new-laminate-kitchen-cabinet-v3yXUk3GTaICuYfp6yTTmvmM.html",
+          "url_hash": "97dbb0e5aeafef645fef0ec613ee8c996caa60ef72c792f4f37600d75bd1bf13",
+          "title": "Grace Furniture New Laminate Kitchen Cabinet",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:32.223Z"
         }
       ]
     }
