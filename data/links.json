@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6571,
+      "next_id": 6572,
       "links": [
         {
           "id": 1,
@@ -103390,6 +103390,16 @@
           "title": "Honey Yemeni With Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:14.897Z"
+        },
+        {
+          "id": 6571,
+          "code": "6571",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/measuring-and-layout-tools/carbon-fiber-composites-digital-caliper-mM4X71I2DEgt3nNAxYXQvXGZ.html",
+          "url_hash": "6ade2adfbb18bc0e648d97763e89101c185d2e6c873ec24125dfd39ca0569e89",
+          "title": "Carbon Fiber Composites Digital Caliper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:15.255Z"
         }
       ]
     }
