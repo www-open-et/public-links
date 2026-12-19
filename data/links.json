@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7482,
+      "next_id": 7483,
       "links": [
         {
           "id": 1,
@@ -112500,6 +112500,16 @@
           "title": "Project Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:15.629Z"
+        },
+        {
+          "id": 7482,
+          "code": "7482",
+          "business": "yayehutmarket",
+          "url": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/details/Senior-Safety--Security-and-Access-Coordinator_JR00005952-1?locations=21481910a4211002112ad4f101a60000",
+          "url_hash": "9c70cd4bc3ccbad6358b96c762ab73022ed792b86adbb0cde123c11f58922ecc",
+          "title": "Senior Safety, Security and Access Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:16.145Z"
         }
       ]
     }
