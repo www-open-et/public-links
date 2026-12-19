@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1363,
+      "next_id": 1364,
       "links": [
         {
           "id": 1,
@@ -51310,6 +51310,16 @@
           "title": "Business Development and Grant Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:35.006Z"
+        },
+        {
+          "id": 1363,
+          "code": "1363",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/FcuGKCqn85-electrician-and-water-sewerage-line-technician",
+          "url_hash": "0cde2f532c7209cea13bee42b856b501ece16f86499d986630fb1a070f970d44",
+          "title": "Electrician and Water & Sewerage Line Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:35.193Z"
         }
       ]
     }
