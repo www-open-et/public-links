@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1652,
+      "next_id": 1653,
       "links": [
         {
           "id": 1,
@@ -54200,6 +54200,16 @@
           "title": "Building Electrician I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:40.950Z"
+        },
+        {
+          "id": 1652,
+          "code": "1652",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MtWx9Xs3K2-merchandizing-executive",
+          "url_hash": "fc78f7cfd594348538538f68b43ca0207d1064989b7e693f6e14cd733153b793",
+          "title": "Merchandizing Executive",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:41.134Z"
         }
       ]
     }
