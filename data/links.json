@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7574,
+      "next_id": 7575,
       "links": [
         {
           "id": 1,
@@ -113420,6 +113420,16 @@
           "title": "VAWG Response Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:44:01.032Z"
+        },
+        {
+          "id": 7574,
+          "code": "7574",
+          "business": "yayehutmarket",
+          "url": "https://www.jhpiego.org/",
+          "url_hash": "1e3cecff042f9be1929a6286620ca76b567ad731303f8c4dacb3fbc8ddb77699",
+          "title": "Hub HRH Development and Regulation Advisor (Jigjiga and Bahir Dar)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:44:01.501Z"
         }
       ]
     }
