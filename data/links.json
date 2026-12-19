@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4686,
+      "next_id": 4687,
       "links": [
         {
           "id": 1,
@@ -84540,6 +84540,16 @@
           "title": "Shiti, Bijama Sheti Pijama Bejama",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:09.168Z"
+        },
+        {
+          "id": 4686,
+          "code": "4686",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/spiderman-costume-A65vrzTGdTRqtNIsLbiSQWPq.html",
+          "url_hash": "ff73c863919e9a02c30a5efeb899b96c7a8b2afd291f4e8798c4edf95861cbe5",
+          "title": "Spiderman Costume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:09.550Z"
         }
       ]
     }
