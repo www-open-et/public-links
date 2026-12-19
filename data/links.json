@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4671,
+      "next_id": 4672,
       "links": [
         {
           "id": 1,
@@ -84390,6 +84390,16 @@
           "title": "Kids Costume Clothing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:04.122Z"
+        },
+        {
+          "id": 4671,
+          "code": "4671",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/light-green-5-set-pieces-pygma-night-sleepwear-2Kjk1NnwgwwK7nRsrdTS3NbV.html",
+          "url_hash": "ce3d2016d34b0942334e4e713648973f0c3534a09cd22f2b969e26849e8b1cb9",
+          "title": "Light Green 5 Set-Pieces Pygma Night Sleepwear",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:04.454Z"
         }
       ]
     }
