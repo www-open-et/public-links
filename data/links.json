@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1747,
+      "next_id": 1748,
       "links": [
         {
           "id": 1,
@@ -55150,6 +55150,16 @@
           "title": "Cash Programming Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:01.232Z"
+        },
+        {
+          "id": 1747,
+          "code": "1747",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/POwOXzEfcc-outdoor-sales",
+          "url_hash": "2022998494edb134cef118de7de6e00b41eba5f56c4c315c3ab9f55a1686a880",
+          "title": "Outdoor Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:01.431Z"
         }
       ]
     }
