@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6933,
+      "next_id": 6934,
       "links": [
         {
           "id": 1,
@@ -107010,6 +107010,16 @@
           "title": "Artificial Plants",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:05.878Z"
+        },
+        {
+          "id": 6933,
+          "code": "6933",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/door-bottom-seal-strip-stopper-mVKw0lY0sCl1RnJrqyjKnUy8.html",
+          "url_hash": "0fb65f7fdae753d06046a43b3d0536796c02decd23a1fbaf6fb8390d13b87f87",
+          "title": "Door Bottom Seal Strip Stopper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:06.279Z"
         }
       ]
     }
