@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1645,
+      "next_id": 1646,
       "links": [
         {
           "id": 1,
@@ -54130,6 +54130,16 @@
           "title": "Import and Sales Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:39.457Z"
+        },
+        {
+          "id": 1645,
+          "code": "1645",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MW5LogLks3-branch-manager-i-dessie-branch",
+          "url_hash": "6ef7b2d3761070ed61a919e73f0bcecac365a3b29aa7bf9a0ed240e1507236e0",
+          "title": "Branch Manager I Dessie Branch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:39.650Z"
         }
       ]
     }
