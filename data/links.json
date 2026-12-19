@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5197,
+      "next_id": 5198,
       "links": [
         {
           "id": 1,
@@ -89650,6 +89650,16 @@
           "title": "2-in-1 Contour Highlight",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:31.447Z"
+        },
+        {
+          "id": 5197,
+          "code": "5197",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/3-by-1-three-by-one-eyelash-8T8oRFI7tklizXsLIdFPRXJX.html",
+          "url_hash": "c67dd7f14fe544ccfd85b82aca6c5b81b9fa59b72b91636d3cc00503d1ecefdc",
+          "title": "3 by 1 Three by One Eyelash",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:31.853Z"
         }
       ]
     }
