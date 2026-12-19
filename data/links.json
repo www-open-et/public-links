@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1643,
+      "next_id": 1644,
       "links": [
         {
           "id": 1,
@@ -54110,6 +54110,16 @@
           "title": "Manager – Administration",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:39.044Z"
+        },
+        {
+          "id": 1643,
+          "code": "1643",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MQEHVuIgtJ-community-programme-and-finance-support-officer",
+          "url_hash": "2d72e5376b1af4208091413daa82ee2c38674e943fcc86c78b9e62596ea50947",
+          "title": "COMMUNITY PROGRAMME AND FINANCE SUPPORT OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:39.247Z"
         }
       ]
     }
