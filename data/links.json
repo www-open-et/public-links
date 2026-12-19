@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 444,
+      "next_id": 445,
       "links": [
         {
           "id": 1,
@@ -42120,6 +42120,16 @@
           "title": "Field Scouts / Sales Officers – 10 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:43.965Z"
+        },
+        {
+          "id": 444,
+          "code": "0444",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/finance-accounting-coordinator-516d03e2",
+          "url_hash": "758bd5775386912804191e07d760095e649f271342669924e881de5663e1ac6a",
+          "title": "Finance & Accounting Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:44.121Z"
         }
       ]
     }
