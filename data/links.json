@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3134,
+      "next_id": 3135,
       "links": [
         {
           "id": 1,
@@ -69020,6 +69020,16 @@
           "title": "Regional Immunization HIS specialist – Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:47.423Z"
+        },
+        {
+          "id": 3134,
+          "code": "3134",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xABw8p7Q3I-senior-critical-care-nurse",
+          "url_hash": "5283233fde9dd37b85968224e57edd51c6452871fb619ebd592a1b2b1288aad8",
+          "title": "Senior Critical Care Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:47.735Z"
         }
       ]
     }
