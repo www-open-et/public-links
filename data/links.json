@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7027,
+      "next_id": 7028,
       "links": [
         {
           "id": 1,
@@ -107950,6 +107950,16 @@
           "title": "King Spin Mop 360° Microfiber Mop",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:46.704Z"
+        },
+        {
+          "id": 7027,
+          "code": "7027",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/kumtel-room-heater-d4TMQ3QP0kIEMjY69f8zQyG8.html",
+          "url_hash": "79ab713b8c903944d970bb4ec6bc953c16e609a22af9a2ecac4428ccdf6c8fac",
+          "title": "Kumtel Room Heater",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:47.093Z"
         }
       ]
     }
