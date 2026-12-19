@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 682,
+      "next_id": 683,
       "links": [
         {
           "id": 1,
@@ -44500,6 +44500,16 @@
           "title": "Sungo Solar Import PLC – 5 Job Vacancies in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:24.404Z"
+        },
+        {
+          "id": 682,
+          "code": "0682",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/supply-chain-intern-ca897c8a",
+          "url_hash": "317b06f4e93c641dc491515f3f78ab10bb0c12d62b417edf97f3b1648e2b15a0",
+          "title": "Supply Chain Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:24.587Z"
         }
       ]
     }
