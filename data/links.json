@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3058,
+      "next_id": 3059,
       "links": [
         {
           "id": 1,
@@ -68260,6 +68260,16 @@
           "title": "Multi Purpose Cash Assistance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:26.413Z"
+        },
+        {
+          "id": 3058,
+          "code": "3058",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vN1iRB4Djd-psychology-teacher",
+          "url_hash": "5e7b14a5d905dae50156a17647b39c2762a975b1f8c820490f46247cb9370066",
+          "title": "Psychology Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:26.697Z"
         }
       ]
     }
