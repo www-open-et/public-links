@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6498,
+      "next_id": 6499,
       "links": [
         {
           "id": 1,
@@ -102660,6 +102660,16 @@
           "title": "Lenovo Thinkplus Lp5 TWS Earbuds",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:43.416Z"
+        },
+        {
+          "id": 6498,
+          "code": "6498",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/headphones/p9-wireless-bluetooth-headphone-p9-heedefone-ucYH8gT8aFjCDO947IWZ8Afj.html",
+          "url_hash": "b6d50ec91f14006ec3104d18cf93925601ad000f1b9d3c9f9b8af9af14a6d9da",
+          "title": "P9 Wireless Bluetooth Headphone P9 ሄድፎን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:43.860Z"
         }
       ]
     }
