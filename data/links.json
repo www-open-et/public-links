@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7153,
+      "next_id": 7154,
       "links": [
         {
           "id": 1,
@@ -109210,6 +109210,16 @@
           "title": "Villa አያት 250ካሬ 16ሚሊዮን ብር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:41.834Z"
+        },
+        {
+          "id": 7153,
+          "code": "7153",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/new-builds/villa-baaneke-yaalabate-250kaaree-ba7miliyone-bere-plPAuuvRWl2V4DZ01XjGL2GW.html",
+          "url_hash": "fe86d88385a51866262c70703ca274e239b809f2c0e0e50676ba62ab12a0d3f9",
+          "title": "Villa ባንክ ያለበት 250ካሬ በ7ሚሊዮን ብር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:42.308Z"
         }
       ]
     }
