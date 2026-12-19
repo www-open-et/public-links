@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 371,
+      "next_id": 372,
       "links": [
         {
           "id": 1,
@@ -41390,6 +41390,16 @@
           "title": "Digital Marketing, Income Generating Activities & Human Resources Officer Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:29.881Z"
+        },
+        {
+          "id": 371,
+          "code": "0371",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/digital-marketing-officer-3f4ed70b",
+          "url_hash": "8f2308f62e64d92bd8e8684f15071206a3ac670ef151d6e726c6ec49664d8044",
+          "title": "Digital Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:30.051Z"
         }
       ]
     }
