@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3122,
+      "next_id": 3123,
       "links": [
         {
           "id": 1,
@@ -68900,6 +68900,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:44.076Z"
+        },
+        {
+          "id": 3122,
+          "code": "3122",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wnr18TGh01-hse-engineer-health-safety-environment",
+          "url_hash": "3f1f6d842e4cf3f80d8b4590d98a0662c3afd73c6a0352928c45d973f30bf2de",
+          "title": "HSE Engineer (Health, Safety & Environment)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:44.354Z"
         }
       ]
     }
