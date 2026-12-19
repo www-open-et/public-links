@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5008,
+      "next_id": 5009,
       "links": [
         {
           "id": 1,
@@ -87760,6 +87760,16 @@
           "title": "Sanford Clothes Shoes Washing Machine የጫማ፣ የካልሲ እና የልብስ ማጠቢያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:09.341Z"
+        },
+        {
+          "id": 5008,
+          "code": "5008",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/home-appliances/starry-sky-top-humidifier-960afcG9brsn5FxljEMTKc4h.html",
+          "url_hash": "102f72be4689959da38c1a152033bc101331a6ff293fe1611c0128be76125535",
+          "title": "Starry Sky Top Humidifier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:09.672Z"
         }
       ]
     }
