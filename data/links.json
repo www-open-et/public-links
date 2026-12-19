@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5499,
+      "next_id": 5500,
       "links": [
         {
           "id": 1,
@@ -92670,6 +92670,16 @@
           "title": "Baby Stroller",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:29.640Z"
+        },
+        {
+          "id": 5499,
+          "code": "5499",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/prams-and-strollers/baby-swing-high-chair-kidilo-2-in-1-iughjnL4DN3MN8QlS0QUJ2pv.html",
+          "url_hash": "9fcfd02eb4a842dda199920784cda97f6509fb7a1cbfadeb253efbe42f3ad35e",
+          "title": "Baby Swing High Chair Kidilo 2 in 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:30.222Z"
         }
       ]
     }
