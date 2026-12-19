@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3589,
+      "next_id": 3590,
       "links": [
         {
           "id": 1,
@@ -73570,6 +73570,16 @@
           "title": "High Chair For Your Kids",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:04.973Z"
+        },
+        {
+          "id": 3589,
+          "code": "3589",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-furniture/high-quality-kids-studying-table-q9lfPYqNq1MOT22BLlApFfGM.html",
+          "url_hash": "debbf4e08fbaab231c5f09bc25412291a27798b6404f05ff75145a495fcd7174",
+          "title": "High Quality Kid's Studying Table",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:05.277Z"
         }
       ]
     }
