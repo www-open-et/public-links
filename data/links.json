@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5650,
+      "next_id": 5651,
       "links": [
         {
           "id": 1,
@@ -94180,6 +94180,16 @@
           "title": "La Roche-Posay Vitamin C Gel Moussant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:32.437Z"
+        },
+        {
+          "id": 5650,
+          "code": "5650",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/neutrogena-hydro-boost-exfoliator-smoothing-gel-iknqGzPavUMmh96AWzSr9ZxM.html",
+          "url_hash": "9c2a3c7555782b341f139ff2cd3a6dc8c4b6c54fc993648bad537f0f44f1d7fd",
+          "title": "Neutrogena Hydro Boost Exfoliator Smoothing Gel.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:32.820Z"
         }
       ]
     }
