@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3721,
+      "next_id": 3722,
       "links": [
         {
           "id": 1,
@@ -74890,6 +74890,16 @@
           "title": "Wearable Breast Milk Collector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:45.770Z"
+        },
+        {
+          "id": 3721,
+          "code": "3721",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/meals-and-drinks/delliciano-chocolet-dalisiyaano-cakoleete-rhEYEs54mrmJI1MXfHUerpfS.html",
+          "url_hash": "af14318035aa30a002cb7dd7db31f141bde459910e73e3517ba4817df669d689",
+          "title": "Delliciano Chocolet ደሊሲያኖ ቸኮሌት",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:46.077Z"
         }
       ]
     }
