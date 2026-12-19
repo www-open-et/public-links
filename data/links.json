@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 441,
+      "next_id": 442,
       "links": [
         {
           "id": 1,
@@ -42090,6 +42090,16 @@
           "title": "Field Coordination Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:43.470Z"
+        },
+        {
+          "id": 441,
+          "code": "0441",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/field-officer-1ca7b452",
+          "url_hash": "9f6fbb779a192c1d27011b968d643b630fc4efe83b1983271668e84aa9bf075a",
+          "title": "Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:43.627Z"
         }
       ]
     }
