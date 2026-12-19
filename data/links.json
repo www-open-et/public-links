@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3216,
+      "next_id": 3217,
       "links": [
         {
           "id": 1,
@@ -69840,6 +69840,16 @@
           "title": "Senior Microbiology Analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:10.530Z"
+        },
+        {
+          "id": 3216,
+          "code": "3216",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/yrUGhR7ngC-sales-and-marketing-supervisor",
+          "url_hash": "93f81a29d9889b2e5bc778eda645df4a5f387cee598f861f074a66b429afa203",
+          "title": "Sales and Marketing Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:10.787Z"
         }
       ]
     }
