@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6786,
+      "next_id": 6787,
       "links": [
         {
           "id": 1,
@@ -105540,6 +105540,16 @@
           "title": "Construction Finishing, Metal and Aluminum Works",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:59.604Z"
+        },
+        {
+          "id": 6786,
+          "code": "6786",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/building-and-trades-services/from-old-to-new-house-renovation-services-3hl9v4vtRtas5qRjBfQxgbEj.html",
+          "url_hash": "d94721829679538499f7aeb80e024eb3dff05843a7431ae1a08de5e7363f6972",
+          "title": "From Old to New House | Renovation Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:00.027Z"
         }
       ]
     }
