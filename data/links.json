@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6746,
+      "next_id": 6747,
       "links": [
         {
           "id": 1,
@@ -105140,6 +105140,16 @@
           "title": "የልጆች ፒያኖ Electronic Piano",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:41.855Z"
+        },
+        {
+          "id": 6746,
+          "code": "6746",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/babies-and-kids-accessories/yalejoce-thefere-maqurachaa-nail-trimmer-K3e8wlpinqYLhjAxkiEHeah.html",
+          "url_hash": "eb322c318ceb2c739105baec93b4d3800a96859987dae9218fe6e73a24143300",
+          "title": "የልጆች ጥፍር መቁረጫ Nail Trimmer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:42.237Z"
         }
       ]
     }
