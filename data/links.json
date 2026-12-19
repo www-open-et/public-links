@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3845,
+      "next_id": 3846,
       "links": [
         {
           "id": 1,
@@ -76130,6 +76130,16 @@
           "title": "Life Star 55 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:22.997Z"
+        },
+        {
+          "id": 3845,
+          "code": "3845",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/lifestar-50-smart-tv-dJAEhi3AJyDARyTzK4yPYVHO.html",
+          "url_hash": "c8be65858ea36e76f7a2d5ab016c2329f67cc8578d1ba9700928f6ed47b05a93",
+          "title": "Lifestar 50 Smart Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:23.281Z"
         }
       ]
     }
