@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 333,
+      "next_id": 334,
       "links": [
         {
           "id": 1,
@@ -41010,6 +41010,16 @@
           "title": "Cash Service Attendant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:23.497Z"
+        },
+        {
+          "id": 333,
+          "code": "0333",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/cashier-academic-program-officer-and-duplication-administrator-vacancies-2026-ee9c3644",
+          "url_hash": "1f6f1b2e2ce9e64fc12d26d6b6f545a9ee6c378b0ce385304e2d0c6845f0af86",
+          "title": "Cashier, Academic Program Officer and Duplication Administrator Vacancies – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:23.642Z"
         }
       ]
     }
