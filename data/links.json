@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1337,
+      "next_id": 1338,
       "links": [
         {
           "id": 1,
@@ -51050,6 +51050,16 @@
           "title": "Project Manager (PM)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:29.758Z"
+        },
+        {
+          "id": 1337,
+          "code": "1337",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/EsURwQncSd-hr-opertional-head",
+          "url_hash": "1ad658d0f1ca18136ab526aaf1d4c990bf1dda097334e67b6efb6125539cf579",
+          "title": "HR Opertional Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:29.981Z"
         }
       ]
     }
