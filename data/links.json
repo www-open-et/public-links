@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2781,
+      "next_id": 2782,
       "links": [
         {
           "id": 1,
@@ -65490,6 +65490,16 @@
           "title": "Senior Safty Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:09.270Z"
+        },
+        {
+          "id": 2781,
+          "code": "2781",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ojBNor9eMB-quantity-surveyor",
+          "url_hash": "a244f08204680e1b9b8fbf410dd15353965223c9073afd05c159b3d8674b7903",
+          "title": "QUANTITY SURVEYOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:09.550Z"
         }
       ]
     }
