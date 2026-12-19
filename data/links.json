@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6508,
+      "next_id": 6509,
       "links": [
         {
           "id": 1,
@@ -102760,6 +102760,16 @@
           "title": "Used Hitachi350 Exacvater",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:47.715Z"
+        },
+        {
+          "id": 6508,
+          "code": "6508",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/heavy-equipments-machinery/used-saga-jackhammer-BiNzWyk6vLlMq9AF6u1ffjrP.html",
+          "url_hash": "1c316af4cb8d4b52af0c22fd49c51e3805151b8a59c215f9435839ffc6e52f10",
+          "title": "Used Saga Jackhammer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:48.193Z"
         }
       ]
     }
