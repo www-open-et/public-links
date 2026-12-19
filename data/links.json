@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 179,
+      "next_id": 180,
       "links": [
         {
           "id": 1,
@@ -39470,6 +39470,16 @@
           "title": "Procurement & Supply Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:58.979Z"
+        },
+        {
+          "id": 179,
+          "code": "0179",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdwG10MqzjdkrXR_KzbC6euXMkgYAxLfjerpH_e2RYTJCdmNA/viewform?usp=publish-editor",
+          "url_hash": "a331550dcd5dbf73f690dabc0c00ace280b8a67bca4f806086883013edbc641c",
+          "title": "Shelter Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:59.099Z"
         }
       ]
     }
