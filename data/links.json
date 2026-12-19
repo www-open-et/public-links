@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1576,
+      "next_id": 1577,
       "links": [
         {
           "id": 1,
@@ -53440,6 +53440,16 @@
           "title": "Environmental Compliance / Leather Processing Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:24.878Z"
+        },
+        {
+          "id": 1576,
+          "code": "1576",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Kk3rXtKbOP-sales-manager-agricultural-machinery",
+          "url_hash": "85bf46e2e02f14305066ab0055b97c6dfae0812c0ca8c63cce00647c89802510",
+          "title": "Sales Manager-Agricultural Machinery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:25.075Z"
         }
       ]
     }
