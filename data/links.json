@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3671,
+      "next_id": 3672,
       "links": [
         {
           "id": 1,
@@ -74390,6 +74390,16 @@
           "title": "Industrial Standing Fan 2 Un 1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:30.429Z"
+        },
+        {
+          "id": 3671,
+          "code": "3671",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/home-appliances/kumtel-room-heater-4W7DTfqq2GDbGbFsrc810N5n.html",
+          "url_hash": "d37112828b6cf7c5264faf3e3e8d29dc1b353853666256f52bc38fb295908df4",
+          "title": "Kumtel Room Heater",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:30.739Z"
         }
       ]
     }
