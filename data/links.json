@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3783,
+      "next_id": 3784,
       "links": [
         {
           "id": 1,
@@ -75510,6 +75510,16 @@
           "title": "New Balance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:04.433Z"
+        },
+        {
+          "id": 3783,
+          "code": "3783",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/shoes/nike-air-force-b6ekk5gnXu6EhMpcx3HezlCH.html",
+          "url_hash": "23f2e69a200ed9deceda35b5db9d220f82e648148533020bd1315d3e359410dd",
+          "title": "Nike Air Force",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:04.752Z"
         }
       ]
     }
