@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7550,
+      "next_id": 7551,
       "links": [
         {
           "id": 1,
@@ -113180,6 +113180,16 @@
           "title": "Junior Attorney, Litigation for Addis Ababa, Head Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:49.232Z"
+        },
+        {
+          "id": 7550,
+          "code": "7550",
+          "business": "yayehutmarket",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/",
+          "url_hash": "74e041bc4425259da6c47032bf51c402d3f720cdda6892c44c3e9f376d1b29bd",
+          "title": "Internship 133/2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:49.788Z"
         }
       ]
     }
