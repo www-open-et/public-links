@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4746,
+      "next_id": 4747,
       "links": [
         {
           "id": 1,
@@ -85140,6 +85140,16 @@
           "title": "Microsoft 365 Personal Subscription 1 Year",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:30.924Z"
+        },
+        {
+          "id": 4746,
+          "code": "4746",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computer-and-it-services/paramount-subscription-v2PQUPPCEVqO674H4ZQjHKrE.html",
+          "url_hash": "25d48b39a8ae752c30620f6f99d74a71407b98d2c1109201315caff27d6efaed",
+          "title": "Paramount + Subscription",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:31.299Z"
         }
       ]
     }
