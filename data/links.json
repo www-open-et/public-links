@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 16,
+      "next_id": 17,
       "links": [
         {
           "id": 1,
@@ -37840,6 +37840,16 @@
           "title": "Project Officers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:34.237Z"
+        },
+        {
+          "id": 16,
+          "code": "0016",
+          "business": "yayehutmarket",
+          "url": "http://www.danfe-et.org/",
+          "url_hash": "7acb2cc996bbffe2001feb27d6f66e9831eb80cca5a8f057b5dc275d797a4f0f",
+          "title": "MENTAL HEALTH AND PSYCHOSOCIAL SUPPORT (MHPSS) OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:34.391Z"
         }
       ]
     }
