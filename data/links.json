@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1874,
+      "next_id": 1875,
       "links": [
         {
           "id": 1,
@@ -56420,6 +56420,16 @@
           "title": "Structural Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:28.917Z"
+        },
+        {
+          "id": 1874,
+          "code": "1874",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/T4SAYR35pZ-senior-tax-accountant",
+          "url_hash": "367cb355b35453069d6b36a75468ab995eeb2d34bfa02f5f36e8f05e16c51abe",
+          "title": "Senior Tax Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:29.170Z"
         }
       ]
     }
