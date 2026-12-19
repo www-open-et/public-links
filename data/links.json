@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7140,
+      "next_id": 7141,
       "links": [
         {
           "id": 1,
@@ -109080,6 +109080,16 @@
           "title": "Available Washint",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:36.104Z"
+        },
+        {
+          "id": 7140,
+          "code": "7140",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/musical-instruments/drum-set-deraame-rUQTQkpmpx6SPyxki8hJlpK8.html",
+          "url_hash": "3052c47ac2b200c02552e1ec0bfe3abd4d68b6ce47664c07b49baa9b8eecdbc3",
+          "title": "Drum Set / ድራም",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:36.582Z"
         }
       ]
     }
