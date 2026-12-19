@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2325,
+      "next_id": 2326,
       "links": [
         {
           "id": 1,
@@ -60930,6 +60930,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:16.150Z"
+        },
+        {
+          "id": 2325,
+          "code": "2325",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/e5CYfqnQNT-hr-administration-officer",
+          "url_hash": "975dbf42b4b3cac3143a3b1bc46ccc6341cc90cf7912024ed34fc42821f05b5f",
+          "title": "HR & Administration Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:16.362Z"
         }
       ]
     }
