@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3528,
+      "next_id": 3529,
       "links": [
         {
           "id": 1,
@@ -72960,6 +72960,16 @@
           "title": "5 In 1 Mama Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:46.678Z"
+        },
+        {
+          "id": 3528,
+          "code": "3528",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/babies-and-kids-accessories/9-in-1-machaawacaa-yadede-maakakiyaa-smart-rattle-9TJBTex8AWZCDLtygzTtk2CJ.html",
+          "url_hash": "f6f453496c098d2db4b436c4178a7a65264c59296892816202404123e1df84f4",
+          "title": "9 in 1 መጫወቻ የድድ ማከኪያ Smart Rattle",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:46.980Z"
         }
       ]
     }
