@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6765,
+      "next_id": 6766,
       "links": [
         {
           "id": 1,
@@ -105330,6 +105330,16 @@
           "title": "Ladies Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:50.123Z"
+        },
+        {
+          "id": 6765,
+          "code": "6765",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/bags/luxury-handbag-with-a-contemporary-edge-uCCShI70B48XTCyI10PqNtNx.html",
+          "url_hash": "699b46ca0520962e6d749b79aace352c0fcb87a9b7d852abaeddcafb5f71e3f7",
+          "title": "Luxury Handbag With a Contemporary Edge",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:50.589Z"
         }
       ]
     }
