@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2503,
+      "next_id": 2504,
       "links": [
         {
           "id": 1,
@@ -62710,6 +62710,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:59.840Z"
+        },
+        {
+          "id": 2503,
+          "code": "2503",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/iPw8AGAZZW-office-manager-technical-assistant",
+          "url_hash": "aef1114fb1a3859af07653c8aa360be0ee4427296fc870b9c338bc6cbdeb8c26",
+          "title": "Office Manager / Technical Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:00.103Z"
         }
       ]
     }
