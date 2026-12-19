@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6719,
+      "next_id": 6720,
       "links": [
         {
           "id": 1,
@@ -104870,6 +104870,16 @@
           "title": "Part Time Accountant and Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:29.720Z"
+        },
+        {
+          "id": 6719,
+          "code": "6719",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/advertising-and-marketing-cvs/graphic-design-branding-services-kH0mPbDVTKXCISdQjbd3IPHg.html",
+          "url_hash": "972736ecc205bab9035a202e5639e0629288ffb93275815c197b64a328de5ab5",
+          "title": "Graphic Design Branding Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:30.234Z"
         }
       ]
     }
