@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5925,
+      "next_id": 5926,
       "links": [
         {
           "id": 1,
@@ -96930,6 +96930,16 @@
           "title": "Elegant and Luxury Brand Women's Watch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:35.365Z"
+        },
+        {
+          "id": 5925,
+          "code": "5925",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/elegant-cartier-style-ladies-oval-bangle-watch-brand-new-e0rE9nwJGeAtTDrfHFKElBcx.html",
+          "url_hash": "cb4c3e1d201363807a68c273db3a98dbda327d413525651c6a63fc39e1ce9a26",
+          "title": "Elegant Cartier-Style Ladies Oval Bangle Watch - Brand New",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:35.764Z"
         }
       ]
     }
