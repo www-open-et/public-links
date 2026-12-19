@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6186,
+      "next_id": 6187,
       "links": [
         {
           "id": 1,
@@ -99540,6 +99540,16 @@
           "title": "Welding Max",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:25.181Z"
+        },
+        {
+          "id": 6186,
+          "code": "6186",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/rental-services/happy-birthday-neon-light-for-rent-855ZsCkA7T8xuyjZ05kKTAkU.html",
+          "url_hash": "45ede6516a8cb74703164ef02a140843878594f9599695737ba8a1647b89f1b0",
+          "title": "Happy Birthday Neon Light for Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:25.621Z"
         }
       ]
     }
