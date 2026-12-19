@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2394,
+      "next_id": 2395,
       "links": [
         {
           "id": 1,
@@ -61620,6 +61620,16 @@
           "title": "Coffee Processing Factory Shift Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:33.679Z"
+        },
+        {
+          "id": 2394,
+          "code": "2394",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/fv6PAvWHuZ-branch-expansion-manager",
+          "url_hash": "fbf0b7c5d56c9866b02ebbbb7939b669696b05cbdb47334eca1463758b2538ae",
+          "title": "Branch Expansion Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:33.911Z"
         }
       ]
     }
