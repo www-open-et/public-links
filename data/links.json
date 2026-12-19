@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6976,
+      "next_id": 6977,
       "links": [
         {
           "id": 1,
@@ -107440,6 +107440,16 @@
           "title": "Bookshelves",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:24.678Z"
+        },
+        {
+          "id": 6976,
+          "code": "6976",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/butty-bookshelves-gsULbgYPBaL33PgdRuukUfvf.html",
+          "url_hash": "462d92a16a3955e932927334c89b742a886f08adf44afa4d92716ad83b3823d0",
+          "title": "Butty Bookshelves",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:25.085Z"
         }
       ]
     }
