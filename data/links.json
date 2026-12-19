@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4307,
+      "next_id": 4308,
       "links": [
         {
           "id": 1,
@@ -80750,6 +80750,16 @@
           "title": "Eye Glass Butter Fly Birabiro Meneser",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:52.345Z"
+        },
+        {
+          "id": 4307,
+          "code": "4307",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/fashion-unique-umbrella-yantila-3BQdnxweOKss5jO43bAiX4a6.html",
+          "url_hash": "940bb027c26b2a77a8bc8da36c996e384b48aabf2c2bb325042d11bb77440c67",
+          "title": "Fashion Unique Umbrella Yantila",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:53.101Z"
         }
       ]
     }
