@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2163,
+      "next_id": 2164,
       "links": [
         {
           "id": 1,
@@ -59310,6 +59310,16 @@
           "title": "Executive Secretary to the Plant Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:37.780Z"
+        },
+        {
+          "id": 2163,
+          "code": "2163",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/aAuD7QinqF-call-for-consultancy-service-for-outsourcing-data-encoding-support-snv-in-ethiopia-rayee-ii-programme",
+          "url_hash": "345ea3d63395c20c587589802c1a3ed298de3d02e132495069282038082831be",
+          "title": "Call for Consultancy Service for Outsourcing Data Encoding Support SNV in Ethiopia - RAYEE II Progra",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:37.993Z"
         }
       ]
     }
