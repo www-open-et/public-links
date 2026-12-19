@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3150,
+      "next_id": 3151,
       "links": [
         {
           "id": 1,
@@ -69180,6 +69180,16 @@
           "title": "Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:52.004Z"
+        },
+        {
+          "id": 3150,
+          "code": "3150",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xQSiNjd1yh-talent-acquisition-specialist",
+          "url_hash": "afdf38659c0259082d05e86ecae8e6a5e9411775afa324ba25030706a48392d1",
+          "title": "Talent Acquisition Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:52.351Z"
         }
       ]
     }
