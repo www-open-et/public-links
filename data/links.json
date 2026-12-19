@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5961,
+      "next_id": 5962,
       "links": [
         {
           "id": 1,
@@ -97290,6 +97290,16 @@
           "title": "Dr.Gadde2566",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:50.043Z"
+        },
+        {
+          "id": 5961,
+          "code": "5961",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/east-shewa/sales-and-telemarketing-cvs/online-marketer-and-sales-hmEIwJOe4PcAgOCjaeontVpB.html",
+          "url_hash": "6257ce083ac905b784ff3daa50839732e0d236de8622183c417f2b9b5f5f3837",
+          "title": "Online Marketer and Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:50.413Z"
         }
       ]
     }
