@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5276,
+      "next_id": 5277,
       "links": [
         {
           "id": 1,
@@ -90440,6 +90440,16 @@
           "title": "Apple iPhone 13 Pro Max 256 GB Green",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:01.797Z"
+        },
+        {
+          "id": 5276,
+          "code": "5276",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/apple-iphone-14-pro-128-gb-purple-cXW5TH8SJY25cB5cfyahmU73.html",
+          "url_hash": "0dea23d318cfb8d73089383e2fd7a5c66d472b99afc79f9c9bc1e44573f2f73f",
+          "title": "Apple iPhone 14 Pro 128 GB Purple",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:02.217Z"
         }
       ]
     }
