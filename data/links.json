@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4817,
+      "next_id": 4818,
       "links": [
         {
           "id": 1,
@@ -85850,6 +85850,16 @@
           "title": "Computer Science, Web Developer, Video Editor, Camera Man",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:56.969Z"
+        },
+        {
+          "id": 4817,
+          "code": "4817",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computing-and-it-cvs/mobile-repair-fOm6m2eopoMx1oTmfrAQV1lX.html",
+          "url_hash": "f82e85da9535384faf4d299d050057c5e39e0967c0ccad858ed86931dc0c04c6",
+          "title": "Mobile Repair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:57.300Z"
         }
       ]
     }
