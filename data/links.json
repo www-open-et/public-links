@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5947,
+      "next_id": 5948,
       "links": [
         {
           "id": 1,
@@ -97150,6 +97150,16 @@
           "title": "Rolex Oyster Perpetual Day-Date Watch,",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:44.244Z"
+        },
+        {
+          "id": 5947,
+          "code": "5947",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/rolex-womens-watch-q0gA2kU95rlqm4otjE2hpneT.html",
+          "url_hash": "008c34828482603fa86c3a268c8f23548d7664af65732cd89a114ea7405309e9",
+          "title": "Rolex Women's Watch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:44.706Z"
         }
       ]
     }
