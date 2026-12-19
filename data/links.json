@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5880,
+      "next_id": 5881,
       "links": [
         {
           "id": 1,
@@ -96480,6 +96480,16 @@
           "title": "Kids Toy Drone",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:16.018Z"
+        },
+        {
+          "id": 5880,
+          "code": "5880",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/toys/magnetic-dart-dUiBNpbiSt8irp7vinI0l8Wj.html",
+          "url_hash": "89eb563cee910c0b6e5b6bf1ac9625eee77831029ced51996ba1ff602300c393",
+          "title": "Magnetic Dart",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:16.430Z"
         }
       ]
     }
