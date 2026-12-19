@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1597,
+      "next_id": 1598,
       "links": [
         {
           "id": 1,
@@ -53650,6 +53650,16 @@
           "title": "Partner Performance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:29.258Z"
+        },
+        {
+          "id": 1597,
+          "code": "1597",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/LNYC2k3IWt-senior-marketing-officer",
+          "url_hash": "a83ed11d5d5e0f7d742b3886eededef3aad0b91b85820756093ee8ef86dbe9c1",
+          "title": "Senior Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:29.484Z"
         }
       ]
     }
