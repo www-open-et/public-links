@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 797,
+      "next_id": 798,
       "links": [
         {
           "id": 1,
@@ -45650,6 +45650,16 @@
           "title": "Sales Clerk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:45.219Z"
+        },
+        {
+          "id": 797,
+          "code": "0797",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/1ncvF9nzgV-senior-accountant",
+          "url_hash": "7e4a941c3ba8590791c2495401f4fdeca8e43dcd24bc3c542c892b3a9f231cc5",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:45.411Z"
         }
       ]
     }
