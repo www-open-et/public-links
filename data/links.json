@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6480,
+      "next_id": 6481,
       "links": [
         {
           "id": 1,
@@ -102480,6 +102480,16 @@
           "title": "Public One Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:35.015Z"
+        },
+        {
+          "id": 6480,
+          "code": "6480",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/farm-animal-feed-supplements/doa-nutrition-complex-premix-2-5-zMkAnlgFqHCkfSnmQcNVwT04.html",
+          "url_hash": "4729fe91d241cdeb99f59f91d6dda892f25b41e8b3f05cc5f1718f5f497d584c",
+          "title": "Doa Nutrition Complex Premix 2.5%",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:35.406Z"
         }
       ]
     }
