@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4762,
+      "next_id": 4763,
       "links": [
         {
           "id": 1,
@@ -85300,6 +85300,16 @@
           "title": "Laptop Lenovo ThinkPad T450 8GB Intel Core I5 HDD 500GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:36.760Z"
+        },
+        {
+          "id": 4762,
+          "code": "4762",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-desktop-computer-lenovo-4gb-intel-core-i3-hdd-1t-ddPKhx0okt9DuTtG456Mq2XM.html",
+          "url_hash": "dfbc028b0dc3d15c706f4c6e169e63246efa474a08cb594648b0c9393e5fc2b6",
+          "title": "New Desktop Computer Lenovo 4GB Intel Core i3 HDD 1T",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:37.081Z"
         }
       ]
     }
