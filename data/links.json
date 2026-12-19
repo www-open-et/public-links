@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7160,
+      "next_id": 7161,
       "links": [
         {
           "id": 1,
@@ -109280,6 +109280,16 @@
           "title": "Water Dental Floss",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:45.018Z"
+        },
+        {
+          "id": 7160,
+          "code": "7160",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/oral-care/water-dental-floss-oQisuWAUEwEIhdt3SeyxvKmy.html",
+          "url_hash": "a1dfc55adbd36031bbf44e69275f5201e340fe2dc202e4daca6b99e9495f4925",
+          "title": "Water Dental Floss",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:45.555Z"
         }
       ]
     }
