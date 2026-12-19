@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3487,
+      "next_id": 3488,
       "links": [
         {
           "id": 1,
@@ -72550,6 +72550,16 @@
           "title": "Truck Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:34.902Z"
+        },
+        {
+          "id": 3487,
+          "code": "3487",
+          "business": "yayehutmarket",
+          "url": "https://https//ccba.erecruit.co/candidateapp/Jobs/View/CCB261205-2",
+          "url_hash": "4377a7509e7641ffbd479925c101dc1045527ae45e1380934f59469683ca45a0",
+          "title": "Accountant: Accounts Payable",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:35.159Z"
         }
       ]
     }
