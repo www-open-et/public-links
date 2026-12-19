@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3525,
+      "next_id": 3526,
       "links": [
         {
           "id": 1,
@@ -72930,6 +72930,16 @@
           "title": "የተለያዩ ስራዎች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:45.829Z"
+        },
+        {
+          "id": 3525,
+          "code": "3525",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/advertising-and-marketing-jobs/hiring-tiktok-live-host-full-time-part-time-so4EN83iP4l94x9dwigAX0nb.html",
+          "url_hash": "59ceed62baecc5f7e6776533d23c2f23e76c2046a8456b83048246da26cbecba",
+          "title": "Hiring: Tiktok Live Host (Full-Time/Part-Time)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:46.095Z"
         }
       ]
     }
