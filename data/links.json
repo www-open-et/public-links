@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7331,
+      "next_id": 7332,
       "links": [
         {
           "id": 1,
@@ -110990,6 +110990,16 @@
           "title": "Trucker. Balatoli Botte",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:03.837Z"
+        },
+        {
+          "id": 7331,
+          "code": "7331",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/trucker-balatoli-n8BhGanZuWz3i9ze3sJa5xqY.html",
+          "url_hash": "e6bf5b05a3fa406bb4c84f761577dc86bba70c239b9521f8d78ced10a2f18091",
+          "title": "Trucker. Balatoli",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:04.224Z"
         }
       ]
     }
