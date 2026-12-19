@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1796,
+      "next_id": 1797,
       "links": [
         {
           "id": 1,
@@ -55640,6 +55640,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:12.023Z"
+        },
+        {
+          "id": 1796,
+          "code": "1796",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/QvFWpNSe5a-junior-contract-engineer",
+          "url_hash": "b3695b71b8291573ad78a050634fd34c2db8ab370798c16c5079758c67203741",
+          "title": "Junior Contract Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:12.227Z"
         }
       ]
     }
