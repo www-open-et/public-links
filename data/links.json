@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6301,
+      "next_id": 6302,
       "links": [
         {
           "id": 1,
@@ -100690,6 +100690,16 @@
           "title": "Versace Eros",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:14.586Z"
+        },
+        {
+          "id": 6301,
+          "code": "6301",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/furniture/kitchen-cabinet-1-20-1-50-7OoeYnp3TcFbCcEGyqU5PRVL.html",
+          "url_hash": "1722ef41c7f7edf37921616ee33a55ab86b7b5975a3b3ec55c2e94c3d197cecf",
+          "title": "Kitchen Cabinet 1.20 1.50",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:15.071Z"
         }
       ]
     }
