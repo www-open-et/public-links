@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2582,
+      "next_id": 2583,
       "links": [
         {
           "id": 1,
@@ -63500,6 +63500,16 @@
           "title": "Sexual and Reproductive Health and Right (SRHR) Project Officer(Jimma)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:19.480Z"
+        },
+        {
+          "id": 2582,
+          "code": "2582",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/k6krUDkNk0-branch-laon-officer",
+          "url_hash": "28deda93a4f59a626acadc09ac3795d1b6edfaa1bf895e5a977e5a79eef76699",
+          "title": "Branch Laon Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:19.715Z"
         }
       ]
     }
