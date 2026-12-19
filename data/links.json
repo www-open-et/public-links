@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4626,
+      "next_id": 4627,
       "links": [
         {
           "id": 1,
@@ -83940,6 +83940,16 @@
           "title": "የታዋቂዉ ብራንድ Mamas Papas 3-Piece Jumpsuit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:47.697Z"
+        },
+        {
+          "id": 4626,
+          "code": "4626",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-furniture/baby-study-desk-dCNFF8ZyN7mrZp78OV1U0Cks.html",
+          "url_hash": "c07afe1c55146dbb27db857057c6efe59f5b7490006107bfebe65da115ab288c",
+          "title": "Baby Study Desk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:48.090Z"
         }
       ]
     }
