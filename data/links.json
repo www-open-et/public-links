@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5554,
+      "next_id": 5555,
       "links": [
         {
           "id": 1,
@@ -93220,6 +93220,16 @@
           "title": "Industrial Maintenance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:52.960Z"
+        },
+        {
+          "id": 5554,
+          "code": "5554",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/repair-services/it-maintenance-hrZypRloMagisA7hSersfqTY.html",
+          "url_hash": "ba44448dc165dffcd4875aff6c4986bfa2a809bef08c4dbbaf68f686079216dd",
+          "title": "IT Maintenance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:53.299Z"
         }
       ]
     }
