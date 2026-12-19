@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5383,
+      "next_id": 5384,
       "links": [
         {
           "id": 1,
@@ -91510,6 +91510,16 @@
           "title": "Listerine Cool Mint Deep Mouth Wash",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:43.894Z"
+        },
+        {
+          "id": 5383,
+          "code": "5383",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/marvis-jasmin-mint-toothpaste-m8WsfgawdyombolFIrVD8X4O.html",
+          "url_hash": "3e961932109a374907e6ea0e0e7ec8da4a39ec9786ed13b5365e8bcb0e173b19",
+          "title": "Marvis Jasmin Mint Toothpaste",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:44.281Z"
         }
       ]
     }
