@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3582,
+      "next_id": 3583,
       "links": [
         {
           "id": 1,
@@ -73500,6 +73500,16 @@
           "title": "Newborn Baby",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:02.855Z"
+        },
+        {
+          "id": 3582,
+          "code": "3582",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-clothing/newborn-baby-winter-clothes-bear-seIVBSKyQf1gbWPBonVk5Krt.html",
+          "url_hash": "aefe57d39948ac51ac217a10e8981e8340006622afea2c5f3f9c1176bdba4e42",
+          "title": "Newborn Baby Winter Clothes Bear",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:03.107Z"
         }
       ]
     }
