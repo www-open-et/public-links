@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6085,
+      "next_id": 6086,
       "links": [
         {
           "id": 1,
@@ -98530,6 +98530,16 @@
           "title": "Water Glasses Complete With Serving Dish",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:42.617Z"
+        },
+        {
+          "id": 6085,
+          "code": "6085",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/kitchen-appliances/olive-smokeless-charcoal-stove-as4KjB4sW9BO6B0w13E2fDoP.html",
+          "url_hash": "1eaf1c841de86b6a7f358ba05a658318fd974c282b71ae87ee1da8b26afc283b",
+          "title": "Olive Smokeless Charcoal Stove",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:43.006Z"
         }
       ]
     }
