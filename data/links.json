@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5649,
+      "next_id": 5650,
       "links": [
         {
           "id": 1,
@@ -94170,6 +94170,16 @@
           "title": "La Roche-Posay Toleriane Purifying Foaming Facial Cleanser",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:32.058Z"
+        },
+        {
+          "id": 5649,
+          "code": "5649",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/la-roche-posay-vitamin-c-gel-moussant-hFjugBhFGcdQ5XiQ54GPPqAJ.html",
+          "url_hash": "a6d7c159a83737187d7584e815ba8403283ffa1b824f82457afd4d8fb84037fc",
+          "title": "La Roche-Posay Vitamin C Gel Moussant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:32.437Z"
         }
       ]
     }
