@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5138,
+      "next_id": 5139,
       "links": [
         {
           "id": 1,
@@ -89060,6 +89060,16 @@
           "title": "Deep Fryer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:08.847Z"
+        },
+        {
+          "id": 5138,
+          "code": "5138",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/delta-60x90-oven-u3WIYHIKC6CPDeJhbNJGiwRM.html",
+          "url_hash": "fdef24e8e1953f6efbc02b4fc3eb56d6609cb3fd6fcf46170183180fbdf6294e",
+          "title": "Delta 60x90 Oven",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:09.207Z"
         }
       ]
     }
