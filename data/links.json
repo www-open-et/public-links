@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6978,
+      "next_id": 6979,
       "links": [
         {
           "id": 1,
@@ -107460,6 +107460,16 @@
           "title": "Extra Bonded Mattress",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:25.537Z"
+        },
+        {
+          "id": 6978,
+          "code": "6978",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/folding-bed-hiking-tour-camping-meFrsbjeaeQhyJSspIg9SGXg.html",
+          "url_hash": "22639c67d8d33c9528cf7e7100aeb1a8c8e6400411f00d504ad906a0e7faa915",
+          "title": "Folding Bed Hiking, Tour, Camping",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:25.952Z"
         }
       ]
     }
