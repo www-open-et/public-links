@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5747,
+      "next_id": 5748,
       "links": [
         {
           "id": 1,
@@ -95150,6 +95150,16 @@
           "title": "Quality Shoe Rack",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:12.833Z"
+        },
+        {
+          "id": 5747,
+          "code": "5747",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/storage-organization/saves-space-4-tier-moveable-corner-storage-rack-uir3aSM0koR1CRYDs0k1hTn.html",
+          "url_hash": "11f4868e51bd7039fa21b7540067f3e1bf59d7a4977f54dcf32cdb922894a718",
+          "title": "Saves Space 4 Tier Moveable Corner Storage Rack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:13.194Z"
         }
       ]
     }
