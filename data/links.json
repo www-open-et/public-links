@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5958,
+      "next_id": 5959,
       "links": [
         {
           "id": 1,
@@ -97260,6 +97260,16 @@
           "title": "Logistics/Administration/Sells Marketing/Safety Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:48.961Z"
+        },
+        {
+          "id": 5958,
+          "code": "5958",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/dire-dawa-city/manufacturing-equipments/fasaashe-saamunaa-shaamepo-enaa-konedeshenare-maameracaa-maashene-fN89ELL4nzBYYkRDcKCTsxxo.html",
+          "url_hash": "05bc614da833d53a23f1c70b49f447a3bdb287e1adf19b373b2d91353868c3ad",
+          "title": "ፈሳሽ ሳሙና, ሻምፖ, እና ኮንድሽነር ማምረቻ ማሽን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:49.300Z"
         }
       ]
     }
