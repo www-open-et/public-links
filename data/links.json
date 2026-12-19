@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7094,
+      "next_id": 7095,
       "links": [
         {
           "id": 1,
@@ -108620,6 +108620,16 @@
           "title": "Residential Plot for Sale Ayat Area 500 M2",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:16.167Z"
+        },
+        {
+          "id": 7094,
+          "code": "7094",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/land-and-plots-for-sale/yamanoreyaa-botaa-sheyaache-ayaate-ayare-manegade-akaabaabi-xxtpf8BV0gwsikyQAoYlZRIl.html",
+          "url_hash": "b323fbd805fbeeb42852b760e8632c909bdbcfebeeea47ef44c3399dac951cc5",
+          "title": "የመኖርያ ቦታ ሽያጭ አያት አየር መንገድ አካባቢ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:16.589Z"
         }
       ]
     }
