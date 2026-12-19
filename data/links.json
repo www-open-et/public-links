@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1883,
+      "next_id": 1884,
       "links": [
         {
           "id": 1,
@@ -56510,6 +56510,16 @@
           "title": "Office Manager & Tourism Operations Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:30.948Z"
+        },
+        {
+          "id": 1883,
+          "code": "1883",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/TIIbFPDlOQ-finance-and-administration-officer",
+          "url_hash": "4e380388ae1f14d6130b24b6da1e9dfcac680ed407afe449c81dc0ddaca25a22",
+          "title": "Finance and Administration Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:31.136Z"
         }
       ]
     }
