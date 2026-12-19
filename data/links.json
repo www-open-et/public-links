@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4508,
+      "next_id": 4509,
       "links": [
         {
           "id": 1,
@@ -82760,6 +82760,16 @@
           "title": "BYD Seagull 2024 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:05.106Z"
+        },
+        {
+          "id": 4508,
+          "code": "4508",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/byd-song-plus-2025-izk3dbHOQx6qKfAUZp76lUC0.html",
+          "url_hash": "209fddcca0a6c34aca98771e04a5b7cb9f8c039dfeb92fae17776bfe0f563c09",
+          "title": "BYD Song Plus 2025",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:05.525Z"
         }
       ]
     }
