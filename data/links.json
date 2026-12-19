@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3223,
+      "next_id": 3224,
       "links": [
         {
           "id": 1,
@@ -69910,6 +69910,16 @@
           "title": "Lawyer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:13.070Z"
+        },
+        {
+          "id": 3223,
+          "code": "3223",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/z4MX8dG1AO-senior-sales-representative",
+          "url_hash": "a9c6c9e7fe8a333bffee5d5df80a8c71b11031f2732d74d1ccda96c555b90cd5",
+          "title": "Senior Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:13.641Z"
         }
       ]
     }
