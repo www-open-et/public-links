@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6418,
+      "next_id": 6419,
       "links": [
         {
           "id": 1,
@@ -101860,6 +101860,16 @@
           "title": "Water Proofing Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:07.683Z"
+        },
+        {
+          "id": 6418,
+          "code": "6418",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/building-and-trades-services/we-are-your-plumbers-yxmIKyAm4uRk6WaC8AMUYxKx.html",
+          "url_hash": "acf991418495ed01a29890718a66051e9ad7b4a675e2e0afa5b50286ecbf277a",
+          "title": "We Are Your Plumbers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:08.176Z"
         }
       ]
     }
