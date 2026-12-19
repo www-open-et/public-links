@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2081,
+      "next_id": 2082,
       "links": [
         {
           "id": 1,
@@ -58490,6 +58490,16 @@
           "title": "English Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:15.031Z"
+        },
+        {
+          "id": 2081,
+          "code": "2081",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/YMbcz9GWyp-data-analyst-engineer",
+          "url_hash": "bef029de135f55cf0ed51d306ae5a390a2e6d1517d42025cc31b5e3783b90d79",
+          "title": "Data Analyst Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:15.272Z"
         }
       ]
     }
