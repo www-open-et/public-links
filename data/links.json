@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 545,
+      "next_id": 546,
       "links": [
         {
           "id": 1,
@@ -43130,6 +43130,16 @@
           "title": "Mechanical, Electrical and Quality Control Job Vacancies – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:00.908Z"
+        },
+        {
+          "id": 545,
+          "code": "0545",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/medical-pharmaceutical-accounting-and-it-job-vacancies-1509a56a",
+          "url_hash": "ae906ce19d2b9ea67073502f0071ead8520ff0b515fc97faf7b44c3827a132b8",
+          "title": "Medical, Pharmaceutical, Accounting and IT Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:01.148Z"
         }
       ]
     }
