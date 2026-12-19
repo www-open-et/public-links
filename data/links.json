@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5458,
+      "next_id": 5459,
       "links": [
         {
           "id": 1,
@@ -92260,6 +92260,16 @@
           "title": "Ddifferent Kinds of Collars for Dogs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:12.911Z"
+        },
+        {
+          "id": 5458,
+          "code": "5458",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/pets-accessories/dog-leashes-yY1NnaDdGVKDaf6fBEgEhNnz.html",
+          "url_hash": "81b6a1c3e4922e074bd2bf0aab0bce12ca97a4d544985b408836617ed6ca60b6",
+          "title": "Dog Leashes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:13.235Z"
         }
       ]
     }
