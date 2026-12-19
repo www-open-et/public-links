@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2132,
+      "next_id": 2133,
       "links": [
         {
           "id": 1,
@@ -59000,6 +59000,16 @@
           "title": "Protection Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:26.958Z"
+        },
+        {
+          "id": 2132,
+          "code": "2132",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ZUEGVWSb0u-senior-it-officer",
+          "url_hash": "8868af35b1cf55c0a6c0ae1512d4e75fd0edb81a7de4f76496375f18505afc16",
+          "title": "Senior IT Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:27.161Z"
         }
       ]
     }
