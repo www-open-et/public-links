@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4291,
+      "next_id": 4292,
       "links": [
         {
           "id": 1,
@@ -80590,6 +80590,16 @@
           "title": "Printer Toner 85a",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:44.531Z"
+        },
+        {
+          "id": 4291,
+          "code": "4291",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories-and-supplies-for-electronics/ps-5-controller-sale-for-new-year-pHue9odXvcRlyKU13ONzwda4.html",
+          "url_hash": "b5e58f3715a42372e4b8e7c4d02e219ea90697f800aaebe6a413921d912317aa",
+          "title": "Ps 5 Controller Sale For New Year",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:44.912Z"
         }
       ]
     }
