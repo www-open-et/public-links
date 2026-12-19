@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 285,
+      "next_id": 286,
       "links": [
         {
           "id": 1,
@@ -40530,6 +40530,16 @@
           "title": "Agricultural Value Chain and Market Development Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:15.597Z"
+        },
+        {
+          "id": 285,
+          "code": "0285",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/ahadu-bank-job-vacancy-2026-3-customer-service-positions-0a9ef92c",
+          "url_hash": "c3bbb98ef57ec9388279b500fbd798973bf18767ea16271846464fdad974908a",
+          "title": "Ahadu Bank Job Vacancy 2026 – 3 Customer Service Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:15.762Z"
         }
       ]
     }
