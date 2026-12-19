@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5215,
+      "next_id": 5216,
       "links": [
         {
           "id": 1,
@@ -89830,6 +89830,16 @@
           "title": "Js Lashes Glue Eye Lash Glue 10ml",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:38.245Z"
+        },
+        {
+          "id": 5215,
+          "code": "5215",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/mac-foundation-kBCfPSIsh19MhK8HrW7PXhYL.html",
+          "url_hash": "e381fa1bb7d0361afc9d0c1212c3210cb1e0f1a37e07f8920a24623bd2a77c31",
+          "title": "Mac Foundation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:38.601Z"
         }
       ]
     }
