@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4495,
+      "next_id": 4496,
       "links": [
         {
           "id": 1,
@@ -82630,6 +82630,16 @@
           "title": "Toyota HiAce 2008 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:00.695Z"
+        },
+        {
+          "id": 4495,
+          "code": "4495",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/toyota-hiace-2008-white-kWFqGpBdHXUQwr0TWE86uPVr.html",
+          "url_hash": "9ba345bdf7f9a5a0fe19648ccf85209cd04d11ee66b73052be53acabcc495a3f",
+          "title": "Toyota HiAce 2008 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:01.050Z"
         }
       ]
     }
