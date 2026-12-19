@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5625,
+      "next_id": 5626,
       "links": [
         {
           "id": 1,
@@ -93930,6 +93930,16 @@
           "title": "Nike Air Force 1 Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:21.584Z"
+        },
+        {
+          "id": 5625,
+          "code": "5625",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/sandal-shoes-2VgsarlnIFDYeI48KQBWgzOy.html",
+          "url_hash": "a477f0e38ad8524b632f040b79d66cbd6d6c4a32e2aebc250c0798692ff8d018",
+          "title": "Sandal Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:21.982Z"
         }
       ]
     }
