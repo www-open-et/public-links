@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5887,
+      "next_id": 5888,
       "links": [
         {
           "id": 1,
@@ -96550,6 +96550,16 @@
           "title": "Blue Star 55 Inch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:18.840Z"
+        },
+        {
+          "id": 5887,
+          "code": "5887",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/brand-new-epson-co-w01-projector-vLXd85POqHJeO3XFHpO0J2c.html",
+          "url_hash": "e307a9360aabfabc8310de07ed7e40a1a5ae8324e666cf51c700cc9c4290efbb",
+          "title": "Brand New EPSON Co-W01 Projector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:19.287Z"
         }
       ]
     }
