@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2952,
+      "next_id": 2953,
       "links": [
         {
           "id": 1,
@@ -67200,6 +67200,16 @@
           "title": "Human Resource officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:56.852Z"
+        },
+        {
+          "id": 2952,
+          "code": "2952",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/sRIApjiqvN-it-technical-support-officer",
+          "url_hash": "50f81152854caf76286da21d70329982fb481b6dfd3651959cf136873b0800da",
+          "title": "IT Technical Support Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:57.116Z"
         }
       ]
     }
