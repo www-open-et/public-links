@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5633,
+      "next_id": 5634,
       "links": [
         {
           "id": 1,
@@ -94010,6 +94010,16 @@
           "title": "የሴት Brand Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:24.980Z"
+        },
+        {
+          "id": 5633,
+          "code": "5633",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/advanced-clinicals-vitamin-c-anti-aging-serum-seKFLrA2UMHF4g73Gq4uk04Q.html",
+          "url_hash": "0826d4d56c71c31f772c76f3e1f7b5f3d117fc54b42628483244e074020d23ff",
+          "title": "Advanced Clinicals Vitamin C Anti-Aging Serum",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:25.356Z"
         }
       ]
     }
