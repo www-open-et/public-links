@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6010,
+      "next_id": 6011,
       "links": [
         {
           "id": 1,
@@ -97780,6 +97780,16 @@
           "title": "5kw Solar Panel Invertor and Lithium Ion Batteries",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:10.653Z"
+        },
+        {
+          "id": 6010,
+          "code": "6010",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/power-equipments/mixer-and-enjine-5PzNWPYnKhVHKNOh51ctyKKQ.html",
+          "url_hash": "9e0f404230a9fac7cadeffae4368c274fb6eab5b8f4ddcb2f9438e5eb502434f",
+          "title": "Mixer and Enjine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:11.047Z"
         }
       ]
     }
