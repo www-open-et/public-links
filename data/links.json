@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5883,
+      "next_id": 5884,
       "links": [
         {
           "id": 1,
@@ -96510,6 +96510,16 @@
           "title": "Valentine Teddy Bear Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:17.195Z"
+        },
+        {
+          "id": 5883,
+          "code": "5883",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/toys/yaho-toys-aiQLmxhWGU2XCv10Zp3nbDwj.html",
+          "url_hash": "18d90112a09ca3cd8d5772b798e1cb5a14580eca81b23d75cf95a3d039771fbb",
+          "title": "Yaho Toys",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:17.571Z"
         }
       ]
     }
