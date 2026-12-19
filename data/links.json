@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1080,
+      "next_id": 1081,
       "links": [
         {
           "id": 1,
@@ -48480,6 +48480,16 @@
           "title": "Junior Warehouse Admin",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:39.056Z"
+        },
+        {
+          "id": 1080,
+          "code": "1080",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8J3ZEt8E6W-project-officer",
+          "url_hash": "3a3fb6487ea14c047217d8e0f99fa54fc1c7badf3737c6027da277e10ccbb0b3",
+          "title": "Project Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:39.237Z"
         }
       ]
     }
