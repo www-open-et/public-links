@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7306,
+      "next_id": 7307,
       "links": [
         {
           "id": 1,
@@ -110740,6 +110740,16 @@
           "title": "Cinityuck. 2023. Only Cash",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:52.360Z"
+        },
+        {
+          "id": 7306,
+          "code": "7306",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/cinotruck-2021-jW4rXn521azw6GjmB3Z9L1Zb.html",
+          "url_hash": "8ad959f9e06a353b6fd91f70c7a0edf9d4dc96d3a20cdf7d4a6829ad9ffb64e3",
+          "title": "Cinotruck 2021",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:52.815Z"
         }
       ]
     }
