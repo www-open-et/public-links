@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1684,
+      "next_id": 1685,
       "links": [
         {
           "id": 1,
@@ -54520,6 +54520,16 @@
           "title": "Accountant: Accounts Payable",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:47.741Z"
+        },
+        {
+          "id": 1684,
+          "code": "1684",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/NvnlKrypJF-senior-electrician",
+          "url_hash": "e6d95d8377d4f9b60c32f07617c55c00b6876b519fdc3fde47e3e226ac416b04",
+          "title": "Senior Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:47.963Z"
         }
       ]
     }
