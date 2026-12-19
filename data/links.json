@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7434,
+      "next_id": 7435,
       "links": [
         {
           "id": 1,
@@ -112020,6 +112020,16 @@
           "title": "Driver and Expeditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:52.623Z"
+        },
+        {
+          "id": 7434,
+          "code": "7434",
+          "business": "yayehutmarket",
+          "url": "https://shorturl.at/x87JH",
+          "url_hash": "3f5656cb4ab91bacbd6095779dc954382015e6f5570aa558d9731b172fa5d5fb",
+          "title": "Archive Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:53.131Z"
         }
       ]
     }
