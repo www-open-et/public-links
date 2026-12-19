@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6205,
+      "next_id": 6206,
       "links": [
         {
           "id": 1,
@@ -99730,6 +99730,16 @@
           "title": "Good Wood for New Stok and Water Purpuse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:33.190Z"
+        },
+        {
+          "id": 6205,
+          "code": "6205",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/store-equipments/industrial-material-for-company-7w0fnnW9sYL15nXOumpDWYsy.html",
+          "url_hash": "8f7bf576767b0014db63fe3698603df17db5d3c78696e5202f81582200ce3ad6",
+          "title": "Industrial Material for Company",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:33.570Z"
         }
       ]
     }
