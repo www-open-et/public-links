@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3735,
+      "next_id": 3736,
       "links": [
         {
           "id": 1,
@@ -75030,6 +75030,16 @@
           "title": "Scooter 100kg",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:49.928Z"
+        },
+        {
+          "id": 3735,
+          "code": "3735",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/personal-mobility/tricycle-and-stroller-in-one-CjFF9RagEn2yYYm0EPnrITKp.html",
+          "url_hash": "706fc935e42df1fcf5f5b1b42177fb905e5d3f0452e3968c4121d1c61bb7747a",
+          "title": "Tricycle And Stroller In One",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:50.191Z"
         }
       ]
     }
