@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7167,
+      "next_id": 7168,
       "links": [
         {
           "id": 1,
@@ -109350,6 +109350,16 @@
           "title": "Paper Bag መብሻ እና መጨፍለቂያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:48.150Z"
+        },
+        {
+          "id": 7167,
+          "code": "7167",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/other-services/proposal-research-and-business-plan-and-data-entry-service-giYRC5QT3v7QsPfgZIAZD6ga.html",
+          "url_hash": "db1f1639cbf414ed3172e9f54e92e5a889e94ab1e4a8c117bd09ffa871e61ab0",
+          "title": "Proposal, Research and Business Plan and Data Entry Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:48.648Z"
         }
       ]
     }
