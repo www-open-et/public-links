@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7379,
+      "next_id": 7380,
       "links": [
         {
           "id": 1,
@@ -111470,6 +111470,16 @@
           "title": "Request for Quotation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:26.054Z"
+        },
+        {
+          "id": 7379,
+          "code": "7379",
+          "business": "yayehutmarket",
+          "url": "https://mbti.quiga.io/",
+          "url_hash": "ff53fea528a1ab2434fa79e318849cbd520a39dc181d5a242919420b86b966e8",
+          "title": "Global Marketing & Sales (AI-run team)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:26.526Z"
         }
       ]
     }
