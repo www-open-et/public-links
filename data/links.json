@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5377,
+      "next_id": 5378,
       "links": [
         {
           "id": 1,
@@ -91450,6 +91450,16 @@
           "title": "Generic Sonic Brand Toothbrush",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:41.588Z"
+        },
+        {
+          "id": 5377,
+          "code": "5377",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/hailicare-6-in-1-electric-toothbrush-dXLCrTuQ5Y5zNCAUqtZxVAYB.html",
+          "url_hash": "d93269b0bfe7f175cd8d5748de320091846a0cd15e06040b5322cf525b124235",
+          "title": "Hailicare 6-in-1 Electric Toothbrush",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:41.942Z"
         }
       ]
     }
