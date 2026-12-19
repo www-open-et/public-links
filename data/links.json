@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3334,
+      "next_id": 3335,
       "links": [
         {
           "id": 1,
@@ -71020,6 +71020,16 @@
           "title": "Education Project Officer (EPO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:51.273Z"
+        },
+        {
+          "id": 3334,
+          "code": "3334",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/E5Q2kgkDJvuYDtV46",
+          "url_hash": "2fd11f1a52287cd87bba490afa6f4ac4bd89cd24fd926475f092774a90a68e4f",
+          "title": "Case Management Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:51.589Z"
         }
       ]
     }
