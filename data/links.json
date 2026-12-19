@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1650,
+      "next_id": 1651,
       "links": [
         {
           "id": 1,
@@ -54180,6 +54180,16 @@
           "title": "Education in Emergency Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:40.543Z"
+        },
+        {
+          "id": 1650,
+          "code": "1650",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MqPR8jFjp2-senior-electrician-cum-machinery-inspector",
+          "url_hash": "ca87f961b40c093de232a30f6ef2d022afa106f218221505d2ec15272878f1c5",
+          "title": "Senior Electrician CUM Machinery Inspector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:40.749Z"
         }
       ]
     }
