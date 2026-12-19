@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6916,
+      "next_id": 6917,
       "links": [
         {
           "id": 1,
@@ -106840,6 +106840,16 @@
           "title": "Hospital Floor for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:58.316Z"
+        },
+        {
+          "id": 6916,
+          "code": "6916",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/commercial-property-for-rent/lakaraaye-yaqaraaba-biro-cN0kEe7P3OiSR939joqZKLE2.html",
+          "url_hash": "2680c8ea8ebbeb1a62fdfa2929d59f51cbe028603c527b94f750b50bb56a61c5",
+          "title": "ለከራይ የቀራበ ቢሮ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:58.790Z"
         }
       ]
     }
