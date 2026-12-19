@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3596,
+      "next_id": 3597,
       "links": [
         {
           "id": 1,
@@ -73640,6 +73640,16 @@
           "title": "Electric Baby High Chair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:06.962Z"
+        },
+        {
+          "id": 3596,
+          "code": "3596",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-gear-and-safety/happy-baby-walker-zTdHpq278RlSb4CR5kDxzXXT.html",
+          "url_hash": "b8433b89c442a97c13bd699df47f2c97f5831ecb1fe8dd5061f499c9e2269d28",
+          "title": "Happy Baby Walker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:07.202Z"
         }
       ]
     }
