@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7576,
+      "next_id": 7577,
       "links": [
         {
           "id": 1,
@@ -113440,6 +113440,16 @@
           "title": "Hub HRH Development and Regulation Advisor (Jigjiga and Bahir Dar)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:44:01.967Z"
+        },
+        {
+          "id": 7576,
+          "code": "7576",
+          "business": "yayehutmarket",
+          "url": "https://www.linkedin.com/company/49126798/admin/feed/posts/",
+          "url_hash": "4205805ebc5faee2a1d0daccf08c81b846efb0eb7859005566c42c63e3beabc0",
+          "title": "BAN-DRCE Job Vacancies 2026 – Fresh Graduates and Experienced Professionals",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:44:02.484Z"
         }
       ]
     }
