@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6442,
+      "next_id": 6443,
       "links": [
         {
           "id": 1,
@@ -102100,6 +102100,16 @@
           "title": "Online and One-to-One Tutor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:18.631Z"
+        },
+        {
+          "id": 6442,
+          "code": "6442",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/classes-and-courses/complete-blender-creator-3d-modelling-compatible-with-4-3-zE7aL4odHwt2VrhdxXS4EVYA.html",
+          "url_hash": "d07458ae08cad90dae21011a20cf77226ba25d214501c37217b07d4b2b79c475",
+          "title": "Complete Blender Creator: 3d Modelling (Compatible With 4.3)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:19.117Z"
         }
       ]
     }
