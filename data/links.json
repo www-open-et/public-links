@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5376,
+      "next_id": 5377,
       "links": [
         {
           "id": 1,
@@ -91440,6 +91440,16 @@
           "title": "Electric Toothbrush",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:41.214Z"
+        },
+        {
+          "id": 5376,
+          "code": "5376",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/generic-sonic-brand-toothbrush-xnytau7VXLNuJ4aUS3WRwFa1.html",
+          "url_hash": "880639f47bf19dd406befbe58e6af6ed9da636b13ada732e83087f595cb5a5d7",
+          "title": "Generic Sonic Brand Toothbrush",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:41.588Z"
         }
       ]
     }
