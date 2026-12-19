@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5422,
+      "next_id": 5423,
       "links": [
         {
           "id": 1,
@@ -91900,6 +91900,16 @@
           "title": "Translator/Moderator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:59.117Z"
+        },
+        {
+          "id": 5422,
+          "code": "5422",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/other-services/xmass-gift-for-her-l4-CdUZQO0t8AL3SEGWG2nlqsVj.html",
+          "url_hash": "7842a3705475b2335d3eb21417ba6ab910d825aa635873c5ca98e35cbfb3afd5",
+          "title": "Xmass Gift For Her L4",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:59.481Z"
         }
       ]
     }
