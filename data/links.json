@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4097,
+      "next_id": 4098,
       "links": [
         {
           "id": 1,
@@ -78650,6 +78650,16 @@
           "title": "Leather Hole Puncher (መንጉል) ቀበቶ, ወርቀት, ጫማ, ቋዳ መብሻ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:40.908Z"
+        },
+        {
+          "id": 4097,
+          "code": "4097",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/hand-and-power-tools/meselal-6-meter-fkYT2zwwFF4GU5M6sIzHdETI.html",
+          "url_hash": "d333ad3624ba2ad0b1a96d831972c629ea32fc51c318586f23351ae58308a40c",
+          "title": "Meselal 6 Meter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:41.193Z"
         }
       ]
     }
