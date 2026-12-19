@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 57,
+      "next_id": 58,
       "links": [
         {
           "id": 1,
@@ -38250,6 +38250,16 @@
           "title": "Project Officer - Future4Binti project - Countering Harmful Practices",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:39.971Z"
+        },
+        {
+          "id": 57,
+          "code": "0057",
+          "business": "yayehutmarket",
+          "url": "https://career55.sapsf.eu/career?company=cooperat05&career_ns=job_listing_summary&navBarLevel=JOB_SEARCH",
+          "url_hash": "8e5a85e0f68586d3b4491d8e1cbecd050662d9b9b23c0f75f706361c88702bc4",
+          "title": "COOP Bank 8 Banking, IT and Management Job Vacancies in Ethiopia – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:40.090Z"
         }
       ]
     }
