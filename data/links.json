@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5402,
+      "next_id": 5403,
       "links": [
         {
           "id": 1,
@@ -91700,6 +91700,16 @@
           "title": "Applied Behavioral Therapy",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:51.459Z"
+        },
+        {
+          "id": 5402,
+          "code": "5402",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/other-cvs/case-killer-68zT08s2l4Hchx3yzKTREQtQ.html",
+          "url_hash": "f49d7ca4f7f5ba85498ea299dff165acd70aab407986d5d827e20c708f03526e",
+          "title": "Case Killer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:51.855Z"
         }
       ]
     }
