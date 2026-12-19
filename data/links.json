@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6227,
+      "next_id": 6228,
       "links": [
         {
           "id": 1,
@@ -99950,6 +99950,16 @@
           "title": "Woman's Shoulder Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:42.820Z"
+        },
+        {
+          "id": 6227,
+          "code": "6227",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/bags/womens-bag-phCXFfokWNoLJ28xtLYCyqyT.html",
+          "url_hash": "74652b7387d6a979ef5e78e2d639d25cc1b9a9e68c1d799b9293f20a6b3ab73b",
+          "title": "Women's Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:43.195Z"
         }
       ]
     }
