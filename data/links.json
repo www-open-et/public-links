@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2498,
+      "next_id": 2499,
       "links": [
         {
           "id": 1,
@@ -62660,6 +62660,16 @@
           "title": "Nanny",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:58.581Z"
+        },
+        {
+          "id": 2498,
+          "code": "2498",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/iHPxhJ7BRD-terms-of-reference-tor-readvertisement-of-procurement-of-accessible-information-and-communication-materials",
+          "url_hash": "1f94bbb7cd81c1afa7982025477bfbb7f5e6ca7fa3f3296fb65628c5c1868bb6",
+          "title": "Terms of Reference (TOR) Readvertisement of Procurement of Accessible Information and Communication ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:58.806Z"
         }
       ]
     }
