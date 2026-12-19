@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7228,
+      "next_id": 7229,
       "links": [
         {
           "id": 1,
@@ -109960,6 +109960,16 @@
           "title": "M7 Smart Band Fitness Watch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:15.877Z"
+        },
+        {
+          "id": 7228,
+          "code": "7228",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/smart-watches/premium-golden-smart-watch-luxury-combo-s-BiNTWYxYl5loLKy0QhfHxTxT.html",
+          "url_hash": "8a15fb3a94ba1b9c81f139787722f4c4463304d93fa42987f57d2dff4d9f5a5c",
+          "title": "Premium Golden Smart Watch Luxury Combo S",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:16.281Z"
         }
       ]
     }
