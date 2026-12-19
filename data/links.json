@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3810,
+      "next_id": 3811,
       "links": [
         {
           "id": 1,
@@ -75780,6 +75780,16 @@
           "title": "50 Liter Dust Bin / 50 ሊትር ቆሻሻ ማጠራቀሚያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:12.409Z"
+        },
+        {
+          "id": 3810,
+          "code": "3810",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/storage-organization/660l-heavy-duty-garbage-bin-premium-commercial-trash-box-aGa3cFqR5aOVqkQ9cs7M8W94.html",
+          "url_hash": "6194a7be2d384d8e90717ffa864b1601d80cab2356149de7a7265b76301dd946",
+          "title": "660l Heavy Duty Garbage Bin – Premium Commercial Trash Box",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:12.682Z"
         }
       ]
     }
