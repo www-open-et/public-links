@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 510,
+      "next_id": 511,
       "links": [
         {
           "id": 1,
@@ -42780,6 +42780,16 @@
           "title": "Junior Legal Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:54.955Z"
+        },
+        {
+          "id": 510,
+          "code": "0510",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/junior-mechanic-horizon-addis-tyre-manufacturing-p-l-c-8e602ee9",
+          "url_hash": "934e0842bf9fb3ce2f38db98f9923cdfaff01875b03e58e9edefc10abe568a6e",
+          "title": "Junior Mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:55.095Z"
         }
       ]
     }
