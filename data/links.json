@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3121,
+      "next_id": 3122,
       "links": [
         {
           "id": 1,
@@ -68890,6 +68890,16 @@
           "title": "Assistant Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:43.824Z"
+        },
+        {
+          "id": 3121,
+          "code": "3121",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wnggp2T6Ex-store-keeper",
+          "url_hash": "80267ccd68d67c869a84465ebbc7da2ef49a1687e96aa17ee2f6c682f8446757",
+          "title": "Store Keeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:44.076Z"
         }
       ]
     }
