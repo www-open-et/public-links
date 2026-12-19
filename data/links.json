@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3641,
+      "next_id": 3642,
       "links": [
         {
           "id": 1,
@@ -74090,6 +74090,16 @@
           "title": "Mattresses for Ultimate Comfort Extra Bonded Foam",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:20.918Z"
+        },
+        {
+          "id": 3641,
+          "code": "3641",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/furniture/new-sofa-free-delivery-brG1QeXv6c4RM3x699AaLNPJ.html",
+          "url_hash": "dbfb6f8d9c75a856dca13766de747e9706fc2f49ff1e6ee01ad9bd42d6217c92",
+          "title": "New Sofa Free Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:21.184Z"
         }
       ]
     }
