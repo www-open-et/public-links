@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6937,
+      "next_id": 6938,
       "links": [
         {
           "id": 1,
@@ -107050,6 +107050,16 @@
           "title": "Electronic Pest Repeller",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:07.649Z"
+        },
+        {
+          "id": 6937,
+          "code": "6937",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/foldable-cloth-drying-rack-multi-dry-rack-56eNC3jzjHn4Uatwqlwi7g7Z.html",
+          "url_hash": "3efb586d57be92147dea8ba9bb00d24254a5e58037443a808c7597b4e3803ad6",
+          "title": "Foldable Cloth Drying Rack Multi-dry Rack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:08.058Z"
         }
       ]
     }
