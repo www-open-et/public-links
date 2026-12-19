@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7065,
+      "next_id": 7066,
       "links": [
         {
           "id": 1,
@@ -108330,6 +108330,16 @@
           "title": "Momcoc Kitchenware Set Big Size/Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:04.138Z"
+        },
+        {
+          "id": 7065,
+          "code": "7065",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-and-dining/momcoc-kitchenware-set-wZ7e26AeaNt2K9gfl31fMNef.html",
+          "url_hash": "aa2d2b5abb49658a5716501f3ced0d7983b62bf9f6c3560860bf338e5481caec",
+          "title": "Momcoc Kitchenware Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:04.527Z"
         }
       ]
     }
