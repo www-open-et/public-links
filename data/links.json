@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 348,
+      "next_id": 349,
       "links": [
         {
           "id": 1,
@@ -41160,6 +41160,16 @@
           "title": "Compensation Analyst III",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:26.034Z"
+        },
+        {
+          "id": 348,
+          "code": "0348",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/construction-engineering-logistics-and-technical-job-vacancies-2026-4d4cff74",
+          "url_hash": "ea05026d59967feae1369b28d8c9e474196b6ae407e646906c5899a2491d6c2c",
+          "title": "Construction, Engineering, Logistics and Technical Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:26.210Z"
         }
       ]
     }
