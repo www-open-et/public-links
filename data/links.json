@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5246,
+      "next_id": 5247,
       "links": [
         {
           "id": 1,
@@ -90140,6 +90140,16 @@
           "title": "Breast Milk Storage Bags",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:50.009Z"
+        },
+        {
+          "id": 5246,
+          "code": "5246",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/maternity-and-pregnancy/tommee-tippee-advanced-anti-colic-newborn-baby-bottle-wRTA2oGQTTBtzWnIgCtXhUAi.html",
+          "url_hash": "e9580d6b17763682b0e5a547de41faea7baf2862fcbc8f4b82444731683d8607",
+          "title": "Tommee Tippee Advanced Anti-Colic Newborn Baby Bottle",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:50.454Z"
         }
       ]
     }
