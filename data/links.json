@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4957,
+      "next_id": 4958,
       "links": [
         {
           "id": 1,
@@ -87250,6 +87250,16 @@
           "title": "Lenovo Le302 Open Ear Earbuds",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:49.833Z"
+        },
+        {
+          "id": 4957,
+          "code": "4957",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/logitech-h111-headset-8intDG6pWQXwKwEgNLXBCnu6.html",
+          "url_hash": "3c0854843e07f1de7dc28c1ca7c8909339f0a48894992b36a814b6d7896917f7",
+          "title": "Logitech H111 Headset",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:50.178Z"
         }
       ]
     }
