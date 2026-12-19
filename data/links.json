@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7242,
+      "next_id": 7243,
       "links": [
         {
           "id": 1,
@@ -110100,6 +110100,16 @@
           "title": "360° Rotating Storage Rack",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:22.227Z"
+        },
+        {
+          "id": 7242,
+          "code": "7242",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/storage-organization/4-layer-metal-storage-shelf-1sDTAm5fLtV0qguL3UQ05oKl.html",
+          "url_hash": "bbad42cbfa757f8677c9725940d3ac764a64e7001c7641f80b05aa44a2d98125",
+          "title": "4 Layer Metal Storage Shelf",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:22.744Z"
         }
       ]
     }
