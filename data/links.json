@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1521,
+      "next_id": 1522,
       "links": [
         {
           "id": 1,
@@ -52890,6 +52890,16 @@
           "title": "Manager, Finance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:12.304Z"
+        },
+        {
+          "id": 1521,
+          "code": "1521",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/JgbETAJ28I-senior-quantity-surveyor",
+          "url_hash": "84bd347bce0d1c6d190f62f35ad3c1e5eb4518c101743678f354891847a935c4",
+          "title": "Senior Quantity Surveyor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:12.636Z"
         }
       ]
     }
