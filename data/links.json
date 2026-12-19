@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3751,
+      "next_id": 3752,
       "links": [
         {
           "id": 1,
@@ -75190,6 +75190,16 @@
           "title": "Anti-Blocking Powder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:54.720Z"
+        },
+        {
+          "id": 3751,
+          "code": "3751",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/printing-equipment/epson-ecotank-l3250-a4-wi-fi-all-in-one-ink-tank-printer-pbgzBUNgoETXxCD4fEQQCUFk.html",
+          "url_hash": "2293660c58b01b28e9f635c5e1ae5a9bf404b742eba540f52a00452c4f3e3f8f",
+          "title": "Epson Ecotank L3250 A4 Wi-Fi All-in-One Ink Tank Printer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:55.002Z"
         }
       ]
     }
