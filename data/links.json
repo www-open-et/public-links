@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 287,
+      "next_id": 288,
       "links": [
         {
           "id": 1,
@@ -40550,6 +40550,16 @@
           "title": "Ahadu Bank Job Vacancy 2026 – 3 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:15.911Z"
+        },
+        {
+          "id": 287,
+          "code": "0287",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/akoya-group-vacancy-2026-social-media-host-on-camera-presenter-405bd160",
+          "url_hash": "50c7d3b04f0a6efdb5b65e66c1c3eac95e04364b196ec4c0d0ddddab40370755",
+          "title": "Akoya Group Vacancy 2026 – Social Media Host (On-Camera Presenter)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:16.070Z"
         }
       ]
     }
