@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6157,
+      "next_id": 6158,
       "links": [
         {
           "id": 1,
@@ -99250,6 +99250,16 @@
           "title": "Pancher Laminyum",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:12.996Z"
+        },
+        {
+          "id": 6157,
+          "code": "6157",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/manufacturing-materials-and-tools/raber-hose-4-inch-nfQCk92RwQPG2ZMP0Ha3zqNv.html",
+          "url_hash": "0ba431c7fe86bff63eca1883dfc5707e46e31a4d28c4cef38c7b32b6f0cedb3f",
+          "title": "Raber Hose 4 Inch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:13.473Z"
         }
       ]
     }
