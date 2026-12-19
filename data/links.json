@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6870,
+      "next_id": 6871,
       "links": [
         {
           "id": 1,
@@ -106380,6 +106380,16 @@
           "title": "Available on Hand",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:37.279Z"
+        },
+        {
+          "id": 6870,
+          "code": "6870",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-clothing/available-on-hand-icSY1xUstlvcvJjXjE9Rp67o.html",
+          "url_hash": "2c94a59c48153bd42fe358db11514adf8cc5eac75761a9e08b51ea9d22a79f64",
+          "title": "Available on Hand",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:37.732Z"
         }
       ]
     }
