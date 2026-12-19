@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4688,
+      "next_id": 4689,
       "links": [
         {
           "id": 1,
@@ -84560,6 +84560,16 @@
           "title": "Textile Waste",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:09.942Z"
+        },
+        {
+          "id": 4688,
+          "code": "4688",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/united-away-top-quality-kit-player-7ZpA2YsRRczBTVhrVm5Gqw67.html",
+          "url_hash": "88dfefa58c6ea32102a92ee1c6f3b4188b324f9d60fe5cb06656e62ecdab68c8",
+          "title": "United Away Top Quality Kit Player",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:10.291Z"
         }
       ]
     }
