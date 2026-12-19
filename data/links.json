@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4515,
+      "next_id": 4516,
       "links": [
         {
           "id": 1,
@@ -82830,6 +82830,16 @@
           "title": "Hyundai Creta 2024",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:07.380Z"
+        },
+        {
+          "id": 4515,
+          "code": "4515",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/hyundai-h1-2020-gray-eMRdLbLZxTOcpjBGWbESz2Ie.html",
+          "url_hash": "48e43922c39aa66fb602a664c8db7a132f0092a2597a3f547b0948701c76692a",
+          "title": "Hyundai H1 2020 Gray",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:07.678Z"
         }
       ]
     }
