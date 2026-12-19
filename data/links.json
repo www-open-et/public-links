@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2524,
+      "next_id": 2525,
       "links": [
         {
           "id": 1,
@@ -62920,6 +62920,16 @@
           "title": "Regional Immunization HIS specialist – Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:05.055Z"
+        },
+        {
+          "id": 2524,
+          "code": "2524",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/inSt3gHvrF-social-worker",
+          "url_hash": "9b5b3cda7a68d21c861fb5cea371627692c20fa540f0ffbfd2c175ba574097d8",
+          "title": "Social Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:05.286Z"
         }
       ]
     }
