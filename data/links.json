@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4856,
+      "next_id": 4857,
       "links": [
         {
           "id": 1,
@@ -86240,6 +86240,16 @@
           "title": "Original All Firuts Yemeni Honey",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:11.628Z"
+        },
+        {
+          "id": 4856,
+          "code": "4856",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/farm-machinery-equipment/360deg-rotating-irrigation-sprinkler-m87czwXlJc7brRftndQaj4eI.html",
+          "url_hash": "f99a36c8387d60c76b00d55b2b325e414957bf1846bee7a76111fff5bd65bd2a",
+          "title": "360° Rotating Irrigation Sprinkler",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:11.968Z"
         }
       ]
     }
