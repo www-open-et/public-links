@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2407,
+      "next_id": 2408,
       "links": [
         {
           "id": 1,
@@ -61750,6 +61750,16 @@
           "title": "Junior Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:36.812Z"
+        },
+        {
+          "id": 2407,
+          "code": "2407",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/g9zGeN1lFQ-logistics-officer",
+          "url_hash": "b2048cd0d2fed8b069f3db348d56eec4dcccf2e4f2da43644a3cf9b8ef3bc91e",
+          "title": "Logistics Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:37.030Z"
         }
       ]
     }
