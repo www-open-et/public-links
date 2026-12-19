@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 303,
+      "next_id": 304,
       "links": [
         {
           "id": 1,
@@ -40710,6 +40710,16 @@
           "title": "Awash Bank Job Vacancies 2026 (4 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:18.540Z"
+        },
+        {
+          "id": 303,
+          "code": "0303",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/awash-general-trading-plc-awash-yango-7-job-vacancies-c42e7c15",
+          "url_hash": "9914d6f5fce345355057fc7683d0e0b86464585b8da0d202050831d4787b26c9",
+          "title": "Awash General Trading PLC (Awash Yango) – 7 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:18.738Z"
         }
       ]
     }
