@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5394,
+      "next_id": 5395,
       "links": [
         {
           "id": 1,
@@ -91620,6 +91620,16 @@
           "title": "Oral B Floss Pick",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:48.262Z"
+        },
+        {
+          "id": 5394,
+          "code": "5394",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/portable-oral-irrigator-fwiBGqlezkbbliZjJmNCHZ07.html",
+          "url_hash": "d73be5bbc10344402cb1a089b066c6c8f6aeb2caca027a1f17c3d680c83771a3",
+          "title": "Portable Oral Irrigator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:48.662Z"
         }
       ]
     }
