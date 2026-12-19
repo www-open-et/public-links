@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5326,
+      "next_id": 5327,
       "links": [
         {
           "id": 1,
@@ -90940,6 +90940,16 @@
           "title": "በባምቢስ ልዩ አፓርትመንት ባለቤት ይሁኑ! ​በከተማችን እጅግ ተፈላጊ ሆቴል ስታንዳርድ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:21.216Z"
+        },
+        {
+          "id": 5326,
+          "code": "5326",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/bakafetanyaa-qenaashe-lasheyaache-yaqaraba-bolee-madehaaniyaalame-baala-1-baala-2-baala-3-manyetaa-oPEJO5DC0JsjGQjhmGwy2Agp.html",
+          "url_hash": "3c7a4b22ada389326b792ef692ce18562da9479212dcd053bca0bcaad421419d",
+          "title": "በከፍተኛ ቅናሽ ለሽያጭ የቀረበ ቦሌ መድሃኒያለም ባለ 1 ባለ 2 ባለ 3 መኝታ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:21.604Z"
         }
       ]
     }
