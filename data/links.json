@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2426,
+      "next_id": 2427,
       "links": [
         {
           "id": 1,
@@ -61940,6 +61940,16 @@
           "title": "Laboratory Technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:41.308Z"
+        },
+        {
+          "id": 2426,
+          "code": "2426",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/gZDlA9Hf1r-cctv-operator",
+          "url_hash": "8c2a705113b509e7924cd4a8900cd5ccb4e3e8943abdb7db05ecaf8825c95689",
+          "title": "CCTV Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:41.540Z"
         }
       ]
     }
