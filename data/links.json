@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1448,
+      "next_id": 1449,
       "links": [
         {
           "id": 1,
@@ -52160,6 +52160,16 @@
           "title": "SENIOR SALES CONSULTANT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:52.940Z"
+        },
+        {
+          "id": 1448,
+          "code": "1448",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/HgQ31SmSz8-commercial-director",
+          "url_hash": "f79d427cbe727a692349043ad245d14d6cbb6c939b8d34374ca41d5fc90b43ab",
+          "title": "Commercial Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:53.148Z"
         }
       ]
     }
