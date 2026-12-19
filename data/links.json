@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5416,
+      "next_id": 5417,
       "links": [
         {
           "id": 1,
@@ -91840,6 +91840,16 @@
           "title": "Interior Design",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:56.768Z"
+        },
+        {
+          "id": 5416,
+          "code": "5416",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/other-services/lithium-ion-battery-with-hybrid-inverter-and-solar-jYzwZj9MSPhfXjiUKw95NkWV.html",
+          "url_hash": "1e93c1be0128b213a1ddfb31ae043757df56e79af4782680b2f9a4e817352b08",
+          "title": "Lithium Ion Battery With Hybrid Inverter and Solar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:57.115Z"
         }
       ]
     }
