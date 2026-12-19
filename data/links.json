@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2307,
+      "next_id": 2308,
       "links": [
         {
           "id": 1,
@@ -60750,6 +60750,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:11.775Z"
+        },
+        {
+          "id": 2307,
+          "code": "2307",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/deG08S2Bgm-kizen-operating-procedure-expert-yekatit-paper-converting-plc",
+          "url_hash": "ed51cd1233415ab55156d2a9f04a69a862b5f53e195f6dcbfae08db241fffa44",
+          "title": "KIZEN & Operating Procedure Expert - Yekatit Paper Converting PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:12.034Z"
         }
       ]
     }
