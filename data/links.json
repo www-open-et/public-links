@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 416,
+      "next_id": 417,
       "links": [
         {
           "id": 1,
@@ -41840,6 +41840,16 @@
           "title": "ERSODA Audit Service LLP – 6 Junior Auditor / Audit Trainee Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:39.457Z"
+        },
+        {
+          "id": 416,
+          "code": "0416",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/ethio-djibouti-railway-job-vacancy-2026-102-positions-f20f7794",
+          "url_hash": "27ffaa383cb7bbb150167b21968c7fa22f121c4f8e59275d67f82729da5d8569",
+          "title": "Ethio-Djibouti Railway Job Vacancy 2026 – 102 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:39.616Z"
         }
       ]
     }
