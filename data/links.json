@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6131,
+      "next_id": 6132,
       "links": [
         {
           "id": 1,
@@ -98990,6 +98990,16 @@
           "title": "Export Pallets",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:02.162Z"
+        },
+        {
+          "id": 6131,
+          "code": "6131",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/building-materials/pallets-new-stok-and-water-supply-uHgsBmZrQfIz0VRiPLPiO7Qt.html",
+          "url_hash": "e44d22f24e39d42b7efe22481c0f8b9406a4613ae19ec9ba41d6d57b16a7fc32",
+          "title": "Pallets New Stok And Water Supply",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:02.611Z"
         }
       ]
     }
