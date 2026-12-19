@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3432,
+      "next_id": 3433,
       "links": [
         {
           "id": 1,
@@ -72000,6 +72000,16 @@
           "title": "Manager, District Business",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:18.444Z"
+        },
+        {
+          "id": 3432,
+          "code": "3432",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/qHAuAiVjnS9gR1BB9",
+          "url_hash": "4a9e1bcec5ce5f55359c3f45d9c5900543d7190b8c98f32e074b80dca031cdd5",
+          "title": "Accountant- General Accounts",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:18.782Z"
         }
       ]
     }
