@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6108,
+      "next_id": 6109,
       "links": [
         {
           "id": 1,
@@ -98760,6 +98760,16 @@
           "title": "Bicycle Rambo Bicycles",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:52.207Z"
+        },
+        {
+          "id": 6108,
+          "code": "6108",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/personal-mobility/ye-lijoch-bicycles-aL978ZooKOaqp462ZQ8Cbigh.html",
+          "url_hash": "3d2975ebf9a0d5968da0dfb0e5290aa4f0b11f212024dccf7893b893ff697b18",
+          "title": "Ye Lijoch Bicycles",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:52.734Z"
         }
       ]
     }
