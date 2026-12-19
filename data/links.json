@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3762,
+      "next_id": 3763,
       "links": [
         {
           "id": 1,
@@ -75300,6 +75300,16 @@
           "title": "Plastic Colour Glove (Plastic ከለር ጓንት)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:58.040Z"
+        },
+        {
+          "id": 3762,
+          "code": "3762",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/safety-equipment/safety-booty-BYtBoOT7j70CxMGUpHJZ4dh9.html",
+          "url_hash": "01d3c66f4c13e3ab26d5dd033856c5247a4c928a644c0196559974035b6de31c",
+          "title": "Safety Booty",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:58.321Z"
         }
       ]
     }
