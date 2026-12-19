@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3662,
+      "next_id": 3663,
       "links": [
         {
           "id": 1,
@@ -74300,6 +74300,16 @@
           "title": "Hitachi 350-7g Excavator Bank Option",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:27.499Z"
+        },
+        {
+          "id": 3662,
+          "code": "3662",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/heavy-equipments-machinery/hyundai-220-series-crawler-excavator-52MGMGZJXvilwcQvAhP3JXqS.html",
+          "url_hash": "eb1b3cb3cf432ce6d482213e538809b99e3d6ed4fe45fa6f317490605b4fa55b",
+          "title": "Hyundai 220 Series Crawler Excavator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:27.812Z"
         }
       ]
     }
