@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5129,
+      "next_id": 5130,
       "links": [
         {
           "id": 1,
@@ -88970,6 +88970,16 @@
           "title": "Momcoc Kitchenware Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:05.354Z"
+        },
+        {
+          "id": 5129,
+          "code": "5129",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-and-dining/momcoc-nonstick-cookwares-free-delivery-aqsxUbCwop0YyBSRwY3WCBLC.html",
+          "url_hash": "376084e555d9935c278fa75eb022e063316866295865649267685b25f016350f",
+          "title": "Momcoc Nonstick Cookwares/Free Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:05.707Z"
         }
       ]
     }
