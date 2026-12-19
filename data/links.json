@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5149,
+      "next_id": 5150,
       "links": [
         {
           "id": 1,
@@ -89170,6 +89170,16 @@
           "title": "Sokany Multi-purpose Blender",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:12.998Z"
+        },
+        {
+          "id": 5149,
+          "code": "5149",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/telequ-electric-incense-burner-for-bukhoor-free-delivery-K8l360oMpkUERmndZkkHo9m.html",
+          "url_hash": "0fc7f4fd6717c28f66a685d3cb08aafd23677213b6064c3e92f152967fd3609f",
+          "title": "ትልቁ Electric Incense Burner for Bukhoor/Free Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:13.354Z"
         }
       ]
     }
