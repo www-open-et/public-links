@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1162,
+      "next_id": 1163,
       "links": [
         {
           "id": 1,
@@ -49300,6 +49300,16 @@
           "title": "Location Finance Coordinator (Arba Minch)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:54.936Z"
+        },
+        {
+          "id": 1162,
+          "code": "1162",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/A8qfDUO0mG-value-chain-portfolio-lead",
+          "url_hash": "f03d740ebf8612e657abae61ddfc53170982dbf55e7091d03994272a13fda8ee",
+          "title": "Value Chain Portfolio Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:55.117Z"
         }
       ]
     }
