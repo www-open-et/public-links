@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5453,
+      "next_id": 5454,
       "links": [
         {
           "id": 1,
@@ -92210,6 +92210,16 @@
           "title": "Band New Pet Accessories",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:10.943Z"
+        },
+        {
+          "id": 5453,
+          "code": "5453",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/pets-accessories/beautiful-collar-for-your-puppy-uuHlMT5x7lhS2ggAqQ5YLRSR.html",
+          "url_hash": "b77e95647f002e784f0960f392a4b9935dc6861c4b6834021963a60a84266e2c",
+          "title": "Beautiful Collar for Your Puppy",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:11.271Z"
         }
       ]
     }
