@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3743,
+      "next_id": 3744,
       "links": [
         {
           "id": 1,
@@ -75110,6 +75110,16 @@
           "title": "5 in 1 Mother Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:52.296Z"
+        },
+        {
+          "id": 3743,
+          "code": "3743",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/prams-and-strollers/electrical-baby-high-chair-baalarimote-yalejoce-mamagabiyaa-iRLNvLrVpHBu7VbCDEDeROEr.html",
+          "url_hash": "d64e88e94d55e23bf305887ed714487fedc8bce5bbef4300da2e2066341fbca4",
+          "title": "Electrical Baby High Chair-ባለሪሞት የልጆች መመገቢያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:52.567Z"
         }
       ]
     }
