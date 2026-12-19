@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6984,
+      "next_id": 6985,
       "links": [
         {
           "id": 1,
@@ -107520,6 +107520,16 @@
           "title": "Modern Shoe Rack",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:28.157Z"
+        },
+        {
+          "id": 6984,
+          "code": "6984",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/modern-shoe-rack-xEF3IEy5XcMJaQPglpHbI3fs.html",
+          "url_hash": "9abd11873fabc01050dfa48b5297e36ceac3762803284f8a0d5c9521e552776b",
+          "title": "Modern Shoe Rack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:28.572Z"
         }
       ]
     }
