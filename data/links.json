@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7213,
+      "next_id": 7214,
       "links": [
         {
           "id": 1,
@@ -109810,6 +109810,16 @@
           "title": "Allstar የሴት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:09.294Z"
+        },
+        {
+          "id": 7213,
+          "code": "7213",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/shoes/finder-safety-shoes-uYSaRU5ZPiUhK6K6FoPriZe0.html",
+          "url_hash": "94edd9b4b80fcaff6623015f0e866483e8c5228b8816b72b868ba718aaffc05e",
+          "title": "Finder Safety Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:09.728Z"
         }
       ]
     }
