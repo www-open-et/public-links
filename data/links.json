@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4835,
+      "next_id": 4836,
       "links": [
         {
           "id": 1,
@@ -86030,6 +86030,16 @@
           "title": "ልብስ በትንሽ ቦታ ማድረቅ የሚያስችል አስደናቂ ማስጫ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:03.961Z"
+        },
+        {
+          "id": 4835,
+          "code": "4835",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/decor-accessories/magnetic-window-cleaner-41MDpOetVE3xmKKzzoDro04h.html",
+          "url_hash": "b29649d1598e892db84efb6a09caff9e88159b9d228777b94e7873d502a729d2",
+          "title": "Magnetic Window Cleaner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:04.265Z"
         }
       ]
     }
