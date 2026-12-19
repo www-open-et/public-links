@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7569,
+      "next_id": 7570,
       "links": [
         {
           "id": 1,
@@ -113370,6 +113370,16 @@
           "title": "Driver Light vehicles",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:58.624Z"
+        },
+        {
+          "id": 7569,
+          "code": "7569",
+          "business": "yayehutmarket",
+          "url": "https://www.ilri.org/",
+          "url_hash": "70019d22916ab60c8ff23b264eb360fb0a6ff9ce37af2e0fb1e80f2b4dd09604",
+          "title": "ILRI MSc. Graduate Fellowship: Restoration of Livestock Services in Conflict and Drought Affected Ar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:59.074Z"
         }
       ]
     }
