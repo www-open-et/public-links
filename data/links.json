@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5086,
+      "next_id": 5087,
       "links": [
         {
           "id": 1,
@@ -88540,6 +88540,16 @@
           "title": "2bdrm Apartment in የግል ቅንጡ አፓርትመንት, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:42.656Z"
+        },
+        {
+          "id": 5086,
+          "code": "5086",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/3bdrm-apartment-in-bole-bolbula-nova-for-sale-fJOnIH3FyD87X8wbz3E5cfHa.html",
+          "url_hash": "67d57d6c30fafe28c097912f71e832ec94dd8a6e5bd8fac2d33f6acd9d5c702f",
+          "title": "3bdrm Apartment in Bole Bolbula Nova for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:43.335Z"
         }
       ]
     }
