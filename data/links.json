@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4660,
+      "next_id": 4661,
       "links": [
         {
           "id": 1,
@@ -84280,6 +84280,16 @@
           "title": "Argetina Jersey: Original 2026 Jersey",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:00.239Z"
+        },
+        {
+          "id": 4660,
+          "code": "4660",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/black-5set-pyjama-and-sleepwear-for-womens-ngIYlQu3wEcZPF75qvstQfaU.html",
+          "url_hash": "1ec081385d158aa139416164e3c57ac30e7a828f318700d774681951d6024dd0",
+          "title": "Black 5set Pyjama and Sleepwear for Womens",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:00.587Z"
         }
       ]
     }
