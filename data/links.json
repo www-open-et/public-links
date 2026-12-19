@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7428,
+      "next_id": 7429,
       "links": [
         {
           "id": 1,
@@ -111960,6 +111960,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:49.699Z"
+        },
+        {
+          "id": 7428,
+          "code": "7428",
+          "business": "yayehutmarket",
+          "url": "https://secure.dc7.pageuppeople.com/apply/671/gateway/default.aspx?c=apply&lJobID=596735&lJobSourceTypeID=796&sLanguage=en-us",
+          "url_hash": "2b05ec45fc1dfc91ae4fae2eab2b9c334e3d5ff3fd880fb681234c984b123b34",
+          "title": "Driver (G-2)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:50.238Z"
         }
       ]
     }
