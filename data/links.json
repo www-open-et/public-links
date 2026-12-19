@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4450,
+      "next_id": 4451,
       "links": [
         {
           "id": 1,
@@ -82180,6 +82180,16 @@
           "title": "Architectural, Structural,Electrical,Sanitory BOQ Design",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:45.778Z"
+        },
+        {
+          "id": 4450,
+          "code": "4450",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/building-and-trades-services/autodesk-revit-training-for-architects-and-all-engineers-5KdF1gnTYL9HtvjkEI6FbTkb.html",
+          "url_hash": "1eb3327b9a0329f0a492c63016827a1210e0fc2daa09950ec256c9a66df69cf0",
+          "title": "Autodesk Revit Training for Architects and All Engineers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:46.083Z"
         }
       ]
     }
