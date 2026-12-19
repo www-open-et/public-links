@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7301,
+      "next_id": 7302,
       "links": [
         {
           "id": 1,
@@ -110690,6 +110690,16 @@
           "title": "Cacion 371.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:50.047Z"
+        },
+        {
+          "id": 7301,
+          "code": "7301",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/cacion-kena-tesabi-2023-model-4-7-bank-available-1HfWxFy6bSSE94yhuFpQlfMU.html",
+          "url_hash": "fd6790d93a26d40f5fb770bd494e698a2ee48820cc08377ddc88127c35ca3195",
+          "title": "Cacion. Kena Tesabi 2023 Model 4.7 Bank Available",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:50.545Z"
         }
       ]
     }
