@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6291,
+      "next_id": 6292,
       "links": [
         {
           "id": 1,
@@ -100590,6 +100590,16 @@
           "title": "Manual Mosquito Killer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:10.197Z"
+        },
+        {
+          "id": 6291,
+          "code": "6291",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/decor-accessories/silicon-shoe-cover-yachaamaa-shefaane-mk4k3MwpddmuWwwlk1jhBobi.html",
+          "url_hash": "0d7a5ae16b1fa33872c192c5da64647a16e4c71ae5cc30a6511016db8e874525",
+          "title": "Silicon Shoe Cover የጫማ ሽፋን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:10.678Z"
         }
       ]
     }
