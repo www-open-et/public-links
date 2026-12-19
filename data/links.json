@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1900,
+      "next_id": 1901,
       "links": [
         {
           "id": 1,
@@ -56680,6 +56680,16 @@
           "title": "Digital Marketing & web administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:34.584Z"
+        },
+        {
+          "id": 1900,
+          "code": "1900",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ToUZFq9BkY-transit-officer",
+          "url_hash": "55bb176a6f35259c7a83b74858cbfae4f7b4a03c844b4e39c56db17326f2c2fd",
+          "title": "Transit Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:34.789Z"
         }
       ]
     }
