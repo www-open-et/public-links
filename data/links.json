@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6031,
+      "next_id": 6032,
       "links": [
         {
           "id": 1,
@@ -97990,6 +97990,16 @@
           "title": "Hair Dry Towel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:19.252Z"
+        },
+        {
+          "id": 6031,
+          "code": "6031",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/accessories/orthopedic-insole-kYXHPElYck5DiCQARDkZ6PRD.html",
+          "url_hash": "87b8414a7639ab557b09ace33e58523b11feee58ee667978727b9a386768d74d",
+          "title": "Orthopedic Insole",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:19.731Z"
         }
       ]
     }
