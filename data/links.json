@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5610,
+      "next_id": 5611,
       "links": [
         {
           "id": 1,
@@ -93780,6 +93780,16 @@
           "title": "!?የፍቅር አጋርዎን ለማስደሰት አስበው ግን መፍትሔ አተዋል ? !?",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:15.253Z"
+        },
+        {
+          "id": 5610,
+          "code": "5610",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/adidas-campus-shoes-hMdVfpVNov22DKhjFX4uGNSJ.html",
+          "url_hash": "fab353982799c4b1b388386cc41e7757d7803f0eb829767c8c9b3222a1ce2968",
+          "title": "Adidas Campus Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:15.702Z"
         }
       ]
     }
