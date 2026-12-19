@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3097,
+      "next_id": 3098,
       "links": [
         {
           "id": 1,
@@ -68650,6 +68650,16 @@
           "title": "Project Driver (Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:37.205Z"
+        },
+        {
+          "id": 3097,
+          "code": "3097",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wBwdpJibrC-tax-accountant",
+          "url_hash": "c02c85a4c1f9f514d9a4edae61d5e7a99d452a652dc5f18048f08f803bed83ad",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:37.465Z"
         }
       ]
     }
