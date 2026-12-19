@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 79,
+      "next_id": 80,
       "links": [
         {
           "id": 1,
@@ -38470,6 +38470,16 @@
           "title": "FCSP Officer, Child Protection (Jinka)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:43.084Z"
+        },
+        {
+          "id": 79,
+          "code": "0079",
+          "business": "yayehutmarket",
+          "url": "https://careers-sos-kd.icims.com/jobs/2867/project-cashier-%28jinka%29/job",
+          "url_hash": "c0bd715288f1e31c703d78bc5b022ec480fd5988de9d109ad890837cad4ce523",
+          "title": "Project Cashier (Jinka)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:43.222Z"
         }
       ]
     }
