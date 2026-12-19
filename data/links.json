@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6832,
+      "next_id": 6833,
       "links": [
         {
           "id": 1,
@@ -106000,6 +106000,16 @@
           "title": "Car Body Cover",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:19.797Z"
+        },
+        {
+          "id": 6832,
+          "code": "6832",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/car-parts-and-accessories/car-body-covers-for-vitz-corolla-byd-dzire-land-crusiers-66xCFTUEFxSppo3gBCcSQS48.html",
+          "url_hash": "308bc570d96ae6494522ca4a5c2f544e5dc23e71bbfe3b09bacf89c77bf9b64f",
+          "title": "Car Body Covers for Vitz , Corolla , Byd ,Dzire ,Land Crusiers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:20.266Z"
         }
       ]
     }
