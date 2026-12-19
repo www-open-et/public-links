@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5109,
+      "next_id": 5110,
       "links": [
         {
           "id": 1,
@@ -88770,6 +88770,16 @@
           "title": "Jesus Bracelet",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:57.466Z"
+        },
+        {
+          "id": 5109,
+          "code": "5109",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/jewellery-and-watches/jewelry-gift-set-from-yaho-gifts-CkkXoB8286D3fhUfLNNCvSYm.html",
+          "url_hash": "480fc3b83b7e46b035f6877f20445ca0c828745e846ebb634a6fef57aebcfbcb",
+          "title": "Jewelry Gift Set From Yaho Gifts",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:57.867Z"
         }
       ]
     }
