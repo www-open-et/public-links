@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4380,
+      "next_id": 4381,
       "links": [
         {
           "id": 1,
@@ -81480,6 +81480,16 @@
           "title": "Fendi Ladies Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:22.386Z"
+        },
+        {
+          "id": 4380,
+          "code": "4380",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/foldable-high-capacity-travel-bags-2DVtKmyP8BC8CuxjJTtTB18U.html",
+          "url_hash": "184d8bdcbec67ebc33adde66d59ced8ef6f5efca27315e605984022560fd12d0",
+          "title": "Foldable High Capacity Travel Bags",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:22.752Z"
         }
       ]
     }
