@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3381,
+      "next_id": 3382,
       "links": [
         {
           "id": 1,
@@ -71490,6 +71490,16 @@
           "title": "IT Help Desk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:04.264Z"
+        },
+        {
+          "id": 3381,
+          "code": "3381",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/Wa3PH6Wz1SvHRxMk9",
+          "url_hash": "1a1ff3f149b085c6d6a05c30dd52b1424aa98f8b0467701628e6f18da6e26d47",
+          "title": "Junior Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:04.516Z"
         }
       ]
     }
