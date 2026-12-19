@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3680,
+      "next_id": 3681,
       "links": [
         {
           "id": 1,
@@ -74480,6 +74480,16 @@
           "title": "Sokany Handheld Garment Steamer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:33.298Z"
+        },
+        {
+          "id": 3680,
+          "code": "3680",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/hotel-jobs/f-b-control-pa82N4yfbJo4epoxxdCr9wbw.html",
+          "url_hash": "b4642f2773585c1ac0ecfac70baec09b88a78e119fc49736330549baa3045118",
+          "title": "F B Control",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:33.647Z"
         }
       ]
     }
