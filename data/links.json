@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5786,
+      "next_id": 5787,
       "links": [
         {
           "id": 1,
@@ -95540,6 +95540,16 @@
           "title": "Spirulina 500 Mg , 100 Tablets",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:29.487Z"
+        },
+        {
+          "id": 5786,
+          "code": "5786",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/the-best-creatine-monohydrate-micronized-50-serving-oAFC9ZVpyYA5YJePlWXVsMd3.html",
+          "url_hash": "b6829dca3d7134c614db4ada85eedde691f9e0c6622ff6f608ffb0b262adf3b5",
+          "title": "The Best Creatine Monohydrate( Micronized ) 50 Serving",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:30.010Z"
         }
       ]
     }
