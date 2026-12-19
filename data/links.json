@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 960,
+      "next_id": 961,
       "links": [
         {
           "id": 1,
@@ -47280,6 +47280,16 @@
           "title": "Purchasing and Supply Management Lecturer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:16.007Z"
+        },
+        {
+          "id": 960,
+          "code": "0960",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5iXllMx8bf-transformation-project-manager-executive-advisor-to-the-ceo",
+          "url_hash": "989b1f237fec738d4d526a9e90dba3d0e5fa4b841c911c4bbd3e66582bb2efa5",
+          "title": "Transformation Project Manager & Executive Advisor to the CEO",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:16.191Z"
         }
       ]
     }
