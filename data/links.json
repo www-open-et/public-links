@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4018,
+      "next_id": 4019,
       "links": [
         {
           "id": 1,
@@ -77860,6 +77860,16 @@
           "title": "Power Bank T Max 10000mah (Original Fast Charge)⁠",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:15.463Z"
+        },
+        {
+          "id": 4018,
+          "code": "4018",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/cell-phones-tablets-accessories/sim-card-0911-hpOUet5dhfYDTTcgvYTR2lQd.html",
+          "url_hash": "863ce9cfcd4626bd54ad936a9b78d15bbe7c327d024e6ebba40a5d7c54c843c1",
+          "title": "Sim Card 0911",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:15.761Z"
         }
       ]
     }
