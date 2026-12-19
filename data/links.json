@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 882,
+      "next_id": 883,
       "links": [
         {
           "id": 1,
@@ -46500,6 +46500,16 @@
           "title": "Office Engineering Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:01.055Z"
+        },
+        {
+          "id": 882,
+          "code": "0882",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/40Nzv5zuo2-senior-site-engineer",
+          "url_hash": "8b762fdec3b11e8a1a8bea8a2e6335034b2fa121a9172f5a0a4ea549a7e09c34",
+          "title": "Senior Site Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:01.237Z"
         }
       ]
     }
