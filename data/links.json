@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6807,
+      "next_id": 6808,
       "links": [
         {
           "id": 1,
@@ -105750,6 +105750,16 @@
           "title": "Camping Bed",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:08.644Z"
+        },
+        {
+          "id": 6807,
+          "code": "6807",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/camping-sleeping-bag-3JGl8XNHlyssOwEWU0KD247u.html",
+          "url_hash": "9d36c8eb5fb6eb920f46cfdcc63e17700176c6502e98ce6e3b8dba37398ebafa",
+          "title": "Camping Sleeping Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:09.113Z"
         }
       ]
     }
