@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5310,
+      "next_id": 5311,
       "links": [
         {
           "id": 1,
@@ -90780,6 +90780,16 @@
           "title": "For Sales New Keyboard",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:15.014Z"
+        },
+        {
+          "id": 5310,
+          "code": "5310",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/musical-instruments/forsales-new-keyboard-xDDfXR4dBRvQRBQhC6Thm85A.html",
+          "url_hash": "c729c1580764e1b8edde1cbc8970daf01006244bb8c7f8697cc1c9941c677604",
+          "title": "Forsales New Keyboard",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:15.457Z"
         }
       ]
     }
