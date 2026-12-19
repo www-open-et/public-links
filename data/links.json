@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1784,
+      "next_id": 1785,
       "links": [
         {
           "id": 1,
@@ -55520,6 +55520,16 @@
           "title": "Warehouse Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:09.441Z"
+        },
+        {
+          "id": 1784,
+          "code": "1784",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Qbghu0L7BE-health-and-nutrition-officer",
+          "url_hash": "75c39b718d2f5cf8060ed3ca75906e8a64f902f5fdfe8e6678e69aa6dd8cf0fc",
+          "title": "Health and Nutrition Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:09.638Z"
         }
       ]
     }
