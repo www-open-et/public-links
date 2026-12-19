@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4115,
+      "next_id": 4116,
       "links": [
         {
           "id": 1,
@@ -78830,6 +78830,16 @@
           "title": "Hisense Air Conditioners 18000btu",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:46.594Z"
+        },
+        {
+          "id": 4115,
+          "code": "4115",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/home-appliances/kitchen-sucker-fan-saakare-gboceVy4nCPUm4qG7O261o9A.html",
+          "url_hash": "f6b5e1ff05f86e04fbc8b96652fb0d456acd4e805daae640b1104f0ca8279a8b",
+          "title": "Kitchen Sucker Fan ሳከር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:46.942Z"
         }
       ]
     }
