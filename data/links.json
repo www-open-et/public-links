@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5023,
+      "next_id": 5024,
       "links": [
         {
           "id": 1,
@@ -87910,6 +87910,16 @@
           "title": "በኦንላይን የሽያጭ ስራ መስራት ለምትፈልጉ ሁሉ ፈጣን እና ንቁ ሻጭ እንፈልጋለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:15.152Z"
+        },
+        {
+          "id": 5023,
+          "code": "5023",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-rent/1bdrm-apartment-in-bole-for-rent-oOJanow4Tn0irhZgby6ZoZfg.html",
+          "url_hash": "6af2fbf8fc06723df4ab717bce2f70e1c898329747cfca2451084d9ad14f6e48",
+          "title": "1bdrm Apartment in Bole for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:15.504Z"
         }
       ]
     }
