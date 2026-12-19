@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2657,
+      "next_id": 2658,
       "links": [
         {
           "id": 1,
@@ -64250,6 +64250,16 @@
           "title": "Senior Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:38.141Z"
+        },
+        {
+          "id": 2657,
+          "code": "2657",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/lejIoIEGQz-hseq-specialist",
+          "url_hash": "fea2c1ab92c84fa2dd82b42ba3e9956359f7b678b06783a0fd7cf9f2294b9aab",
+          "title": "HSEQ Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:38.426Z"
         }
       ]
     }
