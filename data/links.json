@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7078,
+      "next_id": 7079,
       "links": [
         {
           "id": 1,
@@ -108460,6 +108460,16 @@
           "title": "Saachi Touch Stove",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:09.436Z"
+        },
+        {
+          "id": 7078,
+          "code": "7078",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-appliances/sanford-electric-pressure-cooker-fDnAEYLPIkr6SLncQtcTyxLL.html",
+          "url_hash": "8b70b415b938b67f1b6626d6206baffe061ef1bcbed5902534198d59cfd76b45",
+          "title": "Sanford Electric Pressure Cooker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:09.909Z"
         }
       ]
     }
