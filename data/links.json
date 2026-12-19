@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5701,
+      "next_id": 5702,
       "links": [
         {
           "id": 1,
@@ -94690,6 +94690,16 @@
           "title": "Smartbarry C92 Max Android Smart Watch Sim",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:53.799Z"
+        },
+        {
+          "id": 5701,
+          "code": "5701",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/smartberry-c92-max-smart-watch-2-2-hd-display-with-sim-support-5Zck8uY7j5Y07yHtoGfOLiQb.html",
+          "url_hash": "d7d1f25a091af81af8f725cd512b8ec6b46948a4d8623bcfa204567d85a84910",
+          "title": "Smartberry C92 Max Smart Watch – 2.2” Hd Display With Sim Support",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:54.194Z"
         }
       ]
     }
