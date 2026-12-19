@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3828,
+      "next_id": 3829,
       "links": [
         {
           "id": 1,
@@ -75960,6 +75960,16 @@
           "title": "Various Hair Straighter S",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:17.838Z"
+        },
+        {
+          "id": 3828,
+          "code": "3828",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tools-accessories/vozol-10000-puff-vape-3BGyMiSAay37EpouIAWlCfik.html",
+          "url_hash": "325375c7a82ccba98d9c1c28d20dfccae098ee27c4549fb2d5a8769e7db5ce8f",
+          "title": "Vozol 10000 Puff Vape",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:18.214Z"
         }
       ]
     }
