@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5443,
+      "next_id": 5444,
       "links": [
         {
           "id": 1,
@@ -92110,6 +92110,16 @@
           "title": "Furniturs Mentenance Service Dor to Dor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:07.234Z"
+        },
+        {
+          "id": 5443,
+          "code": "5443",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/party-catering-and-event-services/hab-event-service-staff-supply-jTD613UJl1z36vZs24rG2mmc.html",
+          "url_hash": "0fa544e132fb0c8066303afe1a7d0408d87b8c5889b8a066fb4e348947afd0c3",
+          "title": "Hab Event Service Staff Supply",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:07.572Z"
         }
       ]
     }
