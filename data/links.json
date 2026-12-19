@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6146,
+      "next_id": 6147,
       "links": [
         {
           "id": 1,
@@ -99140,6 +99140,16 @@
           "title": "Rakabot(ራካቦት)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:08.383Z"
+        },
+        {
+          "id": 6146,
+          "code": "6146",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/hand-and-power-tools/wool-polishing-pad-t7eohCT892fFK93tARsKYoy.html",
+          "url_hash": "1730a67ccf4eaa4296ad45e3b1588542de93ea361b3259e3b2a6976730e385ec",
+          "title": "Wool Polishing Pad",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:08.810Z"
         }
       ]
     }
