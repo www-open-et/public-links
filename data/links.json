@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6322,
+      "next_id": 6323,
       "links": [
         {
           "id": 1,
@@ -100900,6 +100900,16 @@
           "title": "Stainless Steel Handril",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:23.954Z"
+        },
+        {
+          "id": 6322,
+          "code": "6322",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/maternity-and-pregnancy/breast-milk-storage-bag-leAKvXTlBVyPJgNYQdnRdfgW.html",
+          "url_hash": "7b445a10fa3e85bbe7e373ca7f1546d998f237b679d489f8745e8c87ca34cd42",
+          "title": "Breast Milk Storage Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:24.376Z"
         }
       ]
     }
