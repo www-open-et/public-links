@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1849,
+      "next_id": 1850,
       "links": [
         {
           "id": 1,
@@ -56170,6 +56170,16 @@
           "title": "Junior Contract Administration Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:23.502Z"
+        },
+        {
+          "id": 1849,
+          "code": "1849",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/SQLA79HlIz-grant-and-finance-specialist",
+          "url_hash": "56d8f8ef122f05e6cb522e575e979310e5cb046095e86cf2f0cdd1465792f862",
+          "title": "GRANT AND FINANCE SPECIALIST",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:23.704Z"
         }
       ]
     }
