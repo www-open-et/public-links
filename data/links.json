@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6019,
+      "next_id": 6020,
       "links": [
         {
           "id": 1,
@@ -97870,6 +97870,16 @@
           "title": "Mr Kifilu Birhanu Gelete",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:14.376Z"
+        },
+        {
+          "id": 6019,
+          "code": "6019",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/tools-accessories/kemei-km-809-hair-clipper-5jHgUpuhMSa8QA57IF5Ew4ly.html",
+          "url_hash": "e530598ad73195111c7748a4f28a0875061a76010bc3fce084979bad50303d0a",
+          "title": "Kemei Km 809 Hair Clipper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:14.756Z"
         }
       ]
     }
