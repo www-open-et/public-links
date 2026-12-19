@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6410,
+      "next_id": 6411,
       "links": [
         {
           "id": 1,
@@ -101780,6 +101780,16 @@
           "title": "Under Armour Pro Gym Bags",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:04.006Z"
+        },
+        {
+          "id": 6410,
+          "code": "6410",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/bath-body/irish-spring-original-12hr-fresh-deodorant-soap-hkrbC01o6hk6ETVl8NZT8PCl.html",
+          "url_hash": "cc85aecb8471fc6bd2097931fc3314cfea18795afe16a1a4f02deab40317485f",
+          "title": "Irish Spring Original 12hr Fresh Deodorant Soap",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:04.476Z"
         }
       ]
     }
