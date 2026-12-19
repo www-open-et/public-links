@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7038,
+      "next_id": 7039,
       "links": [
         {
           "id": 1,
@@ -108060,6 +108060,16 @@
           "title": "1bdrm Condo in ቦሌ አራብሳ ኮንዶሚኒየም, Yeka for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:51.410Z"
+        },
+        {
+          "id": 7038,
+          "code": "7038",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/houses-apartments-for-sale/2bdrm-apartment-in-b-group-real-estate-yeka-for-sale-2Vyd2MupC6RZV5MUuQZR1KNf.html",
+          "url_hash": "24440e8ef2774394ab0e411c8e07f0dd90bb48ccde1eb5559858a4e615ca9583",
+          "title": "2bdrm Apartment in B Group Real Estate, Yeka for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:52.147Z"
         }
       ]
     }
