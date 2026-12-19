@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4413,
+      "next_id": 4414,
       "links": [
         {
           "id": 1,
@@ -81810,6 +81810,16 @@
           "title": "Cetaphil Moisturizing Cream",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:33.521Z"
+        },
+        {
+          "id": 4413,
+          "code": "4413",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/dr-rashel-slimming-cream-7BgdtDON75u7MzS24poYpDgW.html",
+          "url_hash": "9e79d00a299306ce10a284e72aaa850f278042a26e16d5d16e5e429da1253d6b",
+          "title": "Dr Rashel Slimming Cream",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:33.874Z"
         }
       ]
     }
