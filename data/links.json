@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7305,
+      "next_id": 7306,
       "links": [
         {
           "id": 1,
@@ -110730,6 +110730,16 @@
           "title": "Cacion Only Cash",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:51.902Z"
+        },
+        {
+          "id": 7305,
+          "code": "7305",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/cinityuck-2023-only-cash-nuyk3NnJXGoL4cmOr3GXGfTK.html",
+          "url_hash": "e110b0176efaaee56b978d1298ca733c437a3ec549f36d4b01830e17c074d0a3",
+          "title": "Cinityuck. 2023. Only Cash",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:52.360Z"
         }
       ]
     }
