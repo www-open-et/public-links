@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3177,
+      "next_id": 3178,
       "links": [
         {
           "id": 1,
@@ -69450,6 +69450,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:59.543Z"
+        },
+        {
+          "id": 3177,
+          "code": "3177",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/y0VS1Dqbdw-storekeeper",
+          "url_hash": "36ca5d89286b5432b249a2d25cc48bbedbf79cc82467ab30e6183b784d1cc50e",
+          "title": "Storekeeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:59.800Z"
         }
       ]
     }
