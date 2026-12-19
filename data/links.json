@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2443,
+      "next_id": 2444,
       "links": [
         {
           "id": 1,
@@ -62110,6 +62110,16 @@
           "title": "CNC Machinery Assistant Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:45.275Z"
+        },
+        {
+          "id": 2443,
+          "code": "2443",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/gvL74TOJc0-data-analystresearch-assistance-in-economics-and-financing-of-food-systems-policy-in-africa",
+          "url_hash": "12bcb6b8f4d3ff559c1109f854307974ce6313e2f85d5dcd7662679e4e7ca445",
+          "title": "Data Analyst/Research Assistance in Economics and Financing of Food Systems Policy in Africa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:45.490Z"
         }
       ]
     }
