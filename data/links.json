@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4044,
+      "next_id": 4045,
       "links": [
         {
           "id": 1,
@@ -78120,6 +78120,16 @@
           "title": "Water and Hydraulic Resources Engineering",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:23.893Z"
+        },
+        {
+          "id": 4044,
+          "code": "4044",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/farm-animal-feed-supplements/di-calcuim-phosphate-dcp-pCKlDKQfkN9aoo2VhXi0G9Yi.html",
+          "url_hash": "e62f8cc4d27f0a93480459f67bc62d4a7e9dda4d2cd964b1cc76942d224f01ef",
+          "title": "Di Calcuim Phosphate(Dcp)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:24.168Z"
         }
       ]
     }
