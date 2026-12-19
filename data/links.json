@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1836,
+      "next_id": 1837,
       "links": [
         {
           "id": 1,
@@ -56040,6 +56040,16 @@
           "title": "Receptionist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:20.708Z"
+        },
+        {
+          "id": 1836,
+          "code": "1836",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/RzRYjygBep-senior-sanitary-engineer",
+          "url_hash": "b540a4b8676700d489e81c71dbdb317df90e12ad55cd154d8da7dc85bcc76dee",
+          "title": "Senior Sanitary Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:20.958Z"
         }
       ]
     }
