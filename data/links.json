@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3936,
+      "next_id": 3937,
       "links": [
         {
           "id": 1,
@@ -77040,6 +77040,16 @@
           "title": "Video Editor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:50.580Z"
+        },
+        {
+          "id": 3936,
+          "code": "3936",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/plumbing-and-water-supply/3-lay-flat-hose-delivery-hose-for-irrigation-a0krYqHSfRAciAR8uzGsjVUL.html",
+          "url_hash": "5114784b3f477527e141f32293b69cea8bfdad6933d051665f7086d9c815ebd8",
+          "title": "3” Lay-Flat Hose Delivery Hose for Irrigation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:50.867Z"
         }
       ]
     }
