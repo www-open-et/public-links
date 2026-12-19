@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4076,
+      "next_id": 4077,
       "links": [
         {
           "id": 1,
@@ -78440,6 +78440,16 @@
           "title": "Smart Cupboard",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:34.162Z"
+        },
+        {
+          "id": 4076,
+          "code": "4076",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/furniture/smart-tv-stand-rDd2rhR1QWQifzdL5G3FjmUC.html",
+          "url_hash": "124cbeb2610e01ba0a3049eed241ddcfe34bc4f3e6661166534ac10ce48593c0",
+          "title": "Smart Tv Stand",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:34.470Z"
         }
       ]
     }
