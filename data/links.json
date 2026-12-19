@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1180,
+      "next_id": 1181,
       "links": [
         {
           "id": 1,
@@ -49480,6 +49480,16 @@
           "title": "Junior Researcher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:58.479Z"
+        },
+        {
+          "id": 1180,
+          "code": "1180",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/AfscwMSNIH-head-chef",
+          "url_hash": "cf7a29dfb20f081b2061c4460ad7cc17f0ee5f5a11b9bdf74aa34c0e0426e4a4",
+          "title": "Head Chef",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:58.720Z"
         }
       ]
     }
