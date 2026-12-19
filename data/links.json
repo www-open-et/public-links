@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 618,
+      "next_id": 619,
       "links": [
         {
           "id": 1,
@@ -43860,6 +43860,16 @@
           "title": "Public Health Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:13.221Z"
+        },
+        {
+          "id": 618,
+          "code": "0618",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/quality-controller-6847be0a",
+          "url_hash": "2c64fd08c9a1daac625b919a4e29dfce26e4cc36af657bd8ea9f8b96ae67c78c",
+          "title": "Quality Controller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:13.373Z"
         }
       ]
     }
