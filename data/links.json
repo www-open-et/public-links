@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6053,
+      "next_id": 6054,
       "links": [
         {
           "id": 1,
@@ -98210,6 +98210,16 @@
           "title": "Abiy Agricultural Business Consultation PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:28.914Z"
+        },
+        {
+          "id": 6053,
+          "code": "6053",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/decor-accessories/led-strip-light-upgrade-your-game-room-with-led-jZPtgvJxBNlNbJtttqhpDXRI.html",
+          "url_hash": "c3910897029b70529967293bee699f98d217b3a197a5ef9851460fe2075ba6af",
+          "title": "Led Strip Light Upgrade Your Game Room With Led",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:29.258Z"
         }
       ]
     }
