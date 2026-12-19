@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4022,
+      "next_id": 4023,
       "links": [
         {
           "id": 1,
@@ -77900,6 +77900,16 @@
           "title": "Type-c To Hdmi Adapter. ከስልክ ወደ ቲቪ በቀላሉ ቲቪዎን ስማርት ያርጉት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:16.762Z"
+        },
+        {
+          "id": 4022,
+          "code": "4022",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/cell-phones-tablets-accessories/universal-stylus-pen-eUSqAQBw3qgWFODCHFFt1xCr.html",
+          "url_hash": "20b9778aa811c841a79bc43285d4ccf367d76802c469b77295a2b664ca6212c7",
+          "title": "Universal Stylus Pen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:17.072Z"
         }
       ]
     }
