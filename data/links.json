@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3468,
+      "next_id": 3469,
       "links": [
         {
           "id": 1,
@@ -72360,6 +72360,16 @@
           "title": "Access to Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:28.996Z"
+        },
+        {
+          "id": 3468,
+          "code": "3468",
+          "business": "yayehutmarket",
+          "url": "https://hcm55.sapsf.eu/sf/careers/jobsearch?bplte_company=dashenbank",
+          "url_hash": "030e86ba793367dffee8e6162de3e985a23113e0b91f62301eef216437b60e48",
+          "title": "Dashen Bank Job Vacancies 2026 – 3 Specialist Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:29.317Z"
         }
       ]
     }
