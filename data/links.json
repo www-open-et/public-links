@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5527,
+      "next_id": 5528,
       "links": [
         {
           "id": 1,
@@ -92950,6 +92950,16 @@
           "title": "Hiace Highroof Gl for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:41.818Z"
+        },
+        {
+          "id": 5527,
+          "code": "5527",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/new-suzuki-eeco-for-rent-kiraaye-956uw5gPueR12MOOXa09aMoa.html",
+          "url_hash": "557ec09d22c33590c5ef41e897f677636aed2350cd230578c12c98493055350b",
+          "title": "New Suzuki EECO for Rent | ኪራይ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:42.245Z"
         }
       ]
     }
