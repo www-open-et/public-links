@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1599,
+      "next_id": 1600,
       "links": [
         {
           "id": 1,
@@ -53670,6 +53670,16 @@
           "title": "Cleaner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:29.702Z"
+        },
+        {
+          "id": 1599,
+          "code": "1599",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/LOMbg1sgYx-manager-strategic-planning-monitoring",
+          "url_hash": "48e12bbb142b3caeb9cf1b2feb3760f441d59193af397960eb47c57a902a2cdc",
+          "title": "Manager, Strategic planning & Monitoring",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:29.897Z"
         }
       ]
     }
