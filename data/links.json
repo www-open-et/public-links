@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1170,
+      "next_id": 1171,
       "links": [
         {
           "id": 1,
@@ -49380,6 +49380,16 @@
           "title": "Operation manager (Gas & Carton production)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:56.494Z"
+        },
+        {
+          "id": 1170,
+          "code": "1170",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/AOjbnXA7B6-junior-officer-monitoring-reporting-and-learning",
+          "url_hash": "88b3009bee5c008489bee8ef64fff3b6e7069f986268afb7af18f66be6601df1",
+          "title": "Junior Officer – Monitoring, Reporting and Learning",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:56.676Z"
         }
       ]
     }
