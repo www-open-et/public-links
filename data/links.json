@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4567,
+      "next_id": 4568,
       "links": [
         {
           "id": 1,
@@ -83350,6 +83350,16 @@
           "title": "Dji Osmo Mobile 7 Gimbal",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:26.039Z"
+        },
+        {
+          "id": 4567,
+          "code": "4567",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/effortless-tracking-with-advanced-features-5Eo41MUAVyelCWzVK9gSSZTw.html",
+          "url_hash": "5e3c39ea1aa0c908dd89885503ad1fd8439e0f37ba1777c71f9d1b38781de624",
+          "title": "Effortless Tracking With Advanced Features",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:26.407Z"
         }
       ]
     }
