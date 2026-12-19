@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6417,
+      "next_id": 6418,
       "links": [
         {
           "id": 1,
@@ -101850,6 +101850,16 @@
           "title": "Tv Wall Mounting Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:07.248Z"
+        },
+        {
+          "id": 6417,
+          "code": "6417",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/building-and-trades-services/water-proofing-services-fluyM6COlW1MWnH6VhLZQr0h.html",
+          "url_hash": "2853eeaed5a733d3a27199b72f0c4f1b4c2162c5d582f6c7112b760e882f4861",
+          "title": "Water Proofing Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:07.683Z"
         }
       ]
     }
