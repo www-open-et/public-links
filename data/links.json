@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6048,
+      "next_id": 6049,
       "links": [
         {
           "id": 1,
@@ -98160,6 +98160,16 @@
           "title": "የዝናብ ካፕ (Rain Poncho)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:26.678Z"
+        },
+        {
+          "id": 6048,
+          "code": "6048",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/commercial-property-for-rent/asecakwaaye-yamikaraaye-lamadexaanite-setore-wayeme-lamaanenyaaweme-eqaa-maaseqamachaa-yamihone-ynOoc8bjsDbA4OrjYe2Ol3l3.html",
+          "url_hash": "6e970217e46468e1bd6212af20dcbd4f7e4ee2cf88ead9fd91b980c9c430c26a",
+          "title": "አስቸኳይ የሚከራይ ለመድኃኒት ስቶር ወይም ለማንኛውም ዕቃ ማስቀመጫ የሚሆን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:27.155Z"
         }
       ]
     }
