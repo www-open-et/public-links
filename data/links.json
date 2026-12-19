@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4304,
+      "next_id": 4305,
       "links": [
         {
           "id": 1,
@@ -80720,6 +80720,16 @@
           "title": "Classic Wide-Brim Hat",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:50.278Z"
+        },
+        {
+          "id": 4304,
+          "code": "4304",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/corset-kursi-for-womens-8j55JN23ExGrW5uEbcC5Rkz9.html",
+          "url_hash": "904b2339726dfa54ad1a9ed05eec91c408989356d1100af0df9a2db41360607e",
+          "title": "Corset Kursi for Women's",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:50.957Z"
         }
       ]
     }
