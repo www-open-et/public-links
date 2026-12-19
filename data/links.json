@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5482,
+      "next_id": 5483,
       "links": [
         {
           "id": 1,
@@ -92500,6 +92500,16 @@
           "title": "Wedding Photo",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:22.456Z"
+        },
+        {
+          "id": 5482,
+          "code": "5482",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/photography-and-video-services/yaho-gifts-p4KJ2QNpqPRX8j02Gajhk3sQ.html",
+          "url_hash": "c2dc433659c4c42e4e8f9d3f4903488e922da8254ecc06ecbfb283b6cd1b7804",
+          "title": "Yaho Gifts",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:22.913Z"
         }
       ]
     }
