@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2875,
+      "next_id": 2876,
       "links": [
         {
           "id": 1,
@@ -66430,6 +66430,16 @@
           "title": "Sanitation and Hygiene Promoter (Ethiopia)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:36.072Z"
+        },
+        {
+          "id": 2875,
+          "code": "2875",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qqk0ZDfh5u-senior-system-administrator",
+          "url_hash": "814bfaa023dd5bac6d1e43d3e7ad70406c231e4d7713a9077e67717c53d80829",
+          "title": "Senior System Administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:36.324Z"
         }
       ]
     }
