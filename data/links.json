@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6897,
+      "next_id": 6898,
       "links": [
         {
           "id": 1,
@@ -106650,6 +106650,16 @@
           "title": "Multi-Use Soap Dispenser",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:49.191Z"
+        },
+        {
+          "id": 6897,
+          "code": "6897",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/cleaning-services/sanford-21-liter-vaccume-cleaner-nNO0gocUahr11sbcKXMJLdAN.html",
+          "url_hash": "0aa249e749dd9ae511f1a296b5342e24990bc277c1eb0b8a6249bdeb333d23c0",
+          "title": "Sanford 21 Liter Vaccume Cleaner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:49.606Z"
         }
       ]
     }
