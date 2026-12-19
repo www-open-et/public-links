@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 732,
+      "next_id": 733,
       "links": [
         {
           "id": 1,
@@ -45000,6 +45000,16 @@
           "title": "CSO III – Accounts (For Batu Banking Center)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:33.516Z"
+        },
+        {
+          "id": 732,
+          "code": "0732",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/00tVSLk7UN-procurement-officer",
+          "url_hash": "69a3022124b95a071c71ae2da93050bee5a57e230afdecd3b0942354c1e5dc33",
+          "title": "Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:33.677Z"
         }
       ]
     }
