@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2799,
+      "next_id": 2800,
       "links": [
         {
           "id": 1,
@@ -65670,6 +65670,16 @@
           "title": "Quality  Officer (MLT)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:14.166Z"
+        },
+        {
+          "id": 2799,
+          "code": "2799",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/pCkamn4T1x-senior-electrician",
+          "url_hash": "28b068fc5b260e067fa6913974581cebab7d66d4678c448195d71084f51b62f9",
+          "title": "Senior Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:14.394Z"
         }
       ]
     }
