@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6561,
+      "next_id": 6562,
       "links": [
         {
           "id": 1,
@@ -103290,6 +103290,16 @@
           "title": "የጋርደን እና ማስዋብ ሥራ Gardening Landscaping Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:10.749Z"
+        },
+        {
+          "id": 6561,
+          "code": "6561",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/makeup/e-l-f-soap-brow-1gEtmxnY8VTPuL7p13pMjb5d.html",
+          "url_hash": "5b5da49094dc2f894839d08abf81cb4dbf78ec892e9273d222387106265e236a",
+          "title": "E.L.F. Soap Brow",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:11.129Z"
         }
       ]
     }
