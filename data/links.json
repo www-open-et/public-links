@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3649,
+      "next_id": 3650,
       "links": [
         {
           "id": 1,
@@ -74170,6 +74170,16 @@
           "title": "Mory Plastic Garbage Bin With a Pedal and Wheels.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:23.494Z"
+        },
+        {
+          "id": 3649,
+          "code": "3649",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/garden/trash-box-garbage-bin-sE76CWa2xX1oSFHSVb6Qb0as.html",
+          "url_hash": "6d544e1c22275d6917b96d1e2908fcfcc5d7859ede471346a61add76aa9aac4f",
+          "title": "Trash Box ( Garbage Bin)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:23.787Z"
         }
       ]
     }
