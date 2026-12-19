@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6089,
+      "next_id": 6090,
       "links": [
         {
           "id": 1,
@@ -98570,6 +98570,16 @@
           "title": "​Job Opportunity ​Company: At Solution Trading PLC Position: Sales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:44.215Z"
+        },
+        {
+          "id": 6089,
+          "code": "6089",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/manufacturing-equipments/air-compressor-x4nOGwVasCHKDItRlmj2uCVE.html",
+          "url_hash": "f2b64e89c76dc5288b91a4baa9467f775d03448c2cb882fd86f994534514e9f7",
+          "title": "Air Compressor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:44.666Z"
         }
       ]
     }
