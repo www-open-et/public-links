@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7515,
+      "next_id": 7516,
       "links": [
         {
           "id": 1,
@@ -112830,6 +112830,16 @@
           "title": "Sponsorship System & Data Management Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:31.645Z"
+        },
+        {
+          "id": 7515,
+          "code": "7515",
+          "business": "yayehutmarket",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Contested-Area-Ethiopia/Community-Engagement-and-Early-Warning-Officer_JR54199",
+          "url_hash": "67a5ab80e72e54e29bf523fb67888c5beb8d5d016cebbfc8898f5739fca2c794",
+          "title": "Community Engagement and Early Warning Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:32.128Z"
         }
       ]
     }
