@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7214,
+      "next_id": 7215,
       "links": [
         {
           "id": 1,
@@ -109820,6 +109820,16 @@
           "title": "Finder Safety Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:09.728Z"
+        },
+        {
+          "id": 7214,
+          "code": "7214",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/shoes/finder-safety-shoes-z4VpMW91nGSCXJHEb9skv8NH.html",
+          "url_hash": "eba3c1f14ec78299617e2800a71ea766e123da18d4a65bf6347f464e7932e7b9",
+          "title": "Finder Safety Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:10.205Z"
         }
       ]
     }
