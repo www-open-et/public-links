@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7467,
+      "next_id": 7468,
       "links": [
         {
           "id": 1,
@@ -112350,6 +112350,16 @@
           "title": "On-Camera Talent / Model",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:08.613Z"
+        },
+        {
+          "id": 7467,
+          "code": "7467",
+          "business": "yayehutmarket",
+          "url": "https://talent.sage.hr/jobs/45483dd4-0e2a-44ca-9f03-c6299f1629bb",
+          "url_hash": "49e95418615ce1eb73763ef64cb83dafe96cd1feaf1688ef1287e5974983b79c",
+          "title": "Clinical Program Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:09.051Z"
         }
       ]
     }
