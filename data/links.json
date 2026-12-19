@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6004,
+      "next_id": 6005,
       "links": [
         {
           "id": 1,
@@ -97720,6 +97720,16 @@
           "title": "Any Kind of Work",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:08.136Z"
+        },
+        {
+          "id": 6004,
+          "code": "6004",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/part-time-and-weekend-cvs/data-collector-tCYmq3qs28CTyCToK9xHxPiN.html",
+          "url_hash": "0ecbbdd48d2d838243ee208763850d8446816e3ea1b8dc539d57f6c5461888b5",
+          "title": "Data Collector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:08.558Z"
         }
       ]
     }
