@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7250,
+      "next_id": 7251,
       "links": [
         {
           "id": 1,
@@ -110180,6 +110180,16 @@
           "title": "Modern Cloth Cabinet",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:26.073Z"
+        },
+        {
+          "id": 7250,
+          "code": "7250",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/storage-organization/modern-shoe-rack-ntG2OOiXCmHJ6Bn8FBGYDEe4.html",
+          "url_hash": "c08fe4634c4704c1b0e98f818a70f2e2247341861a14f3edb0a11bc39b51c88c",
+          "title": "Modern Shoe Rack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:26.558Z"
         }
       ]
     }
