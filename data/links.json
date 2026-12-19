@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5431,
+      "next_id": 5432,
       "links": [
         {
           "id": 1,
@@ -91990,6 +91990,16 @@
           "title": "Artificial Flower",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:02.673Z"
+        },
+        {
+          "id": 5431,
+          "code": "5431",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/party-catering-and-event-services/asecakwaaye-yamishathe-yadikore-eqaa-i0TmO2SGSlreETrwzua4BAJy.html",
+          "url_hash": "4f162fca3d15ad3eae1a8078840e0cb0e820cbf7459230829a7e85dec700f778",
+          "title": "አስቸኳይ የሚሸጥ የዲኮር እቃ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:03.051Z"
         }
       ]
     }
