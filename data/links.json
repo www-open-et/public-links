@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6705,
+      "next_id": 6706,
       "links": [
         {
           "id": 1,
@@ -104730,6 +104730,16 @@
           "title": "Ink Type: Dye-based Ink",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:23.655Z"
+        },
+        {
+          "id": 6705,
+          "code": "6705",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/accessories-and-supplies-for-electronics/internet-patch-cord-cable-hcxkMuhOaboGmLrmfCVitcAJ.html",
+          "url_hash": "0286206e6c993d29d0e1dedb39e30f17aa6162f3afe58ca6fdeebfb434264ab8",
+          "title": "Internet Patch Cord Cable",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:24.078Z"
         }
       ]
     }
