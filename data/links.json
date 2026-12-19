@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2682,
+      "next_id": 2683,
       "links": [
         {
           "id": 1,
@@ -64500,6 +64500,16 @@
           "title": "Pharmacy Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:44.326Z"
+        },
+        {
+          "id": 2682,
+          "code": "2682",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/mHXhqhheSs-chef",
+          "url_hash": "67856639ec46f7526424680acad5ba438a66ee9c0117f3f00e336bd648004d4e",
+          "title": "Chef",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:44.613Z"
         }
       ]
     }
