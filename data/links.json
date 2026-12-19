@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5617,
+      "next_id": 5618,
       "links": [
         {
           "id": 1,
@@ -93850,6 +93850,16 @@
           "title": "Air Nike Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:18.138Z"
+        },
+        {
+          "id": 5617,
+          "code": "5617",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/all-star-shoes-n6VQn61rBa1C6G9sYC4zywH7.html",
+          "url_hash": "d1c06555ec302f4f222b6295919f802a24f3cfac2f585ec40d991f390b5401c0",
+          "title": "All Star Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:18.547Z"
         }
       ]
     }
