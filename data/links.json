@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3466,
+      "next_id": 3467,
       "links": [
         {
           "id": 1,
@@ -72340,6 +72340,16 @@
           "title": "Senior Consultant – Financial Reporting and Business Risk Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:28.433Z"
+        },
+        {
+          "id": 3466,
+          "code": "3466",
+          "business": "yayehutmarket",
+          "url": "https://gadaabank.com.et/resources/vacancy",
+          "url_hash": "5f53de1f7c8106f3d6ca41edff4a2419346680db34076486bd52d60504a9c2a6",
+          "title": "Principal Attorney and Branch Manager Positions 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:28.701Z"
         }
       ]
     }
