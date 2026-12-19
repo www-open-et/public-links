@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7381,
+      "next_id": 7382,
       "links": [
         {
           "id": 1,
@@ -111490,6 +111490,16 @@
           "title": "Terms of reference for Regional Manager – South Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:27.013Z"
+        },
+        {
+          "id": 7381,
+          "code": "7381",
+          "business": "yayehutmarket",
+          "url": "https://mycareersethiopia.samaritan.org/",
+          "url_hash": "57a09882b579155677aa95aaf75cef573a7a5bb521c653ef10bdc719fcda8265",
+          "title": "M&E Accountability Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:27.539Z"
         }
       ]
     }
