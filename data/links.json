@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7248,
+      "next_id": 7249,
       "links": [
         {
           "id": 1,
@@ -110160,6 +110160,16 @@
           "title": "Double Layer Dish Rack",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:25.043Z"
+        },
+        {
+          "id": 7248,
+          "code": "7248",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/storage-organization/laundry-drying-rack-s8odBR1AZBpn2v7AjTZnuzzb.html",
+          "url_hash": "aaa526f402be34af913ef917c32dcca0e0f3d8c58ee3887bfaf7d96fcdb593f3",
+          "title": "Laundry Drying Rack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:25.516Z"
         }
       ]
     }
