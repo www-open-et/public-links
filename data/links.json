@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5080,
+      "next_id": 5081,
       "links": [
         {
           "id": 1,
@@ -88480,6 +88480,16 @@
           "title": "1bdrm Apartment in Tropical Realestate, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:38.213Z"
+        },
+        {
+          "id": 5080,
+          "code": "5080",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/1bdrm-condo-in-bulbula-bole-for-sale-oyMJLzAl2MvEzbt3x8CeMtTD.html",
+          "url_hash": "0e37a7a89c8c2d6fa4e254aff0e8e6d7b60047a82a012af6c8de1954654a53d7",
+          "title": "1bdrm Condo in Bulbula, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:38.997Z"
         }
       ]
     }
