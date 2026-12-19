@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1611,
+      "next_id": 1612,
       "links": [
         {
           "id": 1,
@@ -53790,6 +53790,16 @@
           "title": "Marketing  & Sales Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:32.161Z"
+        },
+        {
+          "id": 1611,
+          "code": "1611",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Ldy9k80IpS-radio-airtime-and-broadcasting-services-to-foster-public-understanding-of-human-rights-safeguards-in-criminal-proceedings-with-special-emphasis-on-the-pre-trial-stage",
+          "url_hash": "c57d58c4214e08596746336cb7c8d3a4a16e2bf3367a0fe450016916a43c282b",
+          "title": "Radio Airtime and Broadcasting Services to Foster Public Understanding of Human Rights Safeguards in",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:32.409Z"
         }
       ]
     }
