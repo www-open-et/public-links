@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5479,
+      "next_id": 5480,
       "links": [
         {
           "id": 1,
@@ -92470,6 +92470,16 @@
           "title": "Wedding Full Packages",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:21.182Z"
+        },
+        {
+          "id": 5479,
+          "code": "5479",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/photography-and-video-services/wedding-packages-tPHhz9CPUByxVN8LB3OeOQFJ.html",
+          "url_hash": "7f3085e92ac90c0afb365b621ea9492887ef3aed869f59e8f74dfd440fa19780",
+          "title": "Wedding Packages",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:21.551Z"
         }
       ]
     }
