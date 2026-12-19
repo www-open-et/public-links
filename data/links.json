@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4886,
+      "next_id": 4887,
       "links": [
         {
           "id": 1,
@@ -86540,6 +86540,16 @@
           "title": "Yves Saint Laurent Black Opium",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:23.056Z"
+        },
+        {
+          "id": 4886,
+          "code": "4886",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/furniture/180-cm-office-desk-180x60-cm-free-delivery-uYQDOODpPX8wuhGj2LFhCwkh.html",
+          "url_hash": "bd719fd4d31db5ef4e1fad964e04b5d4199ba09c7b03cb853b1893dd96b095c2",
+          "title": "180 Cm Office Desk , 180×60 Cm , ** Free Delivery **",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:23.403Z"
         }
       ]
     }
