@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 700,
+      "next_id": 701,
       "links": [
         {
           "id": 1,
@@ -44680,6 +44680,16 @@
           "title": "Underwriting Claims/Reinsurance Assistant I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:27.670Z"
+        },
+        {
+          "id": 700,
+          "code": "0700",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/undp-internship-2026-national-intern-regional-trade-associate-49f5af2f",
+          "url_hash": "703205f8a1e253c6c90e25e6057de2709ecb765289c4fa528285ca1694f1b850",
+          "title": "UNDP Internship 2026 – National Intern, Regional Trade Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:27.850Z"
         }
       ]
     }
