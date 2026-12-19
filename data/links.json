@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7350,
+      "next_id": 7351,
       "links": [
         {
           "id": 1,
@@ -111180,6 +111180,16 @@
           "title": "WASH, Sanitation, Hygiene and MERL Roster Positions in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:12.325Z"
+        },
+        {
+          "id": 7350,
+          "code": "7350",
+          "business": "yayehutmarket",
+          "url": "https://jobs.plan-international.org/job-invite/55252/",
+          "url_hash": "1d058551ef8917f0ef1a7182e423e4238e5462ca4a8a16b0235f108570bafffe",
+          "title": "WASH, Sanitation, Hygiene and MERL Roster Positions in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:12.832Z"
         }
       ]
     }
