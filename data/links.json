@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1026,
+      "next_id": 1027,
       "links": [
         {
           "id": 1,
@@ -47940,6 +47940,16 @@
           "title": "Trade Policy and Market Access Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:28.621Z"
+        },
+        {
+          "id": 1026,
+          "code": "1026",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7E9d8rAJDc-maintenance-technician",
+          "url_hash": "7e68443203bfdba4032b340872606564bdc65882ec0fbf0abde8fdeba9070d41",
+          "title": "Maintenance Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:28.809Z"
         }
       ]
     }
