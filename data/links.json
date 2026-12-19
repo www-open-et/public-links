@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4444,
+      "next_id": 4445,
       "links": [
         {
           "id": 1,
@@ -82120,6 +82120,16 @@
           "title": "3 In 1 CHESS GAME",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:43.732Z"
+        },
+        {
+          "id": 4444,
+          "code": "4444",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/books-and-games/3-in-1-magnetic-chess-xiBUJ1lIWKGI5Y2tDph34QgJ.html",
+          "url_hash": "fbf3a9a002c42a3eb350bba3b5a132fc2c10c0132e9d257fba9d1862abee8150",
+          "title": "3 in 1 Magnetic Chess",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:44.091Z"
         }
       ]
     }
