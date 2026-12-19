@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 926,
+      "next_id": 927,
       "links": [
         {
           "id": 1,
@@ -46940,6 +46940,16 @@
           "title": "Graphic Designer – Brand & Marketing Communications (TECNO Ethiopia)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:09.805Z"
+        },
+        {
+          "id": 926,
+          "code": "0926",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4n5GhU81Cg-meal-officer",
+          "url_hash": "e690cb15b961b3095d5baaf2f9a3e87e4d597e67391f86633509e416e26b7e09",
+          "title": "MEAL Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:09.982Z"
         }
       ]
     }
