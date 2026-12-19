@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3162,
+      "next_id": 3163,
       "links": [
         {
           "id": 1,
@@ -69300,6 +69300,16 @@
           "title": "Supervising Engineer (Finishing Works)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:55.365Z"
+        },
+        {
+          "id": 3162,
+          "code": "3162",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xeSPij7sqU-business-manager",
+          "url_hash": "e4592014537a2cc95817228f4f3a55651ea3248ba8d48f125877e154e90c1d49",
+          "title": "Business Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:55.680Z"
         }
       ]
     }
