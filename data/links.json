@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5763,
+      "next_id": 5764,
       "links": [
         {
           "id": 1,
@@ -95310,6 +95310,16 @@
           "title": "Creatine Monohydrate 250g ( 50 Servings)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:19.490Z"
+        },
+        {
+          "id": 5763,
+          "code": "5763",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/creatine-monohydrate-levro-mono-300gm-f7Jwfh3IaYtZBAVc5Wekk45C.html",
+          "url_hash": "b7a13578a8c11feb8c46419ce7524b481365526f6996e0b60da1aff68106d349",
+          "title": "Creatine Monohydrate Levro Mono 300gm",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:19.888Z"
         }
       ]
     }
