@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 111,
+      "next_id": 112,
       "links": [
         {
           "id": 1,
@@ -38790,6 +38790,16 @@
           "title": "Accountant: Accounts Payable",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:48.001Z"
+        },
+        {
+          "id": 111,
+          "code": "0111",
+          "business": "yayehutmarket",
+          "url": "https://ccba.erecruit.co/candidateapp/jobs/browse/",
+          "url_hash": "5e36fc4043d1579b69f31f321028a595168fb8386865658772ab7a7233fe0c69",
+          "title": "Coca-Cola Beverages Africa (East Africa Bottling S.C.) – 7 Job Vacancies | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:48.147Z"
         }
       ]
     }
