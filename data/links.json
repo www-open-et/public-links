@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3394,
+      "next_id": 3395,
       "links": [
         {
           "id": 1,
@@ -71620,6 +71620,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:07.862Z"
+        },
+        {
+          "id": 3394,
+          "code": "3394",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/ZtsXetDqJYt2msrJ7",
+          "url_hash": "c1799aa80cb5ae9c52cb07ddbba640569578e2bf7694caf9823232c978aa5987",
+          "title": "Area Sales Manager - South Market",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:08.135Z"
         }
       ]
     }
