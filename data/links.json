@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3180,
+      "next_id": 3181,
       "links": [
         {
           "id": 1,
@@ -69480,6 +69480,16 @@
           "title": "Primary School Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:00.396Z"
+        },
+        {
+          "id": 3180,
+          "code": "3180",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/y3D3Wst5Vp-hygiene-promoter",
+          "url_hash": "df556027472ef4312e043d5177e9a4ca1e3d60896bfeef952a5a7ef013792fde",
+          "title": "Hygiene Promoter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:00.719Z"
         }
       ]
     }
