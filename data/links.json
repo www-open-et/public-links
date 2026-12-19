@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4617,
+      "next_id": 4618,
       "links": [
         {
           "id": 1,
@@ -83850,6 +83850,16 @@
           "title": "~New Arrival Shoe Socks",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:44.480Z"
+        },
+        {
+          "id": 4617,
+          "code": "4617",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-clothing/newborn-baby-foot-wrapped-jumpsuit-kNkjhxz7I6tf3lzM79cIvtRG.html",
+          "url_hash": "adc0788f804fa60740de390cdf4e6cd78005990f14f6be239c46fe55a4626863",
+          "title": "Newborn Baby Foot Wrapped Jumpsuit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:44.844Z"
         }
       ]
     }
