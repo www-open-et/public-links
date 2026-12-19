@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2462,
+      "next_id": 2463,
       "links": [
         {
           "id": 1,
@@ -62300,6 +62300,16 @@
           "title": "Sales Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:49.909Z"
+        },
+        {
+          "id": 2462,
+          "code": "2462",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/hNdjkJLPjy-procurement-of-office-furniture-ict-equipment-and-office-supplies-for-tigray-opds",
+          "url_hash": "14dd970e77e09443fade656597db488d4416e06980bdfcd8da7a3c40e0d31d9a",
+          "title": "Procurement of Office Furniture, ICT Equipment and Office Supplies for Tigray OPDs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:50.159Z"
         }
       ]
     }
