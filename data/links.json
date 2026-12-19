@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6637,
+      "next_id": 6638,
       "links": [
         {
           "id": 1,
@@ -104050,6 +104050,16 @@
           "title": "H M Shoes Slip-on Size 42",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:44.918Z"
+        },
+        {
+          "id": 6637,
+          "code": "6637",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/skin-care/centella-water-fit-sunscreen-CxpF4PRaO0nLdfzgiwM9lIgz.html",
+          "url_hash": "aa9541679face50c8fd3c1144602ac868c0f5b10ca3e84436586dcdfba6e3555",
+          "title": "Centella Water Fit Sunscreen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:45.341Z"
         }
       ]
     }
