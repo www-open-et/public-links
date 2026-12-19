@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4773,
+      "next_id": 4774,
       "links": [
         {
           "id": 1,
@@ -85410,6 +85410,16 @@
           "title": "New Laptop Asus TUF Gaming A15 16GB AMD Ryzen 7 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:40.714Z"
+        },
+        {
+          "id": 4773,
+          "code": "4773",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-asus-tuf-gaming-a15-32gb-intel-core-i7-ssd-512gb-lawgtExmFQmYS3msN1osZ9Ip.html",
+          "url_hash": "1f4b2142592809dc3dc32c53bf71502bc4ccac1044ec6acaa01025e27cd8a08f",
+          "title": "New Laptop Asus TUF Gaming A15 32GB Intel Core I7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:41.119Z"
         }
       ]
     }
