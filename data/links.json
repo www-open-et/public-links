@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3527,
+      "next_id": 3528,
       "links": [
         {
           "id": 1,
@@ -72950,6 +72950,16 @@
           "title": "3 In1 Baby Potty Training",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:46.361Z"
+        },
+        {
+          "id": 3527,
+          "code": "3527",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/babies-and-kids-accessories/5-in-1-mama-bag-qf90BAQdF9dqZefh9Zr2iW3Z.html",
+          "url_hash": "c4e0a36fe1d8b40f458afeaaec03193a3174c2d38f1a7be11025ffbcd64fc9c5",
+          "title": "5 In 1 Mama Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:46.678Z"
         }
       ]
     }
