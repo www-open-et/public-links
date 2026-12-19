@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6140,
+      "next_id": 6141,
       "links": [
         {
           "id": 1,
@@ -99080,6 +99080,16 @@
           "title": "Majlis Cleaning",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:05.909Z"
+        },
+        {
+          "id": 6140,
+          "code": "6140",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/computer-and-it-services/web-development-and-hosting-service-rDVRcy2XKjODxpFYE6koYGea.html",
+          "url_hash": "47de57b3e5cf1fabccf7fcac2e7306724876d94a228a820ce28a1a202a1aaa57",
+          "title": "Web Development and Hosting Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:06.368Z"
         }
       ]
     }
