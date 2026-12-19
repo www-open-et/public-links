@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6080,
+      "next_id": 6081,
       "links": [
         {
           "id": 1,
@@ -98480,6 +98480,16 @@
           "title": "Tumbler Bottle for Car",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:40.493Z"
+        },
+        {
+          "id": 6080,
+          "code": "6080",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/kitchen-and-dining/unique-coffee-cup-kSHErlHrjX6n0hTvHrW7o4OK.html",
+          "url_hash": "aeb3ed54269d85cd589e3d4c1c1d3ec96db3d357a0a2d6399d32d85fbcd97945",
+          "title": "Unique Coffee Cup",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:40.944Z"
         }
       ]
     }
