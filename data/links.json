@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6963,
+      "next_id": 6964,
       "links": [
         {
           "id": 1,
@@ -107310,6 +107310,16 @@
           "title": "Tigray Flaxseed",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:18.875Z"
+        },
+        {
+          "id": 6963,
+          "code": "6963",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/farm-machinery-equipment/vido-water-pump-oFduv72m20HqG0CCci9O9Gu6.html",
+          "url_hash": "36d4f8b872254e58e6f7140325d247d5c2bbfcda58d3f2a8598cd236385e2246",
+          "title": "Vido Water Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:19.237Z"
         }
       ]
     }
