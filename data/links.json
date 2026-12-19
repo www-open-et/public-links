@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3800,
+      "next_id": 3801,
       "links": [
         {
           "id": 1,
@@ -75680,6 +75680,16 @@
           "title": "Marker,Gxn,White Board",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:09.439Z"
+        },
+        {
+          "id": 3800,
+          "code": "3800",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/stationery/photo-paper-zsmsMFj2x5dmagqeD0d6ozxD.html",
+          "url_hash": "3e3506878bad0383e65091a6e20ab289cd086209757d1c9dfb36a3e1afc554cd",
+          "title": "Photo Paper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:09.723Z"
         }
       ]
     }
