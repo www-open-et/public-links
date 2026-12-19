@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1067,
+      "next_id": 1068,
       "links": [
         {
           "id": 1,
@@ -48350,6 +48350,16 @@
           "title": "Construction Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:36.423Z"
+        },
+        {
+          "id": 1067,
+          "code": "1067",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/80dUbOBjLK-material-management-officer-yekatit-paper-converting-plc",
+          "url_hash": "acae7f32b8bd5e088c719954a9e7cdcd166579ab4b997b1756974a4c96b239f8",
+          "title": "Material Management Officer - Yekatit Paper Converting PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:36.611Z"
         }
       ]
     }
