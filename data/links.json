@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6147,
+      "next_id": 6148,
       "links": [
         {
           "id": 1,
@@ -99150,6 +99150,16 @@
           "title": "Wool Polishing Pad",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:08.810Z"
+        },
+        {
+          "id": 6147,
+          "code": "6147",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/heavy-equipments-machinery/wheel-loader-A79aNMMLwbE0noiRXjKLRwJ3.html",
+          "url_hash": "7a6b0088257ba7cd9d28cdc01bac5d473074638435b7a5474417d7dcfcede7d0",
+          "title": "Wheel Loader",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:09.222Z"
         }
       ]
     }
