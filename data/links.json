@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2125,
+      "next_id": 2126,
       "links": [
         {
           "id": 1,
@@ -58930,6 +58930,16 @@
           "title": "Executive Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:25.300Z"
+        },
+        {
+          "id": 2125,
+          "code": "2125",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ZOsO7suPPi-me-accountability-assistant",
+          "url_hash": "b18918a8ed5b6c478e31b7597e326f6f133634ae2ce85a83974e1c63f053c173",
+          "title": "M&E Accountability Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:25.555Z"
         }
       ]
     }
