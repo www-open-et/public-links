@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7445,
+      "next_id": 7446,
       "links": [
         {
           "id": 1,
@@ -112130,6 +112130,16 @@
           "title": "Junior Attorney, Litigation for Addis Ababa, Head Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:58.143Z"
+        },
+        {
+          "id": 7445,
+          "code": "7445",
+          "business": "yayehutmarket",
+          "url": "https://t.me/Dugdacons",
+          "url_hash": "a4d2009ddebfec8b83651a4809b2ba6e23f731ae24161ce6b35c778cc1d01e4e",
+          "title": "Baching Plant Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:58.627Z"
         }
       ]
     }
