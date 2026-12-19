@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 242,
+      "next_id": 243,
       "links": [
         {
           "id": 1,
@@ -40100,6 +40100,16 @@
           "title": "Human Resource & Facility Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:08.918Z"
+        },
+        {
+          "id": 242,
+          "code": "0242",
+          "business": "yayehutmarket",
+          "url": "https://erp.origintechnologies.org/jobs/detail/human-resource-facility-supervisor-1286",
+          "url_hash": "f0181bf8299517090e232d66556610752229ccb41a3bd25e1cff0a0dbfbb3184",
+          "title": "Human Resource & Facility Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:09.064Z"
         }
       ]
     }
