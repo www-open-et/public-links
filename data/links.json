@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4121,
+      "next_id": 4122,
       "links": [
         {
           "id": 1,
@@ -78890,6 +78890,16 @@
           "title": "1bdrm Apartment in Zema, Arada for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:48.515Z"
+        },
+        {
+          "id": 4121,
+          "code": "4121",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/houses-apartments-for-sale/3bdrm-apartment-in-abdro-arada-for-sale-3J1fVPzkxj2JjIlzqgrrfOMj.html",
+          "url_hash": "2ef8db19e13f962e1d65269f5fe9b3c7902975be2d1bd77365940d876acb9ef9",
+          "title": "3bdrm Apartment in Abdro, Arada for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:48.817Z"
         }
       ]
     }
