@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1632,
+      "next_id": 1633,
       "links": [
         {
           "id": 1,
@@ -54000,6 +54000,16 @@
           "title": "Marketing Research Officer  IV",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:36.619Z"
+        },
+        {
+          "id": 1632,
+          "code": "1632",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/M7yUK7ts59-human-resource-director",
+          "url_hash": "43c9902941e546955b278a8f83d8192f6a50e4857b86fd70f18d8a36099b45d2",
+          "title": "Human Resource  Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:36.818Z"
         }
       ]
     }
