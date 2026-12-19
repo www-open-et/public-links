@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7077,
+      "next_id": 7078,
       "links": [
         {
           "id": 1,
@@ -108450,6 +108450,16 @@
           "title": "Minda 600w Powerful Electric Hand Blender/Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:09.020Z"
+        },
+        {
+          "id": 7077,
+          "code": "7077",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-appliances/saachi-touch-stove-wp0m9A4Mw4SjznwVMzh8XUfI.html",
+          "url_hash": "a99d762abf9d5a37d4a2411354d7400684caef1741b84451c6044416c0ef1e02",
+          "title": "Saachi Touch Stove",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:09.436Z"
         }
       ]
     }
