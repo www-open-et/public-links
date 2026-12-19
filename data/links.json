@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1370,
+      "next_id": 1371,
       "links": [
         {
           "id": 1,
@@ -51380,6 +51380,16 @@
           "title": "Medical laboratory technician (Zebidar)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:36.483Z"
+        },
+        {
+          "id": 1370,
+          "code": "1370",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Fkjdit7cap-senior-research-officer",
+          "url_hash": "fb57eec193105eeba71d473f0917313d0942b6ba20c429dbd7365c0d12860f03",
+          "title": "Senior Research Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:36.705Z"
         }
       ]
     }
