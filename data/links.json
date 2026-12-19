@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3127,
+      "next_id": 3128,
       "links": [
         {
           "id": 1,
@@ -68950,6 +68950,16 @@
           "title": "Manager - Key Accounts",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:45.423Z"
+        },
+        {
+          "id": 3127,
+          "code": "3127",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/x0uH4TCdrN-production-controller-readvertised",
+          "url_hash": "4241f19f96b4acdf89bb56e25aa72a58095d33690f921dee5d7aff79bf8c6f6b",
+          "title": "Production Controller (Readvertised)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:45.725Z"
         }
       ]
     }
