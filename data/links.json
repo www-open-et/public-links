@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3851,
+      "next_id": 3852,
       "links": [
         {
           "id": 1,
@@ -76190,6 +76190,16 @@
           "title": "Popular 75-Inch Qled Smart Tv Google",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:24.825Z"
+        },
+        {
+          "id": 3851,
+          "code": "3851",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/pozzer-hercules-2026-tv-box-6DK3ZKBNdf2jpcPUi9lGryD8.html",
+          "url_hash": "a373d119b69728e78b1e6759f8fbd06db089a4f4d16ac8fd4e033603811c9da9",
+          "title": "Pozzer Hercules 2026 Tv Box",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:25.163Z"
         }
       ]
     }
