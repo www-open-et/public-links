@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3041,
+      "next_id": 3042,
       "links": [
         {
           "id": 1,
@@ -68090,6 +68090,16 @@
           "title": "Cashier Secretary I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:21.593Z"
+        },
+        {
+          "id": 3041,
+          "code": "3041",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/v5ycIcBhes-senior-fleet-officer",
+          "url_hash": "8053dcce171cef4f19d5b3f969f3086b41e5ee2c26f96d67248632b8650ba189",
+          "title": "Senior Fleet Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:21.851Z"
         }
       ]
     }
