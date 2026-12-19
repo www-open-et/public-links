@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6887,
+      "next_id": 6888,
       "links": [
         {
           "id": 1,
@@ -106550,6 +106550,16 @@
           "title": "ሲንክ ላይ የሚገጠም ባለ ደረጃ ፓፓ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:44.862Z"
+        },
+        {
+          "id": 6887,
+          "code": "6887",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-gear-and-safety/yachaqelaa-hetzaanaate-maasetanyaa-teraase-enaa-agobare-yaalawe-BK30vaawUHQirJP9wfzUUOZz.html",
+          "url_hash": "682747a24c93dc2ad250ffc094aaf3f23372aed98e4d0eaf29289bc8c2d02a18",
+          "title": "የጨቅላ ህፃናት ማስተኛ - ትራስ እና አጎበር ያለው",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:45.316Z"
         }
       ]
     }
