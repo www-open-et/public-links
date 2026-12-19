@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 288,
+      "next_id": 289,
       "links": [
         {
           "id": 1,
@@ -40560,6 +40560,16 @@
           "title": "Akoya Group Vacancy 2026 – Social Media Host (On-Camera Presenter)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:16.070Z"
+        },
+        {
+          "id": 288,
+          "code": "0288",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/akoya-properties-akoya-group-3-job-vacancies-9f416b4f",
+          "url_hash": "ae6c97855096f80a3789912f1bae8b39945b3cd68aa171c13ade2e8e6e9e2ce1",
+          "title": "Akoya Properties (Akoya Group) – 3 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:16.230Z"
         }
       ]
     }
