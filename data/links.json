@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6748,
+      "next_id": 6749,
       "links": [
         {
           "id": 1,
@@ -105160,6 +105160,16 @@
           "title": "ዘመናዊ ፓፓ(Baby Potty )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:42.632Z"
+        },
+        {
+          "id": 6748,
+          "code": "6748",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/baby-care/2-in-1-silicone-pacifier-set-with-clip-pf3AUoO0EuHY31GUrkKgDAld.html",
+          "url_hash": "3fe37eedde265194cc1098e1a8c1ed1b2c0558198f28f6351982055bb7f5d7a7",
+          "title": "2 in 1 Silicone Pacifier Set With Clip",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:43.018Z"
         }
       ]
     }
