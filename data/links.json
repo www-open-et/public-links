@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4720,
+      "next_id": 4721,
       "links": [
         {
           "id": 1,
@@ -84880,6 +84880,16 @@
           "title": "Urgent Rent Building for Office, Residential",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:21.291Z"
+        },
+        {
+          "id": 4720,
+          "code": "4720",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/urgent-rent-g-4-for-office-ngo-residential-abBA2ZcsfOrWqORjcDEIT3YG.html",
+          "url_hash": "fd770651c302eda2842bc3df4416547146f1a14f24ac9ac9d96427b3ca56dfe9",
+          "title": "Urgent Rent G+4 for Office, NGO, Residential",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:21.649Z"
         }
       ]
     }
