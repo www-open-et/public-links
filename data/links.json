@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3025,
+      "next_id": 3026,
       "links": [
         {
           "id": 1,
@@ -67930,6 +67930,16 @@
           "title": "Graphic/Motion Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:16.932Z"
+        },
+        {
+          "id": 3025,
+          "code": "3025",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/uRVoKdoB8W-programme-and-impact-officer",
+          "url_hash": "8aeb8e4674842d6274d83cc3a0fd46329da22c47f6f68e71bb28202a92d27467",
+          "title": "PROGRAMME AND IMPACT OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:17.207Z"
         }
       ]
     }
