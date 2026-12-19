@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7554,
+      "next_id": 7555,
       "links": [
         {
           "id": 1,
@@ -113220,6 +113220,16 @@
           "title": "Productive Use and Livelihood Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:51.180Z"
+        },
+        {
+          "id": 7554,
+          "code": "7554",
+          "business": "yayehutmarket",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/?job=community-development-advisor-1e8a7769a438",
+          "url_hash": "7010c05fab75bf61daf066af8c124d8b76ea5d517e998d5a6786080b4269af62",
+          "title": "Community Development Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:51.704Z"
         }
       ]
     }
