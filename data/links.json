@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4133,
+      "next_id": 4134,
       "links": [
         {
           "id": 1,
@@ -79010,6 +79010,16 @@
           "title": "Wolfan Sacer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:52.527Z"
+        },
+        {
+          "id": 4133,
+          "code": "4133",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/manufacturing-equipments/yazayete-machemaqiyaa-maashene-oil-press-machine-ijbO996pGSmSakKROb9yxosr.html",
+          "url_hash": "6d7b235218b038a4631a0a9575ca646f8d4ca1cdb60c996f803b2d344f5612cf",
+          "title": "የዘይት መጭመቂያ ማሽን Oil Press Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:52.833Z"
         }
       ]
     }
