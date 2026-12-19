@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3634,
+      "next_id": 3635,
       "links": [
         {
           "id": 1,
@@ -74020,6 +74020,16 @@
           "title": "Kamrah Perfume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:18.730Z"
+        },
+        {
+          "id": 3634,
+          "code": "3634",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/mousuf-perfume-BctNlYLpDBS2tu3kY1DZnxif.html",
+          "url_hash": "ca96ae5d28448ee77f813fba9e42c292cf251b5178f17e18601ab7ab9bfb3f43",
+          "title": "Mousuf Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:19.110Z"
         }
       ]
     }
