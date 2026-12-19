@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6152,
+      "next_id": 6153,
       "links": [
         {
           "id": 1,
@@ -99200,6 +99200,16 @@
           "title": "Women's Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:11.012Z"
+        },
+        {
+          "id": 6152,
+          "code": "6152",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/makeup/e-l-f-16hr-camo-concealer-BDBteUzE9dga1PTuiL9s6Rnz.html",
+          "url_hash": "4b253150826706d171bf44fe3c42904676ed86d9ccd40c204a96b8839b7fff88",
+          "title": "E.L.F. 16hr Camo Concealer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:11.422Z"
         }
       ]
     }
