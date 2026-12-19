@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4540,
+      "next_id": 4541,
       "links": [
         {
           "id": 1,
@@ -83080,6 +83080,16 @@
           "title": "Toyota Land Cruiser Prado 2.8 2017 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:15.766Z"
+        },
+        {
+          "id": 4540,
+          "code": "4540",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-land-cruiser-prado-2-8-2018-brown-gcYFyTKamTneewxb67tF1Zki.html",
+          "url_hash": "862eeaf75dc9b3f280cd1291d2dc769af03501c1a32794ec96927394459a4a35",
+          "title": "Toyota Land Cruiser Prado 2.8 2018 Brown",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:16.125Z"
         }
       ]
     }
