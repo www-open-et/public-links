@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4416,
+      "next_id": 4417,
       "links": [
         {
           "id": 1,
@@ -81840,6 +81840,16 @@
           "title": "Eucerin Daily Hydration Broad Spectrum SPF 15 Body Lotion.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:34.550Z"
+        },
+        {
+          "id": 4416,
+          "code": "4416",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/in-to-the-night-iAf3a3x7LSXJSNeL3QnwVQo9.html",
+          "url_hash": "9566b788651b85ffca14b21b1658a60ea0326a9bbd2878fec748f41672d6abf7",
+          "title": "In to the Night",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:34.875Z"
         }
       ]
     }
