@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4822,
+      "next_id": 4823,
       "links": [
         {
           "id": 1,
@@ -85900,6 +85900,16 @@
           "title": "Feasibility Study",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:58.703Z"
+        },
+        {
+          "id": 4822,
+          "code": "4822",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/customer-service-cvs/hotel-cafe-and-restorant-organization-and-opening-6gOopJQOvwO3PtushmdJ0vP3.html",
+          "url_hash": "1d901700b75f2dc6cdde2cdbc4b557c3f9374a222ec47dab1ccafd7b31461136",
+          "title": "Hotel,Cafe and Restorant Organization and Opening",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:59.091Z"
         }
       ]
     }
