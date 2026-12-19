@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5489,
+      "next_id": 5490,
       "links": [
         {
           "id": 1,
@@ -92570,6 +92570,16 @@
           "title": "Water Gun for Car Wash / Laviago",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:25.206Z"
+        },
+        {
+          "id": 5489,
+          "code": "5489",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/power-equipments/10kw-solar-system-full-home-backup-5V5klAPYDhDjzcAjLrKUP0Gt.html",
+          "url_hash": "68c30f1b9dbad037d8c646dd3e61de920d8b219167c8757ca132b3d9ae87d701",
+          "title": "10kw Solar System = Full Home Backup!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:25.637Z"
         }
       ]
     }
