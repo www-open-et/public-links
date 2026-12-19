@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4019,
+      "next_id": 4020,
       "links": [
         {
           "id": 1,
@@ -77870,6 +77870,16 @@
           "title": "Sim Card 0911",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:15.761Z"
+        },
+        {
+          "id": 4019,
+          "code": "4019",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/cell-phones-tablets-accessories/soloffer-100w-type-c-super-fast-charger-3-ports-new-dGsJOzN7R2tmSx8CbPJ1wmXN.html",
+          "url_hash": "bad94876ecc580401928d7bb8545c3170f07603bfe9b51d31ab2d7dd7cb174f3",
+          "title": "Soloffer 100w Type C Super Fast Charger - 3 Ports - New",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:16.114Z"
         }
       ]
     }
