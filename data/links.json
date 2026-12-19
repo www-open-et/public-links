@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3190,
+      "next_id": 3191,
       "links": [
         {
           "id": 1,
@@ -69580,6 +69580,16 @@
           "title": "Sales Representative (Van Sales)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:03.336Z"
+        },
+        {
+          "id": 3190,
+          "code": "3190",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/yLqAFmCVlM-plumber",
+          "url_hash": "f3b6eaacb5c35fa5d381e1e3fd2be13fbd2bc1087ba9f7d35cdfbf1d5c54ba64",
+          "title": "Plumber",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:03.634Z"
         }
       ]
     }
