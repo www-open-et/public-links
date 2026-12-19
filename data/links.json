@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5318,
+      "next_id": 5319,
       "links": [
         {
           "id": 1,
@@ -90860,6 +90860,16 @@
           "title": "3bdrm Apartment In ቦሌ ቡልቡላ ላይ 147 ካሬ ባለ, Bole For Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:17.990Z"
+        },
+        {
+          "id": 5318,
+          "code": "5318",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/3bdrm-apartment-in-mulu-hayeme-rile-eseteete-bole-for-sale-aw2TvnpuS6zYS763CuIa0V6t.html",
+          "url_hash": "9f04d153d7c9be4bb30ea8d864681bacda87838973439e071b21488ccc482569",
+          "title": "3bdrm Apartment In ሙሉ ሀይም ሪል እስቴት, Bole For Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:18.459Z"
         }
       ]
     }
