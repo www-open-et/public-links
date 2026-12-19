@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6735,
+      "next_id": 6736,
       "links": [
         {
           "id": 1,
@@ -105030,6 +105030,16 @@
           "title": "Baby Bed Bell",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:36.820Z"
+        },
+        {
+          "id": 6735,
+          "code": "6735",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/babies-and-kids-accessories/baby-car-seat-qbgcrsIfj7KZWbEX4lNPQOS9.html",
+          "url_hash": "cf9476496c30415a397a78697e1d51d13cc2e9dbcbfb64648e0cf98d7b004730",
+          "title": "Baby Car Seat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:37.276Z"
         }
       ]
     }
