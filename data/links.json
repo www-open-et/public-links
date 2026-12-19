@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1532,
+      "next_id": 1533,
       "links": [
         {
           "id": 1,
@@ -53000,6 +53000,16 @@
           "title": "Senior Risk and Compliance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:15.206Z"
+        },
+        {
+          "id": 1532,
+          "code": "1532",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/JoUxIVL2sF-equipment-administration-officer",
+          "url_hash": "ce909578c406956bda288cecc84d82226fd2a799f17db088856684db67b16aed",
+          "title": "Equipment Administration officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:15.401Z"
         }
       ]
     }
