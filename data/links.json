@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7422,
+      "next_id": 7423,
       "links": [
         {
           "id": 1,
@@ -111900,6 +111900,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:46.652Z"
+        },
+        {
+          "id": 7422,
+          "code": "7422",
+          "business": "yayehutmarket",
+          "url": "https://rammisbank.et/jobs",
+          "url_hash": "49f1d9c12a38f85c8e93558d95638fe3c4689b375289c90b2bce6c384553353b",
+          "title": "16 Job Vacancies in Banking, IT, Audit and Management – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:47.173Z"
         }
       ]
     }
