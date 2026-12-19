@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6718,
+      "next_id": 6719,
       "links": [
         {
           "id": 1,
@@ -104860,6 +104860,16 @@
           "title": "Online Promoter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:29.220Z"
+        },
+        {
+          "id": 6718,
+          "code": "6718",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/accounting-and-finance-cvs/part-time-accountant-and-internal-auditor-8KiCOhf2ECGQu3xHS8K4jtc2.html",
+          "url_hash": "7dd53446e648a652f8626619d1c2e4623548e2a499b5064030b57157928c56cb",
+          "title": "Part Time Accountant and Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:29.720Z"
         }
       ]
     }
