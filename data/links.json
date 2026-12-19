@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6344,
+      "next_id": 6345,
       "links": [
         {
           "id": 1,
@@ -101120,6 +101120,16 @@
           "title": "Veterinary Clinic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:34.017Z"
+        },
+        {
+          "id": 6344,
+          "code": "6344",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/pet-services/veterinary-service-dTNuLzQmhuBRNOlZ6nif75VM.html",
+          "url_hash": "3e9cbdca3f329cb56b9bdbdcda60f4be0164fc602f68eed80180a046bb6525f5",
+          "title": "Veterinary Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:34.440Z"
         }
       ]
     }
