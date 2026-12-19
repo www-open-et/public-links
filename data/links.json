@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4015,
+      "next_id": 4016,
       "links": [
         {
           "id": 1,
@@ -77830,6 +77830,16 @@
           "title": "Mini 10,000 Mah T-Max TPB-25 Mini Power Bank",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:14.528Z"
+        },
+        {
+          "id": 4015,
+          "code": "4015",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/cell-phones-tablets-accessories/new-mini-calus-5000-mah-power-bank-wcCRLpMLKLB0bDFsAPiorn6m.html",
+          "url_hash": "f23f2d3a78d31ef99aa10883783823031de3844ce472c0ab63683814f3a69dd4",
+          "title": "New Mini Calus 5000 Mah Power Bank",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:14.805Z"
         }
       ]
     }
