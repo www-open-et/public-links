@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3129,
+      "next_id": 3130,
       "links": [
         {
           "id": 1,
@@ -68970,6 +68970,16 @@
           "title": "Marketing and Business Development Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:46.056Z"
+        },
+        {
+          "id": 3129,
+          "code": "3129",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/x1xEoWSdVA-social-worker",
+          "url_hash": "8f52f12564536b332aa4d57ca116444d62e52574efccf29ac1b23475a5527759",
+          "title": "Social Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:46.347Z"
         }
       ]
     }
