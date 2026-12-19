@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1035,
+      "next_id": 1036,
       "links": [
         {
           "id": 1,
@@ -48030,6 +48030,16 @@
           "title": "HR Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:30.213Z"
+        },
+        {
+          "id": 1035,
+          "code": "1035",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7T5iMknVq8-inclusion-safeguarding-and-environmental-social-lead",
+          "url_hash": "9a124be3e15dbe6eb11c5632d14d6e21cc60885f48888df65a4d8d6d32d4f25b",
+          "title": "Inclusion, Safeguarding and Environmental & Social Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:30.412Z"
         }
       ]
     }
