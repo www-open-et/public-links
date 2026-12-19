@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4978,
+      "next_id": 4979,
       "links": [
         {
           "id": 1,
@@ -87460,6 +87460,16 @@
           "title": "Soundcore R50i True Wireless Earbuds",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:57.824Z"
+        },
+        {
+          "id": 4978,
+          "code": "4978",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/weile-mic-wl-360mv-headset-with-vat-955zeFqrgoPlkTuwtNQs3Chs.html",
+          "url_hash": "e2a376bccbe15889438a071a9bb3be960284a3de63cbe99813480fb459cce35d",
+          "title": "Weile Mic Wl-360mv Headset With Vat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:58.170Z"
         }
       ]
     }
