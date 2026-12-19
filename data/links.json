@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4108,
+      "next_id": 4109,
       "links": [
         {
           "id": 1,
@@ -78760,6 +78760,16 @@
           "title": "Develon Excavator 60% Bank",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:44.510Z"
+        },
+        {
+          "id": 4108,
+          "code": "4108",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/heavy-equipments-machinery/excavator-hitachi-cLKAujAzCuRaPowSZaNO9HLX.html",
+          "url_hash": "bb5207fa642977cccb1afd57b7d8679177edc37c291455e4b0fac9a9c51c662c",
+          "title": "Excavator Hitachi",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:44.808Z"
         }
       ]
     }
