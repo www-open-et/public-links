@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5269,
+      "next_id": 5270,
       "links": [
         {
           "id": 1,
@@ -90370,6 +90370,16 @@
           "title": "Apple iPhone 12 Pro Max 256 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:58.965Z"
+        },
+        {
+          "id": 5269,
+          "code": "5269",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/apple-iphone-13-128-gb-blue-f0eIeO3lGhCSQGm9lKE2pdHT.html",
+          "url_hash": "d0dd0381d67c86190396258dd22508566540f3e61446ec29e712f34f37a0ddac",
+          "title": "Apple iPhone 13 128 GB Blue",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:59.289Z"
         }
       ]
     }
