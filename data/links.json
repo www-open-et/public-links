@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3689,
+      "next_id": 3690,
       "links": [
         {
           "id": 1,
@@ -74570,6 +74570,16 @@
           "title": "Hobby Lobby 4 Litter Food Chopper Electric Manual",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:36.050Z"
+        },
+        {
+          "id": 3689,
+          "code": "3689",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-and-dining/momcoc-non-stick-cookware-gc7LsYT3UmObNTUIvxhw06vB.html",
+          "url_hash": "bb825528e3dd82d82910f860ce64eec3298fd4327478f8d1cf1bfde16e18453d",
+          "title": "Momcoc Non Stick Cookware",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:36.437Z"
         }
       ]
     }
