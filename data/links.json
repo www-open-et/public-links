@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 352,
+      "next_id": 353,
       "links": [
         {
           "id": 1,
@@ -41200,6 +41200,16 @@
           "title": "Cooperative Bank of Oromia Job Vacancies 2026 (5 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:26.685Z"
+        },
+        {
+          "id": 352,
+          "code": "0352",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/customer-journey-optimisation-coordinator-83eb86e1",
+          "url_hash": "83aed198a46088485aca9b537e9b96957816fab8485e6cc8fb3308162db1ecd1",
+          "title": "Customer Journey Optimisation Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:26.855Z"
         }
       ]
     }
