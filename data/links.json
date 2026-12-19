@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2496,
+      "next_id": 2497,
       "links": [
         {
           "id": 1,
@@ -62640,6 +62640,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:58.095Z"
+        },
+        {
+          "id": 2496,
+          "code": "2496",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/iDBb40KgaA-intern-consultant",
+          "url_hash": "17f93c13cff56b1021ccaf7daa3bc248155d2000081e88c0ba5763428abbf308",
+          "title": "Intern Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:58.346Z"
         }
       ]
     }
