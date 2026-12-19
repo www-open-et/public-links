@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 196,
+      "next_id": 197,
       "links": [
         {
           "id": 1,
@@ -39640,6 +39640,16 @@
           "title": "After sales engineer(fresh graduates)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:01.769Z"
+        },
+        {
+          "id": 196,
+          "code": "0196",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeowDqv2bt32TD_ERLH4_ECQDKRpBban5tbyVC6WZxopjz6Kg/viewform?usp=publish-editor",
+          "url_hash": "267cc81ddeff659b6470deb5ab67a1dd55f34c103fbdfb0b2afb310453ea6d07",
+          "title": "TECH & INNOVATION LEAD",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:01.942Z"
         }
       ]
     }
