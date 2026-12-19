@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4721,
+      "next_id": 4722,
       "links": [
         {
           "id": 1,
@@ -84890,6 +84890,16 @@
           "title": "Urgent Rent G+4 for Office, NGO, Residential",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:21.649Z"
+        },
+        {
+          "id": 4721,
+          "code": "4721",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/yaamikaraaye-magaazane-hM6UKOVdBsHO7fO7yhi3NcO3.html",
+          "url_hash": "5cd57088e7bb81a46214b870bc421a4dd3aa3e1b18db7241ed6cfcd7a804d87f",
+          "title": "ያሚከራይ መጋዘን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:21.986Z"
         }
       ]
     }
