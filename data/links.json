@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5543,
+      "next_id": 5544,
       "links": [
         {
           "id": 1,
@@ -93110,6 +93110,16 @@
           "title": "የሚከራዩ Toyota መኪኖች አሉ ይደውሉልን!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:48.599Z"
+        },
+        {
+          "id": 5543,
+          "code": "5543",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/yamikaraayu-toyota-raize-makinoce-alu-sn9t5XAp2JwCtAeiEv5XLylQ.html",
+          "url_hash": "569815627120297741a7a5dfa2c06a7d5fc67eb2f4d40f53e4f2ccf2356f9fa8",
+          "title": "የሚከራዩ Toyota Raize መኪኖች አሉ!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:49.017Z"
         }
       ]
     }
