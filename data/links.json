@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5912,
+      "next_id": 5913,
       "links": [
         {
           "id": 1,
@@ -96800,6 +96800,16 @@
           "title": "Tv Stick (Android Tv Box) Pozzer Pro",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:29.556Z"
+        },
+        {
+          "id": 5912,
+          "code": "5912",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/2in1-hainoteko-smart-watch-with-wireless-earbuds-mzO0wkPpykAWsveyhhan16H1.html",
+          "url_hash": "4aa56654b467989a8d591fc0c8481cef8cd8b3b7eb59f230445b0f29de78af8e",
+          "title": "2in1 Hainoteko Smart Watch With Wireless Earbuds",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:30.035Z"
         }
       ]
     }
