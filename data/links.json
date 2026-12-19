@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7111,
+      "next_id": 7112,
       "links": [
         {
           "id": 1,
@@ -108790,6 +108790,16 @@
           "title": "8 በ 1 የሰውነት ማሳጀር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:23.415Z"
+        },
+        {
+          "id": 7111,
+          "code": "7111",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/massagers/8-in-1-massager-93gbBJTcu6J3ObbmjaTIom88.html",
+          "url_hash": "7d7ced7b0ef8c8d328a9d77722f8734f65734001db7bcb779849cf9a04aa6a9b",
+          "title": "8 in 1 Massager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:23.851Z"
         }
       ]
     }
