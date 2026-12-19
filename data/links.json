@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 451,
+      "next_id": 452,
       "links": [
         {
           "id": 1,
@@ -42190,6 +42190,16 @@
           "title": "Food Security and Livelihood Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:45.083Z"
+        },
+        {
+          "id": 451,
+          "code": "0451",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/foreign-affairs-assistant-0da8bdd5",
+          "url_hash": "7a75d51cd260cb255ae63bd07f4991b82593e7d274c2a9b9548b097688ab0d16",
+          "title": "Foreign Affairs Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:45.237Z"
         }
       ]
     }
