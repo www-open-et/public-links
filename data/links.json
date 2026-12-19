@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1875,
+      "next_id": 1876,
       "links": [
         {
           "id": 1,
@@ -56430,6 +56430,16 @@
           "title": "Senior Tax Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:29.170Z"
+        },
+        {
+          "id": 1875,
+          "code": "1875",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/T5qYuDyBy8-cluster-coordinator-shashemene",
+          "url_hash": "982b54dcfd54b9e66bc37c08cc48d09bc98a40dcc8908c47a4be7cd8cbff1ab9",
+          "title": "Cluster Coordinator - Shashemene",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:29.405Z"
         }
       ]
     }
