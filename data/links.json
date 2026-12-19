@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 244,
+      "next_id": 245,
       "links": [
         {
           "id": 1,
@@ -40120,6 +40120,16 @@
           "title": "Junior Cashier/Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:09.217Z"
+        },
+        {
+          "id": 244,
+          "code": "0244",
+          "business": "yayehutmarket",
+          "url": "https://erp.origintechnologies.org/jobs/detail/legal-officer-attorney-1320",
+          "url_hash": "1870fc8655d075bbf43373281a932c4faefbc9bc068b2e74190b8a95c32056ad",
+          "title": "Legal Officer / Attorney",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:09.368Z"
         }
       ]
     }
