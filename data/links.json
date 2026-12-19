@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7145,
+      "next_id": 7146,
       "links": [
         {
           "id": 1,
@@ -109130,6 +109130,16 @@
           "title": "Studio Monitor Speaker Kustom",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:38.446Z"
+        },
+        {
+          "id": 7145,
+          "code": "7145",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/new-builds/150-kaaree-villa-ayat-labaaneke-yecaalaale-waagaa-16million-7IfJN531o3849XWbJSVoY0Xy.html",
+          "url_hash": "e05ed3941d721d2d5719cc7c47b85db90e20a68dcb7286bd131867353eac86a7",
+          "title": "150 ካሬ Villa Ayat ለባንክ ይቻላል ዋጋ 16million",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:38.920Z"
         }
       ]
     }
