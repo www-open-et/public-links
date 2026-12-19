@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 726,
+      "next_id": 727,
       "links": [
         {
           "id": 1,
@@ -44940,6 +44940,16 @@
           "title": "Zonal Education Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:32.455Z"
+        },
+        {
+          "id": 726,
+          "code": "0726",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/zonal-tb-project-coordinator-317e3608",
+          "url_hash": "cddb03f13d2614c030b2a87200860dbeb20b9322e1e110dd5c765b28d1ed6b38",
+          "title": "Zonal TB Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:32.663Z"
         }
       ]
     }
