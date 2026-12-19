@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7235,
+      "next_id": 7236,
       "links": [
         {
           "id": 1,
@@ -110030,6 +110030,16 @@
           "title": "Led 3mm and 5m",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:19.020Z"
+        },
+        {
+          "id": 7235,
+          "code": "7235",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/stage-lighting-and-effects/led-strip-3m-lights-zSTDAn4ltBwIO2ZM0eF6kwXm.html",
+          "url_hash": "23979f683a99efb916f5a781806574a7ef01eec2eb514408afc7e1daf3216b64",
+          "title": "Led Strip 3m Lights",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:19.514Z"
         }
       ]
     }
