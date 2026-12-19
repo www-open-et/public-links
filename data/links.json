@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5723,
+      "next_id": 5724,
       "links": [
         {
           "id": 1,
@@ -94910,6 +94910,16 @@
           "title": "RGBW Lights",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:03.102Z"
+        },
+        {
+          "id": 5723,
+          "code": "5723",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/stage-lighting-and-effects/the-stick-and-forget-color-changing-light-ball-v2o3Mn7LIbdcSnXA1bvMyUQ.html",
+          "url_hash": "16e54b682934ade0b21cc6a0bc35dec1467f8a32de648bb2c92cd836d82b7352",
+          "title": "The Stick-and-forget Color Changing Light Ball",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:03.640Z"
         }
       ]
     }
