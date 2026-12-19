@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5871,
+      "next_id": 5872,
       "links": [
         {
           "id": 1,
@@ -96390,6 +96390,16 @@
           "title": "የፀጉር መቁረጫ ማሽን ቶንዶስ Geemy Professional Rechargeable Hair Clipper Tondos",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:12.468Z"
+        },
+        {
+          "id": 5871,
+          "code": "5871",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/toys/1-2meter-teddy-bear-with-color-6iaXzsrIyoCeRixb3o93OKZK.html",
+          "url_hash": "f8af57ecdb37908c53b1abc506b28dcedec45adf40e1caadf05dd92f994130e8",
+          "title": "1.2meter Teddy Bear With Color",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:12.883Z"
         }
       ]
     }
