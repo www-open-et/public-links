@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4644,
+      "next_id": 4645,
       "links": [
         {
           "id": 1,
@@ -84120,6 +84120,16 @@
           "title": "Private Language Tutorial(English, France, Amharic, Afaan Oromo)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:54.392Z"
+        },
+        {
+          "id": 4644,
+          "code": "4644",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/classes-and-courses/toefl-ibt-international-academic-exam-registration-support-p0WTOtcIeZqktj41fVnqrTbA.html",
+          "url_hash": "111a7b555b4e713980663712df9d7691b02c3f2734d39865fa6667c820cde0bd",
+          "title": "Toefl Ibt International Academic Exam Registration Support",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:54.721Z"
         }
       ]
     }
