@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 681,
+      "next_id": 682,
       "links": [
         {
           "id": 1,
@@ -44490,6 +44490,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:24.236Z"
+        },
+        {
+          "id": 681,
+          "code": "0681",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/sungo-solar-import-plc-5-job-vacancies-in-ethiopia-6f1f550a",
+          "url_hash": "56a687b334497eef9677a78285b18311b3355420fe723a09e9b2b86a3d307dd3",
+          "title": "Sungo Solar Import PLC – 5 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:24.404Z"
         }
       ]
     }
