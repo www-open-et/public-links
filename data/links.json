@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5540,
+      "next_id": 5541,
       "links": [
         {
           "id": 1,
@@ -93080,6 +93080,16 @@
           "title": "የሚከራዩ Hyundai Grand Starex Van መኪኖች አሉ!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:47.267Z"
+        },
+        {
+          "id": 5540,
+          "code": "5540",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/yamikaraayu-jetour-makinoce-alu-yedawelulene-1AgeqIkBqTE7jIFL3406K5K9.html",
+          "url_hash": "d6dc5c835205f9eda027382a33bac22b7698263e6fa36c7547d723ed500d23f2",
+          "title": "የሚከራዩ Jetour መኪኖች አሉ። ይደውሉልን!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:47.744Z"
         }
       ]
     }
