@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5279,
+      "next_id": 5280,
       "links": [
         {
           "id": 1,
@@ -90470,6 +90470,16 @@
           "title": "Apple iPhone 14 Pro Max 256 GB White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:02.947Z"
+        },
+        {
+          "id": 5279,
+          "code": "5279",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/apple-iphone-15-pro-256-gb-silver-1pksB3BUYsdqzrt9J4Bnqo6E.html",
+          "url_hash": "e90262360d481ace6ec0dd7dfaf252863ebb6f4ac016f8a1745f7eb8b03bd4eb",
+          "title": "Apple iPhone 15 Pro 256 GB Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:03.263Z"
         }
       ]
     }
