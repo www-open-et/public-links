@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3425,
+      "next_id": 3426,
       "links": [
         {
           "id": 1,
@@ -71930,6 +71930,16 @@
           "title": "Senior Structural Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:16.583Z"
+        },
+        {
+          "id": 3425,
+          "code": "3425",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/my4jsKWzZExmDfZYA",
+          "url_hash": "3ec7774aba6bbc58fa2be0c718f564b718e0705713b03fd4c4bc58ca1eed23c4",
+          "title": "Livestock Procurement and Sourcing Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:16.859Z"
         }
       ]
     }
