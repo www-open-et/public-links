@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5735,
+      "next_id": 5736,
       "links": [
         {
           "id": 1,
@@ -95030,6 +95030,16 @@
           "title": "4 Tier Moveable Storage Rack.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:08.151Z"
+        },
+        {
+          "id": 5735,
+          "code": "5735",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/storage-organization/5-in-1-shower-and-kitchen-organizer-caddy-BytWQ2jrY6WP49d60sDkr0lv.html",
+          "url_hash": "54f4811d679f16ea0634763e490c5dbecbbf8830957aadb7aabb2d0afc83204a",
+          "title": "5 in 1 Shower and Kitchen Organizer Caddy",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:08.577Z"
         }
       ]
     }
