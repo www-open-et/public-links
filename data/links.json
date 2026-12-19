@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5850,
+      "next_id": 5851,
       "links": [
         {
           "id": 1,
@@ -96180,6 +96180,16 @@
           "title": "2pc Electronic Mosquito Coil Liquid Killer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:04.065Z"
+        },
+        {
+          "id": 5850,
+          "code": "5850",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/depilation-hot-wax-machine-3-in-1-QBu7VkfqCnYahD476AtGPra.html",
+          "url_hash": "4fd039bbcf4b12c375b55bb6c9f0d126688c6bbbd15ee6270d93bf96868e358e",
+          "title": "Depilation Hot Wax Machine 3 in 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:04.511Z"
         }
       ]
     }
