@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6345,
+      "next_id": 6346,
       "links": [
         {
           "id": 1,
@@ -101130,6 +101130,16 @@
           "title": "Veterinary Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:34.440Z"
+        },
+        {
+          "id": 6345,
+          "code": "6345",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/pets-accessories/cockroaches-killer-yabararo-maathefiyaa-dlOiIlYp4BMo10JNhyZzPzlj.html",
+          "url_hash": "ac5911c9765528f8f29ad3821ac14f92abae54ffd1fb368c751acbbed0d909b4",
+          "title": "Cockroaches Killer የበረሮ ማጥፊያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:34.834Z"
         }
       ]
     }
