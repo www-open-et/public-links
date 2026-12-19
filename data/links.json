@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1242,
+      "next_id": 1243,
       "links": [
         {
           "id": 1,
@@ -50100,6 +50100,16 @@
           "title": "Senior Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:10.673Z"
+        },
+        {
+          "id": 1242,
+          "code": "1242",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/CJOhgdU7fQ-head-quality-management-clinical-governance-hqmcg",
+          "url_hash": "e44910cc107b520b39a8a1c9b9dd70767e58fc38c12bfcf3617aa912ea717c77",
+          "title": "Head, Quality Management & Clinical Governance (HQM&CG",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:10.866Z"
         }
       ]
     }
