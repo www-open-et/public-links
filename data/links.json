@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 864,
+      "next_id": 865,
       "links": [
         {
           "id": 1,
@@ -46320,6 +46320,16 @@
           "title": "International Import Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:57.680Z"
+        },
+        {
+          "id": 864,
+          "code": "0864",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/3TJ7f6EJoR-marketing-officer-digital-marketing-growth",
+          "url_hash": "ace082195840656950873f70e732964c255b9dc7038c2fc7c8cd5930d1772ca0",
+          "title": "Marketing Officer – Digital Marketing & Growth",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:57.855Z"
         }
       ]
     }
