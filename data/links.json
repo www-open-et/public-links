@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5790,
+      "next_id": 5791,
       "links": [
         {
           "id": 1,
@@ -95580,6 +95580,16 @@
           "title": "New Apple iPad (2022) 128 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:31.180Z"
+        },
+        {
+          "id": 5790,
+          "code": "5790",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-apple-ipad-5-2022-256-gb-aRJL7hOJNstJR8itNTwy4Sy4.html",
+          "url_hash": "07fef056f4bc06d688991e5e77c27113143298f7ff10a4ac8bc404e83fadbcb6",
+          "title": "New Apple iPad 5 (2022) 256 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:31.665Z"
         }
       ]
     }
