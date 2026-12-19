@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4438,
+      "next_id": 4439,
       "links": [
         {
           "id": 1,
@@ -82060,6 +82060,16 @@
           "title": "Kokitill Parrots Both",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:41.882Z"
+        },
+        {
+          "id": 4438,
+          "code": "4438",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/birds/pair-jambo-pomerian-poter-jOZ9vxCTRNRHei8w2euO9K0K.html",
+          "url_hash": "bfef6cb56e1c902fdde6a59490aed6fc62c5a73aa691424666d7ecfc523a1f58",
+          "title": "Pair Jambo Pomerian Poter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:42.178Z"
         }
       ]
     }
