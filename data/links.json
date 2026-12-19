@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3674,
+      "next_id": 3675,
       "links": [
         {
           "id": 1,
@@ -74420,6 +74420,16 @@
           "title": "Mini Fan Ventilator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:31.345Z"
+        },
+        {
+          "id": 3674,
+          "code": "3674",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/home-appliances/pacific-standing-fan-white-ceramic-motor-powerful-quiet-8Xc2muNBiYnBP8XiEVwVgsEQ.html",
+          "url_hash": "56477fa54805902f1a037ffe181ddd6290be73bd4a50c2a76fbcae2c2bf0688b",
+          "title": "Pacific Standing Fan – White | Ceramic Motor | Powerful Quiet",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:31.630Z"
         }
       ]
     }
