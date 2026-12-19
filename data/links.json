@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1860,
+      "next_id": 1861,
       "links": [
         {
           "id": 1,
@@ -56280,6 +56280,16 @@
           "title": "Cashier (Maternity Cover)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:25.871Z"
+        },
+        {
+          "id": 1860,
+          "code": "1860",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/SkIryVk0d8-wash-officer",
+          "url_hash": "2aeedc9c537d2e54c513c8856f2b63db8ed4a81149159bf1f3d7a69daeec3aaf",
+          "title": "WASH Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:26.109Z"
         }
       ]
     }
