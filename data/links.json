@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5169,
+      "next_id": 5170,
       "links": [
         {
           "id": 1,
@@ -89370,6 +89370,16 @@
           "title": "\"ፊጋ መጋቢ መንገድ ላይ የሚገኝ ምርጥ ቦታ በተለይ ለአፓርታማ ገንቢዎች ምርጥ ቦታ ነው",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:20.700Z"
+        },
+        {
+          "id": 5169,
+          "code": "5169",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/house-for-sale-around-enkulal-fabrika-mhHoait8URd1QZOijCMF2blN.html",
+          "url_hash": "fd728e013d76804622154c0e88eafbe114ebbc36c3c58549b6ab73133c3784bc",
+          "title": "House for Sale Around Enkulal Fabrika",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:21.033Z"
         }
       ]
     }
