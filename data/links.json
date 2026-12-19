@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5255,
+      "next_id": 5256,
       "links": [
         {
           "id": 1,
@@ -90230,6 +90230,16 @@
           "title": "Nutella Jam",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:53.600Z"
+        },
+        {
+          "id": 5255,
+          "code": "5255",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/meals-and-drinks/ocean-spray-dried-cranberries-THMf7ADelIudkAKxyP5IAQA.html",
+          "url_hash": "8d9ca321a277ad7b7078fee7a918499856fad6c00281dd87531d1447e97d6c05",
+          "title": "Ocean Spray Dried Cranberries",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:54.034Z"
         }
       ]
     }
