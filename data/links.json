@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5170,
+      "next_id": 5171,
       "links": [
         {
           "id": 1,
@@ -89380,6 +89380,16 @@
           "title": "House for Sale Around Enkulal Fabrika",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:21.033Z"
+        },
+        {
+          "id": 5170,
+          "code": "5170",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/house-for-sale-it-has-206mq-hMwfeWpAjwcn96QcXGKxhTCJ.html",
+          "url_hash": "086e7dec217a916627fe7e7a661122789a5eb579ecf1d37a9e087d978bdfcec8",
+          "title": "House for Sale. It Has 206mq",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:21.428Z"
         }
       ]
     }
