@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3511,
+      "next_id": 3512,
       "links": [
         {
           "id": 1,
@@ -72790,6 +72790,16 @@
           "title": "Partime Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:41.767Z"
+        },
+        {
+          "id": 3511,
+          "code": "3511",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/adama/farm-animal-feed-supplements/misir-ehiopian-hHtutlF7963bqFD6ZI2olbRg.html",
+          "url_hash": "ade8fe192fcf1b95b79af69e03eaec955949540cad1afecd3efd7db13ffb20b0",
+          "title": "Misir Ehiopian",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:42.028Z"
         }
       ]
     }
