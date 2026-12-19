@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5769,
+      "next_id": 5770,
       "links": [
         {
           "id": 1,
@@ -95370,6 +95370,16 @@
           "title": "L-Arginine 500 Mg, Nitric Oxide Precursor , Amino Acid, 100 Capsules",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:22.112Z"
+        },
+        {
+          "id": 5769,
+          "code": "5769",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/l-theanine-200mg-120-capsules-cXlAyqInmlGmzX3qpanMGFHE.html",
+          "url_hash": "cdbbf19667d2bafec440af32d2bc7753e9f51dfee766ab80404c2c862f6365c6",
+          "title": "L-Theanine , 200mg , 120 Capsules",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:22.558Z"
         }
       ]
     }
