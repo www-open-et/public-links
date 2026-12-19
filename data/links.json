@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5911,
+      "next_id": 5912,
       "links": [
         {
           "id": 1,
@@ -96790,6 +96790,16 @@
           "title": "Synix 43 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:29.100Z"
+        },
+        {
+          "id": 5911,
+          "code": "5911",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/tv-stick-android-tv-box-pozzer-pro-sn7Dr6oUaTHW55mwOOdAb9pN.html",
+          "url_hash": "f9b807c8df3211d87e83fb03d782f68693488abb534529767bb2724953369680",
+          "title": "Tv Stick (Android Tv Box) Pozzer Pro",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:29.556Z"
         }
       ]
     }
