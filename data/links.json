@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2235,
+      "next_id": 2236,
       "links": [
         {
           "id": 1,
@@ -60030,6 +60030,16 @@
           "title": "Camera Operator, Video Editor and Social Media Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:54.393Z"
+        },
+        {
+          "id": 2235,
+          "code": "2235",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/c48ubmXzbp-head-chef",
+          "url_hash": "24d123d79ef73a2e1e1786ec01c1d5b9f1484cde7143e238932ce8fcde6f32ef",
+          "title": "Head Chef",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:54.643Z"
         }
       ]
     }
