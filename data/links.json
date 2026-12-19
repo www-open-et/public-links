@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4785,
+      "next_id": 4786,
       "links": [
         {
           "id": 1,
@@ -85530,6 +85530,16 @@
           "title": "New Laptop HP EliteBook 840 G9 16GB Intel Core i5 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:45.097Z"
+        },
+        {
+          "id": 4785,
+          "code": "4785",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-elitebook-845-g10-16gb-amd-ryzen-7-ssd-512gb-grv7jrIEv4iquIztlo6F51GK.html",
+          "url_hash": "7369ef42c0983c6608c831512d3550af51075326be1f387f9e5665c0d807f332",
+          "title": "New Laptop HP EliteBook 845 G10 16GB AMD Ryzen 7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:45.535Z"
         }
       ]
     }
