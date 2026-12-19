@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7079,
+      "next_id": 7080,
       "links": [
         {
           "id": 1,
@@ -108470,6 +108470,16 @@
           "title": "Sanford Electric Pressure Cooker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:09.909Z"
+        },
+        {
+          "id": 7079,
+          "code": "7079",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-appliances/sokany-meat-grinder-oPlYHqaFgXru3pnf413eWSVj.html",
+          "url_hash": "3af7425d12df59c9135154faa7618eedcbbad62fc06748e828a3e2792941cc7a",
+          "title": "Sokany Meat Grinder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:10.325Z"
         }
       ]
     }
