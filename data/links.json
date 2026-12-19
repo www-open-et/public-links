@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2828,
+      "next_id": 2829,
       "links": [
         {
           "id": 1,
@@ -65960,6 +65960,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:22.347Z"
+        },
+        {
+          "id": 2828,
+          "code": "2828",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/pprfH2uvVY-senior-purchaser",
+          "url_hash": "50e64a11faa267a991639bf07d2b4c803586a7f9261ca93e6a9e0151da2a6456",
+          "title": "Senior Purchaser",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:22.704Z"
         }
       ]
     }
