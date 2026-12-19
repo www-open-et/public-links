@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5507,
+      "next_id": 5508,
       "links": [
         {
           "id": 1,
@@ -92750,6 +92750,16 @@
           "title": "E Pos Eco Thermal Printer for Sell",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:33.126Z"
+        },
+        {
+          "id": 5507,
+          "code": "5507",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/printing-equipment/heat-press-a2-size-l6uSl851jMNiI9zPADv8Orgt.html",
+          "url_hash": "60fbcd0d44e7861543b193340c8fe7ab60100d30bc3c1d9c251a08d189347ed9",
+          "title": "Heat Press A2 Size",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:33.678Z"
         }
       ]
     }
