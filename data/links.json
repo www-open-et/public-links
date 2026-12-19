@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1531,
+      "next_id": 1532,
       "links": [
         {
           "id": 1,
@@ -52990,6 +52990,16 @@
           "title": "Medical Laboratory Technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:15.022Z"
+        },
+        {
+          "id": 1531,
+          "code": "1531",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/JlqHsXm3c1-senior-risk-and-compliance",
+          "url_hash": "c8b492a2286f6a80bce72ba29061910c136141f6a8927c0789b23eadb6852023",
+          "title": "Senior Risk and Compliance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:15.206Z"
         }
       ]
     }
