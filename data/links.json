@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6493,
+      "next_id": 6494,
       "links": [
         {
           "id": 1,
@@ -102610,6 +102610,16 @@
           "title": "Finder Glass Cutter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:41.308Z"
+        },
+        {
+          "id": 6493,
+          "code": "6493",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/headphones/airpods-pro-ozZNTcHL5BgnACfhakQdX9eL.html",
+          "url_hash": "648b9109c8bcbb1955f9834466d046d116e7ba52536da3daa30ef66ffe45ff87",
+          "title": "Airpods Pro",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:41.731Z"
         }
       ]
     }
