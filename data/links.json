@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 692,
+      "next_id": 693,
       "links": [
         {
           "id": 1,
@@ -44600,6 +44600,16 @@
           "title": "Transsion Manufacturing PLC – 2 Job Vacancies in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:26.288Z"
+        },
+        {
+          "id": 692,
+          "code": "0692",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/tsehai-young-leaders-fellow-8a390523",
+          "url_hash": "95292f4eb29fb1c93a20666f286d55657e04fc89c4ecb1aba3b099876199d329",
+          "title": "Tsehai Young Leaders Fellow",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:26.469Z"
         }
       ]
     }
