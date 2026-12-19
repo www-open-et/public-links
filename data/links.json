@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6184,
+      "next_id": 6185,
       "links": [
         {
           "id": 1,
@@ -99520,6 +99520,16 @@
           "title": "Chargebl Drill",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:24.370Z"
+        },
+        {
+          "id": 6184,
+          "code": "6184",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/power-tools/goold-ditector-lcKkKAt20xbYKLhjjkfMyEWJ.html",
+          "url_hash": "798107ecaca16494abb6c4e50df721d77cbf308ca354ff9bdc4d74ab6aebe6c4",
+          "title": "Goold Ditector",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:24.810Z"
         }
       ]
     }
