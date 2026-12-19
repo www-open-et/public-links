@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5629,
+      "next_id": 5630,
       "links": [
         {
           "id": 1,
@@ -93970,6 +93970,16 @@
           "title": "Tg የሴቶች Brand Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:23.295Z"
+        },
+        {
+          "id": 5629,
+          "code": "5629",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/tg-yaseetoce-brand-shoes-BJHTyMoy71C2weaZFvv44fqR.html",
+          "url_hash": "1b10f4c61d46b19df0e0c2a519fff69032ba9df9e347da077c708b094795c9d6",
+          "title": "Tg የሴቶች Brand Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:23.758Z"
         }
       ]
     }
