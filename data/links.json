@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4933,
+      "next_id": 4934,
       "links": [
         {
           "id": 1,
@@ -87010,6 +87010,16 @@
           "title": "Sulfur 8 Conditioner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:40.894Z"
+        },
+        {
+          "id": 4933,
+          "code": "4933",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hair-beauty/sulfur-8-deep-cleaning-shampoo-BinekdKHESYgPlVkYuialjKa.html",
+          "url_hash": "4681daf992fdccae2b68cd500faf40f7e396317be57b3a6843a548d6fbc3e327",
+          "title": "Sulfur 8 Deep Cleaning Shampoo",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:41.196Z"
         }
       ]
     }
