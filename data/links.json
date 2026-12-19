@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3635,
+      "next_id": 3636,
       "links": [
         {
           "id": 1,
@@ -74030,6 +74030,16 @@
           "title": "Mousuf Perfume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:19.110Z"
+        },
+        {
+          "id": 3635,
+          "code": "3635",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/now-original-perfume-g5N8RPrgr52fZrkaUJbegqQN.html",
+          "url_hash": "a2402179ab147240f00ce8bc5241bdae609fdb30fbc2fa973472e4fad3ac04ad",
+          "title": "NOW Original Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:19.449Z"
         }
       ]
     }
