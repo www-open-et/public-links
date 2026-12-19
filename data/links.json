@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4210,
+      "next_id": 4211,
       "links": [
         {
           "id": 1,
@@ -79780,6 +79780,16 @@
           "title": "Automatic Titer Enseralen",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:17.205Z"
+        },
+        {
+          "id": 4210,
+          "code": "4210",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/cherstial-award-lay-uv-printing-enseralen-9WVbTjsAsJ294RenI5wWqsuq.html",
+          "url_hash": "068ca0fa86b42ffd80022cca2afd8146123047b582d1a01995186561cfa7706a",
+          "title": "Cherstial Award Lay Uv Printing Enseralen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:17.537Z"
         }
       ]
     }
