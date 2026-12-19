@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6529,
+      "next_id": 6530,
       "links": [
         {
           "id": 1,
@@ -102970,6 +102970,16 @@
           "title": "Graduation Women's Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:56.716Z"
+        },
+        {
+          "id": 6529,
+          "code": "6529",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/jewellery-and-watches/luxury-new-unique-bracelets-oXCdCoW7iP6R6cfuWAwNP4oP.html",
+          "url_hash": "63e34e822d2862501b261d7f5f4f48bee5438c727ae3ad242885b03529fc76ae",
+          "title": "Luxury New Unique Bracelets",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:57.110Z"
         }
       ]
     }
