@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7491,
+      "next_id": 7492,
       "links": [
         {
           "id": 1,
@@ -112590,6 +112590,16 @@
           "title": "Ethiopian Electric Power (EEP) Job Vacancy 2026 – 13 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:19.998Z"
+        },
+        {
+          "id": 7491,
+          "code": "7491",
+          "business": "yayehutmarket",
+          "url": "https://vacancy.siinqeebank.com/",
+          "url_hash": "84268691d69cfce202fd5c179a7a0e8e102d7b51a6fbe7de69132e2c5c9fbaef",
+          "title": "Siinqee Bank – 13 Job Vacancies | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:20.488Z"
         }
       ]
     }
