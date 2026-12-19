@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5847,
+      "next_id": 5848,
       "links": [
         {
           "id": 1,
@@ -96150,6 +96150,16 @@
           "title": "Teaching CV",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:02.969Z"
+        },
+        {
+          "id": 5847,
+          "code": "5847",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/technology-cvs/sofa-furnitures-mentenance-services-8FxGjuOJnSYG8rhAExlxbCLL.html",
+          "url_hash": "ca3232d992b914618dd43a14c35e6bfeacfbff3bebc7c8fb2cb108c298b2714f",
+          "title": "Sofa Furnitures Mentenance Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:03.322Z"
         }
       ]
     }
