@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3705,
+      "next_id": 3706,
       "links": [
         {
           "id": 1,
@@ -74730,6 +74730,16 @@
           "title": "Saachi Mini Oven – Bake, Grill Toast",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:41.101Z"
+        },
+        {
+          "id": 3705,
+          "code": "3705",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-appliances/saachi-original-juicer-double-container-double-freshness-2PRgWiFlGKqyQJ8j3MPraA39.html",
+          "url_hash": "63b65bfb0abbfc9f0cd90a6bfeb00b1ac40c07aed4b573e3453fc9a3074d84bf",
+          "title": "Saachi Original Juicer – Double Container, Double Freshness!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:41.387Z"
         }
       ]
     }
