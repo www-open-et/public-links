@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3506,
+      "next_id": 3507,
       "links": [
         {
           "id": 1,
@@ -72740,6 +72740,16 @@
           "title": "FCS Project Coordinator -Harar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:40.277Z"
+        },
+        {
+          "id": 3506,
+          "code": "3506",
+          "business": "yayehutmarket",
+          "url": "https://international8.hiringplatform.ca/account/login?locale=en",
+          "url_hash": "fce09ba1c2b4e6a2253e47d543f9069709f9a6d39daf6afd9ea5f52df34dfc24",
+          "title": "Program Analyst/Coordinator (Anticipatory)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:40.620Z"
         }
       ]
     }
