@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7512,
+      "next_id": 7513,
       "links": [
         {
           "id": 1,
@@ -112800,6 +112800,16 @@
           "title": "Mental Health and Psycho Social Support Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:30.208Z"
+        },
+        {
+          "id": 7512,
+          "code": "7512",
+          "business": "yayehutmarket",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Afar-Ethiopia/Multi-Sectoral-Coordinator--District-Level-1_JR53668",
+          "url_hash": "f619bcb5b82ec412e8df28cae69146327e8b38a2436c721c2f39efbc2a047122",
+          "title": "Multi-Sectoral Coordinator, District Level 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:30.743Z"
         }
       ]
     }
