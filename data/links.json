@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5759,
+      "next_id": 5760,
       "links": [
         {
           "id": 1,
@@ -95270,6 +95270,16 @@
           "title": "200 Servings Pure and Micronized Gold Creatine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:17.854Z"
+        },
+        {
+          "id": 5759,
+          "code": "5759",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/applied-micronized-creatine-monohydrate-100-serving-lnuxrQU9bS78toWbb2LTMP7f.html",
+          "url_hash": "82fc897d6661ae48eeadcd0e9200e412c49842350b6f88383b0ca71ebc375034",
+          "title": "Applied Micronized Creatine Monohydrate 100 Serving",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:18.286Z"
         }
       ]
     }
