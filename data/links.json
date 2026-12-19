@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3539,
+      "next_id": 3540,
       "links": [
         {
           "id": 1,
@@ -73070,6 +73070,16 @@
           "title": "Only Baby Bottles-3 ፍሬ የልጆች ጡጦ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:49.786Z"
+        },
+        {
+          "id": 3539,
+          "code": "3539",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/babies-and-kids-accessories/piano-gym-mat-5-in-1-pKkaXLy8pdGStyyRqoDxwiPh.html",
+          "url_hash": "9354f71ea7edfe9dbe78813b19b987e3833fd3864c2f0337922410036d3a910d",
+          "title": "Piano Gym Mat-5 in 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:50.099Z"
         }
       ]
     }
