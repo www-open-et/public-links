@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5088,
+      "next_id": 5089,
       "links": [
         {
           "id": 1,
@@ -88560,6 +88560,16 @@
           "title": "3bdrm Apartment in Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:44.065Z"
+        },
+        {
+          "id": 5088,
+          "code": "5088",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/3bdrm-apartment-in-bole-for-sale-3mU2Nw78RFPvg0obIge0Qr6T.html",
+          "url_hash": "01a4546faa2c47dd85902c4465788a79773f94da01844403e1e54da204831864",
+          "title": "3bdrm Apartment in Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:44.848Z"
         }
       ]
     }
