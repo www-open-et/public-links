@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6395,
+      "next_id": 6396,
       "links": [
         {
           "id": 1,
@@ -101630,6 +101630,16 @@
           "title": "Education and Storage Management",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:57.103Z"
+        },
+        {
+          "id": 6395,
+          "code": "6395",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/mekelle/other-cvs/english-translator-wBMPjU6MfLgnjRwPcgDD06oS.html",
+          "url_hash": "d077555163a0b67e8c739994c830c26e1cd424fcc05062869e1a204c5c0019ec",
+          "title": "English Translator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:57.600Z"
         }
       ]
     }
