@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 731,
+      "next_id": 732,
       "links": [
         {
           "id": 1,
@@ -44990,6 +44990,16 @@
           "title": "Online Customs Duty-Free Request Application and Approval Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:33.345Z"
+        },
+        {
+          "id": 731,
+          "code": "0731",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/companies/zemen-bank-sc/jobs",
+          "url_hash": "5b836efc9ae5685e34d9f17fed6790bf684b7e4dfd5da160b678dffa4e7e3a79",
+          "title": "CSO III – Accounts (For Batu Banking Center)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:33.516Z"
         }
       ]
     }
