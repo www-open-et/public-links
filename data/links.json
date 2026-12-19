@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6003,
+      "next_id": 6004,
       "links": [
         {
           "id": 1,
@@ -97710,6 +97710,16 @@
           "title": "Apple iPhone 11 64 GB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:07.764Z"
+        },
+        {
+          "id": 6003,
+          "code": "6003",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/other-cvs/any-kind-of-work-nBBXjqZm9CRYXkrftfbSO0FP.html",
+          "url_hash": "378cdf05e23abf9b21727d18d6df1bae8a9443587cf3d765f74132912f503ba1",
+          "title": "Any Kind of Work",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:08.136Z"
         }
       ]
     }
