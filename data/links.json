@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7243,
+      "next_id": 7244,
       "links": [
         {
           "id": 1,
@@ -110110,6 +110110,16 @@
           "title": "4 Layer Metal Storage Shelf",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:22.744Z"
+        },
+        {
+          "id": 7243,
+          "code": "7243",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/storage-organization/4-layer-stainless-steel-plastic-shoe-rack-g16gkS54BH3H1f4Jkkukqv98.html",
+          "url_hash": "dd9d3a4b165f97165e5daba5631d1f57f4de405e4d2fad8692cfa5afba3af2be",
+          "title": "4 Layer Stainless Steel Plastic Shoe Rack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:23.214Z"
         }
       ]
     }
