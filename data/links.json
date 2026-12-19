@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 470,
+      "next_id": 471,
       "links": [
         {
           "id": 1,
@@ -42380,6 +42380,16 @@
           "title": "Habesha Cement – 12 Job Vacancies in Ethiopia 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:48.206Z"
+        },
+        {
+          "id": 470,
+          "code": "0470",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/harbu-microfinance-institution-13-job-vacancies-in-ethiopia-b2ea55f0",
+          "url_hash": "7e712e2b56cba09ef7aed7c5c790bde3ee0e00515ef47102a349bc021bbc4139",
+          "title": "Harbu Microfinance Institution 13 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:48.354Z"
         }
       ]
     }
