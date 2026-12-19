@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5250,
+      "next_id": 5251,
       "links": [
         {
           "id": 1,
@@ -90180,6 +90180,16 @@
           "title": "Albacore Solid White Tuna",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:51.612Z"
+        },
+        {
+          "id": 5250,
+          "code": "5250",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/meals-and-drinks/keto-granola-jI4EVR472mjPkIGA02ChoqKZ.html",
+          "url_hash": "680bc377e1ffd9b30f978156db9095af205847de28e743a143ceaeca672478b6",
+          "title": "Keto Granola",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:51.998Z"
         }
       ]
     }
