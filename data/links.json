@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4120,
+      "next_id": 4121,
       "links": [
         {
           "id": 1,
@@ -78880,6 +78880,16 @@
           "title": "Hookah Shisha Eka",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:48.200Z"
+        },
+        {
+          "id": 4120,
+          "code": "4120",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/houses-apartments-for-rent/1bdrm-apartment-in-zema-arada-for-rent-uP8FImYujlNDqZnxLAtXxMXW.html",
+          "url_hash": "59168ea6ac18112b34eca991070926be92ddb023e8e84c011a3a9a1554717f3b",
+          "title": "1bdrm Apartment in Zema, Arada for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:48.515Z"
         }
       ]
     }
