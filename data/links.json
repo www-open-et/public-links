@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6339,
+      "next_id": 6340,
       "links": [
         {
           "id": 1,
@@ -101070,6 +101070,16 @@
           "title": "Money Notes Bouquet",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:31.648Z"
+        },
+        {
+          "id": 6339,
+          "code": "6339",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/party-catering-and-event-services/table-flower-gift-with-mentos-2XsFxa4GxkzKcum29Crl3O5q.html",
+          "url_hash": "be58797436b851dcf0f40b47a81f7163d7c8dbee73f451b76644457b8c6efbb2",
+          "title": "Table Flower Gift With Mentos",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:32.128Z"
         }
       ]
     }
