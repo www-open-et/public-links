@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5349,
+      "next_id": 5350,
       "links": [
         {
           "id": 1,
@@ -91170,6 +91170,16 @@
           "title": "መሀል ቦሌ ላይ ውብና ቅንጡ አፓርትመንት ቤቶችንና የንግድ ሱቆችን እየሸጥን እንገኛለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:30.566Z"
+        },
+        {
+          "id": 5349,
+          "code": "5349",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/mahale-kaasaanecese-laaye-90-yatathanaaqaqu-apaaretemanete-beetocenenaa-yanegede-suqocene-ba25-qedema-kefeyaa-becaa-5hiyjaBEZqNxieNntxLmMprv.html",
+          "url_hash": "7e104b06fb7746f1870765b0571148cc27bb72ac9aa0cf2c00a9d23278455f81",
+          "title": "መሀል ካሳንችስ ላይ 90% የተጠናቀቁ አፓርትመንት ቤቶችንና የንግድ ሱቆችን በ25% ቅድመ ክፍያ ብቻ !!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:30.915Z"
         }
       ]
     }
