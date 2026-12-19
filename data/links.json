@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5753,
+      "next_id": 5754,
       "links": [
         {
           "id": 1,
@@ -95210,6 +95210,16 @@
           "title": ".Digital Price Computing Scale(New)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:15.404Z"
+        },
+        {
+          "id": 5753,
+          "code": "5753",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/store-equipments/hisense-display-frige-370-model-7BZDV3iCLo1LY6XOMeaB7T8Q.html",
+          "url_hash": "b451396092bf88ef18df22ffd8676c194194f13b09b8f88df926435c972f661c",
+          "title": "Hisense Display Frige 370 Model",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:15.758Z"
         }
       ]
     }
