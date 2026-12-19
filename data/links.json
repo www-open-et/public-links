@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6030,
+      "next_id": 6031,
       "links": [
         {
           "id": 1,
@@ -97980,6 +97980,16 @@
           "title": "Camera Memory",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:18.883Z"
+        },
+        {
+          "id": 6030,
+          "code": "6030",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/accessories/hair-dry-towel-sngDChPeVpihzmRj0LLiJIZF.html",
+          "url_hash": "d9ec768087d3964cfbbe60cf4c5e0272f696ebdaeb27e247ef38d203080dd29c",
+          "title": "Hair Dry Towel",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:19.252Z"
         }
       ]
     }
