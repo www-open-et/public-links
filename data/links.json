@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7272,
+      "next_id": 7273,
       "links": [
         {
           "id": 1,
@@ -110400,6 +110400,16 @@
           "title": "Video Editor for Tiktok and Youtube",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:36.443Z"
+        },
+        {
+          "id": 7272,
+          "code": "7272",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/tools-accessories/3in1-one-step-hair-dryer-styler-aqM3rww12VTwfTnGCp0SYjDP.html",
+          "url_hash": "1ef01c5e593bd8818d1a4eb309e0cd3baf1580331b5a7ef27a8d02793c0a7774",
+          "title": "3in1 One Step Hair Dryer Styler",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:36.899Z"
         }
       ]
     }
