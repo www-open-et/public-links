@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5562,
+      "next_id": 5563,
       "links": [
         {
           "id": 1,
@@ -93300,6 +93300,16 @@
           "title": "Fire Extinguisher Powder 1kg",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:56.285Z"
+        },
+        {
+          "id": 5562,
+          "code": "5562",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/safety-equipment/professional-zkteco-time-attendance-8E37WVq8tDjlpxwvZnh5AUTH.html",
+          "url_hash": "f001ebc4d1d3f132ba851d7837915c3c9e442daae83aeb7dc4136902fb8e81f0",
+          "title": "Professional Zkteco Time Attendance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:56.670Z"
         }
       ]
     }
