@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5821,
+      "next_id": 5822,
       "links": [
         {
           "id": 1,
@@ -95890,6 +95890,16 @@
           "title": "New Samsung Galaxy Tab S10 FE 128 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:49.031Z"
+        },
+        {
+          "id": 5821,
+          "code": "5821",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-samsung-galaxy-tab-s6-64-gb-silver-9QW9pEQCYXh7FyWdFivAUHww.html",
+          "url_hash": "6334e38fd542fa0a55d9a5874c3b3937e1465f918226f022d1be1b173f7c9863",
+          "title": "New Samsung Galaxy Tab S6 64 GB Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:49.807Z"
         }
       ]
     }
