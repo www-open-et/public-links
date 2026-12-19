@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7004,
+      "next_id": 7005,
       "links": [
         {
           "id": 1,
@@ -107720,6 +107720,16 @@
           "title": "High Pressure Water Gun",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:36.618Z"
+        },
+        {
+          "id": 7004,
+          "code": "7004",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/garden/patio-umbrella-yyPwv4TjE2DxmSWFv8M91gKJ.html",
+          "url_hash": "8441ba28ecf32fb88b5f55edfd5c01a877a85d1d9b3e1a17973aa69a9afee598",
+          "title": "Patio Umbrella",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:37.008Z"
         }
       ]
     }
