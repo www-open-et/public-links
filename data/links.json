@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7154,
+      "next_id": 7155,
       "links": [
         {
           "id": 1,
@@ -109220,6 +109220,16 @@
           "title": "Villa ባንክ ያለበት 250ካሬ በ7ሚሊዮን ብር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:42.308Z"
+        },
+        {
+          "id": 7154,
+          "code": "7154",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/new-builds/villa-beete-150kaaree-ba15miliyone-bere-jHNvPv02ItcIfaYVPgp8sDFO.html",
+          "url_hash": "187252566aa1d4ad4b7c49a79d30d1652c1a72f65f48b844b7eb20cd55859264",
+          "title": "Villa ቤት 150ካሬ በ15ሚሊዮን ብር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:42.717Z"
         }
       ]
     }
