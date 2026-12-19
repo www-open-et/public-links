@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 318,
+      "next_id": 319,
       "links": [
         {
           "id": 1,
@@ -40860,6 +40860,16 @@
           "title": "Berhan Bank S.C Job Vacancy 2026 – 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:20.928Z"
+        },
+        {
+          "id": 318,
+          "code": "0318",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/bgi-ethiopia-6-job-vacancies-december-2026-2c312969",
+          "url_hash": "a06c4ff42ac99243ff8c5088b7f2f1048ad2ba61672aadf374e54335f9436368",
+          "title": "BGI Ethiopia – 6 Job Vacancies (December 2026)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:21.079Z"
         }
       ]
     }
