@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5248,
+      "next_id": 5249,
       "links": [
         {
           "id": 1,
@@ -90160,6 +90160,16 @@
           "title": "Wearable Electric Breast Pump",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:50.883Z"
+        },
+        {
+          "id": 5248,
+          "code": "5248",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/meals-and-drinks/akpi-african-seeds-cXhTZSdgh9Odr1kMSaahm5F8.html",
+          "url_hash": "fe9a1f5ad4adefe822e697b467c60ee85120bd52143b4c851340e5811d02cf31",
+          "title": "Akpi African Seeds",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:51.211Z"
         }
       ]
     }
