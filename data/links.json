@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7267,
+      "next_id": 7268,
       "links": [
         {
           "id": 1,
@@ -110350,6 +110350,16 @@
           "title": "Accounting and Finance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:34.059Z"
+        },
+        {
+          "id": 7267,
+          "code": "7267",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/teaching-cvs/guitar-music-teacher-6oXHZ6oQyTOuSDsWvBEBFM8i.html",
+          "url_hash": "3ff49ffa352181cb2303c37b1e7b2f836de891a3223f2f50e131060b4741266a",
+          "title": "Guitar Music Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:34.577Z"
         }
       ]
     }
