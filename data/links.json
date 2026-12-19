@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4645,
+      "next_id": 4646,
       "links": [
         {
           "id": 1,
@@ -84130,6 +84130,16 @@
           "title": "Toefl Ibt International Academic Exam Registration Support",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:54.721Z"
+        },
+        {
+          "id": 4645,
+          "code": "4645",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/classes-and-courses/udemy-online-courses-learn-anything-on-your-schedule-bbQQeDnTZd7wMO6BuRFwLKoT.html",
+          "url_hash": "ecf391536825f5288696b1d7580f17b3d3a913f7d5a541fefcd31048c05e8dcb",
+          "title": "Udemy: Online Courses - Learn Anything, On Your Schedule",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:55.132Z"
         }
       ]
     }
