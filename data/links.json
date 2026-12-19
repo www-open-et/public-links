@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5826,
+      "next_id": 5827,
       "links": [
         {
           "id": 1,
@@ -95940,6 +95940,16 @@
           "title": "New Samsung Galaxy Tab S6 Lite 64 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:52.881Z"
+        },
+        {
+          "id": 5826,
+          "code": "5826",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-samsung-galaxy-tab-s7-128-gb-silver-nsGGlrAClY0YfIaJsGlyCtFp.html",
+          "url_hash": "d3259c3768fe8bb3c0e7d332c26a707e7bee43aad7a3a613566f2510e46e0bda",
+          "title": "New Samsung Galaxy Tab S7 128 GB Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:53.626Z"
         }
       ]
     }
