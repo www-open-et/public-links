@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5525,
+      "next_id": 5526,
       "links": [
         {
           "id": 1,
@@ -92930,6 +92930,16 @@
           "title": "Dji Min 2 Drone Renting",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:40.973Z"
+        },
+        {
+          "id": 5525,
+          "code": "5525",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/hiace-highroof-gl-for-rent-vMXDHqPW8g4KF47oZiCa96v.html",
+          "url_hash": "cd3464caa00d4d945530a40082fa8d82c0990422743a1026a3d1d8810851173c",
+          "title": "Hiace Highroof Gl for Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:41.415Z"
         }
       ]
     }
