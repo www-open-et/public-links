@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1544,
+      "next_id": 1545,
       "links": [
         {
           "id": 1,
@@ -53120,6 +53120,16 @@
           "title": "Data Collectors - Quantitative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:17.748Z"
+        },
+        {
+          "id": 1544,
+          "code": "1544",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/K3AP2SROlK-product-packer",
+          "url_hash": "4fdc2dadd9cf7c25a7d0b1ae0c2e31d2132fcdca154612d164dab0f6d66af30d",
+          "title": "Product packer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:18.048Z"
         }
       ]
     }
