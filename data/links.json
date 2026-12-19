@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 136,
+      "next_id": 137,
       "links": [
         {
           "id": 1,
@@ -39040,6 +39040,16 @@
           "title": "CALL FOR PAPERS:  From Representation to Influence: Advancing Women’s Leadership and Decision-Making",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:52.408Z"
+        },
+        {
+          "id": 136,
+          "code": "0136",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSc2imG2YFtDQ-hJick73c1vrV2kDy3DGXWFx3246QFfMXvqwg/viewform?usp=header",
+          "url_hash": "4b2d65f61754a858a7543ddeba7d6002a0239e8824be9a03aa651938de114ccc",
+          "title": "Project Officer – Multipurpose Cash Assistance (MPCA)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:52.579Z"
         }
       ]
     }
