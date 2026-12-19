@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6836,
+      "next_id": 6837,
       "links": [
         {
           "id": 1,
@@ -106040,6 +106040,16 @@
           "title": "Car Covers for Medium Sized Cars",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:21.619Z"
+        },
+        {
+          "id": 6836,
+          "code": "6836",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/car-parts-and-accessories/car-covers-hypzDxwsccZrLOJHef9x31Lj.html",
+          "url_hash": "08c02dda3461ad790538f94d58b5eaf4ca44bfb7e27b4c7ee64a8c780f494d25",
+          "title": "Car Covers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:22.020Z"
         }
       ]
     }
