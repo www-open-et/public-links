@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7093,
+      "next_id": 7094,
       "links": [
         {
           "id": 1,
@@ -108610,6 +108610,16 @@
           "title": "Prime 2,000 M2 Land for Sale | Excellent Mixed-Use Opportunity",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:15.777Z"
+        },
+        {
+          "id": 7093,
+          "code": "7093",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/land-and-plots-for-sale/residential-plot-for-sale-ayat-area-500-m2-sgkzrS9WSTeUB3IimUxb42wL.html",
+          "url_hash": "dc1c292c11fd78add1e4d8618e6316e0a712a3a58bfc17ce9a4ba948e7446085",
+          "title": "Residential Plot for Sale Ayat Area 500 M2",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:16.167Z"
         }
       ]
     }
