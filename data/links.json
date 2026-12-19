@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2038,
+      "next_id": 2039,
       "links": [
         {
           "id": 1,
@@ -58060,6 +58060,16 @@
           "title": "Account Management Head & Client Relations",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:05.387Z"
+        },
+        {
+          "id": 2038,
+          "code": "2038",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/XIMy3Dl4Vl-nurses",
+          "url_hash": "e424fd6e3f24318ebf287d64b6d5282b5617269d03f8f5e4492490ed9321f33a",
+          "title": "Nurses",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:05.608Z"
         }
       ]
     }
