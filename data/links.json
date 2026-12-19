@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4657,
+      "next_id": 4658,
       "links": [
         {
           "id": 1,
@@ -84250,6 +84250,16 @@
           "title": "Toilet/Bathroom Cleaning",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:59.147Z"
+        },
+        {
+          "id": 4657,
+          "code": "4657",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cleaning-services/windo-cleaning-2WzOJcaEOapZC8nMsMtaufoK.html",
+          "url_hash": "902ec1c3617a03aad4247be465c33f90551aef82d926331cc305bb592c0ddbb2",
+          "title": "Windo Cleaning",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:59.574Z"
         }
       ]
     }
