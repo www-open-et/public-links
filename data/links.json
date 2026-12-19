@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5084,
+      "next_id": 5085,
       "links": [
         {
           "id": 1,
@@ -88520,6 +88520,16 @@
           "title": "2bdrm Apartment in Metro, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:41.183Z"
+        },
+        {
+          "id": 5084,
+          "code": "5084",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/2bdrm-apartment-in-saneshaayene-feyale-beete-ajoraa-bole-for-sale-w1YO7Gnlt8bF6QqZRaMdEMxX.html",
+          "url_hash": "6a81db82e70279ae4352c9186fab3bbf77260577485f2dab54d712fa9ed6169a",
+          "title": "2bdrm Apartment in ሰንሻይን ፍየል ቤት (አጆራ, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:41.948Z"
         }
       ]
     }
