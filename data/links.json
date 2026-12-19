@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6991,
+      "next_id": 6992,
       "links": [
         {
           "id": 1,
@@ -107590,6 +107590,16 @@
           "title": "Smart Recaption Desk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:31.166Z"
+        },
+        {
+          "id": 6991,
+          "code": "6991",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/solid-wood-bed-vWRpkqX6sFG0f0qk8sZ44kFA.html",
+          "url_hash": "98bddfd2e042cd02ab0577aec824668f64cd03ed2276f0630cd7c12f8e426972",
+          "title": "Solid Wood Bed",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:31.630Z"
         }
       ]
     }
