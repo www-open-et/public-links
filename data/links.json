@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1322,
+      "next_id": 1323,
       "links": [
         {
           "id": 1,
@@ -50900,6 +50900,16 @@
           "title": "Finance Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:26.761Z"
+        },
+        {
+          "id": 1322,
+          "code": "1322",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ERq3q4r3Z9-sales-consultant",
+          "url_hash": "d580e751a83e7b9f826c328c14964ba9a897b0951201da6f50e613ebf906d236",
+          "title": "SALES CONSULTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:26.959Z"
         }
       ]
     }
