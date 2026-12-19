@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4984,
+      "next_id": 4985,
       "links": [
         {
           "id": 1,
@@ -87520,6 +87520,16 @@
           "title": "Deutz Tractor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:00.143Z"
+        },
+        {
+          "id": 4984,
+          "code": "4984",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/heavy-equipments-machinery/develon-excavator-2025-i7F0jToo70yWBKAyjEuUQYWV.html",
+          "url_hash": "d5d3f1d4aae51215d93d52134e1124bb4579ea2b427158b8ef9c6310faf1f009",
+          "title": "Develon Excavator 2025",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:00.600Z"
         }
       ]
     }
