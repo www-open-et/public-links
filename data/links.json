@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6848,
+      "next_id": 6849,
       "links": [
         {
           "id": 1,
@@ -106160,6 +106160,16 @@
           "title": "Chery Arrizo 5 2023 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:27.220Z"
+        },
+        {
+          "id": 6848,
+          "code": "6848",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/cars/new-wuling-hongguang-s-2023-white-2OskQcjopI26Rf2f6TuXIXeZ.html",
+          "url_hash": "49c6974c1fa0a437b1ceb5833275b5d874ccae91f0ac6914fd0bc7aa8f82569c",
+          "title": "New Wuling Hongguang S 2023 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:27.762Z"
         }
       ]
     }
