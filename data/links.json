@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5200,
+      "next_id": 5201,
       "links": [
         {
           "id": 1,
@@ -89680,6 +89680,16 @@
           "title": "All-in-One Makeup Tool Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:32.693Z"
+        },
+        {
+          "id": 5200,
+          "code": "5200",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/black-angel-mascara-kL0UnIiqEBPrDki3VAg5uApY.html",
+          "url_hash": "1022e31efc46b655e51b7b4fc4e75efb40e9cbe00ad6c095dd9191fa3ad66539",
+          "title": "Black Angel Mascara",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:33.144Z"
         }
       ]
     }
