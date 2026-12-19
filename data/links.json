@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1015,
+      "next_id": 1016,
       "links": [
         {
           "id": 1,
@@ -47830,6 +47830,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:26.351Z"
+        },
+        {
+          "id": 1015,
+          "code": "1015",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/71vpuig6cv-jr-civil-engineer",
+          "url_hash": "910bd29edbe496d770ecff0ff18475e960666d03ce086f7ec4e06caf3a691e6d",
+          "title": "Jr. Civil Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:26.536Z"
         }
       ]
     }
