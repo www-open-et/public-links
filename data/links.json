@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5308,
+      "next_id": 5309,
       "links": [
         {
           "id": 1,
@@ -90760,6 +90760,16 @@
           "title": "Acoustuc Guitar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:14.186Z"
+        },
+        {
+          "id": 5308,
+          "code": "5308",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/musical-instruments/akai-midi-keyboard-5bEkhQeSFnI2OCX3ZeHUpJDR.html",
+          "url_hash": "55d2a1f1869a6525e5e861cb9a0c229f495430c9280398b1f72a7093c3ddbf58",
+          "title": "Akai Midi Keyboard",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:14.581Z"
         }
       ]
     }
