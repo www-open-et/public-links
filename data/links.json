@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2746,
+      "next_id": 2747,
       "links": [
         {
           "id": 1,
@@ -65140,6 +65140,16 @@
           "title": "Medical Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:00.402Z"
+        },
+        {
+          "id": 2746,
+          "code": "2746",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ntdjYprtcN-admin-assistant",
+          "url_hash": "7900be29434f918b4f3d438f05a619ecf0def91c3994c3f1164e7eecedfcce56",
+          "title": "Admin assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:00.633Z"
         }
       ]
     }
