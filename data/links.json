@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5854,
+      "next_id": 5855,
       "links": [
         {
           "id": 1,
@@ -96220,6 +96220,16 @@
           "title": "Kemei Hair Straightener (Paystera)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:05.840Z"
+        },
+        {
+          "id": 5854,
+          "code": "5854",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/kemei-professional-hair-clipper-km-1113-klFnXtVGFLNpFNrinm048dzq.html",
+          "url_hash": "483d1d10113c2cb2fe9eae6d30da54252b1f9c29d0eaabdb2e0dffbc791fc287",
+          "title": "Kemei Professional Hair Clipper Km-1113",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:06.202Z"
         }
       ]
     }
