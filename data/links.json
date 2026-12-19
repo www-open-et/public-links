@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2825,
+      "next_id": 2826,
       "links": [
         {
           "id": 1,
@@ -65930,6 +65930,16 @@
           "title": "School Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:21.553Z"
+        },
+        {
+          "id": 2825,
+          "code": "2825",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/pjioN7gVPz-receptionist",
+          "url_hash": "e1447a3ff48d3d61f59c2e3dfe821b29929d81319d83aa077081aed5a7ee9f16",
+          "title": "Receptionist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:21.806Z"
         }
       ]
     }
