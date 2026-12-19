@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3503,
+      "next_id": 3504,
       "links": [
         {
           "id": 1,
@@ -72710,6 +72710,16 @@
           "title": "Project MEAL Officer -Harar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:39.371Z"
+        },
+        {
+          "id": 3503,
+          "code": "3503",
+          "business": "yayehutmarket",
+          "url": "https://internal-sos-kd.icims.com/jobs/3322/project-livelihood-officer-harar/job",
+          "url_hash": "4325e7b380c49fd6faeafadffc13223a5fd1b5f40708f23813588298c8d0472e",
+          "title": "Project Livelihood Officer-Harar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:39.669Z"
         }
       ]
     }
