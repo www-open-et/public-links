@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6277,
+      "next_id": 6278,
       "links": [
         {
           "id": 1,
@@ -100450,6 +100450,16 @@
           "title": "Selfie Stick 1800",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:04.381Z"
+        },
+        {
+          "id": 6277,
+          "code": "6277",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/child-care-and-education-services/home-tutor-around-mexico-AwFcyxFWzaYzFwGaxXT4LcO.html",
+          "url_hash": "77896a1b80b087cdab695a7450f875064276f4ec087e90be0791103da073fd1c",
+          "title": "Home Tutor Around Mexico",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:04.851Z"
         }
       ]
     }
