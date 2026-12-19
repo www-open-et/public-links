@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 712,
+      "next_id": 713,
       "links": [
         {
           "id": 1,
@@ -44800,6 +44800,16 @@
           "title": "Wegagen Bank Graduate Trainee – IFB Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:29.910Z"
+        },
+        {
+          "id": 712,
+          "code": "0712",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/wegagen-bank-job-vacancy-4-vacant-positions-fa3d468c",
+          "url_hash": "686f3f357d342f9ee0c5cbb5ceb673418940897204f78f7894f3afc508f2301a",
+          "title": "Wegagen Bank Job Vacancy - 4 Vacant Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:30.088Z"
         }
       ]
     }
