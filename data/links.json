@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3749,
+      "next_id": 3750,
       "links": [
         {
           "id": 1,
@@ -75170,6 +75170,16 @@
           "title": "A3 Laminator Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:54.144Z"
+        },
+        {
+          "id": 3749,
+          "code": "3749",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/printing-equipment/a3-laminter-machine-rmhtYEQFTQ7rTvf5fXggB6jY.html",
+          "url_hash": "661cbf6a49fd15098e4cfc8cbe90e26b12ba39dd8fd24876dfb85c3b593afdce",
+          "title": "A3 Laminter Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:54.443Z"
         }
       ]
     }
