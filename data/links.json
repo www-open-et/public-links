@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2471,
+      "next_id": 2472,
       "links": [
         {
           "id": 1,
@@ -62390,6 +62390,16 @@
           "title": "TERMS OF REFERENCE (ToR)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:52.043Z"
+        },
+        {
+          "id": 2471,
+          "code": "2471",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/hcUMJrSZoZ-job-title-marketing-sales-officer-ii",
+          "url_hash": "edb7bdaf29a117a1e665a18b4c1ee64f27244e5944649ff36b712bd68a8721be",
+          "title": "Job title\tMarketing & Sales Officer II",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:52.263Z"
         }
       ]
     }
