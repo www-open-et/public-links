@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7083,
+      "next_id": 7084,
       "links": [
         {
           "id": 1,
@@ -108510,6 +108510,16 @@
           "title": "ዘመናዊ የከሰል ምድጃ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:11.593Z"
+        },
+        {
+          "id": 7083,
+          "code": "7083",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/land-and-plots-for-sale/220-m2-residential-plot-for-sale-ayat-ambassador-real-state-yLqlOyOCM2ori3sZ2HLc2OP3.html",
+          "url_hash": "68b116323a9b0b5b33f5df64c830ecfde8db760bfa2b79b6d24e970aa00fe8c4",
+          "title": "220 M2 Residential Plot for Sale Ayat Ambassador Real State",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:12.001Z"
         }
       ]
     }
