@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2215,
+      "next_id": 2216,
       "links": [
         {
           "id": 1,
@@ -59830,6 +59830,16 @@
           "title": "Senior Strategic Partnerships Officer II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:49.659Z"
+        },
+        {
+          "id": 2215,
+          "code": "2215",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/bROPCJh9XT-project-coordinator",
+          "url_hash": "c200405b868c2e7e3f2d391aef54b5501b6541b2ea5ec9ce4e44c14c954cd5ec",
+          "title": "Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:49.868Z"
         }
       ]
     }
