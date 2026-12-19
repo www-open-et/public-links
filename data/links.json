@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3591,
+      "next_id": 3592,
       "links": [
         {
           "id": 1,
@@ -73590,6 +73590,16 @@
           "title": "Imported Kid's Bed",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:05.574Z"
+        },
+        {
+          "id": 3591,
+          "code": "3591",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-furniture/laminated-mdf-baby-bed-uYzKZcbZROWrLpaYGrAkSsg1.html",
+          "url_hash": "2d6c942a3175e347e847332cc6ca5914707650d28b966831cd0d4eb54859a132",
+          "title": "Laminated Mdf Baby Bed",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:05.868Z"
         }
       ]
     }
