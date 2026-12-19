@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4093,
+      "next_id": 4094,
       "links": [
         {
           "id": 1,
@@ -78610,6 +78610,16 @@
           "title": "Vido Trimer Brush Cuterr",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:39.484Z"
+        },
+        {
+          "id": 4093,
+          "code": "4093",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/garden/vidogasolin-trimer-xkp9e0YVbg8R9hoOZGW5Gy9j.html",
+          "url_hash": "28cb7d65d081ec0cf99504ee8d3d8938cc286ea3ac1971c8179354c912709433",
+          "title": "Vidogasolin Trimer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:39.823Z"
         }
       ]
     }
