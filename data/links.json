@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6956,
+      "next_id": 6957,
       "links": [
         {
           "id": 1,
@@ -107240,6 +107240,16 @@
           "title": "1-3 months Male Purebred German Shepherd",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:15.796Z"
+        },
+        {
+          "id": 6956,
+          "code": "6956",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/dogs-and-puppies/1-3-months-male-purebred-maltese-2VRKeF8LR3WI4RkLxAXMk0ux.html",
+          "url_hash": "9de96c92050f43f55a6af49ef550faacc928161b98a664230fde1ec1c9f1c628",
+          "title": "1-3 months Male Purebred Maltese",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:16.234Z"
         }
       ]
     }
