@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4863,
+      "next_id": 4864,
       "links": [
         {
           "id": 1,
@@ -86310,6 +86310,16 @@
           "title": "Asad Brown",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:14.193Z"
+        },
+        {
+          "id": 4863,
+          "code": "4863",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/fragrance/black-diamond-incense-oU5wMgGNvV9VKbrz5mFNX9x.html",
+          "url_hash": "696c0e2ca9a6995bd3b484ad6f5bd54fb58581d03907aadabeeaaa1d79af0281",
+          "title": "Black Diamond Incense",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:14.607Z"
         }
       ]
     }
