@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4677,
+      "next_id": 4678,
       "links": [
         {
           "id": 1,
@@ -84450,6 +84450,16 @@
           "title": "Napfluff Cute Apricot Jacquard Pajama Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:06.187Z"
+        },
+        {
+          "id": 4677,
+          "code": "4677",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/occasional-dress-for-birthday-dinner-weddings-n7ljJDLz00Op91AfSPuzrZ4M.html",
+          "url_hash": "4e0994275e21e57a85f95add8de02558857de12faabc24c9a87d48be665c9c16",
+          "title": "Occasional Dress for Birthday, Dinner, Weddings",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:06.574Z"
         }
       ]
     }
