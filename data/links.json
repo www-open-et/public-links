@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5098,
+      "next_id": 5099,
       "links": [
         {
           "id": 1,
@@ -88660,6 +88660,16 @@
           "title": "3bdrm Condo in ኮንደሚኒየም, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:51.652Z"
+        },
+        {
+          "id": 5098,
+          "code": "5098",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/3bdrm-villa-in-cmc-bole-for-sale-sJaXBp3lMHPOw09HFl3bjIEI.html",
+          "url_hash": "dd1d444ee2e48d54553a47e0a23ebed0818182dec2c457edf1ef15b6157ac980",
+          "title": "3bdrm Villa in Cmc, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:52.403Z"
         }
       ]
     }
