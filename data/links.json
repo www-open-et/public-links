@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5103,
+      "next_id": 5104,
       "links": [
         {
           "id": 1,
@@ -88710,6 +88710,16 @@
           "title": "8bdrm House in የግል, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:54.738Z"
+        },
+        {
+          "id": 5103,
+          "code": "5103",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/9bdrm-house-in-yagele-bole-for-sale-yRtsHW5ijYKyzn30ykrZRINZ.html",
+          "url_hash": "cfd0c62c8c1d6fddcc5df4920512ab8ab7d42a3efa83aedc1c8243bfbd4d8897",
+          "title": "9bdrm House in የግል, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:55.227Z"
         }
       ]
     }
