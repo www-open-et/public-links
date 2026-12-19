@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 76,
+      "next_id": 77,
       "links": [
         {
           "id": 1,
@@ -38440,6 +38440,16 @@
           "title": "Market Intelligence Specialist I for Head Office, Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:42.649Z"
+        },
+        {
+          "id": 76,
+          "code": "0076",
+          "business": "yayehutmarket",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2569&company=dashenbank",
+          "url_hash": "2f5927e87d4dde7ee5a5e6cc0e406415682011822d76a58011fa5919166ed1bf",
+          "title": "IT Applications & Data Quality Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:42.800Z"
         }
       ]
     }
