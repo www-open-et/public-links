@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4189,
+      "next_id": 4190,
       "links": [
         {
           "id": 1,
@@ -79570,6 +79570,16 @@
           "title": "Electric Moter ዲናሞ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:10.445Z"
+        },
+        {
+          "id": 4189,
+          "code": "4189",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-equipments/emtop-200a-welding-jLwtkU4XzFsRWQeHl7f6qXtU.html",
+          "url_hash": "4b4aaeb798ac9eec11fc2edd2f028d655caee36d7a841ed257c4e691bc9655c9",
+          "title": "Emtop 200a Welding",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:10.756Z"
         }
       ]
     }
