@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3461,
+      "next_id": 3462,
       "links": [
         {
           "id": 1,
@@ -72290,6 +72290,16 @@
           "title": "Fixed Asset Management Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:27.091Z"
+        },
+        {
+          "id": 3461,
+          "code": "3461",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/zPNiyDVZj8Pyir9x9",
+          "url_hash": "19c4d0827602177d8958dbbb2668109352b077bf5663d66344310e05f1ebcb02",
+          "title": "MHPSS Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:27.366Z"
         }
       ]
     }
