@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4308,
+      "next_id": 4309,
       "links": [
         {
           "id": 1,
@@ -80760,6 +80760,16 @@
           "title": "Fashion Unique Umbrella Yantila",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:53.101Z"
+        },
+        {
+          "id": 4308,
+          "code": "4308",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/full-kursi-shape-wear-and-coarset-gdG1BEZFmwDGErOk5RO9Ritb.html",
+          "url_hash": "65ab116e027ac53aae77f9b1e0b6ff445010ba5effc11f9286cbf153cbee5b48",
+          "title": "Full Kursi Shape Wear and Coarset",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:53.742Z"
         }
       ]
     }
