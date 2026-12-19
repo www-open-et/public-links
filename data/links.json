@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5884,
+      "next_id": 5885,
       "links": [
         {
           "id": 1,
@@ -96520,6 +96520,16 @@
           "title": "Yaho Toys",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:17.571Z"
+        },
+        {
+          "id": 5884,
+          "code": "5884",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/android-tv-box-xcruiser-256-gb-storage-9SSwRANRkmPCSYVhWwoiuH2N.html",
+          "url_hash": "65a83210094bd7d6cbb7eb21e0c741a9a624c3b854bf8c72f115b7b2dec84ac2",
+          "title": "Android Tv Box Xcruiser - 256 Gb Storage",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:17.948Z"
         }
       ]
     }
