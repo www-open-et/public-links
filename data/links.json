@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3858,
+      "next_id": 3859,
       "links": [
         {
           "id": 1,
@@ -76260,6 +76260,16 @@
           "title": "Brand Watch Channel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:26.916Z"
+        },
+        {
+          "id": 3858,
+          "code": "3858",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/agew-awi/advertising-and-marketing-cvs/shayaache-maszeraate-metefalegu-szawoce-nIeeDxPzoqTQOV1jbsVCcNLr.html",
+          "url_hash": "3c43feda76b168d03d7ac4d5c2cb114a1866255127f73f638d2e150bb451c2f6",
+          "title": "ሸያጭ መሥራት ምትፈልጉ ሠዎች",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:27.162Z"
         }
       ]
     }
