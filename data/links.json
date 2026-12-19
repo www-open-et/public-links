@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3811,
+      "next_id": 3812,
       "links": [
         {
           "id": 1,
@@ -75790,6 +75790,16 @@
           "title": "660l Heavy Duty Garbage Bin – Premium Commercial Trash Box",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:12.682Z"
+        },
+        {
+          "id": 3811,
+          "code": "3811",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/storage-organization/garbage-20liter-pedal-trash-can-box-kC5EZcJV6nWl4gRS2kK1o4di.html",
+          "url_hash": "d9ccd7700df0f6f54deef397335dd02227967f4dd9be879872d925c83c020f37",
+          "title": "Garbage 20liter Pedal Trash Can Box",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:12.952Z"
         }
       ]
     }
