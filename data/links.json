@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4505,
+      "next_id": 4506,
       "links": [
         {
           "id": 1,
@@ -82730,6 +82730,16 @@
           "title": "GPS Vehicle Tracker – የመኪና መከታተያ መሳሪያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:04.064Z"
+        },
+        {
+          "id": 4505,
+          "code": "4505",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/car-parts-and-accessories/vehicle-blackbox-dvr-vbcVgMO1EHB2YfqLZ4mKrrPF.html",
+          "url_hash": "2ed3f3b1dc6420fc900c613714d689e9f72612f3264d6e3de61d02a8235348b3",
+          "title": "Vehicle Blackbox DVR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:04.357Z"
         }
       ]
     }
