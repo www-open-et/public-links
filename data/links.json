@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5807,
+      "next_id": 5808,
       "links": [
         {
           "id": 1,
@@ -95750,6 +95750,16 @@
           "title": "New Lenovo Tab M11 128 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:38.907Z"
+        },
+        {
+          "id": 5807,
+          "code": "5807",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-lenovo-tab-m7-16-gb-silver-eRJjlWVd3XKWf0hY2P2LGx2z.html",
+          "url_hash": "a6c6a9835a08a9cafaef089872f1d80bb91bcd070f13016b9330c5dd588f3e20",
+          "title": "New Lenovo Tab M7 16 GB Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:39.585Z"
         }
       ]
     }
