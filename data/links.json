@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4180,
+      "next_id": 4181,
       "links": [
         {
           "id": 1,
@@ -79480,6 +79480,16 @@
           "title": "Labiyajo Pump",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:07.532Z"
+        },
+        {
+          "id": 4180,
+          "code": "4180",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/plumbing-and-water-supply/multistage-vertical-pump-CsQlv1fy6UpttLIa3I24ci0U.html",
+          "url_hash": "b9f37dde93adeedb6f18a16c58e237902bb7bf27e00f69ba6a2c67ed6d9aa15c",
+          "title": "Multistage Vertical Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:07.833Z"
         }
       ]
     }
