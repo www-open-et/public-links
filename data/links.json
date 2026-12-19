@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 641,
+      "next_id": 642,
       "links": [
         {
           "id": 1,
@@ -44090,6 +44090,16 @@
           "title": "Sales Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:17.107Z"
+        },
+        {
+          "id": 641,
+          "code": "0641",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/sales-executive-protective-coatings-a6f81029",
+          "url_hash": "0c563f9a9e69a7f4edbe7354988ecdb17d1f14df5abf671027c1001ba8ba8d3c",
+          "title": "Sales Executive – Protective Coatings",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:17.271Z"
         }
       ]
     }
