@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4436,
+      "next_id": 4437,
       "links": [
         {
           "id": 1,
@@ -82040,6 +82040,16 @@
           "title": "For Sele Female Archangel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:41.202Z"
+        },
+        {
+          "id": 4436,
+          "code": "4436",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/birds/japanese-bugeyes-rR8PSrvwOW1UJqdcWKEDi2Tl.html",
+          "url_hash": "5c03d08b13668fb18e4ce407bc78bd3b44b147ed61f312739cebfb0f58f1fb62",
+          "title": "Japanese Bugeyes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:41.560Z"
         }
       ]
     }
