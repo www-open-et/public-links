@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 558,
+      "next_id": 559,
       "links": [
         {
           "id": 1,
@@ -43260,6 +43260,16 @@
           "title": "National Transport – 2 Fresh Graduate Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:03.283Z"
+        },
+        {
+          "id": 558,
+          "code": "0558",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/natural-resource-officer-d36ab6f6",
+          "url_hash": "aaae01a86880210aa72fbc25463769605c5bce596c2a8748d1cbafdaa9013a47",
+          "title": "Natural Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:03.438Z"
         }
       ]
     }
