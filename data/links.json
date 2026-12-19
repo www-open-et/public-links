@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3755,
+      "next_id": 3756,
       "links": [
         {
           "id": 1,
@@ -75230,6 +75230,16 @@
           "title": "Printing, Powder Magic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:55.826Z"
+        },
+        {
+          "id": 3755,
+          "code": "3755",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/printing-equipment/pvc-card-cutter-cV3ZN9h5mIPwldH5ohtRTz.html",
+          "url_hash": "217319f33bfa97ec64ce6521e1ff829997734186752394e0e4dfcecbc9a329ca",
+          "title": "PVC Card Cutter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:56.115Z"
         }
       ]
     }
