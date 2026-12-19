@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5126,
+      "next_id": 5127,
       "links": [
         {
           "id": 1,
@@ -88940,6 +88940,16 @@
           "title": "Fenix የtempered Glass መጋገሪያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:04.255Z"
+        },
+        {
+          "id": 5126,
+          "code": "5126",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-and-dining/ikea-bendable-chopping-board-ikvrfWLFoTv8wTErq16dkvpW.html",
+          "url_hash": "e35ae8cf2ebb8857ce24460c9846d5465e0aa1f8a33b34d1c70eda399cc0009a",
+          "title": "Ikea Bendable Chopping Board",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:04.603Z"
         }
       ]
     }
