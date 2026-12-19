@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4824,
+      "next_id": 4825,
       "links": [
         {
           "id": 1,
@@ -85920,6 +85920,16 @@
           "title": "Ms Kalkidan Redwan Hussen",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:59.518Z"
+        },
+        {
+          "id": 4824,
+          "code": "4824",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/customer-service-cvs/open-minded-for-all-jobs-89VID8oeRtAw0ddF0k66s7xd.html",
+          "url_hash": "9befbf368f514ae8e21902a5028afbd3bb9b22b8e609d045737b4254fc368250",
+          "title": "Open Minded for All Jobs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:59.967Z"
         }
       ]
     }
