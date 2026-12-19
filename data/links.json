@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6639,
+      "next_id": 6640,
       "links": [
         {
           "id": 1,
@@ -104070,6 +104070,16 @@
           "title": "Haino Teko Germany Watch 4 Pro (Model: Rw-32)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:45.752Z"
+        },
+        {
+          "id": 6639,
+          "code": "6639",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/smart-watches/haino-teko-watch4-pro-r-32-CyZmtFpbLilGwrpnBUE3fIMb.html",
+          "url_hash": "9015ac58c83c3b616f667a6d6c0898dabcb8c846c7392dd73bf9de18b95629ba",
+          "title": "Haino Teko Watch4 Pro R-32",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:46.167Z"
         }
       ]
     }
