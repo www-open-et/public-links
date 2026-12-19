@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6544,
+      "next_id": 6545,
       "links": [
         {
           "id": 1,
@@ -103120,6 +103120,16 @@
           "title": "Yaho Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:03.206Z"
+        },
+        {
+          "id": 6544,
+          "code": "6544",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/jewellery-and-watches/yaho-graduation-gift-set-fGTnLx8ZYspwxJPmncbyuYGZ.html",
+          "url_hash": "4413f43fa50adbf5615980f92149444ded18ef38cafe2d034780cb66083bee70",
+          "title": "Yaho Graduation Gift Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:03.640Z"
         }
       ]
     }
