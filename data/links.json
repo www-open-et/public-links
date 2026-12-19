@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4506,
+      "next_id": 4507,
       "links": [
         {
           "id": 1,
@@ -82740,6 +82740,16 @@
           "title": "Vehicle Blackbox DVR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:04.357Z"
+        },
+        {
+          "id": 4506,
+          "code": "4506",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/byd-seagull-2024-8pXxxm5rick8SGjXT96Jsb8E.html",
+          "url_hash": "c8947becb23dc5174d6695608a34301664ceabde22a6e5fc5fec153e41f77f75",
+          "title": "BYD Seagull 2024",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:04.709Z"
         }
       ]
     }
