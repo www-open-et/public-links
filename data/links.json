@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5690,
+      "next_id": 5691,
       "links": [
         {
           "id": 1,
@@ -94580,6 +94580,16 @@
           "title": "ስድስት በአንድ የያዘ የስጦታ ጥቅል",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:49.250Z"
+        },
+        {
+          "id": 5690,
+          "code": "5690",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/smart-barry-c002-kids-smart-watch-kTFejPtKpGnM947DC0hUaTwX.html",
+          "url_hash": "b9bf3a916cb8903e90a41a973a7d46e703ce893d5a10efee805dd99c777f9488",
+          "title": "Smart Barry C002 Kids Smart Watch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:49.681Z"
         }
       ]
     }
