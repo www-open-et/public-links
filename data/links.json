@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1046,
+      "next_id": 1047,
       "links": [
         {
           "id": 1,
@@ -48140,6 +48140,16 @@
           "title": "Recruitment of Three (3) Regional CSO/CBO Capacity Strengthening Trainers/Coaches",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:32.430Z"
+        },
+        {
+          "id": 1046,
+          "code": "1046",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7emSxn1eD3-resident-engineer",
+          "url_hash": "0541ee390e71e100cbc15c36977ef962eb9ed277ee65301339d2cab7c1686a2f",
+          "title": "Resident Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:32.623Z"
         }
       ]
     }
