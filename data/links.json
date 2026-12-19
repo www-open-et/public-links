@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3842,
+      "next_id": 3843,
       "links": [
         {
           "id": 1,
@@ -76100,6 +76100,16 @@
           "title": "JVC 43 Inch Tv Android",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:22.143Z"
+        },
+        {
+          "id": 3842,
+          "code": "3842",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/leo-43-smart-tv-a-panel-android-14-smart-features-heJ6EYzkyBv7wl0dq1WwmLok.html",
+          "url_hash": "d637de4d5c507ec86172607cbb57db065b211b59bc316f0b830033322ff81952",
+          "title": "Leo 43” Smart Tv – A+ Panel | Android 14 | Smart Features",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:22.429Z"
         }
       ]
     }
