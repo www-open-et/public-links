@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5626,
+      "next_id": 5627,
       "links": [
         {
           "id": 1,
@@ -93940,6 +93940,16 @@
           "title": "Sandal Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:21.982Z"
+        },
+        {
+          "id": 5626,
+          "code": "5626",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/tg-brand-shoes-OLI65vU0RLmp9S4p57uH0RV.html",
+          "url_hash": "21cad0fe7b82a20a7f81999d58d262ff437dc060c894358629c4784d21afd90a",
+          "title": "Tg Brand Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:22.371Z"
         }
       ]
     }
