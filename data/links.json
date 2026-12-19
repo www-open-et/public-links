@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 964,
+      "next_id": 965,
       "links": [
         {
           "id": 1,
@@ -47320,6 +47320,16 @@
           "title": "Planning & Controlling Engineer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:16.826Z"
+        },
+        {
+          "id": 964,
+          "code": "0964",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5wcQdSErVT-two-roll-calender-operator",
+          "url_hash": "ed7ec80643fc28f6d7fa052ab482d1cf5c49c179c6c7dac200bf629204fcff54",
+          "title": "Two-Roll, Calender  Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:17.016Z"
         }
       ]
     }
