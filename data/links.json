@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3701,
+      "next_id": 3702,
       "links": [
         {
           "id": 1,
@@ -74690,6 +74690,16 @@
           "title": "Gelinjie Built-in Ceramic Digital Stove Luxury Cooking Experience!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:39.859Z"
+        },
+        {
+          "id": 3701,
+          "code": "3701",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-appliances/midea-187l-refrigerator-perfect-for-every-home-4aeoT1XkQa3e9xL0CgQeH1qJ.html",
+          "url_hash": "089036c1d1214e64af2c3f9b19e7a39ae9b64c9c4ebeb8b403facfd636fbbd77",
+          "title": "Midea 187l Refrigerator – Perfect for Every Home",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:40.175Z"
         }
       ]
     }
