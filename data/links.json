@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4195,
+      "next_id": 4196,
       "links": [
         {
           "id": 1,
@@ -79630,6 +79630,16 @@
           "title": "Welding Machines",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:12.370Z"
+        },
+        {
+          "id": 4195,
+          "code": "4195",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-tools/300a-meakida-inverter-welding-5tAiFe25vfqLRYg0wtT4dq4R.html",
+          "url_hash": "f07ea72f3b4f497f6c246648887fa0d09d1b6d1a6dd47c3b0733a5011619f049",
+          "title": "300a Meakida Inverter Welding",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:12.756Z"
         }
       ]
     }
