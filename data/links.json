@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 754,
+      "next_id": 755,
       "links": [
         {
           "id": 1,
@@ -45220,6 +45220,16 @@
           "title": "Grants Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:37.508Z"
+        },
+        {
+          "id": 754,
+          "code": "0754",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/0ZyQsz8TVO-marketing-and-social-media-management-officer",
+          "url_hash": "e24c2668d3b295165908d24a90e70a8be6b6880cb28972b3ae6ca19b21fc3d32",
+          "title": "Marketing and Social Media Management Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:37.675Z"
         }
       ]
     }
