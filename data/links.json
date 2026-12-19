@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 251,
+      "next_id": 252,
       "links": [
         {
           "id": 1,
@@ -40190,6 +40190,16 @@
           "title": "Heavy Truck Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:10.245Z"
+        },
+        {
+          "id": 251,
+          "code": "0251",
+          "business": "yayehutmarket",
+          "url": "https://erp.redcrosseth.org/job-opening?opening=ohvr4hnh6v",
+          "url_hash": "d3403847130c09ff36ac5fb9812038eb9bdd6c43f4b97bdfcc5cb90fd60edb82",
+          "title": "Manager, Principal Legal Counsel and Contract Administration",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:10.393Z"
         }
       ]
     }
