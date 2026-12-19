@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6141,
+      "next_id": 6142,
       "links": [
         {
           "id": 1,
@@ -99090,6 +99090,16 @@
           "title": "Web Development and Hosting Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:06.368Z"
+        },
+        {
+          "id": 6141,
+          "code": "6141",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/driver-cvs/mr-fitsum-tefera-iL8wqqh1WbCGIrsrXAnxxUpb.html",
+          "url_hash": "ee1972d19337ff77c383b968284d19c1de801934e812b4d3026c276b5ff20bfc",
+          "title": "Mr. Fitsum Tefera",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:06.871Z"
         }
       ]
     }
