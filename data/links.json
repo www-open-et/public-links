@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3663,
+      "next_id": 3664,
       "links": [
         {
           "id": 1,
@@ -74310,6 +74310,16 @@
           "title": "Hyundai 220 Series Crawler Excavator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:27.812Z"
+        },
+        {
+          "id": 3663,
+          "code": "3663",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/home-appliances/aux-18-000-btu-ac-strong-cooling-low-power-super-quiet-mOU4uj6rWEvjtRMi3u6lzkm3.html",
+          "url_hash": "0fca6194c5f22b95bc901fb9a5f4162c48701f1035e60e7287c399f82b3cd9c5",
+          "title": "Aux 18,000 Btu Ac – Strong Cooling, Low Power Super Quiet!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:28.101Z"
         }
       ]
     }
