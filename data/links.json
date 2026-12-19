@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5313,
+      "next_id": 5314,
       "links": [
         {
           "id": 1,
@@ -90810,6 +90810,16 @@
           "title": "Guitar Pick",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:16.226Z"
+        },
+        {
+          "id": 5313,
+          "code": "5313",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/musical-instruments/safety-lead-electric-guitar-bag-zYSAAGE3v1FX4dZjJB4taTEc.html",
+          "url_hash": "e7ace7ceeaedc19a201e28ead3721768e8f172831b7678417462f02e501ecfac",
+          "title": "Safety Lead/ Electric Guitar Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:16.596Z"
         }
       ]
     }
