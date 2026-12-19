@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5382,
+      "next_id": 5383,
       "links": [
         {
           "id": 1,
@@ -91500,6 +91500,16 @@
           "title": "Listerine Cool Mint Bottle of Antiseptic Mouthwash.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:43.441Z"
+        },
+        {
+          "id": 5382,
+          "code": "5382",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/listerine-cool-mint-deep-mouth-wash-nfcUvplOrpKEakK9mHmOQ9x0.html",
+          "url_hash": "f1eac44bd4a36d8db457edc993f7dd227ddcfc25154b13b6fc463b2bf55a319c",
+          "title": "Listerine Cool Mint Deep Mouth Wash",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:43.894Z"
         }
       ]
     }
