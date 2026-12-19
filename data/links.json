@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5295,
+      "next_id": 5296,
       "links": [
         {
           "id": 1,
@@ -90630,6 +90630,16 @@
           "title": "New Samsung Galaxy S22 Ultra 256 GB Gray",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:09.269Z"
+        },
+        {
+          "id": 5295,
+          "code": "5295",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/new-samsung-galaxy-s23-ultra-256-gb-gold-uxTNKJVP2ZDzHZ2Q9nOtU5z9.html",
+          "url_hash": "811f302fc23aae501ad78d19ab33d6c5dd4d0927fc2a288f6b0a2348c61c80c9",
+          "title": "New Samsung Galaxy S23 Ultra 256 GB Gold",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:09.635Z"
         }
       ]
     }
