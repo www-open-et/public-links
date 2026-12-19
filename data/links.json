@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 47,
+      "next_id": 48,
       "links": [
         {
           "id": 1,
@@ -38150,6 +38150,16 @@
           "title": "Quality control officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:38.581Z"
+        },
+        {
+          "id": 47,
+          "code": "0047",
+          "business": "yayehutmarket",
+          "url": "https://bit.ly/4z4P9bw",
+          "url_hash": "f3cf2ed9b401165bb528849e9d530e2d11e09650147ec3d4ea894449a8ea7bef",
+          "title": "Production Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:38.711Z"
         }
       ]
     }
