@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7059,
+      "next_id": 7060,
       "links": [
         {
           "id": 1,
@@ -108270,6 +108270,16 @@
           "title": "Collapsable 5.5l Capacity Dispenser",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:01.388Z"
+        },
+        {
+          "id": 7059,
+          "code": "7059",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-and-dining/cookies-press-icing-set-warbhz4dXS5XrXKh5lE15S6t.html",
+          "url_hash": "6a6c81e0406c8157c6576150026b972ee6063ff1679ec3f0ab6cfd665c5489a1",
+          "title": "Cookies Press Icing Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:01.789Z"
         }
       ]
     }
