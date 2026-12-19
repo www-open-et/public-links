@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6707,
+      "next_id": 6708,
       "links": [
         {
           "id": 1,
@@ -104750,6 +104750,16 @@
           "title": "Pointer Wireless",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:24.504Z"
+        },
+        {
+          "id": 6707,
+          "code": "6707",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/accessories-and-supplies-for-electronics/the-anker-fast-charging-power-bank-kz35eiYePLafs8RgkvSN7UNV.html",
+          "url_hash": "5300b574b7f0addfee3d509e4b3748a22013e19fad27390bbc61863e14b83c18",
+          "title": "The Anker Fast Charging Power Bank",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:24.909Z"
         }
       ]
     }
