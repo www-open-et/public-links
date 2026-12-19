@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7279,
+      "next_id": 7280,
       "links": [
         {
           "id": 1,
@@ -110470,6 +110470,16 @@
           "title": "Kemei 2299 0 Gap Clipper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:39.640Z"
+        },
+        {
+          "id": 7279,
+          "code": "7279",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/tools-accessories/philips-holland-shaver-original-7AW8DddXUxQhnFZZs94WAnw1.html",
+          "url_hash": "b85c04d6466ec95fe0616ae9a7386e2a7750d11bf236ba133f55d399ca1f57a3",
+          "title": "Philips Holland Shaver - Original",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:40.080Z"
         }
       ]
     }
