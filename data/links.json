@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3896,
+      "next_id": 3897,
       "links": [
         {
           "id": 1,
@@ -76640,6 +76640,16 @@
           "title": "Consultancy and Site Supervision",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:38.338Z"
+        },
+        {
+          "id": 3896,
+          "code": "3896",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/customer-service-cvs/ato-beamlak-tesfaye-uDGNIDo9xygOp5BHc6od7GDA.html",
+          "url_hash": "896db1a5e65e2414111255f21c151232e8700717efee55357124de78d89be03c",
+          "title": "Ato Beamlak Tesfaye",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:38.774Z"
         }
       ]
     }
