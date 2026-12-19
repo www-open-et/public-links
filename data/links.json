@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7440,
+      "next_id": 7441,
       "links": [
         {
           "id": 1,
@@ -112080,6 +112080,16 @@
           "title": "Embassy of Canada Job Vacancy 2026 – Program Analyst/Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:55.570Z"
+        },
+        {
+          "id": 7440,
+          "code": "7440",
+          "business": "yayehutmarket",
+          "url": "https://t.me/+rzblIkhQe745NDQ8",
+          "url_hash": "68567aa9e9f9fee901712f0f1723450b7e44703788ec1f2481c80b2fcdf44570",
+          "title": "Pharmacy Branch Manager - Bole Branch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:56.013Z"
         }
       ]
     }
