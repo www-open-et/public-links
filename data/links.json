@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4641,
+      "next_id": 4642,
       "links": [
         {
           "id": 1,
@@ -84090,6 +84090,16 @@
           "title": "Microsoft Excel: Business Intelligence W/ Power Bi Query Dax",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:53.413Z"
+        },
+        {
+          "id": 4641,
+          "code": "4641",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/classes-and-courses/piano-ab-in-home-piano-lessons-7nO2DYUBaWwg5Y16QYpzKhCV.html",
+          "url_hash": "9d255f73e41bcd406d11cfafcbd39675fb95d8c3683fe26dde49696e1c782575",
+          "title": "Piano, Ab in Home Piano Lessons",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:53.742Z"
         }
       ]
     }
