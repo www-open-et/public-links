@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7300,
+      "next_id": 7301,
       "links": [
         {
           "id": 1,
@@ -110680,6 +110680,16 @@
           "title": "Cacion 371",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:49.607Z"
+        },
+        {
+          "id": 7300,
+          "code": "7300",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/cacion-371-v8wex1omSIq1ezVCo0XZFZMV.html",
+          "url_hash": "a9507cb337347620cdee17bd0ac7125a6e667013b3c4407e2224dc19f57a1434",
+          "title": "Cacion 371.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:50.047Z"
         }
       ]
     }
