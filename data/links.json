@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2624,
+      "next_id": 2625,
       "links": [
         {
           "id": 1,
@@ -63920,6 +63920,16 @@
           "title": "Accountant and Finance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:29.824Z"
+        },
+        {
+          "id": 2624,
+          "code": "2624",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/l9jatoy7uf-market-intelligence-specialist-i-for-head-office-addis-ababa",
+          "url_hash": "912e9f8f42f657ea5a515ddd157874ec3685b5869a727e7fe158214192ba5cf9",
+          "title": "Market Intelligence Specialist I for Head Office, Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:30.047Z"
         }
       ]
     }
