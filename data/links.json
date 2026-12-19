@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7074,
+      "next_id": 7075,
       "links": [
         {
           "id": 1,
@@ -108420,6 +108420,16 @@
           "title": "Ardo Enjera Mitad",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:07.857Z"
+        },
+        {
+          "id": 7074,
+          "code": "7074",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-appliances/kumeteele-baala-4-medejaa-2-eeleeketerike-2-silinedare-setove-free-delivery-r0RWcGR1D2p0TSV53JbjdYqD.html",
+          "url_hash": "7f5eae9822c0230902b6c223ae4bb1d73dfda31a2f9d389f84678548c03f1a0f",
+          "title": "ኩምቴል ባለ 4-ምድጃ 2 ኤሌክትሪክ/2 ሲሊንደር ስቶቭ!/Free Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:08.221Z"
         }
       ]
     }
