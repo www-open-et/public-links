@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4566,
+      "next_id": 4567,
       "links": [
         {
           "id": 1,
@@ -83340,6 +83340,16 @@
           "title": "Calus Power Bank",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:25.646Z"
+        },
+        {
+          "id": 4566,
+          "code": "4566",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/dji-osmo-mobile-7-gimbal-65tQcTztTVNQ6rrFMoLsveqc.html",
+          "url_hash": "ea468fabe5f66a047d19812e12baf6a9780c8734ad2dea420217da05393ebdb1",
+          "title": "Dji Osmo Mobile 7 Gimbal",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:26.039Z"
         }
       ]
     }
