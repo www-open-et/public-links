@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3615,
+      "next_id": 3616,
       "links": [
         {
           "id": 1,
@@ -73830,6 +73830,16 @@
           "title": "Baby Mosquito Net",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:12.682Z"
+        },
+        {
+          "id": 3615,
+          "code": "3615",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/decor-accessories/lexury-circle-mosquito-net-cUfL99VrIcxhDmC3561eKnfl.html",
+          "url_hash": "65b2e4f21b7d32710fc374f61d4a856aa978da22b064cccd2bdf2d17082c4e00",
+          "title": "Lexury Circle Mosquito Net",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:12.965Z"
         }
       ]
     }
