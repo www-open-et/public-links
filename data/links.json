@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 959,
+      "next_id": 960,
       "links": [
         {
           "id": 1,
@@ -47270,6 +47270,16 @@
           "title": "Resource Mobilization and Fundraising Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:15.835Z"
+        },
+        {
+          "id": 959,
+          "code": "0959",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5gCYLB4KmV-purchasing-and-supply-management-lecturer",
+          "url_hash": "c699fd269cbce0d0bdc90de60bac145e179be9abe81365f0bec47c37fca048b5",
+          "title": "Purchasing and Supply Management Lecturer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:16.007Z"
         }
       ]
     }
