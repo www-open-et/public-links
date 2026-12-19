@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4965,
+      "next_id": 4966,
       "links": [
         {
           "id": 1,
@@ -87330,6 +87330,16 @@
           "title": "Monster Ac600 Open Ear Earbuds",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:52.730Z"
+        },
+        {
+          "id": 4965,
+          "code": "4965",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/monster-aura-fit-x05-open-ear-wireless-bluetooth-earphones-7uZksGTRNixwrIkup5ihoazi.html",
+          "url_hash": "a5eb4424dd23ced45e098471e2311e4ca5bb80c21badb6230539bfdebfed399e",
+          "title": "Monster Aura Fit X05 Open Ear Wireless Bluetooth Earphones",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:53.235Z"
         }
       ]
     }
