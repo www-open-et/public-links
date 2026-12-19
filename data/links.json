@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4663,
+      "next_id": 4664,
       "links": [
         {
           "id": 1,
@@ -84310,6 +84310,16 @@
           "title": "Blazer Collar Long Sleeve Bow",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:01.203Z"
+        },
+        {
+          "id": 4663,
+          "code": "4663",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/brand-new-graduation-gown-for-sale-7PuUUzIbp4AuDNOlyJR30EDB.html",
+          "url_hash": "c6182082c9f1d8c110c506e609b0bb3ec42d7880136230f3d11e4b617d53d1b1",
+          "title": "Brand New Graduation Gown for Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:01.561Z"
         }
       ]
     }
