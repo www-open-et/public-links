@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5903,
+      "next_id": 5904,
       "links": [
         {
           "id": 1,
@@ -96710,6 +96710,16 @@
           "title": "Mi Tv Stick",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:25.717Z"
+        },
+        {
+          "id": 5903,
+          "code": "5903",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/pozzer-hercules-2-smart-tv-box-make-your-tv-smart-jDQjymIkCjQp9nvaDBgF6lQB.html",
+          "url_hash": "52130eb834c934332beb9fa977813e68e0955861c56898afae04df57f35bb899",
+          "title": "Pozzer Hercules 2 Smart Tv Box | Make Your Tv Smart",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:26.204Z"
         }
       ]
     }
