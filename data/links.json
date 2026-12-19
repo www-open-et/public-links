@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1014,
+      "next_id": 1015,
       "links": [
         {
           "id": 1,
@@ -47820,6 +47820,16 @@
           "title": "Child Protection in Emergency Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:26.177Z"
+        },
+        {
+          "id": 1014,
+          "code": "1014",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/71OMe7R8oz-driver",
+          "url_hash": "0995abea7b2bfdc28ad7a89645a94440c3a7862e152e7f9eee837fd4899e20e6",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:26.351Z"
         }
       ]
     }
