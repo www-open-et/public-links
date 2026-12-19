@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4205,
+      "next_id": 4206,
       "links": [
         {
           "id": 1,
@@ -79730,6 +79730,16 @@
           "title": "Powerful Handheld Electric Air Blower Vacuum Cleaner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:15.548Z"
+        },
+        {
+          "id": 4205,
+          "code": "4205",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-tools/screw-driver-7Si3yE7DYpn3RdaR2TI1Ad8l.html",
+          "url_hash": "1b3ae8c93fa9a31e5861e7cabad7f7007bcfbffb5592addd1e9a0dc0d65c0b32",
+          "title": "Screw Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:15.905Z"
         }
       ]
     }
