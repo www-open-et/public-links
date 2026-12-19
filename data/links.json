@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6941,
+      "next_id": 6942,
       "links": [
         {
           "id": 1,
@@ -107090,6 +107090,16 @@
           "title": "Home Wall Decor Sign Wooden Hanging for Living Room",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:09.252Z"
+        },
+        {
+          "id": 6941,
+          "code": "6941",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/kitchen-sticker-iW8PJkIpD2kDIeoRn2nJ1Pjz.html",
+          "url_hash": "7110fafea6f3ddad2b4101a0a7e4d2a797c0a1f0f7e6414326ad36b84c0de1ec",
+          "title": "Kitchen Sticker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:09.741Z"
         }
       ]
     }
