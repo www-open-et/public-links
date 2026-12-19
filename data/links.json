@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4441,
+      "next_id": 4442,
       "links": [
         {
           "id": 1,
@@ -82090,6 +82090,16 @@
           "title": "Parrot and Birds",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:42.782Z"
+        },
+        {
+          "id": 4441,
+          "code": "4441",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/birds/parrots-with-their-big-house-and-food-hVjy7Jcl4Y3r3T59jyxoBwlF.html",
+          "url_hash": "0309d26ac0ab74bce569f7fd645f2ec31e6f9c648ac741fa5c378bbde6b1bbdb",
+          "title": "Parrots With Their Big House and Food",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:43.074Z"
         }
       ]
     }
