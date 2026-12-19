@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 639,
+      "next_id": 640,
       "links": [
         {
           "id": 1,
@@ -44070,6 +44070,16 @@
           "title": "Sales, Customer Service and Automotive Technical Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:16.787Z"
+        },
+        {
+          "id": 639,
+          "code": "0639",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/sales-engineer-field-and-online-sales-69ea4cfd",
+          "url_hash": "27ced481c4081e83376e61edb059cab38349bb128cf2628dbaa8b53368a59835",
+          "title": "Sales Engineer (Field and Online Sales)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:16.946Z"
         }
       ]
     }
