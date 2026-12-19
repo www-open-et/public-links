@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6035,
+      "next_id": 6036,
       "links": [
         {
           "id": 1,
@@ -98030,6 +98030,16 @@
           "title": "Suzuki APV Minibus 2024 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:21.118Z"
+        },
+        {
+          "id": 6035,
+          "code": "6035",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/buses/toyota-hiace-2008-white-ikMV8RzaNLhlDXFsWoStPwKM.html",
+          "url_hash": "8b378aab97bd7dc38d311dec433ba8d6ce1dbed806a55482f5d59ae2590a1fab",
+          "title": "Toyota HiAce 2008 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:21.512Z"
         }
       ]
     }
