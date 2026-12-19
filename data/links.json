@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3168,
+      "next_id": 3169,
       "links": [
         {
           "id": 1,
@@ -69360,6 +69360,16 @@
           "title": "Sanitary Forman/ Plumber",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:57.013Z"
+        },
+        {
+          "id": 3168,
+          "code": "3168",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xm9Z6jcTdY-pump-test-technician",
+          "url_hash": "272d7ff051cbde07fe41e659d8277a53ceff9633fd4519a7604af8234da064ff",
+          "title": "Pump Test Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:57.334Z"
         }
       ]
     }
