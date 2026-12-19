@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6427,
+      "next_id": 6428,
       "links": [
         {
           "id": 1,
@@ -101950,6 +101950,16 @@
           "title": "Clutch Cover Assy PRT No Fmccr003/Fm Bc003",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:11.754Z"
+        },
+        {
+          "id": 6427,
+          "code": "6427",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/car-parts-and-accessories/dirt-trap-prt-no-21-682-r8GAvfItVMYgBITRBzQtEImR.html",
+          "url_hash": "7a3f898f9e789deb7ebebbb63c460e47185e563b4026917feeaada4a49155de4",
+          "title": "Dirt Trap PRT No 21-682",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:12.282Z"
         }
       ]
     }
