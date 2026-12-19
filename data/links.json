@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4605,
+      "next_id": 4606,
       "links": [
         {
           "id": 1,
@@ -83730,6 +83730,16 @@
           "title": "Fireman Costome Clothes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:40.168Z"
+        },
+        {
+          "id": 4605,
+          "code": "4605",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-clothing/girls-cute-kitten-dress-mk-0565-49DdgbHgzAeZoa5HsU9dNuoW.html",
+          "url_hash": "5a0bb06d179e75d347445a661569750d075cde54fbd81547c405ea75278541f5",
+          "title": "Girls Cute Kitten Dress Mk- 0565",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:40.527Z"
         }
       ]
     }
