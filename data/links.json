@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3043,
+      "next_id": 3044,
       "links": [
         {
           "id": 1,
@@ -68110,6 +68110,16 @@
           "title": "Manager – Administration",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:22.106Z"
+        },
+        {
+          "id": 3043,
+          "code": "3043",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/v8UGIldBv2-senior-marketing-officer",
+          "url_hash": "1bbc6dc4cefff8f1e913fe25fd84ac035c0df876b5a90bf8f5840a2af15a9ecc",
+          "title": "Senior Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:22.397Z"
         }
       ]
     }
