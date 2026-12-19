@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3172,
+      "next_id": 3173,
       "links": [
         {
           "id": 1,
@@ -69400,6 +69400,16 @@
           "title": "Material Supply Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:58.133Z"
+        },
+        {
+          "id": 3172,
+          "code": "3172",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xsTM1tuOZQ-virtual-assistant-13k-70k-monthly-etb-addis-global-bpo-partners",
+          "url_hash": "364a054f66f149211502d5fd15d71e2f605eef8c422207c54c553a91904e132b",
+          "title": "Virtual Assistant - (13K-70K+ Monthly ETB) Addis Global BPO Partners",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:58.405Z"
         }
       ]
     }
