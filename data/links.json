@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6202,
+      "next_id": 6203,
       "links": [
         {
           "id": 1,
@@ -99700,6 +99700,16 @@
           "title": "Custom Neon Sign",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:32.037Z"
+        },
+        {
+          "id": 6202,
+          "code": "6202",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/stage-lighting-and-effects/led-lights-5-m-hxEgR09g7FTqtLyM3LiuUKyj.html",
+          "url_hash": "a7836618d5b262d44a824ec2f33811dd7428ff620da64c3517c733151fee436a",
+          "title": "Led Lights 5 M",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:32.420Z"
         }
       ]
     }
