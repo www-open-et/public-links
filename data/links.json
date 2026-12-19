@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2888,
+      "next_id": 2889,
       "links": [
         {
           "id": 1,
@@ -66560,6 +66560,16 @@
           "title": "Forklift Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:39.630Z"
+        },
+        {
+          "id": 2888,
+          "code": "2888",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/r3iy5HSDSv-electrician",
+          "url_hash": "018ac34d953c15a453fba96aef12663c9b9b5f48d97d97fbe8b6fd1522fcd596",
+          "title": "Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:39.885Z"
         }
       ]
     }
