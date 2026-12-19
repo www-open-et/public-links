@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1103,
+      "next_id": 1104,
       "links": [
         {
           "id": 1,
@@ -48710,6 +48710,16 @@
           "title": "Real Estate Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:43.359Z"
+        },
+        {
+          "id": 1103,
+          "code": "1103",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8zOlwmMSyB-tvet-trainer-for-marketing-and-sales-management",
+          "url_hash": "110bae2cbf2958b261d81e0dd8bfa0728d8fbb28b0e72b75bd904005711af64e",
+          "title": "TVET Trainer for: Marketing and Sales Management",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:43.543Z"
         }
       ]
     }
