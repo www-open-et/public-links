@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4260,
+      "next_id": 4261,
       "links": [
         {
           "id": 1,
@@ -80280,6 +80280,16 @@
           "title": "Yemen Honey in Arada",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:34.194Z"
+        },
+        {
+          "id": 4260,
+          "code": "4260",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/tablets/new-c-idea-cm8800-plus-1-tb-green-BKnLVvS0ijlNauvX9TRmQQcm.html",
+          "url_hash": "e3bf8b130fb43ba37f44c8bc449c4e956fa230f59b4f00bd113e53d564b02108",
+          "title": "New C idea CM8800 Plus 1 TB Green",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:34.612Z"
         }
       ]
     }
