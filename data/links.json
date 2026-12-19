@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 715,
+      "next_id": 716,
       "links": [
         {
           "id": 1,
@@ -44830,6 +44830,16 @@
           "title": "Women and Girls Adviser – British Embassy Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:30.425Z"
+        },
+        {
+          "id": 715,
+          "code": "0715",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/yasu-software-job-vacancy-2026-2-positions-2bfb30c9",
+          "url_hash": "23a23c0d2654b910885d31616786c212f8e2ab77764b0b72e642705f00a80a18",
+          "title": "Yasu Software Job Vacancy 2026 (2 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:30.585Z"
         }
       ]
     }
