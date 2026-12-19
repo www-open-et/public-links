@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3650,
+      "next_id": 3651,
       "links": [
         {
           "id": 1,
@@ -74180,6 +74180,16 @@
           "title": "Trash Box ( Garbage Bin)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:23.787Z"
+        },
+        {
+          "id": 3650,
+          "code": "3650",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/garden/trash-can-outdoor-trash-basket-ddMJbH5KZqAza38GFfe94rwF.html",
+          "url_hash": "7e2c7dcb2646d292609e998cfccdbec3afc624bcc819b0b95fa695fdd5fd0a45",
+          "title": "Trash Can Outdoor Trash Basket",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:24.065Z"
         }
       ]
     }
