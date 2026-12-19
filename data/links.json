@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4953,
+      "next_id": 4954,
       "links": [
         {
           "id": 1,
@@ -87210,6 +87210,16 @@
           "title": "JBL Live Beam 3 Earbuds - Anc Smart Case - New",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:48.210Z"
+        },
+        {
+          "id": 4953,
+          "code": "4953",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/jbl-live-beam-3-smart-case-wireless-earbuds-rUttO7WgMsqpJMi5q4iB5wyF.html",
+          "url_hash": "dfd9ab7a470b54ce38942e9e018a189b0f55e6b096c5a1b6ce8b6086aac6a94a",
+          "title": "JBL Live Beam 3 Smart Case Wireless Earbuds",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:48.578Z"
         }
       ]
     }
