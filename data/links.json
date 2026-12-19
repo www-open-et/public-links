@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3290,
+      "next_id": 3291,
       "links": [
         {
           "id": 1,
@@ -70580,6 +70580,16 @@
           "title": "Monitoring Evaluation, Accountability and Learning (MEAL) Supervisor.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:38.997Z"
+        },
+        {
+          "id": 3290,
+          "code": "3290",
+          "business": "yayehutmarket",
+          "url": "https://forms.cloud.microsoft/e/QM6bjyULpt",
+          "url_hash": "740bede795646f44c4d7520f51c29b7e65ef5a23d29b6776840d6350a62ad9eb",
+          "title": "PROTECTION ASSISTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:39.278Z"
         }
       ]
     }
