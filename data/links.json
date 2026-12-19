@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7049,
+      "next_id": 7050,
       "links": [
         {
           "id": 1,
@@ -108170,6 +108170,16 @@
           "title": "Furnished 2bdrm Condo in ቦሌ አራብሳ ኮንዶሚኒየም, Yeka for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:57.151Z"
+        },
+        {
+          "id": 7049,
+          "code": "7049",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/houses-apartments-for-sale/furnished-2bdrm-condo-in-tzedete-yaala-konedominiyame-yeka-for-sale-dKe98kZctzBxr4VxR0XaDmtg.html",
+          "url_hash": "bec7e625c2f1ff1e75b3ed1c929e6d89238aa4efcc39ad23e799de379dd27145",
+          "title": "Furnished 2bdrm Condo in ፅድት ያለ ኮንዶሚኒየም, Yeka for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:57.561Z"
         }
       ]
     }
