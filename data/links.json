@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3526,
+      "next_id": 3527,
       "links": [
         {
           "id": 1,
@@ -72940,6 +72940,16 @@
           "title": "Hiring: Tiktok Live Host (Full-Time/Part-Time)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:46.095Z"
+        },
+        {
+          "id": 3526,
+          "code": "3526",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/babies-and-kids-accessories/3-in1-baby-potty-training-wtzd93sRbOD2ti63SFp6JsHE.html",
+          "url_hash": "a87a2480f29e087ab2c2a0f9d9a5c494e71a807a2e75f9bcf9c1cde1457ef727",
+          "title": "3 In1 Baby Potty Training",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:46.361Z"
         }
       ]
     }
