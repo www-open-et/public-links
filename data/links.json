@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6244,
+      "next_id": 6245,
       "links": [
         {
           "id": 1,
@@ -100120,6 +100120,16 @@
           "title": "Ashe Auto Spare Parts (Suzuki Dzire Hood Lock)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:50.086Z"
+        },
+        {
+          "id": 6244,
+          "code": "6244",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/ashe-auto-spare-parts-suzuki-dzire-swift-air-bag-eZMwOWRutD990OgO9Crabgft.html",
+          "url_hash": "1e2c1520e4ee0fcab15acb465cc24f67b7d0fb650451031e22bab2e65a20706f",
+          "title": "Ashe Auto Spare Parts (Suzuki Dzire Swift Air Bag)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:50.484Z"
         }
       ]
     }
