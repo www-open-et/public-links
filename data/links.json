@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2612,
+      "next_id": 2613,
       "links": [
         {
           "id": 1,
@@ -63800,6 +63800,16 @@
           "title": "Business Development Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:26.820Z"
+        },
+        {
+          "id": 2612,
+          "code": "2612",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ko5JP64O2s-nursing-activity-manager-outreach-activities-korem-re-advertise",
+          "url_hash": "b95dcdc4f40064928cf351c5c4fac23a77042dd7a301559968181de7142bd6cc",
+          "title": "NURSING ACTIVITY MANAGER OUTREACH-KOREM",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:27.056Z"
         }
       ]
     }
