@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3281,
+      "next_id": 3282,
       "links": [
         {
           "id": 1,
@@ -70490,6 +70490,16 @@
           "title": "Cashier and Finance Clerk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:36.404Z"
+        },
+        {
+          "id": 3281,
+          "code": "3281",
+          "business": "yayehutmarket",
+          "url": "https://form.jotform.com/263364321319050",
+          "url_hash": "f9957a35d055139e2c6b7d4adec9da1c6881fb85c7569604bb420fc0841f3433",
+          "title": "Project Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:36.653Z"
         }
       ]
     }
