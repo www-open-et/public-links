@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 883,
+      "next_id": 884,
       "links": [
         {
           "id": 1,
@@ -46510,6 +46510,16 @@
           "title": "Senior Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:01.237Z"
+        },
+        {
+          "id": 883,
+          "code": "0883",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/41Dodi6FNZ-senior-bid-organizer",
+          "url_hash": "e8f579af7cf59a97028eb10d410558ce28ea0fd8394c3fdc7b23cddcc941ff85",
+          "title": "Senior Bid Organizer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:01.406Z"
         }
       ]
     }
