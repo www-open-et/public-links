@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4815,
+      "next_id": 4816,
       "links": [
         {
           "id": 1,
@@ -85830,6 +85830,16 @@
           "title": "AI Experts",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:56.189Z"
+        },
+        {
+          "id": 4815,
+          "code": "4815",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computing-and-it-cvs/any-computer-related-jNRVUDqMEYB7PaFOMX4EkLGm.html",
+          "url_hash": "cd5830e26bfdd952b88251e07c0204071bc94e5acb394dc8c2563f46e81ba023",
+          "title": "Any Computer Related",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:56.618Z"
         }
       ]
     }
