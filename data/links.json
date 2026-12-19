@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7513,
+      "next_id": 7514,
       "links": [
         {
           "id": 1,
@@ -112810,6 +112810,16 @@
           "title": "Multi-Sectoral Coordinator, District Level 1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:30.743Z"
+        },
+        {
+          "id": 7513,
+          "code": "7513",
+          "business": "yayehutmarket",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Afar-Ethiopia/Social-Worker_JR53667-1",
+          "url_hash": "e9ad67c87a4548a777d8213c154ce6f099967d497b15fe4ee6dd0e69d1cc81de",
+          "title": "Social Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:31.192Z"
         }
       ]
     }
