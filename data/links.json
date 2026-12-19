@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7036,
+      "next_id": 7037,
       "links": [
         {
           "id": 1,
@@ -108040,6 +108040,16 @@
           "title": "የአየር ማቀዝቀዣ Fan",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:50.471Z"
+        },
+        {
+          "id": 7036,
+          "code": "7036",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/hookah-and-vaporizers/vape-al-fakher-vape-wFgk8WAwyZkfhOixje6Vq1J7.html",
+          "url_hash": "6ce3cb276a75587d493a6f7bda46d08cda5d2623398914593d8dd45387a44461",
+          "title": "Vape Al Fakher Vape",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:50.907Z"
         }
       ]
     }
