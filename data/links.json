@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5001,
+      "next_id": 5002,
       "links": [
         {
           "id": 1,
@@ -87690,6 +87690,16 @@
           "title": "Lg 9kg Full Automatic Front-load Washing Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:06.654Z"
+        },
+        {
+          "id": 5001,
+          "code": "5001",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/home-appliances/lx-2820-ketak-heater-quartz-tube-2WgpL3QmxyNRryXoFaMM1Dkh.html",
+          "url_hash": "95c1c3134100ade0ab57b71e40d56146edad90e29993fd0802ebdf389e69f2b1",
+          "title": "Lx-2820 Ketak Heater Quartz Tube",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:07.089Z"
         }
       ]
     }
