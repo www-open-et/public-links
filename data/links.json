@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4917,
+      "next_id": 4918,
       "links": [
         {
           "id": 1,
@@ -86850,6 +86850,16 @@
           "title": "Minoxidil 5% Kirkand Topical Solution",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:34.834Z"
+        },
+        {
+          "id": 4917,
+          "code": "4917",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hair-beauty/minoxidil-5-kirkland-usa-and-israel-5-oil-cEyLSd0RFYzU9FmdJTDj6RZV.html",
+          "url_hash": "b23efdc3911cfb39f58b42c2a63050d34896f56fe8a21a89c4fe66218d42d0ea",
+          "title": "Minoxidil 5% Kirkland Usa and Israel 5% Oil",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:35.215Z"
         }
       ]
     }
