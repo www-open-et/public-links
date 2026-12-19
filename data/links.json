@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 108,
+      "next_id": 109,
       "links": [
         {
           "id": 1,
@@ -38760,6 +38760,16 @@
           "title": "Accountant- Treasury",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:47.524Z"
+        },
+        {
+          "id": 108,
+          "code": "0108",
+          "business": "yayehutmarket",
+          "url": "https://ccba.erecruit.co/candidateapp/Jobs/View/CCB261113-7",
+          "url_hash": "522013648c3b6e07e7eb89db0212133cb94addbdb9d41131b5e196ab8b93eba9",
+          "title": "Line Process Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:47.687Z"
         }
       ]
     }
