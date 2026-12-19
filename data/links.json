@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6466,
+      "next_id": 6467,
       "links": [
         {
           "id": 1,
@@ -102340,6 +102340,16 @@
           "title": "ክፍት የስራ ማስታወቂያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:29.018Z"
+        },
+        {
+          "id": 6466,
+          "code": "6466",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/construction-and-skilled-trade-cvs/building-elictrican-1vxWsA7D5GMzscwOsYLw6pAa.html",
+          "url_hash": "d106f95ac141151d0666e9d0769b68308c1662ba44875f312b1683c9b62f3832",
+          "title": "Building Elictrican",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:29.408Z"
         }
       ]
     }
