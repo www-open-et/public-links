@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2302,
+      "next_id": 2303,
       "links": [
         {
           "id": 1,
@@ -60700,6 +60700,16 @@
           "title": "Field Health & Nutrition Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:10.547Z"
+        },
+        {
+          "id": 2302,
+          "code": "2302",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/dZ24WTkgcI-fcsp-officer-livelihood-jinka",
+          "url_hash": "714076b78b502f63fd782c2d12b22f609d5144fa2e56086a44bd32df3717d79a",
+          "title": "FCSP Officer, Livelihood (Jinka)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:10.778Z"
         }
       ]
     }
