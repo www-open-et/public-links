@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5968,
+      "next_id": 5969,
       "links": [
         {
           "id": 1,
@@ -97360,6 +97360,16 @@
           "title": "Online Sales Person",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:53.028Z"
+        },
+        {
+          "id": 5968,
+          "code": "5968",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gamo/consulting-and-strategy-cvs/hotel-consultancy-service-zZzBtMmFkmjxnNyZWCitLjeJ.html",
+          "url_hash": "2c1efd80d39304ab420f3ae6cb1a5ec31501e69dfc8a5d80b35605863c4265fa",
+          "title": "Hotel Consultancy Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:53.393Z"
         }
       ]
     }
