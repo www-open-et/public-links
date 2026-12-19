@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 643,
+      "next_id": 644,
       "links": [
         {
           "id": 1,
@@ -44110,6 +44110,16 @@
           "title": "Sales, Human Resources, Coffee Export and Administrative Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:17.450Z"
+        },
+        {
+          "id": 643,
+          "code": "0643",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/sales-manager-ethiopia-757369c4",
+          "url_hash": "48b37bd7120b893af0cd00c51e96cf72aa701fff6def0d97d454fdc8a5fb65a5",
+          "title": "Sales Manager - Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:17.651Z"
         }
       ]
     }
