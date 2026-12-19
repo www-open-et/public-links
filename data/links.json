@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5785,
+      "next_id": 5786,
       "links": [
         {
           "id": 1,
@@ -95530,6 +95530,16 @@
           "title": "Shilajit 255mg Per Capsule",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:29.067Z"
+        },
+        {
+          "id": 5785,
+          "code": "5785",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/spirulina-500-mg-100-tablets-x2WprQyrBlmCrUVkay4r6wuA.html",
+          "url_hash": "b0cf0584e5e20b08d2e06fadcf51aacd0eb1e5129267717eb15157da098afaec",
+          "title": "Spirulina 500 Mg , 100 Tablets",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:29.487Z"
         }
       ]
     }
