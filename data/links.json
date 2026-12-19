@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6626,
+      "next_id": 6627,
       "links": [
         {
           "id": 1,
@@ -103940,6 +103940,16 @@
           "title": "Online Sales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:39.937Z"
+        },
+        {
+          "id": 6626,
+          "code": "6626",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/sales-and-telemarketing-cvs/sales-telemarketing-cv-aqezJm4Zx45em5anTDBKzA3f.html",
+          "url_hash": "8261be4c14152c17df71cf25ab5abd5e1b0591db95e321fb5918e0a6cf1cf3a9",
+          "title": "Sales Telemarketing CV",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:40.419Z"
         }
       ]
     }
