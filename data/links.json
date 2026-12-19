@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6682,
+      "next_id": 6683,
       "links": [
         {
           "id": 1,
@@ -104500,6 +104500,16 @@
           "title": "For Sell Please Concact Me",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:13.614Z"
+        },
+        {
+          "id": 6682,
+          "code": "6682",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/oromia-finfinne/houses-apartments-for-sale/8bdrm-house-in-shagare-siti-oromia-finfinne-for-sale-xq7EdoJBZrQnMo4rl7E8Zevm.html",
+          "url_hash": "e21ef4fd92278100af9342d09289d6cbb2e1215d1fcf34eb717b5ad501700dfe",
+          "title": "8bdrm House in ሸገር ሲቲ, Oromia-Finfinne for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:14.018Z"
         }
       ]
     }
