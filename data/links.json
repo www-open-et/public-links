@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5959,
+      "next_id": 5960,
       "links": [
         {
           "id": 1,
@@ -97270,6 +97270,16 @@
           "title": "ፈሳሽ ሳሙና, ሻምፖ, እና ኮንድሽነር ማምረቻ ማሽን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:49.300Z"
+        },
+        {
+          "id": 5959,
+          "code": "5959",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/east-hararghe/child-care-and-education-services/professional-economist-teaching-economics-secondary-school-hmIk4or4UsESPXpWwF7VWgkF.html",
+          "url_hash": "68a62d1a348e12bdb5d9903cbf3ceb530e22293fd736b38e16ed99ca9b0325cf",
+          "title": "Professional Economist Teaching Economics - Secondary School",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:49.681Z"
         }
       ]
     }
