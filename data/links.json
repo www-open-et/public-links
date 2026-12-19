@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3580,
+      "next_id": 3581,
       "links": [
         {
           "id": 1,
@@ -73480,6 +73480,16 @@
           "title": "Mamas Papas 3 Pieces Jumpsuit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:02.307Z"
+        },
+        {
+          "id": 3580,
+          "code": "3580",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-clothing/masmes-papes-wozWMePCwCWVURecQnWmPshZ.html",
+          "url_hash": "e51e6c1a27d669bc98181e30568cce5b9adb7f1b53dcf1efc479771a4dbfbfc6",
+          "title": "Masmes Papes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:02.593Z"
         }
       ]
     }
