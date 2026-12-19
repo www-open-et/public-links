@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5795,
+      "next_id": 5796,
       "links": [
         {
           "id": 1,
@@ -95630,6 +95630,16 @@
           "title": "New Apple iPad Pro 256 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:33.594Z"
+        },
+        {
+          "id": 5795,
+          "code": "5795",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-apple-ipad-pro-32-gb-cpZttoBSnxqFJpoouhcNe7YH.html",
+          "url_hash": "4bc693e1e7a04196ff87672b279bf81face382e2332404149867ab3281abbfc5",
+          "title": "New Apple iPad Pro 32 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:33.983Z"
         }
       ]
     }
