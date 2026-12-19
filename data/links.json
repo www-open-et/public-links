@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6700,
+      "next_id": 6701,
       "links": [
         {
           "id": 1,
@@ -104680,6 +104680,16 @@
           "title": "On Line Sales",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:21.388Z"
+        },
+        {
+          "id": 6700,
+          "code": "6700",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/west-arsi/home-appliances/air-condition-zRXfNXEddObrVbRbIVYrfe6K.html",
+          "url_hash": "1f864aaef310e32b05faed5a861f44b8067536ec6e52d9c34f29886738017a64",
+          "title": "Air Condition",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:21.771Z"
         }
       ]
     }
