@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 728,
+      "next_id": 729,
       "links": [
         {
           "id": 1,
@@ -44960,6 +44960,16 @@
           "title": "Data Quality Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:32.855Z"
+        },
+        {
+          "id": 728,
+          "code": "0728",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/companies/amg-steel-factory/jobs",
+          "url_hash": "2dcee8f71131f4ce7118d0fed0e93f3743da07e1c76cbceb0fb184254ba3a979",
+          "title": "AMG Holdings Job Vacancies – 13 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:33.022Z"
         }
       ]
     }
