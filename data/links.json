@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3347,
+      "next_id": 3348,
       "links": [
         {
           "id": 1,
@@ -71150,6 +71150,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:54.777Z"
+        },
+        {
+          "id": 3347,
+          "code": "3347",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/JM6J8tXkMFXS6J8HA",
+          "url_hash": "001c3d85c129d9bde019349f34e47037322b7d6506d022470c8b3887e407c610",
+          "title": "Senior Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:55.056Z"
         }
       ]
     }
