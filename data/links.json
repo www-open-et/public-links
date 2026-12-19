@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4005,
+      "next_id": 4006,
       "links": [
         {
           "id": 1,
@@ -77730,6 +77730,16 @@
           "title": "ባለ 10 ቶን ሀይድሮሊክ ፑለር (10t Hydraulic Gear Puller)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:11.480Z"
+        },
+        {
+          "id": 4005,
+          "code": "4005",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/car-parts-and-accessories/battery-for-car-wa4m3M8Kl603HuhRZbcuX3Cf.html",
+          "url_hash": "d70c594ad48f274d1d9503ff99845f6f5c4cd5adf50ae6351452b12d0c037e33",
+          "title": "Battery For Car",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:11.806Z"
         }
       ]
     }
