@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6111,
+      "next_id": 6112,
       "links": [
         {
           "id": 1,
@@ -98790,6 +98790,16 @@
           "title": "Bebi Scooter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:53.553Z"
+        },
+        {
+          "id": 6111,
+          "code": "6111",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/printing-equipment/a4-laminator-8jxmoy5xmIwSzyYQuQ2sBBn2.html",
+          "url_hash": "0505523796f9bf7fe0b33db98e6a77ac2753af9e53e16df708c8f82d2867a199",
+          "title": "A4 Laminator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:53.932Z"
         }
       ]
     }
