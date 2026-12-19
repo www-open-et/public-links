@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5770,
+      "next_id": 5771,
       "links": [
         {
           "id": 1,
@@ -95380,6 +95380,16 @@
           "title": "L-Theanine , 200mg , 120 Capsules",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:22.558Z"
+        },
+        {
+          "id": 5770,
+          "code": "5770",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/magnesium-glycinate-350mg-240-capsules-tCgn1fw5bqBNMx1tPGVt8qUX.html",
+          "url_hash": "553bc2e2ecbc9694c3b469c58508bc1ae1fd77e4fd852557a06bae1785c3cf6b",
+          "title": "Magnesium Glycinate 350mg , 240 Capsules",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:22.961Z"
         }
       ]
     }
