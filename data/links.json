@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4636,
+      "next_id": 4637,
       "links": [
         {
           "id": 1,
@@ -84040,6 +84040,16 @@
           "title": "Duolingo English Certification Exam Registration Setup",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:51.469Z"
+        },
+        {
+          "id": 4636,
+          "code": "4636",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/classes-and-courses/english-teacher-imKWnZJxns6Rlk28AmQ9N2Er.html",
+          "url_hash": "e70c2e4a8ba15e025bed06dd02247fd6e8aba4d5c364bf630ffc6e97b770dda0",
+          "title": "English Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:51.856Z"
         }
       ]
     }
