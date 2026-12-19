@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3246,
+      "next_id": 3247,
       "links": [
         {
           "id": 1,
@@ -70140,6 +70140,16 @@
           "title": "Senior Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:25.319Z"
+        },
+        {
+          "id": 3246,
+          "code": "3246",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/zXL5mtwwj6-senior-fleet-officer",
+          "url_hash": "4eac1e05ec2be8753198daf74be84d93fdc71b44b84da92b105f0fb980fa7804",
+          "title": "Fleet Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:25.784Z"
         }
       ]
     }
