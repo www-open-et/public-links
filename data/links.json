@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4185,
+      "next_id": 4186,
       "links": [
         {
           "id": 1,
@@ -79530,6 +79530,16 @@
           "title": "የሻወር ማሞቅያ Shower Heater Sterling",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:09.218Z"
+        },
+        {
+          "id": 4185,
+          "code": "4185",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-equipments/30-kva-generator-jeeneeraatare-tBGcDQ3tK2zWh1A7FF0SOM3E.html",
+          "url_hash": "45b9523c4ff9796a6fa5eede8252f6a3a709c7c25b46f6942b2a99170d0012e7",
+          "title": "30 Kva Generator ጄኔራተር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:09.530Z"
         }
       ]
     }
