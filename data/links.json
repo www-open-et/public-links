@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5112,
+      "next_id": 5113,
       "links": [
         {
           "id": 1,
@@ -88800,6 +88800,16 @@
           "title": "Tigray Map Necklace",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:58.551Z"
+        },
+        {
+          "id": 5112,
+          "code": "5112",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/jewellery-and-watches/tigris-jwellery-set-cq32ARbkx7FYuW7q3bINPh1D.html",
+          "url_hash": "e916847c16ef1b9bb2b0b67449f92a3c2368971f1e345053075434b45809c6b6",
+          "title": "Tigris Jwellery Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:58.927Z"
         }
       ]
     }
