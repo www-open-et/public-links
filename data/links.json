@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 566,
+      "next_id": 567,
       "links": [
         {
           "id": 1,
@@ -43340,6 +43340,16 @@
           "title": "Occupational Therapy Internship",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:04.610Z"
+        },
+        {
+          "id": 566,
+          "code": "0566",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/office-administrator-fd3b4e53",
+          "url_hash": "362984d48dcbff0fce216405171d72d7280632972e181caf9aa33aaa0d486c39",
+          "title": "Office Administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:04.786Z"
         }
       ]
     }
