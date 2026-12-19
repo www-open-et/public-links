@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1350,
+      "next_id": 1351,
       "links": [
         {
           "id": 1,
@@ -51180,6 +51180,16 @@
           "title": "Fixed Asset & Equity Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:32.277Z"
+        },
+        {
+          "id": 1350,
+          "code": "1350",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/FJWjGBZtKn-deputy-general-manager",
+          "url_hash": "016d7bdccc81c610b039fd521253d5be355e0e43a113b2de67283006f6ca6d5b",
+          "title": "Deputy General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:32.548Z"
         }
       ]
     }
