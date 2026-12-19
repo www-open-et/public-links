@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2353,
+      "next_id": 2354,
       "links": [
         {
           "id": 1,
@@ -61210,6 +61210,16 @@
           "title": "Manager, construction, Property & Maintenance Management",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:23.325Z"
+        },
+        {
+          "id": 2353,
+          "code": "2353",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/eng1f0zXPU-human-resource-manager",
+          "url_hash": "cddd0f1e25ab89e039d529a75b79c488c3a122bf9245e788a640023b7136e815",
+          "title": "Human Resource Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:23.566Z"
         }
       ]
     }
