@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3034,
+      "next_id": 3035,
       "links": [
         {
           "id": 1,
@@ -68020,6 +68020,16 @@
           "title": "Junior IT Support",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:19.625Z"
+        },
+        {
+          "id": 3034,
+          "code": "3034",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ufeuckxvEG-management-and-administration-officer",
+          "url_hash": "eecf84f7390007d0eb1431071f53b68228ca7fd5ca598dc4c8a9da7d4bf813df",
+          "title": "Management and Administration Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:19.905Z"
         }
       ]
     }
