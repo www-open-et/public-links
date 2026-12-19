@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6191,
+      "next_id": 6192,
       "links": [
         {
           "id": 1,
@@ -99590,6 +99590,16 @@
           "title": "ማንኛውም አይነት ስልክ እንገዛለን ደውሉ at Bilu_ye_umi",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:27.237Z"
+        },
+        {
+          "id": 6191,
+          "code": "6191",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/sales-and-telemarketing-cvs/sales-and-telemarketing-z0FMKKnDXpfkXBj1XX69SbmZ.html",
+          "url_hash": "3f72b3e5daf48c8ae2006662750e6f1bfafb0938052a84a9107bc506c4dbb8f9",
+          "title": "Sales and Telemarketing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:27.714Z"
         }
       ]
     }
