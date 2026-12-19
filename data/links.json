@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1061,
+      "next_id": 1062,
       "links": [
         {
           "id": 1,
@@ -48290,6 +48290,16 @@
           "title": "Clinical Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:35.326Z"
+        },
+        {
+          "id": 1061,
+          "code": "1061",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7xLksRLOie-head-of-finance-strategic-financial-management",
+          "url_hash": "2fde4b45c165d80045431850210fe74e81e10ecb3d4baaab061efd7c05f57e6a",
+          "title": "HEAD OF FINANCE & STRATEGIC FINANCIAL MANAGEMENT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:35.502Z"
         }
       ]
     }
