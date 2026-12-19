@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4717,
+      "next_id": 4718,
       "links": [
         {
           "id": 1,
@@ -84850,6 +84850,16 @@
           "title": "School Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:20.168Z"
+        },
+        {
+          "id": 4717,
+          "code": "4717",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/small-office-for-rent-1Atj832zXVW73bDZwemkpPQr.html",
+          "url_hash": "b641bed8418de1eb9af02b2d6efa26e77712ebdab42be44f56f489ea61127c2e",
+          "title": "Small Office for Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:20.547Z"
         }
       ]
     }
