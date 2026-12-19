@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3510,
+      "next_id": 3511,
       "links": [
         {
           "id": 1,
@@ -72780,6 +72780,16 @@
           "title": "Electric Instalation Home Building",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:41.492Z"
+        },
+        {
+          "id": 3510,
+          "code": "3510",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/adama/driver-cvs/partime-driver-ciMcYmiQ30LJBOef37TbVLkW.html",
+          "url_hash": "2d89e02fbd2027b84e196256d8256590708cf6f4f71d58ba713970cdbd2c600d",
+          "title": "Partime Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:41.767Z"
         }
       ]
     }
