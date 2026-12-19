@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 559,
+      "next_id": 560,
       "links": [
         {
           "id": 1,
@@ -43270,6 +43270,16 @@
           "title": "Natural Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:03.438Z"
+        },
+        {
+          "id": 559,
+          "code": "0559",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/new-life-training-and-event-center-150-job-vacancies-in-hawassa-2026-a06ae0cb",
+          "url_hash": "641f3ccb63e761cba5a8705185fdff9dae772e11b87df9416eb67d86a68eb5d3",
+          "title": "New Life Training and Event Center – 150+ Job Vacancies in Hawassa | 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:03.604Z"
         }
       ]
     }
