@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3781,
+      "next_id": 3782,
       "links": [
         {
           "id": 1,
@@ -75490,6 +75490,16 @@
           "title": "Campus Adidas",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:03.799Z"
+        },
+        {
+          "id": 3781,
+          "code": "3781",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/shoes/crocs-shoes-uRjR89tEEdxqAXavANAmkRQ9.html",
+          "url_hash": "0d8a0efcea56e82dc85d3e27308bd7279596a1fe72f0c450457288335c9f9814",
+          "title": "Crocs Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:04.103Z"
         }
       ]
     }
