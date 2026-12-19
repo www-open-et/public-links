@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5332,
+      "next_id": 5333,
       "links": [
         {
           "id": 1,
@@ -91000,6 +91000,16 @@
           "title": "ቦሌ ቡልቡላ ባለ 2መኝታ 105ካሬ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:23.707Z"
+        },
+        {
+          "id": 5332,
+          "code": "5332",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/bolee-bulebulaa-bakaaree-90shi-bere-knVzrOnkDUs3zuG4vNJE7rqv.html",
+          "url_hash": "29654295380bfb24ca253187276847cfb7dfebedcefb99db2c2dbcde75f9d9f5",
+          "title": "ቦሌ ቡልቡላ በካሬ 90ሺ ብር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:24.062Z"
         }
       ]
     }
