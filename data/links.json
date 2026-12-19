@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4278,
+      "next_id": 4279,
       "links": [
         {
           "id": 1,
@@ -80460,6 +80460,16 @@
           "title": "Teaching Children's Up to 1_8",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:40.209Z"
+        },
+        {
+          "id": 4278,
+          "code": "4278",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bahir-dar/power-equipments/30kw-solar-panel-invertor-and-lithium-ion-batteries-5oH5fWyWAWYjsTP8b8d0Ac0U.html",
+          "url_hash": "9baea2908ea2b8cc1693164f354be84645c2c5b2fb1b6bd34a65d5541347a925",
+          "title": "30kw Solar Panel Invertor and Lithium Ion Batteries",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:40.565Z"
         }
       ]
     }
