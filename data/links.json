@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2015,
+      "next_id": 2016,
       "links": [
         {
           "id": 1,
@@ -57830,6 +57830,16 @@
           "title": "Senior Welder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:00.099Z"
+        },
+        {
+          "id": 2015,
+          "code": "2015",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/WgOcoy9Nkn-associate-transaction-and-finance-advisor",
+          "url_hash": "a476e2f31c0c0b31e4d96e12f32a12d5cdbb6b9c529a9d2ec8427c99192d5ea6",
+          "title": "Associate – Transaction and Finance Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:00.328Z"
         }
       ]
     }
