@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6052,
+      "next_id": 6053,
       "links": [
         {
           "id": 1,
@@ -98200,6 +98200,16 @@
           "title": "The Quiet and Productive Coworking Space Designed for Productivity,",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:28.520Z"
+        },
+        {
+          "id": 6052,
+          "code": "6052",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/consulting-and-strategy-cvs/abiy-agricultural-business-consultation-plc-Ct9BtKmDp29hB9qdWwuflO3H.html",
+          "url_hash": "63fe25b055f5819bb3ebefb7ec4d72163479413815d1d72ce9164afcb8f6fb21",
+          "title": "Abiy Agricultural Business Consultation PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:28.914Z"
         }
       ]
     }
