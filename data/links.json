@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1765,
+      "next_id": 1766,
       "links": [
         {
           "id": 1,
@@ -55330,6 +55330,16 @@
           "title": "Loader Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:05.121Z"
+        },
+        {
+          "id": 1765,
+          "code": "1765",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/PzM6WLAbG6-hr-administration-head",
+          "url_hash": "f5a340e36d06c7b2189626bd4853167a31e7a6806cc59229140735ef808b0cab",
+          "title": "HR & Administration Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:05.356Z"
         }
       ]
     }
