@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5173,
+      "next_id": 5174,
       "links": [
         {
           "id": 1,
@@ -89410,6 +89410,16 @@
           "title": "Land for Sale Bulbula , 500 Kare 37milion",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:22.263Z"
+        },
+        {
+          "id": 5173,
+          "code": "5173",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/land-for-sale-cCiYPje5cY01ZVx8dXuAflC9.html",
+          "url_hash": "3c89169924ac05677183fdd553f0809f7754d5217277c95c180b1604643aad92",
+          "title": "Land for Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:22.671Z"
         }
       ]
     }
