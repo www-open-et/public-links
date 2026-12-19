@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1244,
+      "next_id": 1245,
       "links": [
         {
           "id": 1,
@@ -50120,6 +50120,16 @@
           "title": "Senior Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:11.044Z"
+        },
+        {
+          "id": 1244,
+          "code": "1244",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/CNy3aoKTqH-mnave-industrial-plc-senior-sales-account-executive-sales-officer-animal-feed-premix",
+          "url_hash": "0936b43dd43517633ddd8a75651464e51b330287170d402bfb32560d63604156",
+          "title": "Mnave Industrial PLC | Senior Sales Account Executive | Sales Officer, Animal Feed Premix",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:11.223Z"
         }
       ]
     }
