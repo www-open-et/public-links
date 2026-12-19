@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4405,
+      "next_id": 4406,
       "links": [
         {
           "id": 1,
@@ -81730,6 +81730,16 @@
           "title": "Ysl Ladies Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:30.994Z"
+        },
+        {
+          "id": 4405,
+          "code": "4405",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/7-days-nail-treatment-yathefere-enekebekaabee-zayete-30ml-5gNwZtEaYUIxG6mEWXhXoZhw.html",
+          "url_hash": "d90532b4305dceffd65577e15dea2375f9ed9dc63668f3cc6ffe7beddba6b16f",
+          "title": "7 Days Nail Treatment – የጥፍር እንክብካቤ ዘይት 30ml",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:31.302Z"
         }
       ]
     }
