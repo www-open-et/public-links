@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6720,
+      "next_id": 6721,
       "links": [
         {
           "id": 1,
@@ -104880,6 +104880,16 @@
           "title": "Graphic Design Branding Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:30.234Z"
+        },
+        {
+          "id": 6720,
+          "code": "6720",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/advertising-and-marketing-cvs/product-sales-promoter-qbQqhxYnaFK4tOK7191QmFtH.html",
+          "url_hash": "d28cff0648677e29063830dc1b520728a8437ab7408771f41860c258aa69478a",
+          "title": "Product Sales Promoter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:30.695Z"
         }
       ]
     }
