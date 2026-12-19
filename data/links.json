@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7012,
+      "next_id": 7013,
       "links": [
         {
           "id": 1,
@@ -107800,6 +107800,16 @@
           "title": "13. M Bank Loan",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:40.022Z"
+        },
+        {
+          "id": 7012,
+          "code": "7012",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/heavy-equipments-machinery/develon-50-bank-loan-phmrgr28GzeaVqZ1weLk288N.html",
+          "url_hash": "14855aa5b1c91425d8fb5b25150007ce6f9f2bc4cad199774ec6f6c3a271ee17",
+          "title": "Develon. 50% Bank Loan",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:40.421Z"
         }
       ]
     }
