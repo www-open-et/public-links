@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4511,
+      "next_id": 4512,
       "links": [
         {
           "id": 1,
@@ -82790,6 +82790,16 @@
           "title": "BYD Yuan Up 2024 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:06.150Z"
+        },
+        {
+          "id": 4511,
+          "code": "4511",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/byd-yuan-up-2025-bpOBWej3y7SUn4mP7wfoiZJY.html",
+          "url_hash": "4867b397e07b45e3ab15192875bf8450a2723d9c5a4f5864f1129531cf669a1f",
+          "title": "BYD Yuan Up 2025",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:06.443Z"
         }
       ]
     }
