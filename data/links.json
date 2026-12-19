@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4550,
+      "next_id": 4551,
       "links": [
         {
           "id": 1,
@@ -83180,6 +83180,16 @@
           "title": "Toyota RAV4 2023",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:19.261Z"
+        },
+        {
+          "id": 4550,
+          "code": "4550",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-vitz-2004-silver-32ItGPU3pezzXJLJ2ANvjoJa.html",
+          "url_hash": "eb801958beae8572d484ee504b7efda9c31522361b8ad0e5968c76478bf22488",
+          "title": "Toyota Vitz 2004 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:19.668Z"
         }
       ]
     }
