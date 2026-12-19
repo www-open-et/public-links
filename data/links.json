@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7269,
+      "next_id": 7270,
       "links": [
         {
           "id": 1,
@@ -110370,6 +110370,16 @@
           "title": "Tutor From KG to Grade 7",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:35.000Z"
+        },
+        {
+          "id": 7269,
+          "code": "7269",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/teaching-cvs/tutoring-services-pHMqHOtfiipbgUlopyZDc3As.html",
+          "url_hash": "f5cfeffc9676f9887dd252649b767880092dcabef7b3126676df293e6ee979b2",
+          "title": "Tutoring Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:35.452Z"
         }
       ]
     }
