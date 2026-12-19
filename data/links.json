@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4661,
+      "next_id": 4662,
       "links": [
         {
           "id": 1,
@@ -84290,6 +84290,16 @@
           "title": "Black 5set Pyjama and Sleepwear for Womens",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:00.587Z"
+        },
+        {
+          "id": 4661,
+          "code": "4661",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/black-neoprene-waist-trainer-vest-with-a-zipper-closure-yWOY7PQwHgnB6RsGMv2irU7k.html",
+          "url_hash": "a21478edca4b83e5a78f8d82e72dac84341db0625a79b97a957d5de82722372f",
+          "title": "Black Neoprene Waist Trainer Vest With A Zipper Closure.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:00.916Z"
         }
       ]
     }
