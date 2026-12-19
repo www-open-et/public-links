@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 980,
+      "next_id": 981,
       "links": [
         {
           "id": 1,
@@ -47480,6 +47480,16 @@
           "title": "System and Cloud Presales Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:19.820Z"
+        },
+        {
+          "id": 980,
+          "code": "0980",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/6KSeu4bwe3-project-administrative-assistant",
+          "url_hash": "21c9dfe552c78e24566b2197307fdb052cce546182e33197edf7a9429784a67c",
+          "title": "Project Administrative Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:20.033Z"
         }
       ]
     }
