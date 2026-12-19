@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7047,
+      "next_id": 7048,
       "links": [
         {
           "id": 1,
@@ -108150,6 +108150,16 @@
           "title": "3bdrm Apartment in ኤዲ ራልእስቴት, Yeka for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:56.303Z"
+        },
+        {
+          "id": 7047,
+          "code": "7047",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/houses-apartments-for-sale/8bdrm-villa-in-yagele-yeka-for-sale-vV1P5bE77aNOguJ7GG6gRCrm.html",
+          "url_hash": "2fb0037cfa58c9e94a086c7ccd1c3e1d2fdba57233ee85ecc4dfa2ad6e21eee4",
+          "title": "8bdrm Villa in የግል, Yeka for Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:56.757Z"
         }
       ]
     }
