@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1583,
+      "next_id": 1584,
       "links": [
         {
           "id": 1,
@@ -53510,6 +53510,16 @@
           "title": "RMNCH Officer-Oromia, Contract",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:26.297Z"
+        },
+        {
+          "id": 1583,
+          "code": "1583",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/KwkCKALPmu-it-help-desk",
+          "url_hash": "c0151d2376082cbcfeb448c49b767f707e48b52f5421e89d390e4313f35a120c",
+          "title": "IT Help Desk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:26.517Z"
         }
       ]
     }
