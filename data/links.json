@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6079,
+      "next_id": 6080,
       "links": [
         {
           "id": 1,
@@ -98470,6 +98470,16 @@
           "title": "This Is A Delisoga (Qing Ping Guo) 7-piece Glass Water Set.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:40.105Z"
+        },
+        {
+          "id": 6079,
+          "code": "6079",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/kitchen-and-dining/tumbler-bottle-for-car-zIv8DeLtIUoULhdqvywXTcbU.html",
+          "url_hash": "ecad37ed56372b232a72ed6c7f4578af749308357f702987bd9881080c4db1bf",
+          "title": "Tumbler Bottle for Car",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:40.493Z"
         }
       ]
     }
