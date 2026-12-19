@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7183,
+      "next_id": 7184,
       "links": [
         {
           "id": 1,
@@ -109510,6 +109510,16 @@
           "title": "Get Off Spray | በየቦታዉ እንዳይፀዳዱ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:56.182Z"
+        },
+        {
+          "id": 7183,
+          "code": "7183",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/photography-and-video-services/freelance-videographer-psmIj9tWRsiBzAZXa42F7nP2.html",
+          "url_hash": "f72ab36115f5e302aaa2480713381a94a0ef8d977f66d7033da4d03c2ade6410",
+          "title": "Freelance Videographer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:56.651Z"
         }
       ]
     }
