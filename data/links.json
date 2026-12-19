@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4523,
+      "next_id": 4524,
       "links": [
         {
           "id": 1,
@@ -82910,6 +82910,16 @@
           "title": "New Toyota Land Cruiser 2025 Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:10.090Z"
+        },
+        {
+          "id": 4523,
+          "code": "4523",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/new-toyota-rav4-trd-off-road-awd-2024-blue-oBU8OJCyCqCCzXdn2iVhEuar.html",
+          "url_hash": "9ecf199c62cbc39eaec481c3987b56d3acdc088b66cc4a234fd861ca85aa23c0",
+          "title": "New Toyota RAV4 TRD Off Road AWD 2024 Blue",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:10.402Z"
         }
       ]
     }
