@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3638,
+      "next_id": 3639,
       "links": [
         {
           "id": 1,
@@ -74060,6 +74060,16 @@
           "title": "Smart Collection",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:20.057Z"
+        },
+        {
+          "id": 3638,
+          "code": "3638",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/victory-man-gsGMngke49oduiC6hiMKLyeW.html",
+          "url_hash": "33d35b496b5ba34f3ad131d5eb8e9641e37c271f710c48e8aabf5c0ef7f66245",
+          "title": "Victory Man",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:20.338Z"
         }
       ]
     }
