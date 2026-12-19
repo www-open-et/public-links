@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3664,
+      "next_id": 3665,
       "links": [
         {
           "id": 1,
@@ -74320,6 +74320,16 @@
           "title": "Aux 18,000 Btu Ac – Strong Cooling, Low Power Super Quiet!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:28.101Z"
+        },
+        {
+          "id": 3664,
+          "code": "3664",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/home-appliances/avant-8kg-twin-tub-washing-machine-5WmgEuUaTgtgq7zp61GEVB9N.html",
+          "url_hash": "65f6b1e1e7e7af92a4c0c6a3ff3ce7e7ba2f212f34a6dfbd4d3691c5ddcdb248",
+          "title": "Avant 8kg Twin Tub Washing Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:28.408Z"
         }
       ]
     }
