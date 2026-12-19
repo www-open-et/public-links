@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5167,
+      "next_id": 5168,
       "links": [
         {
           "id": 1,
@@ -89350,6 +89350,16 @@
           "title": "ፈራሽ ቤት ያለው ቦታ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:19.999Z"
+        },
+        {
+          "id": 5167,
+          "code": "5167",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/figaa-asepaalete-daare-yamishathe-merethe-botaa-82PrDBZbSDDIZJbALblJXRvy.html",
+          "url_hash": "c034b3949e0f0ca887b46c0af318e06ce6e4886bda2ca0d8886262ca2a316d2f",
+          "title": "ፊጋ አስፓልት ዳር የሚሸጥ ምርጥ ቦታ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:20.350Z"
         }
       ]
     }
