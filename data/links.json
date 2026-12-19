@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 211,
+      "next_id": 212,
       "links": [
         {
           "id": 1,
@@ -39790,6 +39790,16 @@
           "title": "Planning and Control Tower Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:03.948Z"
+        },
+        {
+          "id": 211,
+          "code": "0211",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfuQbM_4mc_424_Y531dyCdGNuEgueS0Xm4xRQ-a_wRdTnI2w/viewform",
+          "url_hash": "cdde101bfb2aa9a1701d1c389744041254e8624e489ef69871da5f8c4d46cafa",
+          "title": "Laboratory technician/technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:04.079Z"
         }
       ]
     }
