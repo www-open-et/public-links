@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2228,
+      "next_id": 2229,
       "links": [
         {
           "id": 1,
@@ -59960,6 +59960,16 @@
           "title": "Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:52.779Z"
+        },
+        {
+          "id": 2228,
+          "code": "2228",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/btTiJShoy6-technical-sales-engineer",
+          "url_hash": "084ff4bca4ce1f66130c4e80f07c8f5ea131fadc789ba9afdc6e4d590dff6bcc",
+          "title": "Technical Sales Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:52.993Z"
         }
       ]
     }
