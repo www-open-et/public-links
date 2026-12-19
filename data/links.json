@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6062,
+      "next_id": 6063,
       "links": [
         {
           "id": 1,
@@ -98300,6 +98300,16 @@
           "title": "Flower And Ferrero Chocolate Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:32.599Z"
+        },
+        {
+          "id": 6062,
+          "code": "6062",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/heavy-equipments-machinery/cat-dozier-2014-svVzJtj6YdWu2F9mpdjX1oj5.html",
+          "url_hash": "940feb69515bfb2c7dd0034ef1761d5bfb308eab040367e7a47d40615889dfdf",
+          "title": "Cat Dozier 2014",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:32.980Z"
         }
       ]
     }
