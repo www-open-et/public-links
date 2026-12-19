@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 730,
+      "next_id": 731,
       "links": [
         {
           "id": 1,
@@ -44980,6 +44980,16 @@
           "title": "Archive Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:33.182Z"
+        },
+        {
+          "id": 730,
+          "code": "0730",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/companies/top-beverages-industries-trading/jobs",
+          "url_hash": "083abd30665f59673f0743af46ab187cb4ec8037691bbed36d906dcea6b5d93a",
+          "title": "Online Customs Duty-Free Request Application and Approval Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:33.345Z"
         }
       ]
     }
