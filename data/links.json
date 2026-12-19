@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 658,
+      "next_id": 659,
       "links": [
         {
           "id": 1,
@@ -44260,6 +44260,16 @@
           "title": "Senior Digital Health Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:20.179Z"
+        },
+        {
+          "id": 658,
+          "code": "0658",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/senior-field-assistant-5fdbe05f",
+          "url_hash": "a28b55c14186b0cc9b5073e10913cccb5af7e1fbbdb19cdfa0e964d019318707",
+          "title": "Senior Field Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:20.350Z"
         }
       ]
     }
