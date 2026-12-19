@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5323,
+      "next_id": 5324,
       "links": [
         {
           "id": 1,
@@ -90910,6 +90910,16 @@
           "title": "95% የተጠናቀቁ አፓርትመንት ቤቶችን በመሀል ካሳንችስ በ25% ቅድመ ክፍያ ብቻ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:20.136Z"
+        },
+        {
+          "id": 5323,
+          "code": "5323",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/asecakwaaye-sheyaacheg-4-terace-yamishathe-apaaretemanete-150kaaree-HOfzSxA289wZ0OUrxcWXgrk.html",
+          "url_hash": "ccbbe38b92d419f2403e21206607ad1b8457988c25dc031cf8979a6eb668116c",
+          "title": "አስቸኳይ ሽያጭg+4+Terace የሚሸጥ አፓርትመንት 150ካሬ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:20.503Z"
         }
       ]
     }
