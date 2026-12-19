@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4756,
+      "next_id": 4757,
       "links": [
         {
           "id": 1,
@@ -85240,6 +85240,16 @@
           "title": "Website Development",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:34.554Z"
+        },
+        {
+          "id": 4756,
+          "code": "4756",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computer-and-it-services/website-development-web-development-kTeJHQFfFzD3a5AtZhbvyajM.html",
+          "url_hash": "dac7a695c4a175a3614bef2ebefb747b36268fb93514d15e05936fd9bad9e8b1",
+          "title": "Website Development (Web Development)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:34.989Z"
         }
       ]
     }
