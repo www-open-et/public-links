@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3264,
+      "next_id": 3265,
       "links": [
         {
           "id": 1,
@@ -70320,6 +70320,16 @@
           "title": "Senior Research Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:31.716Z"
+        },
+        {
+          "id": 3264,
+          "code": "3264",
+          "business": "yayehutmarket",
+          "url": "https://ethiotalent.com/job/jobdetails/388",
+          "url_hash": "914448e22c761770edabdba5b774a551a8a67ec32f767e3e50d6c16e09f425a7",
+          "title": "Registration Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:31.970Z"
         }
       ]
     }
