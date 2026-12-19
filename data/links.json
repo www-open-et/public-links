@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5115,
+      "next_id": 5116,
       "links": [
         {
           "id": 1,
@@ -88830,6 +88830,16 @@
           "title": "ያሆ የስጦታ ጥቅል(Gift Package )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:59.708Z"
+        },
+        {
+          "id": 5115,
+          "code": "5115",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/jewellery-and-watches/yaho-birthday-gift-gift-64yJzDkmJBOwpabg6qezmXMz.html",
+          "url_hash": "2560e36936a96a8b6795d294b23f62e3da683d7983d158a1e3e070387d62a4a8",
+          "title": "Yaho Birthday Gift Gift",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:00.161Z"
         }
       ]
     }
