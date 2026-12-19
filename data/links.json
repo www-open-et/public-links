@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6504,
+      "next_id": 6505,
       "links": [
         {
           "id": 1,
@@ -102720,6 +102720,16 @@
           "title": "{30/70 Bank Option Available} Hyundai - 340l - Excavator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:46.024Z"
+        },
+        {
+          "id": 6504,
+          "code": "6504",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/heavy-equipments-machinery/caterpillar-329d-lme-crawler-excavator-for-rent-v1IPYBuoGfrYnk9urp9S3SfW.html",
+          "url_hash": "056ba11a5a6e88afbe4a4f42ea5527cdfa7847a68d5f9b3e614374a7160b73d6",
+          "title": "Caterpillar 329d Lme Crawler Excavator for Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:46.422Z"
         }
       ]
     }
