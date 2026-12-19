@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1554,
+      "next_id": 1555,
       "links": [
         {
           "id": 1,
@@ -53220,6 +53220,16 @@
           "title": "HR Administration Main Section Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:20.066Z"
+        },
+        {
+          "id": 1554,
+          "code": "1554",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/KGQEBO4Qgj-integrated-pest-management-ipm-scout-manager",
+          "url_hash": "2aacdd401f324c50796e536598273955eba7b5bca7e45ce4d423c1e9fb5cc20d",
+          "title": "Integrated Pest Management (IPM) scout manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:20.279Z"
         }
       ]
     }
