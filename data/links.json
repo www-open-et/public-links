@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2985,
+      "next_id": 2986,
       "links": [
         {
           "id": 1,
@@ -67530,6 +67530,16 @@
           "title": "Manager - Customer Support & Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:05.782Z"
+        },
+        {
+          "id": 2985,
+          "code": "2985",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/t7wT2gywwu-purchasing-manager",
+          "url_hash": "6d4d0489dae1d1a446d702560226a9b039b1474e35647a65ced4aa8ebe774f76",
+          "title": "Purchasing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:06.096Z"
         }
       ]
     }
