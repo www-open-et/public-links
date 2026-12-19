@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3483,
+      "next_id": 3484,
       "links": [
         {
           "id": 1,
@@ -72510,6 +72510,16 @@
           "title": "Human Rights Officer, Early warning & Risk Management",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:33.707Z"
+        },
+        {
+          "id": 3483,
+          "code": "3483",
+          "business": "yayehutmarket",
+          "url": "https://hrmis.holland-dairy.com/jobs/it-specialist-217",
+          "url_hash": "c76e293a61c3012c6ccde86ea7d4c11694ddabeeee24b5f54e519585f75fbfa8",
+          "title": "IT Support Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:34.037Z"
         }
       ]
     }
