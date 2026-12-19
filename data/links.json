@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4707,
+      "next_id": 4708,
       "links": [
         {
           "id": 1,
@@ -84750,6 +84750,16 @@
           "title": "ለክራይ የቀረበ መጋዘን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:16.602Z"
+        },
+        {
+          "id": 4707,
+          "code": "4707",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/lakeraaye-yaqaraba-nawu-4W2TOGEnIuH4rkjsWmZ4UmwC.html",
+          "url_hash": "39b544d71108b15153b7f2c251541b6573201134e83d125b4078097fab598e08",
+          "title": "ለክራይ የቀረበ ነዉ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:17.012Z"
         }
       ]
     }
