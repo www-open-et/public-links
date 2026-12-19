@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 460,
+      "next_id": 461,
       "links": [
         {
           "id": 1,
@@ -42280,6 +42280,16 @@
           "title": "Global Insurance Company Job Vacancies 2026 – 5 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:46.444Z"
+        },
+        {
+          "id": 460,
+          "code": "0460",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/global-marketing-sales-ai-run-team-d221188a",
+          "url_hash": "a44ec5933a672db6aac819d1dd03ee23bbe42a4ab6523dc1b77966e147fe573b",
+          "title": "Global Marketing & Sales (AI-run team)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:46.633Z"
         }
       ]
     }
