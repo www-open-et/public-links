@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7205,
+      "next_id": 7206,
       "links": [
         {
           "id": 1,
@@ -109730,6 +109730,16 @@
           "title": "Wizord 1electric Fence Alarm Sestem",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:05.888Z"
+        },
+        {
+          "id": 7205,
+          "code": "7205",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/sales-and-telemarketing-cvs/sales-agent-frf22aQoZb5IKdhEsERby4iN.html",
+          "url_hash": "b24e81a21107efce209939107644dbda5abafdc95435e9cddab0a092788c4b67",
+          "title": "Sales Agent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:06.248Z"
         }
       ]
     }
