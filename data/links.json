@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1745,
+      "next_id": 1746,
       "links": [
         {
           "id": 1,
@@ -55130,6 +55130,16 @@
           "title": "Portfolio Manager – WTC Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:00.783Z"
+        },
+        {
+          "id": 1745,
+          "code": "1745",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/PLlHuQacvd-strides-ethiopia-polio-surveillance-technical-consultant",
+          "url_hash": "2da48cb65e93fb9bf0fdc9075e54b710242d8ee481c04b782ccda458d5ce32dd",
+          "title": "STRIDES Ethiopia Polio Surveillance Technical Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:01.028Z"
         }
       ]
     }
