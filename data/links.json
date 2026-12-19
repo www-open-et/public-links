@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2083,
+      "next_id": 2084,
       "links": [
         {
           "id": 1,
@@ -58510,6 +58510,16 @@
           "title": "Monitoring & Evaluation officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:15.527Z"
+        },
+        {
+          "id": 2083,
+          "code": "2083",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/YPBKvxwuUw-procurement-reference-number-wviescm002527-invitation-to-bid-for-provision-of-endline-evaluation-for-resilience-increased-for-small-holder-farmers-in-ethiopia-rise-project",
+          "url_hash": "2ad372d2bb8291000609af2855a5669a261928724a3a828690bf5afc9314d050",
+          "title": "PROCUREMENT REFERENCE NUMBER: WVIE/SCM/0025/27 Invitation to Bid for Provision of endline evaluation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:15.770Z"
         }
       ]
     }
