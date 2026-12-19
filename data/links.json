@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6575,
+      "next_id": 6576,
       "links": [
         {
           "id": 1,
@@ -103430,6 +103430,16 @@
           "title": "።Gofa Mebrat Hyal",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:16.693Z"
+        },
+        {
+          "id": 6575,
+          "code": "6575",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/oral-care/original-marvis-whitening-with-delivery-BDTIGiLf2meK1acsdyarEES6.html",
+          "url_hash": "c95d3fc587a1f457890e9bcb1c2961ceaa4ec6c1ab001f9687fbabc417060190",
+          "title": "Original Marvis Whitening With Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:17.122Z"
         }
       ]
     }
