@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 150,
+      "next_id": 151,
       "links": [
         {
           "id": 1,
@@ -39180,6 +39180,16 @@
           "title": "Office Support Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:54.484Z"
+        },
+        {
+          "id": 150,
+          "code": "0150",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSciFwRmKugpFtTF-Hnbf5-jGyPeK_haro9N2P4yiCKdeg33kw/viewform?usp=header",
+          "url_hash": "313535b03e9335308850f867a3d81f1213f364096ddcafa4f2dfef1d1765256a",
+          "title": "Junior Operator (Hawassa)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:54.637Z"
         }
       ]
     }
