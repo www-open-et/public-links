@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2857,
+      "next_id": 2858,
       "links": [
         {
           "id": 1,
@@ -66250,6 +66250,16 @@
           "title": "Sewing Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:31.008Z"
+        },
+        {
+          "id": 2857,
+          "code": "2857",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qRLucOqyPH-tender-price-estimation-specialist",
+          "url_hash": "8895247959072124f69b74b60d7db37bd84ff5fcf68e6a94e8f0c4e02fe0c647",
+          "title": "Tender & Price Estimation Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:31.275Z"
         }
       ]
     }
