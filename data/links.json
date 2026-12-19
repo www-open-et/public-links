@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5154,
+      "next_id": 5155,
       "links": [
         {
           "id": 1,
@@ -89220,6 +89220,16 @@
           "title": "Westpoint 4 Door Frige",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:14.978Z"
+        },
+        {
+          "id": 5154,
+          "code": "5154",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/winning-star-electric-pressure-cooker-dG206KNGU9Up9wKyCoyJMmhD.html",
+          "url_hash": "1ea00087b099d80a0b9bd11a03b3aaafdaa06b7ccee5f01e82b6a014023ca9b7",
+          "title": "Winning Star Electric Pressure Cooker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:15.442Z"
         }
       ]
     }
