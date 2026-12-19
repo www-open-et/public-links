@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 508,
+      "next_id": 509,
       "links": [
         {
           "id": 1,
@@ -42760,6 +42760,16 @@
           "title": "Junior Data Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:54.633Z"
+        },
+        {
+          "id": 508,
+          "code": "0508",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/junior-it-officer-fresh-graduate-vacancy-in-ethiopia-2026-522ba331",
+          "url_hash": "54f9cb0b4390334db44bfee15bab020ba7e04fa86f1a03d6b6501c37f3825abb",
+          "title": "Junior IT Officer – Fresh Graduate Vacancy in Ethiopia 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:54.799Z"
         }
       ]
     }
