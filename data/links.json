@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6325,
+      "next_id": 6326,
       "links": [
         {
           "id": 1,
@@ -100930,6 +100930,16 @@
           "title": "Maternity Pillow (ደንገል)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:25.272Z"
+        },
+        {
+          "id": 6325,
+          "code": "6325",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/meals-and-drinks/womens-gift-box-vBq1IRGlrHEvDJaTvWEJyON.html",
+          "url_hash": "76e036f598ac248b541fbf74d0882232bf4b21e1fdabc5b3f0f0193e48d2911a",
+          "title": "Women's Gift 🎁 Box",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:25.779Z"
         }
       ]
     }
