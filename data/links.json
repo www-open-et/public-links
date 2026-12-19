@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5517,
+      "next_id": 5518,
       "links": [
         {
           "id": 1,
@@ -92850,6 +92850,16 @@
           "title": "Matt Banner Beautiful",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:37.623Z"
+        },
+        {
+          "id": 5517,
+          "code": "5517",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/printing-services/printing-high-quality-fUo8NJVK2cZ1oIMncZqLq7YO.html",
+          "url_hash": "e6d5bc611e1ea83b46277d63400628af7379dbe3a88851978a12e872dcb0995c",
+          "title": "Printing High Quality",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:38.016Z"
         }
       ]
     }
