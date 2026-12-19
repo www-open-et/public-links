@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 886,
+      "next_id": 887,
       "links": [
         {
           "id": 1,
@@ -46540,6 +46540,16 @@
           "title": "Pick-up Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:01.732Z"
+        },
+        {
+          "id": 886,
+          "code": "0886",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/44GesqMJzu-reintegration-officer",
+          "url_hash": "61e24362c1aac631706b8a5024ce05ab459c17d7a05951f37e2fa000d5655879",
+          "title": "REINTEGRATION OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:01.908Z"
         }
       ]
     }
