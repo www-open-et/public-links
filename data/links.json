@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2824,
+      "next_id": 2825,
       "links": [
         {
           "id": 1,
@@ -65920,6 +65920,16 @@
           "title": "OPEN BID: Moterbike (Injection)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:21.279Z"
+        },
+        {
+          "id": 2824,
+          "code": "2824",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/pjZO1jZZAd-school-teacher",
+          "url_hash": "d51f46003a30645cadd416df5c0c648cb6127172be0f7f8e9c6e628e384138de",
+          "title": "School Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:21.553Z"
         }
       ]
     }
