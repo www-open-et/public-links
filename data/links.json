@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5354,
+      "next_id": 5355,
       "links": [
         {
           "id": 1,
@@ -91220,6 +91220,16 @@
           "title": "ዋና አስፓልት ላይ ለቢዝነስ የሚሆን 250 ካሬ G+2 ህንፃ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:32.272Z"
+        },
+        {
+          "id": 5354,
+          "code": "5354",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/welo-sefer-per-square-meter-115-2NXqHDvAVaMyxfIzZUUDI6Ow.html",
+          "url_hash": "7c90e5d1f145fa51f93408bb92844dd7d1e2fff4df6975c27855254a319f39ee",
+          "title": "Welo Sefer Per Square Meter 115",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:32.710Z"
         }
       ]
     }
