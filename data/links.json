@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 78,
+      "next_id": 79,
       "links": [
         {
           "id": 1,
@@ -38460,6 +38460,16 @@
           "title": "IT Infrastructure & Cyber Security Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:42.945Z"
+        },
+        {
+          "id": 78,
+          "code": "0078",
+          "business": "yayehutmarket",
+          "url": "https://careers-sos-kd.icims.com/jobs/2830/fcsp-officer%2c-child-protection-%28jinka%29/jobb?mode=view",
+          "url_hash": "259cd791ed42e739d72bad77dccaa4c47d7c74032c9d28c64c61b4b74aa67725",
+          "title": "FCSP Officer, Child Protection (Jinka)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:43.084Z"
         }
       ]
     }
