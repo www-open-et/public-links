@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3938,
+      "next_id": 3939,
       "links": [
         {
           "id": 1,
@@ -77060,6 +77060,16 @@
           "title": "Solar Energy",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:51.182Z"
+        },
+        {
+          "id": 3938,
+          "code": "3938",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/power-tools/hot-air-gun-yapelaasetike-maashagiyaa-8W3fpjSSRnmlpQn88pI3zQYI.html",
+          "url_hash": "f2a95f8b92d8f320660e5d196dbd5890cc27fac6afc88e623413666af50d5bfa",
+          "title": "Hot Air Gun የፕላስቲክ ማሸጊያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:51.541Z"
         }
       ]
     }
