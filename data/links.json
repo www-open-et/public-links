@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1906,
+      "next_id": 1907,
       "links": [
         {
           "id": 1,
@@ -56740,6 +56740,16 @@
           "title": "Senior Full-Stack Developer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:35.920Z"
+        },
+        {
+          "id": 1906,
+          "code": "1906",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Ty8BOu6yfW-sales-representative",
+          "url_hash": "23f8be8f463bb8bacab72600e04442d2d52a09385373a7dd30661862d300f517",
+          "title": "Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:36.112Z"
         }
       ]
     }
