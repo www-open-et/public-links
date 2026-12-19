@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6600,
+      "next_id": 6601,
       "links": [
         {
           "id": 1,
@@ -103680,6 +103680,16 @@
           "title": "Philips Florecent Holder 2x18watt",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:27.999Z"
+        },
+        {
+          "id": 6600,
+          "code": "6600",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/power-tools/finder-26pcs-3-5v-cordless-screwdriver-wkwcSSKWOnGDtjpyh2TldkuR.html",
+          "url_hash": "a3eca46abd3d4c221af8c2de28b92edd4f73216f2f6aab766aa7c767fbf8a796",
+          "title": "Finder 26pcs 3.5v Cordless Screwdriver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:28.445Z"
         }
       ]
     }
