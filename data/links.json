@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4483,
+      "next_id": 4484,
       "links": [
         {
           "id": 1,
@@ -82510,6 +82510,16 @@
           "title": "New Toyota HiAce 2025 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:56.681Z"
+        },
+        {
+          "id": 4483,
+          "code": "4483",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/toyota-hiace-2001-blue-BqRmQROPvUZlfkAPEgP5PN5D.html",
+          "url_hash": "9eddcce0b9bc8fd5738c9393b17844bf3af3cd4cd7d7508cd1f8a28743e7834f",
+          "title": "Toyota HiAce 2001 Blue",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:56.982Z"
         }
       ]
     }
