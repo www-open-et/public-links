@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2583,
+      "next_id": 2584,
       "links": [
         {
           "id": 1,
@@ -63510,6 +63510,16 @@
           "title": "Branch Laon Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:19.715Z"
+        },
+        {
+          "id": 2583,
+          "code": "2583",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/k7elhscYeJ-copywriting-script-development",
+          "url_hash": "b9a100f2ada6a98d7962707926942532490630e63c574130dc42a32b4edf27c0",
+          "title": "Copywriting & Script Development",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:19.939Z"
         }
       ]
     }
