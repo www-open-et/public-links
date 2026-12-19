@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 777,
+      "next_id": 778,
       "links": [
         {
           "id": 1,
@@ -45450,6 +45450,16 @@
           "title": "Senior Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:41.604Z"
+        },
+        {
+          "id": 777,
+          "code": "0777",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/1Em8jN0gje-procurement-officer",
+          "url_hash": "a09ee8d69d574d5e1b98ae01a31e986031bdff6d7b761210536760ddcc71155b",
+          "title": "procurement officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:41.796Z"
         }
       ]
     }
