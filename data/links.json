@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 259,
+      "next_id": 260,
       "links": [
         {
           "id": 1,
@@ -40270,6 +40270,16 @@
           "title": "213+ Job Vacancies in Sales, Human Resources, Coffee and Automotive Fields",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:11.497Z"
+        },
+        {
+          "id": 259,
+          "code": "0259",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/29-job-vacancies-at-turk-gypsum-plc-engineering-manufacturing-operations-sales-a85a86aa",
+          "url_hash": "f010d78a25e2c342eebbaba5b9ff0b7986182dbe7683e99692ba00d1eece27e2",
+          "title": "29 Job Vacancies at Turk Gypsum PLC – Engineering, Manufacturing, Operations & Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:11.671Z"
         }
       ]
     }
