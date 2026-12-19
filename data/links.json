@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3702,
+      "next_id": 3703,
       "links": [
         {
           "id": 1,
@@ -74700,6 +74700,16 @@
           "title": "Midea 187l Refrigerator – Perfect for Every Home",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:40.175Z"
+        },
+        {
+          "id": 3702,
+          "code": "3702",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-appliances/miracle-water-dispenser-mini-refrigerator-2-in-1-convenience-s8lwUNfCnqBwTSfo9aKI0OAv.html",
+          "url_hash": "964291b6f756ae2b789a98aea3466a5b704d14702ed73aacb21aaacb9cc1f56a",
+          "title": "Miracle Water Dispenser Mini Refrigerator – 2 in 1 Convenience!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:40.516Z"
         }
       ]
     }
