@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5548,
+      "next_id": 5549,
       "links": [
         {
           "id": 1,
@@ -93160,6 +93160,16 @@
           "title": "Dish Satellite Installation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:50.506Z"
+        },
+        {
+          "id": 5548,
+          "code": "5548",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/repair-services/electrician-technician-8xNg1LZVXEWv0OlT0WJCfMjG.html",
+          "url_hash": "349572f7e581dc2cd4af9d67264faf65d7607092f727bcfc6a517a927309540e",
+          "title": "Electrician +Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:50.949Z"
         }
       ]
     }
