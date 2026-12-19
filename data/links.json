@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1759,
+      "next_id": 1760,
       "links": [
         {
           "id": 1,
@@ -55270,6 +55270,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:03.882Z"
+        },
+        {
+          "id": 1759,
+          "code": "1759",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Pog7UlLvUj-administrative-assistant",
+          "url_hash": "fd62194ec550e7c1d9fccce2358528d4874b0556ac9b961ec56a0dc6dd859dc1",
+          "title": "Administrative Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:04.123Z"
         }
       ]
     }
