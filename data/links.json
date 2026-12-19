@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4083,
+      "next_id": 4084,
       "links": [
         {
           "id": 1,
@@ -78510,6 +78510,16 @@
           "title": "Electric Lawn Mower 1600 Watt Total",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:36.343Z"
+        },
+        {
+          "id": 4083,
+          "code": "4083",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/garden/fixtec-lon-more-gq8p6vRGeFRRSF1hd7zgiIDT.html",
+          "url_hash": "f76f112951c508041cc722f3fee5c569accb27a5d61f223615512ac51392fcb4",
+          "title": "Fixtec Lon More",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:36.672Z"
         }
       ]
     }
