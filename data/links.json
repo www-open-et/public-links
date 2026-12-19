@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 393,
+      "next_id": 394,
       "links": [
         {
           "id": 1,
@@ -41610,6 +41610,16 @@
           "title": "Driver (G-2)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:33.959Z"
+        },
+        {
+          "id": 393,
+          "code": "0393",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/driver-iii-vacancy-at-siinqee-bank-multiple-locations-cb93dd64",
+          "url_hash": "b7f400346c4c96469538c4237eb7951e003b93b1df9d4f360bd2c910bdaadd8d",
+          "title": "Driver III Vacancy at Siinqee Bank – Multiple Locations",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:34.169Z"
         }
       ]
     }
