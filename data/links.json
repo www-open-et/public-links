@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5147,
+      "next_id": 5148,
       "links": [
         {
           "id": 1,
@@ -89150,6 +89150,16 @@
           "title": "Samsung 362 Net Litter Fan System Frige",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:12.262Z"
+        },
+        {
+          "id": 5147,
+          "code": "5147",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/seven-star-juicer-bxqjbufp0Eyyj2LytKRpadBf.html",
+          "url_hash": "bb0ed0315eb5a8706f5917dbc4a973cd31c0f5599642ce7ecfba026a2a27f07f",
+          "title": "Seven Star Juicer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:12.625Z"
         }
       ]
     }
