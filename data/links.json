@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 29,
+      "next_id": 30,
       "links": [
         {
           "id": 1,
@@ -37970,6 +37970,16 @@
           "title": "Haramaya University Project Management Foundation Online Short Course",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:36.066Z"
+        },
+        {
+          "id": 29,
+          "code": "0029",
+          "business": "yayehutmarket",
+          "url": "https://anbesabank.com/careers/",
+          "url_hash": "5b894d32b20b18ea72c8705ee6a0fd8f1b9fb13b89135c54aa2a2800f75d316b",
+          "title": "Multiple Banking, Legal, IT and Management Jobs in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:36.194Z"
         }
       ]
     }
