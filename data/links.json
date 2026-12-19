@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6419,
+      "next_id": 6420,
       "links": [
         {
           "id": 1,
@@ -101870,6 +101870,16 @@
           "title": "We Are Your Plumbers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:08.176Z"
+        },
+        {
+          "id": 6419,
+          "code": "6419",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/building-materials/jibesame-borede-gypsum-board-tJ3J7hht3WghPRy50AC7vanU.html",
+          "url_hash": "a522d01e725fd418a24ce16f06ab0a1c29a93b22e45a114e3db44f9738ffd64c",
+          "title": "ጂብሰም ቦርድ Gypsum Board",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:08.689Z"
         }
       ]
     }
