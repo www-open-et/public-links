@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1926,
+      "next_id": 1927,
       "links": [
         {
           "id": 1,
@@ -56940,6 +56940,16 @@
           "title": "REQUEST FOR PROPOSAL (RFP)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:40.381Z"
+        },
+        {
+          "id": 1926,
+          "code": "1926",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UW9mw0T1dN-consultant",
+          "url_hash": "baf938a2221255f55fac71009bd18be8bfbdb7eb60d84e255bac82de5d1122be",
+          "title": "Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:40.594Z"
         }
       ]
     }
