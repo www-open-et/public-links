@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5754,
+      "next_id": 5755,
       "links": [
         {
           "id": 1,
@@ -95220,6 +95220,16 @@
           "title": "Hisense Display Frige 370 Model",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:15.758Z"
+        },
+        {
+          "id": 5754,
+          "code": "5754",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/store-equipments/hisense-two-door-display-frige-dqSrr2zLU7cW6nC8dxiH51Ve.html",
+          "url_hash": "f2c7eb0dee4602507da0892a7c5442c841593ea0105eda63e84b86ddb0b5da1e",
+          "title": "Hisense Two Door Display Frige",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:16.118Z"
         }
       ]
     }
