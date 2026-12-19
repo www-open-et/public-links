@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6456,
+      "next_id": 6457,
       "links": [
         {
           "id": 1,
@@ -102240,6 +102240,16 @@
           "title": "Luxury Cimfortable Night Sleep Wears",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:24.747Z"
+        },
+        {
+          "id": 6456,
+          "code": "6456",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/clothing/manchester-united-fc-away-blue-kit-24-25-season-rhacMs8yDiuFAISzw0MoioOg.html",
+          "url_hash": "dd11ac971327bced92792c09f6e43ce5418764cd693a0af79b06699bbe2f3525",
+          "title": "Manchester United FC Away Blue Kit 24/25 Season",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:25.130Z"
         }
       ]
     }
