@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6198,
+      "next_id": 6199,
       "links": [
         {
           "id": 1,
@@ -99660,6 +99660,16 @@
           "title": "ክሮም ወንበር በጎልደን እና በሲልቨር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:30.186Z"
+        },
+        {
+          "id": 6198,
+          "code": "6198",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/salon-equipment/reeze-plus-6-drawer-hairdressing-beauty-trolley-baala-6-masaabiyaa-yawebate-saalone-gaari-gpcJsDXAUJFhKKtTLJvseiGM.html",
+          "url_hash": "7557d7c5fde3b624e39f2646293687d3a1a9252a8dea484a3bf2b3391a19a62a",
+          "title": "Reeze Plus 6-Drawer Hairdressing Beauty Trolley(ባለ 6 መሳቢያ የውበት ሳሎን ጋሪ)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:30.608Z"
         }
       ]
     }
