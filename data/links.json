@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1889,
+      "next_id": 1890,
       "links": [
         {
           "id": 1,
@@ -56570,6 +56570,16 @@
           "title": "Senior Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:32.172Z"
+        },
+        {
+          "id": 1889,
+          "code": "1889",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/TVwCqJD1zf-human-resource-officer",
+          "url_hash": "a5f39b82532364525674a113887219200201ab6860f488becadbea8041ed2f35",
+          "title": "Human Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:32.397Z"
         }
       ]
     }
