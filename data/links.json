@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6605,
+      "next_id": 6606,
       "links": [
         {
           "id": 1,
@@ -103730,6 +103730,16 @@
           "title": "Wall Paper Kids",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:30.253Z"
+        },
+        {
+          "id": 6605,
+          "code": "6605",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/printing-services/wall-papers-7Dako53hKTHutyOGW0Pe5YbX.html",
+          "url_hash": "fd7b423c73505497bfa9a99f50fb19e9ce3f2f5e39a881aac557e28731ede714",
+          "title": "Wall Papers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:30.774Z"
         }
       ]
     }
