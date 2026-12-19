@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4810,
+      "next_id": 4811,
       "links": [
         {
           "id": 1,
@@ -85780,6 +85780,16 @@
           "title": "New Laptop Lenovo Thinkpad P14s 16GB AMD Ryzen 7 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:54.171Z"
+        },
+        {
+          "id": 4810,
+          "code": "4810",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-lenovo-thinkpad-t14s-g4-16gb-intel-core-i7-ssd-512gb-5XM7t0aK0AipqVNkR2ZPFWEr.html",
+          "url_hash": "c78d6219522308497fd0bfb40f6abfa487f6065fd13d5e53e28b67227a43f08c",
+          "title": "New Laptop Lenovo ThinkPad T14s G4 16GB Intel Core I7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:54.688Z"
         }
       ]
     }
