@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6998,
+      "next_id": 6999,
       "links": [
         {
           "id": 1,
@@ -107660,6 +107660,16 @@
           "title": "Garden Cafe Umbrella",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:34.094Z"
+        },
+        {
+          "id": 6998,
+          "code": "6998",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/garden/garden-umbrella-dNENb1mQfWyL0bMRGa73FVle.html",
+          "url_hash": "0fca22a583125afac5c23fc255f8461f26362c6104b5057ea770dbd8274a3a2f",
+          "title": "Garden Umbrella",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:34.562Z"
         }
       ]
     }
