@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1781,
+      "next_id": 1782,
       "links": [
         {
           "id": 1,
@@ -55490,6 +55490,16 @@
           "title": "Call for Proposals – External Audit Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:08.819Z"
+        },
+        {
+          "id": 1781,
+          "code": "1781",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/QRIxeQ102V-office-engineer",
+          "url_hash": "3c37370063717f383ecb78d2ba73833cb3ad4435859bd2cbd8de03220eff694c",
+          "title": "Office Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:09.037Z"
         }
       ]
     }
