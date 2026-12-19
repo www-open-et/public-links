@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5029,
+      "next_id": 5030,
       "links": [
         {
           "id": 1,
@@ -87970,6 +87970,16 @@
           "title": "3bdrm Apartment in Bole Bolbula for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:17.260Z"
+        },
+        {
+          "id": 5029,
+          "code": "5029",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-rent/3bdrm-apartment-in-bole-bolbula-for-rent-kqkvzMIVjh9pSKHld840b17Y.html",
+          "url_hash": "309aaf2ccb6a08b900f9d2c0cf34712f03e6e36660fe515016c27b3d4f5f1fdf",
+          "title": "3bdrm Apartment in Bole Bolbula for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:17.697Z"
         }
       ]
     }
