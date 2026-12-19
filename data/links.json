@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6143,
+      "next_id": 6144,
       "links": [
         {
           "id": 1,
@@ -99110,6 +99110,16 @@
           "title": "Public Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:07.228Z"
+        },
+        {
+          "id": 6143,
+          "code": "6143",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/driver-cvs/yamakinaa-shufeere-yametefalegu-alawe-fLZ5wQTuynDZ4J1BZIQGDPLi.html",
+          "url_hash": "301a2fd101c7d37401248527b6d8b242573474a4a00b1e63f08fd3c41bd20366",
+          "title": "የመኪና ሹፌር የምትፈልጉ አለው",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:07.611Z"
         }
       ]
     }
