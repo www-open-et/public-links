@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5898,
+      "next_id": 5899,
       "links": [
         {
           "id": 1,
@@ -96660,6 +96660,16 @@
           "title": "Genesis 22 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:23.670Z"
+        },
+        {
+          "id": 5898,
+          "code": "5898",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/goldstar-7900-riciver-6pBLguBGFpun8UNYMBhskqkK.html",
+          "url_hash": "e03ef4fcd2397174d1762bd0e5b0ae77bcb7ef2bca3b1dbc6244e99e125deb82",
+          "title": "Goldstar 7900 Riciver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:24.095Z"
         }
       ]
     }
