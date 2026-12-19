@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5228,
+      "next_id": 5229,
       "links": [
         {
           "id": 1,
@@ -89960,6 +89960,16 @@
           "title": "Pastel Cosmetics Matte Liquid Lipstick",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:43.252Z"
+        },
+        {
+          "id": 5228,
+          "code": "5228",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/sephora-94-xpeYL8qpE3j4VFGKxfVkYSz6.html",
+          "url_hash": "d00ebab27204919715e8bdf62a5cae173830727da69d4058866e7175d0eae3d9",
+          "title": "Sephora 94",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:43.718Z"
         }
       ]
     }
