@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2295,
+      "next_id": 2296,
       "links": [
         {
           "id": 1,
@@ -60630,6 +60630,16 @@
           "title": "Program Analyst/Coordinator (Anticipatory)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:08.865Z"
+        },
+        {
+          "id": 2295,
+          "code": "2295",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/dRypYazKVz-regional-immunization-his-specialist-consultant",
+          "url_hash": "bb0ad6bad2ef4ae8c043b4dfab45e328e7eb64b9b40973644bf0b2df361456ee",
+          "title": "Regional Immunization HIS specialist – Consultant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:09.157Z"
         }
       ]
     }
