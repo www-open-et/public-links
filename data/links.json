@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7180,
+      "next_id": 7181,
       "links": [
         {
           "id": 1,
@@ -109480,6 +109480,16 @@
           "title": "የእንስሳት ክሊኒክ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:54.437Z"
+        },
+        {
+          "id": 7180,
+          "code": "7180",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/pets-accessories/dogs-dry-food-5kg-wE4UJEERAcnK8CqFhYZSOAnt.html",
+          "url_hash": "7d1ee15b059f1633ac800040af2986bf24263222ef90cfc990c2ac7eada7031f",
+          "title": "Dogs Dry Food 5kg",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:55.175Z"
         }
       ]
     }
