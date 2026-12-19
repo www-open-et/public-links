@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2770,
+      "next_id": 2771,
       "links": [
         {
           "id": 1,
@@ -65380,6 +65380,16 @@
           "title": "HR officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:06.536Z"
+        },
+        {
+          "id": 2770,
+          "code": "2770",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/oW8iMFmkjC-asset-management-control-officer",
+          "url_hash": "ff5c8bb8a67ad2d5c80c1d77a4dbba6be5fd0150a9ec121f40c6ae664e0b7742",
+          "title": "Asset Management & Control Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:06.773Z"
         }
       ]
     }
