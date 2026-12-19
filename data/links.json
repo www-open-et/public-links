@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3676,
+      "next_id": 3677,
       "links": [
         {
           "id": 1,
@@ -74440,6 +74440,16 @@
           "title": "Pengcheng 14kg Twin Tub Washing Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:31.952Z"
+        },
+        {
+          "id": 3676,
+          "code": "3676",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/home-appliances/popular-automatic-20kg-washing-korean-technology-dNYX3Hjs9kS27G5W0Q6dBlKS.html",
+          "url_hash": "7f5078f0012b0d7ae6370df8a58bb1ef436e496803a1d0152b9d4dd94c00cd6c",
+          "title": "Popular Automatic 20kg Washing Korean Technology",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:32.268Z"
         }
       ]
     }
