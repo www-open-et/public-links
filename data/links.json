@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4986,
+      "next_id": 4987,
       "links": [
         {
           "id": 1,
@@ -87540,6 +87540,16 @@
           "title": "Foreign Used Hitachi350h for Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:00.985Z"
+        },
+        {
+          "id": 4986,
+          "code": "4986",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/heavy-equipments-machinery/hitachi-350-crawler-excavator-zFfK6N6WPM6JLs7YEl4T2Lm9.html",
+          "url_hash": "bd3e9d0e6bf54a0d0675e8924da17cb899c4ea0f4d5a56db604eb6994e71616a",
+          "title": "Hitachi 350 Crawler Excavator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:01.346Z"
         }
       ]
     }
