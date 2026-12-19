@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2129,
+      "next_id": 2130,
       "links": [
         {
           "id": 1,
@@ -58970,6 +58970,16 @@
           "title": "Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:26.302Z"
+        },
+        {
+          "id": 2129,
+          "code": "2129",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ZRsat6gCZb-foreman",
+          "url_hash": "790ba615e24d7396729997ea153284c2fe3a7fe758aa53880c2d671bdc190e76",
+          "title": "Foreman",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:26.513Z"
         }
       ]
     }
