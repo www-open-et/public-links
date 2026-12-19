@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7249,
+      "next_id": 7250,
       "links": [
         {
           "id": 1,
@@ -110170,6 +110170,16 @@
           "title": "Laundry Drying Rack",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:25.516Z"
+        },
+        {
+          "id": 7249,
+          "code": "7249",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/storage-organization/modern-cloth-cabinet-2IlcQs6sNKa6Ck7QDR1dMJv6.html",
+          "url_hash": "823f8b8eb09919c25c0374f586893c9167b3884800e0997edfa2ea7a5cc39f6e",
+          "title": "Modern Cloth Cabinet",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:26.073Z"
         }
       ]
     }
