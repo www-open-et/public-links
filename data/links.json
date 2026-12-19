@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4198,
+      "next_id": 4199,
       "links": [
         {
           "id": 1,
@@ -79660,6 +79660,16 @@
           "title": "Chargeable Drill",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:13.391Z"
+        },
+        {
+          "id": 4198,
+          "code": "4198",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-tools/chargeable-sander-rCkLpzp6grnLDi7bWYweLXqS.html",
+          "url_hash": "d618063092ca17763c61cae6cbdab1c24a9d75fac65d55820fc5ba740ec7bda4",
+          "title": "Chargeable Sander",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:13.704Z"
         }
       ]
     }
