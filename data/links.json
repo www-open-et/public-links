@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 614,
+      "next_id": 615,
       "links": [
         {
           "id": 1,
@@ -43820,6 +43820,16 @@
           "title": "Protection Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:12.584Z"
+        },
+        {
+          "id": 614,
+          "code": "0614",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/protection-associate-d48f6868",
+          "url_hash": "1249c1489f0f229b6e014912e8b5af27c919bb037f38ade435ce46e3e89ebab2",
+          "title": "Protection Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:12.754Z"
         }
       ]
     }
