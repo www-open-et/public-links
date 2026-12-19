@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5151,
+      "next_id": 5152,
       "links": [
         {
           "id": 1,
@@ -89190,6 +89190,16 @@
           "title": "Universal Food King Onion Chopper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:13.718Z"
+        },
+        {
+          "id": 5151,
+          "code": "5151",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/victory-one-door-frige-5OhohZU1iy3X5d4R78AzRb03.html",
+          "url_hash": "827e1d374c7a29c00fa3e1c1bd3ee000669edc9a53b95de5215e9394d06d01e9",
+          "title": "Victory One Door Frige",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:14.093Z"
         }
       ]
     }
