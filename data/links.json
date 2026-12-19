@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4074,
+      "next_id": 4075,
       "links": [
         {
           "id": 1,
@@ -78420,6 +78420,16 @@
           "title": "Office Table",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:33.485Z"
+        },
+        {
+          "id": 4074,
+          "code": "4074",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/furniture/smart-and-modern-shoe-rack-umzyS8SkqESa8Q2Km3pBzow6.html",
+          "url_hash": "a5efc5cf750e64455d3f08ed045e10b2a5effa9a0a76ca496bd1c12bf9bae3a3",
+          "title": "Smart and Modern Shoe Rack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:33.868Z"
         }
       ]
     }
