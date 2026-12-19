@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6274,
+      "next_id": 6275,
       "links": [
         {
           "id": 1,
@@ -100420,6 +100420,16 @@
           "title": "Toyota bZ4X 2023 Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:03.080Z"
+        },
+        {
+          "id": 6274,
+          "code": "6274",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/cars/toyota-hilux-2-5-d-4d-4x4-srx-2010-gold-BliCwhnKZGANIJROsr6j5ara.html",
+          "url_hash": "f2ca3592f3056a9b3459ce8cf3b3d458ea101f7ebe1cf1d15f9a3fd4280f002d",
+          "title": "Toyota Hilux 2.5 D-4D 4X4 SRX 2010 Gold",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:03.525Z"
         }
       ]
     }
