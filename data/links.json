@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1419,
+      "next_id": 1420,
       "links": [
         {
           "id": 1,
@@ -51870,6 +51870,16 @@
           "title": "Coffee Department Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:46.799Z"
+        },
+        {
+          "id": 1419,
+          "code": "1419",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/H7XPau7m0f-marketing-sales-manager",
+          "url_hash": "5b831d38edbcac8aa31c97f38db48264280432b21ff94b9ea9cc71e9599d6884",
+          "title": "Marketing & Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:47.024Z"
         }
       ]
     }
