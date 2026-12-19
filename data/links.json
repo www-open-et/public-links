@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 61,
+      "next_id": 62,
       "links": [
         {
           "id": 1,
@@ -38290,6 +38290,16 @@
           "title": "Dashen Bank Job Vacancies 2026 – 3 Specialist Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:40.502Z"
+        },
+        {
+          "id": 61,
+          "code": "0061",
+          "business": "yayehutmarket",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2250&company=dashenbank",
+          "url_hash": "744fc24a920e66c3c827048c18dd23bcade3a668243bdb29cd0e790beb8579c5",
+          "title": "Branch Business Manager I for Jimma District",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:40.639Z"
         }
       ]
     }
