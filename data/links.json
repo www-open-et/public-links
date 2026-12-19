@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5441,
+      "next_id": 5442,
       "links": [
         {
           "id": 1,
@@ -92090,6 +92090,16 @@
           "title": "Flowers For Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:06.572Z"
+        },
+        {
+          "id": 5441,
+          "code": "5441",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/party-catering-and-event-services/food-catering-7P7cLuEdlJSku7CL9PJ6z2SW.html",
+          "url_hash": "5dfa6834774991cf9f7fb36c6c6bf7239be9ca4217136d8f461414a3426940d5",
+          "title": "Food Catering",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:06.937Z"
         }
       ]
     }
