@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5464,
+      "next_id": 5465,
       "links": [
         {
           "id": 1,
@@ -92320,6 +92320,16 @@
           "title": "Pets Collar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:15.114Z"
+        },
+        {
+          "id": 5464,
+          "code": "5464",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/pets-accessories/quality-pet-accessories-saYv1uFDRwnwfbKlEtdt7TLh.html",
+          "url_hash": "65e06248df7e360f9485e3150a71f193903d9c6d54313b90c6077f55c24211cc",
+          "title": "Quality Pet Accessories",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:15.588Z"
         }
       ]
     }
