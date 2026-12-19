@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7361,
+      "next_id": 7362,
       "links": [
         {
           "id": 1,
@@ -111290,6 +111290,16 @@
           "title": "WASH Technical Lead - HIBRET Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:17.358Z"
+        },
+        {
+          "id": 7361,
+          "code": "7361",
+          "business": "yayehutmarket",
+          "url": "https://jobs.plan-international.org/job-invite/55453/",
+          "url_hash": "b3331744b7c2bff4056493843d49dde1ed0fb2c0588ae5c75ac8756551645664",
+          "title": "Project Manager - DANIDA",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:17.866Z"
         }
       ]
     }
