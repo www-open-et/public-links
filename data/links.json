@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1331,
+      "next_id": 1332,
       "links": [
         {
           "id": 1,
@@ -50990,6 +50990,16 @@
           "title": "Senior Human Rights Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:28.466Z"
+        },
+        {
+          "id": 1331,
+          "code": "1331",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/EhcsziLTBc-sale",
+          "url_hash": "d3ce799ec93b4f94bfc4d273e2ec9c6502c3242ac07b12a1f3b9616cc7e9b6fd",
+          "title": "Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:28.656Z"
         }
       ]
     }
