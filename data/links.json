@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3949,
+      "next_id": 3950,
       "links": [
         {
           "id": 1,
@@ -77170,6 +77170,16 @@
           "title": "18650 Hl Imrmah Rechargeable Lithium-Ion Batteries 1200 Mah Battery.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:54.675Z"
+        },
+        {
+          "id": 3949,
+          "code": "3949",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/accessories-and-supplies-for-electronics/2-port-rj45-faceplate-dual-port-v99v5FWwiggunSq0Ha268tFs.html",
+          "url_hash": "31f17a870720486d07095e10aa34ce15cc6b82b01288909d790660486b94f1e4",
+          "title": "2 Port Rj45 Faceplate Dual Port",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:54.972Z"
         }
       ]
     }
