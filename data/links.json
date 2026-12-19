@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5483,
+      "next_id": 5484,
       "links": [
         {
           "id": 1,
@@ -92510,6 +92510,16 @@
           "title": "Yaho Gifts",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:22.913Z"
+        },
+        {
+          "id": 5483,
+          "code": "5483",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/plumbing-and-water-supply/leo-qdx-submersible-pump-1-5-hp-pUK8BQ9wZ26rVcdB3G3lHzR1.html",
+          "url_hash": "93e3a4547850faf6f329b0f193e3bad81528e561b3d6b62fa4c2fb917286235f",
+          "title": "Leo QDX Submersible Pump 1.5 Hp",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:23.340Z"
         }
       ]
     }
