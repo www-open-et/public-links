@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5345,
+      "next_id": 5346,
       "links": [
         {
           "id": 1,
@@ -91130,6 +91130,16 @@
           "title": "ካሳንችስ ላይ ቁንጡ የመኖሪያ አፓርትመንት በ25% ቅድመ ክፍያ ብቻ እየሸጥን እንገኛለን ከባለ እስከ ባለ 3",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:28.867Z"
+        },
+        {
+          "id": 5345,
+          "code": "5345",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/kaasaanecese-waanaa-asepaalete-laaye-bakaaree-115-shi-bere-hoteele-setaanedaarede-apaaretemanete-kabaala-1-manyetaa-baala-3-manyetaa-d4iwm3dGPA2HBdOYGXlUX7PW.html",
+          "url_hash": "bf553480adb7b94f34f48092ec62070f04a2d780abb91263ed2e9449166a22a9",
+          "title": "ካሳንችስ ዋና አስፓልት ላይ በካሬ 115 ሺ ብር ሆቴል ስታንዳርድ አፓርትመንት ከባለ 1 መኝታ- ባለ 3 መኝታ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:29.265Z"
         }
       ]
     }
