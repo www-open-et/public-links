@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4170,
+      "next_id": 4171,
       "links": [
         {
           "id": 1,
@@ -79380,6 +79380,16 @@
           "title": "Train Bike",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:04.388Z"
+        },
+        {
+          "id": 4170,
+          "code": "4170",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/pets-accessories/dog-leash-for-ur-dog-rwiwrFJdhFY2ZRyrp0P25IL8.html",
+          "url_hash": "0135197e080f66f7a6e2f24487e406311966f1c5c69d2b547261a4fd16c268ca",
+          "title": "Dog Leash for Ur Dog",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:04.727Z"
         }
       ]
     }
