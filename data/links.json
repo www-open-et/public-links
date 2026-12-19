@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4325,
+      "next_id": 4326,
       "links": [
         {
           "id": 1,
@@ -80930,6 +80930,16 @@
           "title": "Silicone Gel Moisturizing Socks",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:03.298Z"
+        },
+        {
+          "id": 4325,
+          "code": "4325",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/the-ultimate-shaper-shj5tGJsBCiwYWQ7cTJG1cwC.html",
+          "url_hash": "563a3faa858fa49a263567841c9849ec2f3180c09521cf1b05ceb533388cb9df",
+          "title": "The Ultimate Shaper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:03.802Z"
         }
       ]
     }
