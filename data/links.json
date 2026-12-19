@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4881,
+      "next_id": 4882,
       "links": [
         {
           "id": 1,
@@ -86490,6 +86490,16 @@
           "title": "Valentino Uomo Born in Roma Men",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:21.061Z"
+        },
+        {
+          "id": 4881,
+          "code": "4881",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/fragrance/versace-eros-hqzQntEMICDrTMILZF0Lvjhb.html",
+          "url_hash": "eec84712eafc339438d1f42201dc3af9763f8ba6072464f6985f8b70c7f8055a",
+          "title": "Versace Eros",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:21.588Z"
         }
       ]
     }
