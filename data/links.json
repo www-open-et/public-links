@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6150,
+      "next_id": 6151,
       "links": [
         {
           "id": 1,
@@ -99180,6 +99180,16 @@
           "title": "ቬፕ አድርግ፣ ሕይወትህን አቀጣጥል ደመናዎችን እንጂ ፣",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:10.129Z"
+        },
+        {
+          "id": 6150,
+          "code": "6150",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/houses-apartments-for-rent/furnished-2bdrm-apartment-in-enmatu-kolfe-keranio-for-rent-uNWRn3nk9xSQR59EOjmsTeYe.html",
+          "url_hash": "39e785345d4f07fc6be9fce2908f09c68fc94b826417c7f509da7c4eb67410f1",
+          "title": "Furnished 2bdrm Apartment in Enmatu, Kolfe Keranio for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:10.596Z"
         }
       ]
     }
