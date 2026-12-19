@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6812,
+      "next_id": 6813,
       "links": [
         {
           "id": 1,
@@ -105800,6 +105800,16 @@
           "title": "ሊኖሮዎት የሚገባ Folding Bed",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:10.871Z"
+        },
+        {
+          "id": 6812,
+          "code": "6812",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/outdoor-camping-tent-d5B5I7CTIFWdftQTO7dd0TF5.html",
+          "url_hash": "d49bbd1092a3cb4be1249e5fdf94d5d730e175402253b1fe8adcf81af80c8311",
+          "title": "Outdoor Camping Tent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:11.235Z"
         }
       ]
     }
