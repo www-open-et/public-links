@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6023,
+      "next_id": 6024,
       "links": [
         {
           "id": 1,
@@ -97910,6 +97910,16 @@
           "title": "Nardi Ye Tractor Maresha Bale 4 Mitad",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:15.973Z"
+        },
+        {
+          "id": 6023,
+          "code": "6023",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gurage/personal-mobility/phoenix-mountain-bike-1hL7YMF2z1MUQ2eecEYmpzNc.html",
+          "url_hash": "c3d7f5df76be38e89eb5e9d8be6e172c5ec5df4afd23ece73bda3a02d5b40652",
+          "title": "Phoenix Mountain Bike",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:16.445Z"
         }
       ]
     }
