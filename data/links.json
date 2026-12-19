@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6343,
+      "next_id": 6344,
       "links": [
         {
           "id": 1,
@@ -101110,6 +101110,16 @@
           "title": "Animal Mobile Clinic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:33.593Z"
+        },
+        {
+          "id": 6343,
+          "code": "6343",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/pet-services/veterinary-clinic-oJsq6oyVbyUvCrJSCdETUgWr.html",
+          "url_hash": "8b85f6ebbbcdc2921935efadc276ad3b815d7b9a712d1a91b12b2ab17665187f",
+          "title": "Veterinary Clinic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:34.017Z"
         }
       ]
     }
