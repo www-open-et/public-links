@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4471,
+      "next_id": 4472,
       "links": [
         {
           "id": 1,
@@ -82390,6 +82390,16 @@
           "title": "Hyundai Starex 2015 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:52.799Z"
+        },
+        {
+          "id": 4471,
+          "code": "4471",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/hyundai-starex-2016-silver-hNIFodcSfmbEU9mKK5rpCPWD.html",
+          "url_hash": "d0ab443edab849153546c1410444a2ee785a22530910478db9ef5c2ccc5d8e48",
+          "title": "Hyundai Starex 2016 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:53.090Z"
         }
       ]
     }
