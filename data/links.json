@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5189,
+      "next_id": 5190,
       "links": [
         {
           "id": 1,
@@ -89570,6 +89570,16 @@
           "title": "የሚሸጥ ቦታ ዋና አስፓልት መንገድ ላይ ! ፌጋ አካባቢ በካርታ 500",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:28.405Z"
+        },
+        {
+          "id": 5189,
+          "code": "5189",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/yamishathe-g-3-jemere-beete-bd6dWr8s998eeV9Cvj7aq6ZX.html",
+          "url_hash": "c6325afcd94e9a05b6d27d61c38575455196a580923f4cc1fcd939fd955b94f8",
+          "title": "የሚሸጥ G+3 ጅምር ቤት",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:28.849Z"
         }
       ]
     }
