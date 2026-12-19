@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7114,
+      "next_id": 7115,
       "links": [
         {
           "id": 1,
@@ -108820,6 +108820,16 @@
           "title": "Blueidea Massage Gun / የብሉአይዲያ ማሳጅ ጋን - Premium Deep Tissue Massager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:24.793Z"
+        },
+        {
+          "id": 7114,
+          "code": "7114",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/massagers/blueidea-massager-level-1-lgj79iq6e9LPrsN0UeOzcTRQ.html",
+          "url_hash": "8e55e0760dcfdb224ecf11ebf3659d5e1bd66027e316492c64a259af8c5df113",
+          "title": "Blueidea Massager Level 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:25.220Z"
         }
       ]
     }
