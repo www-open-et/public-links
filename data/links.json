@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1810,
+      "next_id": 1811,
       "links": [
         {
           "id": 1,
@@ -55780,6 +55780,16 @@
           "title": "TERMS OF REFERENCE  Call for media institution /media production agencies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:15.039Z"
+        },
+        {
+          "id": 1810,
+          "code": "1810",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/RQsbEKzftv-junior-accountant",
+          "url_hash": "c5af7ffe2f3a7746cdb4da4db66012ef673e54982643ed0908d5fb8fcc6a3453",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:15.237Z"
         }
       ]
     }
