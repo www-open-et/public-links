@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5966,
+      "next_id": 5967,
       "links": [
         {
           "id": 1,
@@ -97340,6 +97340,16 @@
           "title": "Any Types of Title",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:52.160Z"
+        },
+        {
+          "id": 5966,
+          "code": "5966",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/fafan/teaching-cvs/mathemtics-nOluOZc14Bb5YqGUpHiQdrrZ.html",
+          "url_hash": "9f6e56116a377d230f7a2721c08fea1cbe234165f8991d63f239764dda918015",
+          "title": "Mathemtics",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:52.607Z"
         }
       ]
     }
