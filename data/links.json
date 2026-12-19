@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3314,
+      "next_id": 3315,
       "links": [
         {
           "id": 1,
@@ -70820,6 +70820,16 @@
           "title": "Akufada MFI – 16 Job Vacancies in Ethiopia (2026)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:45.788Z"
+        },
+        {
+          "id": 3314,
+          "code": "3314",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/4V8sQdGtRLTmzhSo7",
+          "url_hash": "af49aaf29c18bb2cbd5c521df77746eb51b02b45d61cccb87da97262f98b758e",
+          "title": "Auto-Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:46.091Z"
         }
       ]
     }
