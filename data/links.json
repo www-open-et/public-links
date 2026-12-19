@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1185,
+      "next_id": 1186,
       "links": [
         {
           "id": 1,
@@ -49530,6 +49530,16 @@
           "title": "Medical Radiology Technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:59.513Z"
+        },
+        {
+          "id": 1185,
+          "code": "1185",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ArmhK8ervr-",
+          "url_hash": "80b417aea9ca578c27b18e5740a8c96ec9cb2cbf1aa26a22d95046557bcf2c1e",
+          "title": "ካሸር ኦፊሰር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:59.689Z"
         }
       ]
     }
