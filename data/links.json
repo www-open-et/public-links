@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1393,
+      "next_id": 1394,
       "links": [
         {
           "id": 1,
@@ -51610,6 +51610,16 @@
           "title": "Security guard",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:41.283Z"
+        },
+        {
+          "id": 1393,
+          "code": "1393",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/GOBwrPRhmU-finance-head",
+          "url_hash": "ab01f9e34b8745518ad7ddf242b57330937f9608d84468cc8215e4287dcbb596",
+          "title": "Finance head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:41.486Z"
         }
       ]
     }
