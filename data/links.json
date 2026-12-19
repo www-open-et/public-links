@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3114,
+      "next_id": 3115,
       "links": [
         {
           "id": 1,
@@ -68820,6 +68820,16 @@
           "title": "Issuing and Receiving Clerk",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:41.905Z"
+        },
+        {
+          "id": 3114,
+          "code": "3114",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wXCtzvCyPF-finance-assistant",
+          "url_hash": "16146470e3c4360442a05275136ec380ee42a8aaccc9a084112d4b438052d54d",
+          "title": "Finance Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:42.154Z"
         }
       ]
     }
