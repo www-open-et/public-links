@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3295,
+      "next_id": 3296,
       "links": [
         {
           "id": 1,
@@ -70630,6 +70630,16 @@
           "title": "Data Collectors - Quantitative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:40.316Z"
+        },
+        {
+          "id": 3295,
+          "code": "3295",
+          "business": "yayehutmarket",
+          "url": "https://forms.cloud.microsoft/r/Dg6iHB6416?origin=lprLink",
+          "url_hash": "b25ffd2a1b187523e137c529df028e83b30678e19ddd8500ae18797dbf61af9f",
+          "title": "Account Developer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:40.620Z"
         }
       ]
     }
