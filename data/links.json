@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7221,
+      "next_id": 7222,
       "links": [
         {
           "id": 1,
@@ -109890,6 +109890,16 @@
           "title": "ሳምባ የሴቶች ጫማ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:12.831Z"
+        },
+        {
+          "id": 7221,
+          "code": "7221",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/skin-care/aloe-vera-gel-vVXGmrAZVizKFeV3cgFqXCqR.html",
+          "url_hash": "34402aaacb6987bf5ef50359173425898f836ee13f6854e2cc28a95a6f0e1739",
+          "title": "Aloe Vera Gel",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:13.272Z"
         }
       ]
     }
