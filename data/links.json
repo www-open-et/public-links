@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6609,
+      "next_id": 6610,
       "links": [
         {
           "id": 1,
@@ -103770,6 +103770,16 @@
           "title": "Bz4x for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:32.054Z"
+        },
+        {
+          "id": 6609,
+          "code": "6609",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/rental-services/hilux-revo-for-rent-acgFO6Ag4DoZpPkemYvMhIqE.html",
+          "url_hash": "46cae5fa31c8047c84f70ca9edc4601637d918cd9983362bea0489ba75abfd05",
+          "title": "Hilux Revo for Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:32.467Z"
         }
       ]
     }
