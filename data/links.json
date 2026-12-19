@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6909,
+      "next_id": 6910,
       "links": [
         {
           "id": 1,
@@ -106770,6 +106770,16 @@
           "title": "Liverpool Away Kit1996/97",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:55.238Z"
+        },
+        {
+          "id": 6909,
+          "code": "6909",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/clothing/manchester-united-player-quality-a9RJdEXgvArvOez0c1v73nMt.html",
+          "url_hash": "6afcde2403571869f11d75fb9b9b47ba675fb2c9dff26ca04d04df2066bd9e07",
+          "title": "Manchester United Player Quality",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:55.807Z"
         }
       ]
     }
