@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3846,
+      "next_id": 3847,
       "links": [
         {
           "id": 1,
@@ -76140,6 +76140,16 @@
           "title": "Lifestar 50 Smart Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:23.281Z"
+        },
+        {
+          "id": 3846,
+          "code": "3846",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/mewe-43-inch-tv-msZ8ep6xLzEdJU6XesEsZk5S.html",
+          "url_hash": "8cafd2aa17a5df55575db2ef7b091c7345c283b87037d1bfa40a5b9781dd42ff",
+          "title": "Mewe 43 Inch Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:23.566Z"
         }
       ]
     }
