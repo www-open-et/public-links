@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4763,
+      "next_id": 4764,
       "links": [
         {
           "id": 1,
@@ -85310,6 +85310,16 @@
           "title": "New Desktop Computer Lenovo 4GB Intel Core i3 HDD 1T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:37.081Z"
+        },
+        {
+          "id": 4763,
+          "code": "4763",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-acer-aspire-5-4gb-intel-core-i3-ssd-320gb-xAUjmdr6dhr14C5ihWBN7UTI.html",
+          "url_hash": "b2315393c249b283fc752e5ed0c627d6f5ba1599af32fbb38addd47071548273",
+          "title": "New Laptop Acer Aspire 5 4GB Intel Core I3 SSD 320GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:37.444Z"
         }
       ]
     }
