@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1432,
+      "next_id": 1433,
       "links": [
         {
           "id": 1,
@@ -52000,6 +52000,16 @@
           "title": "Project Livelihood Officer (Kebribeyah)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:49.519Z"
+        },
+        {
+          "id": 1432,
+          "code": "1432",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/HSrTK3QbTS-terms-of-reference-programmes-director-addis-ababa-ethiopia",
+          "url_hash": "596a5794c7542b53454324498d93466e964120386566a3665bcbdeeab835a6ae",
+          "title": "TERMS OF REFERENCE PROGRAMMES DIRECTOR– Addis Ababa, Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:49.769Z"
         }
       ]
     }
