@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1771,
+      "next_id": 1772,
       "links": [
         {
           "id": 1,
@@ -55390,6 +55390,16 @@
           "title": "FINANCE MANAGER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:06.490Z"
+        },
+        {
+          "id": 1771,
+          "code": "1771",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Q8duXBfwWx-accountant",
+          "url_hash": "fc93c334ea3c10fd9e97ea56c00b54535d596b1040696be47da781b811c74617",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:06.731Z"
         }
       ]
     }
