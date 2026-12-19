@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6482,
+      "next_id": 6483,
       "links": [
         {
           "id": 1,
@@ -102500,6 +102500,16 @@
           "title": "የመኒ ማር (Yemeni Mar)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:35.799Z"
+        },
+        {
+          "id": 6482,
+          "code": "6482",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/fragrance/9pm-perfume-orginal-9-pm-sheto-orejinaale-ka24-sa-aataate-balaaye-yamiqoye-yagizeewe-tamaraache-beraanede-6iQfj7DscgBvYteIWKPjzROz.html",
+          "url_hash": "fee7bf969adfe8533104c2c1f70beaa81486f47cbaaa06cab1c7daf7ad89e34f",
+          "title": "9pm Perfume Orginal 9 Pm ሽቶ ኦርጂናል ከ24 ሰዓታት በላይ የሚቆይ የጊዜው ተመራጭ ብራንድ!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:36.198Z"
         }
       ]
     }
