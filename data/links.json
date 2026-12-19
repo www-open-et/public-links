@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6975,
+      "next_id": 6976,
       "links": [
         {
           "id": 1,
@@ -107430,6 +107430,16 @@
           "title": "Bookshelves",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:24.191Z"
+        },
+        {
+          "id": 6975,
+          "code": "6975",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/bookshelves-k8dfVzFRq6yQ6YLkYIYwgaoV.html",
+          "url_hash": "eb3c03d59833addd14f1291b7cc34e15d8a478c8c8b3933026bd53874cedc93d",
+          "title": "Bookshelves",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:24.678Z"
         }
       ]
     }
