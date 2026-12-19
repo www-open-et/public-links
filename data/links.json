@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5542,
+      "next_id": 5543,
       "links": [
         {
           "id": 1,
@@ -93100,6 +93100,16 @@
           "title": "የሚከራዩ Jetour መኪኖች አሉን! * የሚከራዩ: ይደውሉልን!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:48.185Z"
+        },
+        {
+          "id": 5542,
+          "code": "5542",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/yamikaraayu-toyota-makinoce-alu-yedawelulene-wACcXSINDLUMOgYbHes1RPf7.html",
+          "url_hash": "c1778ec4c34ee68629bf4962d68dea2f1aa19c2d7b29396a8bff7a3f35217531",
+          "title": "የሚከራዩ Toyota መኪኖች አሉ ይደውሉልን!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:48.599Z"
         }
       ]
     }
