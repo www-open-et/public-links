@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5922,
+      "next_id": 5923,
       "links": [
         {
           "id": 1,
@@ -96900,6 +96900,16 @@
           "title": "Couples Watch Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:34.034Z"
+        },
+        {
+          "id": 5922,
+          "code": "5922",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/dior-branded-ladies-watch-featuring-a-distinctive-square-dial-knKJpstRZLR9kSzIN80YTaRn.html",
+          "url_hash": "0ff425844c20125c838e4d1e69cc9dd176e7ba863a89d7bcabcebdd1886e0459",
+          "title": "Dior-Branded Ladies' Watch, Featuring a Distinctive Square Dial",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:34.546Z"
         }
       ]
     }
