@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3874,
+      "next_id": 3875,
       "links": [
         {
           "id": 1,
@@ -76420,6 +76420,16 @@
           "title": "Experienced Personal Tutor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:31.765Z"
+        },
+        {
+          "id": 3874,
+          "code": "3874",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/classes-and-courses/guitar-teacher-3GsYQFnSz5HJfgByb74V89cR.html",
+          "url_hash": "f7198e923f1f82766b5d45b46f4d1482dc57ad0a92b453e046bfed25d2c0961f",
+          "title": "(Guitar Teacher)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:32.136Z"
         }
       ]
     }
