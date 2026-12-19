@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2264,
+      "next_id": 2265,
       "links": [
         {
           "id": 1,
@@ -60320,6 +60320,16 @@
           "title": "Inclusive eye health coordinator (Senior project officer)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:01.337Z"
+        },
+        {
+          "id": 2264,
+          "code": "2264",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ccqwvrQzHX-positiontitle-kp-clinic-health-care-provider",
+          "url_hash": "0d1e10b3640e721cff07577524bd7cfc81c2b0566610d65e5bf8fa7b0f0f0157",
+          "title": "KP Clinic Health Care Provider",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:01.626Z"
         }
       ]
     }
