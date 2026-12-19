@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6029,
+      "next_id": 6030,
       "links": [
         {
           "id": 1,
@@ -97970,6 +97970,16 @@
           "title": "Car Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:18.487Z"
+        },
+        {
+          "id": 6029,
+          "code": "6029",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/accessories-and-supplies-for-electronics/camera-memory-1HSpG9jAan2VI8qLDSjYy1op.html",
+          "url_hash": "3503ec69dd7d4bfc1514c7b7149f9582444e773774ef6a83b8d54c6a26a0d003",
+          "title": "Camera Memory",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:18.883Z"
         }
       ]
     }
