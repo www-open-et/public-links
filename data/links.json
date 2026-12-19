@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5185,
+      "next_id": 5186,
       "links": [
         {
           "id": 1,
@@ -89530,6 +89530,16 @@
           "title": "የሚሸጥ ባዶ ቦታ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:26.900Z"
+        },
+        {
+          "id": 5185,
+          "code": "5185",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/yamishathe-botaa-563-kaaree-22-sigenaale-akaabaabi-laapaaretemanete-ganebiwoce-bathaame-merethe-botaa-BMFe7D6RdAwMHBjpTg6PAGkV.html",
+          "url_hash": "988ae85d3ef1b815dfe5b896558f0748cb3830bae8ae2384d25d7de2215fd83c",
+          "title": "የሚሸጥ ቦታ 563 ካሬ 22 ሲግናል አካባቢ ለአፓርትመንት ገንቢዎች በጣም ምርጥ ቦታ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:27.270Z"
         }
       ]
     }
