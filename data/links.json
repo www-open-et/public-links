@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6768,
+      "next_id": 6769,
       "links": [
         {
           "id": 1,
@@ -105360,6 +105360,16 @@
           "title": "UA Multi Purpose Under Armour Bag Gym",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:51.579Z"
+        },
+        {
+          "id": 6768,
+          "code": "6768",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/bath-body/kirkland-coconut-oil-nsJvrPiC1Kmu3fJm002nxD8I.html",
+          "url_hash": "c6e0ff598b2f8070f062e2bd3bd44737defd225d16dd70a648e444247a63ff52",
+          "title": "Kirkland Coconut Oil",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:52.018Z"
         }
       ]
     }
