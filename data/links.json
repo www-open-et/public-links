@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 139,
+      "next_id": 140,
       "links": [
         {
           "id": 1,
@@ -39070,6 +39070,16 @@
           "title": "Finance and Administration Officer (Female Candidates only)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:52.870Z"
+        },
+        {
+          "id": 139,
+          "code": "0139",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSc4gt6Jf7qVWu_cH-dtt1hBmSVkHzhRE93UzxHOuHyGUdXgGg/viewform?usp=header",
+          "url_hash": "1bcf57002cc7b759bb1ccfaa4f23c2c67f74e9f6431636ec7772960988821fb7",
+          "title": "Pharmacy Branch Manager - Bole Branch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:53.011Z"
         }
       ]
     }
