@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2506,
+      "next_id": 2507,
       "links": [
         {
           "id": 1,
@@ -62740,6 +62740,16 @@
           "title": "Line Process Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:00.656Z"
+        },
+        {
+          "id": 2506,
+          "code": "2506",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/iVU4qbwY02-coffee-export-manager",
+          "url_hash": "3346b798ab798b1027ea0a32352d7566e33ef863059c208373d1d430a908306d",
+          "title": "Coffee Export Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:00.900Z"
         }
       ]
     }
