@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5439,
+      "next_id": 5440,
       "links": [
         {
           "id": 1,
@@ -92070,6 +92070,16 @@
           "title": "Ethiopian Coffee Ceremony",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:05.835Z"
+        },
+        {
+          "id": 5439,
+          "code": "5439",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/party-catering-and-event-services/family-event-decorations-fXENvPXOqyNEyeggmWw9EcEn.html",
+          "url_hash": "86d21e23cca37cb64880434e60a56a1065675d6a74027fca392bf90b189d5b7c",
+          "title": "Family Event Decorations",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:06.185Z"
         }
       ]
     }
