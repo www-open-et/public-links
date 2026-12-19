@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4225,
+      "next_id": 4226,
       "links": [
         {
           "id": 1,
@@ -79930,6 +79930,16 @@
           "title": "T_shert Hitmet (ቲሸርት ህትመት)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:22.410Z"
+        },
+        {
+          "id": 4225,
+          "code": "4225",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/titer-ena-mahtem-yifelgalu-yidewulu-psDN5DOaUxrPSmYq67eMOjLF.html",
+          "url_hash": "0f43f142bdab3ddf900730cf342c48d11291c523fa7b114a39f63f8515a9c378",
+          "title": "Titer Ena Mahtem Yifelgalu Yidewulu",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:22.783Z"
         }
       ]
     }
