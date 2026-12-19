@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4062,
+      "next_id": 4063,
       "links": [
         {
           "id": 1,
@@ -78300,6 +78300,16 @@
           "title": "Water Pump 2 Inch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:29.600Z"
+        },
+        {
+          "id": 4062,
+          "code": "4062",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/farm-machinery-equipment/water-pumps-dewatering-r8uRQwjq4c8btMdTZgPV178w.html",
+          "url_hash": "b54d4b9b0e9a653fcef1c15a4da3e42fc8b854697d13e33cad55456bf8350e1d",
+          "title": "Water Pumps Dewatering",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:29.960Z"
         }
       ]
     }
