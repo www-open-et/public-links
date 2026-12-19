@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5143,
+      "next_id": 5144,
       "links": [
         {
           "id": 1,
@@ -89110,6 +89110,16 @@
           "title": "One Door Victory Frige",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:10.579Z"
+        },
+        {
+          "id": 5143,
+          "code": "5143",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/orange-205-model-frige-8kjswnza5errDXPEGNB9NrpE.html",
+          "url_hash": "8ee46d5fcdaf7045d6b56227289cf4121fe65acfec369318bbc6e46fe8beccf0",
+          "title": "Orange 205 Model Frige",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:11.001Z"
         }
       ]
     }
