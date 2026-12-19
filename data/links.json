@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7263,
+      "next_id": 7264,
       "links": [
         {
           "id": 1,
@@ -110310,6 +110310,16 @@
           "title": "On Whey 2.27kg",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:32.133Z"
+        },
+        {
+          "id": 7263,
+          "code": "7263",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/tablets/new-c-idea-cm8500-plus-256-gb-zwGNmFDr1jFJZvHoiOZJBrsx.html",
+          "url_hash": "75f751cef512c1e0b7cf759cf8d5a484d4b0466e185e1646c53af6f5af3d9c64",
+          "title": "New C idea CM8500 Plus 256 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:32.706Z"
         }
       ]
     }
