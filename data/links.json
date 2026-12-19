@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4220,
+      "next_id": 4221,
       "links": [
         {
           "id": 1,
@@ -79880,6 +79880,16 @@
           "title": "Menu Enseralen",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:20.849Z"
+        },
+        {
+          "id": 4220,
+          "code": "4220",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/post-card-enseralen-yatheri-kaarede-enesaraalane-yyYSqJC1jxisTP4yNKGmTCpd.html",
+          "url_hash": "74186ba6b948861daafca6262ef28425748a39993530f3916f2005f00d504786",
+          "title": "Post Card Enseralen (የጥሪ ካርድ እንሰራለን)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:21.157Z"
         }
       ]
     }
