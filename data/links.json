@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3530,
+      "next_id": 3531,
       "links": [
         {
           "id": 1,
@@ -72980,6 +72980,16 @@
           "title": "ባለ ፈር የልጆች ማቀፊያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:47.265Z"
+        },
+        {
+          "id": 3530,
+          "code": "3530",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/babies-and-kids-accessories/baby-gift-silicone-feeding-set-1Hza2JTZPVqrI9mubDRit01v.html",
+          "url_hash": "5b28847cbe983af337aab6a141235c041bfc5ae2dbdcbea30e46faa477018934",
+          "title": "Baby Gift Silicone Feeding Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:47.591Z"
         }
       ]
     }
