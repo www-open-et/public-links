@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7561,
+      "next_id": 7562,
       "links": [
         {
           "id": 1,
@@ -113290,6 +113290,16 @@
           "title": "Trainee Banker – Global Bank Ethiopia (15 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:54.708Z"
+        },
+        {
+          "id": 7561,
+          "code": "7561",
+          "business": "yayehutmarket",
+          "url": "https://www.globalbankethiopia.com/vacancy/",
+          "url_hash": "d064c3908626d6f4a19d9dbf7b68279ae228e53c62c58bf11d183437b4c15d46",
+          "title": "3 Job Vacancies at Global Bank – December 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:55.216Z"
         }
       ]
     }
