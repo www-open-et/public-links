@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7014,
+      "next_id": 7015,
       "links": [
         {
           "id": 1,
@@ -107820,6 +107820,16 @@
           "title": "Doosasan Excavator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:40.856Z"
+        },
+        {
+          "id": 7014,
+          "code": "7014",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/heavy-equipments-machinery/doossan-exca-xjszr42RYBR3QfWMy2E4aM7C.html",
+          "url_hash": "03bdcd55f4f51335fad0882c16936a23b5dd2c3bfbb2a182cc02cac02b9366b3",
+          "title": "Doossan Exca",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:41.282Z"
         }
       ]
     }
