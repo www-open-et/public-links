@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5853,
+      "next_id": 5854,
       "links": [
         {
           "id": 1,
@@ -96210,6 +96210,16 @@
           "title": "Kemei 2272 Hair Clipper - 200mins",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:05.401Z"
+        },
+        {
+          "id": 5853,
+          "code": "5853",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/kemei-hair-straightener-paystera-bxdghMdjt28aZWAciNqE6w6n.html",
+          "url_hash": "d5300913beb9916b59b3b380fa88b19a84593bc9efb519dc9822d1b351a96e98",
+          "title": "Kemei Hair Straightener (Paystera)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:05.840Z"
         }
       ]
     }
