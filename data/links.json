@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 893,
+      "next_id": 894,
       "links": [
         {
           "id": 1,
@@ -46610,6 +46610,16 @@
           "title": "Junior Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:03.247Z"
+        },
+        {
+          "id": 893,
+          "code": "0893",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4E6bhRBqvo-devops-engineer",
+          "url_hash": "4d98e2ab130154a29744fd88824cc9224b38e0b579e3153eba54a3f1363e60d9",
+          "title": "DevOps Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:03.470Z"
         }
       ]
     }
