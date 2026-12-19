@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6401,
+      "next_id": 6402,
       "links": [
         {
           "id": 1,
@@ -101690,6 +101690,16 @@
           "title": "Yaho Women's Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:59.939Z"
+        },
+        {
+          "id": 6401,
+          "code": "6401",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/accounting-and-finance-cvs/accountant-kyDrs3LFis7vwYyOqmmbX9RX.html",
+          "url_hash": "79b732a1b6c65ddedba8c688bd2f5f269e46357a7a2e87c018500a4c3b72812b",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:00.298Z"
         }
       ]
     }
