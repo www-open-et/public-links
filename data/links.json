@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4270,
+      "next_id": 4271,
       "links": [
         {
           "id": 1,
@@ -80380,6 +80380,16 @@
           "title": "Cinotruck. 2021model",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:37.492Z"
+        },
+        {
+          "id": 4270,
+          "code": "4270",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/trucks-commercial-agricultiral/cinotruck-400hp-mPXyctyidT6WaIFVW4RUFaDs.html",
+          "url_hash": "5a142cc0b5ec2594f82dbf9564a8593e4c960d70930f5b7751d722cb336fec67",
+          "title": "Cinotruck. 400hp.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:37.869Z"
         }
       ]
     }
