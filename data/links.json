@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4239,
+      "next_id": 4240,
       "links": [
         {
           "id": 1,
@@ -80070,6 +80070,16 @@
           "title": "Sales and Telemarketing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:27.190Z"
+        },
+        {
+          "id": 4239,
+          "code": "4239",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/salon-equipment/heavy-duty-hydraulic-reclining-barber-chair-bhwZrgzQRrfOrA8KWN4fxGr3.html",
+          "url_hash": "7ac747ecd0475f9965b6337c0d12230a6908a21636b7fc12c5125f57493007cf",
+          "title": "Heavy-duty Hydraulic Reclining Barber Chair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:27.519Z"
         }
       ]
     }
