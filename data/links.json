@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1830,
+      "next_id": 1831,
       "links": [
         {
           "id": 1,
@@ -55980,6 +55980,16 @@
           "title": "Export Operations Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:19.375Z"
+        },
+        {
+          "id": 1830,
+          "code": "1830",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Ro0b2sJQgF-supply-chain-and-logistics-manager",
+          "url_hash": "d8c5f6139c04f43ce883bdfe4d2ffe9f1bbbc426ff7ce4635ba2c4c5b6eeabc8",
+          "title": "Supply Chain and Logistics Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:19.618Z"
         }
       ]
     }
