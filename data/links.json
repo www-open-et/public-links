@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5752,
+      "next_id": 5753,
       "links": [
         {
           "id": 1,
@@ -95200,6 +95200,16 @@
           "title": "Camry Scale 100 Kg",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:15.008Z"
+        },
+        {
+          "id": 5752,
+          "code": "5752",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/store-equipments/digital-price-computing-scale-new-eLWzHGtA1HHIczWBdokjebb3.html",
+          "url_hash": "35fb0d350a7ba70ccba3188880c2381163bb351a791229cc8c56ef3725abbcfa",
+          "title": ".Digital Price Computing Scale(New)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:15.404Z"
         }
       ]
     }
