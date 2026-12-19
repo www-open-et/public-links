@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5557,
+      "next_id": 5558,
       "links": [
         {
           "id": 1,
@@ -93250,6 +93250,16 @@
           "title": "Lighting Repair and Fixture Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:54.174Z"
+        },
+        {
+          "id": 5557,
+          "code": "5557",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/repair-services/mene-tabalaashabewo-uLKjRFwaGEFjB1inP6wuaqPC.html",
+          "url_hash": "c53ad302a2ea614aac6f2d0bd166829d3dc645e963b63592ba91f806e2d8e277",
+          "title": "ምን ተበላሸብዎ ?",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:54.626Z"
         }
       ]
     }
