@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6230,
+      "next_id": 6231,
       "links": [
         {
           "id": 1,
@@ -99980,6 +99980,16 @@
           "title": "Residencial and Commerce Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:44.042Z"
+        },
+        {
+          "id": 6230,
+          "code": "6230",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/building-materials/dian-qi-dao-guan-chu-shou-pvc-conduit-and-fittings-dXDXMsgnPrm4CZ3CArBbEqVJ.html",
+          "url_hash": "865444b299fecbdea1c9804cf743707277afeb5235be6015a0c900db5eda3e6c",
+          "title": "电气导管出售 PVC Conduit and Fittings",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:44.423Z"
         }
       ]
     }
