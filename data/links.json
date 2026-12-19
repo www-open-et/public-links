@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4132,
+      "next_id": 4133,
       "links": [
         {
           "id": 1,
@@ -79000,6 +79000,16 @@
           "title": "Lawn Mower Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:52.221Z"
+        },
+        {
+          "id": 4132,
+          "code": "4132",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/manufacturing-equipments/wolfan-sacer-zxkzhGZftWECEDTZPFSfEAfY.html",
+          "url_hash": "bd8594fe0d94ef51d74b9dc87fba3e366bfc99741ca8d2a43fb8cab46419572e",
+          "title": "Wolfan Sacer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:52.527Z"
         }
       ]
     }
