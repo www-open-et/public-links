@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5974,
+      "next_id": 5975,
       "links": [
         {
           "id": 1,
@@ -97420,6 +97420,16 @@
           "title": "Aqeedatu Ahlul Hadith",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:55.774Z"
+        },
+        {
+          "id": 5974,
+          "code": "5974",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/cleaning-services/cleaning-service-tQk41gocEUfXxmKZMqHBbi5p.html",
+          "url_hash": "72148c5e17ce32874fbb800d1e7bbc25ab6930ae21bd58b303831f5ad0b26296",
+          "title": "Cleaning Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:56.172Z"
         }
       ]
     }
