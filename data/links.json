@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1816,
+      "next_id": 1817,
       "links": [
         {
           "id": 1,
@@ -55840,6 +55840,16 @@
           "title": "Senior TB Prevention Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:16.284Z"
+        },
+        {
+          "id": 1816,
+          "code": "1816",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/RZb6brnfD2-administrative-assistant",
+          "url_hash": "51d354db3680390ae0291f44cd2e662c211fffcf8fbacb7a8595f3df20839a30",
+          "title": "Administrative Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:16.512Z"
         }
       ]
     }
