@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4188,
+      "next_id": 4189,
       "links": [
         {
           "id": 1,
@@ -79560,6 +79560,16 @@
           "title": "Concrit Mixer 350liter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:10.129Z"
+        },
+        {
+          "id": 4188,
+          "code": "4188",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-equipments/electric-moter-dinaamo-w3gilKcf0bPv8hsaIBZLYMfy.html",
+          "url_hash": "d860a137db6c9b147d64f6956418938745226f8dd3a49a19bb581e6f38bd4e6c",
+          "title": "Electric Moter ዲናሞ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:10.445Z"
         }
       ]
     }
