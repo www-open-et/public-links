@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6972,
+      "next_id": 6973,
       "links": [
         {
           "id": 1,
@@ -107400,6 +107400,16 @@
           "title": "Rassasi Hawas Collection Perfume 300 Birr Discount Only for Today",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:22.844Z"
+        },
+        {
+          "id": 6972,
+          "code": "6972",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/fragrance/versace-erdos-eau-de-parfum-g7QsTnvcFRqz5u6KUdP1PVWg.html",
+          "url_hash": "8bff9039dc1a4c31e582f590f9404ebc24a5af912e167808e0aaf4310d14208c",
+          "title": "Versace Erdos Eau De Parfum",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:23.234Z"
         }
       ]
     }
