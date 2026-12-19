@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 174,
+      "next_id": 175,
       "links": [
         {
           "id": 1,
@@ -39420,6 +39420,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:58.150Z"
+        },
+        {
+          "id": 174,
+          "code": "0174",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdr4ORemot9FAYyfG6akZj0QgEVkc-_R5MXzBVIf0Zue3RK4A/viewform",
+          "url_hash": "e22e95e209eec69ed5ff90a83e1f237f5e8442da2cfdf3d6246539ef83a3bfb0",
+          "title": "CUSTOMER SERVICE OFFICER I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:58.313Z"
         }
       ]
     }
