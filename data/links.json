@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1475,
+      "next_id": 1476,
       "links": [
         {
           "id": 1,
@@ -52430,6 +52430,16 @@
           "title": "Junior Branch Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:58.721Z"
+        },
+        {
+          "id": 1475,
+          "code": "1475",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ISdhmUHIeM-project-associate-media-development",
+          "url_hash": "e8ac35c6ecadf8dd9f1092d90a319e4ebd6f92ee67cb8f77074527bc9d02e619",
+          "title": "Project Associate Media Development",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:58.914Z"
         }
       ]
     }
