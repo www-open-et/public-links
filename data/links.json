@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 187,
+      "next_id": 188,
       "links": [
         {
           "id": 1,
@@ -39550,6 +39550,16 @@
           "title": "Junior Sales Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:00.208Z"
+        },
+        {
+          "id": 187,
+          "code": "0187",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeM6LPDmXLVtX-y-VmPJ_KHYu9T00dmMRyYjt7cieudAucFpA/viewform?usp=sharing&ouid=115806127621295672851",
+          "url_hash": "385bbf381c14f1e4213f3015cebbac3c5928ff7efd033c32ac49675327d35d27",
+          "title": "SENIOR ACCOUNTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:00.388Z"
         }
       ]
     }
