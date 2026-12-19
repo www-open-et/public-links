@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6382,
+      "next_id": 6383,
       "links": [
         {
           "id": 1,
@@ -101500,6 +101500,16 @@
           "title": "Minnie Mouse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:51.255Z"
+        },
+        {
+          "id": 6382,
+          "code": "6382",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/toys/white-1-5-meter-toy-tuWKEot1qS4vDcDK0o1G0F8d.html",
+          "url_hash": "bb5145214e470005914a9e5f44055850595c1e92a46d91963d690f1df084f76e",
+          "title": "White 1.5 Meter Toy",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:51.719Z"
         }
       ]
     }
