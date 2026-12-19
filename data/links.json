@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1484,
+      "next_id": 1485,
       "links": [
         {
           "id": 1,
@@ -52520,6 +52520,16 @@
           "title": "Marketing Management Lecturer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:00.627Z"
+        },
+        {
+          "id": 1484,
+          "code": "1484",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/IfnyZO9Iio-external-auditor",
+          "url_hash": "0a27e454ecfa76b35cd116925102a1798bb98cff13bedba903eabcaafc775b57",
+          "title": "External Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:00.860Z"
         }
       ]
     }
