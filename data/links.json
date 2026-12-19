@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4415,
+      "next_id": 4416,
       "links": [
         {
           "id": 1,
@@ -81830,6 +81830,16 @@
           "title": "Eos Lotion",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:34.200Z"
+        },
+        {
+          "id": 4415,
+          "code": "4415",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/eucerin-daily-hydration-broad-spectrum-spf-15-body-lotion-i2jLan5lC40AZIF8SvqQZMv7.html",
+          "url_hash": "5f58fa61c01421fcddd10f9179f76535d6b1a303fa3d05c1d084190df443a5fb",
+          "title": "Eucerin Daily Hydration Broad Spectrum SPF 15 Body Lotion.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:34.550Z"
         }
       ]
     }
