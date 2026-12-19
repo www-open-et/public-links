@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5274,
+      "next_id": 5275,
       "links": [
         {
           "id": 1,
@@ -90420,6 +90420,16 @@
           "title": "Apple iPhone 13 Pro 256 GB Blue",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:00.953Z"
+        },
+        {
+          "id": 5274,
+          "code": "5274",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/apple-iphone-13-pro-max-256-gb-green-hlXFbgn9ncnJudOHftbtKrxL.html",
+          "url_hash": "a7055bb5e7b35ebb97399b42e8f0b54a20e44817442b3ef0c01d26ae1ad7c17e",
+          "title": "Apple iPhone 13 Pro Max 256 GB Green",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:01.339Z"
         }
       ]
     }
