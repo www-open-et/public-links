@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5811,
+      "next_id": 5812,
       "links": [
         {
           "id": 1,
@@ -95790,6 +95790,16 @@
           "title": "New Lenovo Yoga Tablet 2 10.1 64 GB Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:41.797Z"
+        },
+        {
+          "id": 5811,
+          "code": "5811",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-samsung-galaxy-tab-a11-128-gb-lgSh5FzIlO0R39CGqJYgMPXA.html",
+          "url_hash": "7e71dd38287dabea10bdf3e28f5f7d0475d20369163a23db5b8a175c2be1008f",
+          "title": "New Samsung Galaxy Tab A11+ 128 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:42.402Z"
         }
       ]
     }
