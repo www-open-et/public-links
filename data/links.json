@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4084,
+      "next_id": 4085,
       "links": [
         {
           "id": 1,
@@ -78520,6 +78520,16 @@
           "title": "Fixtec Lon More",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:36.672Z"
+        },
+        {
+          "id": 4084,
+          "code": "4084",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/garden/fountain-nozzle-stainless-steel-fountain-5q6NFOsWEwCafKCZKxQfOBtM.html",
+          "url_hash": "52601a9389b09132ec30d75ee0fdcb0ee79ba644fc34e8498f2532a888c8b1c0",
+          "title": "Fountain Nozzle, Stainless Steel Fountain",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:37.049Z"
         }
       ]
     }
