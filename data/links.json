@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6993,
+      "next_id": 6994,
       "links": [
         {
           "id": 1,
@@ -107610,6 +107610,16 @@
           "title": "ጥራታቸውን የጠበቁ ቁምሳጥን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:32.044Z"
+        },
+        {
+          "id": 6993,
+          "code": "6993",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/garden/artificial-flower-plants-giCGuCV1sa8D75ZStgbFoJXQ.html",
+          "url_hash": "0ff0ecb0c38a5186201549ade2e9b20b77f7fb8afad3bfbb49915ee059d498a6",
+          "title": "Artificial Flower Plants",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:32.470Z"
         }
       ]
     }
