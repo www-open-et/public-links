@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7227,
+      "next_id": 7228,
       "links": [
         {
           "id": 1,
@@ -109950,6 +109950,16 @@
           "title": "Haino Teko —Germany—Watch 4 Pro",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:15.388Z"
+        },
+        {
+          "id": 7227,
+          "code": "7227",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/smart-watches/m7-smart-band-fitness-watch-jOWYsq8AI5hjTuzkQVrSqII9.html",
+          "url_hash": "6fadc7106935fe54ed236c8f664d22e598a0cca1ce588ebb3e7be74a1c0e13b7",
+          "title": "M7 Smart Band Fitness Watch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:15.877Z"
         }
       ]
     }
