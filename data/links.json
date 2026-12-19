@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3954,
+      "next_id": 3955,
       "links": [
         {
           "id": 1,
@@ -77220,6 +77220,16 @@
           "title": "Amazon Fire Stick Remote Control",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:56.173Z"
+        },
+        {
+          "id": 3954,
+          "code": "3954",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/accessories-and-supplies-for-electronics/duracell-aaa-alkaline-batteries-featuring-power-boost-ingredients-v2Pmcbg5jgeDTs48vzjXO66R.html",
+          "url_hash": "8ed3e75f466efbbb519b2798d5a64ec63258f3b4748e6cebb1bc6dcf7eb17fca",
+          "title": "Duracell Aaa Alkaline Batteries Featuring Power Boost Ingredients",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:56.465Z"
         }
       ]
     }
