@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3707,
+      "next_id": 3708,
       "links": [
         {
           "id": 1,
@@ -74750,6 +74750,16 @@
           "title": "Smart Water Filter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:41.670Z"
+        },
+        {
+          "id": 3707,
+          "code": "3707",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-appliances/sokany-1000-watt-blender-yajuse-yasegaa-enaa-yabunaa-mafechaa-yufrycSgoRj2pco7yLoxbWzn.html",
+          "url_hash": "d57eb72e5e823268e3b370ac155ac00231a6297e3c08d3ee7dee9756d5268c8e",
+          "title": "Sokany 1000 Watt Blender-የጁስ፣የስጋ እና የቡና መፍጫ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:41.944Z"
         }
       ]
     }
