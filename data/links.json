@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5260,
+      "next_id": 5261,
       "links": [
         {
           "id": 1,
@@ -90280,6 +90280,16 @@
           "title": "Yemeni Honey Free Delivery Included",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:55.538Z"
+        },
+        {
+          "id": 5260,
+          "code": "5260",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/medical-equipment/original-ear-cyber-sonic-bte-hearing-aid-personal-sound-hearing-aid-mM3s0OsyvndUG2goQ38rHUPB.html",
+          "url_hash": "3253af1d30df7ca3bab4c5f8593f7b32826ce0518877620ee8b8d86f8b56432e",
+          "title": "Original Ear Cyber Sonic Bte Hearing Aid Personal Sound Hearing Aid",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:55.893Z"
         }
       ]
     }
