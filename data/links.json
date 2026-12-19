@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5150,
+      "next_id": 5151,
       "links": [
         {
           "id": 1,
@@ -89180,6 +89180,16 @@
           "title": "ትልቁ Electric Incense Burner for Bukhoor/Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:13.354Z"
+        },
+        {
+          "id": 5150,
+          "code": "5150",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/universal-food-king-onion-chopper-upJmM4TdOteuim7tT1miWdo3.html",
+          "url_hash": "a186689aaa8515d8d84b716ffd3c46b4a3824aed1fb8e7d0cc1836478a6a27d6",
+          "title": "Universal Food King Onion Chopper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:13.718Z"
         }
       ]
     }
