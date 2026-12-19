@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4867,
+      "next_id": 4868,
       "links": [
         {
           "id": 1,
@@ -86350,6 +86350,16 @@
           "title": "Haramain Amber Oud Aqua",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:15.597Z"
+        },
+        {
+          "id": 4867,
+          "code": "4867",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/fragrance/her-confession-perfume-a0L4EeAXZ9TL11ShksuxQYe0.html",
+          "url_hash": "fa75922a91da6110ca4d25516dfa6cc158b5c7a5c848fbc92e56d437c95d18bb",
+          "title": "Her Confession Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:15.926Z"
         }
       ]
     }
