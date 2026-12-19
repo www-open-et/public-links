@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5271,
+      "next_id": 5272,
       "links": [
         {
           "id": 1,
@@ -90390,6 +90390,16 @@
           "title": "Apple iPhone 13 128 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:59.674Z"
+        },
+        {
+          "id": 5271,
+          "code": "5271",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/apple-iphone-13-pro-128-gb-g5movBnNhBPZcL4CLpcGUtSz.html",
+          "url_hash": "c4bd4a8bd56bb3426770b9355a3aca08d275fc97cab53410b6fab9176e30c51f",
+          "title": "Apple iPhone 13 Pro 128 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:00.089Z"
         }
       ]
     }
