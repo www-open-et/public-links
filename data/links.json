@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6273,
+      "next_id": 6274,
       "links": [
         {
           "id": 1,
@@ -100410,6 +100410,16 @@
           "title": "Suzuki Dzire 2021 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:02.650Z"
+        },
+        {
+          "id": 6273,
+          "code": "6273",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/cars/toyota-bz4x-2023-black-nIznTDR51lBXBoB5BuKj2gCp.html",
+          "url_hash": "2d0b61cfeeab6ef0fa80836d01164b4d57d26531a898155ecd11a1d208c22946",
+          "title": "Toyota bZ4X 2023 Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:03.080Z"
         }
       ]
     }
