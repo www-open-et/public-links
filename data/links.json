@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 324,
+      "next_id": 325,
       "links": [
         {
           "id": 1,
@@ -40920,6 +40920,16 @@
           "title": "Branch Manager III",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:22.010Z"
+        },
+        {
+          "id": 324,
+          "code": "0324",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/british-council-3-job-vacancies-83068047",
+          "url_hash": "87c0da03c5eb07f58518e766053b5c8ee2a1b037f2c4beb8cb0b69e00f76a9f7",
+          "title": "British Council – 3 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:22.183Z"
         }
       ]
     }
