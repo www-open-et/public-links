@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2157,
+      "next_id": 2158,
       "links": [
         {
           "id": 1,
@@ -59250,6 +59250,16 @@
           "title": "Bid Tracker Unpaid intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:36.218Z"
+        },
+        {
+          "id": 2157,
+          "code": "2157",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/a4VIr1U3Wd-marketing-officer",
+          "url_hash": "841ad43e4dbb0031ee482c75ec53380b899c9956330d01b0101620626950de7b",
+          "title": "Marketing officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:36.488Z"
         }
       ]
     }
