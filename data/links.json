@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6586,
+      "next_id": 6587,
       "links": [
         {
           "id": 1,
@@ -103540,6 +103540,16 @@
           "title": "Part-Time Weekend CV",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:21.564Z"
+        },
+        {
+          "id": 6586,
+          "code": "6586",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/part-time-and-weekend-cvs/script-writer-dsaeISYkosipzoF4PMJud3Zu.html",
+          "url_hash": "1ea94adc363043037392a692915d62184cc4557dd9621f994b877afa72422bcd",
+          "title": "Script Writer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:21.972Z"
         }
       ]
     }
