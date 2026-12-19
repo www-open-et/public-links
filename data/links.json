@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6121,
+      "next_id": 6122,
       "links": [
         {
           "id": 1,
@@ -98890,6 +98890,16 @@
           "title": "Applied Nutrition Creatine Monohydrate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:57.852Z"
+        },
+        {
+          "id": 6121,
+          "code": "6121",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/tools-accessories/hair-steamer-cap-bx5lE2Y0k6Vl5KkgoHVtDy0W.html",
+          "url_hash": "57e66771f480df8dc4f299a3bd6e636f3afa5f56c82c606d0adb3a8b73727f21",
+          "title": "Hair Steamer Cap",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:58.203Z"
         }
       ]
     }
