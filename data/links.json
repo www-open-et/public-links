@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1656,
+      "next_id": 1657,
       "links": [
         {
           "id": 1,
@@ -54240,6 +54240,16 @@
           "title": "IT Applications & Data Quality Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:41.767Z"
+        },
+        {
+          "id": 1656,
+          "code": "1656",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MxWSTfkjCp-human-resource-senior-officer",
+          "url_hash": "718a61c4eb02426822b612dfa7b9dd754b8e2e4e7e832ab7252fa9acfd033df8",
+          "title": "Human Resource Senior Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:42.003Z"
         }
       ]
     }
