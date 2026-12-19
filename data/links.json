@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4199,
+      "next_id": 4200,
       "links": [
         {
           "id": 1,
@@ -79670,6 +79670,16 @@
           "title": "Chargeable Sander",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:13.704Z"
+        },
+        {
+          "id": 4199,
+          "code": "4199",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-tools/einhell-tc-ss-406e-scroll-saw-mSCNHck98DW5knQmvgxnSgG8.html",
+          "url_hash": "a99154f63f55a2e987cde3fa1fb9ef7466ecd5c0fae0103183216b375267a045",
+          "title": "Einhell Tc-Ss 406e Scroll Saw",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:13.992Z"
         }
       ]
     }
