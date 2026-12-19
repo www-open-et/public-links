@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4042,
+      "next_id": 4043,
       "links": [
         {
           "id": 1,
@@ -78100,6 +78100,16 @@
           "title": "1-3 months Male Purebred Maltipoo",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:23.229Z"
+        },
+        {
+          "id": 4042,
+          "code": "4042",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/driver-cvs/driving-job-nBcsVxoX6JvpqQqZhU5Vze2q.html",
+          "url_hash": "770e947ac26fa721506b9c7bc06802d189bba920282fa19adf4787fbc196d2b3",
+          "title": "Driving Job",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:23.581Z"
         }
       ]
     }
