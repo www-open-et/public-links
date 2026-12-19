@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6256,
+      "next_id": 6257,
       "links": [
         {
           "id": 1,
@@ -100240,6 +100240,16 @@
           "title": "Bz4x Head Light (የፊት መብራት)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:55.158Z"
+        },
+        {
+          "id": 6256,
+          "code": "6256",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/changan-e-star-head-lamp-led-yafite-maaberaate-isBqZzmVdM2NSXCkqNRRLimT.html",
+          "url_hash": "123568a29f5942b9b9eec756870a60d93a3f2571be663eed9613b25718e06c4a",
+          "title": "Changan E-Star Head Lamp(Led)የፊት ማብራት",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:55.543Z"
         }
       ]
     }
