@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4719,
+      "next_id": 4720,
       "links": [
         {
           "id": 1,
@@ -84870,6 +84870,16 @@
           "title": "Ultra Luxury Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:20.951Z"
+        },
+        {
+          "id": 4719,
+          "code": "4719",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/urgent-rent-building-for-office-residential-7SBuu9AbvwCkZertnXUmOhPB.html",
+          "url_hash": "02c00bc966f5543f8242942ffdeeef202f20bbaccca5523837e16eea6b45bfdc",
+          "title": "Urgent Rent Building for Office, Residential",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:21.291Z"
         }
       ]
     }
