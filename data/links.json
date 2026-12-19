@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5327,
+      "next_id": 5328,
       "links": [
         {
           "id": 1,
@@ -90950,6 +90950,16 @@
           "title": "በከፍተኛ ቅናሽ ለሽያጭ የቀረበ ቦሌ መድሃኒያለም ባለ 1 ባለ 2 ባለ 3 መኝታ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:21.604Z"
+        },
+        {
+          "id": 5327,
+          "code": "5327",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/baqeeraa-qenethu-apaaretemanete-kadaalole-rileseteete-kabaala-1-manyetaa-jamero-tashatho-liyaaleqe-nawe-yefethanu-hjRlwmCwNYashWPqqY3rcVP3.html",
+          "url_hash": "b6a8d388819cf7324a0526667afcab6bfaae40d7e16641885980fc55822e400c",
+          "title": "በቄራ ቅንጡ አፓርትመንት ከዳሎል ሪልስቴት ከባለ 1 መኝታ ጀምሮ! ተሸጦ ሊያልቅ ነው ይፍጠኑ!!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:22.042Z"
         }
       ]
     }
