@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4580,
+      "next_id": 4581,
       "links": [
         {
           "id": 1,
@@ -83480,6 +83480,16 @@
           "title": "Wireless Power Bank 10000 Mahi Battery Pack",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:31.058Z"
+        },
+        {
+          "id": 4580,
+          "code": "4580",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/wireless-power-bank-anker-mOK9PrC2YEcP9ZJcgL3NdYWR.html",
+          "url_hash": "8fc48d5b072032fa208cd6ea939c07770d9896561c1fcddd8853c2f67f3e2fb6",
+          "title": "Wireless Power Bank Anker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:31.431Z"
         }
       ]
     }
