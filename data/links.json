@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7131,
+      "next_id": 7132,
       "links": [
         {
           "id": 1,
@@ -108990,6 +108990,16 @@
           "title": "New Apple iPhone 13 Pro Max 256 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:32.172Z"
+        },
+        {
+          "id": 7131,
+          "code": "7131",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/mobile-phones/new-apple-iphone-17-pro-max-256-gb-orange-f6PwEjlT6CUA5JQHx5zbmmBA.html",
+          "url_hash": "80492f44ddda7ffbf2a89a3c67b227246940c79253d75d43855f0fd8d4fc20ad",
+          "title": "New Apple iPhone 17 Pro Max 256 GB Orange",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:32.691Z"
         }
       ]
     }
