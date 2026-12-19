@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4655,
+      "next_id": 4656,
       "links": [
         {
           "id": 1,
@@ -84230,6 +84230,16 @@
           "title": "Sofa Laser Cleaning",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:58.339Z"
+        },
+        {
+          "id": 4655,
+          "code": "4655",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cleaning-services/table-and-chair-cleaning-r8pzTLj9qiF9q0vdDaCLf0wk.html",
+          "url_hash": "fdd9f56202c675ae733098b211ac4d84f401bd3dd95de4edc2181100f79510aa",
+          "title": "Table and Chair Cleaning",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:58.746Z"
         }
       ]
     }
