@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6948,
+      "next_id": 6949,
       "links": [
         {
           "id": 1,
@@ -107160,6 +107160,16 @@
           "title": "Retractable Clothesline Rope",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:12.295Z"
+        },
+        {
+          "id": 6948,
+          "code": "6948",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/silica-gel-insole-aQ8kyDT6ZlI49nw9l9SjGMUL.html",
+          "url_hash": "4375f0f2740b51a81fd6c82cebc91c74a8bb5e5dd897c34cae70919ac0b84a19",
+          "title": "Silica Gel Insole",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:12.750Z"
         }
       ]
     }
