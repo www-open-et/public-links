@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1997,
+      "next_id": 1998,
       "links": [
         {
           "id": 1,
@@ -57650,6 +57650,16 @@
           "title": "Project Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:56.143Z"
+        },
+        {
+          "id": 1997,
+          "code": "1997",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/WEpHVIo8Km-senior-human-rights-officer",
+          "url_hash": "4b89f2d001079808e4100bda79278a1ef4d0728370c2cbd766a8496ee3523493",
+          "title": "Senior Human Rights Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:56.371Z"
         }
       ]
     }
