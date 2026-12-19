@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4716,
+      "next_id": 4717,
       "links": [
         {
           "id": 1,
@@ -84840,6 +84840,16 @@
           "title": "School Building for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:19.809Z"
+        },
+        {
+          "id": 4716,
+          "code": "4716",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/school-rent-hUs47BOo2KYrmc7I3jnoCvJu.html",
+          "url_hash": "c1edaf6a8116698ea54792401ad7d1b2c0cf53dd57983f289513b1e74dcabfbe",
+          "title": "School Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:20.168Z"
         }
       ]
     }
