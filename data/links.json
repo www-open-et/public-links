@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2376,
+      "next_id": 2377,
       "links": [
         {
           "id": 1,
@@ -61440,6 +61440,16 @@
           "title": "Monitoring Evaluation, Accountability and Learning (MEAL) Supervisor.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:29.215Z"
+        },
+        {
+          "id": 2376,
+          "code": "2376",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/fPnNWN0waj-project-coordinator-kebribeyah",
+          "url_hash": "c993987825a6eae88add43ad174c569ac55e42006d78083783119c08102a3d5c",
+          "title": "Project Coordinator (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:29.504Z"
         }
       ]
     }
