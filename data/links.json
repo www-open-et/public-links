@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6926,
+      "next_id": 6927,
       "links": [
         {
           "id": 1,
@@ -106940,6 +106940,16 @@
           "title": "Software Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:02.877Z"
+        },
+        {
+          "id": 6926,
+          "code": "6926",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/computing-and-it-cvs/ui-ux-graphic-designer-frontend-developer-eLhGjUuSrVmKhdzCAniMPk7U.html",
+          "url_hash": "1429c7121034dbc62cdf1e77465812cec8dcbe0bf117046977fc4885fddfb4fc",
+          "title": "Ui/Ux Graphic Designer | Frontend Developer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:03.312Z"
         }
       ]
     }
