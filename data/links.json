@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 33,
+      "next_id": 34,
       "links": [
         {
           "id": 1,
@@ -38010,6 +38010,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:36.641Z"
+        },
+        {
+          "id": 33,
+          "code": "0033",
+          "business": "yayehutmarket",
+          "url": "https://app.youform.com/forms/yrkbhgw7",
+          "url_hash": "f4a24a814a5baa40518498a1ccaac5263b06fe2b0b32c031f060591a14c2ef3e",
+          "title": "29 Job Vacancies at Turk Gypsum PLC – Engineering, Manufacturing, Operations & Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:36.783Z"
         }
       ]
     }
