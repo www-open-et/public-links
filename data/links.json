@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7380,
+      "next_id": 7381,
       "links": [
         {
           "id": 1,
@@ -111480,6 +111480,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:26.526Z"
+        },
+        {
+          "id": 7380,
+          "code": "7380",
+          "business": "yayehutmarket",
+          "url": "https://misconduct-disclosure-scheme.org/",
+          "url_hash": "1b74351c781cf3877a2012debfd1669e75d8cf2069d60e98fb2dcfc4425f7b6b",
+          "title": "Terms of reference for Regional Manager – South Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:27.013Z"
         }
       ]
     }
