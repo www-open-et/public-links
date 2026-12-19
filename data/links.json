@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5003,
+      "next_id": 5004,
       "links": [
         {
           "id": 1,
@@ -87710,6 +87710,16 @@
           "title": "Maximan የልብስ መተኮሻ ካውያ Steam Iron Original 1 Year Warranty",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:07.527Z"
+        },
+        {
+          "id": 5003,
+          "code": "5003",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/home-appliances/momcoc-kitchenware-set-1Kcbl90JKfzyzcOojqYtV35.html",
+          "url_hash": "d839ca67307de233d943ffead5abf172dcc5df1c660ea10819f668cec38e1fea",
+          "title": "Momcoc Kitchenware Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:07.948Z"
         }
       ]
     }
