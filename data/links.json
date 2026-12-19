@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 183,
+      "next_id": 184,
       "links": [
         {
           "id": 1,
@@ -39510,6 +39510,16 @@
           "title": "Marketing  & Sales Department Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:59.551Z"
+        },
+        {
+          "id": 183,
+          "code": "0183",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeCqcpa2DXbKePr_LsjE1i0ehBilUekHXeGdfwLG6S3AkdyzA/viewform",
+          "url_hash": "59db66d6efafcc8d80b272836831bb9327af16ec043a14a6714a21d34403f534",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:59.722Z"
         }
       ]
     }
