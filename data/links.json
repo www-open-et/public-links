@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2412,
+      "next_id": 2413,
       "links": [
         {
           "id": 1,
@@ -61800,6 +61800,16 @@
           "title": "Junior Pharmaceutical Sales Officers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:37.954Z"
+        },
+        {
+          "id": 2412,
+          "code": "2412",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/gHe8KRjmSH-project-coordinator",
+          "url_hash": "31b651323a4fadc19bca3ab4ef7898a41450a498422201f0e2a70c79786c7fcb",
+          "title": "Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:38.156Z"
         }
       ]
     }
