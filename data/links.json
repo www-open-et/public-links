@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6415,
+      "next_id": 6416,
       "links": [
         {
           "id": 1,
@@ -101830,6 +101830,16 @@
           "title": "Finishing Works",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:06.439Z"
+        },
+        {
+          "id": 6415,
+          "code": "6415",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/building-and-trades-services/mb-interior-design-and-wood-works-C0NUPj2YTKizwjYH5rjifuLR.html",
+          "url_hash": "6741fb51ee9d6c11efc1b8d5077ba817e0517524f02e1dda1bb0e6a981a09dfb",
+          "title": "Mb Interior Design and Wood Works",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:06.882Z"
         }
       ]
     }
