@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7234,
+      "next_id": 7235,
       "links": [
         {
           "id": 1,
@@ -110020,6 +110020,16 @@
           "title": "Upper Back Support",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:18.563Z"
+        },
+        {
+          "id": 7234,
+          "code": "7234",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/stage-lighting-and-effects/led-3mm-and-5m-z0yCIFDbRvxxOptijjUIBMSp.html",
+          "url_hash": "4fb106712ccb6857567c8301d62202f20ebe3be0a730bad629b3b0cfd98e433c",
+          "title": "Led 3mm and 5m",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:19.020Z"
         }
       ]
     }
