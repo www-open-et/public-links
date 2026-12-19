@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7022,
+      "next_id": 7023,
       "links": [
         {
           "id": 1,
@@ -107900,6 +107900,16 @@
           "title": "Air Conditions Fan /የሙቀት ማቀዝቀዣ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:44.504Z"
+        },
+        {
+          "id": 7022,
+          "code": "7022",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/electric-portable-spiral-immersion-water-heater-yawehaa-mamoqiyaa-fF7DEUMys4C5H7iO9V0Cg18e.html",
+          "url_hash": "78655320e82ded7c21c020443628e5a0a0110467f10e76ba02bcfe21913bf7c6",
+          "title": "Electric Portable Spiral Immersion Water Heater የውሃ መሞቂያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:44.955Z"
         }
       ]
     }
