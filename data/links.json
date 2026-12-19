@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5975,
+      "next_id": 5976,
       "links": [
         {
           "id": 1,
@@ -97430,6 +97430,16 @@
           "title": "Cleaning Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:56.172Z"
+        },
+        {
+          "id": 5975,
+          "code": "5975",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/cleaning-services/sofa-cleaning-rIljtb3Lds5H1J8Y2SIzEjGI.html",
+          "url_hash": "203f91b271bbbbc025fa54ea5e2d6b228bc5b9493f2687022e3f6fe03ccc0eaf",
+          "title": "Sofa Cleaning",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:56.588Z"
         }
       ]
     }
