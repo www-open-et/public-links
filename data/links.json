@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 762,
+      "next_id": 763,
       "links": [
         {
           "id": 1,
@@ -45300,6 +45300,16 @@
           "title": "Sales Invoice Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:38.960Z"
+        },
+        {
+          "id": 762,
+          "code": "0762",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/0rETG8Cobp-production-section-head",
+          "url_hash": "5c023e024395b192107b681970014952ae90a2856d4a0becd9256d2a0b0314c8",
+          "title": "Production Section Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:39.137Z"
         }
       ]
     }
