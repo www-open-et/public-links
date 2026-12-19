@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 662,
+      "next_id": 663,
       "links": [
         {
           "id": 1,
@@ -44300,6 +44300,16 @@
           "title": "Senior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:20.849Z"
+        },
+        {
+          "id": 662,
+          "code": "0662",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/senior-it-associate-6d056ec7",
+          "url_hash": "46d1140b3bcc1560ef7f8f4b7279e5a449b63dd3bf1d9d164142ecedf79ffa41",
+          "title": "Senior IT Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:21.009Z"
         }
       ]
     }
