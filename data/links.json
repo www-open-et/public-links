@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4017,
+      "next_id": 4018,
       "links": [
         {
           "id": 1,
@@ -77850,6 +77850,16 @@
           "title": "Power Bank 80000 Mah",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:15.136Z"
+        },
+        {
+          "id": 4017,
+          "code": "4017",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/cell-phones-tablets-accessories/power-bank-t-max-10000mah-original-fast-charge-CjyEQ2IaPohLcg8zfDt4q5Yo.html",
+          "url_hash": "837bf77b9ea84eb2b5fe7ab203c15091ea3caa3cc4b0a1669aeb1617bdb85994",
+          "title": "Power Bank T Max 10000mah (Original Fast Charge)⁠",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:15.463Z"
         }
       ]
     }
