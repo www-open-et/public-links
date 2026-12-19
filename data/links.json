@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 635,
+      "next_id": 636,
       "links": [
         {
           "id": 1,
@@ -44030,6 +44030,16 @@
           "title": "Safaricom Ethiopia Job Vacancy 2026 – 5 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:16.079Z"
+        },
+        {
+          "id": 635,
+          "code": "0635",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/sales-and-cashier-fresh-graduate-positions-2026-de3a9166",
+          "url_hash": "ca9aa7d218bc65a66671135fbbaffcbe127134c48bd1495409195d6534ec0b1b",
+          "title": "Sales and Cashier Fresh Graduate Positions 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:16.257Z"
         }
       ]
     }
