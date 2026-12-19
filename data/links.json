@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2076,
+      "next_id": 2077,
       "links": [
         {
           "id": 1,
@@ -58440,6 +58440,16 @@
           "title": "Packaging Operator - Kilinto ( on behalf of Heineken)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:13.867Z"
+        },
+        {
+          "id": 2076,
+          "code": "2076",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/YFGIe68E5b-division-head-study-design-construction",
+          "url_hash": "c71c8d7ba456182ec03be2a5b8395eeb1274ff231fedd874615bdd8c10ea8200",
+          "title": "Division Head, Study, Design & Construction",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:14.079Z"
         }
       ]
     }
