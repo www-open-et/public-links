@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4944,
+      "next_id": 4945,
       "links": [
         {
           "id": 1,
@@ -87120,6 +87120,16 @@
           "title": "Abingo Gaming Headset",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:44.902Z"
+        },
+        {
+          "id": 4944,
+          "code": "4944",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/bluetooth-neckband-wireless-headset-samsung-yg07-bass-b4pP1zcYNDnokpnFiICf7Fab.html",
+          "url_hash": "ec17fc5ea071742bbaaed03d6621e66a9866f6c61654bd11615ee0db454c6f34",
+          "title": "Bluetooth Neckband (Wireless Headset) Samsung Yg07 Bass",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:45.272Z"
         }
       ]
     }
