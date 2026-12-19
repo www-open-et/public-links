@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6324,
+      "next_id": 6325,
       "links": [
         {
           "id": 1,
@@ -100920,6 +100920,16 @@
           "title": "Diaper Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:24.832Z"
+        },
+        {
+          "id": 6324,
+          "code": "6324",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/maternity-and-pregnancy/maternity-pillow-danegale-pdNkBcW0DlCEml9JoEx3i46H.html",
+          "url_hash": "8437c6b226f8774c3bd887c1c28bc5dde3b0d2eeb7f25f18a08d84d7f040e2f7",
+          "title": "Maternity Pillow (ደንገል)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:25.272Z"
         }
       ]
     }
