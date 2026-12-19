@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5433,
+      "next_id": 5434,
       "links": [
         {
           "id": 1,
@@ -92010,6 +92010,16 @@
           "title": "አስቸኳይ የሚሸጥ የዲኮር እቃ ለዲኮር ሰሪዎች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:03.402Z"
+        },
+        {
+          "id": 5433,
+          "code": "5433",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/party-catering-and-event-services/catering-food-wtWkvRVPycqCIt0vLW6zJIfV.html",
+          "url_hash": "48899482cbd0f0c4843f37378989741bbe716cce080622caf224a5047a411adb",
+          "title": "Catering Food",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:03.752Z"
         }
       ]
     }
