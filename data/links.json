@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2068,
+      "next_id": 2069,
       "links": [
         {
           "id": 1,
@@ -58360,6 +58360,16 @@
           "title": "IT Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:12.187Z"
+        },
+        {
+          "id": 2068,
+          "code": "2068",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Y24gOH0TEW-prevention-officer",
+          "url_hash": "cfa514931e5ca786ef3eb2875ad8d9935d723d4b2750d008ca002769c3f19c8e",
+          "title": "Prevention Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:12.412Z"
         }
       ]
     }
