@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3414,
+      "next_id": 3415,
       "links": [
         {
           "id": 1,
@@ -71820,6 +71820,16 @@
           "title": "Communications and Digital Media Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:13.452Z"
+        },
+        {
+          "id": 3414,
+          "code": "3414",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/ipisg7tKE9pnFtP26",
+          "url_hash": "d5bb09518efbd735376f97118628af681672ec633c9e0288daea0775fa6a8d55",
+          "title": "Feedlot and Quarantine Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:13.721Z"
         }
       ]
     }
