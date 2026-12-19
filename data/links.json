@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6713,
+      "next_id": 6714,
       "links": [
         {
           "id": 1,
@@ -104810,6 +104810,16 @@
           "title": "Plastic Umbrella",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:27.181Z"
+        },
+        {
+          "id": 6713,
+          "code": "6713",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/accessories/rain-umbrellas-seXyaqDJJczQ7UBr1a8csL90.html",
+          "url_hash": "f72cba7555b44a190e7d4f0538b95d830624275cae777f6b246fc8de8f2fa204",
+          "title": "Rain Umbrellas",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:27.592Z"
         }
       ]
     }
