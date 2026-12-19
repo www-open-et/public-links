@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1840,
+      "next_id": 1841,
       "links": [
         {
           "id": 1,
@@ -56080,6 +56080,16 @@
           "title": "Marketing and Entertainment Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:21.584Z"
+        },
+        {
+          "id": 1840,
+          "code": "1840",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/S34fKtTxD1-creative-and-digital-marketing-supervisor",
+          "url_hash": "c66be675c10890a47c7ebb1a7430ce846c586c9c39e48c9290cafaec8c1c1520",
+          "title": "Creative and Digital Marketing Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:21.792Z"
         }
       ]
     }
