@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3909,
+      "next_id": 3910,
       "links": [
         {
           "id": 1,
@@ -76770,6 +76770,16 @@
           "title": "Forklift and Crane",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:42.375Z"
+        },
+        {
+          "id": 3909,
+          "code": "3909",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/heavy-equipments-machinery/wheel-excavator-taayare-eekesekaavaatare-belawe-gomaa-kAWwkvo2KBlQXu25ZlMSWnLA.html",
+          "url_hash": "88b8cbe101fd9a3ee881b995a308eb421af855eb339b09e87c1291a73e4d0983",
+          "title": "Wheel Excavator ታየር ኤክስካቫተር ብለው ጎማ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:42.703Z"
         }
       ]
     }
