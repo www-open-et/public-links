@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5611,
+      "next_id": 5612,
       "links": [
         {
           "id": 1,
@@ -93790,6 +93790,16 @@
           "title": "Adidas Campus Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:15.702Z"
+        },
+        {
+          "id": 5611,
+          "code": "5611",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/air-force-nocta-shoes-oJHZQEdQQdIgq3Xk87UYKxmJ.html",
+          "url_hash": "9212fed048906d322920e4ac2424c1290693742f87dfc378ac45a69cee306820",
+          "title": "Air Force Nocta Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:16.164Z"
         }
       ]
     }
