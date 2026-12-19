@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6334,
+      "next_id": 6335,
       "links": [
         {
           "id": 1,
@@ -101020,6 +101020,16 @@
           "title": "Surprise Gift(YAHO GIFTS)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:29.558Z"
+        },
+        {
+          "id": 6334,
+          "code": "6334",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/other-services/yamereqaate-gaawene-kiraaye-kfJcxaQZOV4PI3fBWZfzCAsm.html",
+          "url_hash": "7e39f268bca19a5bec3e1cfa2aedf759b13a214e3c994c628c1402fd4dd0c2bc",
+          "title": "የምርቃት ጋውን ኪራይ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:30.009Z"
         }
       ]
     }
