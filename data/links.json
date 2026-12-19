@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6902,
+      "next_id": 6903,
       "links": [
         {
           "id": 1,
@@ -106700,6 +106700,16 @@
           "title": "Procurment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:52.078Z"
+        },
+        {
+          "id": 6902,
+          "code": "6902",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/clothing/2006-07-liverpool-kit-pnmiRY48OeuLVngxwQsh8nUC.html",
+          "url_hash": "df8b3c8682dd2793d72f7823f53cce54752b945faf720179baaae41539419aa3",
+          "title": "2006/07 Liverpool Kit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:52.780Z"
         }
       ]
     }
