@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 475,
+      "next_id": 476,
       "links": [
         {
           "id": 1,
@@ -42430,6 +42430,16 @@
           "title": "Hibret Bank – 8 Job Vacancies | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:48.989Z"
+        },
+        {
+          "id": 475,
+          "code": "0475",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/hibret-bank-multiple-banking-and-it-job-vacancies-2026-d019e4c3",
+          "url_hash": "b67c52f784c04df01d88f01b03bcdbb482ac604a8f5bc07d0f54cf055841905c",
+          "title": "Hibret Bank Multiple Banking and IT Job Vacancies– 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:49.144Z"
         }
       ]
     }
