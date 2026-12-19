@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1542,
+      "next_id": 1543,
       "links": [
         {
           "id": 1,
@@ -53100,6 +53100,16 @@
           "title": "SHELTER AND OPERATIONS COORDINATOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:17.273Z"
+        },
+        {
+          "id": 1542,
+          "code": "1542",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/K0q1lj3p5j-treasury-officer",
+          "url_hash": "dfd631f1a9b3e1e02dcbbdc06939569bcb1394e88d28b2876a27c810c16b2382",
+          "title": "Treasury Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:17.494Z"
         }
       ]
     }
