@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3747,
+      "next_id": 3748,
       "links": [
         {
           "id": 1,
@@ -75150,6 +75150,16 @@
           "title": "8in1 Heat Preas Size A4",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:53.488Z"
+        },
+        {
+          "id": 3747,
+          "code": "3747",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/printing-equipment/a2-roll-laminat-machine-mrSbzLXx8cIrBe2B7LqUbQar.html",
+          "url_hash": "3d09fc56b2155e80eb3428e3314e267ed5c9cbf56274a12ea70b9cd7e34f8acb",
+          "title": "A2 Roll Laminat Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:53.818Z"
         }
       ]
     }
