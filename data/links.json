@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6280,
+      "next_id": 6281,
       "links": [
         {
           "id": 1,
@@ -100480,6 +100480,16 @@
           "title": "Professional Cleaning Services in Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:05.608Z"
+        },
+        {
+          "id": 6280,
+          "code": "6280",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/cleaning-services/professional-deep-cleaning-services-homes-offices-commercial-spaces-twBKnaunhk2NDUHd3diyQFZD.html",
+          "url_hash": "5da2a14e1439e97076a20195a5371e0eef4dc3b79f1654f2399af2f92272cb89",
+          "title": "Professional Deep Cleaning Services|Homes,Offices Commercial Spaces",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:06.014Z"
         }
       ]
     }
