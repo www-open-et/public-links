@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 17,
+      "next_id": 18,
       "links": [
         {
           "id": 1,
@@ -37850,6 +37850,16 @@
           "title": "MENTAL HEALTH AND PSYCHOSOCIAL SUPPORT (MHPSS) OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:34.391Z"
+        },
+        {
+          "id": 17,
+          "code": "0017",
+          "business": "yayehutmarket",
+          "url": "http://www.ethioiobs.net/",
+          "url_hash": "77d68ab40cbf239f0ffb46d9bdc9c76de4977ec7ae20e2d80142914b12175835",
+          "title": "Area Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:34.519Z"
         }
       ]
     }
