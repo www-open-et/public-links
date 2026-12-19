@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3515,
+      "next_id": 3516,
       "links": [
         {
           "id": 1,
@@ -72830,6 +72830,16 @@
           "title": "Online Job",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:42.830Z"
+        },
+        {
+          "id": 3515,
+          "code": "3515",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/adama/other-cvs/diesel-generator-tech-general-work-iOhGZdevhjyQUT0l51v5HFUJ.html",
+          "url_hash": "fd9241ef8f66b406886d69441e416748269781cdb97280b25d53b5d6a30e777e",
+          "title": "Diesel/Generator Tech + General Work",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:43.156Z"
         }
       ]
     }
