@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4326,
+      "next_id": 4327,
       "links": [
         {
           "id": 1,
@@ -80940,6 +80940,16 @@
           "title": "The Ultimate Shaper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:03.802Z"
+        },
+        {
+          "id": 4326,
+          "code": "4326",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/transparent-umbrella-3bpKpNoWDiGyoNXkbqDtrOOD.html",
+          "url_hash": "9aa0615995458eac985b6b3c42949638bd29867e1fb00be6d0bbb58fdddc2a1f",
+          "title": "Transparent Umbrella.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:04.301Z"
         }
       ]
     }
