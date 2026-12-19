@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3522,
+      "next_id": 3523,
       "links": [
         {
           "id": 1,
@@ -72900,6 +72900,16 @@
           "title": "የቦርጭ መሰብሰቢያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:45.007Z"
+        },
+        {
+          "id": 3522,
+          "code": "3522",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/accounting-and-finance-cvs/account-and-auditor-2tBitES2m5G0BXS0TrD77Y7g.html",
+          "url_hash": "0a25655d5703e68daec187bf337c7c991f66c412f45a814bc3a089b09f7e505e",
+          "title": "Account and Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:45.296Z"
         }
       ]
     }
