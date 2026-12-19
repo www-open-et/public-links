@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6859,
+      "next_id": 6860,
       "links": [
         {
           "id": 1,
@@ -106270,6 +106270,16 @@
           "title": "Universal Stylus Pen",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:32.479Z"
+        },
+        {
+          "id": 6859,
+          "code": "6859",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/child-care-and-education-services/alpha-home-tutors-alefaa-beete-labeete-asethanyiwoce-rbw3vVxnVn14WnMaoVhHPNmy.html",
+          "url_hash": "5317e7d94b2c23c8b277acea1591821c35db6dba55860794a45392c9ef5dcc47",
+          "title": "Alpha Home Tutors አልፋ ቤት ለቤት አስጠኚዎች",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:32.912Z"
         }
       ]
     }
