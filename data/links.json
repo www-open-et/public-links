@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1468,
+      "next_id": 1469,
       "links": [
         {
           "id": 1,
@@ -52360,6 +52360,16 @@
           "title": "Program Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:57.212Z"
+        },
+        {
+          "id": 1468,
+          "code": "1468",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/I71xVRQk3X-head-clinic",
+          "url_hash": "4eceef721279672db97b2dac868d757d565a69552ef309beee293539a6878840",
+          "title": "Head Clinic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:57.453Z"
         }
       ]
     }
