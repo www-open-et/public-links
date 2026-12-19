@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5430,
+      "next_id": 5431,
       "links": [
         {
           "id": 1,
@@ -91980,6 +91980,16 @@
           "title": "Teaching and Tutor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:02.233Z"
+        },
+        {
+          "id": 5430,
+          "code": "5430",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/party-catering-and-event-services/artificial-flower-zafs4ZW3k8E4zjK0oHazHu2m.html",
+          "url_hash": "d4d410edd21725c5e152ca90c79784ff5173ebba90d4e114f7e737d833b69194",
+          "title": "Artificial Flower",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:02.673Z"
         }
       ]
     }
