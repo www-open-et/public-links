@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3135,
+      "next_id": 3136,
       "links": [
         {
           "id": 1,
@@ -69030,6 +69030,16 @@
           "title": "Senior Critical Care Nurse",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:47.735Z"
+        },
+        {
+          "id": 3135,
+          "code": "3135",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xANHnb1kZ4-business-development-coordinator",
+          "url_hash": "bf512e9e457d9efa9a7bbfa69274c22e79e40808672eb2be9da79f89cf5c7929",
+          "title": "Business Development Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:48.023Z"
         }
       ]
     }
