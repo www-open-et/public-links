@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 901,
+      "next_id": 902,
       "links": [
         {
           "id": 1,
@@ -46690,6 +46690,16 @@
           "title": "Housekeeping Staff / Attendants",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:04.795Z"
+        },
+        {
+          "id": 901,
+          "code": "0901",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4JiLp8emgK-value-chain-lead-apiculture",
+          "url_hash": "90e370204bf425854ebee0a8e12a10dd067c41a71b5361f290bb05fe6311cdf6",
+          "title": "Value Chain Lead – Apiculture",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:04.965Z"
         }
       ]
     }
