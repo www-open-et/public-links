@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4032,
+      "next_id": 4033,
       "links": [
         {
           "id": 1,
@@ -78000,6 +78000,16 @@
           "title": "Real Madrid Home Kit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:20.167Z"
+        },
+        {
+          "id": 4032,
+          "code": "4032",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/commercial-property-for-rent/yamikaraaye-apaaretemanete-haayaahulate-22-A36zcro8Tj6L0AJEp9xUOP9f.html",
+          "url_hash": "3ce5f16acfb2721568ce6475d3358208cc61a2b9e46b5e1526bbb0c000aff8ff",
+          "title": "የሚከራይ አፓርትመንት ሃያሁለት (22)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:20.462Z"
         }
       ]
     }
