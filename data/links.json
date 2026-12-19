@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3360,
+      "next_id": 3361,
       "links": [
         {
           "id": 1,
@@ -71280,6 +71280,16 @@
           "title": "Junior Software developer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:58.239Z"
+        },
+        {
+          "id": 3360,
+          "code": "3360",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/Ms2FseQiHj1rnF6J6",
+          "url_hash": "80ad7320d5fa3e62db3b9a85ffee7ed9024a0847ee89b29302703d1b92cae442",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:58.554Z"
         }
       ]
     }
