@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6333,
+      "next_id": 6334,
       "links": [
         {
           "id": 1,
@@ -101010,6 +101010,16 @@
           "title": "እናት ምግብ ዝግጅት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:29.019Z"
+        },
+        {
+          "id": 6333,
+          "code": "6333",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/other-services/surprise-gift-yaho-gifts-reHtq5BjbIcISkvId3k8a3h8.html",
+          "url_hash": "e8ab8e60c02cf8cebd8d6bae209d0a9441d25b6389bafd7adf53801ffabfe552",
+          "title": "Surprise Gift(YAHO GIFTS)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:29.558Z"
         }
       ]
     }
