@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5436,
+      "next_id": 5437,
       "links": [
         {
           "id": 1,
@@ -92040,6 +92040,16 @@
           "title": "ደጅ Catering",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:04.550Z"
+        },
+        {
+          "id": 5436,
+          "code": "5436",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/party-catering-and-event-services/dej-catering-rvrUKnefLHPEm02HQsGl2O7c.html",
+          "url_hash": "879df1255cb9be64e9215acc9302edd94a382b05650283c1d714066460f88386",
+          "title": "Dej Catering",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:04.988Z"
         }
       ]
     }
