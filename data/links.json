@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 403,
+      "next_id": 404,
       "links": [
         {
           "id": 1,
@@ -41710,6 +41710,16 @@
           "title": "Elon Academy Job Vacancy 2026 (4 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:36.498Z"
+        },
+        {
+          "id": 403,
+          "code": "0403",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/embassy-of-canada-job-vacancy-2026-program-analyst-coordinator-754fd754",
+          "url_hash": "7c3ab01c02e9c4e876163aa3a9ad728d3a50ee44097ae3d883a853776736a57d",
+          "title": "Embassy of Canada Job Vacancy 2026 – Program Analyst/Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:36.778Z"
         }
       ]
     }
