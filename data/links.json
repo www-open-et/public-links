@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6704,
+      "next_id": 6705,
       "links": [
         {
           "id": 1,
@@ -104720,6 +104720,16 @@
           "title": "Geek Refillable Vapes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:23.179Z"
+        },
+        {
+          "id": 6704,
+          "code": "6704",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/accessories-and-supplies-for-electronics/ink-type-dye-based-ink-AXT7v4aHTjAGuSzBQvD66qV1.html",
+          "url_hash": "f10353c631aae4ca50f2539344d0a1704a708703fc7bd6510c21c85022f58483",
+          "title": "Ink Type: Dye-based Ink",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:23.655Z"
         }
       ]
     }
