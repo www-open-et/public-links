@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 596,
+      "next_id": 597,
       "links": [
         {
           "id": 1,
@@ -43640,6 +43640,16 @@
           "title": "Programme Management Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:09.581Z"
+        },
+        {
+          "id": 596,
+          "code": "0596",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/programme-technical-officer-employment-e7c84ed7",
+          "url_hash": "17078c649f535b5abc6865a8276dec6e6eb835180d1cad3c7fcff08e439d2ae9",
+          "title": "Programme Technical Officer - Employment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:09.738Z"
         }
       ]
     }
