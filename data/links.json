@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1927,
+      "next_id": 1928,
       "links": [
         {
           "id": 1,
@@ -56950,6 +56950,16 @@
           "title": "Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:40.594Z"
+        },
+        {
+          "id": 1927,
+          "code": "1927",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UYXuxcgdRh-natural-resource-officer",
+          "url_hash": "12a35b482e96ef93630e44e963228916cbc7f99623b619bcf6cb27c653acb7d1",
+          "title": "Natural Resource Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:40.803Z"
         }
       ]
     }
