@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 438,
+      "next_id": 439,
       "links": [
         {
           "id": 1,
@@ -42060,6 +42060,16 @@
           "title": "FDRE MESOB Service Job Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:42.963Z"
+        },
+        {
+          "id": 438,
+          "code": "0438",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/field-associate-5e45109c",
+          "url_hash": "59c6be4a09f5b63ec5685a55698fc0a8bc5133997bea860fc84a329d1bad1ee9",
+          "title": "Field Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:43.114Z"
         }
       ]
     }
