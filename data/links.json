@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6775,
+      "next_id": 6776,
       "links": [
         {
           "id": 1,
@@ -105430,6 +105430,16 @@
           "title": "3 in 1 Chess",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:54.577Z"
+        },
+        {
+          "id": 6775,
+          "code": "6775",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/books-and-games/3-in-1-magnetic-chess-3gyq75dJhruo9cAT8CNyHvnR.html",
+          "url_hash": "7640057fb58e61e0cc92981a619841329a7e80911762c38aed19d839b43d48e1",
+          "title": "3 in 1 Magnetic Chess",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:55.110Z"
         }
       ]
     }
