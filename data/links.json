@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5612,
+      "next_id": 5613,
       "links": [
         {
           "id": 1,
@@ -93800,6 +93800,16 @@
           "title": "Air Force Nocta Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:16.164Z"
+        },
+        {
+          "id": 5612,
+          "code": "5612",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/shoes/air-force-shoes-9Yf36vwuFAXg90CGeilpK7C7.html",
+          "url_hash": "661c0d68592e0247f9906985b6ace4de86f3a066705dc044bbbce06f61cd1ea6",
+          "title": "Air Force Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:16.619Z"
         }
       ]
     }
