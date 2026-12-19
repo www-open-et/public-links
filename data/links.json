@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3881,
+      "next_id": 3882,
       "links": [
         {
           "id": 1,
@@ -76490,6 +76490,16 @@
           "title": "Felt Coat From Soaked in Luxury",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:33.859Z"
+        },
+        {
+          "id": 3881,
+          "code": "3881",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/clothing/portugal-world-cup-jersey-3PbPM84qiKZL9WbgQN7M0r31.html",
+          "url_hash": "a0998775e53b0d360f7040f169f3bf1118f0f92cdb2f062f0d8736a87172d21b",
+          "title": "Portugal World Cup Jersey",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:34.139Z"
         }
       ]
     }
