@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6474,
+      "next_id": 6475,
       "links": [
         {
           "id": 1,
@@ -102420,6 +102420,16 @@
           "title": "Soft Paper Holder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:32.389Z"
+        },
+        {
+          "id": 6474,
+          "code": "6474",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/decor-accessories/table-clocks-bkXcjlK7OS8OyRxSCdvISXgX.html",
+          "url_hash": "1634e3a70a00f4479aa116e068bc353ab434970a1865b97b5426c6755a1ee109",
+          "title": "Table Clocks",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:32.783Z"
         }
       ]
     }
