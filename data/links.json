@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2210,
+      "next_id": 2211,
       "links": [
         {
           "id": 1,
@@ -59780,6 +59780,16 @@
           "title": "Operation Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:48.523Z"
+        },
+        {
+          "id": 2210,
+          "code": "2210",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/bKJdxfEQ46-cashier-and-finance-clerk",
+          "url_hash": "b31df6a1c41de2e262452a17c006942ac51cfef9cee13f44c7ccf91aa6e14f15",
+          "title": "Cashier and Finance Clerk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:48.763Z"
         }
       ]
     }
