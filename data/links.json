@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2479,
+      "next_id": 2480,
       "links": [
         {
           "id": 1,
@@ -62470,6 +62470,16 @@
           "title": "Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:54.070Z"
+        },
+        {
+          "id": 2479,
+          "code": "2479",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/hj2x12Ap2B-senior-accountant",
+          "url_hash": "65b1ae0fd1511f5f57eadce93b6483d5ffb8cc0441c8f9a46c83feb2f6f2eceb",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:54.293Z"
         }
       ]
     }
