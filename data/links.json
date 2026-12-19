@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 431,
+      "next_id": 432,
       "links": [
         {
           "id": 1,
@@ -41990,6 +41990,16 @@
           "title": "Expert Governance and Peacebuilding",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:41.945Z"
+        },
+        {
+          "id": 431,
+          "code": "0431",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/external-relations-officer-99766b79",
+          "url_hash": "9e051e11cbfaa2b1f48260aa5d6db47a8d8c7c64a7ba1cc030e123e655fb6bff",
+          "title": "External Relations Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:42.080Z"
         }
       ]
     }
