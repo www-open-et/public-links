@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1530,
+      "next_id": 1531,
       "links": [
         {
           "id": 1,
@@ -52980,6 +52980,16 @@
           "title": "Marketing and Brand Officer/GP",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:14.830Z"
+        },
+        {
+          "id": 1530,
+          "code": "1530",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/JlRISDjEx1-medical-laboratory-technologist",
+          "url_hash": "ed1789ea03d361be2d75d33ef0668ea798ea8cd627ee18a658e3acbf66b82d1d",
+          "title": "Medical Laboratory Technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:15.022Z"
         }
       ]
     }
