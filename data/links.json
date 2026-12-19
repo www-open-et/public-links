@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5486,
+      "next_id": 5487,
       "links": [
         {
           "id": 1,
@@ -92540,6 +92540,16 @@
           "title": "Leo Vetical Pump (Laviago) 2.5 Hp Evpm2-11",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:24.132Z"
+        },
+        {
+          "id": 5486,
+          "code": "5486",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/plumbing-and-water-supply/leo-water-pump-1hp-apm75-tCQOhCKhnJNmrPljT8bj4L7W.html",
+          "url_hash": "2ca64d97c041bedfbf718a26214a3c8697d9223e0efaed9253503a36d3c19533",
+          "title": "Leo Water Pump 1hp(Apm75)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:24.510Z"
         }
       ]
     }
