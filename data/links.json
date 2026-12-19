@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2218,
+      "next_id": 2219,
       "links": [
         {
           "id": 1,
@@ -59860,6 +59860,16 @@
           "title": "Site Engineer – Building Construction",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:50.348Z"
+        },
+        {
+          "id": 2218,
+          "code": "2218",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/bWnnpz2jMh-invitation-for-the-provision-of-external-audit-service",
+          "url_hash": "ad068af797318e144e95610a6d043246ed7293ed3ca198c60949447934e9d06b",
+          "title": "Invitation for the provision of external audit service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:50.635Z"
         }
       ]
     }
