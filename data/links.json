@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4777,
+      "next_id": 4778,
       "links": [
         {
           "id": 1,
@@ -85450,6 +85450,16 @@
           "title": "New Laptop Dell Precision 5540 16GB Intel Core i7 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:42.295Z"
+        },
+        {
+          "id": 4777,
+          "code": "4777",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-dell-xps-15-16gb-intel-core-i7-ssd-1t-hxlXbT9FPLcKdrkRw8vavKxk.html",
+          "url_hash": "ba9c821765d143a26c67e7a65905392e5aa91dc2a1e1727ad6a83275e3275870",
+          "title": "New Laptop Dell XPS 15 16GB Intel Core i7 SSD 1T",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:42.670Z"
         }
       ]
     }
