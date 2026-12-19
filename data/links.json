@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1751,
+      "next_id": 1752,
       "links": [
         {
           "id": 1,
@@ -55190,6 +55190,16 @@
           "title": "የፋይናንስ ኃላፊ (Finance Head)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:02.134Z"
+        },
+        {
+          "id": 1751,
+          "code": "1751",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/PXJLKP4Q8c-sales-person",
+          "url_hash": "4e5e769805a9c5deecc37badaecc7b382c0a3650bf028ab567daf805c10789fc",
+          "title": "Sales person",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:02.398Z"
         }
       ]
     }
