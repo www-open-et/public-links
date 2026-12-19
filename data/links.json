@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6012,
+      "next_id": 6013,
       "links": [
         {
           "id": 1,
@@ -97800,6 +97800,16 @@
           "title": "ሱፐር የጄኔሬተር ጥገና Super Generator Maintenance and Repair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:11.432Z"
+        },
+        {
+          "id": 6012,
+          "code": "6012",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/sales-and-telemarketing-cvs/job-application-8Z8KdFcMEg4JBxxRBljhXVOt.html",
+          "url_hash": "3cd48431c43cb7001a5506a40b271230803d8fd32fdc68d05e13302ee651eddb",
+          "title": "Job Application",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:11.807Z"
         }
       ]
     }
