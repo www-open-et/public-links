@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3576,
+      "next_id": 3577,
       "links": [
         {
           "id": 1,
@@ -73440,6 +73440,16 @@
           "title": "3 Pc Baby Jumpsuit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:01.013Z"
+        },
+        {
+          "id": 3576,
+          "code": "3576",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-clothing/3-piece-newborn-baby-f6lnpCju00xVKPt1ZIUx5P4b.html",
+          "url_hash": "f95e4ac58a89bc99b0633b80dd21de8717e67d8623646241768f2cf07c4d6c5b",
+          "title": "3‒ Piece Newborn Baby",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:01.334Z"
         }
       ]
     }
