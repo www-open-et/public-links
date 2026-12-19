@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4310,
+      "next_id": 4311,
       "links": [
         {
           "id": 1,
@@ -80780,6 +80780,16 @@
           "title": "Full Shape Wear for Women's",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:54.317Z"
+        },
+        {
+          "id": 4310,
+          "code": "4310",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/high-quality-polarized-shades-fjnFrAtTKeZ2fLnQBP1vSHcP.html",
+          "url_hash": "09f3726543f90897ebac620e7146cff55329b6ab015782f051817d321147ac90",
+          "title": "High Quality Polarized Shades",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:55.013Z"
         }
       ]
     }
