@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1640,
+      "next_id": 1641,
       "links": [
         {
           "id": 1,
@@ -54080,6 +54080,16 @@
           "title": "IT Infrastructure & Cyber Security Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:38.339Z"
+        },
+        {
+          "id": 1640,
+          "code": "1640",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/MPiLCPbqmQ-marketing-manager-dairy-consumer-products",
+          "url_hash": "13fe71904709e248172bce34f48ffb93977dd2172b8a06c06a06d137a8330f97",
+          "title": "Marketing Manager – Dairy & Consumer Products",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:38.583Z"
         }
       ]
     }
