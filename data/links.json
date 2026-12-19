@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6538,
+      "next_id": 6539,
       "links": [
         {
           "id": 1,
@@ -103060,6 +103060,16 @@
           "title": "Yaho Birthday Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:00.554Z"
+        },
+        {
+          "id": 6538,
+          "code": "6538",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/jewellery-and-watches/yaho-birthday-gift-package-v3W39WzI93tFS9aD3zS7VNHK.html",
+          "url_hash": "14ffb3a4477dff4047baaeb29badc9bd1d406cc5662d30f745ca91f459a525fb",
+          "title": "Yaho Birthday Gift Package",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:00.941Z"
         }
       ]
     }
