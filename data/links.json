@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 316,
+      "next_id": 317,
       "links": [
         {
           "id": 1,
@@ -40840,6 +40840,16 @@
           "title": "Belayab Motors – 12 Job Vacancies in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:20.635Z"
+        },
+        {
+          "id": 316,
+          "code": "0316",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/belayab-motors-fresh-graduate-jobs-2026-accounting-and-engineering-positions-97fa9aa1",
+          "url_hash": "17f65c9813f99c9424bccffb98985b63c5a286842485025a0ee8cdd72ef3e118",
+          "title": "Belayab Motors Fresh Graduate Jobs 2026 – Accounting and Engineering Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:20.783Z"
         }
       ]
     }
