@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7019,
+      "next_id": 7020,
       "links": [
         {
           "id": 1,
@@ -107870,6 +107870,16 @@
           "title": "Loader ZCMG Foreign Used",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:43.143Z"
+        },
+        {
+          "id": 7019,
+          "code": "7019",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/heavy-equipments-machinery/loaders-2025-model-BdCefgr8SAkwdhaNe9IXyGTf.html",
+          "url_hash": "b1a93200cdcf79754c87bc93142af3af88434b534be01c35f41155e39e84a4a9",
+          "title": "Loaders. 2025. Model",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:43.534Z"
         }
       ]
     }
