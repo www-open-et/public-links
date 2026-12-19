@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6761,
+      "next_id": 6762,
       "links": [
         {
           "id": 1,
@@ -105290,6 +105290,16 @@
           "title": "Black Nike Gym Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:48.480Z"
+        },
+        {
+          "id": 6761,
+          "code": "6761",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/bags/blue-back-pack-zj67ySUe6uGnjT66LDweOJct.html",
+          "url_hash": "740116479a81fd18315f08ae5c3217a67016dd8aafcf94850b1ce5165df19222",
+          "title": "Blue Back Pack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:48.910Z"
         }
       ]
     }
