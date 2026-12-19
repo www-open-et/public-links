@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1988,
+      "next_id": 1989,
       "links": [
         {
           "id": 1,
@@ -57560,6 +57560,16 @@
           "title": "Milk Truck Driver (Bishoftu)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:54.154Z"
+        },
+        {
+          "id": 1988,
+          "code": "1988",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/W8Dp19HyF8-animal-feed-area-sales-coordinator",
+          "url_hash": "94eba3dd2287c511877ef105e2f935c3670fb074f5e8eeaf171a8019de4f0615",
+          "title": "Animal Feed Area sales coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:54.407Z"
         }
       ]
     }
