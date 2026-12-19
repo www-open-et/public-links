@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6890,
+      "next_id": 6891,
       "links": [
         {
           "id": 1,
@@ -106580,6 +106580,16 @@
           "title": "Home Tutor Above Grade 5",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:46.163Z"
+        },
+        {
+          "id": 6890,
+          "code": "6890",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/classes-and-courses/yaenegudaaye-masherume-amaraarate-tagebaaraawi-selethanaa-2KBufY9tKkAa6dS12NPTbhVA.html",
+          "url_hash": "23661184824dae3aaa35a273ea7fdd77759187e360deecf3d04397b138b3408f",
+          "title": "የእንጉዳይ/ መሽሩም አመራረት ተግባራዊ ስልጠና",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:46.559Z"
         }
       ]
     }
