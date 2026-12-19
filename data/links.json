@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2759,
+      "next_id": 2760,
       "links": [
         {
           "id": 1,
@@ -65270,6 +65270,16 @@
           "title": "Accounts Receivable Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:03.757Z"
+        },
+        {
+          "id": 2759,
+          "code": "2759",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/oCYhJzfMWW-manager-enterprise-solutions-and-applications",
+          "url_hash": "c725b5cd927afc39eff2040f3f26380391454e0d0f0be326d544c9eb9e4853f2",
+          "title": "Manager, Enterprise Solutions and Applications",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:03.987Z"
         }
       ]
     }
