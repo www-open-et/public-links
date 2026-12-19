@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4601,
+      "next_id": 4602,
       "links": [
         {
           "id": 1,
@@ -83690,6 +83690,16 @@
           "title": "Casual Cotton Pant, Coat and Tshirt Color: Brown and Blue",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:38.905Z"
+        },
+        {
+          "id": 4601,
+          "code": "4601",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-clothing/cherry-baby-swaddle-bcFmdC2cRRKYGTTL4E2DGSWh.html",
+          "url_hash": "b6804fa0710774c7dfa3929a91342313192a97d69b5d9e5e64eda55e6a76df1e",
+          "title": "Cherry Baby Swaddle",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:39.226Z"
         }
       ]
     }
