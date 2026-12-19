@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2955,
+      "next_id": 2956,
       "links": [
         {
           "id": 1,
@@ -67230,6 +67230,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:57.622Z"
+        },
+        {
+          "id": 2955,
+          "code": "2955",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/sWaIwzK2Zl-a-project-coordinator-human-resources-for-health-hrh-development-system-strengthening-project",
+          "url_hash": "a569e6e77bba61d1c0a67e73db6e491a2a3f5519ac2f892c75bdfe02fcdf578a",
+          "title": "Monitoring, Evaluation, Learning and Reporting (MELR) Officer – Human Resources for Health (HRH) Dev",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:57.870Z"
         }
       ]
     }
