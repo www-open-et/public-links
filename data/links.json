@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5829,
+      "next_id": 5830,
       "links": [
         {
           "id": 1,
@@ -95970,6 +95970,16 @@
           "title": "New Samsung Galaxy Tab S7 256 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:55.076Z"
+        },
+        {
+          "id": 5829,
+          "code": "5829",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-samsung-galaxy-tab-s7-64-gb-jZPaaU3YZMNhLnTOEUvFHvmu.html",
+          "url_hash": "1f3d038432210d67f0a3c9215fba66f1c4cd449b50591357440b31e744f415b7",
+          "title": "New Samsung Galaxy Tab S7+ 64 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:55.598Z"
         }
       ]
     }
