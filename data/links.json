@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1179,
+      "next_id": 1180,
       "links": [
         {
           "id": 1,
@@ -49470,6 +49470,16 @@
           "title": "Senior or Deputy Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:58.267Z"
+        },
+        {
+          "id": 1179,
+          "code": "1179",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/AfBIWybu0K-junior-researcher",
+          "url_hash": "cfbe1c978fc9f03f28a9e3fe5efd6c091d0c0b205d570fc81612379198d334a4",
+          "title": "Junior Researcher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:58.479Z"
         }
       ]
     }
