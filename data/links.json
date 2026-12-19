@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6781,
+      "next_id": 6782,
       "links": [
         {
           "id": 1,
@@ -105490,6 +105490,16 @@
           "title": "Large Size ( 33cm ) Wooden Chess",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:57.377Z"
+        },
+        {
+          "id": 6781,
+          "code": "6781",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/books-and-games/playing-plastic-cards-xqPewCl2qNNiG00mdzeCrxh3.html",
+          "url_hash": "b640df637f0248c0e32a469b1c5c2f1057ac80c0d98008e046c7371f28fe6483",
+          "title": "Playing Plastic Cards",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:57.825Z"
         }
       ]
     }
