@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3377,
+      "next_id": 3378,
       "links": [
         {
           "id": 1,
@@ -71450,6 +71450,16 @@
           "title": "FDRE MESOB Service Job Vacancy 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:03.258Z"
+        },
+        {
+          "id": 3377,
+          "code": "3377",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/V4N8mWzv1RNLEYtd6",
+          "url_hash": "a199307d5db98490803107e7af493515eeea58f33c0a49ae5e955872b11d2783",
+          "title": "Online Customs Duty-Free Request Application and Approval Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:03.519Z"
         }
       ]
     }
