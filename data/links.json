@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2372,
+      "next_id": 2373,
       "links": [
         {
           "id": 1,
@@ -61400,6 +61400,16 @@
           "title": "Procurement & Import Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:28.142Z"
+        },
+        {
+          "id": 2372,
+          "code": "2372",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/fMegSQoOTo-national-immunization-his-advisor-consultant",
+          "url_hash": "3cf15694add4c934571487967a857775d0f87322dcc83b253347f6e4b905ea25",
+          "title": "National immunization HIS advisor (consultant)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:28.362Z"
         }
       ]
     }
