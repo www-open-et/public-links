@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3999,
+      "next_id": 4000,
       "links": [
         {
           "id": 1,
@@ -77670,6 +77670,16 @@
           "title": "Ceiling and Partition Interior Finishing Work",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:09.776Z"
+        },
+        {
+          "id": 3999,
+          "code": "3999",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/building-and-trades-services/geomembrane-welding-work-gcu9QPywrPzZeOc1u5ONvvo.html",
+          "url_hash": "be4a2bedcb22dadf4d09616037cbd017360928275705ff521f7ee58896f9254b",
+          "title": "Geomembrane Welding Work",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:10.068Z"
         }
       ]
     }
