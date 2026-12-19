@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3788,
+      "next_id": 3789,
       "links": [
         {
           "id": 1,
@@ -75560,6 +75560,16 @@
           "title": "Aloe Vera Moisturizer Gel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:05.864Z"
+        },
+        {
+          "id": 3788,
+          "code": "3788",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/skin-care/dr-rashal-sunscreen-ni8OmZStrRetKVL2xG8NKERJ.html",
+          "url_hash": "e4738beff1aa2c75c96b924dc36eca9bb0437008ce76bf9822c9b3ceec29050c",
+          "title": "Dr Rashal Sunscreen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:06.143Z"
         }
       ]
     }
