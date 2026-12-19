@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3089,
+      "next_id": 3090,
       "links": [
         {
           "id": 1,
@@ -68570,6 +68570,16 @@
           "title": "Quality Assurance Lead (Bishoftu)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:35.058Z"
+        },
+        {
+          "id": 3089,
+          "code": "3089",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vyOQvDm35y-hst-consulting-is-looking-for-experienced-energetic-and-committed-recruitment-platform-marketing-and-business-development-senior-officer",
+          "url_hash": "2f0a6a6dbed20353689488f22c4e748b889b14276129f72eb37ede1e82b63aa7",
+          "title": "HST Consulting is looking for experienced, energetic, and committed Recruitment Platform Marketing a",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:35.354Z"
         }
       ]
     }
