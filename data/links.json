@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5481,
+      "next_id": 5482,
       "links": [
         {
           "id": 1,
@@ -92490,6 +92490,16 @@
           "title": "Wedding Photo and Videos",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:21.955Z"
+        },
+        {
+          "id": 5481,
+          "code": "5481",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/photography-and-video-services/wedding-photo-v5lYIbIq1XownSEeIXEdMUi6.html",
+          "url_hash": "35da0309e0a403947a6106aebc9d242a5d4093ae97b3c3fa3e5497f162b461a8",
+          "title": "Wedding Photo",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:22.456Z"
         }
       ]
     }
