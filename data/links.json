@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5459,
+      "next_id": 5460,
       "links": [
         {
           "id": 1,
@@ -92270,6 +92270,16 @@
           "title": "Dog Leashes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:13.235Z"
+        },
+        {
+          "id": 5459,
+          "code": "5459",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/pets-accessories/dogs-leash-9PxGTKyrKqqWYVeVGUI9J1VR.html",
+          "url_hash": "f3951945d52217970b517bcc09d1f8523b14fe5df9dbcad8d218b3a713b34cb9",
+          "title": "Dogs Leash",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:13.623Z"
         }
       ]
     }
