@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5550,
+      "next_id": 5551,
       "links": [
         {
           "id": 1,
@@ -93180,6 +93180,16 @@
           "title": "Electrician, Technician , Fridge and Washing Machine Maintenance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:51.324Z"
+        },
+        {
+          "id": 5550,
+          "code": "5550",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/repair-services/electrician-zkL3dMw0jpDX3Frpz37HIviQ.html",
+          "url_hash": "ac5293c4b33d1eb894a4fde6acd13cb61fd8c76b05e2397f89e0da410513d8ef",
+          "title": "Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:51.781Z"
         }
       ]
     }
