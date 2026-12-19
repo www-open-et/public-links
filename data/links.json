@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5779,
+      "next_id": 5780,
       "links": [
         {
           "id": 1,
@@ -95470,6 +95470,16 @@
           "title": "Organic Psyllium Husk (1400mg) 180 Capsules",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:26.420Z"
+        },
+        {
+          "id": 5779,
+          "code": "5779",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/organic-spiriluna-90-capsule-2000mg-kLrEUFWLbHo29x6UH6lIwzjh.html",
+          "url_hash": "8856666128efaf0eb45a3244de302a3d3bc31819fcdf79f8dc95acdd7b3ffc01",
+          "title": "Organic Spiriluna 90 Capsule 2000mg",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:26.790Z"
         }
       ]
     }
