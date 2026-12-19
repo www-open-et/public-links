@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3564,
+      "next_id": 3565,
       "links": [
         {
           "id": 1,
@@ -73320,6 +73320,16 @@
           "title": "Steel Factory #Roofing, Corrugated, Ega, Decra",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:57.388Z"
+        },
+        {
+          "id": 3564,
+          "code": "3564",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/building-materials/turkey-imported-and-local-metal-products-pFXQ1JCGfZieu9VzOaeI2qKV.html",
+          "url_hash": "887a37f31c69235b3e095f4b2ed80f96e482b142cf3c44fb483fe96873bdcb65",
+          "title": "Turkey Imported And Local Metal Products",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:57.745Z"
         }
       ]
     }
