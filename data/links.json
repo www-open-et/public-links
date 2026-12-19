@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5261,
+      "next_id": 5262,
       "links": [
         {
           "id": 1,
@@ -90290,6 +90290,16 @@
           "title": "Original Ear Cyber Sonic Bte Hearing Aid Personal Sound Hearing Aid",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:55.893Z"
+        },
+        {
+          "id": 5261,
+          "code": "5261",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/medical-equipment/original-littman-classic-iii-3-stethoscope-ko6KEqWnLLoC3FG8uhElStlh.html",
+          "url_hash": "af1e265ab673d0e0ff715b20e4774194043b40a81971c6b5cf2e4b5192234a96",
+          "title": "Original Littman Classic Iii (3) Stethoscope",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:56.212Z"
         }
       ]
     }
