@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4156,
+      "next_id": 4157,
       "links": [
         {
           "id": 1,
@@ -79240,6 +79240,16 @@
           "title": "Wheelchair四個wheelchair米粒wheelchair與否wheelchair來到wheelchair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:59.841Z"
+        },
+        {
+          "id": 4156,
+          "code": "4156",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/mobile-phones/apple-iphone-13-128-gb-black-cCDTCty1RsTMBCdCH0MSdU69.html",
+          "url_hash": "bce4e74783111a132a044eac37c7d2f80eb8758809fa5663e406937c09f5ce68",
+          "title": "Apple iPhone 13 128 GB Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:00.199Z"
         }
       ]
     }
