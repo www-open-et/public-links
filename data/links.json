@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3546,
+      "next_id": 3547,
       "links": [
         {
           "id": 1,
@@ -73140,6 +73140,16 @@
           "title": "Lunch Boxkids Lunch Box",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:52.089Z"
+        },
+        {
+          "id": 3546,
+          "code": "3546",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/bags/luxury-baby-sky-bag-with-changing-mat-original-quality-yaenaatoce-boresaa-5C3trm0atocKF1zQrrtF123T.html",
+          "url_hash": "f355c815e615c2055a14d35a24be4e2f43d3dade3dc13badf58954dede8bbc3b",
+          "title": "“Luxury Baby Sky Bag With Changing Mat – Original Quality”- የእናቶች ቦርሳ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:52.361Z"
         }
       ]
     }
