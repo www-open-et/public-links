@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5042,
+      "next_id": 5043,
       "links": [
         {
           "id": 1,
@@ -88100,6 +88100,16 @@
           "title": "7bdrm House in Bole Rwandan for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:22.571Z"
+        },
+        {
+          "id": 5042,
+          "code": "5042",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-rent/furnished-13bdrm-house-in-bole-for-rent-kNeiq9OmRBx6dwHbNfYQZiLY.html",
+          "url_hash": "1e8752a7eed66c95d99331e908fffc15882ae2640e91853e978bc02842c2ca3d",
+          "title": "Furnished 13bdrm House in Bole for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:22.952Z"
         }
       ]
     }
