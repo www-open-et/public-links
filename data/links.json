@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2230,
+      "next_id": 2231,
       "links": [
         {
           "id": 1,
@@ -59980,6 +59980,16 @@
           "title": "Emergency & Critical Care Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:53.204Z"
+        },
+        {
+          "id": 2230,
+          "code": "2230",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/bv4WaZ3Z2l-senior-campaign-officer",
+          "url_hash": "1a3a8a316a3cb7d6a8ce1a46eaabb84bdda52a6c320016eba03860bf1105acff",
+          "title": "Senior Campaign Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:53.412Z"
         }
       ]
     }
