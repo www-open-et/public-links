@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7135,
+      "next_id": 7136,
       "links": [
         {
           "id": 1,
@@ -109030,6 +109030,16 @@
           "title": "New Samsung Galaxy A37 256 GB Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:33.981Z"
+        },
+        {
+          "id": 7135,
+          "code": "7135",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/mobile-phones/new-samsung-galaxy-m17-5g-128-gb-white-r8RS1YteAMeIGe8zWSWbdMF1.html",
+          "url_hash": "83a981e2ddb9676f361a5b765125be6e99cafef3c60e3a564143845173e85717",
+          "title": "New Samsung Galaxy M17 5G 128 GB White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:34.412Z"
         }
       ]
     }
