@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2854,
+      "next_id": 2855,
       "links": [
         {
           "id": 1,
@@ -66220,6 +66220,16 @@
           "title": "HEAD CHEF",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:30.041Z"
+        },
+        {
+          "id": 2854,
+          "code": "2854",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qHRrCPItwH-accountant-treasury",
+          "url_hash": "9450dfafe0a0299070f2ce2c08fb491dc951aad7916f533de7bc94b79478fff0",
+          "title": "Accountant- Treasury",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:30.365Z"
         }
       ]
     }
