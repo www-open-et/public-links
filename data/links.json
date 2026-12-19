@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7304,
+      "next_id": 7305,
       "links": [
         {
           "id": 1,
@@ -110720,6 +110720,16 @@
           "title": "Cacion Kena Tesabi",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:51.418Z"
+        },
+        {
+          "id": 7304,
+          "code": "7304",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/cacion-only-cash-iDGz0S2qae1d4UcvKwn3OtH9.html",
+          "url_hash": "05627c0141496c82770c98837d4aeb07f0757f8f0655fcb8fa844df53f2a66f1",
+          "title": "Cacion Only Cash",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:51.902Z"
         }
       ]
     }
