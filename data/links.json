@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6881,
+      "next_id": 6882,
       "links": [
         {
           "id": 1,
@@ -106490,6 +106490,16 @@
           "title": "የህፃናት ፍራሾች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:42.186Z"
+        },
+        {
+          "id": 6881,
+          "code": "6881",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-furniture/yaleje-alegaa-childrens-bed-5fScpX29EhvibEK8SoYujG4t.html",
+          "url_hash": "00ddab33ad9a7708bb54fe9010a0e1903ec52a26fa7b6703857ae74c18e816d1",
+          "title": "የልጅ አልጋ /Childrens Bed",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:42.705Z"
         }
       ]
     }
