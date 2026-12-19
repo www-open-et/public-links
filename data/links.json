@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4008,
+      "next_id": 4009,
       "links": [
         {
           "id": 1,
@@ -77760,6 +77760,16 @@
           "title": "Engines – Reliable Petrol Diesel Engines For Every Job",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:12.524Z"
+        },
+        {
+          "id": 4008,
+          "code": "4008",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/car-parts-and-accessories/long-march-12-00r20-brand-lm911-truck-tire-9DKQHyEoH6ZXo61p7iSDdjB.html",
+          "url_hash": "7ec798c7b7ba07c468d4c4c2d1b4aab320695c61604e33701c4dabb2a53795ee",
+          "title": "Long March 12.00r20 Brand Lm911 Truck Tire,",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:12.839Z"
         }
       ]
     }
