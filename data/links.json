@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5886,
+      "next_id": 5887,
       "links": [
         {
           "id": 1,
@@ -96540,6 +96540,16 @@
           "title": "Androidtv Ultra Hd Set-Top Box",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:18.327Z"
+        },
+        {
+          "id": 5886,
+          "code": "5886",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/blue-star-55-inch-hkM5bDeAp4SRrRHCmQ7bORfj.html",
+          "url_hash": "3cc1cb2fd68f312a269900bb0adaf69a072883c6dd824e2d04a5ae9a59db1e16",
+          "title": "Blue Star 55 Inch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:18.840Z"
         }
       ]
     }
