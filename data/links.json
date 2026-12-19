@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2606,
+      "next_id": 2607,
       "links": [
         {
           "id": 1,
@@ -63740,6 +63740,16 @@
           "title": "Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:25.429Z"
+        },
+        {
+          "id": 2606,
+          "code": "2606",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/kZVLwnovzm-service-vehicle-driver",
+          "url_hash": "feb3a1c2f071e9cd6536fea3e9c7d244f8513b401414029bba182017ee4fceac",
+          "title": "Service Vehicle Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:25.665Z"
         }
       ]
     }
