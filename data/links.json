@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4050,
+      "next_id": 4051,
       "links": [
         {
           "id": 1,
@@ -78180,6 +78180,16 @@
           "title": "Compressor Sali",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:25.656Z"
+        },
+        {
+          "id": 4050,
+          "code": "4050",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/farm-machinery-equipment/cordless-drill-hraixEr6ezKv0CHfvWHmRhuQ.html",
+          "url_hash": "febe9fc00566126b514339175ee670f4a25e6fec30afbb58d8e4e31583df1ceb",
+          "title": "Cordless Drill",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:26.004Z"
         }
       ]
     }
