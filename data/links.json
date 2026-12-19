@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4058,
+      "next_id": 4059,
       "links": [
         {
           "id": 1,
@@ -78260,6 +78260,16 @@
           "title": "Rain Gun Jet Type",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:28.331Z"
+        },
+        {
+          "id": 4058,
+          "code": "4058",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/farm-machinery-equipment/robin-gasoline-engine-9hp-phlbQaVKqwZ2Lf4boUNMV96m.html",
+          "url_hash": "c58689fddc8fb8f033b7f4cdd4e1acba4bbe99827f7d5cace6876be9da2f0039",
+          "title": "Robin Gasoline Engine 9hp",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:28.626Z"
         }
       ]
     }
