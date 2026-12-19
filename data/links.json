@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4779,
+      "next_id": 4780,
       "links": [
         {
           "id": 1,
@@ -85470,6 +85470,16 @@
           "title": "New Laptop Dell XPS 15 32GB Intel Core I7 SSD 1T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:43.009Z"
+        },
+        {
+          "id": 4779,
+          "code": "4779",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-16gb-amd-ryzen-5-ssd-512gb-7wcbxXscbHeFG2imKbGtulCd.html",
+          "url_hash": "b1e1e0a6c14c97375127a46a4462e227a8e73b09b887bcf6a7a79bc226852f69",
+          "title": "New Laptop HP 16GB AMD Ryzen 5 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:43.342Z"
         }
       ]
     }
