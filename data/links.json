@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5162,
+      "next_id": 5163,
       "links": [
         {
           "id": 1,
@@ -89300,6 +89300,16 @@
           "title": "አያት ለመኖሪያ ምርጥ የሆነ ቦታ የዱሮ ዲጂታል ካርታ ያለው",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:17.973Z"
+        },
+        {
+          "id": 5162,
+          "code": "5162",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/bathaame-merethe-botaa-gareji-alefoze-pelaazaa-CltKmGLZvVyVxc6aoaOn0XuI.html",
+          "url_hash": "f4d123733b94e4ee8cb73ae818351a8eeb76054cef09647052340271a44b0bc4",
+          "title": "በጣም ምርጥ ቦታ ገርጂ አልፎዝ ፕላዛ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:18.419Z"
         }
       ]
     }
