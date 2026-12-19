@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6570,
+      "next_id": 6571,
       "links": [
         {
           "id": 1,
@@ -103380,6 +103380,16 @@
           "title": "Coffee ቡና (የተቆላ የተፈጨ ጥሬ ብና እናቀርባለን)ከ5ኪሎ በላይ ሲያዙ በነፃ እናደርሳለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:14.489Z"
+        },
+        {
+          "id": 6570,
+          "code": "6570",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/meals-and-drinks/honey-yemeni-with-delivery-4cQZuW15y97JZiS63UgNdrZ2.html",
+          "url_hash": "9147593673ddcc478d1b22790a5a3d5e7e710bf18ec5b519eebfc8d135b6da4c",
+          "title": "Honey Yemeni With Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:14.897Z"
         }
       ]
     }
