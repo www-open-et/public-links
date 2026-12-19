@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3471,
+      "next_id": 3472,
       "links": [
         {
           "id": 1,
@@ -72390,6 +72390,16 @@
           "title": "MEAL Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:30.023Z"
+        },
+        {
+          "id": 3471,
+          "code": "3471",
+          "business": "yayehutmarket",
+          "url": "https://hrharbu.et/applicant/jobs.php",
+          "url_hash": "3b7d40ea05ab6862cf0355d6736d200e8a99ad166e0e4297ab2d1998ef9118dc",
+          "title": "Harbu Microfinance Institution 13 Job Vacancies in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:30.402Z"
         }
       ]
     }
