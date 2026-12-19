@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6350,
+      "next_id": 6351,
       "links": [
         {
           "id": 1,
@@ -101180,6 +101180,16 @@
           "title": "Divider 5way",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:36.803Z"
+        },
+        {
+          "id": 6350,
+          "code": "6350",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/power-equipments/electric-wire-2-5-hGq0uLGaW3OIkIy1ao9aZjjw.html",
+          "url_hash": "e236896b98a979d31e639138a2542c8d363a38009b824114729b084b60e4aa38",
+          "title": "Electric Wire 2.5",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:37.290Z"
         }
       ]
     }
