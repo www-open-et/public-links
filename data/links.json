@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5858,
+      "next_id": 5859,
       "links": [
         {
           "id": 1,
@@ -96260,6 +96260,16 @@
           "title": "Liposoluble Hair Removal Wax (Banana)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:07.254Z"
+        },
+        {
+          "id": 5858,
+          "code": "5858",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/mora-electric-facial-cleansing-brush-set-uHQjh8zHW7Gl3j9LhxJbkeNi.html",
+          "url_hash": "ba1699c19aca3b10f81c677beb087fff8146b37514b5d3d48c531935f1b26968",
+          "title": "Mora Electric Facial Cleansing Brush Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:07.635Z"
         }
       ]
     }
