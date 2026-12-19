@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2118,
+      "next_id": 2119,
       "links": [
         {
           "id": 1,
@@ -58860,6 +58860,16 @@
           "title": "Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:23.622Z"
+        },
+        {
+          "id": 2118,
+          "code": "2118",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ZFJo60dECK-executive-secretary",
+          "url_hash": "dbf9f316c4aa245179e039a1b0f4b8416fa6950100277756bcf8601b46199699",
+          "title": "Executive Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:23.829Z"
         }
       ]
     }
