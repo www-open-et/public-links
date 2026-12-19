@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1153,
+      "next_id": 1154,
       "links": [
         {
           "id": 1,
@@ -49210,6 +49210,16 @@
           "title": "ENVIRONMENTAL ENGINEER/SPECIALIST",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:53.262Z"
+        },
+        {
+          "id": 1153,
+          "code": "1153",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/9yx35d0EFw-sales-manager",
+          "url_hash": "cab20ccaaeec6bc274c4b9cfb99154a4c7c50c4594bbbfbd330f47a97791a4c0",
+          "title": "Sales manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:53.445Z"
         }
       ]
     }
