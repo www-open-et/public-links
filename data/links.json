@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 889,
+      "next_id": 890,
       "links": [
         {
           "id": 1,
@@ -46570,6 +46570,16 @@
           "title": "General Manager -Social Business",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:02.349Z"
+        },
+        {
+          "id": 889,
+          "code": "0889",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/48Olk4OKBL-senior-contract-engineer",
+          "url_hash": "ce32eeba676291a250dce7ad0c0b5f36c865ccd345d9339ff38998872dc9778f",
+          "title": "Senior Contract Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:02.581Z"
         }
       ]
     }
