@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5288,
+      "next_id": 5289,
       "links": [
         {
           "id": 1,
@@ -90560,6 +90560,16 @@
           "title": "New Apple iPhone 16 Pro Max 256 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:06.521Z"
+        },
+        {
+          "id": 5288,
+          "code": "5288",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/new-apple-iphone-17-256-gb-white-1oPtH1jyJh43roINxH2cRcld.html",
+          "url_hash": "c1281f77c3d98472fc7ceabf72dc5d7b62eae486dc1b31c228ee5957e42e4340",
+          "title": "New Apple iPhone 17 256 GB White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:06.877Z"
         }
       ]
     }
