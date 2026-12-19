@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6088,
+      "next_id": 6089,
       "links": [
         {
           "id": 1,
@@ -98560,6 +98560,16 @@
           "title": "1106 ካሬ ባዶ ቦታ በከዛንቺስ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:43.833Z"
+        },
+        {
+          "id": 6088,
+          "code": "6088",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/management-jobs/job-opportunity-company-at-solution-trading-plc-position-sales-VoLOVc0zdlHFWJgZkIC8v1N.html",
+          "url_hash": "4d3668acbee304d7e6fe0254f489a180cd026c20baf2bb4c4098f993078723e2",
+          "title": "​Job Opportunity ​Company: At Solution Trading PLC Position: Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:44.215Z"
         }
       ]
     }
