@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1567,
+      "next_id": 1568,
       "links": [
         {
           "id": 1,
@@ -53350,6 +53350,16 @@
           "title": "Deputy Banking Center Manager II (For Wolkite Banking Center)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:22.811Z"
+        },
+        {
+          "id": 1567,
+          "code": "1567",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Kb99e7SrUj-project-coordinator",
+          "url_hash": "122cfd1d6e371b2ee1d4ed0340035af8bc5ab2e959dc6e7f1902a43998943cbb",
+          "title": "Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:23.048Z"
         }
       ]
     }
