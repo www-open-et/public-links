@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6584,
+      "next_id": 6585,
       "links": [
         {
           "id": 1,
@@ -103520,6 +103520,16 @@
           "title": "Equipment Maintenance Data Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:20.740Z"
+        },
+        {
+          "id": 6584,
+          "code": "6584",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/part-time-and-weekend-cvs/marketing-sales-zMhmo31DD21Rveyz3A3995FV.html",
+          "url_hash": "1f23dfbcf0dbb14bd962ae01c726773722b4029602dfce132c597c56ab9b6f39",
+          "title": "Marketing Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:21.156Z"
         }
       ]
     }
