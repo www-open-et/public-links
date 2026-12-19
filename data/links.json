@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 708,
+      "next_id": 709,
       "links": [
         {
           "id": 1,
@@ -44760,6 +44760,16 @@
           "title": "Walia Steel Industry Job Vacancies 2026 – 9 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:29.214Z"
+        },
+        {
+          "id": 708,
+          "code": "0708",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/wash-associate-ebb05c9e",
+          "url_hash": "74c0eb4309517e28595119746afe43fee122ad3459290b6e545d8430b4a6c83e",
+          "title": "WASH Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:29.402Z"
         }
       ]
     }
