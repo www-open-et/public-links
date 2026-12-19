@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6399,
+      "next_id": 6400,
       "links": [
         {
           "id": 1,
@@ -101670,6 +101670,16 @@
           "title": "Foot Angel Anti Fatigue Compression Foot Sleeve",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:59.085Z"
+        },
+        {
+          "id": 6399,
+          "code": "6399",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/accessories/uv-protection-luxury-umbrella-94M55wmj4pjqZUHHZtXfUXu1.html",
+          "url_hash": "268792f957f8001bac9b0c4d594be5ec3d73b1cd03d8085eb45d77493ee8fa5a",
+          "title": "Uv Protection Luxury Umbrella",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:59.543Z"
         }
       ]
     }
