@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6210,
+      "next_id": 6211,
       "links": [
         {
           "id": 1,
@@ -99780,6 +99780,16 @@
           "title": "Asset Valuation Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:35.342Z"
+        },
+        {
+          "id": 6210,
+          "code": "6210",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/tax-and-financial-services/solomon-tax-service-z6Yj9GiCsSfZpwCrPSfoZLMj.html",
+          "url_hash": "540350e309d620aa457f7215e9c8ce036ade2e10b86ac0c6514afb0fc23fc4b6",
+          "title": "Solomon Tax Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:35.858Z"
         }
       ]
     }
