@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4547,
+      "next_id": 4548,
       "links": [
         {
           "id": 1,
@@ -83150,6 +83150,16 @@
           "title": "Toyota Platz 1.0 FWD 2001 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:18.100Z"
+        },
+        {
+          "id": 4547,
+          "code": "4547",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-raize-2022-3S472JdP8RbwXYqJ34IgSVpA.html",
+          "url_hash": "a15d14a137c9472226b6d6564cf006fd7ceee0af7c21bad03acd70d64fbdc4c4",
+          "title": "Toyota Raize 2022",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:18.476Z"
         }
       ]
     }
