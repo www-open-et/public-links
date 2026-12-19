@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4941,
+      "next_id": 4942,
       "links": [
         {
           "id": 1,
@@ -87090,6 +87090,16 @@
           "title": "Total Tile Cutter 80 Cm",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:43.909Z"
+        },
+        {
+          "id": 4941,
+          "code": "4941",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/abingo-bt40nc-pro-high-quality-headset-rbQpQSkrd3Wa5Vj8o131Cwuv.html",
+          "url_hash": "ccac08115dd4c4e84b3d53e02e9b15714b756d42c44ba5c0e0bbc0e87641a4e2",
+          "title": "Abingo Bt40nc Pro High Quality Headset",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:44.212Z"
         }
       ]
     }
