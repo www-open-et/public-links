@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4798,
+      "next_id": 4799,
       "links": [
         {
           "id": 1,
@@ -85660,6 +85660,16 @@
           "title": "New Laptop HP Spectre X360 15t 16GB Intel Core I7 SSD 1T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:49.829Z"
+        },
+        {
+          "id": 4798,
+          "code": "4798",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-stream-notebook-16gb-intel-core-i7-ssd-512gb-rf844tXOtWM8NXHezmZmuJVm.html",
+          "url_hash": "8076084354a3aa550d5874cbe4f3731811e9e3953c8fa82eb02ec89ba04f2fa8",
+          "title": "New Laptop HP Stream Notebook 16GB Intel Core i7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:50.167Z"
         }
       ]
     }
