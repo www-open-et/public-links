@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4085,
+      "next_id": 4086,
       "links": [
         {
           "id": 1,
@@ -78530,6 +78530,16 @@
           "title": "Fountain Nozzle, Stainless Steel Fountain",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:37.049Z"
+        },
+        {
+          "id": 4085,
+          "code": "4085",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/garden/gasoline-lawn-mower-e1KmjLEdWV5GWnNebyPkm3Ix.html",
+          "url_hash": "71921b5a3e940aa80e0c764f214fcef2f5358ab8317cdccf28ecb640d17c8dd3",
+          "title": "Gasoline Lawn Mower",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:37.402Z"
         }
       ]
     }
