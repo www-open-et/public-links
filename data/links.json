@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1672,
+      "next_id": 1673,
       "links": [
         {
           "id": 1,
@@ -54400,6 +54400,16 @@
           "title": "Field Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:45.288Z"
+        },
+        {
+          "id": 1672,
+          "code": "1672",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/NVZy0DRPGi-ict-officer",
+          "url_hash": "d1aa467b43195fd9c8b3bc996e57eb80c319f71eba71666ca42ad3e1e92cca87",
+          "title": "ICT Officer (አይሲቲ ኦፊሰር )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:45.487Z"
         }
       ]
     }
