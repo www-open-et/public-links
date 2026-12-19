@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6440,
+      "next_id": 6441,
       "links": [
         {
           "id": 1,
@@ -102080,6 +102080,16 @@
           "title": "አስጠኝ ይፈልጋሉ?",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:17.818Z"
+        },
+        {
+          "id": 6440,
+          "code": "6440",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/child-care-and-education-services/home-tutorial-beete-labeete-asethanyi-oUIhCVfELNdPDLNlvJ6DKntF.html",
+          "url_hash": "aa2783f015bb0e021beaa8dd304f7af7fa1fb5439e02b7972b3188f372f7bec4",
+          "title": "Home Tutorial ቤት ለቤት አስጠኚ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:18.199Z"
         }
       ]
     }
