@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3614,
+      "next_id": 3615,
       "links": [
         {
           "id": 1,
@@ -73820,6 +73820,16 @@
           "title": "Amant Premium Lroning Board ( Nk‒0150 )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:12.394Z"
+        },
+        {
+          "id": 3614,
+          "code": "3614",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/decor-accessories/baby-mosquito-net-wcfecBQ1nCVHVrSBQgFNvH4T.html",
+          "url_hash": "23adcd94b49b28fd85be05abc2ddf79f97d67925bf060c867f761e89cc5b4bf1",
+          "title": "Baby Mosquito Net",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:12.682Z"
         }
       ]
     }
