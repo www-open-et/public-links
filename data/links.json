@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1017,
+      "next_id": 1018,
       "links": [
         {
           "id": 1,
@@ -47850,6 +47850,16 @@
           "title": "Safety and Security Coordinator(Readvertised)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:26.753Z"
+        },
+        {
+          "id": 1017,
+          "code": "1017",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/73DTUmzfbF-junior-slitting-machine-operator",
+          "url_hash": "3e00150bb2ea68e5b13f440bbac276d5a7b1e49aeb14537115aef2a802feaf37",
+          "title": "Junior slitting machine  Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:26.967Z"
         }
       ]
     }
