@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4175,
+      "next_id": 4176,
       "links": [
         {
           "id": 1,
@@ -79430,6 +79430,16 @@
           "title": "Social Media Content and Advertisment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:06.078Z"
+        },
+        {
+          "id": 4175,
+          "code": "4175",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/photography-and-video-services/social-media-manager-CqVtxTE8x4bbcFqjmUAbNSPk.html",
+          "url_hash": "50be7cc811008d70d71b6a1ca4437697c44dea6d5015225fa05c1d44a4580f74",
+          "title": "Social Media Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:06.377Z"
         }
       ]
     }
