@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3790,
+      "next_id": 3791,
       "links": [
         {
           "id": 1,
@@ -75580,6 +75580,16 @@
           "title": "Ordinary Serum",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:06.412Z"
+        },
+        {
+          "id": 3790,
+          "code": "3790",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/smart-watches/haino-teko-smart-watch-original-with-two-extra-strap-cWXIEvJBabvEMdGN60SBlDkt.html",
+          "url_hash": "67ec61910993dee53f0b69f99160269fc326ed9d5cde49249ce096355d78650f",
+          "title": "Haino Teko Smart Watch Original With Two Extra Strap",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:06.708Z"
         }
       ]
     }
