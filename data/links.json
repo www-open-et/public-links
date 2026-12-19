@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4448,
+      "next_id": 4449,
       "links": [
         {
           "id": 1,
@@ -82160,6 +82160,16 @@
           "title": "Full Set Dominoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:45.132Z"
+        },
+        {
+          "id": 4448,
+          "code": "4448",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/building-and-trades-services/architectural-design-and-cad-work-k08ZTyatvqONMvRGiuAG5Qay.html",
+          "url_hash": "235f6547864e70ebb5f10efee02bf85c9a4200d07e026bf6e4299fd639f62bae",
+          "title": "Architectural Design and Cad Work",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:45.473Z"
         }
       ]
     }
