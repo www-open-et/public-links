@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4442,
+      "next_id": 4443,
       "links": [
         {
           "id": 1,
@@ -82100,6 +82100,16 @@
           "title": "Parrots With Their Big House and Food",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:43.074Z"
+        },
+        {
+          "id": 4442,
+          "code": "4442",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/birds/seete-yafalafalace-bichaa-rivarese-winege-potare-2TX5VE5ip4bLVP2JKDPc79uP.html",
+          "url_hash": "83b6c903914ed1d661c1027859877ea6d428dff06834d997b7ce27b6750b1c6a",
+          "title": "ሴት የፈለፈለች ቢጫ ሪቨርስ ዊንግ ፖተር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:43.378Z"
         }
       ]
     }
