@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2744,
+      "next_id": 2745,
       "links": [
         {
           "id": 1,
@@ -65120,6 +65120,16 @@
           "title": "General Support Service Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:59.934Z"
+        },
+        {
+          "id": 2744,
+          "code": "2744",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/nsQ49oYUSg-monitoring-and-evaluation-officer",
+          "url_hash": "9492e55b12356c9e384fb4466a4df668a965182bfeb758d3871025bffba0016b",
+          "title": "Monitoring and Evaluation Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:00.156Z"
         }
       ]
     }
