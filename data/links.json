@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4476,
+      "next_id": 4477,
       "links": [
         {
           "id": 1,
@@ -82440,6 +82440,16 @@
           "title": "Hyundai Starex 2020 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:54.379Z"
+        },
+        {
+          "id": 4476,
+          "code": "4476",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/hyundai-starex-2020-white-aoT3igYEVCZYzR7D20HXIF6e.html",
+          "url_hash": "c462ac2964bc6b481d77ed26a2a2badaf290a0a5921a98d6e9b2196b3246ef8f",
+          "title": "Hyundai Starex 2020 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:54.744Z"
         }
       ]
     }
