@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4223,
+      "next_id": 4224,
       "links": [
         {
           "id": 1,
@@ -79910,6 +79910,16 @@
           "title": "Stamp Enseralen (ማህተም እንሰራለን)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:21.759Z"
+        },
+        {
+          "id": 4223,
+          "code": "4223",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/stamp-enseralen-yidewulu-yoqvvrKoBZzyR41rVeEBIcYu.html",
+          "url_hash": "90245675b832446a39abf1eaf58bbcb56ef08df797e889268b4d8fb203946f90",
+          "title": "Stamp Enseralen Yidewulu",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:22.060Z"
         }
       ]
     }
