@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2743,
+      "next_id": 2744,
       "links": [
         {
           "id": 1,
@@ -65110,6 +65110,16 @@
           "title": "learning support  Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:59.710Z"
+        },
+        {
+          "id": 2743,
+          "code": "2743",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/nrb5Ong5Q0-general-support-service-head",
+          "url_hash": "66fe84fd0aebe4d76bf2184bd449d561641cee682f6d77299042220fe05d108b",
+          "title": "General Support Service Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:59.934Z"
         }
       ]
     }
