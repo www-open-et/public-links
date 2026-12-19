@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3571,
+      "next_id": 3572,
       "links": [
         {
           "id": 1,
@@ -73390,6 +73390,16 @@
           "title": "Calus Power Bank 50000 ካሉስ ፓወር ባንክ የኃይል ጥግ!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:59.491Z"
+        },
+        {
+          "id": 3571,
+          "code": "3571",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/cell-phones-tablets-accessories/google-pixel-cover-1vvVm95y5UgsTXnLVVQGEVDv.html",
+          "url_hash": "b9cad00e4cc86fde053e7acad220b84c445d2f6eae74b64c4948f87e75c31a62",
+          "title": "Google Pixel Cover",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:59.743Z"
         }
       ]
     }
