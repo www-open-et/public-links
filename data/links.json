@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 241,
+      "next_id": 242,
       "links": [
         {
           "id": 1,
@@ -40090,6 +40090,16 @@
           "title": "Facility and Property Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:08.745Z"
+        },
+        {
+          "id": 241,
+          "code": "0241",
+          "business": "yayehutmarket",
+          "url": "https://erp.origintechnologies.org/jobs/detail/human-resource-facility-officer-1283",
+          "url_hash": "a3032125f8ae047dcf31b0afb0d0c344274f33a32a7d4e1adb7c12f7b40ddee5",
+          "title": "Human Resource & Facility Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:08.918Z"
         }
       ]
     }
