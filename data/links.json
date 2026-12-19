@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6192,
+      "next_id": 6193,
       "links": [
         {
           "id": 1,
@@ -99600,6 +99600,16 @@
           "title": "Sales and Telemarketing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:27.714Z"
+        },
+        {
+          "id": 6192,
+          "code": "6192",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/salon-equipment/combo-barber-chair-washing-chair-sAWGzBN0xBrugiPsN4z1qaqv.html",
+          "url_hash": "80dd0c80b94326124f3e485a9957fad3bb365546badbc7458946e2d0d6583ebb",
+          "title": "Combo Barber Chair Washing Chair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:28.201Z"
         }
       ]
     }
