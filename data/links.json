@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1770,
+      "next_id": 1771,
       "links": [
         {
           "id": 1,
@@ -55380,6 +55380,16 @@
           "title": "Senior MEL Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:06.287Z"
+        },
+        {
+          "id": 1770,
+          "code": "1770",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Q76hsNeAIU-finance-manager",
+          "url_hash": "e139b3382a21646b98a35eb4083494b4c59a4c2a8abfd5d02f03bef43f6e21a0",
+          "title": "FINANCE MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:06.490Z"
         }
       ]
     }
