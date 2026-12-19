@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6125,
+      "next_id": 6126,
       "links": [
         {
           "id": 1,
@@ -98930,6 +98930,16 @@
           "title": "Social Media Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:59.629Z"
+        },
+        {
+          "id": 6125,
+          "code": "6125",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/advertising-and-marketing-cvs/social-media-managment-and-graphics-designer-wPE6s1G4hysHKFMpMltOw3xG.html",
+          "url_hash": "5c2bfd48bbaa72eefb59e219acedbf56e728895ec144aaa4f8d8eee526957619",
+          "title": "Social Media Managment and Graphics Designer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:00.048Z"
         }
       ]
     }
