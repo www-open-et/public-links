@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3533,
+      "next_id": 3534,
       "links": [
         {
           "id": 1,
@@ -73010,6 +73010,16 @@
           "title": "Baby Plastic Dining Chair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:48.156Z"
+        },
+        {
+          "id": 3533,
+          "code": "3533",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/babies-and-kids-accessories/baby-play-mat-hEQxJCCgorB3RAGUPOqrHW7w.html",
+          "url_hash": "9e74c1b178e4f95cc7942ffed071d1fba1d88ff3b04eb80021e669e50e2c36ab",
+          "title": "Baby Play Mat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:48.439Z"
         }
       ]
     }
