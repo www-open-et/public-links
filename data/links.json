@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2815,
+      "next_id": 2816,
       "links": [
         {
           "id": 1,
@@ -65830,6 +65830,16 @@
           "title": "Director, Knowledge Solutions Division",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:18.456Z"
+        },
+        {
+          "id": 2815,
+          "code": "2815",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/pWeajBMX2H-junior-sales",
+          "url_hash": "0ac09cd53446a9b913e212bcf387e21851087f202d9c5877607db1f6574e0a54",
+          "title": "Junior Sales",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:18.750Z"
         }
       ]
     }
