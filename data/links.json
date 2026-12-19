@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6891,
+      "next_id": 6892,
       "links": [
         {
           "id": 1,
@@ -106590,6 +106590,16 @@
           "title": "የእንጉዳይ/ መሽሩም አመራረት ተግባራዊ ስልጠና",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:46.559Z"
+        },
+        {
+          "id": 6891,
+          "code": "6891",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/cleaning-services/cleaner-service-8pODzJafAdlKpbpyzwUyNwaL.html",
+          "url_hash": "251c0a51030b013b73a55a62b3f3d4d583753eca853cc86f9d9402326252486f",
+          "title": "Cleaner Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:46.948Z"
         }
       ]
     }
