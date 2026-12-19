@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 362,
+      "next_id": 363,
       "links": [
         {
           "id": 1,
@@ -41300,6 +41300,16 @@
           "title": "Data Collector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:28.279Z"
+        },
+        {
+          "id": 362,
+          "code": "0362",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/data-encoder-fresh-graduates-901c1bf4",
+          "url_hash": "e283e1048d8960498e7ed8ca72b1582b183aa72fb8556f4a9fa7eddd66fd5b36",
+          "title": "Data Encoder – Fresh Graduates",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:28.492Z"
         }
       ]
     }
