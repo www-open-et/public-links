@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6691,
+      "next_id": 6692,
       "links": [
         {
           "id": 1,
@@ -104590,6 +104590,16 @@
           "title": "በኦንላይን የሽያጭ ስራ ፈጣን እና ንቁ ሻጭ እንፈልጋለን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:17.440Z"
+        },
+        {
+          "id": 6691,
+          "code": "6691",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/sidama/farm-animal-feed-supplements/aminovital-plus-vitamin-supplement-for-poultry-shoat-and-cattle-8yaJOftU09WAtQue1n7UL2EB.html",
+          "url_hash": "0d4bc7f32fca1cf6324abd3d853d3edbb1c38e9c4db27cc785bd3e07d04533b4",
+          "title": "Aminovital Plus (Vitamin Supplement for Poultry, Shoat and Cattle)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:17.841Z"
         }
       ]
     }
