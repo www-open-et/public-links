@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1894,
+      "next_id": 1895,
       "links": [
         {
           "id": 1,
@@ -56620,6 +56620,16 @@
           "title": "Branch Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:33.238Z"
+        },
+        {
+          "id": 1894,
+          "code": "1894",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Tbllt3fyue-junior-accountant-accountant",
+          "url_hash": "923416aa04800010e49118c976c5357cefd7dfbab97aef9fa063a6068a8643f3",
+          "title": "Junior Accountant Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:33.476Z"
         }
       ]
     }
