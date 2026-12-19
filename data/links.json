@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4228,
+      "next_id": 4229,
       "links": [
         {
           "id": 1,
@@ -79960,6 +79960,16 @@
           "title": "Water Bottl Lay Hitmet Enseralen",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:23.519Z"
+        },
+        {
+          "id": 4228,
+          "code": "4228",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/water-bottle-hitmet-and-printing-wgqDtOonm7z0UWcho5OVgh0B.html",
+          "url_hash": "dc0689b3da7a923ca1f88f16f61854e2557a5b7e0d1368b2678ad75349d38e80",
+          "title": "Water Bottle Hitmet and Printing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:23.877Z"
         }
       ]
     }
