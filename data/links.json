@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4,
+      "next_id": 5,
       "links": [
         {
           "id": 1,
@@ -37720,6 +37720,16 @@
           "title": "ECWC - 9 Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:32.487Z"
+        },
+        {
+          "id": 4,
+          "code": "0004",
+          "business": "yayehutmarket",
+          "url": "http://ethiojobs.net/",
+          "url_hash": "1e1d34b737a29a2b376e117de2706332d24375eae171413abb0242e042bd9dbc",
+          "title": "Livestock Productivity Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:32.648Z"
         }
       ]
     }
