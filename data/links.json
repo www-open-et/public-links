@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3831,
+      "next_id": 3832,
       "links": [
         {
           "id": 1,
@@ -75990,6 +75990,16 @@
           "title": "(Abm Tv 55 Inch )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:18.840Z"
+        },
+        {
+          "id": 3831,
+          "code": "3831",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/adore-32-inch-tv-bvZqcdxYA4SXPTNyg7tLpjdY.html",
+          "url_hash": "b101f2f16b693f0d98ef496443c874092ec4c7aa9ad579dcde60b11846db3763",
+          "title": "Adore 32 Inch Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:19.120Z"
         }
       ]
     }
