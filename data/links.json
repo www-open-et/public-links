@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1919,
+      "next_id": 1920,
       "links": [
         {
           "id": 1,
@@ -56870,6 +56870,16 @@
           "title": "Mechanical Engineer/Senior Mechanical Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:38.818Z"
+        },
+        {
+          "id": 1919,
+          "code": "1919",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UKw1kgy3da-call-for-proposals",
+          "url_hash": "2045daa37ed1c92aec0196bcf2a62043567ca8fea51fd98391e6152438dd749c",
+          "title": "CALL FOR PROPOSALS",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:39.020Z"
         }
       ]
     }
