@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3259,
+      "next_id": 3260,
       "links": [
         {
           "id": 1,
@@ -70270,6 +70270,16 @@
           "title": "General Manager (GM)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:30.135Z"
+        },
+        {
+          "id": 3259,
+          "code": "3259",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ztAgLJ14cC-deputy-general-manager",
+          "url_hash": "30e1dc6c9a6fcfdbcb403e1d657be185ee74b726c26749c0e140025bcafc0f4f",
+          "title": "Deputy General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:30.456Z"
         }
       ]
     }
