@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5971,
+      "next_id": 5972,
       "links": [
         {
           "id": 1,
@@ -97390,6 +97390,16 @@
           "title": "Aluminium Window,Door,Handrail Works",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:54.160Z"
+        },
+        {
+          "id": 5971,
+          "code": "5971",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/buses/toyota-hiace-2007-silver-g21sJaibjyp2tO6luYRhtpFM.html",
+          "url_hash": "b361531442bdf123d32c1e68e10cc5c4e872762c00116a54b4170746ce5fcc8f",
+          "title": "Toyota HiAce 2007 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:54.916Z"
         }
       ]
     }
