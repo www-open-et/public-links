@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5686,
+      "next_id": 5687,
       "links": [
         {
           "id": 1,
@@ -94540,6 +94540,16 @@
           "title": "Modio Sm07 Sim Card Support Smart Watch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:47.590Z"
+        },
+        {
+          "id": 5686,
+          "code": "5686",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/original-haino-teko-watch-4-pro-curved-amoled-3-straps-zPSrYySFvn3t39szRVbGIvU0.html",
+          "url_hash": "314c83c8c5444e97d6187413972b55079969ea0ac31ab69eb300f974108f733c",
+          "title": "Original Haino Teko Watch 4 Pro (Curved Amoled + 3 Straps)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:47.962Z"
         }
       ]
     }
