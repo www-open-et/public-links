@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5236,
+      "next_id": 5237,
       "links": [
         {
           "id": 1,
@@ -90040,6 +90040,16 @@
           "title": "Victoria's Secret Lip Glosses",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:46.238Z"
+        },
+        {
+          "id": 5236,
+          "code": "5236",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/vitamin-e-skin-care-cream-knP4LMoOacYsSiZtO9tEzBvu.html",
+          "url_hash": "2bb2ca331b06c6257e450d3a4f97b1e7c0acd5f3ba21801fef954ef0a5db1354",
+          "title": "Vitamin E Skin Care Cream",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:46.677Z"
         }
       ]
     }
