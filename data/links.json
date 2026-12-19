@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6922,
+      "next_id": 6923,
       "links": [
         {
           "id": 1,
@@ -106900,6 +106900,16 @@
           "title": "Laptop Dell Latitude 7440 8GB Intel Core i5 SSD 128GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:01.031Z"
+        },
+        {
+          "id": 6922,
+          "code": "6922",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/computing-and-it-cvs/it-support-dspKuPmoB6f80EPs55xU2zRD.html",
+          "url_hash": "b0130e78d243628b0fbb239645a34741935a45b0b6ea60d75140e098de2c6904",
+          "title": "IT Support",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:01.449Z"
         }
       ]
     }
