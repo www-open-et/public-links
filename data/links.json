@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4823,
+      "next_id": 4824,
       "links": [
         {
           "id": 1,
@@ -85910,6 +85910,16 @@
           "title": "Hotel,Cafe and Restorant Organization and Opening",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:59.091Z"
+        },
+        {
+          "id": 4823,
+          "code": "4823",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/customer-service-cvs/ms-kalkidan-redwan-hussen-pgNOizmZbDTVmHBHTD4Ghgfs.html",
+          "url_hash": "12cc9e27c4c62e555fe2c779740c476d45a57a79caae32c33c61e99e32c9f6aa",
+          "title": "Ms Kalkidan Redwan Hussen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:59.518Z"
         }
       ]
     }
