@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6297,
+      "next_id": 6298,
       "links": [
         {
           "id": 1,
@@ -100650,6 +100650,16 @@
           "title": "Driver for Men",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:12.854Z"
+        },
+        {
+          "id": 6297,
+          "code": "6297",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/fragrance/mens-perfume-k0SF5Lw1H6DshRv9cCgJRY4S.html",
+          "url_hash": "e9473a5d56946ec09fd3d0f9786791724bb8e2ff9645bb81a0aa7c8b417454b0",
+          "title": "Men’S Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:13.205Z"
         }
       ]
     }
