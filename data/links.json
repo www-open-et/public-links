@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6850,
+      "next_id": 6851,
       "links": [
         {
           "id": 1,
@@ -106180,6 +106180,16 @@
           "title": "80000 Mah Ruggas Power Bank",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:28.228Z"
+        },
+        {
+          "id": 6850,
+          "code": "6850",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/cell-phones-tablets-accessories/anker-power-bank-3O3ROH0cVSym92mOSKLt6QvF.html",
+          "url_hash": "796ff09513d44b8b194457e5239e6cf9710dc002c2ec0756e965df9a5f110ade",
+          "title": "Anker Power Bank",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:28.664Z"
         }
       ]
     }
