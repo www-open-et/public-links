@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7031,
+      "next_id": 7032,
       "links": [
         {
           "id": 1,
@@ -107990,6 +107990,16 @@
           "title": "Mini Electric Steam Iron",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:48.379Z"
+        },
+        {
+          "id": 7031,
+          "code": "7031",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/mini-foldable-washing-machin-3DptnNi7YHn7G9TdgSq5zOBT.html",
+          "url_hash": "85c76f9302bc193bc8cd2ec42878f9f5f241fe1b1a41e064f2af82210c538a23",
+          "title": "Mini Foldable Washing Machin",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:48.883Z"
         }
       ]
     }
