@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7173,
+      "next_id": 7174,
       "links": [
         {
           "id": 1,
@@ -109410,6 +109410,16 @@
           "title": "3 In 1 Scooter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:50.723Z"
+        },
+        {
+          "id": 7173,
+          "code": "7173",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/personal-mobility/gitma-original-bicycle-7-marsh8bike1bicycle9bike9-4ahrV6h0Y2KCjyOWbulXT43B.html",
+          "url_hash": "85a42322db2155fe14af50da54428587c16db3786bbec9caca6f11919e4fed39",
+          "title": "Gitma Original Bicycle 7 Marsh8bike1bicycle9bike9",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:51.138Z"
         }
       ]
     }
