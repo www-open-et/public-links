@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7567,
+      "next_id": 7568,
       "links": [
         {
           "id": 1,
@@ -113350,6 +113350,16 @@
           "title": "KK PLC is looking to recruit an experienced, energetic, and committed Deputy General Manager-Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:57.669Z"
+        },
+        {
+          "id": 7567,
+          "code": "7567",
+          "business": "yayehutmarket",
+          "url": "https://www.icrc.org/",
+          "url_hash": "18a845a80e5a8bf13754c1f678db0644ede2f9499dae3f0b08a0b7f56aa04911",
+          "title": "Driver Light vehicles",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:58.169Z"
         }
       ]
     }
