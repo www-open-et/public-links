@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4801,
+      "next_id": 4802,
       "links": [
         {
           "id": 1,
@@ -85690,6 +85690,16 @@
           "title": "New Laptop HP Victus 16 16GB Intel Core I5 SSD 1T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:50.853Z"
+        },
+        {
+          "id": 4801,
+          "code": "4801",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-victus-16-16gb-intel-core-i7-ssd-1t-w9KFgHkxde0Ro12e9gV09lSk.html",
+          "url_hash": "9cd4814eeac0b89139f3abe502f43928c13b51de6c354ffbb2a8a661aa6facf2",
+          "title": "New Laptop HP Victus 16 16GB Intel Core i7 SSD 1T",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:51.156Z"
         }
       ]
     }
