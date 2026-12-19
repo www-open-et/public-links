@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1391,
+      "next_id": 1392,
       "links": [
         {
           "id": 1,
@@ -51590,6 +51590,16 @@
           "title": "IT Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:40.866Z"
+        },
+        {
+          "id": 1391,
+          "code": "1391",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/GKuGobHpJW-main-cashier",
+          "url_hash": "d6ef09be902470d44144a7796395dccf9ae602e24cbdfd4e561bd15706759126",
+          "title": "Main Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:41.067Z"
         }
       ]
     }
