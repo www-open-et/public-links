@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5693,
+      "next_id": 5694,
       "links": [
         {
           "id": 1,
@@ -94610,6 +94610,16 @@
           "title": "Smart Watch and Airpod Pro Package ስማርት ሰአት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:50.444Z"
+        },
+        {
+          "id": 5693,
+          "code": "5693",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/smart-watch-and-earphone-semaarete-saate-enaa-eerepode-awnAX2OnX8IAQQOktu1lIeYH.html",
+          "url_hash": "7092ff427d0e73b5f7915b5222a65d296fa368f2945086fee2a31bb468a0c759",
+          "title": "Smart Watch and Earphone ስማርት ሰአት እና ኤርፖድ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:50.848Z"
         }
       ]
     }
