@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7161,
+      "next_id": 7162,
       "links": [
         {
           "id": 1,
@@ -109290,6 +109290,16 @@
           "title": "Water Dental Floss",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:45.555Z"
+        },
+        {
+          "id": 7161,
+          "code": "7161",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/other-cvs/housekeeper-or-cooking-pl8trdBUUTJiBlZN4mvHZSuQ.html",
+          "url_hash": "352a12978fa194b2c6cba1518db4c9e6170d29d17c930b854338ccd9f912d38c",
+          "title": "Housekeeper or Cooking",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:46.007Z"
         }
       ]
     }
