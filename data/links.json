@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4485,
+      "next_id": 4486,
       "links": [
         {
           "id": 1,
@@ -82530,6 +82530,16 @@
           "title": "Toyota HiAce 2003 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:57.305Z"
+        },
+        {
+          "id": 4485,
+          "code": "4485",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/toyota-hiace-2004-white-aDrBhDQEkjwso9afRfECgynr.html",
+          "url_hash": "1b897cd4ad60dddb62ab3e13603473c4b8ffb2aabe3c02e9732162ac798138c7",
+          "title": "Toyota HiAce 2004 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:57.655Z"
         }
       ]
     }
