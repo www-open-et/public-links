@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 553,
+      "next_id": 554,
       "links": [
         {
           "id": 1,
@@ -43210,6 +43210,16 @@
           "title": "Multi-Sectoral Coordinator, District Level 1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:02.505Z"
+        },
+        {
+          "id": 553,
+          "code": "0553",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/multiple-banking-legal-it-and-management-jobs-in-ethiopia-d1a51b5a",
+          "url_hash": "4accd3269d5efe0f0d3ec8eb81c27dbe8a7e52a57b3122ee6052c7c9b7ff1f46",
+          "title": "Multiple Banking, Legal, IT and Management Jobs in Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:02.664Z"
         }
       ]
     }
