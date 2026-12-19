@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6129,
+      "next_id": 6130,
       "links": [
         {
           "id": 1,
@@ -98970,6 +98970,16 @@
           "title": "Parrot Discount",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:01.234Z"
+        },
+        {
+          "id": 6129,
+          "code": "6129",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/building-and-trades-services/interior-design-and-finishing-work-7Q6Sol6PN7sew76uYhry43NY.html",
+          "url_hash": "41365505e4464529a8df50659979385fad2a7d631d9d15aee8e3b6c1671a7a41",
+          "title": "Interior Design and Finishing Work",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:01.695Z"
         }
       ]
     }
