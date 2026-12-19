@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6428,
+      "next_id": 6429,
       "links": [
         {
           "id": 1,
@@ -101960,6 +101960,16 @@
           "title": "Dirt Trap PRT No 21-682",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:12.282Z"
+        },
+        {
+          "id": 6428,
+          "code": "6428",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/car-parts-and-accessories/gear-lever-poot-km-prt-no-30-662-uwTBSa5QEq7na46q3sN1QoTa.html",
+          "url_hash": "41407f396230c678d8c4edc3eb7dc5eb72938fc77e73c80cd2e22aaaaf1088c2",
+          "title": "Gear Lever Poot Km PRT No 30-662",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:12.846Z"
         }
       ]
     }
