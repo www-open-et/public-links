@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6977,
+      "next_id": 6978,
       "links": [
         {
           "id": 1,
@@ -107450,6 +107450,16 @@
           "title": "Butty Bookshelves",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:25.085Z"
+        },
+        {
+          "id": 6977,
+          "code": "6977",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/extra-bonded-mattress-cQPa0Sk0YwYIXzWDdq0rc5or.html",
+          "url_hash": "1ceb13b55e23948e20368fd3db6bd43c065b3ab3e62d1ee21b1ff8bb34f7058f",
+          "title": "Extra Bonded Mattress",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:25.537Z"
         }
       ]
     }
