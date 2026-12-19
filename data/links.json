@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1188,
+      "next_id": 1189,
       "links": [
         {
           "id": 1,
@@ -49560,6 +49560,16 @@
           "title": "Financial Operation Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:00.085Z"
+        },
+        {
+          "id": 1188,
+          "code": "1188",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/B0gaOgGRDk-health-systems-strengthening-lead",
+          "url_hash": "f8b976befc3943dc34993787dd2e2d4d166baf218432f4aae04fe45f6c344596",
+          "title": "Health Systems Strengthening Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:00.262Z"
         }
       ]
     }
