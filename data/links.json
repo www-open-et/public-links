@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6864,
+      "next_id": 6865,
       "links": [
         {
           "id": 1,
@@ -106320,6 +106320,16 @@
           "title": "Nathan Tutoring Servises",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:34.758Z"
+        },
+        {
+          "id": 6864,
+          "code": "6864",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/child-care-and-education-services/tutor-service-for-grade-2-math-and-science-BdHP4MvTibHMoVGA3W3iOgFd.html",
+          "url_hash": "e76eefedfcbc8ccc208f8b4cb2a73c172f99d68de527beaed01633812e0c121f",
+          "title": "Tutor Service for Grade 2 - Math and Science",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:35.186Z"
         }
       ]
     }
