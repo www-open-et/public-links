@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6730,
+      "next_id": 6731,
       "links": [
         {
           "id": 1,
@@ -104980,6 +104980,16 @@
           "title": "Video Editor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:34.697Z"
+        },
+        {
+          "id": 6730,
+          "code": "6730",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/babies-and-kids-accessories/20-ba-1-yalejoce-manekabaakabiyaa-1p7G5ax7AVILVHGSI6AMIynu.html",
+          "url_hash": "4cd481e9ea247eaac54b84f4576bf537cdbc3f458e000c9bd7e00d5dacf21ac3",
+          "title": "20 በ 1 የልጆች መንከባከቢያ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:35.127Z"
         }
       ]
     }
