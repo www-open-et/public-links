@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5341,
+      "next_id": 5342,
       "links": [
         {
           "id": 1,
@@ -91090,6 +91090,16 @@
           "title": "እጂግ ቅንጡ አፓርታማ ቦሌ ሜጋ/ ቦሌ ማተሚያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:27.272Z"
+        },
+        {
+          "id": 5341,
+          "code": "5341",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/genebaataawe-ka90-balaaye-tathanaaqwaale-szeraawone-yamiyaaqalaathefubaacawene-botaawoce-uDSMWUPr23paWuf0tUAjnQcw.html",
+          "url_hash": "4662a4d5a04f79b6ebe77f5cd57a9e0cc3f468c99d5fb85c6761ca105c6ef554",
+          "title": "ግንባታው ከ90% በላይ ተጠናቋል ሥራዎን የሚያቀላጥፉባቸውን ቦታዎች",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:27.660Z"
         }
       ]
     }
