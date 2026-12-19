@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3991,
+      "next_id": 3992,
       "links": [
         {
           "id": 1,
@@ -77590,6 +77590,16 @@
           "title": "Pc Back Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:07.301Z"
+        },
+        {
+          "id": 3991,
+          "code": "3991",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/bags/pc-back-bag-zewc4dMQyXlCBbq84P0u98sF.html",
+          "url_hash": "f59a4afe48d33820d0b2ca659e778401491402c40d226df5f04be5923f8c4206",
+          "title": "Pc Back Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:07.579Z"
         }
       ]
     }
