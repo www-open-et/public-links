@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2509,
+      "next_id": 2510,
       "links": [
         {
           "id": 1,
@@ -62770,6 +62770,16 @@
           "title": "CTE Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:01.383Z"
+        },
+        {
+          "id": 2509,
+          "code": "2509",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/iYrOKSXdr2-senior-banking-business-officer",
+          "url_hash": "3f63c5449db52d9ec8c4fc31ff1e43c3fc2628cb085556c8d09860c0bf900bb6",
+          "title": "Senior Banking Business Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:01.633Z"
         }
       ]
     }
