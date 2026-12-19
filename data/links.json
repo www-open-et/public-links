@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4183,
+      "next_id": 4184,
       "links": [
         {
           "id": 1,
@@ -79510,6 +79510,16 @@
           "title": "Total Diwetering Pump",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:08.533Z"
+        },
+        {
+          "id": 4183,
+          "code": "4183",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/plumbing-and-water-supply/yalaabeyaajo-hoze-12-rg0uIp2OqsHcoTgNnOzjta3u.html",
+          "url_hash": "f0668029590c94d0ab3c2d386c7797661644f0b9750c6f10521660d4f58cdc43",
+          "title": "የላብያጆ ሆዝ 12",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:08.878Z"
         }
       ]
     }
