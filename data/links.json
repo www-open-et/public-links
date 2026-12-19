@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5784,
+      "next_id": 5785,
       "links": [
         {
           "id": 1,
@@ -95520,6 +95520,16 @@
           "title": "Serious Mass 2.72kg(8 Week Supply)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:28.608Z"
+        },
+        {
+          "id": 5784,
+          "code": "5784",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/shilajit-255mg-per-capsule-aZ3AHT78YJL2JD2jivLLBuzB.html",
+          "url_hash": "4130743dc7c4298a25fc01a66ab99c30d77b7bc72d85aed5f7de8cf47255f5de",
+          "title": "Shilajit 255mg Per Capsule",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:29.067Z"
         }
       ]
     }
