@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4086,
+      "next_id": 4087,
       "links": [
         {
           "id": 1,
@@ -78540,6 +78540,16 @@
           "title": "Gasoline Lawn Mower",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:37.402Z"
+        },
+        {
+          "id": 4086,
+          "code": "4086",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/garden/ingco-1500w-wall-chaser-woleceezare-kmBBMZhWZYocKLSX3yTe5cqK.html",
+          "url_hash": "e5746275a0d8b1f01722dd8562036c4b69e7f97db3e92a624af171f97f7a30a2",
+          "title": "Ingco 1500w Wall Chaser ዎልቼዘር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:37.708Z"
         }
       ]
     }
