@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4107,
+      "next_id": 4108,
       "links": [
         {
           "id": 1,
@@ -78750,6 +78750,16 @@
           "title": "Develon Excavator 2025 With Bank Option",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:44.180Z"
+        },
+        {
+          "id": 4107,
+          "code": "4107",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/heavy-equipments-machinery/develon-excavator-60-bank-vbNkdcBF4L9vxTxxkseA0WvW.html",
+          "url_hash": "606826f58e4bae41f72005587624fca80d812c63f927f59eaa1f9d67f8e57061",
+          "title": "Develon Excavator 60% Bank",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:44.510Z"
         }
       ]
     }
