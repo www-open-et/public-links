@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5946,
+      "next_id": 5947,
       "links": [
         {
           "id": 1,
@@ -97140,6 +97140,16 @@
           "title": "Rolex Oyster Perpetual Datejust With a Black Dial and a Diamond-Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:43.836Z"
+        },
+        {
+          "id": 5946,
+          "code": "5946",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/rolex-oyster-perpetual-day-date-watch-B3mDkXaFFynfVWi2xlXhTaGD.html",
+          "url_hash": "c11a022778c2213f95ec2c153d333c589b78a2e990890ae010b8b2819200b445",
+          "title": "Rolex Oyster Perpetual Day-Date Watch,",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:44.244Z"
         }
       ]
     }
