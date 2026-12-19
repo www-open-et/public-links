@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6518,
+      "next_id": 6519,
       "links": [
         {
           "id": 1,
@@ -102860,6 +102860,16 @@
           "title": "3bdrm Apartment in የአምደሁን ሪልስቴት, Nifas Silk-Lafto for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:52.073Z"
+        },
+        {
+          "id": 6518,
+          "code": "6518",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/houses-apartments-for-sale/5bdrm-house-in-personal-house-nifas-silk-lafto-for-sale-yLp2f6zrcRUfwhzwhrWwzXMK.html",
+          "url_hash": "9a5ad39d5755f09914673338fa673d638bca81a2020fa0cd3edbb37be1f8ac73",
+          "title": "5bdrm House in Personal House, Nifas Silk-Lafto for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:52.478Z"
         }
       ]
     }
