@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7278,
+      "next_id": 7279,
       "links": [
         {
           "id": 1,
@@ -110460,6 +110460,16 @@
           "title": "Heated Ceramic Hair Straightener",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:39.214Z"
+        },
+        {
+          "id": 7278,
+          "code": "7278",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/tools-accessories/kemei-2299-0-gap-clipper-fRPUkHGKzt4tyNtIfkXhoQjK.html",
+          "url_hash": "157200e3c3c6a73ff09f9b3292a25e6a9a48f21a6c5423c941bab508be6399cb",
+          "title": "Kemei 2299 0 Gap Clipper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:39.640Z"
         }
       ]
     }
