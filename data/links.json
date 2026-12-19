@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7540,
+      "next_id": 7541,
       "links": [
         {
           "id": 1,
@@ -113080,6 +113080,16 @@
           "title": "Research Officer III – Agricultural Economics and Quantitative Analysis",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:44.080Z"
+        },
+        {
+          "id": 7540,
+          "code": "7540",
+          "business": "yayehutmarket",
+          "url": "https://www.dabaseimpex.com/",
+          "url_hash": "c5fbf3c653af9f30b8c433bf3b31c559146b1e41d94496c01203f4303e4fbb89",
+          "title": "Warehouse Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:44.543Z"
         }
       ]
     }
