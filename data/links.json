@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4224,
+      "next_id": 4225,
       "links": [
         {
           "id": 1,
@@ -79920,6 +79920,16 @@
           "title": "Stamp Enseralen Yidewulu",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:22.060Z"
+        },
+        {
+          "id": 4224,
+          "code": "4224",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/t-shert-hitmet-tisharete-hetemate-3IK8dkAThDZ3jAJqnSZW362L.html",
+          "url_hash": "b476f2d74660887fffef69c495c017988ef8f3cae46411128d6f48e7bd4f6ef6",
+          "title": "T_shert Hitmet (ቲሸርት ህትመት)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:22.410Z"
         }
       ]
     }
