@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5519,
+      "next_id": 5520,
       "links": [
         {
           "id": 1,
@@ -92870,6 +92870,16 @@
           "title": "ስእለ አድህኖ(Saviour of the World)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:38.401Z"
+        },
+        {
+          "id": 5519,
+          "code": "5519",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/printing-services/sticker-print-high-quality-vV7aumB7Rnal90eHaFNxVZJ4.html",
+          "url_hash": "7666ecd357033d2e44753e64925285ae32fedab374e8900fe59d19e1ffe18566",
+          "title": "Sticker Print High Quality",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:38.794Z"
         }
       ]
     }
