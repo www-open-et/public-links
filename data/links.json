@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 455,
+      "next_id": 456,
       "links": [
         {
           "id": 1,
@@ -42230,6 +42230,16 @@
           "title": "General Engineering Superintendent (G.E.S)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:45.690Z"
+        },
+        {
+          "id": 455,
+          "code": "0455",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/general-practitioner-medical-doctor-job-fe268f54",
+          "url_hash": "73fe2f8db42440c6ee57a9d7bdaf3e2015f72742791e4a7f4e93417ba3d4efbc",
+          "title": "General Practitioner (Medical Doctor) Job",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:45.836Z"
         }
       ]
     }
