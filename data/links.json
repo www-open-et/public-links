@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4244,
+      "next_id": 4245,
       "links": [
         {
           "id": 1,
@@ -80120,6 +80120,16 @@
           "title": "ዘላቂ መፍትሄ ለስንፈተ-ወሲብ Maxman Enlarging Gel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:28.757Z"
+        },
+        {
+          "id": 4244,
+          "code": "4244",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/shoes/heckel-seefeti-chaamaa-7lemLknlTNmL3zDgdaBV5vC.html",
+          "url_hash": "9057efea34d4be8e7c865b47bef719137bdfca32d1558c227201354b64846a5d",
+          "title": "Heckel ሴፍቲ ጫማ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:29.056Z"
         }
       ]
     }
