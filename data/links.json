@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5076,
+      "next_id": 5077,
       "links": [
         {
           "id": 1,
@@ -88440,6 +88440,16 @@
           "title": "Furnished 7bdrm House in Bole for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:36.329Z"
+        },
+        {
+          "id": 5076,
+          "code": "5076",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-rent/furnished-7bdrm-house-in-bole-for-rent-lmgmMVs16Ad2G4Zr5j6TlFcu.html",
+          "url_hash": "40374ac1dd9a6f991a15ecb0f8a5f0aa7e4eb3f0972b72dc77b7660fb38b5b64",
+          "title": "Furnished 7bdrm House in Bole for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:36.767Z"
         }
       ]
     }
