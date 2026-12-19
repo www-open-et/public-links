@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4554,
+      "next_id": 4555,
       "links": [
         {
           "id": 1,
@@ -83220,6 +83220,16 @@
           "title": "2in1 Telesin Magnetic Grip With Ring Light",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:20.782Z"
+        },
+        {
+          "id": 4554,
+          "code": "4554",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/anker-10000-mah-powerbank-mWlbkwZ5rnKivpFUMvbGO2RP.html",
+          "url_hash": "3025dbcb3baa249d7a05a3b116d22f684f55f5f3d9f35e666a060e6a55c5a9f2",
+          "title": "Anker 10000 Mah Powerbank",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:21.160Z"
         }
       ]
     }
