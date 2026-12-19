@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4952,
+      "next_id": 4953,
       "links": [
         {
           "id": 1,
@@ -87200,6 +87200,16 @@
           "title": "JBL 520 Headset",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:47.910Z"
+        },
+        {
+          "id": 4952,
+          "code": "4952",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/jbl-live-beam-3-earbuds-anc-smart-case-new-mWKQETprAXIJTzKbeUoPwnvi.html",
+          "url_hash": "d2e86d566ac747a6994d57aa74bde188e33055f134642e85d8524098429cacb4",
+          "title": "JBL Live Beam 3 Earbuds - Anc Smart Case - New",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:48.210Z"
         }
       ]
     }
