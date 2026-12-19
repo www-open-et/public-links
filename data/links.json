@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6473,
+      "next_id": 6474,
       "links": [
         {
           "id": 1,
@@ -102410,6 +102410,16 @@
           "title": "Retractable Clothesline Rope",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:31.991Z"
+        },
+        {
+          "id": 6473,
+          "code": "6473",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/decor-accessories/soft-paper-holder-9Ye0ctJfhDgeXvPb5hOO8lUM.html",
+          "url_hash": "c06b0aa065610da727702bfa3b45128d8999114a3788df73b6969a941a132286",
+          "title": "Soft Paper Holder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:32.389Z"
         }
       ]
     }
