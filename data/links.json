@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6279,
+      "next_id": 6280,
       "links": [
         {
           "id": 1,
@@ -100470,6 +100470,16 @@
           "title": "Tutoring Serve/የማስጠናት አገልግሎት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:05.209Z"
+        },
+        {
+          "id": 6279,
+          "code": "6279",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/cleaning-services/professional-cleaning-services-in-addis-ababa-ikKeljfUZgceAtq1pL0E8o7N.html",
+          "url_hash": "defc768be349e0e29a07b750aeb304bbec283ff4f1d2749c7290350c694e546f",
+          "title": "Professional Cleaning Services in Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:05.608Z"
         }
       ]
     }
