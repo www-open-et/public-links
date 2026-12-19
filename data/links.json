@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6815,
+      "next_id": 6816,
       "links": [
         {
           "id": 1,
@@ -105830,6 +105830,16 @@
           "title": "Outdoor Tent / የጉዞ ድንኳን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:12.142Z"
+        },
+        {
+          "id": 6815,
+          "code": "6815",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/sleeping-bag-feQvHiltnLvj5qxCdEZjfhQh.html",
+          "url_hash": "a4619384893e35aec829982c58a1300c0289d458e83066670f724b5895c6e3bb",
+          "title": ". Sleeping Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:12.624Z"
         }
       ]
     }
