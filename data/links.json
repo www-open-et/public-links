@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7016,
+      "next_id": 7017,
       "links": [
         {
           "id": 1,
@@ -107840,6 +107840,16 @@
           "title": "Excavator. Develon. 2025",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:41.771Z"
+        },
+        {
+          "id": 7016,
+          "code": "7016",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/heavy-equipments-machinery/excavator-doosan-w51IF8W44bUFC35z9lP7l2xm.html",
+          "url_hash": "dc32bc262a8019697fa9e69b11f8e243426de3d3f8a75036cbd713dce16185b0",
+          "title": "Excavator. Doosan.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:42.214Z"
         }
       ]
     }
