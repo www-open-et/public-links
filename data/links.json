@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3980,
+      "next_id": 3981,
       "links": [
         {
           "id": 1,
@@ -77480,6 +77480,16 @@
           "title": "Advertising Marketing CV",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:04.062Z"
+        },
+        {
+          "id": 3980,
+          "code": "3980",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/arts-and-entertainment-cvs/film-and-theater-and-also-now-iam-journalist-6BiD6lMmkCEpbLyXpHwMl2Wr.html",
+          "url_hash": "a363de31b3a97afdbaf85512af3be3babdec74704ff9145b95e8f416af925bb5",
+          "title": "Film and Theater and Also Now Iam Journalist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:04.329Z"
         }
       ]
     }
