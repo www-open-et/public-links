@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5163,
+      "next_id": 5164,
       "links": [
         {
           "id": 1,
@@ -89310,6 +89310,16 @@
           "title": "በጣም ምርጥ ቦታ ገርጂ አልፎዝ ፕላዛ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:18.419Z"
+        },
+        {
+          "id": 5163,
+          "code": "5163",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/bathaame-qonejo-botaa-figaa-asepaalete-daare-laapaaretemanete-batalaye-ganebiwoce-BYcoz8pW6gpNkhvkisYv5Ybl.html",
+          "url_hash": "b50f64286aea3d49d4344ffaa3ca6b86f7ec3b3615a82fa246ccc172f1df6ff8",
+          "title": "በጣም ቆንጆ ቦታ ፊጋ አስፓልት ዳር ለአፓርትመንት በተለይ ገንቢዎች",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:18.908Z"
         }
       ]
     }
