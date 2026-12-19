@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1508,
+      "next_id": 1509,
       "links": [
         {
           "id": 1,
@@ -52760,6 +52760,16 @@
           "title": "HR Officer Talent Acquisition",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:07.646Z"
+        },
+        {
+          "id": 1508,
+          "code": "1508",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/JDmisYAJ6S-area-sales-managerbishoftu-bale-robedebreberhan-adolahossana",
+          "url_hash": "cd7b41a9152f3af4446e2c4a495a9b8a2f9ec14b21df39375654416aa2d457ff",
+          "title": "Area Sales Manager(Bishoftu, Bale Robe,Debreberhan,  Adola,Hossana)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:08.064Z"
         }
       ]
     }
