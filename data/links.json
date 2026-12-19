@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 218,
+      "next_id": 219,
       "links": [
         {
           "id": 1,
@@ -39860,6 +39860,16 @@
           "title": "Supply Chain & Admin Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:05.083Z"
+        },
+        {
+          "id": 218,
+          "code": "0218",
+          "business": "yayehutmarket",
+          "url": "https://drive.google.com/file/d/1qyBpiUrobQBi1FY_PmIlUtnIsdtemQf4/view?usp=sharing",
+          "url_hash": "73addcda4453eb92166df833d5496390f684049d1e5afe19d70e1a5f5354b628",
+          "title": "Call for Consultancy Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:05.251Z"
         }
       ]
     }
