@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 85,
+      "next_id": 86,
       "links": [
         {
           "id": 1,
@@ -38530,6 +38530,16 @@
           "title": "FCSP Officer, Education",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:43.948Z"
+        },
+        {
+          "id": 85,
+          "code": "0085",
+          "business": "yayehutmarket",
+          "url": "https://careers-sos-kd.icims.com/jobs/2961/project-cashier-%28kebribeyah%29/job?mode=view",
+          "url_hash": "ad1a52ac8588e88ef25e63343293686093c92a8c12d1b35b16349d26e2ee8e83",
+          "title": "Project Cashier (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:44.077Z"
         }
       ]
     }
