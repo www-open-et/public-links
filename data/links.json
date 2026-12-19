@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3774,
+      "next_id": 3775,
       "links": [
         {
           "id": 1,
@@ -75420,6 +75420,16 @@
           "title": "Pedicure Cink (የእግር መዘፍዘፊያ)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:01.738Z"
+        },
+        {
+          "id": 3774,
+          "code": "3774",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/salon-equipment/professional-rolling-hair-steamer-yatzagure-setime-2ByWBKDfCzuRBiEr9RY5ag7M.html",
+          "url_hash": "449aba452e53d436f688adb2c961a13e9ed991d1a31bd16f2f505effab8b3727",
+          "title": "Professional Rolling Hair Steamer (የፀጉር ስቲም)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:02.038Z"
         }
       ]
     }
