@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7084,
+      "next_id": 7085,
       "links": [
         {
           "id": 1,
@@ -108520,6 +108520,16 @@
           "title": "220 M2 Residential Plot for Sale Ayat Ambassador Real State",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:12.001Z"
+        },
+        {
+          "id": 7084,
+          "code": "7084",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/land-and-plots-for-sale/500-m2-residential-land-for-sale-semit-golagul-area-BCDebASmJY2d3PHUcV913fZ3.html",
+          "url_hash": "15acc1cc5d27f056ce714dfcf7836763be64d9a62dd12abaef315e0ba56e65a7",
+          "title": "500 M2 Residential Land for Sale Semit Golagul Area",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:12.411Z"
         }
       ]
     }
