@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3893,
+      "next_id": 3894,
       "links": [
         {
           "id": 1,
@@ -76610,6 +76610,16 @@
           "title": "የሚከራይ መጋዘን ቃሊቲ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:37.413Z"
+        },
+        {
+          "id": 3893,
+          "code": "3893",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/commercial-property-for-rent/yamikaryi-magzen-hbYBPXJYNOLShySLsKTjmaX0.html",
+          "url_hash": "ee889256919ef92f49eef7d403080676c1a8f26444dd6d044a66fc48e69af6fa",
+          "title": "Yamikaryi Magzen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:37.685Z"
         }
       ]
     }
