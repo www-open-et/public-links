@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5102,
+      "next_id": 5103,
       "links": [
         {
           "id": 1,
@@ -88700,6 +88700,16 @@
           "title": "7bdrm House in ሳሚት 456ካሜ ጅ+1 , Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:54.305Z"
+        },
+        {
+          "id": 5102,
+          "code": "5102",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/8bdrm-house-in-yagele-bole-for-sale-pQX5t43YD9mZ7236IVxUcIYe.html",
+          "url_hash": "5815c282e88db4ed0203ec4dd400520269458c176b784136f63932007c551713",
+          "title": "8bdrm House in የግል, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:54.738Z"
         }
       ]
     }
