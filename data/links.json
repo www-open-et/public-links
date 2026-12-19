@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 415,
+      "next_id": 416,
       "links": [
         {
           "id": 1,
@@ -41830,6 +41830,16 @@
           "title": "ERP Functional Consultant and Senior Functional Consultant Jobs 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:39.283Z"
+        },
+        {
+          "id": 415,
+          "code": "0415",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/ersoda-audit-service-llp-6-junior-auditor-audit-trainee-vacancies-9ca2d378",
+          "url_hash": "0e10446175a4062d3b85e33708b797b42871cffdbc259ee2dbbb489feda02ae2",
+          "title": "ERSODA Audit Service LLP – 6 Junior Auditor / Audit Trainee Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:39.457Z"
         }
       ]
     }
