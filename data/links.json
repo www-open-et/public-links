@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5158,
+      "next_id": 5159,
       "links": [
         {
           "id": 1,
@@ -89260,6 +89260,16 @@
           "title": "27,000M2 Land For Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:16.541Z"
+        },
+        {
+          "id": 5158,
+          "code": "5158",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/950-kaaree-botaa-22-aweraarise-hoteele-akaabaabi-laapaaretaamaa-ganebiwoce-bathaame-merethe-botaa-fkDBsoFh0lQD7J34KlQ95WYx.html",
+          "url_hash": "64ed4d222567dfe28b47184d52b54ced0a7ac4bd9e5097ad175b027a8e9578bc",
+          "title": "950 ካሬ ቦታ 22 አውራሪስ ሆቴል አካባቢ ለአፓርታማ ገንቢዎች በጣም ምርጥ ቦታ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:16.874Z"
         }
       ]
     }
