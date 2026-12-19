@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5910,
+      "next_id": 5911,
       "links": [
         {
           "id": 1,
@@ -96780,6 +96780,16 @@
           "title": "Synix 32 Slim Disigne Smart Android Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:28.627Z"
+        },
+        {
+          "id": 5910,
+          "code": "5910",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/synix-43-inch-tv-dU80Azbxwr6LUMgX6LcIO4aw.html",
+          "url_hash": "0cbecae671d967b2f74f2e3b97f2b4c5869f2ab85493fbd6f03d6e3559846af3",
+          "title": "Synix 43 Inch Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:29.100Z"
         }
       ]
     }
