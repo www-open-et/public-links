@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1425,
+      "next_id": 1426,
       "links": [
         {
           "id": 1,
@@ -51930,6 +51930,16 @@
           "title": "HR Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:48.102Z"
+        },
+        {
+          "id": 1425,
+          "code": "1425",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/HGItP1WF73-senior-property-advisor",
+          "url_hash": "294de5f9b4828c8c157f202d032ff37a41578491805fcabef27f786f4e207627",
+          "title": "Senior Property Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:48.331Z"
         }
       ]
     }
