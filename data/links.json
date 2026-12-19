@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1990,
+      "next_id": 1991,
       "links": [
         {
           "id": 1,
@@ -57580,6 +57580,16 @@
           "title": "Regional Immunization HIS specialist – Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:54.630Z"
+        },
+        {
+          "id": 1990,
+          "code": "1990",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/W8zmqgQqn2-cashiers",
+          "url_hash": "04518e58e42d0920543c6acb3a99a783eed6106a798d3790f1112d2fb734c9cb",
+          "title": "Cashiers",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:54.832Z"
         }
       ]
     }
