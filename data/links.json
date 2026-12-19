@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1915,
+      "next_id": 1916,
       "links": [
         {
           "id": 1,
@@ -56830,6 +56830,16 @@
           "title": "Junior Assembly Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:37.844Z"
+        },
+        {
+          "id": 1915,
+          "code": "1915",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UFpAzGkOr7-senior-operation-office",
+          "url_hash": "d63040b9ef772d84de14aad6b0957f135f512044b78ceccad5364e09832a0375",
+          "title": "Senior Operation Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:38.049Z"
         }
       ]
     }
