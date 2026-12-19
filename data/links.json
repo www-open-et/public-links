@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3051,
+      "next_id": 3052,
       "links": [
         {
           "id": 1,
@@ -68190,6 +68190,16 @@
           "title": "Watsan Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:24.420Z"
+        },
+        {
+          "id": 3051,
+          "code": "3051",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vI3IpPVKP1-cluster-coordinator-axum",
+          "url_hash": "57e88b77d883946923257c0a112a4fc3acebd9430896ee690c9bb6694447ae2f",
+          "title": "Cluster Coordinator - Axum",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:24.716Z"
         }
       ]
     }
