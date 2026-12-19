@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4203,
+      "next_id": 4204,
       "links": [
         {
           "id": 1,
@@ -79710,6 +79710,16 @@
           "title": "Ingco Tools ከፈለጉ እኛን ያናግሩን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:14.867Z"
+        },
+        {
+          "id": 4203,
+          "code": "4203",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-tools/ladjustable-temperature-soldering-iron-220v-60w-orgianl-ujR3dSCDo0A6W8MK4bOMdTiS.html",
+          "url_hash": "02727819e7726448b3e0cb503b30d281c1d49de56b1d3c9f6a85d4a86268fe4f",
+          "title": "Ladjustable Temperature Soldering Iron - 220v 60w Orgianl",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:15.182Z"
         }
       ]
     }
