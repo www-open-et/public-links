@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4417,
+      "next_id": 4418,
       "links": [
         {
           "id": 1,
@@ -81850,6 +81850,16 @@
           "title": "In to the Night",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:34.875Z"
+        },
+        {
+          "id": 4417,
+          "code": "4417",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/koji-san-soap-with-delivery-7DItOCtCHSnIqXLTGS2Ic3SK.html",
+          "url_hash": "c603ccd95f4d9411f880183faa3d546e61cb49d528bb6c045115e5bb30eba849",
+          "title": "Koji San Soap With Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:35.181Z"
         }
       ]
     }
