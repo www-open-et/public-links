@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3267,
+      "next_id": 3268,
       "links": [
         {
           "id": 1,
@@ -70350,6 +70350,16 @@
           "title": "Content Creator and Social Media Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:32.475Z"
+        },
+        {
+          "id": 3267,
+          "code": "3267",
+          "business": "yayehutmarket",
+          "url": "https://eu.eu-supply.com/ctm/Company/CompanyRegistration/RegisterCompany?OID=21&B=WELTHUNGERHILFE",
+          "url_hash": "37e3658e4b8064fbe264b30232b36925db4bda903d3f96060d20752eceb6376f",
+          "title": "Invitation for Consultancy Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:32.734Z"
         }
       ]
     }
