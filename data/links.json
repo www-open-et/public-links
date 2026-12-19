@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4797,
+      "next_id": 4798,
       "links": [
         {
           "id": 1,
@@ -85650,6 +85650,16 @@
           "title": "New Laptop HP Probook 11 EE G1 8GB Intel Core I5 HDD 500GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:49.466Z"
+        },
+        {
+          "id": 4797,
+          "code": "4797",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-spectre-x360-15t-16gb-intel-core-i7-ssd-1t-pWjFw6lEWmG84vmEh22IqoOi.html",
+          "url_hash": "9f833b2c904d7025c477f054aa52614bb43e385e1a37894e7b6abd60e98fca74",
+          "title": "New Laptop HP Spectre X360 15t 16GB Intel Core I7 SSD 1T",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:49.829Z"
         }
       ]
     }
