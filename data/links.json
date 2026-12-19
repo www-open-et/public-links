@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1975,
+      "next_id": 1976,
       "links": [
         {
           "id": 1,
@@ -57430,6 +57430,16 @@
           "title": "TB Tyre Building  Assistant Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:51.344Z"
+        },
+        {
+          "id": 1975,
+          "code": "1975",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/VjoCCE3dsA-forklift-operator",
+          "url_hash": "2a25420724e2ffee10e5be2e0707863e6868cedade496e7ab16a2f59fc316032",
+          "title": "Forklift Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:51.558Z"
         }
       ]
     }
