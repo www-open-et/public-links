@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6601,
+      "next_id": 6602,
       "links": [
         {
           "id": 1,
@@ -103690,6 +103690,16 @@
           "title": "Finder 26pcs 3.5v Cordless Screwdriver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:28.445Z"
+        },
+        {
+          "id": 6601,
+          "code": "6601",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/printing-equipment/black-bulk-ink-1-liter-g09mQqhmdjfua0AMqAZJvDrB.html",
+          "url_hash": "0001eda40fdc41c8c3ca77f3647e5b927db9b33c9396ced4e2407ccbdb380b77",
+          "title": "Black Bulk Ink 1 Liter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:28.899Z"
         }
       ]
     }
