@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4181,
+      "next_id": 4182,
       "links": [
         {
           "id": 1,
@@ -79490,6 +79490,16 @@
           "title": "Multistage Vertical Pump",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:07.833Z"
+        },
+        {
+          "id": 4181,
+          "code": "4181",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/plumbing-and-water-supply/submersible-pump-zJEO8cvKK6r6c1vnD0dV0Kgd.html",
+          "url_hash": "8ee5d1490d43b42e88fe0a7e99651e3c7f839613857c571564234afab581e6b7",
+          "title": "Submersible Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:08.153Z"
         }
       ]
     }
