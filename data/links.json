@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5014,
+      "next_id": 5015,
       "links": [
         {
           "id": 1,
@@ -87820,6 +87820,16 @@
           "title": "Elfbar Ice King Vape",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:11.731Z"
+        },
+        {
+          "id": 5014,
+          "code": "5014",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hookah-and-vaporizers/original-cuban-cigarette-kI2ZDGcRzMp5my8zK6ZlZTq6.html",
+          "url_hash": "63f6573ce8990deed53c07c8a5620ad7f7e66c9455044b9673b90ce3f2459407",
+          "title": "Original Cuban Cigarette",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:12.110Z"
         }
       ]
     }
