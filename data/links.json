@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1395,
+      "next_id": 1396,
       "links": [
         {
           "id": 1,
@@ -51630,6 +51630,16 @@
           "title": "Sales Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:41.673Z"
+        },
+        {
+          "id": 1395,
+          "code": "1395",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/GRH8BkRVWx-accountant",
+          "url_hash": "6bb1decc42970b18d87fdc20a731a65978aec85c1b22bf97520e5212a85575fd",
+          "title": "ACCOUNTANT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:41.868Z"
         }
       ]
     }
