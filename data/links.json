@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5497,
+      "next_id": 5498,
       "links": [
         {
           "id": 1,
@@ -92650,6 +92650,16 @@
           "title": "Baby Jerillo",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:28.694Z"
+        },
+        {
+          "id": 5497,
+          "code": "5497",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/prams-and-strollers/baby-stroller-AT2H681HnxtU03IOJMdgDswp.html",
+          "url_hash": "98e49610685a2c8149a132c426437f88a3854f68b17fc2aa77273c75ec4cd288",
+          "title": "Baby Stroller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:29.140Z"
         }
       ]
     }
