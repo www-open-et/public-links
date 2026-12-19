@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2414,
+      "next_id": 2415,
       "links": [
         {
           "id": 1,
@@ -61820,6 +61820,16 @@
           "title": "IT Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:38.374Z"
+        },
+        {
+          "id": 2414,
+          "code": "2414",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/gJdbaCfiOU-safety-officer",
+          "url_hash": "14cf25bc85e86f24387d5438168e81f24fabaa335c85a60d3d4f10f5226300de",
+          "title": "Safety Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:38.600Z"
         }
       ]
     }
