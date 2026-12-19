@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6406,
+      "next_id": 6407,
       "links": [
         {
           "id": 1,
@@ -101740,6 +101740,16 @@
           "title": "Video Editor and Social Media Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:02.312Z"
+        },
+        {
+          "id": 6406,
+          "code": "6406",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/baby-care/toilet-seat-adapter-for-children-made-in-turkey-31NrdcnxVG4KIGwzdnsf0TEr.html",
+          "url_hash": "2484ce6cfb9727a9ec3ba897cff72ab908023f0ce49a6ddfb279ba5d1024686c",
+          "title": "Toilet Seat Adapter For Children Made In Turkey",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:02.800Z"
         }
       ]
     }
