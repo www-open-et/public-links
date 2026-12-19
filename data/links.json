@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4478,
+      "next_id": 4479,
       "links": [
         {
           "id": 1,
@@ -82460,6 +82460,16 @@
           "title": "Hyundai Starex 2021 Grey",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:55.136Z"
+        },
+        {
+          "id": 4478,
+          "code": "4478",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/hyundai-starex-2021-silver-cJ9tuSNEmbCRQ9rzZsijDLcv.html",
+          "url_hash": "6b40a5b4907828500d5818801477626de98906b22899ed77d90db3f95bb32b66",
+          "title": "Hyundai Starex 2021 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:55.490Z"
         }
       ]
     }
