@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3519,
+      "next_id": 3520,
       "links": [
         {
           "id": 1,
@@ -72870,6 +72870,16 @@
           "title": "Virtual Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:44.152Z"
+        },
+        {
+          "id": 3519,
+          "code": "3519",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/accessories-and-supplies-for-electronics/sonifer-sf-2251-m7oNRBiiVmn39LlOQibLPzuB.html",
+          "url_hash": "b6fae811d4eed4ecdbcd1d256792acb9b2682fe401fe4ad212d824ad314afc0e",
+          "title": "Sonifer Sf .2251",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:44.459Z"
         }
       ]
     }
