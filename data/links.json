@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2912,
+      "next_id": 2913,
       "links": [
         {
           "id": 1,
@@ -66800,6 +66800,16 @@
           "title": "Information Managment Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:46.112Z"
+        },
+        {
+          "id": 2912,
+          "code": "2912",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/rTUxk0ttO7-ovc-service-specialist",
+          "url_hash": "528c5f3b8e80d0ed5df390bf2debbef9a3762a72b4c783ed003d096ab188606c",
+          "title": "OVC Service Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:46.385Z"
         }
       ]
     }
