@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3643,
+      "next_id": 3644,
       "links": [
         {
           "id": 1,
@@ -74110,6 +74110,16 @@
           "title": "100l Garbage Bin | Large Capacity Trash Can | Strong Plastic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:21.521Z"
+        },
+        {
+          "id": 3643,
+          "code": "3643",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/garden/20l-garbage-trash-can-compact-durable-hygienic-nIuXpqRSfv4MYAoWi2f3g7D3.html",
+          "url_hash": "a1cb87db6027940391c58cae9477abcc53937caf366a0de244b56b7b34ed7ba8",
+          "title": "20l Garbage / Trash Can – Compact, Durable Hygienic!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:21.872Z"
         }
       ]
     }
