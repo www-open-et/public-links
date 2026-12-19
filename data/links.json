@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3208,
+      "next_id": 3209,
       "links": [
         {
           "id": 1,
@@ -69760,6 +69760,16 @@
           "title": "Architect",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:08.242Z"
+        },
+        {
+          "id": 3208,
+          "code": "3208",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/yl32Jj9pPz-main-teacher",
+          "url_hash": "5a9fe79f555754eeaeefe14b5701806c3f29055fb267de8f047e658c0dfdbf58",
+          "title": "Main Teacher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:08.508Z"
         }
       ]
     }
