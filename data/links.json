@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6216,
+      "next_id": 6217,
       "links": [
         {
           "id": 1,
@@ -99840,6 +99840,16 @@
           "title": "DSTV Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:38.031Z"
+        },
+        {
+          "id": 6216,
+          "code": "6216",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/accessories-and-supplies-for-electronics/led-downlight-jkf-aXPqnBrDIB8yj6bOyoyht6ug.html",
+          "url_hash": "a430e8522ec496559cf94d0effb0c6f38fd299e32249c1116259e39d12426abb",
+          "title": "LED Downlight (Jkf)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:38.578Z"
         }
       ]
     }
