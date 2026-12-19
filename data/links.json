@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3553,
+      "next_id": 3554,
       "links": [
         {
           "id": 1,
@@ -73210,6 +73210,16 @@
           "title": "3 in 1 Wood Chess Board",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:54.129Z"
+        },
+        {
+          "id": 3553,
+          "code": "3553",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/building-and-trades-services/electric-room-heater-mNyyDgwMqCCj5EEJFBfsj5rY.html",
+          "url_hash": "cc3c11ff3ee2754ebfe29e6d12f5fda79dc931defdf396c891857952a98457f7",
+          "title": "Electric Room Heater.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:54.488Z"
         }
       ]
     }
