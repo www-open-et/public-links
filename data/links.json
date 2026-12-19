@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 520,
+      "next_id": 521,
       "links": [
         {
           "id": 1,
@@ -42880,6 +42880,16 @@
           "title": "Komari Beverage PLC – 47 Brand Promoters & Event Facilitators | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:56.570Z"
+        },
+        {
+          "id": 520,
+          "code": "0520",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/lead-corporate-secretariat-1efbbf85",
+          "url_hash": "e92177ded7ee5537f23bdab3515997e243af7a9d713c79a8e0fe2a4ad3ebe9bf",
+          "title": "Lead – Corporate Secretariat",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:56.758Z"
         }
       ]
     }
