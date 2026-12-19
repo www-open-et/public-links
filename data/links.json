@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5503,
+      "next_id": 5504,
       "links": [
         {
           "id": 1,
@@ -92710,6 +92710,16 @@
           "title": "Car Seat Stroller 2in1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:31.466Z"
+        },
+        {
+          "id": 5503,
+          "code": "5503",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/prams-and-strollers/infantino-cuddle-up-ergonomic-baby-carrier-8ddoyieoHpQJAly1t9RWTqvP.html",
+          "url_hash": "e16e903fefae18d12e9e21604c9c3e2f7a171a4357caaeb1d9ca83c39327415c",
+          "title": "Infantino Cuddle Up Ergonomic Baby Carrier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:31.841Z"
         }
       ]
     }
