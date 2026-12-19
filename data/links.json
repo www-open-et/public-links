@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1842,
+      "next_id": 1843,
       "links": [
         {
           "id": 1,
@@ -56100,6 +56100,16 @@
           "title": "Nurse Professional",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:21.993Z"
+        },
+        {
+          "id": 1842,
+          "code": "1842",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/SArKg5rD57-supervising-engineer-work-inspector",
+          "url_hash": "35db3b4ab2a74ea6c9eb1302e2970fe9ec7c14ec2b70247e879bbef751f23e69",
+          "title": "Supervising Engineer (Work Inspector)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:22.188Z"
         }
       ]
     }
