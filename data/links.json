@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4114,
+      "next_id": 4115,
       "links": [
         {
           "id": 1,
@@ -78820,6 +78820,16 @@
           "title": "Ceiling Fan Ventlater አዲስ ተንጠልጣይ የክፍል ማቀዝቀዣ ፋን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:46.270Z"
+        },
+        {
+          "id": 4114,
+          "code": "4114",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/home-appliances/hisense-air-conditioners-18000btu-3IllxC5bUyEhr4ykOlDS4TiO.html",
+          "url_hash": "48285992470ff4c44a106a75f9d3b3cefe0b82a0703e3a935b714a90c339ab20",
+          "title": "Hisense Air Conditioners 18000btu",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:46.594Z"
         }
       ]
     }
