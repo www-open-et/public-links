@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5304,
+      "next_id": 5305,
       "links": [
         {
           "id": 1,
@@ -90720,6 +90720,16 @@
           "title": "Samsung Galaxy S22 Ultra 256 GB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:12.777Z"
+        },
+        {
+          "id": 5304,
+          "code": "5304",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/samsung-galaxy-s23-128-gb-black-8VDqKwaklpR0F6jwk84fWaKq.html",
+          "url_hash": "657b822ce5d84aa5f95736fea8cea321d8ddee23de757ab902f04de2906396fc",
+          "title": "Samsung Galaxy S23 128 GB Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:13.164Z"
         }
       ]
     }
