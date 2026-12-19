@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1726,
+      "next_id": 1727,
       "links": [
         {
           "id": 1,
@@ -54940,6 +54940,16 @@
           "title": "Senior Internal Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:56.694Z"
+        },
+        {
+          "id": 1726,
+          "code": "1726",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Owjht3rYVf-sales-representative",
+          "url_hash": "a973fe55ddeabead816df36fbe4a8707c73b7a9064c595ca937dca212c1dbc51",
+          "title": "Sales Representative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:56.898Z"
         }
       ]
     }
