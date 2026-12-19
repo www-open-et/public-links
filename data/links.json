@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1744,
+      "next_id": 1745,
       "links": [
         {
           "id": 1,
@@ -55120,6 +55120,16 @@
           "title": "Senior Program Lead",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:00.532Z"
+        },
+        {
+          "id": 1744,
+          "code": "1744",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/PIhvcjCI0I-portfolio-manager-wtc-addis-ababa",
+          "url_hash": "aac41d01e9558153bd4bd2bcf42202d888cf349ab28db79c16ac03b28b52b392",
+          "title": "Portfolio Manager – WTC Addis Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:00.783Z"
         }
       ]
     }
