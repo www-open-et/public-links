@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1887,
+      "next_id": 1888,
       "links": [
         {
           "id": 1,
@@ -56550,6 +56550,16 @@
           "title": "Senior Marketing promotion and Branding Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:31.759Z"
+        },
+        {
+          "id": 1887,
+          "code": "1887",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/TTSY8cChpY-wash-program-specialist",
+          "url_hash": "24ba97413e93f88ae269f81c74efbee1fd7c0ed73d44510d598eafe70b3f789b",
+          "title": "WASH Program Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:31.969Z"
         }
       ]
     }
