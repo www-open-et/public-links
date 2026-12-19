@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 234,
+      "next_id": 235,
       "links": [
         {
           "id": 1,
@@ -40020,6 +40020,16 @@
           "title": "Grants Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:07.620Z"
+        },
+        {
+          "id": 234,
+          "code": "0234",
+          "business": "yayehutmarket",
+          "url": "https://empleoayudaenaccion.talentclue.com/en/node/130557095/12623479",
+          "url_hash": "cd06af6ca0ce4ef06468557de1580fd529f9e90d0c25591b96c363e70cd98814",
+          "title": "Terms of reference for Regional Manager – South Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:07.802Z"
         }
       ]
     }
