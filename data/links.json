@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 130,
+      "next_id": 131,
       "links": [
         {
           "id": 1,
@@ -38980,6 +38980,16 @@
           "title": "Call for freelance consultants to write business plans for seed multipliers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:51.473Z"
+        },
+        {
+          "id": 130,
+          "code": "0130",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/document/d/1bdrYQCn-F9PAWWROnMvpmMESPO9R_5EI/edit",
+          "url_hash": "387117daf17f8924b7ec1f0b90ed2888daa6c01cf31f35a2c57e80f5c1581d18",
+          "title": "Invitation for Consultancy Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:51.620Z"
         }
       ]
     }
