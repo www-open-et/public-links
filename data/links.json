@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7294,
+      "next_id": 7295,
       "links": [
         {
           "id": 1,
@@ -110620,6 +110620,16 @@
           "title": "Cacion 371. 2022",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:46.808Z"
+        },
+        {
+          "id": 7294,
+          "code": "7294",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/cacion-371-bank-3m-6pDBppyFNloakmLPDB79GKhT.html",
+          "url_hash": "ba20ec940158dededb88676988a60e183dbcfe1d5d37bd485c7ba6c662576833",
+          "title": "Cacion 371. Bank 3m",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:47.270Z"
         }
       ]
     }
