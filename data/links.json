@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1182,
+      "next_id": 1183,
       "links": [
         {
           "id": 1,
@@ -49500,6 +49500,16 @@
           "title": "Digital Marketing and Social Media Management Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:58.934Z"
+        },
+        {
+          "id": 1182,
+          "code": "1182",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/AhkD1gPDYT-fleet-and-asset-management-manager",
+          "url_hash": "4596af586785413bc1d19e2ee904150e2304d54f7fe021a97ac61e4394df2a0d",
+          "title": "Fleet and Asset Management Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:59.145Z"
         }
       ]
     }
