@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1069,
+      "next_id": 1070,
       "links": [
         {
           "id": 1,
@@ -48370,6 +48370,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:36.809Z"
+        },
+        {
+          "id": 1069,
+          "code": "1069",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8370X6Jgl5-construction-engineer",
+          "url_hash": "9c9aacb194339339e99b1d992d39204ffa09dc18aac7d3b070c0d0fc6a5340f6",
+          "title": "Construction Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:36.991Z"
         }
       ]
     }
