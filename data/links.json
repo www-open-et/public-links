@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6404,
+      "next_id": 6405,
       "links": [
         {
           "id": 1,
@@ -101720,6 +101720,16 @@
           "title": "Ba Accounting and Finance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:01.242Z"
+        },
+        {
+          "id": 6404,
+          "code": "6404",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/accounting-and-finance-cvs/senior-accountant-ftNE4TJSbzy48uNfa3HRMXWM.html",
+          "url_hash": "9074e7160dc01668529d0c7fb2ef06e4c0401a8fb53e5aba4d5d4c89fab6288a",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:01.805Z"
         }
       ]
     }
