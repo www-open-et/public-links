@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4256,
+      "next_id": 4257,
       "links": [
         {
           "id": 1,
@@ -80240,6 +80240,16 @@
           "title": "Cash Counter(ብር መቁጠሪያ)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:32.740Z"
+        },
+        {
+          "id": 4256,
+          "code": "4256",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/store-equipments/digtal-scale-g-cETfSJOpxGPUeAI15aK7qHRz.html",
+          "url_hash": "cd320eb5f437b4163ca8c0daf6be4686378ec52b751b51cc3a4fe0904783280e",
+          "title": "Digtal Scale .G",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:33.058Z"
         }
       ]
     }
