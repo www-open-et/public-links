@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 536,
+      "next_id": 537,
       "links": [
         {
           "id": 1,
@@ -43040,6 +43040,16 @@
           "title": "MAF Business Group Job Vacancies 2026 (11 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:59.321Z"
+        },
+        {
+          "id": 536,
+          "code": "0536",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/manager-regional-interest-free-banking-5889295b",
+          "url_hash": "4fb82757674724b22d20e032bd0b5fb034c63fbd1be7a5cc184150061bd20898",
+          "title": "Manager – Regional Interest Free Banking",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:59.480Z"
         }
       ]
     }
