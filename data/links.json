@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4591,
+      "next_id": 4592,
       "links": [
         {
           "id": 1,
@@ -83590,6 +83590,16 @@
           "title": "3-Piece Newborn Baby Foot(የዱባይ) Wrapped Jumpsuit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:35.182Z"
+        },
+        {
+          "id": 4591,
+          "code": "4591",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-clothing/3d-cartoon-panda-costume-u2iNrX02o87zLv7aIILkxPTy.html",
+          "url_hash": "46285d2a831640150e239eff5a89045ce11bfca5800f364a40a5dac1a3a08c70",
+          "title": "3D Cartoon Panda Costume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:35.541Z"
         }
       ]
     }
