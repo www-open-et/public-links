@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4897,
+      "next_id": 4898,
       "links": [
         {
           "id": 1,
@@ -86650,6 +86650,16 @@
           "title": "Alta Miracle Hair Growth",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:27.244Z"
+        },
+        {
+          "id": 4897,
+          "code": "4897",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hair-beauty/argan-oil-free-delivery-Cr67TRbzmb971Gvyn9oRECLy.html",
+          "url_hash": "f658b78998f2376a0a965b1779118262b8a742d1a068998f43e1dfabeb4bf361",
+          "title": "Argan Oil. Free Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:27.657Z"
         }
       ]
     }
