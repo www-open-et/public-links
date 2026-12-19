@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3690,
+      "next_id": 3691,
       "links": [
         {
           "id": 1,
@@ -74580,6 +74580,16 @@
           "title": "Momcoc Non Stick Cookware",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:36.437Z"
+        },
+        {
+          "id": 3690,
+          "code": "3690",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-and-dining/nonstick-frying-pans-with-colorful-handles-aMZCt5rviaCmcMFsYpmd1SuK.html",
+          "url_hash": "3717d610a9b549e4023d4c5745ae93a135aae9cee243f1535db70f0e31d1f746",
+          "title": "Nonstick Frying Pans With Colorful Handles",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:36.808Z"
         }
       ]
     }
