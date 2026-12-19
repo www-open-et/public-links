@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6528,
+      "next_id": 6529,
       "links": [
         {
           "id": 1,
@@ -102960,6 +102960,16 @@
           "title": "Graduation Gift Packages",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:56.294Z"
+        },
+        {
+          "id": 6528,
+          "code": "6528",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/jewellery-and-watches/graduation-womens-gift-package-oFlAtLG7ZzHdcYiSa8f7n65D.html",
+          "url_hash": "859b93687a890862f5513229194d4d7b0bcc1f11a23e24e32e138408dfb7d5b0",
+          "title": "Graduation Women's Gift Package",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:56.716Z"
         }
       ]
     }
