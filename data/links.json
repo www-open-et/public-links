@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1551,
+      "next_id": 1552,
       "links": [
         {
           "id": 1,
@@ -53190,6 +53190,16 @@
           "title": "Cleaning Department Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:19.332Z"
+        },
+        {
+          "id": 1551,
+          "code": "1551",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/KCBlrifxXO-communications-media-and-advocacy-officer",
+          "url_hash": "9f4d6b86852189a32ba5034f263d564779065d96f53304a2d7af22d5719c680a",
+          "title": "Communications, Media and Advocacy Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:19.556Z"
         }
       ]
     }
