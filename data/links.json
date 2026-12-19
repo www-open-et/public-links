@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6072,
+      "next_id": 6073,
       "links": [
         {
           "id": 1,
@@ -98400,6 +98400,16 @@
           "title": "7set Tea Pot Complet",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:37.170Z"
+        },
+        {
+          "id": 6072,
+          "code": "6072",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/kitchen-and-dining/8pcs-knife-set-dbOAocysl08wwMaDrJn2Zifv.html",
+          "url_hash": "2e8fc5e11c7f5b82b7931d795f48d897ab27eb5ae93e564b818b199c165b9ed1",
+          "title": "8pcs Knife Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:37.600Z"
         }
       ]
     }
