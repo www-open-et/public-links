@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6433,
+      "next_id": 6434,
       "links": [
         {
           "id": 1,
@@ -102010,6 +102010,16 @@
           "title": "BYD Yuan Up 2025 Teal",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:14.581Z"
+        },
+        {
+          "id": 6433,
+          "code": "6433",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/cars/hyundai-accent-2010-silver-x4oRfk02dCYzygMj2OKhzsUc.html",
+          "url_hash": "74c795e81b614f409ca11c0d700c1c4df18eedf19ea021f8d3edf6e549e69e64",
+          "title": "Hyundai Accent 2010 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:15.035Z"
         }
       ]
     }
