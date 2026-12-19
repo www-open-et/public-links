@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3504,
+      "next_id": 3505,
       "links": [
         {
           "id": 1,
@@ -72720,6 +72720,16 @@
           "title": "Project Livelihood Officer-Harar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:39.669Z"
+        },
+        {
+          "id": 3504,
+          "code": "3504",
+          "business": "yayehutmarket",
+          "url": "https://internal-sos-kd.icims.com/jobs/3324/accountant/job",
+          "url_hash": "b123876c5d402a3ff28ef5d280af7e77f2616073b18dfa808cc752e3369cdb16",
+          "title": "Project Accountant-Harar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:39.981Z"
         }
       ]
     }
