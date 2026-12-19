@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6321,
+      "next_id": 6322,
       "links": [
         {
           "id": 1,
@@ -100890,6 +100890,16 @@
           "title": "Nyx Serum+Primer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:23.553Z"
+        },
+        {
+          "id": 6321,
+          "code": "6321",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/manufacturing-materials-and-tools/stainless-steel-handril-rOgf9XHQDPd7wbVwwVkbbeze.html",
+          "url_hash": "75eae8c6f26a0b89781af6a3d721d2c8a587f0b5088868943fe7284f443c0887",
+          "title": "Stainless Steel Handril",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:23.954Z"
         }
       ]
     }
