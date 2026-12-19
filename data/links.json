@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7477,
+      "next_id": 7478,
       "links": [
         {
           "id": 1,
@@ -112450,6 +112450,16 @@
           "title": "Women Protection and Empowerment (WPE) Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:13.232Z"
+        },
+        {
+          "id": 7477,
+          "code": "7477",
+          "business": "yayehutmarket",
+          "url": "https://theirc.wd1.myworkdayjobs.com/en-US/External_Careers/details/Business-Development-Coordinator_JR00005911",
+          "url_hash": "7b4a038f10af2107b12c9b368e19fc318fc2e362efe6957484479923ad555b74",
+          "title": "Business Development Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:13.743Z"
         }
       ]
     }
