@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3656,
+      "next_id": 3657,
       "links": [
         {
           "id": 1,
@@ -74240,6 +74240,16 @@
           "title": "Condit Hair Tretment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:25.647Z"
+        },
+        {
+          "id": 3656,
+          "code": "3656",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/headphones/airpod-pro-love-your-music-youll-love-airpods-oGueEzEtHGJ6tTe5rEC85GkY.html",
+          "url_hash": "35ee1efced45c223a7d0eca484560fe47a5d4a58719b636681e7e7a09acbda96",
+          "title": "Airpod Pro Love Your Music? You’Ll Love Airpods",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:26.015Z"
         }
       ]
     }
