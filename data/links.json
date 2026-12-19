@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7492,
+      "next_id": 7493,
       "links": [
         {
           "id": 1,
@@ -112600,6 +112600,16 @@
           "title": "Siinqee Bank – 13 Job Vacancies | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:20.488Z"
+        },
+        {
+          "id": 7492,
+          "code": "7492",
+          "business": "yayehutmarket",
+          "url": "https://vacancy.tsehaybank.com.et/seeker/jobs/",
+          "url_hash": "6b540d2c2d2b1942a314e685e8e947001a1c7827fea718575adbe3a91f00f434",
+          "title": "Tsehay Bank Multiple Job Vacancies 2026 – 5 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:21.004Z"
         }
       ]
     }
