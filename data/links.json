@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4541,
+      "next_id": 4542,
       "links": [
         {
           "id": 1,
@@ -83090,6 +83090,16 @@
           "title": "Toyota Land Cruiser Prado 2.8 2018 Brown",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:16.125Z"
+        },
+        {
+          "id": 4541,
+          "code": "4541",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-land-cruiser-prado-2-8-2021-silver-FHVa3NYGxSuDjc9qqNMmw5H.html",
+          "url_hash": "3072fbf6df1b1c65479da255f145a73325c5c0e29aeb2876d92c18958612dc80",
+          "title": "Toyota Land Cruiser Prado 2.8 2021 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:16.450Z"
         }
       ]
     }
