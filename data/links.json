@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5145,
+      "next_id": 5146,
       "links": [
         {
           "id": 1,
@@ -89130,6 +89130,16 @@
           "title": "Portable Rechargeable Juice Blender",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:11.455Z"
+        },
+        {
+          "id": 5145,
+          "code": "5145",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/rowia-2-litter-boiler-rzryT6iEWIExtfixllg9nUft.html",
+          "url_hash": "0b621e638c441f7b4b4ea057cda57d61e49b3aacc7b6700a136126634527cb9f",
+          "title": "Rowia 2 Litter Boiler",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:11.921Z"
         }
       ]
     }
