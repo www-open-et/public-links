@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2069,
+      "next_id": 2070,
       "links": [
         {
           "id": 1,
@@ -58370,6 +58370,16 @@
           "title": "Prevention Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:12.412Z"
+        },
+        {
+          "id": 2069,
+          "code": "2069",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Y3jIHlcO5d-matron",
+          "url_hash": "9f24ea05ad917b0c94a7083b1b18606549d4b1d7082380b2e2efa2bc1ecf3d7e",
+          "title": "Matron",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:12.628Z"
         }
       ]
     }
