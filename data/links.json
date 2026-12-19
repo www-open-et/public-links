@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4371,
+      "next_id": 4372,
       "links": [
         {
           "id": 1,
@@ -81390,6 +81390,16 @@
           "title": "የሕፃናት ማዘያ Baby Carrier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:19.087Z"
+        },
+        {
+          "id": 4371,
+          "code": "4371",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/babies-and-kids-accessories/yahhetzaanaate-yakeramete-kofeyaa-enaa-sekaarebe-Cp3ibBuXGHPDp9lM0CsM0KSB.html",
+          "url_hash": "182d1f82483a99cea06bf83118b0e06a4d0064386e673adff607eb8b7510822e",
+          "title": "የሕፃናት የክረምት ኮፍያ እና ስካርብ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:19.474Z"
         }
       ]
     }
