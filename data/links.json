@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4031,
+      "next_id": 4032,
       "links": [
         {
           "id": 1,
@@ -77990,6 +77990,16 @@
           "title": "Manchester United Home Kit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:19.872Z"
+        },
+        {
+          "id": 4031,
+          "code": "4031",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/clothing/real-madrid-home-kit-kSo444I38fQQR4ARJFvyW9so.html",
+          "url_hash": "b37ea8e71eca4366d8b782c050a17e2d30ef0c27a87765b9da69b39923a96b1e",
+          "title": "Real Madrid Home Kit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:20.167Z"
         }
       ]
     }
