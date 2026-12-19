@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3687,
+      "next_id": 3688,
       "links": [
         {
           "id": 1,
@@ -74550,6 +74550,16 @@
           "title": "Feenik 2l Vacuum Flask , Thermos Jug ፔርሙስ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:35.338Z"
+        },
+        {
+          "id": 3687,
+          "code": "3687",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-and-dining/grill-charcoal-8kRykc9JJyystbXsheZWvAze.html",
+          "url_hash": "a681ad14d9285cfab42eeeedb47a4a4e9b071c697a8e3312eb33e2682030b7d8",
+          "title": "Grill Charcoal",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:35.675Z"
         }
       ]
     }
