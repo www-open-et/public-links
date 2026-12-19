@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1880,
+      "next_id": 1881,
       "links": [
         {
           "id": 1,
@@ -56480,6 +56480,16 @@
           "title": "Special Real Estate Sales Agent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:30.251Z"
+        },
+        {
+          "id": 1880,
+          "code": "1880",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/TAsNc5bKkG-junior-chemists",
+          "url_hash": "c6d61fcca11fbb6ffcde3dce57e0ef690c25e9652b278731f3441bb483f28040",
+          "title": "Junior Chemists",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:30.503Z"
         }
       ]
     }
