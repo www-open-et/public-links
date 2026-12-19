@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6119,
+      "next_id": 6120,
       "links": [
         {
           "id": 1,
@@ -98870,6 +98870,16 @@
           "title": "Shoe Rack (ጫማ መደርደሪያ)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:57.050Z"
+        },
+        {
+          "id": 6119,
+          "code": "6119",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/storage-organization/toilet-rack-over-toilet-rack-b0ZdtVbKqbHQ2oK0SUOAVy8b.html",
+          "url_hash": "059d9c1b7e720297d11e3b24936b2886a3b3630c0ff092102fc386a29e3361d0",
+          "title": "Toilet Rack Over Toilet Rack",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:57.444Z"
         }
       ]
     }
