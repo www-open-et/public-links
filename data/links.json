@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6925,
+      "next_id": 6926,
       "links": [
         {
           "id": 1,
@@ -106930,6 +106930,16 @@
           "title": "Social Media Manager and Graphic Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:02.380Z"
+        },
+        {
+          "id": 6925,
+          "code": "6925",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/computing-and-it-cvs/software-engineer-blGM3TJub3EI763YmaIoaBwB.html",
+          "url_hash": "4c37538c9606f8032ae03946b0681679c1a37f5706fd8d06432583e6f3e7495d",
+          "title": "Software Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:02.877Z"
         }
       ]
     }
