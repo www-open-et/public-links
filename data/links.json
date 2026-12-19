@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4078,
+      "next_id": 4079,
       "links": [
         {
           "id": 1,
@@ -78460,6 +78460,16 @@
           "title": "Smart ዘመናዊ አልጋ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:34.780Z"
+        },
+        {
+          "id": 4078,
+          "code": "4078",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/furniture/super-quality-sofa-new-1Ba9vki7LvBZ4zx51JD0M2u5.html",
+          "url_hash": "305be7bb3856fd312c8661726b7bbbf9474ab0df9e7725d2eb45cb0b682efd58",
+          "title": "Super Quality Sofa New",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:35.076Z"
         }
       ]
     }
