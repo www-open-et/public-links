@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5889,
+      "next_id": 5890,
       "links": [
         {
           "id": 1,
@@ -96570,6 +96570,16 @@
           "title": "Brand New Epson Projector Model: Eb-E10 With Cartoon With Best Image",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:19.761Z"
+        },
+        {
+          "id": 5889,
+          "code": "5889",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/ciro-43-inch-tv-856U8sDQBpeCPCcE6sUvFhLa.html",
+          "url_hash": "f25cf98bc23f3493ff48d47ab4f520fe9ca5815e8d558f14b96932268bf25c12",
+          "title": "Ciro 43 Inch Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:20.181Z"
         }
       ]
     }
