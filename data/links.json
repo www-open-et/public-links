@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4379,
+      "next_id": 4380,
       "links": [
         {
           "id": 1,
@@ -81470,6 +81470,16 @@
           "title": "Coach Mara Hobo",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:22.027Z"
+        },
+        {
+          "id": 4379,
+          "code": "4379",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/fendi-ladies-bag-rudwD6Dn0xQD1MwT1BM56jVZ.html",
+          "url_hash": "fd1b650d9d014d8467c859d764680bfe6a238b4e57bb26e1355071ef617e1a0c",
+          "title": "Fendi Ladies Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:22.386Z"
         }
       ]
     }
