@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3473,
+      "next_id": 3474,
       "links": [
         {
           "id": 1,
@@ -72410,6 +72410,16 @@
           "title": "Program Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:30.705Z"
+        },
+        {
+          "id": 3473,
+          "code": "3473",
+          "business": "yayehutmarket",
+          "url": "https://hris.ehrc.org/Vacancies/Index",
+          "url_hash": "3d22b78a0f1c4ab7481b0965765fd850fce5afc47788923e402b7664181ddf6f",
+          "title": "Human Rights and Administration Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:30.980Z"
         }
       ]
     }
