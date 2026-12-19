@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7601,
+      "next_id": 7602,
       "links": [
         {
           "id": 1,
@@ -113690,6 +113690,16 @@
           "title": "Logistics Officer (Workshop & Spare Parts Store Manager), CST 1, Adama, Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:44:17.845Z"
+        },
+        {
+          "id": 7601,
+          "code": "7601",
+          "business": "yayehutmarket",
+          "url": "https://www.worldbank.org/en/who-we-are/ibrd",
+          "url_hash": "62fde12fc56374b1de000547c5a98a02bf1cd3d30e581f7db5fa8f2929869d12",
+          "title": "Lead Economist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:44:18.665Z"
         }
       ]
     }
