@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5798,
+      "next_id": 5799,
       "links": [
         {
           "id": 1,
@@ -95660,6 +95660,16 @@
           "title": "New C idea CM7000 Plus 256 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:34.726Z"
+        },
+        {
+          "id": 5798,
+          "code": "5798",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-c-idea-cm840-256-gb-2KaJTRGjE0EaTdVm6PtQglnH.html",
+          "url_hash": "a1042a47903ef47152523bd9a940d122efb8ec4b93762684bde2cf382d5c603e",
+          "title": "New C idea CM840 256 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:35.173Z"
         }
       ]
     }
