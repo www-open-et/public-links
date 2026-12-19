@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3353,
+      "next_id": 3354,
       "links": [
         {
           "id": 1,
@@ -71210,6 +71210,16 @@
           "title": "Machine Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:56.409Z"
+        },
+        {
+          "id": 3353,
+          "code": "3353",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/LdGGrf49fhSQhbYeA",
+          "url_hash": "76a60dd04fec8ea2b71bc2f526f12ab7ec11964618b85a5a0af6963563168976",
+          "title": "Holland Dairy Vacancy 2026 – 2 Job Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:56.675Z"
         }
       ]
     }
