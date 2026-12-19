@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5863,
+      "next_id": 5864,
       "links": [
         {
           "id": 1,
@@ -96310,6 +96310,16 @@
           "title": "Origional Derma Stamp",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:09.414Z"
+        },
+        {
+          "id": 5863,
+          "code": "5863",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tools-accessories/portable-outdoor-shower-pump-free-delivery-noV1zhYuQfurchWx9dk5ZLTp.html",
+          "url_hash": "c8c949bdf32a44a80dcf33c400a917771b8781ca68edcdb6ec600a5314a8d98b",
+          "title": "Portable Outdoor Shower Pump.Free Delivery",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:09.770Z"
         }
       ]
     }
