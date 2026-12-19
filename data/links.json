@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4342,
+      "next_id": 4343,
       "links": [
         {
           "id": 1,
@@ -81100,6 +81100,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:09.815Z"
+        },
+        {
+          "id": 4342,
+          "code": "4342",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accounting-and-finance-cvs/senior-project-accountant-fHvbBceKLM8m2ljECy4YDiej.html",
+          "url_hash": "ad126eaf60d72c3cba5d2bc81803bcc0e666db8fe165fead9f5ebb3e82a1a936",
+          "title": "Senior Project Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:10.112Z"
         }
       ]
     }
