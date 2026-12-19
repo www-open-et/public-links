@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2116,
+      "next_id": 2117,
       "links": [
         {
           "id": 1,
@@ -58840,6 +58840,16 @@
           "title": "Terms of Reference (ToR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:23.166Z"
+        },
+        {
+          "id": 2116,
+          "code": "2116",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Z8OWLTGacr-import-documentation",
+          "url_hash": "74aa80adbfa0ca08a3e9f7509a6ff0cae25818da6f5c385fe34e6c38484d0feb",
+          "title": "Import Documentation",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:23.393Z"
         }
       ]
     }
