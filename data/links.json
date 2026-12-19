@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7148,
+      "next_id": 7149,
       "links": [
         {
           "id": 1,
@@ -109160,6 +109160,16 @@
           "title": "2bdrm Apartment In 📍 በአያት Et Villageበ, Yeka For Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:39.695Z"
+        },
+        {
+          "id": 7148,
+          "code": "7148",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/new-builds/40-60-mulu-lamulu-yatasaraa-72kaaree-hSQHz1I3S0e7UE2MkpjyNdDR.html",
+          "url_hash": "4f8fe2c744a98389d8ec4e02a09a69b7d605e4f7e4b87f7356a191b11f10a34d",
+          "title": "40/60 ሙሉ ለሙሉ የተሰራ 72ካሬ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:40.096Z"
         }
       ]
     }
