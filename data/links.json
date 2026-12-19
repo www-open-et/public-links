@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7210,
+      "next_id": 7211,
       "links": [
         {
           "id": 1,
@@ -109780,6 +109780,16 @@
           "title": "Viga Delay Spray በ ግንኙነት ጊዜ ለመቆየት የ ፍቅር ቆይታን በ 10እጥፍ ለመጨመር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:08.033Z"
+        },
+        {
+          "id": 7210,
+          "code": "7210",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/shoes/adidas-american-shoes-kOYvykXdIYjJkBf5ArtAFW4o.html",
+          "url_hash": "de1bab4867f45dcbee0d2faf61a4b97f620066271607ccb7906b822051ed1421",
+          "title": "Adidas American Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:08.506Z"
         }
       ]
     }
