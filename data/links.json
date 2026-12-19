@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6990,
+      "next_id": 6991,
       "links": [
         {
           "id": 1,
@@ -107580,6 +107580,16 @@
           "title": "Reading Table",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:30.691Z"
+        },
+        {
+          "id": 6990,
+          "code": "6990",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/smart-recaption-desk-z4ro8VYTqZxPpG5c3NDsxMs8.html",
+          "url_hash": "a9ae8598de5b34b91c7763f7f1460e86c583e0b0355f07dab1c7925340d91788",
+          "title": "Smart Recaption Desk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:31.166Z"
         }
       ]
     }
