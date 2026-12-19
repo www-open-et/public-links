@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4646,
+      "next_id": 4647,
       "links": [
         {
           "id": 1,
@@ -84140,6 +84140,16 @@
           "title": "Udemy: Online Courses - Learn Anything, On Your Schedule",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:55.132Z"
+        },
+        {
+          "id": 4646,
+          "code": "4646",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cleaning-services/cleaning-services-maatzejaa-5ZvmDSIJcYKeRzm7kip6VHEb.html",
+          "url_hash": "6b25432428dd78b29f8a96b380a473ff2d0058fdccfb1306c313b3d224bfd472",
+          "title": "Cleaning Services ማፅጃ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:55.563Z"
         }
       ]
     }
