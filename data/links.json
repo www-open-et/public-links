@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7588,
+      "next_id": 7589,
       "links": [
         {
           "id": 1,
@@ -113560,6 +113560,16 @@
           "title": "REQUEST FOR EXPRESSIONS OF INTEREST Digital Working-Capital Lending for Sunflower Smallholder Farmer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:44:07.698Z"
+        },
+        {
+          "id": 7588,
+          "code": "7588",
+          "business": "yayehutmarket",
+          "url": "https://www.safecall.co.uk/report",
+          "url_hash": "47f04c95bc3afe077a129d96dd02b8aa7f3ca4b76c76216c0e4da58309217a41",
+          "title": "Area Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:44:08.212Z"
         }
       ]
     }
