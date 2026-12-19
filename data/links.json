@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2632,
+      "next_id": 2633,
       "links": [
         {
           "id": 1,
@@ -64000,6 +64000,16 @@
           "title": "Counsellor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:31.858Z"
+        },
+        {
+          "id": 2632,
+          "code": "2632",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/lEUBYRwjLa-nutrition-officer",
+          "url_hash": "a41b0409405982ce043134c1b96f6e0872d3f8345ee48c562e5c407c3b43597d",
+          "title": "Nutrition Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:32.101Z"
         }
       ]
     }
