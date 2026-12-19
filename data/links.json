@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4800,
+      "next_id": 4801,
       "links": [
         {
           "id": 1,
@@ -85680,6 +85680,16 @@
           "title": "New Laptop HP Victus 15 16GB AMD Ryzen 7 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:50.519Z"
+        },
+        {
+          "id": 4800,
+          "code": "4800",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-hp-victus-16-16gb-intel-core-i5-ssd-1t-wOY05SkFQGSkJI4mTPaSB3yS.html",
+          "url_hash": "45be61e09d80ad5c1bf999a7b3205ed87cd6f3709a9232a7b11481a47dba422c",
+          "title": "New Laptop HP Victus 16 16GB Intel Core I5 SSD 1T",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:50.853Z"
         }
       ]
     }
