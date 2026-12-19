@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 277,
+      "next_id": 278,
       "links": [
         {
           "id": 1,
@@ -40450,6 +40450,16 @@
           "title": "Addis Ababa City Administration ITDB – 46 Job Opportunities",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:14.225Z"
+        },
+        {
+          "id": 277,
+          "code": "0277",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/addis-ababa-university-aau-31-job-vacancies-a6ef4aad",
+          "url_hash": "dc2f121afc88ba499590e46b41e1ce99f6e1f76d70988664b93d332396ec3731",
+          "title": "Addis Ababa University (AAU) – 31 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:14.391Z"
         }
       ]
     }
