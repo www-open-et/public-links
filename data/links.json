@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4586,
+      "next_id": 4587,
       "links": [
         {
           "id": 1,
@@ -83540,6 +83540,16 @@
           "title": "Private Tutor for Kindergarten Lower Primary Students",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:33.176Z"
+        },
+        {
+          "id": 4586,
+          "code": "4586",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/child-care-and-education-services/science-summer-bootcamp-8OF8CnVZ0xOrnnlVFohgNZhw.html",
+          "url_hash": "08276b64a968c58f5969af0cc4961e406ffc4655c729e5030b65b538c7c5df31",
+          "title": "Science Summer Bootcamp",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:33.579Z"
         }
       ]
     }
