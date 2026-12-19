@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3672,
+      "next_id": 3673,
       "links": [
         {
           "id": 1,
@@ -74400,6 +74400,16 @@
           "title": "Kumtel Room Heater",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:30.739Z"
+        },
+        {
+          "id": 3672,
+          "code": "3672",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/home-appliances/large-1-litre-sports-water-bottle-with-fast-flow-lid-mvBMnpz4V9wZ3tL4tQ3jdQbI.html",
+          "url_hash": "5f1f4d4769bd80c903e07e6bb9f160fc0f69c70b6d8c7b9875efd7fd35e9768a",
+          "title": "Large 1 Litre Sports Water Bottle With Fast Flow Lid.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:31.050Z"
         }
       ]
     }
