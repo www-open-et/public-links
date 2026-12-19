@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1342,
+      "next_id": 1343,
       "links": [
         {
           "id": 1,
@@ -51100,6 +51100,16 @@
           "title": "Store Keeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:30.769Z"
+        },
+        {
+          "id": 1342,
+          "code": "1342",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/EzQ7DqBQBi-fridge-dispenser-technician-debre-markos",
+          "url_hash": "d9dfd3e2fae229b89b72fa806c4e2db7e80db36903c9821ad3fb676f9ab588ce",
+          "title": "Fridge & Dispenser Technician (Debre Markos)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:30.961Z"
         }
       ]
     }
