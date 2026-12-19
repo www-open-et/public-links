@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6795,
+      "next_id": 6796,
       "links": [
         {
           "id": 1,
@@ -105630,6 +105630,16 @@
           "title": "የተዋበ እና ቅንጡ ተመጣጣኝ ዋጋ ቤቶን‚ቢሮ, የንግድ ሱቆን ማሳመር ሲወስኑ ከማማከር ጀምሮ እስከ መስራት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:03.528Z"
+        },
+        {
+          "id": 6795,
+          "code": "6795",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/buses/hyundai-aero-city-2003-pink-mGFsGR2gR5kRr3yxrELG3G7Q.html",
+          "url_hash": "1812c4edc48515c7a506601a831b3fdcbd2d1ca1496d485f6c6922da5b966211",
+          "title": "Hyundai Aero City 2003 Pink",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:03.910Z"
         }
       ]
     }
