@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2538,
+      "next_id": 2539,
       "links": [
         {
           "id": 1,
@@ -63060,6 +63060,16 @@
           "title": "Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:08.459Z"
+        },
+        {
+          "id": 2538,
+          "code": "2538",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/j787J88bQd-corporate-finance-manager-advisory-services",
+          "url_hash": "6aebf0793f85be9d3b35baaddc129d49b146c91c8c2f0b7b3f128c40c7ed5a21",
+          "title": "Corporate Finance Manager-Advisory Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:08.687Z"
         }
       ]
     }
