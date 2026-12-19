@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4606,
+      "next_id": 4607,
       "links": [
         {
           "id": 1,
@@ -83740,6 +83740,16 @@
           "title": "Girls Cute Kitten Dress Mk- 0565",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:40.527Z"
+        },
+        {
+          "id": 4606,
+          "code": "4606",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-clothing/gucci-cream-colored-baby-clothes-scgXaiiGl4lzlEjahKmTQLm3.html",
+          "url_hash": "22d6c19dec411cd24d27307ec5148b245343e710225aaa347d9cd0a93c4f9ea9",
+          "title": "Gucci Cream-Colored Baby Clothes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:40.958Z"
         }
       ]
     }
