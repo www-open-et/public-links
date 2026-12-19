@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7345,
+      "next_id": 7346,
       "links": [
         {
           "id": 1,
@@ -111130,6 +111130,16 @@
           "title": "How to Find and Apply for Jobs in Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:10.142Z"
+        },
+        {
+          "id": 7345,
+          "code": "7345",
+          "business": "yayehutmarket",
+          "url": "https://jobs.kalexmat.com/articles/how-to-find-and-apply-for-jobs-in-ethiopia",
+          "url_hash": "a07e409fd7b02b9a5172d019d82d65c4d326f4158825e94023cb11a2eeaf6148",
+          "title": "CV and Cover Letter Checklist for Job Applicants",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:10.597Z"
         }
       ]
     }
