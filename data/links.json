@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7446,
+      "next_id": 7447,
       "links": [
         {
           "id": 1,
@@ -112140,6 +112140,16 @@
           "title": "Baching Plant Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:58.627Z"
+        },
+        {
+          "id": 7446,
+          "code": "7446",
+          "business": "yayehutmarket",
+          "url": "https://t.me/Etcareersjobs",
+          "url_hash": "692fee6b6a49f0b7ba0978e9873c33dc5ced8cb520db9d043747b78e6c6d0311",
+          "title": "National Transport – 2 Fresh Graduate Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:59.089Z"
         }
       ]
     }
