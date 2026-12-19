@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 446,
+      "next_id": 447,
       "links": [
         {
           "id": 1,
@@ -42140,6 +42140,16 @@
           "title": "Finance & Administration Site Manager 1",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:44.302Z"
+        },
+        {
+          "id": 446,
+          "code": "0446",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/finance-intern-38c9b5a4",
+          "url_hash": "a42323dda2a514e2a66562aa96ceb1df0304dd092f92c585da6234f478217aa7",
+          "title": "Finance Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:44.477Z"
         }
       ]
     }
