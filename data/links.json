@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5954,
+      "next_id": 5955,
       "links": [
         {
           "id": 1,
@@ -97220,6 +97220,16 @@
           "title": "Tigray San Flower",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:47.113Z"
+        },
+        {
+          "id": 5954,
+          "code": "5954",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/dire-dawa-city/car-parts-and-accessories/byd-leopard-8-headlamps-original-kMVQvUc3JXLH4rmv85qG3Hff.html",
+          "url_hash": "ae7c286b2473c8529cafe2db77cdfdc2c722a4cb9f9f004d8437c0b6d59f4f84",
+          "title": "Byd Leopard 8 Headlamps Original",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:47.567Z"
         }
       ]
     }
