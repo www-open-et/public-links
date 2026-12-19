@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7116,
+      "next_id": 7117,
       "links": [
         {
           "id": 1,
@@ -108840,6 +108840,16 @@
           "title": "Body Massage Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:25.639Z"
+        },
+        {
+          "id": 7116,
+          "code": "7116",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/massagers/foot-massager-42980XRkDsc9WBHBwEn49uFc.html",
+          "url_hash": "0706fd73116e55f6d0041fa30c6fe889225366de0bc4cb0ce503c039a2124f6b",
+          "title": "Foot Massager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:26.040Z"
         }
       ]
     }
