@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 257,
+      "next_id": 258,
       "links": [
         {
           "id": 1,
@@ -40250,6 +40250,16 @@
           "title": "Walia Steel Industry Job Vacancies 2026 – 9 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:11.141Z"
+        },
+        {
+          "id": 257,
+          "code": "0257",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/16-job-vacancies-in-banking-it-audit-and-management-2026-80d98188",
+          "url_hash": "a1351ff5c890266bc2634d5ca6c57724ca5c845c6ca1290a2a3d29875b609175",
+          "title": "16 Job Vacancies in Banking, IT, Audit and Management – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:11.320Z"
         }
       ]
     }
