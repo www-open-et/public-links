@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2649,
+      "next_id": 2650,
       "links": [
         {
           "id": 1,
@@ -64170,6 +64170,16 @@
           "title": "Field Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:36.122Z"
+        },
+        {
+          "id": 2649,
+          "code": "2649",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/lVUgP7NAMx-junior-accountant",
+          "url_hash": "f3905d5900c8bbb2d20f48513a5a427966f525eeeb2e442c8c9c93c94ad444c9",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:36.355Z"
         }
       ]
     }
