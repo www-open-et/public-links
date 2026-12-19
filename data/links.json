@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5446,
+      "next_id": 5447,
       "links": [
         {
           "id": 1,
@@ -92140,6 +92140,16 @@
           "title": "Table Flower",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:08.388Z"
+        },
+        {
+          "id": 5446,
+          "code": "5446",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/party-catering-and-event-services/wristband-for-concert-event-entrance-bracelet-dZtKUM5OGz7UBL0F4PqIFXFn.html",
+          "url_hash": "8791d2917bd8274ed8a707d97c00e3e8ce40522c1347c75a23e73a81dc8e886e",
+          "title": "Wristband For Concert Event Entrance Bracelet",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:08.823Z"
         }
       ]
     }
