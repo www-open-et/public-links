@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4204,
+      "next_id": 4205,
       "links": [
         {
           "id": 1,
@@ -79720,6 +79720,16 @@
           "title": "Ladjustable Temperature Soldering Iron - 220v 60w Orgianl",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:15.182Z"
+        },
+        {
+          "id": 4204,
+          "code": "4204",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-tools/powerful-handheld-electric-air-blower-vacuum-cleaner-5YU1E9atpz9V1Xi3qZgMhpMg.html",
+          "url_hash": "e0273bbf5015750894373cbe938140e1a293c4de60034f445d86f21ac775116a",
+          "title": "Powerful Handheld Electric Air Blower Vacuum Cleaner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:15.548Z"
         }
       ]
     }
