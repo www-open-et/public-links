@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3531,
+      "next_id": 3532,
       "links": [
         {
           "id": 1,
@@ -72990,6 +72990,16 @@
           "title": "Baby Gift Silicone Feeding Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:47.591Z"
+        },
+        {
+          "id": 3531,
+          "code": "3531",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/babies-and-kids-accessories/baby-happy-game-fance-playpan-rt6jvKMRVmfSNaSXw7lMxykP.html",
+          "url_hash": "483f3be318fb81b3c200a4a75deb79db019cf46239f64c133e96c0222960e16e",
+          "title": "Baby Happy Game Fance(Playpan)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:47.906Z"
         }
       ]
     }
