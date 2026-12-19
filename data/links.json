@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1287,
+      "next_id": 1288,
       "links": [
         {
           "id": 1,
@@ -50550,6 +50550,16 @@
           "title": "Laboratory Technologists",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:19.663Z"
+        },
+        {
+          "id": 1287,
+          "code": "1287",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/DfGxt4m7B5-customer-relation-officer-i",
+          "url_hash": "00990ca98fb621108dca545e68d775f95e5579d6781cec11283a8031d532fb22",
+          "title": "Customer Relation Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:19.873Z"
         }
       ]
     }
