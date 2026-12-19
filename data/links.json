@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7602,
+      "next_id": 7603,
       "links": [
         {
           "id": 1,
@@ -113700,6 +113700,16 @@
           "title": "Lead Economist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:44:18.665Z"
+        },
+        {
+          "id": 7602,
+          "code": "7602",
+          "business": "yayehutmarket",
+          "url": "https://wwwnc.cdc.gov/travel",
+          "url_hash": "9b062260a67586729d38dd1e819a87e28ed3bd850f009334cc97426b7167c77c",
+          "title": "Associate Field Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:44:19.557Z"
         }
       ]
     }
