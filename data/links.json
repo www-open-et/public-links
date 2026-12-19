@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5740,
+      "next_id": 5741,
       "links": [
         {
           "id": 1,
@@ -95080,6 +95080,16 @@
           "title": "Cloth Cabinet/Wardrobe",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:10.058Z"
+        },
+        {
+          "id": 5740,
+          "code": "5740",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/storage-organization/dixon-shelves-galvanised-top-quality-aIkN6fuFlZGKSuUsIjC8Ycq7.html",
+          "url_hash": "fd569d8951703d66f296a81edda3fde25630fddf749899f5885e58148cb6da41",
+          "title": "Dixon Shelves (Galvanised Top Quality)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:10.480Z"
         }
       ]
     }
