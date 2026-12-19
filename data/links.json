@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5188,
+      "next_id": 5189,
       "links": [
         {
           "id": 1,
@@ -89560,6 +89560,16 @@
           "title": "የሚሸጥ ቦታ ፌጋ አካባቢ ዋና አስፓልት መንገድ ላይ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:28.005Z"
+        },
+        {
+          "id": 5188,
+          "code": "5188",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/yamishathe-botaa-waanaa-asepaalete-manegade-laaye-feegaa-akaabaabi-bakaaretaa-500-8XkMBzFzFvhJarupZ1U5kTmc.html",
+          "url_hash": "277f0dc1a4bd837c0e85f92bd1b28b5f658df02c75f0bfc315b98488f062ecf2",
+          "title": "የሚሸጥ ቦታ ዋና አስፓልት መንገድ ላይ ! ፌጋ አካባቢ በካርታ 500",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:28.405Z"
         }
       ]
     }
