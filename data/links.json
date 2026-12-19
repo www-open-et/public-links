@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6950,
+      "next_id": 6951,
       "links": [
         {
           "id": 1,
@@ -107180,6 +107180,16 @@
           "title": "Sturdy Ironing Board",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:13.211Z"
+        },
+        {
+          "id": 6950,
+          "code": "6950",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/super-absorbant-bathroom-rugs-gmXD8ShYaFZWMmJ4s479Uevs.html",
+          "url_hash": "21661a115a55ed3bc2b7231d77f68efe120b518cea5fcc6da03839ffdb712aad",
+          "title": "Super Absorbant Bathroom Rugs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:13.686Z"
         }
       ]
     }
