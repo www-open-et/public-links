@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1160,
+      "next_id": 1161,
       "links": [
         {
           "id": 1,
@@ -49280,6 +49280,16 @@
           "title": "Operation Auditor II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:54.519Z"
+        },
+        {
+          "id": 1160,
+          "code": "1160",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/A6DoHNYOad-deputy-matron",
+          "url_hash": "8f2d045f6f91bff18499ae908e24b65f562daa0d2f9ff785aeb72394349220c0",
+          "title": "Deputy Matron",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:54.735Z"
         }
       ]
     }
