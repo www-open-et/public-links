@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1440,
+      "next_id": 1441,
       "links": [
         {
           "id": 1,
@@ -52080,6 +52080,16 @@
           "title": "District Digital Banking Officer II",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:51.348Z"
+        },
+        {
+          "id": 1440,
+          "code": "1440",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/HXaDso1uox-executive-personal-assistance",
+          "url_hash": "889e3d663d6d3813962842457444fe48e814e85018bbd7ae65bc7ed747da609f",
+          "title": "Executive Personal Assistance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:51.550Z"
         }
       ]
     }
