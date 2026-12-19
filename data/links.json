@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2123,
+      "next_id": 2124,
       "links": [
         {
           "id": 1,
@@ -58910,6 +58910,16 @@
           "title": "Project Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:24.737Z"
+        },
+        {
+          "id": 2123,
+          "code": "2123",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ZNacbgJYKI-junior-chemist",
+          "url_hash": "0c88b2782afd86e3d1dd5a12af0f6ea005734ceb6d1862d39e6600c56471f98b",
+          "title": "Junior Chemist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:25.043Z"
         }
       ]
     }
