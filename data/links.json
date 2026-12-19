@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5768,
+      "next_id": 5769,
       "links": [
         {
           "id": 1,
@@ -95360,6 +95360,16 @@
           "title": "L-Arginine, 100 Veg Capsules (500 Mg Per Capsules)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:21.670Z"
+        },
+        {
+          "id": 5768,
+          "code": "5768",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/supplements/l-arginine-500-mg-nitric-oxide-precursor-amino-acid-100-capsules-BNe4vI5tbLqU3mMNkWcFwXWr.html",
+          "url_hash": "9316f0636784b0054c82b8e90f4587207fe3f461ac124312639d763ea233459e",
+          "title": "L-Arginine 500 Mg, Nitric Oxide Precursor , Amino Acid, 100 Capsules",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:22.112Z"
         }
       ]
     }
