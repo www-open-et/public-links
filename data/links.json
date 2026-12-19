@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2280,
+      "next_id": 2281,
       "links": [
         {
           "id": 1,
@@ -60480,6 +60480,16 @@
           "title": "Junior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:05.169Z"
+        },
+        {
+          "id": 2280,
+          "code": "2280",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/d3P18Knkmw-senior-auto-electrician",
+          "url_hash": "a811bbb5c30b0f7e596dfbfe1d542fbec5b85741f2b9deeaff1815a1c2b542e9",
+          "title": "senior auto electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:05.430Z"
         }
       ]
     }
