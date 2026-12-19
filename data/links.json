@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1211,
+      "next_id": 1212,
       "links": [
         {
           "id": 1,
@@ -49790,6 +49790,16 @@
           "title": "Production Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:04.685Z"
+        },
+        {
+          "id": 1211,
+          "code": "1211",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/BlSdRKHCDT-chief-executive-secretary",
+          "url_hash": "300f07947c768227c7522db9729aa6fc31a183255a820c57c6e13728817f174a",
+          "title": "Chief Executive Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:04.904Z"
         }
       ]
     }
