@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6485,
+      "next_id": 6486,
       "links": [
         {
           "id": 1,
@@ -102530,6 +102530,16 @@
           "title": "Laminated MDF 120cm Bed",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:37.145Z"
+        },
+        {
+          "id": 6485,
+          "code": "6485",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/furniture/laminated-mdf-study-table-100x50-cm-m7uwr1XSzt41nexDcqZeBmSI.html",
+          "url_hash": "1ba61752186dd85f3d05acf795b0d5c89726f9572a9c64d30cb3d80cc7cd8fb5",
+          "title": "Laminated MDF Study Table 100×50 Cm",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:37.671Z"
         }
       ]
     }
