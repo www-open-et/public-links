@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5536,
+      "next_id": 5537,
       "links": [
         {
           "id": 1,
@@ -93040,6 +93040,16 @@
           "title": "የሚከራይ Van Hyundai Starex መኪኖች አሉን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:45.695Z"
+        },
+        {
+          "id": 5536,
+          "code": "5536",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/yamikaraayu-byd-e2-makinoce-alune-yedawelulene-mlwq616FdTcE65oHWCtGDjBT.html",
+          "url_hash": "1acf5273a1218946f9e0fd9df1e542fe0c25175451a89797b66098abc7103eaf",
+          "title": "የሚከራዩ Byd E2 መኪኖች አሉን, ይደውሉልን!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:46.094Z"
         }
       ]
     }
