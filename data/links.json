@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2005,
+      "next_id": 2006,
       "links": [
         {
           "id": 1,
@@ -57730,6 +57730,16 @@
           "title": "Customer Service Officer – I (For Wolkite Banking Center)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:57.887Z"
+        },
+        {
+          "id": 2005,
+          "code": "2005",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/WUaxbh4MEB-supply-division-head",
+          "url_hash": "7c8f3369bec033738bd321d38154e6316b138945e5d76e01a77ab607eb0104fa",
+          "title": "Supply Division Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:58.097Z"
         }
       ]
     }
