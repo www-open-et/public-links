@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4460,
+      "next_id": 4461,
       "links": [
         {
           "id": 1,
@@ -82280,6 +82280,16 @@
           "title": "Metal and Aluminum Work",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:49.055Z"
+        },
+        {
+          "id": 4460,
+          "code": "4460",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/building-and-trades-services/plumbing-pump-repair-3UAffIhD2e6YTzld27jH5QVy.html",
+          "url_hash": "e280a9c8f9e57397baa0c62e49a8051a307cfa5e74b86b53c34ccbd51f02d6fd",
+          "title": "Plumbing,Pump Repair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:49.350Z"
         }
       ]
     }
