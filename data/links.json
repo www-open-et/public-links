@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5400,
+      "next_id": 5401,
       "links": [
         {
           "id": 1,
@@ -91680,6 +91680,16 @@
           "title": "Tooth Floss 150 Pieces",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:50.545Z"
+        },
+        {
+          "id": 5400,
+          "code": "5400",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/tounge-cleanser-arplutqBf6aPv6SRmXT20Heq.html",
+          "url_hash": "b7699764de5f19f1e08a497dfcd144e7ac3a292b626b0f99740f7fb2586615f1",
+          "title": "Tounge Cleanser",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:51.021Z"
         }
       ]
     }
