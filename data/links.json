@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5309,
+      "next_id": 5310,
       "links": [
         {
           "id": 1,
@@ -90770,6 +90770,16 @@
           "title": "Akai Midi Keyboard",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:14.581Z"
+        },
+        {
+          "id": 5309,
+          "code": "5309",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/musical-instruments/for-sales-new-keyboard-wRB0cncjZxVV7rwJzPU9ktVF.html",
+          "url_hash": "0dd1cf348740c759aa1549dfbd4e73a0aeeb1c82609bcbc39e53d5cb4c06e091",
+          "title": "For Sales New Keyboard",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:15.014Z"
         }
       ]
     }
