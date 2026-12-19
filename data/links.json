@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 522,
+      "next_id": 523,
       "links": [
         {
           "id": 1,
@@ -42900,6 +42900,16 @@
           "title": "Lead Economist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:56.947Z"
+        },
+        {
+          "id": 522,
+          "code": "0522",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/lead-merchant-usage-and-retention-internal-external-a7ac3676",
+          "url_hash": "a0188b5a14ec482cd29b75bc28a76e90c624143d8d958fe560d967b073cf8fd4",
+          "title": "Lead – Merchant Usage and Retention ( Internal/External)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:57.118Z"
         }
       ]
     }
