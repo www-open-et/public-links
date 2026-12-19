@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 849,
+      "next_id": 850,
       "links": [
         {
           "id": 1,
@@ -46170,6 +46170,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:54.859Z"
+        },
+        {
+          "id": 849,
+          "code": "0849",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/35O5nhgQ7D-senior-welder",
+          "url_hash": "75164d1cc47bd09121d0e5b0261aa5bc2ccf5cb02ce93c181304ac9434c28042",
+          "title": "Senior welder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:55.026Z"
         }
       ]
     }
