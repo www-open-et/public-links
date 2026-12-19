@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6136,
+      "next_id": 6137,
       "links": [
         {
           "id": 1,
@@ -99040,6 +99040,16 @@
           "title": "E Tax Online",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:04.271Z"
+        },
+        {
+          "id": 6136,
+          "code": "6136",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/classes-and-courses/proficiency-exam-mentorship-and-exam-room-service-dXT4Cq6suct0e0fULA3oaUSq.html",
+          "url_hash": "a98f33146c3fe320cbd456e5d646bca96f36d55a26c5e9447c30d16689618393",
+          "title": "Proficiency Exam Mentorship And Exam Room Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:04.654Z"
         }
       ]
     }
