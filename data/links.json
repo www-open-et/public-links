@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6096,
+      "next_id": 6097,
       "links": [
         {
           "id": 1,
@@ -98640,6 +98640,16 @@
           "title": "Adjustable Posture Corrector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:47.234Z"
+        },
+        {
+          "id": 6096,
+          "code": "6096",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/mobile-phones/apple-iphone-15-pro-max-256-gb-silver-ackI3tpLBAPyJxogwQBb6LML.html",
+          "url_hash": "937c77a61291b67efcdd7e1a370248e66cf08c5a562cb1a24d81e66804e95a15",
+          "title": "Apple iPhone 15 Pro Max 256 GB Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:47.635Z"
         }
       ]
     }
