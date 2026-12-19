@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4766,
+      "next_id": 4767,
       "links": [
         {
           "id": 1,
@@ -85340,6 +85340,16 @@
           "title": "New Laptop Apple MacBook 2010 4GB Intel Core i7 SSD 512GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:38.210Z"
+        },
+        {
+          "id": 4766,
+          "code": "4766",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-apple-macbook-air-2017-8gb-intel-core-i5-ssd-128gb-wOhuiHlM73P2ppG1aawahkps.html",
+          "url_hash": "7f898bdb89cbda05ad954b0c9ebf77a4c4a2a583c16c2c557f86ce57cb1c29da",
+          "title": "New Laptop Apple MacBook Air 2017 8GB Intel Core I5 SSD 128GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:38.641Z"
         }
       ]
     }
