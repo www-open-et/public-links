@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1991,
+      "next_id": 1992,
       "links": [
         {
           "id": 1,
@@ -57590,6 +57590,16 @@
           "title": "Cashiers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:54.832Z"
+        },
+        {
+          "id": 1991,
+          "code": "1991",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/WAJ7028wCp-cost-accountant",
+          "url_hash": "0a58daaee0855e9b9bb13daa6ffbc21613b58ecfc3e73966392bf2959f6692b8",
+          "title": "Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:55.048Z"
         }
       ]
     }
