@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5177,
+      "next_id": 5178,
       "links": [
         {
           "id": 1,
@@ -89450,6 +89450,16 @@
           "title": "Land for Sela",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:23.732Z"
+        },
+        {
+          "id": 5177,
+          "code": "5177",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/land-plot-for-sale-zU1BBbxThvV1WswhZel9eLpz.html",
+          "url_hash": "d084426c165195aba0a0a25e77635376459e784cbb178ea7c3e3883bbb4df590",
+          "title": "Land Plot for Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:24.066Z"
         }
       ]
     }
