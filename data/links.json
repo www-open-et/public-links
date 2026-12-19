@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7439,
+      "next_id": 7440,
       "links": [
         {
           "id": 1,
@@ -112070,6 +112070,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:55.114Z"
+        },
+        {
+          "id": 7439,
+          "code": "7439",
+          "business": "yayehutmarket",
+          "url": "https://staffing-les.international.gc.ca/en/careers/program-analystcoordinator-anticipatory-addis-bbd13eb8-en",
+          "url_hash": "acecdcbd3b8500b8484bf6c2b71f05633cb0284252ea5f446856db326569c4a7",
+          "title": "Embassy of Canada Job Vacancy 2026 – Program Analyst/Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:55.570Z"
         }
       ]
     }
