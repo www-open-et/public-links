@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 103,
+      "next_id": 104,
       "links": [
         {
           "id": 1,
@@ -38710,6 +38710,16 @@
           "title": "Ethio Tebib General Hospital Job Vacancies 2026 (12 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:46.785Z"
+        },
+        {
+          "id": 103,
+          "code": "0103",
+          "business": "yayehutmarket",
+          "url": "https://careers.ethiotebibhospital.com/jobs.php?lang=en",
+          "url_hash": "2b4c6715536f3e8bce8821b9f2eaa6c30ab6bf05203a5472a79fe1cdad04a89c",
+          "title": "Ethio Tebib General Hospital – 8 Job Vacancies | December 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:46.927Z"
         }
       ]
     }
