@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1065,
+      "next_id": 1066,
       "links": [
         {
           "id": 1,
@@ -48330,6 +48330,16 @@
           "title": "EHS Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:36.067Z"
+        },
+        {
+          "id": 1065,
+          "code": "1065",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7zZN2vRFRR-automotive-maintenance-supervisor",
+          "url_hash": "0acea1d188fc43f4e136897ade8cb6220fdc5ca8cbdba2eb6447f89071fd8ec4",
+          "title": "Automotive Maintenance Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:36.251Z"
         }
       ]
     }
