@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3048,
+      "next_id": 3049,
       "links": [
         {
           "id": 1,
@@ -68160,6 +68160,16 @@
           "title": "Senior Sanitary Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:23.579Z"
+        },
+        {
+          "id": 3048,
+          "code": "3048",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vFdXsKQRk7-junior-finance-officer",
+          "url_hash": "a9054cd0dd1cad2ddea435267082174b08048f4daa790eb197db24b7050c61f7",
+          "title": "Junior Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:23.881Z"
         }
       ]
     }
