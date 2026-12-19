@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4560,
+      "next_id": 4561,
       "links": [
         {
           "id": 1,
@@ -83280,6 +83280,16 @@
           "title": "Anker Power Bank",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:23.187Z"
+        },
+        {
+          "id": 4560,
+          "code": "4560",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/anker-powerbank-165w-39LPczKAaaBbmHED4yDV1E0o.html",
+          "url_hash": "a54378d3a5dbcdfc892e24d0136a2efa8b3dfe9ef5f61b3ebf69b043e2036d89",
+          "title": "Anker Powerbank 165w",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:23.606Z"
         }
       ]
     }
