@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6918,
+      "next_id": 6919,
       "links": [
         {
           "id": 1,
@@ -106860,6 +106860,16 @@
           "title": "Shop for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:59.228Z"
+        },
+        {
+          "id": 6918,
+          "code": "6918",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/commercial-property-for-rent/yamikaraaye-magaazane-ala-go-is-a-warehouse-for-rent-in-goro-area-u3RhCEwVG9kadUBlYNuvSJ5A.html",
+          "url_hash": "a199a9bc5ab0d529806e6a1a48670d8f970606aebf86d7e847511d8fba51ea37",
+          "title": "የሚከራይ መጋዘን አለ ጎ Is a Warehouse for Rent in Goro Area",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:59.723Z"
         }
       ]
     }
