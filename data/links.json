@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3857,
+      "next_id": 3858,
       "links": [
         {
           "id": 1,
@@ -76250,6 +76250,16 @@
           "title": "Samsung Tv 55",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:26.624Z"
+        },
+        {
+          "id": 3857,
+          "code": "3857",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/watches/brand-watch-channel-8khUkvZoz0Anf7rLls21HG0.html",
+          "url_hash": "7ea27891bc2462f5f3bee5c3d2f90ebb8aa8281adf20f736e79c10c2da32c8a8",
+          "title": "Brand Watch Channel",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:26.916Z"
         }
       ]
     }
