@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7075,
+      "next_id": 7076,
       "links": [
         {
           "id": 1,
@@ -108430,6 +108430,16 @@
           "title": "ኩምቴል ባለ 4-ምድጃ 2 ኤሌክትሪክ/2 ሲሊንደር ስቶቭ!/Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:08.221Z"
+        },
+        {
+          "id": 7075,
+          "code": "7075",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-appliances/kumtel-4-burner-stove-baala-4-medejaa-2-eeleeketerike-2-silinedare-setove-2J7hM3C4vp8TsSmcThJ9g7zj.html",
+          "url_hash": "c4bd7e6499296aba5151b8f657a3cd786053728e82f17423b5560ce8b81db9d8",
+          "title": "Kumtel 4 Burner Stove ባለ 4-ምድጃ 2 ኤሌክትሪክ/2 ሲሊንደር ስቶቭ!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:08.631Z"
         }
       ]
     }
