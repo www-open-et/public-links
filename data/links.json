@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1059,
+      "next_id": 1060,
       "links": [
         {
           "id": 1,
@@ -48270,6 +48270,16 @@
           "title": "Branch Laon Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:34.953Z"
+        },
+        {
+          "id": 1059,
+          "code": "1059",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7vnwtHWpg8-feedlot-and-quarantine-operations-manager",
+          "url_hash": "31c98c87e03dada9356c487705fe85da6ef9d24449cc977ffdf8ba90ede59974",
+          "title": "Feedlot and Quarantine Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:35.140Z"
         }
       ]
     }
