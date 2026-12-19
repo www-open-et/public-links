@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6229,
+      "next_id": 6230,
       "links": [
         {
           "id": 1,
@@ -99970,6 +99970,16 @@
           "title": "Magnetic Chess",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:43.653Z"
+        },
+        {
+          "id": 6229,
+          "code": "6229",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/building-and-trades-services/residencial-and-commerce-electrician-BpGZVRvKUs556iZFU2kMqhWW.html",
+          "url_hash": "4de59d1d6a295396322f05a73292e7a0dc4ea25def156d487529779c3150985b",
+          "title": "Residencial and Commerce Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:44.042Z"
         }
       ]
     }
