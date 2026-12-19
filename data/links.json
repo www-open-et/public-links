@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2082,
+      "next_id": 2083,
       "links": [
         {
           "id": 1,
@@ -58500,6 +58500,16 @@
           "title": "Data Analyst Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:15.272Z"
+        },
+        {
+          "id": 2082,
+          "code": "2082",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/YNZDkXmB1z-monitoring-evaluation-officer",
+          "url_hash": "7be7b8f34d3bc2da0f83ed5fbed3306659afe3850c21f5c6fc1344560fc42fa9",
+          "title": "Monitoring & Evaluation officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:15.527Z"
         }
       ]
     }
