@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1101,
+      "next_id": 1102,
       "links": [
         {
           "id": 1,
@@ -48690,6 +48690,16 @@
           "title": "Commercial Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:43.005Z"
+        },
+        {
+          "id": 1101,
+          "code": "1101",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8u0GcCUM7u-junior-maintenance-technician",
+          "url_hash": "81c5727940c7fd88e9af841d46826a0925f7438cbd9b607908c2bf3c99432b0b",
+          "title": "Junior Maintenance Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:43.189Z"
         }
       ]
     }
