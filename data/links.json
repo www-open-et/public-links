@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1282,
+      "next_id": 1283,
       "links": [
         {
           "id": 1,
@@ -50500,6 +50500,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:18.469Z"
+        },
+        {
+          "id": 1282,
+          "code": "1282",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/DXE7ZU3jdv-it-support-systems-technician",
+          "url_hash": "bb6885ceb67d737d6d1e041dcb257db5d81b020c2bc9a0523cf37ebc241e8837",
+          "title": "IT Support & Systems Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:18.702Z"
         }
       ]
     }
