@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6844,
+      "next_id": 6845,
       "links": [
         {
           "id": 1,
@@ -106120,6 +106120,16 @@
           "title": "V8 Land Cruiser Cover",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:25.277Z"
+        },
+        {
+          "id": 6844,
+          "code": "6844",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/car-parts-and-accessories/yamakinaa-lebese-shefaane-cover-30XpgAWOAmQtj4W3le5smwoj.html",
+          "url_hash": "daf3cae83dd7b73484a6efb10bb1d4e6fc68d842109a12e2de1309af37cd06e9",
+          "title": "የመኪና ልብስ /ሽፋን Cover",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:25.721Z"
         }
       ]
     }
