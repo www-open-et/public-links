@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4252,
+      "next_id": 4253,
       "links": [
         {
           "id": 1,
@@ -80200,6 +80200,16 @@
           "title": "Smart Watch (Smartwatch) Haino Teko Sq-17 Mini",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:31.504Z"
+        },
+        {
+          "id": 4252,
+          "code": "4252",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/smart-watches/smartwatch-sones-native-storm-ip68-waterproof-new-fDNppi1A46GV4PbCVzeNqfnt.html",
+          "url_hash": "d5ff0af43e687fc11cd536b0e3aa042194a550881b04772c2b217ffde3b7e6b0",
+          "title": "Smartwatch Sones Native Storm - Ip68 Waterproof - New",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:31.833Z"
         }
       ]
     }
