@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4654,
+      "next_id": 4655,
       "links": [
         {
           "id": 1,
@@ -84220,6 +84220,16 @@
           "title": "Sofa Cleaning",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:58.006Z"
+        },
+        {
+          "id": 4654,
+          "code": "4654",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cleaning-services/sofa-laser-cleaning-mIC283riwbSTpxOSfapMTNyT.html",
+          "url_hash": "1699ce2a532eb3617604280e36831e158a0531c4bf3c096d34b88905f1db15c6",
+          "title": "Sofa Laser Cleaning",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:58.339Z"
         }
       ]
     }
