@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 9,
+      "next_id": 10,
       "links": [
         {
           "id": 1,
@@ -37770,6 +37770,16 @@
           "title": "Laboratory Technician-Mobile Van",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:33.243Z"
+        },
+        {
+          "id": 9,
+          "code": "0009",
+          "business": "yayehutmarket",
+          "url": "http://oas.reachet.org.et/job-application?uuid=7e9d89f6-bf65-4161-8d3d-51d9276879eb",
+          "url_hash": "4fd0fcd4b8dce0a670314ebd5acfd0a66c0697a90e3c10f162e6228d0df3ebbf",
+          "title": "Senior TB Prevention Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:33.386Z"
         }
       ]
     }
