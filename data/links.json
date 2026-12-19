@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6479,
+      "next_id": 6480,
       "links": [
         {
           "id": 1,
@@ -102470,6 +102470,16 @@
           "title": "Driver With ህዝብ 1 Menja Fikad",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:34.621Z"
+        },
+        {
+          "id": 6479,
+          "code": "6479",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/driver-cvs/public-one-driver-rAakZQeCTPYSBkjlbpuh7W5n.html",
+          "url_hash": "5edb5b10eaf6297c4425eca6a5f46bf45737e756bf215abbe980f90693276897",
+          "title": "Public One Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:35.015Z"
         }
       ]
     }
