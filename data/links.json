@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3577,
+      "next_id": 3578,
       "links": [
         {
           "id": 1,
@@ -73450,6 +73450,16 @@
           "title": "3‒ Piece Newborn Baby",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:01.334Z"
+        },
+        {
+          "id": 3577,
+          "code": "3577",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-clothing/baby-romper-jumpsuit-AWER8aAn06OSuLDnYzPlPtJg.html",
+          "url_hash": "09f3d0fa255d7432171592d639f093e9283dcd07cef76342cc81214912f1239d",
+          "title": "Baby Romper Jumpsuit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:01.699Z"
         }
       ]
     }
