@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2887,
+      "next_id": 2888,
       "links": [
         {
           "id": 1,
@@ -66550,6 +66550,16 @@
           "title": "Cost Controller",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:39.369Z"
+        },
+        {
+          "id": 2887,
+          "code": "2887",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/r3Oe9iQ5tV-forklift-operator",
+          "url_hash": "f65c7950570c3c79034234c5c6e60dff10cbfbe974b1cd13fc957645995b3299",
+          "title": "Forklift Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:39.630Z"
         }
       ]
     }
