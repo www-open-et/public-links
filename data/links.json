@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3317,
+      "next_id": 3318,
       "links": [
         {
           "id": 1,
@@ -70850,6 +70850,16 @@
           "title": "Contract and Cost Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:46.634Z"
+        },
+        {
+          "id": 3317,
+          "code": "3317",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/5MYtURDAU4iNvTm37",
+          "url_hash": "f961752a2b69e23044f38aea0b11112dd676425ca998df15f17e1213bdac751b",
+          "title": "Senior Multimedia Designer (Video, Motion Graphics & Graphic Design)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:46.889Z"
         }
       ]
     }
