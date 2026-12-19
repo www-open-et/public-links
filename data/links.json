@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5399,
+      "next_id": 5400,
       "links": [
         {
           "id": 1,
@@ -91670,6 +91670,16 @@
           "title": "Sensodyne Toothpaste",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:50.090Z"
+        },
+        {
+          "id": 5399,
+          "code": "5399",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/tooth-floss-150-pieces-pzde5KDNdsMgjp1pOqtLe6pv.html",
+          "url_hash": "86b8feaef95cef986b7b1c515b24766886b3ec9925e62bef239117fdc6620201",
+          "title": "Tooth Floss 150 Pieces",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:50.545Z"
         }
       ]
     }
