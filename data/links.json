@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5484,
+      "next_id": 5485,
       "links": [
         {
           "id": 1,
@@ -92520,6 +92520,16 @@
           "title": "Leo QDX Submersible Pump 1.5 Hp",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:23.340Z"
+        },
+        {
+          "id": 5484,
+          "code": "5484",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/plumbing-and-water-supply/leo-qdx-submersible-pump-2-hp-A4e9xaPIigGTyTckVE7kJMNA.html",
+          "url_hash": "2f09fa25ce49c1086fc5f16bfab90ac5be1c5cd62008479695fe866dfc8881fb",
+          "title": "Leo QDX Submersible Pump 2 Hp",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:23.732Z"
         }
       ]
     }
