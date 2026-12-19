@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1895,
+      "next_id": 1896,
       "links": [
         {
           "id": 1,
@@ -56630,6 +56630,16 @@
           "title": "Junior Accountant Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:33.476Z"
+        },
+        {
+          "id": 1895,
+          "code": "1895",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/TcmhMv7mao-general-practitioner-gp",
+          "url_hash": "012bb3f4dac7ddd3a06975fc6efb36d8f980896c2d3da3a18c281109d281e716",
+          "title": "General Practitioner (GP)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:33.735Z"
         }
       ]
     }
