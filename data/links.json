@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4961,
+      "next_id": 4962,
       "links": [
         {
           "id": 1,
@@ -87290,6 +87290,16 @@
           "title": "Logitech H390 Headset",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:51.223Z"
+        },
+        {
+          "id": 4961,
+          "code": "4961",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/logitech-h390-usb-hadeset-APUn28BaTzX2z0ncu6ZRB9gg.html",
+          "url_hash": "598f29822813756a886fc3d6a11c2fc4f1aa6c7e2db36e48d248f49471c72a09",
+          "title": "Logitech H390 Usb Hadeset",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:51.579Z"
         }
       ]
     }
