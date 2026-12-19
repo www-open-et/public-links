@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5703,
+      "next_id": 5704,
       "links": [
         {
           "id": 1,
@@ -94710,6 +94710,16 @@
           "title": "Smartberry C92 Max Smartwatch 4g Sim 6gb+64gb|Dual Camera",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:54.600Z"
+        },
+        {
+          "id": 5703,
+          "code": "5703",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/smartwatch-android-smartbarry-sm402-sim-camera-wCxHqJj60AMBm2ILma9GXwGN.html",
+          "url_hash": "c226166da9687c450af6ca67fc8da47236994af580f34c3b341f50fd258139da",
+          "title": "Smartwatch Android Smartbarry Sm402 Sim Camera",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:54.956Z"
         }
       ]
     }
