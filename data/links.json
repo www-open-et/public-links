@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3651,
+      "next_id": 3652,
       "links": [
         {
           "id": 1,
@@ -74190,6 +74190,16 @@
           "title": "Trash Can Outdoor Trash Basket",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:24.065Z"
+        },
+        {
+          "id": 3651,
+          "code": "3651",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/garden/trash-can-strong-120l-garbage-bin-perfect-for-home-business-upBtvVL3QWMj9wRiDfqinaW8.html",
+          "url_hash": "bdfb2f3ec4af6f18ecf90cde1ba346abf12f0213d79a0ad62c35fd31e1965336",
+          "title": "Trash Can Strong 120l Garbage Bin – Perfect for Home Business!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:24.346Z"
         }
       ]
     }
