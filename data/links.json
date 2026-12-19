@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6388,
+      "next_id": 6389,
       "links": [
         {
           "id": 1,
@@ -101560,6 +101560,16 @@
           "title": "Christmas Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:53.854Z"
+        },
+        {
+          "id": 6388,
+          "code": "6388",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/watches/michael-kors-watch-GuFJCFn881i5YbdF8MgU3Ud.html",
+          "url_hash": "d60512e2b26c9f4981826e6b0f4948ef70c395019d5ecfc16f62c99fe0aec834",
+          "title": "Michael Kors Watch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:54.321Z"
         }
       ]
     }
