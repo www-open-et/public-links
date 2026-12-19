@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2405,
+      "next_id": 2406,
       "links": [
         {
           "id": 1,
@@ -61730,6 +61730,16 @@
           "title": "Senior Cost Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:36.318Z"
+        },
+        {
+          "id": 2405,
+          "code": "2405",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/g8suRm3MeE-sales-officer",
+          "url_hash": "9627cf04624bccb4de958a73773819b29d0a74c1de22ffe8607e5b91bc626bdc",
+          "title": "Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:36.583Z"
         }
       ]
     }
