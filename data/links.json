@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6000,
+      "next_id": 6001,
       "links": [
         {
           "id": 1,
@@ -97680,6 +97680,16 @@
           "title": "የሚሸጥ ቤት #ጎሮ አከባቢ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:06.626Z"
+        },
+        {
+          "id": 6000,
+          "code": "6000",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/medical-equipment/swiss-trac-medical71swiss-trac-medical-with-charger67swiss-dvAozgNAhg1x6EGFFtWf8MEc.html",
+          "url_hash": "40af82d4e5c3655401bfb969e3dc1af854ec495dc324bcfad08bf8a0fb84f0e5",
+          "title": "Swiss Trac Medical፯1swiss Trac Medical With Charger6፯swiss",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:07.018Z"
         }
       ]
     }
