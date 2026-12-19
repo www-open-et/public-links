@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2285,
+      "next_id": 2286,
       "links": [
         {
           "id": 1,
@@ -60530,6 +60530,16 @@
           "title": "የሪል እስቴት ልማት፣ ፕሮጀክት ማኔጅመንትና ሽያጭ ኃላፊ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:06.355Z"
+        },
+        {
+          "id": 2285,
+          "code": "2285",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/dCZbMKyClz-executive-key-accounts",
+          "url_hash": "7e969cdc2f856d52cd5aece44d903cb8ff950e697b95b194cd882a7830de15fa",
+          "title": "Executive - Key Accounts",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:06.584Z"
         }
       ]
     }
