@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6135,
+      "next_id": 6136,
       "links": [
         {
           "id": 1,
@@ -99030,6 +99030,16 @@
           "title": "Smart Tutorial/አስጠኚ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:03.930Z"
+        },
+        {
+          "id": 6135,
+          "code": "6135",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/classes-and-courses/e-tax-online-mF6S71dNCLBlcGMXbgZxUJJT.html",
+          "url_hash": "86068cb3c96d91c4601e0478da086d865f994586ac7bac8e9cce9e2b9e80719a",
+          "title": "E Tax Online",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:04.271Z"
         }
       ]
     }
