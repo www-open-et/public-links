@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1878,
+      "next_id": 1879,
       "links": [
         {
           "id": 1,
@@ -56460,6 +56460,16 @@
           "title": "Head of Cross-Selling & New Product Development",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:29.828Z"
+        },
+        {
+          "id": 1878,
+          "code": "1878",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/T984BHtfT4-internal-auditor",
+          "url_hash": "91cc8d9d2f18a80da39f4793ffbf4da809043335d09ed3f36d0921d54e52158e",
+          "title": "Internal Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:30.033Z"
         }
       ]
     }
