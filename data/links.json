@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2889,
+      "next_id": 2890,
       "links": [
         {
           "id": 1,
@@ -66570,6 +66570,16 @@
           "title": "Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:39.885Z"
+        },
+        {
+          "id": 2889,
+          "code": "2889",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/r4I32RXHCi-warehouse-coordinator",
+          "url_hash": "5a4255543df617be541000835e50ee1c848cacb7fbb3e031d8862bb7d593a736",
+          "title": "Warehouse Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:40.152Z"
         }
       ]
     }
