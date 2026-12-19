@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 941,
+      "next_id": 942,
       "links": [
         {
           "id": 1,
@@ -47090,6 +47090,16 @@
           "title": "Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:12.493Z"
+        },
+        {
+          "id": 941,
+          "code": "0941",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5GZkAdPxJG-wash-officer",
+          "url_hash": "815955de71c47bda1631784d599260f13815d31a8e24df816e0c5f099339ff0f",
+          "title": "WASH Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:12.674Z"
         }
       ]
     }
