@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 215,
+      "next_id": 216,
       "links": [
         {
           "id": 1,
@@ -39830,6 +39830,16 @@
           "title": "INGO Group Programme support Officer Readvertised",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:04.572Z"
+        },
+        {
+          "id": 215,
+          "code": "0215",
+          "business": "yayehutmarket",
+          "url": "https://drc.ngo/jobs/job/?id=177229",
+          "url_hash": "15aec03f6dbe5f5fc81e358f964ec711669df080c7b466c249d05683bc0b5cf2",
+          "title": "Protection Assistant - Monitoring",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:04.745Z"
         }
       ]
     }
