@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7579,
+      "next_id": 7580,
       "links": [
         {
           "id": 1,
@@ -113470,6 +113470,16 @@
           "title": "Customer Service / Call Center Agent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:44:03.451Z"
+        },
+        {
+          "id": 7579,
+          "code": "7579",
+          "business": "yayehutmarket",
+          "url": "https://www.lonadd.com/",
+          "url_hash": "9a3bd42f04c50cc383abb3e91091f69bcf2113c9a50e71a3544f881ed254e900",
+          "title": "Construction Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:44:03.954Z"
         }
       ]
     }
