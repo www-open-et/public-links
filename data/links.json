@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4092,
+      "next_id": 4093,
       "links": [
         {
           "id": 1,
@@ -78600,6 +78600,16 @@
           "title": "Video Grass Cutter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:39.184Z"
+        },
+        {
+          "id": 4092,
+          "code": "4092",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/garden/vido-trimer-brush-cuterr-9El0id1mk5MInFu5GEQoyGa.html",
+          "url_hash": "4e278cb2ebcbddf916fa425edc38f726bfd888b36dc9c58806ef257788003b3c",
+          "title": "Vido Trimer Brush Cuterr",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:39.484Z"
         }
       ]
     }
