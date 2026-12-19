@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5654,
+      "next_id": 5655,
       "links": [
         {
           "id": 1,
@@ -94220,6 +94220,16 @@
           "title": "Panoxyl Foaming Wash",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:34.122Z"
+        },
+        {
+          "id": 5654,
+          "code": "5654",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/rohto-skin-aqua-super-moisture-uv-gel-9RcHJt7ZZDCcnCV2VWyPKj9E.html",
+          "url_hash": "c3a0772bd9cb772b05f5a94ffbc22c05b370d7e6e64124ec1ffc6e55a2193a1d",
+          "title": "Rohto Skin Aqua Super Moisture Uv Gel.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:34.669Z"
         }
       ]
     }
