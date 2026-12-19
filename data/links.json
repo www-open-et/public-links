@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5091,
+      "next_id": 5092,
       "links": [
         {
           "id": 1,
@@ -88590,6 +88590,16 @@
           "title": "3bdrm Apartment in Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:46.372Z"
+        },
+        {
+          "id": 5091,
+          "code": "5091",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/3bdrm-apartment-in-bulbula-100-bole-for-sale-jSGPGnVaWOV5P74crgMdHAkW.html",
+          "url_hash": "b120245a567636709d5db7f6059bb4156a0f772d3a14669e80cfdfc5db1c71c3",
+          "title": "3bdrm Apartment in \"Bulbula / 100%, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:47.224Z"
         }
       ]
     }
