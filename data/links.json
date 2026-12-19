@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6287,
+      "next_id": 6288,
       "links": [
         {
           "id": 1,
@@ -100550,6 +100550,16 @@
           "title": "Data Entry",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:08.627Z"
+        },
+        {
+          "id": 6287,
+          "code": "6287",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/computing-and-it-cvs/software-engineer-58FgmYB5xzMxvjvGDKURvfES.html",
+          "url_hash": "77f8be2d0ff1c4be6bb8cbbd8997b3b818cace7cc314fad467c88d6b3482258a",
+          "title": "Software Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:09.070Z"
         }
       ]
     }
