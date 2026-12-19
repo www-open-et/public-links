@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2010,
+      "next_id": 2011,
       "links": [
         {
           "id": 1,
@@ -57780,6 +57780,16 @@
           "title": "Pick-up Driver/ Driver I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:59.058Z"
+        },
+        {
+          "id": 2010,
+          "code": "2010",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/WbPhLn6jXF-tax-accountant",
+          "url_hash": "aeeaf4762014d5f7b44e1f0a55a85a496fb9a2c82e936ba8a191cd75e1ef97fd",
+          "title": "Tax Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:59.261Z"
         }
       ]
     }
