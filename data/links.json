@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5957,
+      "next_id": 5958,
       "links": [
         {
           "id": 1,
@@ -97250,6 +97250,16 @@
           "title": "Mechanical Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:48.562Z"
+        },
+        {
+          "id": 5957,
+          "code": "5957",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/dire-dawa-city/logistics-and-transportation-cvs/logistics-administration-sells-marketing-safety-officer-p7HeO5zzwxLnN7brNUAbjTJ0.html",
+          "url_hash": "bb9bfdaae49ca07e09de23394eb5cfb8b89c42f54426fdcfe2ac316aaf734d7b",
+          "title": "Logistics/Administration/Sells Marketing/Safety Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:48.961Z"
         }
       ]
     }
