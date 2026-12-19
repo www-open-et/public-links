@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7120,
+      "next_id": 7121,
       "links": [
         {
           "id": 1,
@@ -108880,6 +108880,16 @@
           "title": "በጡት ማስያዣ ውስጥ የሚደረግ የጡት ማለቢያ ማሽን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:27.304Z"
+        },
+        {
+          "id": 7120,
+          "code": "7120",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/maternity-and-pregnancy/hands-free-wearable-breast-pump-wireless-portable-bpa-free-q48v9csrQJViNnhUaPmlEf6A.html",
+          "url_hash": "b0590800962244c0eaf5c60572b0929f104475844a2ffd7efd96aa67f7c38b28",
+          "title": "Hands-Free Wearable Breast Pump – Wireless, Portable Bpa-Free",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:27.772Z"
         }
       ]
     }
