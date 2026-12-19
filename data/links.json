@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6430,
+      "next_id": 6431,
       "links": [
         {
           "id": 1,
@@ -101980,6 +101980,16 @@
           "title": "Sf Motor Oil For Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:13.244Z"
+        },
+        {
+          "id": 6430,
+          "code": "6430",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/car-parts-and-accessories/shoe-kit-brake-rr-prt-gpu67UcJpTpt1PND7p4CTugG.html",
+          "url_hash": "731ff463d95b9b4fbc7a8577aafb1044f0073409958109c17556ec54c4aaf0e7",
+          "title": "Shoe Kit Brake Rr PRT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:13.723Z"
         }
       ]
     }
