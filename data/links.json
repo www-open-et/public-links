@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1806,
+      "next_id": 1807,
       "links": [
         {
           "id": 1,
@@ -55740,6 +55740,16 @@
           "title": "Safety Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:14.119Z"
+        },
+        {
+          "id": 1806,
+          "code": "1806",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/RHdQczLURt-project-technical-assistant",
+          "url_hash": "182f38be58ee825ccf3d71e374b989e253553dbad1df168458ef41a17f943d35",
+          "title": "Project Technical Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:14.348Z"
         }
       ]
     }
