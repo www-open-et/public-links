@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5452,
+      "next_id": 5453,
       "links": [
         {
           "id": 1,
@@ -92200,6 +92200,16 @@
           "title": "Anti Fella Dog Shampoo",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:10.594Z"
+        },
+        {
+          "id": 5452,
+          "code": "5452",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/pets-accessories/band-new-pet-accessories-9RWBtRBHRPzwZsjuYldDFO4o.html",
+          "url_hash": "074636b674b3daa8dc0398a5b53b73c5d264015b913f88f8decf5cd465f02dd7",
+          "title": "Band New Pet Accessories",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:10.943Z"
         }
       ]
     }
