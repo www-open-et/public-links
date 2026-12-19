@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2736,
+      "next_id": 2737,
       "links": [
         {
           "id": 1,
@@ -65040,6 +65040,16 @@
           "title": "Project Finance and Administration Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:57.837Z"
+        },
+        {
+          "id": 2736,
+          "code": "2736",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/nfvXC0QvOs-senior-accountant",
+          "url_hash": "945f57112f5fc74c301b0d4b929645408b9482a66864a8431a70c533b747a226",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:58.123Z"
         }
       ]
     }
