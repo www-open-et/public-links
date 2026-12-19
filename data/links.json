@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4970,
+      "next_id": 4971,
       "links": [
         {
           "id": 1,
@@ -87380,6 +87380,16 @@
           "title": "Samsung Galaxy Buds 3 Pro",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:54.751Z"
+        },
+        {
+          "id": 4970,
+          "code": "4970",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/headphones/samsung-galaxy-buds2-pro-4ZcFgH65uMGGKRm4MsMrw1xR.html",
+          "url_hash": "5ecbffed2b96186a1e7e3fa6ea74e74a28593e22cc0ef59e6f33e9dc33f1eb87",
+          "title": "Samsung Galaxy Buds2 Pro",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:55.091Z"
         }
       ]
     }
