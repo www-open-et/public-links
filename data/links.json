@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5555,
+      "next_id": 5556,
       "links": [
         {
           "id": 1,
@@ -93230,6 +93230,16 @@
           "title": "IT Maintenance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:53.299Z"
+        },
+        {
+          "id": 5555,
+          "code": "5555",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/repair-services/led-tvs-repair-led-lcd-8CdbffrOT7Dcg6k4PMNzlzJ8.html",
+          "url_hash": "c6716dd871301d02b1bf3c62c7b2d5bf58da3ba919315f12668904c7923001ad",
+          "title": "Led TVS Repair (Led,Lcd)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:53.740Z"
         }
       ]
     }
