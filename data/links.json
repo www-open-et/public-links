@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5877,
+      "next_id": 5878,
       "links": [
         {
           "id": 1,
@@ -96450,6 +96450,16 @@
           "title": "Gifts for Girls",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:14.645Z"
+        },
+        {
+          "id": 5877,
+          "code": "5877",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/toys/kids-bike16-tPPWhNIAKfLCqs4avotX7b1a.html",
+          "url_hash": "39c5626ac0094421e4c5e113f894568a1eeb0d97efee9a459a415d487b05c264",
+          "title": "Kids Bike16\"",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:15.068Z"
         }
       ]
     }
