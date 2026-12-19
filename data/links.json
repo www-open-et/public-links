@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2576,
+      "next_id": 2577,
       "links": [
         {
           "id": 1,
@@ -63440,6 +63440,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:18.102Z"
+        },
+        {
+          "id": 2576,
+          "code": "2576",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/k18wSkL4fm-it-audit-associate",
+          "url_hash": "c74e5168078b456cd4cad22d1af3477d809720d3cd9338a46b3450078e3cfab3",
+          "title": "IT Audit Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:18.329Z"
         }
       ]
     }
