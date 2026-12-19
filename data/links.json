@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5707,
+      "next_id": 5708,
       "links": [
         {
           "id": 1,
@@ -94750,6 +94750,16 @@
           "title": "New Arrived Original Adidas Pro Basketball",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:56.198Z"
+        },
+        {
+          "id": 5707,
+          "code": "5707",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/sports-bicycles-and-fitness/new-arrived-reebok-sprint-exercise-bike-zUxlLPxwStJB5kmD8YUNINh.html",
+          "url_hash": "94a45c86ae3c55b635fb774f521b1b5426931e29cb6c8a42cdfa32da382f48ea",
+          "title": "New Arrived Reebok Sprint Exercise Bike",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:56.644Z"
         }
       ]
     }
