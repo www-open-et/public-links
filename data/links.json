@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1940,
+      "next_id": 1941,
       "links": [
         {
           "id": 1,
@@ -57080,6 +57080,16 @@
           "title": "Business Development Professional – Start-up Organization, Planning & Management (Part-time/Consulti",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:43.462Z"
+        },
+        {
+          "id": 1940,
+          "code": "1940",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UrFx2kymsO-belayab-motors-plc-parts-sales-after-sales-service-quality-finance-accounting-purchasing-logistics-trainee-entry-level",
+          "url_hash": "27262177d0127debfabe2aff088134e05ab538213b3397582e032030ff54e324",
+          "title": "Belayab Motors PLC | Parts & Sales | After-Sales Service & Quality | Finance & Accounting | Purchasi",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:43.669Z"
         }
       ]
     }
