@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5941,
+      "next_id": 5942,
       "links": [
         {
           "id": 1,
@@ -97090,6 +97090,16 @@
           "title": "Original Casio Watch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:41.926Z"
+        },
+        {
+          "id": 5941,
+          "code": "5941",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/original-polo-air-everest-gift-set-gold-watch-purple-perfume-uc5ceBvyxuDl8l6nbdrdURM5.html",
+          "url_hash": "73f4d3174f61e2d1012c40b76ed3a2f352b1e67ddf879d1a2819fd77c16883d9",
+          "title": "Original Polo Air Everest Gift Set - Gold Watch Purple Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:42.260Z"
         }
       ]
     }
