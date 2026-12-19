@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5107,
+      "next_id": 5108,
       "links": [
         {
           "id": 1,
@@ -88750,6 +88750,16 @@
           "title": "Furnished 3bdrm Apartment in Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:56.739Z"
+        },
+        {
+          "id": 5107,
+          "code": "5107",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/furnished-3bdrm-apartment-in-kaanegaaro-bole-for-sale-uWEy56Za2mR1SR8T5XbOUOEg.html",
+          "url_hash": "3f46b2f77da05fd683c2c0efdcaa21bcd8ca9023e1aa992d0b98c78ab527053b",
+          "title": "Furnished 3bdrm Apartment in ካንጋሮ, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:57.117Z"
         }
       ]
     }
