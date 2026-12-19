@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 656,
+      "next_id": 657,
       "links": [
         {
           "id": 1,
@@ -44240,6 +44240,16 @@
           "title": "Senior Data Management Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:19.856Z"
+        },
+        {
+          "id": 656,
+          "code": "0656",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/senior-data-management-associate-6aafdfc4",
+          "url_hash": "9f50c0c8301cf010cd6c443d13f762fd6ca9be509cc2585b20f533e2b7e775db",
+          "title": "Senior Data Management Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:20.018Z"
         }
       ]
     }
