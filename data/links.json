@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7487,
+      "next_id": 7488,
       "links": [
         {
           "id": 1,
@@ -112550,6 +112550,16 @@
           "title": "Social Worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:18.065Z"
+        },
+        {
+          "id": 7487,
+          "code": "7487",
+          "business": "yayehutmarket",
+          "url": "https://toppansecurity.teamtailor.com/jobs/6574799-technician-facility-maintenance",
+          "url_hash": "486891295679810fc9ad299fb026f73a4ad1aa4036d121f6bbb71bc092e493b1",
+          "title": "Technician – Facility Maintenance Job details",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:18.498Z"
         }
       ]
     }
