@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 556,
+      "next_id": 557,
       "links": [
         {
           "id": 1,
@@ -43240,6 +43240,16 @@
           "title": "Multiple Job Vacancies 2026 – Ground Operations, Administration and Procurement",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:02.980Z"
+        },
+        {
+          "id": 556,
+          "code": "0556",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/national-aviation-college-job-vacancy-2026-11-academic-positions-b464d7ff",
+          "url_hash": "72519db3d90acb916c4f13ed13d64cd4a63b7b35d7f00daaa7742ccffa9c5495",
+          "title": "National Aviation College Job Vacancy 2026 – 11 Academic Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:03.115Z"
         }
       ]
     }
