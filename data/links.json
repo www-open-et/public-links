@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6882,
+      "next_id": 6883,
       "links": [
         {
           "id": 1,
@@ -106500,6 +106500,16 @@
           "title": "የልጅ አልጋ /Childrens Bed",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:42.705Z"
+        },
+        {
+          "id": 6882,
+          "code": "6882",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-gear-and-safety/2-in-1-kids-ride-on-toy-car-potty-train-5QR3LfuXtjBd3D3jxd9pYRJs.html",
+          "url_hash": "92bc2ed89a1c0c7b666e51e41e3339059bc16df511a6921cebb787d8feaa5cdd",
+          "title": "2-in-1 Kids Ride-on Toy Car Potty Train",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:43.107Z"
         }
       ]
     }
