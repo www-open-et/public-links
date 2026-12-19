@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3036,
+      "next_id": 3037,
       "links": [
         {
           "id": 1,
@@ -68040,6 +68040,16 @@
           "title": "Sanitation Marketing Specialist - HIBRET Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:20.162Z"
+        },
+        {
+          "id": 3036,
+          "code": "3036",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/utHmjmbG3T-nurse",
+          "url_hash": "a927b8fd034ec376184be94a296a2ae9143aa07075b9e958c4becbed1700cd3a",
+          "title": "Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:20.454Z"
         }
       ]
     }
