@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6736,
+      "next_id": 6737,
       "links": [
         {
           "id": 1,
@@ -105040,6 +105040,16 @@
           "title": "Baby Car Seat",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:37.276Z"
+        },
+        {
+          "id": 6736,
+          "code": "6736",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/babies-and-kids-accessories/baby-feeding-bottle-spoon-with-container-baby-food-feeder-82ZJ3yQUeGE5ij1DxO8uwKPK.html",
+          "url_hash": "f4e34f9e7a371c532db3b713a8ebf856b2df249ef4477aa3fb5e14a36a8471f8",
+          "title": "Baby Feeding Bottle Spoon With Container Baby Food Feeder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:37.738Z"
         }
       ]
     }
