@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4633,
+      "next_id": 4634,
       "links": [
         {
           "id": 1,
@@ -84010,6 +84010,16 @@
           "title": "Play Flower Castle",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:50.347Z"
+        },
+        {
+          "id": 4633,
+          "code": "4633",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-furniture/yalejoce-mamaariyaa-wanebare-enaa-tharabeezaa-alqKM1x3AOTPw6hA4QnwgAqe.html",
+          "url_hash": "c588a5b7b6e5110351109d93b3559ea899de290661a8a9df1c69b262062117bf",
+          "title": "የልጆች መማሪያ ወንበር እና ጠረቤዛ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:50.677Z"
         }
       ]
     }
