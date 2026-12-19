@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2633,
+      "next_id": 2634,
       "links": [
         {
           "id": 1,
@@ -64010,6 +64010,16 @@
           "title": "Nutrition Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:32.101Z"
+        },
+        {
+          "id": 2633,
+          "code": "2633",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/lFG50EC5xg-compliance-liaison-officer-on-behalf-of-agi",
+          "url_hash": "803f1b89750a3306452883f22a1a6bb1f13909c1033b9b5825e3e16b538d0389",
+          "title": "Compliance & Liaison Officer - On Behalf of AGI",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:32.341Z"
         }
       ]
     }
