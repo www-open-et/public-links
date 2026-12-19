@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5995,
+      "next_id": 5996,
       "links": [
         {
           "id": 1,
@@ -97630,6 +97630,16 @@
           "title": "Excavator. Hitach",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:04.385Z"
+        },
+        {
+          "id": 5995,
+          "code": "5995",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/heavy-equipments-machinery/robin-plate-compactor-is-a-5-hp-gasoline-powered-construction-machine-tDJNYX8TIE7SigzjT77e3ULN.html",
+          "url_hash": "c1edbf70b6e68cd6043dacbd361d84b121e474c3ef92828e52a6728247b5f801",
+          "title": ",Robin Plate Compactor Is A 5 Hp Gasoline-powered Construction Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:04.764Z"
         }
       ]
     }
