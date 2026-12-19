@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1115,
+      "next_id": 1116,
       "links": [
         {
           "id": 1,
@@ -48830,6 +48830,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:45.775Z"
+        },
+        {
+          "id": 1115,
+          "code": "1115",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/98PoFtr0V7-request-for-proposals",
+          "url_hash": "33ad557eb42f502e92b559bc50f3d2e9ea997c8c87a5ee1ef540d7eac5c7a36f",
+          "title": "REQUEST FOR PROPOSALS",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:45.953Z"
         }
       ]
     }
