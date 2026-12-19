@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7030,
+      "next_id": 7031,
       "links": [
         {
           "id": 1,
@@ -107980,6 +107980,16 @@
           "title": "Lint Remover",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:47.944Z"
+        },
+        {
+          "id": 7030,
+          "code": "7030",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/home-appliances/mini-electric-steam-iron-CjBAiGvVbZG8y0vBuV5y9cMb.html",
+          "url_hash": "0ffee58547813a2d9aea838f294e9e3ef5701ea20526dab370c6bfaf7acd398b",
+          "title": "Mini Electric Steam Iron",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:48.379Z"
         }
       ]
     }
