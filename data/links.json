@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 707,
+      "next_id": 708,
       "links": [
         {
           "id": 1,
@@ -44750,6 +44750,16 @@
           "title": "Volunteer and Internship Opportunities at Let Me Be A Child e.V. – Fresh Graduates",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:29.014Z"
+        },
+        {
+          "id": 707,
+          "code": "0707",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/walia-steel-industry-job-vacancies-2026-9-positions-c7975dc4",
+          "url_hash": "6e8b6e43526f80d989d751338097ada7d40e906d908256e255ec7af76c680684",
+          "title": "Walia Steel Industry Job Vacancies 2026 – 9 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:29.214Z"
         }
       ]
     }
