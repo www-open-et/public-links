@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 609,
+      "next_id": 610,
       "links": [
         {
           "id": 1,
@@ -43770,6 +43770,16 @@
           "title": "Project Intern",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:11.781Z"
+        },
+        {
+          "id": 609,
+          "code": "0609",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/project-manager-danida-25be1666",
+          "url_hash": "039d782e2b1ace9252dd898f70cf3bf48f3294de6709714fd9a721e26c432184",
+          "title": "Project Manager - DANIDA",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:11.964Z"
         }
       ]
     }
