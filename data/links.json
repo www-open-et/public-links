@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6110,
+      "next_id": 6111,
       "links": [
         {
           "id": 1,
@@ -98780,6 +98780,16 @@
           "title": "ፕሮፌሽናል የልደት ፎቶ አገልግሎት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:53.141Z"
+        },
+        {
+          "id": 6110,
+          "code": "6110",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/prams-and-strollers/bebi-scooter-xdxzx0h0B54u6FIrd2d2Z6zg.html",
+          "url_hash": "50f6a3e88feda8578b0fe86a5e746bb5a4f8c532e2bed353f6b4a2035d9f1a84",
+          "title": "Bebi Scooter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:53.553Z"
         }
       ]
     }
