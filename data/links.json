@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5131,
+      "next_id": 5132,
       "links": [
         {
           "id": 1,
@@ -88990,6 +88990,16 @@
           "title": "ኦቨን ውስጥ የሚገቡ የመስታወት ፓትራዎች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:06.065Z"
+        },
+        {
+          "id": 5131,
+          "code": "5131",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-and-dining/plastic-storage-box-nBllyMWh2hLUy3x2BqS98p6f.html",
+          "url_hash": "fdf24c3b3abd3336196d946645912fe4b2502fc91f6a4b86ba8023ad0036a2f9",
+          "title": "Plastic Storage Box",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:06.405Z"
         }
       ]
     }
