@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6806,
+      "next_id": 6807,
       "links": [
         {
           "id": 1,
@@ -105740,6 +105740,16 @@
           "title": "Automatic Tent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:08.173Z"
+        },
+        {
+          "id": 6806,
+          "code": "6806",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/camping-bed-nHa3OFc7tMut2ctp2J3FwHee.html",
+          "url_hash": "d70d830d11dc0ffba26d0de836f4d33154ec909c03a3dc19b320078de386c909",
+          "title": "Camping Bed",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:08.644Z"
         }
       ]
     }
