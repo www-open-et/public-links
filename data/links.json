@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1158,
+      "next_id": 1159,
       "links": [
         {
           "id": 1,
@@ -49260,6 +49260,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:54.128Z"
+        },
+        {
+          "id": 1158,
+          "code": "1158",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/A3awZLy6kG-regional-meal-officer",
+          "url_hash": "11e9ba1cb95ba2f4cf8b64f578dcf51ec2b2cfed208b8f199631c33c5348d53d",
+          "title": "Regional MEAL Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:54.313Z"
         }
       ]
     }
