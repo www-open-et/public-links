@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2293,
+      "next_id": 2294,
       "links": [
         {
           "id": 1,
@@ -60610,6 +60610,16 @@
           "title": "Senior Laboratory Equipment Maintenance Engineer & Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:08.313Z"
+        },
+        {
+          "id": 2293,
+          "code": "2293",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/dNPgz2Aq8R-logistics-procurement-intern",
+          "url_hash": "b5f82fdb70da8163d4157157560778a2efa0311cf2f35e2a383c80a30fbe3aa7",
+          "title": "Logistics & Procurement Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:08.580Z"
         }
       ]
     }
