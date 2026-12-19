@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2175,
+      "next_id": 2176,
       "links": [
         {
           "id": 1,
@@ -59430,6 +59430,16 @@
           "title": "HR MANAGER – KURIFTU BISHOFTU RESORT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:40.506Z"
+        },
+        {
+          "id": 2175,
+          "code": "2175",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/aiD3Z1MYOi-it-lecturer",
+          "url_hash": "329ba5b79093d3a4055edbb82bd9905faad75e7d86d47d1369a54737ff122864",
+          "title": "IT Lecturer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:40.747Z"
         }
       ]
     }
