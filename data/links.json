@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7039,
+      "next_id": 7040,
       "links": [
         {
           "id": 1,
@@ -108070,6 +108070,16 @@
           "title": "2bdrm Apartment in B Group Real Estate, Yeka for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:52.147Z"
+        },
+        {
+          "id": 7039,
+          "code": "7039",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/houses-apartments-for-sale/2bdrm-apartment-in-b-group-real-estates-yeka-for-sale-CztuZWRNUzQ3jaapQzkKqw4Q.html",
+          "url_hash": "343d7a7a0da7894d2fb6c9ce7e0c6b4b94637925b877cec20749a0ce98ed6307",
+          "title": "2bdrm Apartment in B Group Real Estates, Yeka for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:53.042Z"
         }
       ]
     }
