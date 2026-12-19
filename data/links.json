@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5438,
+      "next_id": 5439,
       "links": [
         {
           "id": 1,
@@ -92060,6 +92060,16 @@
           "title": "Dej Catering Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:05.451Z"
+        },
+        {
+          "id": 5438,
+          "code": "5438",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/party-catering-and-event-services/ethiopian-coffee-ceremony-8XBspIyNZcw5ASxp6e14Pw56.html",
+          "url_hash": "d901a0650b5b21584e4c9bc0c1a5536d2e71d983f6ad58a3423fd9db2468ccde",
+          "title": "Ethiopian Coffee Ceremony",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:05.835Z"
         }
       ]
     }
