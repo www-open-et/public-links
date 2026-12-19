@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5488,
+      "next_id": 5489,
       "links": [
         {
           "id": 1,
@@ -92560,6 +92560,16 @@
           "title": "Leo Water Pump 2 Hp (Apm150)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:24.879Z"
+        },
+        {
+          "id": 5488,
+          "code": "5488",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/plumbing-and-water-supply/water-gun-for-car-wash-laviago-q2RCjq39PErIMuVyEcwY3u9G.html",
+          "url_hash": "34a26a54990fb3a39d6a978697719508576c061648869bab144f32ea2a4a0271",
+          "title": "Water Gun for Car Wash / Laviago",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:25.206Z"
         }
       ]
     }
