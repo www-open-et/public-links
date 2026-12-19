@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5505,
+      "next_id": 5506,
       "links": [
         {
           "id": 1,
@@ -92730,6 +92730,16 @@
           "title": "Kids Scooter ከ 1 አመት ከ6 ወር ጀምሮ ላሉ ለጆች የሚሆን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:32.200Z"
+        },
+        {
+          "id": 5505,
+          "code": "5505",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/prams-and-strollers/lejewo-batolo-enediraamade-yamiradaawebaby-walkers-jeereelo-wElF3UE38uJgzSB6wyYibfbU.html",
+          "url_hash": "5293432f0cc85f267086d7dbd6d8fc0ad7fbd4da6c5c05f0c9d63e6f202d1dcc",
+          "title": "ልጅዎ በቶሎ እንዲራመድ የሚረዳውbaby Walkers ጄሬሎ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:32.609Z"
         }
       ]
     }
