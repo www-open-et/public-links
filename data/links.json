@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3627,
+      "next_id": 3628,
       "links": [
         {
           "id": 1,
@@ -73950,6 +73950,16 @@
           "title": "Brow Orchid Perfume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:16.468Z"
+        },
+        {
+          "id": 3627,
+          "code": "3627",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/candel-smart-girls-gtJBkbWT9QckjVvNPDxgZqRh.html",
+          "url_hash": "be9f731a8fb8c3411bf6cc8efe00c08167df38713a21f24c307417106c8e8607",
+          "title": "Candel Smart Girls",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:16.766Z"
         }
       ]
     }
