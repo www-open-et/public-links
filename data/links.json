@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2653,
+      "next_id": 2654,
       "links": [
         {
           "id": 1,
@@ -64210,6 +64210,16 @@
           "title": "Junior laboratory technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:37.049Z"
+        },
+        {
+          "id": 2653,
+          "code": "2653",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/lbXukm7oaW-biomedical-engineer",
+          "url_hash": "2f64f728707ccb8baf331d4f99a1f6f071562feacc1a0480690dd72c2fa1fbe4",
+          "title": "Biomedical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:37.306Z"
         }
       ]
     }
