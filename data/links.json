@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4345,
+      "next_id": 4346,
       "links": [
         {
           "id": 1,
@@ -81130,6 +81130,16 @@
           "title": "Proposal Designer | Graphic Designer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:10.720Z"
+        },
+        {
+          "id": 4345,
+          "code": "4345",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/advertising-and-marketing-cvs/sales-and-promotion-z0u9eO0clQxj1bdE9IjOa5Ib.html",
+          "url_hash": "240069a238ad1187bbf5f7e0fbba96eeb268c2f618742e401450675b9ef1ce3d",
+          "title": "Sales and Promotion",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:11.011Z"
         }
       ]
     }
