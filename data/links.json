@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3964,
+      "next_id": 3965,
       "links": [
         {
           "id": 1,
@@ -77320,6 +77320,16 @@
           "title": "Punch Down Tool Puncher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:59.213Z"
+        },
+        {
+          "id": 3964,
+          "code": "3964",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/accessories-and-supplies-for-electronics/rl-18-professional-led-soft-ring-light-with-remote-control-mdUlUfmmGK7nUBmymxU5jmoL.html",
+          "url_hash": "87c8376f5bf86759f4f6aef9276956cdabca1d184254a779d5815fb3a27364f3",
+          "title": "Rl-18\" Professional Led Soft Ring Light With Remote Control",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:59.498Z"
         }
       ]
     }
