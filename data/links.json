@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4983,
+      "next_id": 4984,
       "links": [
         {
           "id": 1,
@@ -87510,6 +87510,16 @@
           "title": "Concrete Block Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:59.656Z"
+        },
+        {
+          "id": 4983,
+          "code": "4983",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/heavy-equipments-machinery/deutz-tractor-wqgRhaio6idJq9gOkNhBV8vr.html",
+          "url_hash": "b1dcffd0a5801e1f7ded21176104c9706930381a3ad3c9d8cda7f592c0b7a30c",
+          "title": "Deutz Tractor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:00.143Z"
         }
       ]
     }
