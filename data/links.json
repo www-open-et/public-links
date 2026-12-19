@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7366,
+      "next_id": 7367,
       "links": [
         {
           "id": 1,
@@ -111340,6 +111340,16 @@
           "title": "Deputy Project Manager – Horti-LIFE Green Growth Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:19.766Z"
+        },
+        {
+          "id": 7366,
+          "code": "7366",
+          "business": "yayehutmarket",
+          "url": "https://jobs.smartrecruiters.com/SNV/744000162752279-marketing-and-communications-assistant-horti-life-green-growth-project?oga=true",
+          "url_hash": "07b3b516164fdc9dbf9dc337cbd24b58f14d3e0381a01d188aa2044d6f682911",
+          "title": "Marketing and Communications Assistant – Horti-LIFE Green Growth Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:20.226Z"
         }
       ]
     }
