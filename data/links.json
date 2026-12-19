@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7395,
+      "next_id": 7396,
       "links": [
         {
           "id": 1,
@@ -111630,6 +111630,16 @@
           "title": "Project Logistics, Administration & Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:33.633Z"
+        },
+        {
+          "id": 7395,
+          "code": "7395",
+          "business": "yayehutmarket",
+          "url": "https://outlook.office.com/owa/?viewmodel=IAttachmentViewModelPopoutFactory&AttachmentId=AAkALgAAAAAAHYQDEapmEc2byACqAC%2fEWg0A8ZF2DD7TD0qNCDwn0FcE6QAAYyZ8NgAAARIAEACdijI74dfgRpZuVNQCJYxz&ItemId=AAkALgAAAAAAHYQDEapmEc2byACqAC%2fEWg0A8ZF2DD7TD0qNCDwn0FcE6QAAYyZ8NgAA&AttachmentName=HFE-Procurement+Manager+JD.docx",
+          "url_hash": "b8572327f2736a87ccad2024d280964978b95101a770abd6c71be0ee571a5998",
+          "title": "Procurement Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:34.152Z"
         }
       ]
     }
