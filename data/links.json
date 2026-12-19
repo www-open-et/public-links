@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3457,
+      "next_id": 3458,
       "links": [
         {
           "id": 1,
@@ -72250,6 +72250,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:25.775Z"
+        },
+        {
+          "id": 3457,
+          "code": "3457",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/xhuFjg3TjYcpCnao9",
+          "url_hash": "d9a5e6e26e982291956b7a20dc71630c847ae64c4f9405c5a22838116d033a3b",
+          "title": "Holland Dairy Vacancy 2026 – 2 Job Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:26.120Z"
         }
       ]
     }
