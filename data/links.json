@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7523,
+      "next_id": 7524,
       "links": [
         {
           "id": 1,
@@ -112910,6 +112910,16 @@
           "title": "MPCA Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:35.632Z"
+        },
+        {
+          "id": 7523,
+          "code": "7523",
+          "business": "yayehutmarket",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Tigray-Region-Ethiopia/Community-Nutrition-Promotor_JR53816",
+          "url_hash": "b116b5115e6a6591199260522bd88ecdfb2f773241bc78aa8a40fc9187931c54",
+          "title": "Community Nutrition Promotor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:36.103Z"
         }
       ]
     }
