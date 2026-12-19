@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3301,
+      "next_id": 3302,
       "links": [
         {
           "id": 1,
@@ -70690,6 +70690,16 @@
           "title": "PROCUREMENT REFERENCE NUMBER: WVIE/SCM/0025/27 Invitation to Bid for Provision of endline evaluation",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:42.120Z"
+        },
+        {
+          "id": 3301,
+          "code": "3301",
+          "business": "yayehutmarket",
+          "url": "https://forms.cloud.microsoft/r/rNXF8uUrZA",
+          "url_hash": "26526d6a9b01127e5302200181f382bcbcaaf338e642639b95a3870d69effa06",
+          "title": "Medical Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:42.382Z"
         }
       ]
     }
