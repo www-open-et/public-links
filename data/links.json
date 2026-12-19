@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2904,
+      "next_id": 2905,
       "links": [
         {
           "id": 1,
@@ -66720,6 +66720,16 @@
           "title": "Terms of Reference for Recruiting Community Enumerators",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:43.928Z"
+        },
+        {
+          "id": 2904,
+          "code": "2904",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/rLfV1Bf4kw-gaffer-head-of-lighting",
+          "url_hash": "f3fdc018be96bdfaff17d2dbd7da19aabf3e8769b243503e6a70f9d7c2771ee3",
+          "title": "GAFFER (Head of Lighting)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:44.197Z"
         }
       ]
     }
