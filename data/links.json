@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6368,
+      "next_id": 6369,
       "links": [
         {
           "id": 1,
@@ -101360,6 +101360,16 @@
           "title": "W26 Smart Watch + Airpod",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:44.969Z"
+        },
+        {
+          "id": 6368,
+          "code": "6368",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/stage-lighting-and-effects/led-lights-led-3m-1Aa9LtcPulJoJ4NgWu4LektM.html",
+          "url_hash": "37c6b60596714eac3c469f425adae97c5ca147c700f98fa727dac162f87e301f",
+          "title": "Led Lights Led 3m",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:45.316Z"
         }
       ]
     }
