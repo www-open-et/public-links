@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2685,
+      "next_id": 2686,
       "links": [
         {
           "id": 1,
@@ -64530,6 +64530,16 @@
           "title": "Senior Machinist (Factory Adama)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:45.097Z"
+        },
+        {
+          "id": 2685,
+          "code": "2685",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/mPFPy2iSr0-finance-and-economy-manager",
+          "url_hash": "c0865c8a99db538f4a8c5547a550e1b71facd4d487e0dd3f45d5152f2dca70dc",
+          "title": "Finance and Economy Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:45.385Z"
         }
       ]
     }
