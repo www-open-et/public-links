@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5328,
+      "next_id": 5329,
       "links": [
         {
           "id": 1,
@@ -90960,6 +90960,16 @@
           "title": "በቄራ ቅንጡ አፓርትመንት ከዳሎል ሪልስቴት ከባለ 1 መኝታ ጀምሮ! ተሸጦ ሊያልቅ ነው ይፍጠኑ!!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:22.042Z"
+        },
+        {
+          "id": 5328,
+          "code": "5328",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/bolee-atelaase-90-yatathanaaqaqa-apaaretemanete-baala-1-manyetaa-94-kaaree-nfu7XBYPPmiSEgVHgGukWDe6.html",
+          "url_hash": "f46d5831213f3469de60d7534da93f11fba3b1dfb0ead11df2df8a18f60655f8",
+          "title": "ቦሌ አትላስ 90% የተጠናቀቀ አፓርትመንት ባለ 1 መኝታ 94 ካሬ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:22.516Z"
         }
       ]
     }
