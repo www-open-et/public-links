@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7320,
+      "next_id": 7321,
       "links": [
         {
           "id": 1,
@@ -110880,6 +110880,16 @@
           "title": "Iveco. Balatoli",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:58.804Z"
+        },
+        {
+          "id": 7320,
+          "code": "7320",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/iveco-trucker-kena-tesabi-xw5iS7Tcu35iHnn2rlGwnKKx.html",
+          "url_hash": "2b0778c47969cf9c440d2b6218f52835cfc324ae062d963b2b796332a2fd82e4",
+          "title": "Iveco. Trucker. Kena Tesabi",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:59.207Z"
         }
       ]
     }
