@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2057,
+      "next_id": 2058,
       "links": [
         {
           "id": 1,
@@ -58250,6 +58250,16 @@
           "title": "Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:09.760Z"
+        },
+        {
+          "id": 2057,
+          "code": "2057",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Xs0U1tMKqS-livestock-procurement-and-sourcing-expert",
+          "url_hash": "6bcbf0f11b39fcb3463104178034260e474b8729703cff524db2ebf8d219b93d",
+          "title": "Livestock Procurement and Sourcing Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:09.963Z"
         }
       ]
     }
