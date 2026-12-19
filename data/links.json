@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6,
+      "next_id": 7,
       "links": [
         {
           "id": 1,
@@ -37740,6 +37740,16 @@
           "title": "Research Officer III – Agricultural Economics and Quantitative Analysis",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:32.809Z"
+        },
+        {
+          "id": 6,
+          "code": "0006",
+          "business": "yayehutmarket",
+          "url": "http://mcdo97.org.et/",
+          "url_hash": "e5c501532ef8b1c28feb91bac462dd6801e8c2d2aacea236a923479c4cee6072",
+          "title": "TERMS OF REFERENCE (ToR)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:32.976Z"
         }
       ]
     }
