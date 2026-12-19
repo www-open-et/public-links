@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 439,
+      "next_id": 440,
       "links": [
         {
           "id": 1,
@@ -42070,6 +42070,16 @@
           "title": "Field Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:43.114Z"
+        },
+        {
+          "id": 439,
+          "code": "0439",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/field-associate-de5141c4",
+          "url_hash": "a7915a4de81b88d3e15180b0d20588d596964611651e045e9d218f2e850d108c",
+          "title": "Field Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:43.296Z"
         }
       ]
     }
