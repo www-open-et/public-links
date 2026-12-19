@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 703,
+      "next_id": 704,
       "links": [
         {
           "id": 1,
@@ -44710,6 +44710,16 @@
           "title": "Valuation Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:28.222Z"
+        },
+        {
+          "id": 703,
+          "code": "0703",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/virtual-assistant-addis-global-bp-13-000-70-000-etb-monthly-d681c6ac",
+          "url_hash": "311640f96687b3e4c9077c93a1e156177152ac60150c9f85f07006483244c5c5",
+          "title": "Virtual Assistant – Addis Global BP (13,000–70,000+ ETB Monthly)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:28.418Z"
         }
       ]
     }
