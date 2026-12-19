@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6892,
+      "next_id": 6893,
       "links": [
         {
           "id": 1,
@@ -106600,6 +106600,16 @@
           "title": "Cleaner Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:46.948Z"
+        },
+        {
+          "id": 6892,
+          "code": "6892",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/cleaning-services/cleaning-service-oCHcP41JucpWPESuXveiWyO.html",
+          "url_hash": "db70c42eeed5d089c2abe9daab8f8979c5969f17c52a0fd0e49d97b5d13e2db9",
+          "title": "Cleaning Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:47.328Z"
         }
       ]
     }
