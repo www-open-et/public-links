@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7421,
+      "next_id": 7422,
       "links": [
         {
           "id": 1,
@@ -111890,6 +111890,16 @@
           "title": "Global Marketing & Sales (AI-run team)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:46.046Z"
+        },
+        {
+          "id": 7421,
+          "code": "7421",
+          "business": "yayehutmarket",
+          "url": "https://quiga.io/",
+          "url_hash": "76e5aa79fcd3a27b4b0bd12bc6ef663bcf65bf640d8e10f65abb7e0df7cb4ab5",
+          "title": "Global Marketing & Sales (AI-run team)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:46.652Z"
         }
       ]
     }
