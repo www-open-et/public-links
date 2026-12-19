@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5973,
+      "next_id": 5974,
       "links": [
         {
           "id": 1,
@@ -97410,6 +97410,16 @@
           "title": "Home Tutoring",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:55.336Z"
+        },
+        {
+          "id": 5973,
+          "code": "5973",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/classes-and-courses/aqeedatu-ahlul-hadith-tDstL28TaDbOZGrEbBrlfL4R.html",
+          "url_hash": "58fea62c724924ac2cd185763da6fb70ac2c6f84720f07854e856878a914b675",
+          "title": "Aqeedatu Ahlul Hadith",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:55.774Z"
         }
       ]
     }
