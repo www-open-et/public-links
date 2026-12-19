@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5896,
+      "next_id": 5897,
       "links": [
         {
           "id": 1,
@@ -96640,6 +96640,16 @@
           "title": "Epson S41 Proj",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:22.650Z"
+        },
+        {
+          "id": 5896,
+          "code": "5896",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/flix-43-inch-smart-android-tv-5LqXURFpas0IsgAKHOyr3aa0.html",
+          "url_hash": "864ac27089798d2a89d4b07affc045f9140ddb87b079558f323c3a1a78deba8d",
+          "title": "Flix 43 Inch Smart Android Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:23.138Z"
         }
       ]
     }
