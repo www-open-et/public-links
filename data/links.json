@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 738,
+      "next_id": 739,
       "links": [
         {
           "id": 1,
@@ -45060,6 +45060,16 @@
           "title": "Project Officer, Telemt Wereda Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:34.502Z"
+        },
+        {
+          "id": 738,
+          "code": "0738",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/0AfvIZSWQa-cost-and-tender-engineer",
+          "url_hash": "4ae0fa5f9087aa3b07278c2111c3119053bdd12d71b76311222d4bd2c67f3716",
+          "title": "Cost and Tender Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:34.664Z"
         }
       ]
     }
