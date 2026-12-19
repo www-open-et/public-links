@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4538,
+      "next_id": 4539,
       "links": [
         {
           "id": 1,
@@ -83060,6 +83060,16 @@
           "title": "Toyota Land Cruiser 2010 White",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:15.025Z"
+        },
+        {
+          "id": 4538,
+          "code": "4538",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-land-cruiser-2012-white-8aZTocyJhJD0v2C2F1mgmWSM.html",
+          "url_hash": "ded87cfd52882ca0de3c10102547b5f06ad0f920d5cc3b028849dd161ac25bad",
+          "title": "Toyota Land Cruiser 2012 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:15.400Z"
         }
       ]
     }
