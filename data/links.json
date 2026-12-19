@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6519,
+      "next_id": 6520,
       "links": [
         {
           "id": 1,
@@ -102870,6 +102870,16 @@
           "title": "5bdrm House in Personal House, Nifas Silk-Lafto for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:52.478Z"
+        },
+        {
+          "id": 6519,
+          "code": "6519",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/houses-apartments-for-sale/6bdrm-house-in-lebu-94-nifas-silk-lafto-for-sale-ck2HcDaYxiZzOFDamWm7DmHU.html",
+          "url_hash": "ce23e0bea00444b6fbfe95a951fc289fe63e5b6a4f4ec625e4501aef79b5014f",
+          "title": "6bdrm House in Lebu 94, Nifas Silk-Lafto for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:52.913Z"
         }
       ]
     }
