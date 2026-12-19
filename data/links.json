@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2452,
+      "next_id": 2453,
       "links": [
         {
           "id": 1,
@@ -62200,6 +62200,16 @@
           "title": "Mollino Winding & Cutting Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:47.507Z"
+        },
+        {
+          "id": 2452,
+          "code": "2452",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/h6tr0yWmUH-nicu-head-nurse",
+          "url_hash": "8d4a8d3661fcfd8c333a62bca8d1a1491740857a42184808f45c28e59b919091",
+          "title": "NICU HEAD NURSE",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:47.727Z"
         }
       ]
     }
