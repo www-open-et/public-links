@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6497,
+      "next_id": 6498,
       "links": [
         {
           "id": 1,
@@ -102650,6 +102650,16 @@
           "title": "JBL Tune 520bt Wireless Bluetooth Headphones",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:43.026Z"
+        },
+        {
+          "id": 6497,
+          "code": "6497",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/headphones/lenovo-thinkplus-lp5-tws-earbuds-nBj2RZL5d6hr62CCMJVgTFlD.html",
+          "url_hash": "91b5a0f1869bb17f050051a9b56c093f1d97ecf745d0471775ca1f7e30863b26",
+          "title": "Lenovo Thinkplus Lp5 TWS Earbuds",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:43.416Z"
         }
       ]
     }
