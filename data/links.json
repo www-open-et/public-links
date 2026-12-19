@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3064,
+      "next_id": 3065,
       "links": [
         {
           "id": 1,
@@ -68320,6 +68320,16 @@
           "title": "CALL FOR PROPOSALS: EXTERNAL AUDIT SERVICES",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:28.091Z"
+        },
+        {
+          "id": 3064,
+          "code": "3064",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vRlQt4putV-sales-representativemachinery",
+          "url_hash": "05503af02b6d569d12863f197a1806a221446f1224c60343ca6f29f0ad97c1d0",
+          "title": "Sales Representative/Machinery/",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:28.343Z"
         }
       ]
     }
