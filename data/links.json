@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6784,
+      "next_id": 6785,
       "links": [
         {
           "id": 1,
@@ -105520,6 +105520,16 @@
           "title": "Real Poker Cards",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:58.727Z"
+        },
+        {
+          "id": 6784,
+          "code": "6784",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/books-and-games/restocked-dominoes-game-rwspAB27WyDhTNIgBChawZKd.html",
+          "url_hash": "5da17345ada3099a5bb24b99ad441820530de1cc19e86fd58d6232e49195e053",
+          "title": "Restocked Dominoes Game",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:59.190Z"
         }
       ]
     }
