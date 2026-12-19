@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3636,
+      "next_id": 3637,
       "links": [
         {
           "id": 1,
@@ -74040,6 +74040,16 @@
           "title": "NOW Original Perfume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:19.449Z"
+        },
+        {
+          "id": 3636,
+          "code": "3636",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/shaik-m89-tom-ford-hx0MuLkpQ31woGKRrRXRyQAw.html",
+          "url_hash": "710f9976e7395694853820c640e318654ffdd9e095edcbeefcf3266b44daaa8b",
+          "title": "Shaik M89 Tom Ford",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:19.745Z"
         }
       ]
     }
