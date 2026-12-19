@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 631,
+      "next_id": 632,
       "links": [
         {
           "id": 1,
@@ -43990,6 +43990,16 @@
           "title": "Roha Pack Job Vacancy 2026 – 5 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:15.428Z"
+        },
+        {
+          "id": 631,
+          "code": "0631",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/rope-technology-plc-10-amharic-speaking-outbound-call-agent-vacancies-5c49a144",
+          "url_hash": "4a3e7b0a116f0c392d29b55b27b26f779d1667ce3eefd1e761e754052e3e7fba",
+          "title": "Rope Technology PLC – 10 Amharic-Speaking Outbound Call Agent Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:15.604Z"
         }
       ]
     }
