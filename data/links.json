@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6663,
+      "next_id": 6664,
       "links": [
         {
           "id": 1,
@@ -104310,6 +104310,16 @@
           "title": "Oils in Quantity and Quality",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:02.788Z"
+        },
+        {
+          "id": 6663,
+          "code": "6663",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/tools-accessories/professional-rechargeable-hair-clipper-8Jkl8gzCC7T8g20eOWpaljJ6.html",
+          "url_hash": "6988167a8ea1f079a29fb8437893fc7ca74716de1e6ddd429b730af26743d93d",
+          "title": "Professional Rechargeable Hair Clipper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:03.507Z"
         }
       ]
     }
