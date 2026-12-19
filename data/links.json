@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1000,
+      "next_id": 1001,
       "links": [
         {
           "id": 1,
@@ -47680,6 +47680,16 @@
           "title": "BRANCH MANAGER I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:23.586Z"
+        },
+        {
+          "id": 1000,
+          "code": "1000",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/6gbJ4ygCkL-warehouse-assistant",
+          "url_hash": "761d8e6324a81de81fd4a288f8f7a1c2b269e29f959a73bd21a30157984886d4",
+          "title": "Warehouse Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:23.781Z"
         }
       ]
     }
