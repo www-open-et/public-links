@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6156,
+      "next_id": 6157,
       "links": [
         {
           "id": 1,
@@ -99240,6 +99240,16 @@
           "title": "Meselal All Tayp",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:12.560Z"
+        },
+        {
+          "id": 6156,
+          "code": "6156",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/manufacturing-materials-and-tools/pancher-laminyum-iycz2LoVtNo2qR1XizZBbXeC.html",
+          "url_hash": "c822356f4db49e6dfa0d8cbfd4e2fbbf9b16bed744f851071905c7c27b3fd36b",
+          "title": "Pancher Laminyum",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:12.996Z"
         }
       ]
     }
