@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1543,
+      "next_id": 1544,
       "links": [
         {
           "id": 1,
@@ -53110,6 +53110,16 @@
           "title": "Treasury Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:17.494Z"
+        },
+        {
+          "id": 1543,
+          "code": "1543",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/K1D9AAH3hc-data-collectors-quantitative",
+          "url_hash": "a7e0fb0ff9e80a2c589d4864d4fc651aacdff5bf120b9aacc042a19c235d6dc3",
+          "title": "Data Collectors - Quantitative",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:17.748Z"
         }
       ]
     }
