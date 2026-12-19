@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1845,
+      "next_id": 1846,
       "links": [
         {
           "id": 1,
@@ -56130,6 +56130,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:22.632Z"
+        },
+        {
+          "id": 1845,
+          "code": "1845",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/SL0rkEFfQs-sales-cashier",
+          "url_hash": "4dee2ff27c528096769a58cd3880b8a3e2e722bc58ff87e9c9b6eeb04170b40f",
+          "title": "Sales & Cashier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:22.876Z"
         }
       ]
     }
