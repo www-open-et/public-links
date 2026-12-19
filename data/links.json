@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3986,
+      "next_id": 3987,
       "links": [
         {
           "id": 1,
@@ -77540,6 +77540,16 @@
           "title": "Gaming Coolbell Laptop Backpack. Coolbell Cb-8277",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:05.915Z"
+        },
+        {
+          "id": 3986,
+          "code": "3986",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/bags/graduation-bag-gift-5u8PxYVuW2nsjL8gogkkcYhv.html",
+          "url_hash": "5cb9a4fc67b31ed56c368b3d55d3a12588e293599f2a4e7bc84a6ef16fcaf002",
+          "title": "Graduation Bag Gift",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:06.175Z"
         }
       ]
     }
