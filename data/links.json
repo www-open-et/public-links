@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6051,
+      "next_id": 6052,
       "links": [
         {
           "id": 1,
@@ -98190,6 +98190,16 @@
           "title": "Office Space for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:28.077Z"
+        },
+        {
+          "id": 6051,
+          "code": "6051",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/commercial-property-for-rent/the-quiet-and-productive-coworking-space-designed-for-productivity-7o2ojE3pAWgpdmMTPFUmnEPJ.html",
+          "url_hash": "4a04fa6758c60cc5fc8d4fb5021b4061d9f4c1eb8509c4707561ccb437222652",
+          "title": "The Quiet and Productive Coworking Space Designed for Productivity,",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:28.520Z"
         }
       ]
     }
