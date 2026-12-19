@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5526,
+      "next_id": 5527,
       "links": [
         {
           "id": 1,
@@ -92940,6 +92940,16 @@
           "title": "Hiace Highroof Gl for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:41.415Z"
+        },
+        {
+          "id": 5526,
+          "code": "5526",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/hiace-highroof-gl-for-rent-wcemeISVMTDdocTc0hawgFDB.html",
+          "url_hash": "cc03f8e39a8762dad20d510ddb22c298c964466be8526342a586005367cd3bb8",
+          "title": "Hiace Highroof Gl for Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:41.818Z"
         }
       ]
     }
