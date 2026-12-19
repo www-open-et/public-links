@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4658,
+      "next_id": 4659,
       "links": [
         {
           "id": 1,
@@ -84260,6 +84260,16 @@
           "title": "Windo Cleaning",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:59.574Z"
+        },
+        {
+          "id": 4658,
+          "code": "4658",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/5-set-pygma-for-womens-night-sleep-cloths-fp22RcHWrN0sEHsdbyWSn3QY.html",
+          "url_hash": "58b38e0043d6a788373b2dd3f67b735c40e51676aa2ed39e7642e540c9f5a420",
+          "title": "5 Set Pygma for Womens Night Sleep Cloths",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:59.942Z"
         }
       ]
     }
