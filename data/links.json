@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4522,
+      "next_id": 4523,
       "links": [
         {
           "id": 1,
@@ -82900,6 +82900,16 @@
           "title": "New Changan CS75 2025 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:09.783Z"
+        },
+        {
+          "id": 4522,
+          "code": "4522",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/new-toyota-land-cruiser-2025-black-rhNUgi8tDdTtEnIvsMvVGKPi.html",
+          "url_hash": "83ad3e8827d3bdedd9c484aa27aa167205cbddaff0c88a9a4e11eb2adf2724e7",
+          "title": "New Toyota Land Cruiser 2025 Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:10.090Z"
         }
       ]
     }
