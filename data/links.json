@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4543,
+      "next_id": 4544,
       "links": [
         {
           "id": 1,
@@ -83110,6 +83110,16 @@
           "title": "Toyota Land Cruiser Prado 2.8 D-4D 2014 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:16.782Z"
+        },
+        {
+          "id": 4543,
+          "code": "4543",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-land-cruiser-prado-2-8-d-4d-2015-white-B7oxaKSeQk077dTWdtslgCFF.html",
+          "url_hash": "7b071bb895fe7d83a17f5055e7e97ee9ae4dd7221f29bec7861affa262b8c393",
+          "title": "Toyota Land Cruiser Prado 2.8 D-4D 2015 White",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:17.126Z"
         }
       ]
     }
