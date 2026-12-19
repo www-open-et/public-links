@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5818,
+      "next_id": 5819,
       "links": [
         {
           "id": 1,
@@ -95860,6 +95860,16 @@
           "title": "New Samsung Galaxy Tab A9 64 GB Gray",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:46.954Z"
+        },
+        {
+          "id": 5818,
+          "code": "5818",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-samsung-galaxy-tab-a9-64-gb-nuXUPz8hhxhecKBZURufjjjj.html",
+          "url_hash": "e4288b5dafd7ca0dc33a65cda7cd48a1b8c03ce07bdd2f0462c92689bdda8945",
+          "title": "New Samsung Galaxy Tab A9 64 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:47.716Z"
         }
       ]
     }
