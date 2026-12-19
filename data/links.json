@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4182,
+      "next_id": 4183,
       "links": [
         {
           "id": 1,
@@ -79500,6 +79500,16 @@
           "title": "Submersible Pump",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:08.153Z"
+        },
+        {
+          "id": 4182,
+          "code": "4182",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/plumbing-and-water-supply/total-diwetering-pump-PUuKXq9FA0VoWYDaqNUUp4W.html",
+          "url_hash": "4ce854037de548c481610558db137e1d867263798ebc4725477c9492fd79e204",
+          "title": "Total Diwetering Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:08.533Z"
         }
       ]
     }
