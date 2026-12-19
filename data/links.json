@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5180,
+      "next_id": 5181,
       "links": [
         {
           "id": 1,
@@ -89480,6 +89480,16 @@
           "title": "Lande for Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:24.805Z"
+        },
+        {
+          "id": 5180,
+          "code": "5180",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/maganaanyaa-akaabaabi-yamishathe-yadero-beete-laapaaretemanete-yamiho-qonejo-botaa-kaasapaalete-gelebaache-C6ap5wPZEkdtBZtXF0rGAGh7.html",
+          "url_hash": "533507ce79c2f343a5901c9e6117ac3f8342f1b66700cfde5bc2691c982483dc",
+          "title": "መገናኛ አካባቢ የሚሸጥ የድሮ ቤት ለአፓርትመንት የሚሆ ቆንጆ ቦታ ከአሰፓልት ግልባጭ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:25.221Z"
         }
       ]
     }
