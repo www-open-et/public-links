@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2134,
+      "next_id": 2135,
       "links": [
         {
           "id": 1,
@@ -59020,6 +59020,16 @@
           "title": "Sales Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:27.376Z"
+        },
+        {
+          "id": 2134,
+          "code": "2134",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ZYHcg7NiAU-principal-institutional-banking-officer",
+          "url_hash": "26b4464504b646d2f97e202fb661a0176c128a153cacb79ea0e4f2be2d4dd01c",
+          "title": "Principal, Institutional Banking  Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:27.629Z"
         }
       ]
     }
