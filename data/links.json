@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5569,
+      "next_id": 5570,
       "links": [
         {
           "id": 1,
@@ -93370,6 +93370,16 @@
           "title": "Digital Marketing | Social Media Management",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:59.055Z"
+        },
+        {
+          "id": 5569,
+          "code": "5569",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/sales-and-telemarketing-cvs/mohammed-melese-metekiya-alqLZgq4E5HISbvibnGm4au5.html",
+          "url_hash": "6c1e57417454a4b2c702b8666c36fcb4391c605054bcaa9bc3bec78d763711b4",
+          "title": "Mohammed Melese Metekiya",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:59.455Z"
         }
       ]
     }
