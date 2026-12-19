@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5751,
+      "next_id": 5752,
       "links": [
         {
           "id": 1,
@@ -95190,6 +95190,16 @@
           "title": "+ Three Layers Of Clothes Hanger",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:14.550Z"
+        },
+        {
+          "id": 5751,
+          "code": "5751",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/store-equipments/camry-scale-100-kg-kqYhZl920pk3QCkczPPjNDjB.html",
+          "url_hash": "0f5df7aa4ad03859fe3f4794a5e1d6907815cf4dc04401154282e2ce74ee34cb",
+          "title": "Camry Scale 100 Kg",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:15.008Z"
         }
       ]
     }
