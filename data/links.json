@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6181,
+      "next_id": 6182,
       "links": [
         {
           "id": 1,
@@ -99490,6 +99490,16 @@
           "title": "Gpower Manufacturing",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:23.018Z"
+        },
+        {
+          "id": 6181,
+          "code": "6181",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/power-equipments/welding-250-amp-Bei3aG7KIz3szfBTXnfzIeB.html",
+          "url_hash": "882f353cb967fa3e7607ca1c7bc5f352dcf89c0e70546979fb11ad8cd6925da3",
+          "title": "Welding 250 Amp",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:23.468Z"
         }
       ]
     }
