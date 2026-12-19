@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1128,
+      "next_id": 1129,
       "links": [
         {
           "id": 1,
@@ -48960,6 +48960,16 @@
           "title": "Senior Research and Project Management Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:48.290Z"
+        },
+        {
+          "id": 1128,
+          "code": "1128",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/9IVSSnxsFr-forklift-operator-sebeta",
+          "url_hash": "d7033ae45772b9277c448a742b1e97f6aa0cdedc9b3427328b1f1a3b115e9658",
+          "title": "Forklift Operator (Sebeta)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:48.525Z"
         }
       ]
     }
