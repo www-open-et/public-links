@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7264,
+      "next_id": 7265,
       "links": [
         {
           "id": 1,
@@ -110320,6 +110320,16 @@
           "title": "New C idea CM8500 Plus 256 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:32.706Z"
+        },
+        {
+          "id": 7264,
+          "code": "7264",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/tablets/new-samsung-galaxy-tab-a9-128-gb-silver-qezos7iOQUbNnmzzdVGCoZwP.html",
+          "url_hash": "13d213204a2d3e0568aef1247979f60ef92ef07d326be9f06313a5b815aee6b1",
+          "title": "New Samsung Galaxy Tab A9+ 128 GB Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:33.162Z"
         }
       ]
     }
