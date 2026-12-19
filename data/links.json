@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3585,
+      "next_id": 3586,
       "links": [
         {
           "id": 1,
@@ -73530,6 +73530,16 @@
           "title": "ቀላልና ምቹ የልጆች ማቀፊያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:03.686Z"
+        },
+        {
+          "id": 3585,
+          "code": "3585",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-furniture/baby-bed-imported-s8u9JG2OS1e9tB6TlomSCKp9.html",
+          "url_hash": "00415418f46ac63ef7f2da82eaa8d66eb766cd971cfa5dfeb2bcf927809f0d93",
+          "title": "Baby Bed Imported",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:04.007Z"
         }
       ]
     }
