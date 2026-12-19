@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5600,
+      "next_id": 5601,
       "links": [
         {
           "id": 1,
@@ -93680,6 +93680,16 @@
           "title": "ቴምራ ቸኮሌት በጥቂት ጊዜ ውስጥ ውጤቱን የምታዩበት ተፈጥሯዊ ኃይል!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:11.250Z"
+        },
+        {
+          "id": 5600,
+          "code": "5600",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/sexual-wellness/themra-chekolet-immeYucq7U2GMIAYpZZUeqOl.html",
+          "url_hash": "ef428fc525de77841de49014aba3f8f5cdc1fcf6476891975edefa2c8d4869ff",
+          "title": "Themra Chekolet",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:11.653Z"
         }
       ]
     }
