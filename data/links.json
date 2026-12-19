@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5385,
+      "next_id": 5386,
       "links": [
         {
           "id": 1,
@@ -91530,6 +91530,16 @@
           "title": "Marvis Whitening Mint",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:44.672Z"
+        },
+        {
+          "id": 5385,
+          "code": "5385",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/marvis-whitening-mint-toothpaste-6u3uQhFWC3VH80djQ2qT9o52.html",
+          "url_hash": "eb1e0d7d6d95e5377539bbf83d60d6a0f21d6c75ebc1a398dc2b4dd89e19bf00",
+          "title": "Marvis Whitening Mint Toothpaste",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:45.041Z"
         }
       ]
     }
