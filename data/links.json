@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6335,
+      "next_id": 6336,
       "links": [
         {
           "id": 1,
@@ -101030,6 +101030,16 @@
           "title": "የምርቃት ጋውን ኪራይ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:30.009Z"
+        },
+        {
+          "id": 6335,
+          "code": "6335",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/other-services/yatalayaayu-yabeete-eqaawocene-enaa-yatamaariwoce-mesaa-eqaanaa-kodaabamarekaato-waagaa-rbPnXhKcLe9qE1NbX5BAVXUI.html",
+          "url_hash": "0fa1a599ff7cfaa6d9b5f6201e268e8ca5c8eca87a2093244f0a15920165eb05",
+          "title": "የተለያዩ የቤት እቃዎችን እና የተማሪዎች ምሳ እቃና ኮዳበመርካቶ ዋጋ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:30.414Z"
         }
       ]
     }
