@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6265,
+      "next_id": 6266,
       "links": [
         {
           "id": 1,
@@ -100330,6 +100330,16 @@
           "title": "Melkamu Sper Part",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:59.067Z"
+        },
+        {
+          "id": 6265,
+          "code": "6265",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/melkamu-sper-part-hNE8GAky4Ztm49eTFoOqYoJ.html",
+          "url_hash": "84daa8847a8c1e3f58714a4a66424f4b002589871c1535df72350dd3a4c211c0",
+          "title": "Melkamu Sper Part",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:59.533Z"
         }
       ]
     }
