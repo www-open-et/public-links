@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3623,
+      "next_id": 3624,
       "links": [
         {
           "id": 1,
@@ -73910,6 +73910,16 @@
           "title": "Sprayer And Duster – Powerful Agricultural Spraying Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:15.016Z"
+        },
+        {
+          "id": 3623,
+          "code": "3623",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/1-million-perfume-C8tb32iI6fsvFn99aW8PIXo.html",
+          "url_hash": "dfbeaaa6ba8da03433d33c84e3c9f21bd4b0fa7d6b899623d7e5f0f0d9331be9",
+          "title": "1 Million Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:15.398Z"
         }
       ]
     }
