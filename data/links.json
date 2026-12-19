@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4082,
+      "next_id": 4083,
       "links": [
         {
           "id": 1,
@@ -78500,6 +78500,16 @@
           "title": "Edon Trimer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:35.977Z"
+        },
+        {
+          "id": 4082,
+          "code": "4082",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/garden/electric-lawn-mower-1600-watt-total-8BqXqUAc3v0kesXTxnkGylQQ.html",
+          "url_hash": "9f12d91d8c6cb23a37442fb513753f03d7c7524f7aea8cf7191a73503cbf2f3f",
+          "title": "Electric Lawn Mower 1600 Watt Total",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:36.343Z"
         }
       ]
     }
