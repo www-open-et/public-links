@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4163,
+      "next_id": 4164,
       "links": [
         {
           "id": 1,
@@ -79310,6 +79310,16 @@
           "title": "Hospital, Clinic Nurse or Home Care",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:02.253Z"
+        },
+        {
+          "id": 4163,
+          "code": "4163",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/other-services/makita-chargable-grinder-nN9mg3LwHy8wPSDJ11Nl7RRB.html",
+          "url_hash": "1e5591404d76299d80fa7a69d829ad3083fd1b5269b128822bf7cd969cef0c01",
+          "title": "Makita Chargable Grinder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:02.584Z"
         }
       ]
     }
