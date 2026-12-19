@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6306,
+      "next_id": 6307,
       "links": [
         {
           "id": 1,
@@ -100740,6 +100740,16 @@
           "title": "P9 Headphone",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:16.713Z"
+        },
+        {
+          "id": 6306,
+          "code": "6306",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/headphones/pro-5s-airpod-mJf72aj3xkk4I4ZOldcnZ3SQ.html",
+          "url_hash": "84b446e42c54c55eb45523463e0ae38614d1e633f4df5124143f4a4a9a136c36",
+          "title": "Pro 5s Airpod",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:17.115Z"
         }
       ]
     }
