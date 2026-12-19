@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6491,
+      "next_id": 6492,
       "links": [
         {
           "id": 1,
@@ -102590,6 +102590,16 @@
           "title": "Finder 4 Piece Utility Knife Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:40.346Z"
+        },
+        {
+          "id": 6491,
+          "code": "6491",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/hand-and-power-tools/finder-94-piece-socket-wrench-set-wceQNlsCOzFLdERxO1S7cfjc.html",
+          "url_hash": "9b658ffcb90c5b566b99c1fa051897395cb9f9138f8a97225cabaaf656b813d1",
+          "title": "Finder 94 Piece Socket Wrench Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:40.777Z"
         }
       ]
     }
