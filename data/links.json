@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6127,
+      "next_id": 6128,
       "links": [
         {
           "id": 1,
@@ -98950,6 +98950,16 @@
           "title": "Tools Bag All Tools",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:00.442Z"
+        },
+        {
+          "id": 6127,
+          "code": "6127",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/bath-body/footbath-salt-wR0bnLZVdw3POITsHvlNRp1V.html",
+          "url_hash": "6542bb1c172ffd3db4649c9051620b508c7fe5603f852de74a4c8fae7382b9a5",
+          "title": "Footbath Salt",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:00.851Z"
         }
       ]
     }
