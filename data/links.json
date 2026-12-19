@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7359,
+      "next_id": 7360,
       "links": [
         {
           "id": 1,
@@ -111270,6 +111270,16 @@
           "title": "CPiE and GBV Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:16.493Z"
+        },
+        {
+          "id": 7359,
+          "code": "7359",
+          "business": "yayehutmarket",
+          "url": "https://jobs.plan-international.org/job-invite/55436/",
+          "url_hash": "e12c097d96318c94e59c835ad2514ca167944c2767b118ebcb96d9b510bb8de0",
+          "title": "Pump Test Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:16.930Z"
         }
       ]
     }
