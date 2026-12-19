@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4357,
+      "next_id": 4358,
       "links": [
         {
           "id": 1,
@@ -81250,6 +81250,16 @@
           "title": "Electric Breast Pump Rechargeable Hands Free Milk Extractor የጡት ፓምፕ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:14.438Z"
+        },
+        {
+          "id": 4357,
+          "code": "4357",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/babies-and-kids-accessories/intex-kids-pool-aq9bACPoLCwVQZFQlN6ojJDv.html",
+          "url_hash": "ae400dba4a6f1c70427e2d5d50742378fa2d29db558696f43bc1950a095e86d2",
+          "title": "Intex Kids Pool",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:14.733Z"
         }
       ]
     }
