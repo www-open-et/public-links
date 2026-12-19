@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5294,
+      "next_id": 5295,
       "links": [
         {
           "id": 1,
@@ -90620,6 +90620,16 @@
           "title": "New Samsung Galaxy S22 Ultra 128 GB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:08.958Z"
+        },
+        {
+          "id": 5294,
+          "code": "5294",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/new-samsung-galaxy-s22-ultra-256-gb-gray-BCru1YzX2icX62HBpxaZwJzs.html",
+          "url_hash": "ca9966edeb182d007ca9446b93bb6ba0aaa544140e3de76949ecdfd54244a36e",
+          "title": "New Samsung Galaxy S22 Ultra 256 GB Gray",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:09.269Z"
         }
       ]
     }
