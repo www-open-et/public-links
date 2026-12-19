@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4173,
+      "next_id": 4174,
       "links": [
         {
           "id": 1,
@@ -79410,6 +79410,16 @@
           "title": "ፎቶ ያብ ለልደት ለተለያዮ ፕሮግራሞች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:05.418Z"
+        },
+        {
+          "id": 4173,
+          "code": "4173",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/photography-and-video-services/photography-photo-editing-video-making-18k0GfZKpMO7KHiH7KfOgwG4.html",
+          "url_hash": "ef2b373bcca88e315f6ac9267542b6cd50fbe2aa6ec806f6f4c318a706618b38",
+          "title": "Photography,Photo Editing,Video Making",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:05.728Z"
         }
       ]
     }
