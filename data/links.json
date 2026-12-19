@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3581,
+      "next_id": 3582,
       "links": [
         {
           "id": 1,
@@ -73490,6 +73490,16 @@
           "title": "Masmes Papes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:02.593Z"
+        },
+        {
+          "id": 3581,
+          "code": "3581",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/childrens-clothing/newborn-baby-cxlkJD3fhmC4F6PWYvbGOhAs.html",
+          "url_hash": "aa57d90a636ff1a195d247c07dd0c3f737c6f028fa6483f9b85d01322c7209db",
+          "title": "Newborn Baby",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:02.855Z"
         }
       ]
     }
