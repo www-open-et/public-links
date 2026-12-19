@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7129,
+      "next_id": 7130,
       "links": [
         {
           "id": 1,
@@ -108970,6 +108970,16 @@
           "title": "Medical Suction Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:31.256Z"
+        },
+        {
+          "id": 7129,
+          "code": "7129",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/medical-equipment/oxygen-concentrator-3O2kERQTvXf0uIepZopNyFSd.html",
+          "url_hash": "9c5d3d6c7961cce683390fecf11326ea1568f055051c9a75f7490c82c246924a",
+          "title": "Oxygen Concentrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:31.704Z"
         }
       ]
     }
