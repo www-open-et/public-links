@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4596,
+      "next_id": 4597,
       "links": [
         {
           "id": 1,
@@ -83640,6 +83640,16 @@
           "title": "BABY SWADDLING BLANKETS With Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:36.888Z"
+        },
+        {
+          "id": 4596,
+          "code": "4596",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-clothing/babyboys-pant-coat-and-tshirt-set-3pc-zRLww0mxsdy4DmbpMR9eGVry.html",
+          "url_hash": "fd17e77fb1a1476baf7874fb84311098b996334fdffbdf39deb8475e67333351",
+          "title": "Babyboys Pant,Coat and Tshirt Set (3pc)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:37.256Z"
         }
       ]
     }
