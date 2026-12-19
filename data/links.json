@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6608,
+      "next_id": 6609,
       "links": [
         {
           "id": 1,
@@ -103760,6 +103760,16 @@
           "title": "Byd E2 Rental",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:31.642Z"
+        },
+        {
+          "id": 6608,
+          "code": "6608",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/rental-services/bz4x-for-rent-3m0VNNreDjF9vb8N1OA5CPCI.html",
+          "url_hash": "1a76fefa92cbd0814dbecb7386c413e4389e8b1fe3df6ca152ed8dfcb24ae5ff",
+          "title": "Bz4x for Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:32.054Z"
         }
       ]
     }
