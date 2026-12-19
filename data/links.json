@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1934,
+      "next_id": 1935,
       "links": [
         {
           "id": 1,
@@ -57020,6 +57020,16 @@
           "title": "Senior Welder",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:42.115Z"
+        },
+        {
+          "id": 1934,
+          "code": "1934",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UgTWJuzZPx-mechanical-engineer",
+          "url_hash": "f191f888ed626ffdeca6e3994e1221060997ca19fda816ec2081e27a40e3addf",
+          "title": "Mechanical Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:42.346Z"
         }
       ]
     }
