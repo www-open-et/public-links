@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5415,
+      "next_id": 5416,
       "links": [
         {
           "id": 1,
@@ -91830,6 +91830,16 @@
           "title": "Insurance Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:56.409Z"
+        },
+        {
+          "id": 5415,
+          "code": "5415",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/other-services/interior-design-uSabrWgyZQF38JORR0U5ACN1.html",
+          "url_hash": "58af42c6e6fd89700ec995b7ebd3b87891cb495969f3295c4464f13761464b0c",
+          "title": "Interior Design",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:56.768Z"
         }
       ]
     }
