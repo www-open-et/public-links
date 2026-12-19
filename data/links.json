@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6873,
+      "next_id": 6874,
       "links": [
         {
           "id": 1,
@@ -106410,6 +106410,16 @@
           "title": "Mamas Papas 3-Piece Premium Quality",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:38.632Z"
+        },
+        {
+          "id": 6873,
+          "code": "6873",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-clothing/mickey-mouse-sweatshirt-k2tuREDC85OpjfWDqhdpYJkM.html",
+          "url_hash": "30e2e286184af4379b2b7c456f453bdd467e709dde48567f32ba94bf93cd6808",
+          "title": "Mickey Mouse Sweatshirt",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:39.037Z"
         }
       ]
     }
