@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5087,
+      "next_id": 5088,
       "links": [
         {
           "id": 1,
@@ -88550,6 +88550,16 @@
           "title": "3bdrm Apartment in Bole Bolbula Nova for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:43.335Z"
+        },
+        {
+          "id": 5087,
+          "code": "5087",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/3bdrm-apartment-in-bole-for-sale-33vAEENnuv866r3rOZWWMKHk.html",
+          "url_hash": "f839b837edcd7ea4bb53710982a43de0ea16bd6b7df411914a2599a539eabf0a",
+          "title": "3bdrm Apartment in Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:44.065Z"
         }
       ]
     }
