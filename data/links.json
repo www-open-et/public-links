@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6935,
+      "next_id": 6936,
       "links": [
         {
           "id": 1,
@@ -107030,6 +107030,16 @@
           "title": "Electric Charcoal Burner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:06.815Z"
+        },
+        {
+          "id": 6935,
+          "code": "6935",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/electronic-mosquito-coil-liquid-killer-8ilFDXCDN5CmiSd0kKL53z3T.html",
+          "url_hash": "2e1da3d2b8952c98b84568074a08d625a468b3a5ee5ab00959b2196786b13023",
+          "title": "Electronic Mosquito Coil Liquid Killer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:07.231Z"
         }
       ]
     }
