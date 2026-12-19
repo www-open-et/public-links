@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5362,
+      "next_id": 5363,
       "links": [
         {
           "id": 1,
@@ -91300,6 +91300,16 @@
           "title": "4 Soft Bristles Brush Heads Sonic Electric Toothbrush",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:35.578Z"
+        },
+        {
+          "id": 5362,
+          "code": "5362",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/4in1-teeth-cleaner-flosser-wrt9bbakAYye3Y7EwHHcC6Yl.html",
+          "url_hash": "ed1ac6bb9737d32af93e9c8d1719d29fa668458adc4df003737ac189501646bd",
+          "title": ".4in1 Teeth Cleaner Flosser.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:36.040Z"
         }
       ]
     }
