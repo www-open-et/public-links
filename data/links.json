@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 516,
+      "next_id": 517,
       "links": [
         {
           "id": 1,
@@ -42840,6 +42840,16 @@
           "title": "Junior Sales Representative (Traditional Trade & Modern Trade)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:55.916Z"
+        },
+        {
+          "id": 516,
+          "code": "0516",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/junior-software-developer-0584dd26",
+          "url_hash": "739b703a11638bd6b69850d494827c67eb25241e5f28c11929df97302799e620",
+          "title": "Junior Software Developer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:56.070Z"
         }
       ]
     }
