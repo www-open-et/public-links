@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4187,
+      "next_id": 4188,
       "links": [
         {
           "id": 1,
@@ -79550,6 +79550,16 @@
           "title": "300l Air Compressors",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:09.820Z"
+        },
+        {
+          "id": 4187,
+          "code": "4187",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/power-equipments/concrit-mixer-350liter-5xuRT8E8mdVfAzNfY2ZTGbe1.html",
+          "url_hash": "fbb6d6a762a947726827fa6aa0b57d757efe79b77778ca5fc77429aacc1b8230",
+          "title": "Concrit Mixer 350liter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:10.129Z"
         }
       ]
     }
