@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 28,
+      "next_id": 29,
       "links": [
         {
           "id": 1,
@@ -37960,6 +37960,16 @@
           "title": "Clinical Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:35.927Z"
+        },
+        {
+          "id": 28,
+          "code": "0028",
+          "business": "yayehutmarket",
+          "url": "https://ahaduacademy.com/course_page_visitor/project-management-foundation-an-organizational-perspective/",
+          "url_hash": "2e513672429cfcead84439fb11a09829981edfe278db6bb6a6ba62ac5c9cba7b",
+          "title": "Haramaya University Project Management Foundation Online Short Course",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:36.066Z"
         }
       ]
     }
