@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6311,
+      "next_id": 6312,
       "links": [
         {
           "id": 1,
@@ -100790,6 +100790,16 @@
           "title": "Yaho Flower $Gift$Birthday $Gift",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:19.087Z"
+        },
+        {
+          "id": 6311,
+          "code": "6311",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/jewellery-and-watches/yaho-watch-and-chocolate-gift-package-uvRsAaJGuXUPPybyCRL0x3ta.html",
+          "url_hash": "77d13b0bad46d831f06a7de192c9e35d8f01a93365f8c9132e559c84ffe930bc",
+          "title": "Yaho Watch and Chocolate Gift Package",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:19.511Z"
         }
       ]
     }
