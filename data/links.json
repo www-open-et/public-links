@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7354,
+      "next_id": 7355,
       "links": [
         {
           "id": 1,
@@ -111220,6 +111220,16 @@
           "title": "Education in Emergency Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:14.174Z"
+        },
+        {
+          "id": 7354,
+          "code": "7354",
+          "business": "yayehutmarket",
+          "url": "https://jobs.plan-international.org/job-invite/55265/",
+          "url_hash": "a58a83307a21c43bbe3faeb27b59cef63f29efd64f002f196bc85c5e6c5378b1",
+          "title": "WASH Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:14.648Z"
         }
       ]
     }
