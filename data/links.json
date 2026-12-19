@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 26,
+      "next_id": 27,
       "links": [
         {
           "id": 1,
@@ -37940,6 +37940,16 @@
           "title": "Retail Sales Territory Manager at TotalEnergies Marketing Ethiopia S.C",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:35.647Z"
+        },
+        {
+          "id": 26,
+          "code": "0026",
+          "business": "yayehutmarket",
+          "url": "https://a.peoplehum.com/hh34h",
+          "url_hash": "cf577af80ddb7d6b308d35ca7d8f4c7ec9b9325a29219b02564e64f3a61448b1",
+          "title": "Clinical Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:35.786Z"
         }
       ]
     }
