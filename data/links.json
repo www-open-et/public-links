@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5448,
+      "next_id": 5449,
       "links": [
         {
           "id": 1,
@@ -92160,6 +92160,16 @@
           "title": "የስጦታ መስጫ ቦክሶች (Gift Box)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:09.196Z"
+        },
+        {
+          "id": 5448,
+          "code": "5448",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/personal-mobility/26-inch-bicycle-creeper-qe9eicexUXN59I90o8evNVGL.html",
+          "url_hash": "67caada9267b9a0fd73e765357740c0fe13d6f619289942a49fa091097745eec",
+          "title": "26 Inch Bicycle Creeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:09.565Z"
         }
       ]
     }
