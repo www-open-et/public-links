@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5251,
+      "next_id": 5252,
       "links": [
         {
           "id": 1,
@@ -90190,6 +90190,16 @@
           "title": "Keto Granola",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:51.998Z"
+        },
+        {
+          "id": 5251,
+          "code": "5251",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/meals-and-drinks/kirkland-granola-bars-soft-chewy-64-pieces-imported-from-canada-eQO73mdpPb1HF7CrUo5HHXvu.html",
+          "url_hash": "620bf33de4a4ce07c79d82010f907ebbe0f0d0662c8a0623cfced2710449bf65",
+          "title": "Kirkland Granola Bars | Soft Chewy | 64 Pieces | Imported From Canada",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:52.354Z"
         }
       ]
     }
