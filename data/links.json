@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4090,
+      "next_id": 4091,
       "links": [
         {
           "id": 1,
@@ -78580,6 +78580,16 @@
           "title": "Spray Gun 80m",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:38.625Z"
+        },
+        {
+          "id": 4090,
+          "code": "4090",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/garden/trimmer-brush-cutter-xijM2IovdYUalCD5AdMw2s4X.html",
+          "url_hash": "5ac8619f1f2c6f2315f44ca5c7ff416090481b4607cefea9eb6b18834e79a480",
+          "title": "Trimmer Brush Cutter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:38.931Z"
         }
       ]
     }
