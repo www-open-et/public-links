@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4861,
+      "next_id": 4862,
       "links": [
         {
           "id": 1,
@@ -86290,6 +86290,16 @@
           "title": "9 Pm Afnan Rebel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:13.428Z"
+        },
+        {
+          "id": 4861,
+          "code": "4861",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/fragrance/asad-bourbon-and-yara-e00WOPcGhp9yAvTAXs6CvIL.html",
+          "url_hash": "e6c2e26176032eb8c536d725ccaaee1621335162474c6efd3c730c9b5508523d",
+          "title": "Asad Bourbon and Yara",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:13.808Z"
         }
       ]
     }
