@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6610,
+      "next_id": 6611,
       "links": [
         {
           "id": 1,
@@ -103780,6 +103780,16 @@
           "title": "Hilux Revo for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:32.467Z"
+        },
+        {
+          "id": 6610,
+          "code": "6610",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/rental-services/jetour-for-rent-mBawJ3btnN9nwj5ITyXcKZl6.html",
+          "url_hash": "765caef301891abf480fcb6010b9a05107d17c08b7f9675e55c07c7f096a390b",
+          "title": "Jetour For Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:32.872Z"
         }
       ]
     }
