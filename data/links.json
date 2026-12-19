@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5358,
+      "next_id": 5359,
       "links": [
         {
           "id": 1,
@@ -91260,6 +91260,16 @@
           "title": "የንግድ ሱቅ ሽያጭ በቦሌ መድሃኒያለም 16.8 ካሬ ጀምሮ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:34.031Z"
+        },
+        {
+          "id": 5358,
+          "code": "5358",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/10pcs-top-quality-tooth-brush-guard-8nNFvPBGx2AotNpQOaiTOeux.html",
+          "url_hash": "92b56ba61a0aee9a81a1e2e07977ff0eafd9357699f4e818969b6db3f8a903b9",
+          "title": "10pcs Top Quality Tooth Brush Guard",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:34.400Z"
         }
       ]
     }
