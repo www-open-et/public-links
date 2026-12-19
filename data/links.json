@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2154,
+      "next_id": 2155,
       "links": [
         {
           "id": 1,
@@ -59220,6 +59220,16 @@
           "title": "Hardware Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:35.396Z"
+        },
+        {
+          "id": 2154,
+          "code": "2154",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/a1zMX6DnRO-foreign-affairs-assistant",
+          "url_hash": "e17efa76aba561394da1afa3d202bb12972e3593a1895b3e914ba03cdc17f5fe",
+          "title": "Foreign Affairs Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:35.676Z"
         }
       ]
     }
