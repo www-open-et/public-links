@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2542,
+      "next_id": 2543,
       "links": [
         {
           "id": 1,
@@ -63100,6 +63100,16 @@
           "title": "Office Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:09.385Z"
+        },
+        {
+          "id": 2542,
+          "code": "2542",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/jC3f0XLGMy-dos-tb-lon-iii-procurement-officer",
+          "url_hash": "5561f948c509ee80a9b11b6706180de15ebd30a20b83a9e6c544382acd0df580",
+          "title": "DOS TB LON III - Procurement Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:09.629Z"
         }
       ]
     }
