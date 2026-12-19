@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6867,
+      "next_id": 6868,
       "links": [
         {
           "id": 1,
@@ -106350,6 +106350,16 @@
           "title": "2-Piece Baby Outfit Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:35.999Z"
+        },
+        {
+          "id": 6867,
+          "code": "6867",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-clothing/3-in-1-d-tshirt-yBbUtJkNf3gloQhtFey96Uk5.html",
+          "url_hash": "0189ffea14615c9aad748c18266818609662829187d1e7e771078bc49f5e511f",
+          "title": "3 in 1 D-Tshirt",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:36.386Z"
         }
       ]
     }
