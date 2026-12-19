@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3344,
+      "next_id": 3345,
       "links": [
         {
           "id": 1,
@@ -71120,6 +71120,16 @@
           "title": "Best Paint Industry General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:53.951Z"
+        },
+        {
+          "id": 3344,
+          "code": "3344",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/HyxBouZdN6aB4cV18",
+          "url_hash": "3903c2ba1aa15f84d81255967b8ac232ad2666987f028417e2c910603939ba19",
+          "title": "Cashier (Maternity Cover)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:54.166Z"
         }
       ]
     }
