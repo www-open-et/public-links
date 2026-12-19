@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5535,
+      "next_id": 5536,
       "links": [
         {
           "id": 1,
@@ -93030,6 +93030,16 @@
           "title": "የሚከራይ Hyundai Creta መኪኖች አሉን!, ይደውሉልን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:45.273Z"
+        },
+        {
+          "id": 5535,
+          "code": "5535",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/rental-services/yamikaraaye-van-hyundai-starex-makinoce-alune-s53JKKRWwjwIjAVO6MsTVJqp.html",
+          "url_hash": "b01144c7dffd241ffec47ce5391e1f2eb06acf6f8b9d730159f678026661fa25",
+          "title": "የሚከራይ Van Hyundai Starex መኪኖች አሉን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:45.695Z"
         }
       ]
     }
