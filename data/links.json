@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3694,
+      "next_id": 3695,
       "links": [
         {
           "id": 1,
@@ -74620,6 +74620,16 @@
           "title": "3 In 1breakfast Maker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:37.728Z"
+        },
+        {
+          "id": 3694,
+          "code": "3694",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-appliances/alpha-oven-60-60-stainless-still-oQyC48hbUZWpiEROXw1nJEFa.html",
+          "url_hash": "680695677c459204a8acb4bf37e5414d493f2389c07c171ab7e4f38350dd5530",
+          "title": "Alpha Oven 60/60 Stainless Still",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:38.004Z"
         }
       ]
     }
