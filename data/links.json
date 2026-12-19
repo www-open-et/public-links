@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7220,
+      "next_id": 7221,
       "links": [
         {
           "id": 1,
@@ -109880,6 +109880,16 @@
           "title": "Rocklander Safety Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:12.383Z"
+        },
+        {
+          "id": 7220,
+          "code": "7220",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/shoes/saamebaa-yaseetoce-chaamaa-BYyMXoerLyC6weRAVnwGGdMq.html",
+          "url_hash": "768a5791bbd3b05ffc32134360e025da2482c482a5ee2270cebaa3650837b8d4",
+          "title": "ሳምባ የሴቶች ጫማ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:12.831Z"
         }
       ]
     }
