@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6393,
+      "next_id": 6394,
       "links": [
         {
           "id": 1,
@@ -101610,6 +101610,16 @@
           "title": "Yaho Women's Gift Packages",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:56.235Z"
+        },
+        {
+          "id": 6393,
+          "code": "6393",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/mekelle/computing-and-it-cvs/network-administrator-BauS7YAndjEpuAPCMR1yb47E.html",
+          "url_hash": "cb50b2e733bb9b2bf460bd252e79dec8b77e1800c8a20046cc224576c4fbcc20",
+          "title": "Network Administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:56.647Z"
         }
       ]
     }
