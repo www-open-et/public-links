@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6329,
+      "next_id": 6330,
       "links": [
         {
           "id": 1,
@@ -100970,6 +100970,16 @@
           "title": "Apple iPhone 15 Pro 128 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:27.207Z"
+        },
+        {
+          "id": 6329,
+          "code": "6329",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/musical-instruments/harmonicas-5E4LGM2mk7taPBwhvjruPAJ4.html",
+          "url_hash": "e26eb002531b31c59bdc3260b0fd9621c577cdb478fa362555152389299bcccf",
+          "title": "Harmonicas",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:27.640Z"
         }
       ]
     }
