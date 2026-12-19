@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2507,
+      "next_id": 2508,
       "links": [
         {
           "id": 1,
@@ -62750,6 +62750,16 @@
           "title": "Coffee Export Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:00.900Z"
+        },
+        {
+          "id": 2507,
+          "code": "2507",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/iXlv42TgDA-junior-accountant",
+          "url_hash": "448063ee30959111a0df57097c7d5086b0f271619d5a61db36cad42cbdbc3e1b",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:01.115Z"
         }
       ]
     }
