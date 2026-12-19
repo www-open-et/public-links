@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6261,
+      "next_id": 6262,
       "links": [
         {
           "id": 1,
@@ -100290,6 +100290,16 @@
           "title": "Jetour Dashing Front Head Light (የፊት ማብራት )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:57.495Z"
+        },
+        {
+          "id": 6261,
+          "code": "6261",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/jetour-x70-suspension-amorezaatare-cpkVFqEmwJERTKk1fBIPMpuk.html",
+          "url_hash": "55a02fc2fdf459d39a426e0085d5bc62e8294e412ec0ceaa903bb1c2bc28def0",
+          "title": "Jetour X70+ Suspension (አሞርዛተር )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:57.887Z"
         }
       ]
     }
