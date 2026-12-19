@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1502,
+      "next_id": 1503,
       "links": [
         {
           "id": 1,
@@ -52700,6 +52700,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:05.483Z"
+        },
+        {
+          "id": 1502,
+          "code": "1502",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/J2AaDOL1Ad-junior-mechanic",
+          "url_hash": "c4beb645cbe0330f2ef99e9e83e65a17e6fa41116446f08e2974ac436f75a01c",
+          "title": "Junior mechanic",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:05.938Z"
         }
       ]
     }
