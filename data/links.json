@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1033,
+      "next_id": 1034,
       "links": [
         {
           "id": 1,
@@ -48010,6 +48010,16 @@
           "title": "Auto Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:29.862Z"
+        },
+        {
+          "id": 1033,
+          "code": "1033",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/7M1sMovvRc-child-protection-and-violence-against-women-and-girls-officer",
+          "url_hash": "4edfdef6ea20ae58d12bab0343a36e202f14de20cebc0b0bbb352acb85526235",
+          "title": "Child Protection and Violence Against Women and Girls Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:30.037Z"
         }
       ]
     }
