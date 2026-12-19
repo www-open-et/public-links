@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2756,
+      "next_id": 2757,
       "links": [
         {
           "id": 1,
@@ -65240,6 +65240,16 @@
           "title": "Construction Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:03.037Z"
+        },
+        {
+          "id": 2756,
+          "code": "2756",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/o3y1ui3yr6-deputy-school-principal-kindergarten-primary-secondary",
+          "url_hash": "b8f05345c80be2cfb125c4267a273cc7f31aeaf0f20e8fde0e48cfffe71964ae",
+          "title": "Deputy School Principal [Kindergarten, Primary, Secondary]",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:03.268Z"
         }
       ]
     }
