@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1677,
+      "next_id": 1678,
       "links": [
         {
           "id": 1,
@@ -54450,6 +54450,16 @@
           "title": "VAWG Response Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:46.306Z"
+        },
+        {
+          "id": 1677,
+          "code": "1677",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/NfkhFW8bGo-invitation-to-bid-itb-supply-and-delivery-of-android-tablet-computers",
+          "url_hash": "4e63c7662d55c86f0c844173adf66d21a34272ea71630b4ab85770405cfb247c",
+          "title": "INVITATION TO BID (ITB) SUPPLY AND DELIVERY OF ANDROID TABLET COMPUTERS",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:46.527Z"
         }
       ]
     }
