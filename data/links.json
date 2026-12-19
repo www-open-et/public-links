@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5393,
+      "next_id": 5394,
       "links": [
         {
           "id": 1,
@@ -91610,6 +91610,16 @@
           "title": "Marvis የበለዘ ጥርስ ማንጫ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:47.908Z"
+        },
+        {
+          "id": 5393,
+          "code": "5393",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/oral-b-floss-pick-ChPwXJrwKbzzc1WQFqd9gepk.html",
+          "url_hash": "27a321e6d67c440021af3bc3facb07cb0c27c42a7c522c31c4040d258d4f5660",
+          "title": "Oral B Floss Pick",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:48.262Z"
         }
       ]
     }
