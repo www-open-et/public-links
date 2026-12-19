@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6220,
+      "next_id": 6221,
       "links": [
         {
           "id": 1,
@@ -99880,6 +99880,16 @@
           "title": "Ray-ban 1 Meta",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:39.916Z"
+        },
+        {
+          "id": 6220,
+          "code": "6220",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/accessories/shoe-protector-black-wQR7L32iVA4t0guJG6LOqMwC.html",
+          "url_hash": "4787e8c2aa043e966fd757b2d33e0efaf31764a18b792a729ed17b8bc62da5c3",
+          "title": "Shoe Protector Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:40.256Z"
         }
       ]
     }
