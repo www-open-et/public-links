@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3658,
+      "next_id": 3659,
       "links": [
         {
           "id": 1,
@@ -74260,6 +74260,16 @@
           "title": "Headphones",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:26.357Z"
+        },
+        {
+          "id": 3658,
+          "code": "3658",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/headphones/lenovo-thinkplus-xt80-tws-bluetooth-earbuds-3sXxddS5sEm9uPCIWm4kfR4b.html",
+          "url_hash": "686800a10d0a0e68de0ab5ce12f2589743421af78b9090e79d81894e5ca7a3ca",
+          "title": "Lenovo Thinkplus Xt80 TWS Bluetooth Earbuds ‎",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:26.664Z"
         }
       ]
     }
