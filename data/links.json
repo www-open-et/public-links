@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1403,
+      "next_id": 1404,
       "links": [
         {
           "id": 1,
@@ -51710,6 +51710,16 @@
           "title": "INVITATION TO BID  PROCUREMENT OF AUDIT SERVICES FOR BRIDGE+, LIWAY II & Horti Life-Green Growth PRO",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:43.437Z"
+        },
+        {
+          "id": 1403,
+          "code": "1403",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/GgjpmkLl1L-ground-support-equipment-gse-operator",
+          "url_hash": "7a9d0d1ed9247a1ae2de8333ca482868aeaa7160f79ec13b4cee34cea354c440",
+          "title": "Ground Support Equipment (GSE) Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:43.660Z"
         }
       ]
     }
