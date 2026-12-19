@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2193,
+      "next_id": 2194,
       "links": [
         {
           "id": 1,
@@ -59610,6 +59610,16 @@
           "title": "Store Person",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:44.658Z"
+        },
+        {
+          "id": 2193,
+          "code": "2193",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/b7PXg88SQa-human-resources-officer",
+          "url_hash": "c9bfa719650fa57e865fba89b8ef1b7d961fc838759a40cd738eb64f8f237cf7",
+          "title": "Human Resources Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:44.877Z"
         }
       ]
     }
