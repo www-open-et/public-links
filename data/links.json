@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6874,
+      "next_id": 6875,
       "links": [
         {
           "id": 1,
@@ -106420,6 +106420,16 @@
           "title": "Mickey Mouse Sweatshirt",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:39.037Z"
+        },
+        {
+          "id": 6874,
+          "code": "6874",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-clothing/premium-safe-cute-baby-knee-pads-for-crawli-rjaYEUGwLv5s5Hd0WaUktktw.html",
+          "url_hash": "cd77f93abc4957a6ffe7cf1f872f81471abde73ad53f339109b3f1def795218c",
+          "title": "Premium Safe Cute Baby Knee Pads for Crawli",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:39.448Z"
         }
       ]
     }
