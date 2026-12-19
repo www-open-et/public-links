@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6435,
+      "next_id": 6436,
       "links": [
         {
           "id": 1,
@@ -102030,6 +102030,16 @@
           "title": "New Arcfox T1 2025 Pink",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:15.530Z"
+        },
+        {
+          "id": 6435,
+          "code": "6435",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/cars/new-lynk-co-z10-2024-gray-disLRpKbnbs7uCGWFFNPAsK4.html",
+          "url_hash": "8eb30e8184ccf9be0873796ef3b12becd96eb99cb4723a3350f2c9ecdc620f29",
+          "title": "New Lynk & Co Z10 2024 Gray",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:16.035Z"
         }
       ]
     }
