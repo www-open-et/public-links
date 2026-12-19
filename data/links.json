@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6106,
+      "next_id": 6107,
       "links": [
         {
           "id": 1,
@@ -98740,6 +98740,16 @@
           "title": "Personal Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:51.333Z"
+        },
+        {
+          "id": 6106,
+          "code": "6106",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/part-time-and-weekend-cvs/sales-product-and-promotion-Bd9KpCEpBTn3HX8CG1y6pU0J.html",
+          "url_hash": "c2325b4def138dfab26896bec603571ee277190197631560792abdd773a28abd",
+          "title": "Sales Product and Promotion",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:51.783Z"
         }
       ]
     }
