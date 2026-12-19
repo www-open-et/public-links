@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1749,
+      "next_id": 1750,
       "links": [
         {
           "id": 1,
@@ -55170,6 +55170,16 @@
           "title": "REQUEST FOR EXPRESSIONS OF INTEREST Digital Working-Capital Lending for Sunflower Smallholder Farmer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:01.632Z"
+        },
+        {
+          "id": 1749,
+          "code": "1749",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/PVqdwaGNh3-project-cashier-kebribeyah",
+          "url_hash": "17fa8ad914109115eede36b78c43ea7f85124c0484281ffc6199dc0cff3e8f04",
+          "title": "Project Cashier (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:01.878Z"
         }
       ]
     }
