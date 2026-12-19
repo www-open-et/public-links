@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3075,
+      "next_id": 3076,
       "links": [
         {
           "id": 1,
@@ -68430,6 +68430,16 @@
           "title": "Sales Officers",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:31.201Z"
+        },
+        {
+          "id": 3075,
+          "code": "3075",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vh9Xl1KlVi-senior-auditor",
+          "url_hash": "b609dafdb4d597d165e6127d5f1f8fd84d0166f3dc9f06333f0dcc5d7f6c9545",
+          "title": "Senior Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:31.449Z"
         }
       ]
     }
