@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 921,
+      "next_id": 922,
       "links": [
         {
           "id": 1,
@@ -46890,6 +46890,16 @@
           "title": "Senior Health & Nutrition Officer - (For Two months)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:08.855Z"
+        },
+        {
+          "id": 921,
+          "code": "0921",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4h9X89xoKi-planning-and-monitoring-expert",
+          "url_hash": "1ece34e764b60efc6ffef0c276f9ccbaa2d8f0d3fc2c692b1657bc3a734feeda",
+          "title": "Planning and Monitoring Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:09.038Z"
         }
       ]
     }
