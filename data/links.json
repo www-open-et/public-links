@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 587,
+      "next_id": 588,
       "links": [
         {
           "id": 1,
@@ -43550,6 +43550,16 @@
           "title": "Political/Labor Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:08.127Z"
+        },
+        {
+          "id": 587,
+          "code": "0587",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/praxis-international-13-job-vacancies-december-2026-dddfc3ab",
+          "url_hash": "da88c129bcd5ea245f931a0ca3d32f88f9203520a56bc14e8273b2263c6607d5",
+          "title": "Praxis International – 13 Job Vacancies | December 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:08.312Z"
         }
       ]
     }
