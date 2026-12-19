@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3817,
+      "next_id": 3818,
       "links": [
         {
           "id": 1,
@@ -75850,6 +75850,16 @@
           "title": "Addis Brother Impulse Sealer (የፕላስቲክ ማሸጊያ ማሽን) - Pcs200",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:14.467Z"
+        },
+        {
+          "id": 3817,
+          "code": "3817",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/store-equipments/elegance-display-refrigerator-1bmWsYcerJTolRcvfwnZJzsU.html",
+          "url_hash": "109fab3ddc5fc5e99a8f642784811a101e41d2c1e22dfa9aad447ed30d0531dd",
+          "title": "Elegance Display Refrigerator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:14.788Z"
         }
       ]
     }
