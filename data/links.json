@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7189,
+      "next_id": 7190,
       "links": [
         {
           "id": 1,
@@ -109570,6 +109570,16 @@
           "title": "Solar Pump Inverter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:58.816Z"
+        },
+        {
+          "id": 7189,
+          "code": "7189",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/prams-and-strollers/comfortable-4-in-1-premium-adjustable-ergonomic-baby-carrier-rIVKcxM2bn79dBZhHz1K9aYF.html",
+          "url_hash": "319ba418ca0e90417739c5911e3e07ef818baa065885fa39e1afe7a753fcfcf1",
+          "title": "Comfortable 4-in-1 Premium Adjustable Ergonomic Baby Carrier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:59.189Z"
         }
       ]
     }
