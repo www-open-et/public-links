@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3376,
+      "next_id": 3377,
       "links": [
         {
           "id": 1,
@@ -71440,6 +71440,16 @@
           "title": "WASH Program Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:02.990Z"
+        },
+        {
+          "id": 3376,
+          "code": "3376",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/Ua3oTvt1SkzR975t5",
+          "url_hash": "a7ea5fd9ce7194a271e20190e81c06a0ad2e8843d8b53b38b5457b4ab9794079",
+          "title": "FDRE MESOB Service Job Vacancy 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:03.258Z"
         }
       ]
     }
