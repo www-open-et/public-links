@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5081,
+      "next_id": 5082,
       "links": [
         {
           "id": 1,
@@ -88490,6 +88490,16 @@
           "title": "1bdrm Condo in Bulbula, Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:38.997Z"
+        },
+        {
+          "id": 5081,
+          "code": "5081",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/2bdrm-apartment-in-figaa-nohe-rileseteete-bole-for-sale-la3CGndRaeZrrOVLSY8RzXrA.html",
+          "url_hash": "86b84cf83eb93ffd58ae2d36924a0bc0c01a3ec9710d85dbc1d86ef233706cdb",
+          "title": "2bdrm Apartment in ፊጋ ኖህ ሪልስቴት, Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:39.680Z"
         }
       ]
     }
