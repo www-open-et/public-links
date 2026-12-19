@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6777,
+      "next_id": 6778,
       "links": [
         {
           "id": 1,
@@ -105450,6 +105450,16 @@
           "title": "Aesthetic Cube",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:55.598Z"
+        },
+        {
+          "id": 6777,
+          "code": "6777",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/books-and-games/chess-22cm-wooden-3-in-1-XN8VuHnQCfLcXR2dPD3wqbP.html",
+          "url_hash": "cffe97b9b4d9f68b26a5eb29fae505e35bc5661925d109168fea253dcac20eea",
+          "title": "Chess 22cm Wooden 3 in 1",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:56.135Z"
         }
       ]
     }
