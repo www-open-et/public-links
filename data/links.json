@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1911,
+      "next_id": 1912,
       "links": [
         {
           "id": 1,
@@ -56790,6 +56790,16 @@
           "title": "Call for Consultancy Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:37.005Z"
+        },
+        {
+          "id": 1911,
+          "code": "1911",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/U6WQhBj45O-data-clerk-receptionist",
+          "url_hash": "6b7aaf6f9fd40822e746704177d8a350d13d3a672b39c299fee957712bb47180",
+          "title": "Data Clerk & Receptionist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:37.209Z"
         }
       ]
     }
