@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5259,
+      "next_id": 5260,
       "links": [
         {
           "id": 1,
@@ -90270,6 +90270,16 @@
           "title": "TWIX 2 Pieces Checolate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:55.182Z"
+        },
+        {
+          "id": 5259,
+          "code": "5259",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/meals-and-drinks/yemeni-honey-free-delivery-included-AYjh4KgotsgzZoLLerikELh.html",
+          "url_hash": "19aa3385c211a786dc00b062c130595522aa55786c66da9a47341ce8f0b76b6b",
+          "title": "Yemeni Honey Free Delivery Included",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:55.538Z"
         }
       ]
     }
