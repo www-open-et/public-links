@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4421,
+      "next_id": 4422,
       "links": [
         {
           "id": 1,
@@ -81890,6 +81890,16 @@
           "title": "MGL Naturals African Shea Butter Moisturizing Product for Skin Hair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:36.080Z"
+        },
+        {
+          "id": 4421,
+          "code": "4421",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/now-solutions-brand-100-pure-castor-oil-sfB2uWZvifdPRX15xk2fVsBL.html",
+          "url_hash": "05444261c94667d0ef3e7b444bdb5d0ea4d8d941b9d3441fad780beb6913a436",
+          "title": "Now Solutions Brand 100% Pure Castor Oil",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:36.387Z"
         }
       ]
     }
