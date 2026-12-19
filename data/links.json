@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1761,
+      "next_id": 1762,
       "links": [
         {
           "id": 1,
@@ -55290,6 +55290,16 @@
           "title": "EV & Insurance Channel Development Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:04.319Z"
+        },
+        {
+          "id": 1761,
+          "code": "1761",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/PryZVd99BY-senior-mine-planning-analyst",
+          "url_hash": "22840610e994e7e4d55a3248d360feab7c2985fbc5e4127c621ff67db86511a6",
+          "title": "Senior Mine Planning Analyst",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:04.527Z"
         }
       ]
     }
