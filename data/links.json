@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5648,
+      "next_id": 5649,
       "links": [
         {
           "id": 1,
@@ -94160,6 +94160,16 @@
           "title": "La Roche-Posay Invisible Fluid Spf50+ Sunscreen",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:31.655Z"
+        },
+        {
+          "id": 5648,
+          "code": "5648",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/la-roche-posay-toleriane-purifying-foaming-facial-cleanser-ptXRWPekJewsbJ1Ax3cQcPsD.html",
+          "url_hash": "f9cfb8e332f4a95f56b968a2b3a009120d6561eb71a3a8a103dfacef9ace7a6f",
+          "title": "La Roche-Posay Toleriane Purifying Foaming Facial Cleanser",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:32.058Z"
         }
       ]
     }
