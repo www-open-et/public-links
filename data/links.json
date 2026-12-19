@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5121,
+      "next_id": 5122,
       "links": [
         {
           "id": 1,
@@ -88890,6 +88890,16 @@
           "title": "Yaho Womens Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:02.191Z"
+        },
+        {
+          "id": 5121,
+          "code": "5121",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-and-dining/12-deli-glassware-highball-tumblers-revcnuoZ8vEg9wFnyzVs0mgB.html",
+          "url_hash": "ba50d8798b7752a3283539474afb4b75bb2e761f0a219dcfe4f1fcd0d20237f8",
+          "title": "12 Deli Glassware Highball Tumblers,",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:02.570Z"
         }
       ]
     }
