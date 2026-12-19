@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5804,
+      "next_id": 5805,
       "links": [
         {
           "id": 1,
@@ -95720,6 +95720,16 @@
           "title": "New Huawei MatePad SE 256 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:37.319Z"
+        },
+        {
+          "id": 5804,
+          "code": "5804",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-lenovo-tab-m10-128-gb-iHxkC540izuXDCtjN6fQrIb.html",
+          "url_hash": "55c17350e0e3b6bcf9b679c36cf91e81106bb52f07c7cd2fcc0d5e786612098d",
+          "title": "New Lenovo Tab M10 128 GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:37.797Z"
         }
       ]
     }
