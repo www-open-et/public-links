@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6276,
+      "next_id": 6277,
       "links": [
         {
           "id": 1,
@@ -100440,6 +100440,16 @@
           "title": "Mi 120w Super Fast Charge",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:03.961Z"
+        },
+        {
+          "id": 6276,
+          "code": "6276",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/cell-phones-tablets-accessories/selfie-stick-1800-drD3k3ncMXYbzPneqP6n5uhT.html",
+          "url_hash": "5b01f643142546fd402198972cd546095b793609b34d1d312f0c6d298d66cd6b",
+          "title": "Selfie Stick 1800",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:04.381Z"
         }
       ]
     }
