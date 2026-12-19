@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2519,
+      "next_id": 2520,
       "links": [
         {
           "id": 1,
@@ -62870,6 +62870,16 @@
           "title": "Parts and Service Sales Representative /PSSR/",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:03.840Z"
+        },
+        {
+          "id": 2519,
+          "code": "2519",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/iitR2UUIa4-senior-executive-procurement",
+          "url_hash": "bf8376b0cc33470f8673e1905afe4eb197664ec1f05d01dc2d1afcca98747feb",
+          "title": "Senior Executive-Procurement",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:04.118Z"
         }
       ]
     }
