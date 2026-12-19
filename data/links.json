@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6979,
+      "next_id": 6980,
       "links": [
         {
           "id": 1,
@@ -107470,6 +107470,16 @@
           "title": "Folding Bed Hiking, Tour, Camping",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:25.952Z"
+        },
+        {
+          "id": 6979,
+          "code": "6979",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/inflatable-air-mattress-pNj6mMjO0rw62rEQHxwDgs9d.html",
+          "url_hash": "e43adb997660f8e770b8ee015a78a29a8833012ccc823103aa3aed2925fc9ca4",
+          "title": "Inflatable Air Mattress",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:26.290Z"
         }
       ]
     }
