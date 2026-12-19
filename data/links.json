@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6424,
+      "next_id": 6425,
       "links": [
         {
           "id": 1,
@@ -101920,6 +101920,16 @@
           "title": "Brake Oil For Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:10.522Z"
+        },
+        {
+          "id": 6424,
+          "code": "6424",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/car-parts-and-accessories/brake-pad-dheo-birikii-a9NlMEzwIbpENBsPL0Bn6LvF.html",
+          "url_hash": "639f09142b8dc7a2308b5a0fe1925c6bb75c9de2af85f9d94c1a98cf5fa39900",
+          "title": "Brake Pad(Dheo Birikii)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:10.931Z"
         }
       ]
     }
