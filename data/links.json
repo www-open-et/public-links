@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4319,
+      "next_id": 4320,
       "links": [
         {
           "id": 1,
@@ -80870,6 +80870,16 @@
           "title": "Kursi Waist Trainer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:59.366Z"
+        },
+        {
+          "id": 4319,
+          "code": "4319",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories/miu-miu-rimless-sunglasses-cM2kMgCZeHe4KNHQIcaOvU84.html",
+          "url_hash": "3c081c9d722634a5aa5c4e108cb07fc8f42ca1171f9ed872dddbd0c38c2fda87",
+          "title": "Miu Miu Rimless Sunglasses",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:59.983Z"
         }
       ]
     }
