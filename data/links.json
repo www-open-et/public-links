@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2979,
+      "next_id": 2980,
       "links": [
         {
           "id": 1,
@@ -67470,6 +67470,16 @@
           "title": "Education Project Officer (EPO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:04.265Z"
+        },
+        {
+          "id": 2979,
+          "code": "2979",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/t5NMHHdTuc-strategic-sourcing-division-head",
+          "url_hash": "3ca9b41588e90fd0e371c774b9944c52d8b1fb9fac01817a5ca6e776bcce1227",
+          "title": "Strategic Sourcing Division Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:04.508Z"
         }
       ]
     }
