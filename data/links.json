@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3126,
+      "next_id": 3127,
       "links": [
         {
           "id": 1,
@@ -68940,6 +68940,16 @@
           "title": "Liaison Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:45.165Z"
+        },
+        {
+          "id": 3126,
+          "code": "3126",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wyF6eEwPwb-manager-key-accounts",
+          "url_hash": "1655ad121f573ec6fd5c7b79fc7b242f0fde994424db22a7884eb3a9785e4282",
+          "title": "Manager - Key Accounts",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:45.423Z"
         }
       ]
     }
