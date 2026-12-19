@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4128,
+      "next_id": 4129,
       "links": [
         {
           "id": 1,
@@ -78960,6 +78960,16 @@
           "title": "Edon Power Trowel",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:50.749Z"
+        },
+        {
+          "id": 4128,
+          "code": "4128",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/manufacturing-equipments/hdpe-pipe-welding-machine-cSp3aWLMdT8q5jyyhNnZvShm.html",
+          "url_hash": "495189f4f677ec0a87f906b1fea9e93ef217015e1387015d1373bd90195b954c",
+          "title": "Hdpe Pipe Welding Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:51.099Z"
         }
       ]
     }
