@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7426,
+      "next_id": 7427,
       "links": [
         {
           "id": 1,
@@ -111940,6 +111940,16 @@
           "title": "Customer Service Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:48.762Z"
+        },
+        {
+          "id": 7426,
+          "code": "7426",
+          "business": "yayehutmarket",
+          "url": "https://recruiting.ultipro.com/TEC1006TESER/JobBoard/817b593e-69ab-4cba-b403-869d36c4b229/OpportunityDetail?opportunityId=e3bb9ece-a28b-4960-8c30-0ea9c0f37059&utm_source=chatgpt.com",
+          "url_hash": "26e8372a1bcfbd8820c7cbd11ce511c8c6f7c977eec1a7a853cf5e23dba5dfb6",
+          "title": "Business Advisor Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:49.238Z"
         }
       ]
     }
