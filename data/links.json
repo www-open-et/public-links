@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6701,
+      "next_id": 6702,
       "links": [
         {
           "id": 1,
@@ -104690,6 +104690,16 @@
           "title": "Air Condition",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:21.771Z"
+        },
+        {
+          "id": 6701,
+          "code": "6701",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/west-gojjam/teaching-cvs/educational-leadership-and-teaching-x2Q4ECHp0M8w04KmFvoihVU2.html",
+          "url_hash": "19764c282b721f042cf608f833a030395934999f57972a6f6e633b1595cbd9c3",
+          "title": "Educational Leadership and Teaching",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:22.207Z"
         }
       ]
     }
