@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2613,
+      "next_id": 2614,
       "links": [
         {
           "id": 1,
@@ -63810,6 +63810,16 @@
           "title": "NURSING ACTIVITY MANAGER OUTREACH-KOREM",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:27.056Z"
+        },
+        {
+          "id": 2613,
+          "code": "2613",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/koY0qXvE7x-branch-laon-officer",
+          "url_hash": "a43302511ed54f8281bbdd5d450d387089ef636da7bb9dadb6566d28488a351a",
+          "title": "Branch Laon Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:27.339Z"
         }
       ]
     }
