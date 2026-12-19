@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6398,
+      "next_id": 6399,
       "links": [
         {
           "id": 1,
@@ -101660,6 +101660,16 @@
           "title": "Sandisk Extreme Pro 128gb Memory",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:58.656Z"
+        },
+        {
+          "id": 6398,
+          "code": "6398",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/accessories/foot-angel-anti-fatigue-compression-foot-sleeve-BsoqHbW7A1xbSYuOlkCHD2AB.html",
+          "url_hash": "84443d79d38529dbca5768f263c8b3fc93674d0184e8c3e68eb1f5eea02c4d4c",
+          "title": "Foot Angel Anti Fatigue Compression Foot Sleeve",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:59.085Z"
         }
       ]
     }
