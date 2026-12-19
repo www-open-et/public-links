@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 254,
+      "next_id": 255,
       "links": [
         {
           "id": 1,
@@ -40220,6 +40220,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:10.682Z"
+        },
+        {
+          "id": 254,
+          "code": "0254",
+          "business": "yayehutmarket",
+          "url": "https://erp2.ecogreen.et/jobs",
+          "url_hash": "4123038c425c7b8b32a75ec3adc41722376b9ff3d4187cceb766f8aa20eea4aa",
+          "title": "HEAD OF FINANCE & STRATEGIC FINANCIAL MANAGEMENT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:10.831Z"
         }
       ]
     }
