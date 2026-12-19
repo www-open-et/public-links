@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3711,
+      "next_id": 3712,
       "links": [
         {
           "id": 1,
@@ -74790,6 +74790,16 @@
           "title": "Sonifer Electric Steam Coffee Machine Espresso Coffee Maker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:42.799Z"
+        },
+        {
+          "id": 3711,
+          "code": "3711",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-appliances/touch-stove-wPmfp0FR5aWNTcEgSE1n4Zok.html",
+          "url_hash": "2b91ab6b77d2f360ee650b5a099e0a6988f278dcbf137de95248534d4424ba6c",
+          "title": "Touch Stove",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:43.122Z"
         }
       ]
     }
