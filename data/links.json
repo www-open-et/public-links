@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6911,
+      "next_id": 6912,
       "links": [
         {
           "id": 1,
@@ -106790,6 +106790,16 @@
           "title": "Original Madrid Kids Jersey",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:56.337Z"
+        },
+        {
+          "id": 6911,
+          "code": "6911",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/clothing/rain-coat-yazenaabe-lebese-Be0OOvGei7bDZIB28WOBseJd.html",
+          "url_hash": "60af50dfc3e23f2b1d11732e9cd330457bacb19ed969d9ec902835530a763536",
+          "title": "Rain Coat የዝናብ ልብስ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:56.749Z"
         }
       ]
     }
