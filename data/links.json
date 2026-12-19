@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3683,
+      "next_id": 3684,
       "links": [
         {
           "id": 1,
@@ -74510,6 +74510,16 @@
           "title": "Women's Gift Packages",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:34.214Z"
+        },
+        {
+          "id": 3683,
+          "code": "3683",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/jewellery-and-watches/yaho-perfume-and-watch-gift-set-1JSKVL5tqi0UYkhjBlXmMV4B.html",
+          "url_hash": "479c66b73ac08ea8d4d97b65619a8a164e16980cc3297ceea1b677a3a45c1685",
+          "title": "Yaho Perfume and Watch Gift Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:34.505Z"
         }
       ]
     }
