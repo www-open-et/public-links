@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7231,
+      "next_id": 7232,
       "links": [
         {
           "id": 1,
@@ -109990,6 +109990,16 @@
           "title": "Arsenal Player Maliya",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:17.145Z"
+        },
+        {
+          "id": 7231,
+          "code": "7231",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/sports-bicycles-and-fitness/basketball-size-5-i6AEmJbpJkaVvKJbHfGROqz5.html",
+          "url_hash": "e6054b9ae68d5a672ec11f983bb057117e96d3dba3e810d47a376f1cc7e7ff02",
+          "title": "Basketball Size 5",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:17.575Z"
         }
       ]
     }
