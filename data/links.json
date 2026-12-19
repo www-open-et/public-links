@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4140,
+      "next_id": 4141,
       "links": [
         {
           "id": 1,
@@ -79080,6 +79080,16 @@
           "title": "Electric Breast Pump",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:54.867Z"
+        },
+        {
+          "id": 4140,
+          "code": "4140",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/measuring-and-layout-tools/clamp-meter-mastech-kelaamepe-meetere-maaseteeke-l5VsO5g6khgyb7hrPEEJKhgo.html",
+          "url_hash": "c93a5a65b2a429f5b6fe058e6df00674150ca144c1965aefccb1ebff27c9dc4d",
+          "title": "Clamp Meter Mastech ክላምፕ ሜትር ማስቴክ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:55.153Z"
         }
       ]
     }
