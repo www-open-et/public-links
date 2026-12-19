@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2805,
+      "next_id": 2806,
       "links": [
         {
           "id": 1,
@@ -65730,6 +65730,16 @@
           "title": "Data Collector",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:15.698Z"
+        },
+        {
+          "id": 2805,
+          "code": "2805",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/pNHvbarUYN-electrician",
+          "url_hash": "b732f8ea31e55d302a1defb480f98e894ab7e7f33419c89682fb38c42fe46100",
+          "title": "Electrician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:15.958Z"
         }
       ]
     }
