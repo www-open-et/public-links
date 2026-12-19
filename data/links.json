@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4412,
+      "next_id": 4413,
       "links": [
         {
           "id": 1,
@@ -81800,6 +81800,16 @@
           "title": "Baraka Jojoba Oil for Skin and Hair",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:33.154Z"
+        },
+        {
+          "id": 4412,
+          "code": "4412",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bath-body/cetaphil-moisturizing-cream-C6YFx5KgMJTD1kNruWQbAMAR.html",
+          "url_hash": "bc97e53d5adc8dfef063ac589d2dde6d5334c8be35bc3887b4350fa4e37407d3",
+          "title": "Cetaphil Moisturizing Cream",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:33.521Z"
         }
       ]
     }
