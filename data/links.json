@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6675,
+      "next_id": 6676,
       "links": [
         {
           "id": 1,
@@ -104430,6 +104430,16 @@
           "title": "For Videography and Video Editing Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:10.495Z"
+        },
+        {
+          "id": 6675,
+          "code": "6675",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nuer/advertising-and-marketing-cvs/physicist-xDzaMSGGZBbxMvT9rWOrCvfj.html",
+          "url_hash": "d6680c55ae90f30f6f33b2e72e464c3fed3a90c125fe81297eaf9ceece9bfba1",
+          "title": "Physicist.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:10.970Z"
         }
       ]
     }
