@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1206,
+      "next_id": 1207,
       "links": [
         {
           "id": 1,
@@ -49740,6 +49740,16 @@
           "title": "Human Resource Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:03.728Z"
+        },
+        {
+          "id": 1206,
+          "code": "1206",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/BVzZfnKc13-sales-and-marketing-officer",
+          "url_hash": "d4dc35bfbfca668915b09f0284d2bd68323a092c6cdd2242fe5fca63c503c137",
+          "title": "Sales and Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:03.902Z"
         }
       ]
     }
