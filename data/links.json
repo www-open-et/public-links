@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5355,
+      "next_id": 5356,
       "links": [
         {
           "id": 1,
@@ -91230,6 +91230,16 @@
           "title": "Welo Sefer Per Square Meter 115",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:32.710Z"
+        },
+        {
+          "id": 5355,
+          "code": "5355",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/yamishathe-40-60konedeemineeme-yuf54O7K6A0Ycl35EVKm9xY3.html",
+          "url_hash": "88468e1eef172b30b38289795853f7eafc2eef47d3a475e1db5b1dcb08c1fda8",
+          "title": "የሚሸጥ 40/60ኮንዴሚኔም",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:33.152Z"
         }
       ]
     }
