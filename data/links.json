@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 22,
+      "next_id": 23,
       "links": [
         {
           "id": 1,
@@ -37900,6 +37900,16 @@
           "title": "KK PLC is looking to recruit an experienced, energetic, and committed Deputy General Manager-Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:35.061Z"
+        },
+        {
+          "id": 22,
+          "code": "0022",
+          "business": "yayehutmarket",
+          "url": "http://www.ilri.org/",
+          "url_hash": "0017cd30a80eb406ec86658546084d6b4aff4edcd826680a39d70d910e427b37",
+          "title": "Research Officer III – Agricultural Economics and Quantitative Analysis",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:35.222Z"
         }
       ]
     }
