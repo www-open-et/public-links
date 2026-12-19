@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5319,
+      "next_id": 5320,
       "links": [
         {
           "id": 1,
@@ -90870,6 +90870,16 @@
           "title": "3bdrm Apartment In ሙሉ ሀይም ሪል እስቴት, Bole For Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:18.459Z"
+        },
+        {
+          "id": 5319,
+          "code": "5319",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/3bdrm-apartment-in-samite-waayete-hawese-yamanoriyaa-bole-for-sale-spglOWpfcDYZN2Xlkvpbb8n.html",
+          "url_hash": "a5f3e72626129a9a7a2ad8d1336f0c1f4be2b86b83782b600c948ede17c9da3b",
+          "title": "3bdrm Apartment In ሰሚት ዋይት ሀውስ የመኖሪያ, Bole For Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:18.953Z"
         }
       ]
     }
