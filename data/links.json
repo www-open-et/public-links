@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3247,
+      "next_id": 3248,
       "links": [
         {
           "id": 1,
@@ -70150,6 +70150,16 @@
           "title": "Fleet Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:25.784Z"
+        },
+        {
+          "id": 3247,
+          "code": "3247",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/za66t4J0wC-medical-doctor-team-lead",
+          "url_hash": "e0da23d95c7a295d2329e5fd5e063ba2d5dcc4d09dc4e271f171a47da93e75ca",
+          "title": "Medical Doctor & Team Lead",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:26.276Z"
         }
       ]
     }
