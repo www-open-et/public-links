@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4051,
+      "next_id": 4052,
       "links": [
         {
           "id": 1,
@@ -78190,6 +78190,16 @@
           "title": "Cordless Drill",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:26.004Z"
+        },
+        {
+          "id": 4051,
+          "code": "4051",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/farm-machinery-equipment/dijitaale-yaafare-malakiyaa-digital-soil-ec-temperature-meter-nuoXCp0yx7teHqxzVObUWxDl.html",
+          "url_hash": "8f755620ddd8bf7b8b8f6665c2f66d183bed5d2c29b512b2d35844a15e6d8efc",
+          "title": "ዲጂታል የአፈር መለኪያ (Digital Soil Ec/Temperature Meter)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:26.360Z"
         }
       ]
     }
