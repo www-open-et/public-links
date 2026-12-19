@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2151,
+      "next_id": 2152,
       "links": [
         {
           "id": 1,
@@ -59190,6 +59190,16 @@
           "title": "Junior Operator (Hawassa)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:34.351Z"
+        },
+        {
+          "id": 2151,
+          "code": "2151",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Zv1kItRmQf-production-quality-control-officer-wooden-furniture-manufacturing",
+          "url_hash": "c8a09a0ffe3f3fc51c6d5ef146ab0d282e112d83318744409682c60303226fb3",
+          "title": "Production Quality Control Officer – Wooden Furniture Manufacturing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:34.710Z"
         }
       ]
     }
