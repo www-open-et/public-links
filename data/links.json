@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1309,
+      "next_id": 1310,
       "links": [
         {
           "id": 1,
@@ -50770,6 +50770,16 @@
           "title": "National Health Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:24.087Z"
+        },
+        {
+          "id": 1309,
+          "code": "1309",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/E9rXVzIE0U-operation-manager",
+          "url_hash": "bac94b0e92222bec06a478622a152b68977f69bdcf082d992cc611b149aaf14f",
+          "title": "Operation Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:24.272Z"
         }
       ]
     }
