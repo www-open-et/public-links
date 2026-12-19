@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3929,
+      "next_id": 3930,
       "links": [
         {
           "id": 1,
@@ -76970,6 +76970,16 @@
           "title": "Dental Floss",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:48.444Z"
+        },
+        {
+          "id": 3929,
+          "code": "3929",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/other-services/guitar-lesson-for-your-kids-fGGxGbKWMRHT3LlNOQmi4bSj.html",
+          "url_hash": "c7b987cb606c341e9c209fc49409c6a3e5890c170a82ba99fecef865d9d5f98d",
+          "title": "Guitar Lesson for Your Kids",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:48.746Z"
         }
       ]
     }
