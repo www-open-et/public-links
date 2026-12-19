@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 142,
+      "next_id": 143,
       "links": [
         {
           "id": 1,
@@ -39100,6 +39100,16 @@
           "title": "Health Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:53.288Z"
+        },
+        {
+          "id": 142,
+          "code": "0142",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScB_exnI2I1EtgbKpcEvaBwppPS2kXZqg3JfavVNjLaRlAJ8w/viewform",
+          "url_hash": "7397b00ea9f11927c7f069bacbeaaab38cf70da6141ff9b49692fbabea7c4fc4",
+          "title": "Data Analytics Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:53.428Z"
         }
       ]
     }
