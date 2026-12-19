@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3523,
+      "next_id": 3524,
       "links": [
         {
           "id": 1,
@@ -72910,6 +72910,16 @@
           "title": "Account and Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:45.296Z"
+        },
+        {
+          "id": 3523,
+          "code": "3523",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/advertising-and-marketing-cvs/vip-club-men-perfume-nFDijN4SrN0fWw03IOg8XkXv.html",
+          "url_hash": "c33145bf8976e9311d92e0cc5c37c0e75a42697d45aae12e124820fa30d1e6dd",
+          "title": "Vip Club Men Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:45.576Z"
         }
       ]
     }
