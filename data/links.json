@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6338,
+      "next_id": 6339,
       "links": [
         {
           "id": 1,
@@ -101060,6 +101060,16 @@
           "title": "Mini Bouquet With Choco",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:31.199Z"
+        },
+        {
+          "id": 6338,
+          "code": "6338",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/party-catering-and-event-services/money-notes-bouquet-Brzf68LDjaDLsu1KjmJWuCLG.html",
+          "url_hash": "87fa1078f3bd31cfaac7fea7be35e71fafbc2256e38e9fec34d58a176ac6ccce",
+          "title": "Money Notes Bouquet",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:31.648Z"
         }
       ]
     }
