@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 100,
+      "next_id": 101,
       "links": [
         {
           "id": 1,
@@ -38680,6 +38680,16 @@
           "title": "Re-Advertisement Project Facilitation Officer-Training and Workforce Development",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:46.303Z"
+        },
+        {
+          "id": 100,
+          "code": "0100",
+          "business": "yayehutmarket",
+          "url": "https://careers.britishcouncil.org/careers?start=0&location=Ethiopia&sort_by=distance&filter_include_remote=1",
+          "url_hash": "fcccec5b3025c5ebfd322233635bfc55802a37f3c630f4ccfedfa7430dbfcf31",
+          "title": "British Council – 3 Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:46.449Z"
         }
       ]
     }
