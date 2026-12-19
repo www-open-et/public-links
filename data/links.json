@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6996,
+      "next_id": 6997,
       "links": [
         {
           "id": 1,
@@ -107640,6 +107640,16 @@
           "title": "Automatic Rotating Nozzle",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:33.227Z"
+        },
+        {
+          "id": 6996,
+          "code": "6996",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/garden/cafe-umbrella-7KI1QVRLWeylK3Ahj6UUFCF2.html",
+          "url_hash": "ada8d0f9436ea186ad628f9eba6e6f88bcacf7106c87b18d035fef1dc899baa6",
+          "title": "Cafe Umbrella",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:33.621Z"
         }
       ]
     }
