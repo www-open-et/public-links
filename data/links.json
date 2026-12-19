@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6986,
+      "next_id": 6987,
       "links": [
         {
           "id": 1,
@@ -107540,6 +107540,16 @@
           "title": "Modern Tv Stand",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:29.016Z"
+        },
+        {
+          "id": 6986,
+          "code": "6986",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/furniture/new-theraataacawene-yathabaqu-qumesaathene-N3zhVuCxLV2cIbZPzzsatA.html",
+          "url_hash": "29cdbd8e3ccaeb81010c6b2154a75c9b693d4798bf6bc9dd4ba0c64dc036391d",
+          "title": "New ጥራታቸውን የጠበቁ ቁምሳጥን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:29.418Z"
         }
       ]
     }
