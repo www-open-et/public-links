@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5893,
+      "next_id": 5894,
       "links": [
         {
           "id": 1,
@@ -96610,6 +96610,16 @@
           "title": "Emingtek 32 Inch Tv",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:21.350Z"
+        },
+        {
+          "id": 5893,
+          "code": "5893",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tv-dvd-equipment/eminigtek-42-inch-tv-7FnsV44B05t4sHXBOJFaigzw.html",
+          "url_hash": "ed9ed3af8f5dac8967cfc2ead038aeda19fb0208b35a3aa89b339a6c1f5d2f1a",
+          "title": "Eminigtek 42 Inch Tv",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:21.730Z"
         }
       ]
     }
