@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7095,
+      "next_id": 7096,
       "links": [
         {
           "id": 1,
@@ -108630,6 +108630,16 @@
           "title": "የመኖርያ ቦታ ሽያጭ አያት አየር መንገድ አካባቢ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:16.589Z"
+        },
+        {
+          "id": 7095,
+          "code": "7095",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/land-and-plots-for-sale/yamishathe-150kaareemeetere-maszarate-yawathaalate-botaa-ayaate-deyaaseforaa-szafare-kmVUIinxjAS9yd6DqCEBkj3a.html",
+          "url_hash": "4cba2131903028aca240dc3bbc3d799cce4770929b8e0e8f27b81141ae035070",
+          "title": "የሚሸጥ 150ካሬሜትር መሠረት የወጣለት ቦታ አያት ድያስፎራ ሠፈር",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:17.058Z"
         }
       ]
     }
