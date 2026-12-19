@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6740,
+      "next_id": 6741,
       "links": [
         {
           "id": 1,
@@ -105080,6 +105080,16 @@
           "title": "Baby Soft Sole Sock Shoes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:39.006Z"
+        },
+        {
+          "id": 6740,
+          "code": "6740",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/babies-and-kids-accessories/curious-baby-hip-seat-carrier-8T5MFnN26TdSEOxN7ItZe5Hv.html",
+          "url_hash": "24e220b347a1a9f07f6b50a5ed70c2ff5b29a95e93bec24bd5e7bdd6240d648b",
+          "title": "Curious Baby Hip Seat Carrier",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:39.415Z"
         }
       ]
     }
