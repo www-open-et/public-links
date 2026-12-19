@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6285,
+      "next_id": 6286,
       "links": [
         {
           "id": 1,
@@ -100530,6 +100530,16 @@
           "title": "Sada Denim Distressed Underlay Patch Jeans",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:07.795Z"
+        },
+        {
+          "id": 6285,
+          "code": "6285",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/computers-and-laptops/new-laptop-hp-probook-11-x360-g2-ee-16gb-intel-core-i7-ssd-1t-iEh5u4rSKQ75tjxqeVtoBGS.html",
+          "url_hash": "9a27a3509b2cda15123a50a3465b427d7c50e9a2df1601596c3b8f3a9268c7ab",
+          "title": "New Laptop HP ProBook 11 X360 G2 EE 16GB Intel Core i7 SSD 1T",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:08.231Z"
         }
       ]
     }
