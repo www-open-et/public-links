@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5729,
+      "next_id": 5730,
       "links": [
         {
           "id": 1,
@@ -94970,6 +94970,16 @@
           "title": "PVC Card Id Maker Cr 80card",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:05.548Z"
+        },
+        {
+          "id": 5729,
+          "code": "5729",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/stationery/s100-comb-binding-machine-wo2AZeG5LjgVJtydQvdtLwbs.html",
+          "url_hash": "b8fc2561b27fed2e2dd3f6a0c8de8880a5366f655d56cd482270300b59e0929f",
+          "title": "S100 Comb Binding Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:06.088Z"
         }
       ]
     }
