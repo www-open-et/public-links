@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3049,
+      "next_id": 3050,
       "links": [
         {
           "id": 1,
@@ -68170,6 +68170,16 @@
           "title": "Junior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:23.881Z"
+        },
+        {
+          "id": 3049,
+          "code": "3049",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vHHitza6qo-pharmacy-branch-manager-bole-branch",
+          "url_hash": "c6085c0a721610cec4838d7f820ee4e120f20d768b937b5a7ce92e465a936e87",
+          "title": "Pharmacy Branch Manager - Bole Branch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:24.154Z"
         }
       ]
     }
