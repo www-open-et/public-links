@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 48,
+      "next_id": 49,
       "links": [
         {
           "id": 1,
@@ -38160,6 +38160,16 @@
           "title": "Production Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:38.711Z"
+        },
+        {
+          "id": 48,
+          "code": "0048",
+          "business": "yayehutmarket",
+          "url": "https://bit.ly/4zw5xC5",
+          "url_hash": "866720b3bf514f05bef6bd44bc6370395109f1d0c0dc796b38c21a4008966afe",
+          "title": "Transport and vehicle maintenance department head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:38.851Z"
         }
       ]
     }
