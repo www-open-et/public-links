@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3665,
+      "next_id": 3666,
       "links": [
         {
           "id": 1,
@@ -74330,6 +74330,16 @@
           "title": "Avant 8kg Twin Tub Washing Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:28.408Z"
+        },
+        {
+          "id": 3665,
+          "code": "3665",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/home-appliances/beko-9kg-full-automatic-washing-machine-clean-smart-save-more-QSggVyARcfJC0zJodY97MKr.html",
+          "url_hash": "c0125dbb795bc0a495aa9440277277c9487be1abdeaf4b9c72e5d8148862761e",
+          "title": "Beko 9kg Full Automatic Washing Machine – Clean Smart, Save More!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:28.793Z"
         }
       ]
     }
