@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2566,
+      "next_id": 2567,
       "links": [
         {
           "id": 1,
@@ -63340,6 +63340,16 @@
           "title": "Consultancy Services for Organizational Structure Review, Manuals & System Development and Certifica",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:15.598Z"
+        },
+        {
+          "id": 2566,
+          "code": "2566",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/jgNR1DQL8t-transport-operations-manager",
+          "url_hash": "8efdbc39ae08912fc49017ad5dce3d2a5fde9e1d31d97244cbf1559c6db4be3d",
+          "title": "Transport Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:15.829Z"
         }
       ]
     }
