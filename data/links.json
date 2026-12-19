@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4474,
+      "next_id": 4475,
       "links": [
         {
           "id": 1,
@@ -82420,6 +82420,16 @@
           "title": "Hyundai Starex 2020 Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:53.697Z"
+        },
+        {
+          "id": 4474,
+          "code": "4474",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/buses/hyundai-starex-2020-black-puwqHe2Th1Dp4MgBcilLXmLP.html",
+          "url_hash": "b60271bebb2fbccfe23ada495c738a0486538edc0c3ac8ec44ebdca2e6a79640",
+          "title": "Hyundai Starex 2020 Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:54.032Z"
         }
       ]
     }
