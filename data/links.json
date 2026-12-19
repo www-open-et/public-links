@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7447,
+      "next_id": 7448,
       "links": [
         {
           "id": 1,
@@ -112150,6 +112150,16 @@
           "title": "National Transport – 2 Fresh Graduate Job Vacancies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:59.089Z"
+        },
+        {
+          "id": 7447,
+          "code": "7447",
+          "business": "yayehutmarket",
+          "url": "https://t.me/Etcareersjobs%E2%81%A0",
+          "url_hash": "dcab8219ad1d2d7c95d9a82e9c83c4e7d9c406fd072dca90d7fd36de998fa05e",
+          "title": "Salesperson, Sales Supervisor and Area Sales Manager Vacancies in Ethiopia – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:59.563Z"
         }
       ]
     }
