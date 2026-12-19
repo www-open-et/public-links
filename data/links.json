@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 93,
+      "next_id": 94,
       "links": [
         {
           "id": 1,
@@ -38610,6 +38610,16 @@
           "title": "Project Officer, Telemt Wereda Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:45.185Z"
+        },
+        {
+          "id": 93,
+          "code": "0093",
+          "business": "yayehutmarket",
+          "url": "https://careers-sos-kd.icims.com/jobs/3289/project-officer%2c--telemt-wereda-project/job?in_iframe=1#https://careers-sos-kd.icims.com/jobs/3289/project-officer%2c--telemt-wereda-project/job?in_iframe=1#",
+          "url_hash": "5d00010e69c9c584fcb62da297a29f49dc700d3df16d7540472d56be42fcc86a",
+          "title": "Project Officer, Telemt Wereda Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:45.325Z"
         }
       ]
     }
