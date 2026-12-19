@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2188,
+      "next_id": 2189,
       "links": [
         {
           "id": 1,
@@ -59560,6 +59560,16 @@
           "title": "Teacher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:43.392Z"
+        },
+        {
+          "id": 2188,
+          "code": "2188",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/b4UNJbNm3X-recruiter",
+          "url_hash": "8d951f0ecd0f9eec909843e936ab949ee97576964ff6c61e15df9eebe2230a33",
+          "title": "Recruiter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:43.642Z"
         }
       ]
     }
