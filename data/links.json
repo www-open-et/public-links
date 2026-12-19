@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6022,
+      "next_id": 6023,
       "links": [
         {
           "id": 1,
@@ -97900,6 +97900,16 @@
           "title": "Tesabi. Mesfin.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:15.499Z"
+        },
+        {
+          "id": 6022,
+          "code": "6022",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gurage/heavy-equipments-machinery/nardi-ye-tractor-maresha-bale-4-mitad-zriXIxt0xOJQB7aHeFkY3OPd.html",
+          "url_hash": "0d0089a476f4717140f1e795b3a3a0c31f646a1a5a241693acd4214b74db78c7",
+          "title": "Nardi Ye Tractor Maresha Bale 4 Mitad",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:15.973Z"
         }
       ]
     }
