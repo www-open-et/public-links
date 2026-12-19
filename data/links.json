@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5810,
+      "next_id": 5811,
       "links": [
         {
           "id": 1,
@@ -95780,6 +95780,16 @@
           "title": "New Lenovo Tab P11 Pro 128 GB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:41.137Z"
+        },
+        {
+          "id": 5810,
+          "code": "5810",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/tablets/new-lenovo-yoga-tablet-2-10-1-64-gb-silver-3IAHmd1uhwqxfmv2hlV8IUw7.html",
+          "url_hash": "948090b819f2f72b55b75973522bf5a7f445ed5c832150fa7f49bac6056113fe",
+          "title": "New Lenovo Yoga Tablet 2 10.1 64 GB Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:41.797Z"
         }
       ]
     }
