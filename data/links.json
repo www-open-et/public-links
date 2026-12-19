@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5457,
+      "next_id": 5458,
       "links": [
         {
           "id": 1,
@@ -92250,6 +92250,16 @@
           "title": "Bowl for Your Dogs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:12.541Z"
+        },
+        {
+          "id": 5457,
+          "code": "5457",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/pets-accessories/ddifferent-kinds-of-collars-for-dogs-NAvWWjursAZ1osn8o5UnSyq.html",
+          "url_hash": "3543f5174e1d61d19674903ea4ab11d47619208360e87daf5cdcc5292eb3ea62",
+          "title": "Ddifferent Kinds of Collars for Dogs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:12.911Z"
         }
       ]
     }
