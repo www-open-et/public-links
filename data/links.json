@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6905,
+      "next_id": 6906,
       "links": [
         {
           "id": 1,
@@ -106730,6 +106730,16 @@
           "title": "Arsenal Premier League Jerseys",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:53.623Z"
+        },
+        {
+          "id": 6905,
+          "code": "6905",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/clothing/chiffon-shefone-3xjTSiZKkZQxSyWfkeA7P6WL.html",
+          "url_hash": "fef95e2af8ee3605f3854a2b2cc0ca50668bc632c946f4d64a3321aade8ba5d3",
+          "title": "Chiffon/ሽፎን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:54.007Z"
         }
       ]
     }
