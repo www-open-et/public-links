@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5380,
+      "next_id": 5381,
       "links": [
         {
           "id": 1,
@@ -91480,6 +91480,16 @@
           "title": "Light Sterlizer Toothbrush Holder and Cleaner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:42.649Z"
+        },
+        {
+          "id": 5380,
+          "code": "5380",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/oral-care/listerine-cool-mint-antiseptic-mouthwash-nMgY0hBHSzxD9n6EA4Rx49i5.html",
+          "url_hash": "26ae3d5530d9165951ae1fbaa716bd9e2feb3662c9c70c1498ad642e7b6afeca",
+          "title": "Listerine Cool Mint Antiseptic Mouthwash.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:43.022Z"
         }
       ]
     }
