@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4568,
+      "next_id": 4569,
       "links": [
         {
           "id": 1,
@@ -83360,6 +83360,16 @@
           "title": "Effortless Tracking With Advanced Features",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:26.407Z"
+        },
+        {
+          "id": 4568,
+          "code": "4568",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/iphone-14-pro-max-25w-fast-charger-with-usb-c-to-lightning-cable-uEjw58X8HqCDSmu2veSpMwAX.html",
+          "url_hash": "579227f1051742006c783e5a178837c80636f4b3c782c72fe3165788d459df65",
+          "title": "iPhone 14 Pro Max 25w Fast Charger With Usb-C to Lightning Cable",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:26.764Z"
         }
       ]
     }
