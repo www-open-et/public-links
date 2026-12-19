@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1876,
+      "next_id": 1877,
       "links": [
         {
           "id": 1,
@@ -56440,6 +56440,16 @@
           "title": "Cluster Coordinator - Shashemene",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:29.405Z"
+        },
+        {
+          "id": 1876,
+          "code": "1876",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/T64O67EFAe-meat-export-sales-and-marketing-expert",
+          "url_hash": "af239f1464e41d6bb15dc775ac21074ec696216f3a5d6069d69e16f3f10717d1",
+          "title": "Meat Export Sales and Marketing Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:29.616Z"
         }
       ]
     }
