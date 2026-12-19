@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5132,
+      "next_id": 5133,
       "links": [
         {
           "id": 1,
@@ -89000,6 +89000,16 @@
           "title": "Plastic Storage Box",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:06.405Z"
+        },
+        {
+          "id": 5132,
+          "code": "5132",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-and-dining/rub-glass-cup-set-ufARcqLfOUeAeSjseJE5wqQl.html",
+          "url_hash": "f4fe026682e400c5c8f8a2510775e89173d850d1e63124b29e7b7faf62703c02",
+          "title": "Rub Glass Cup Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:06.761Z"
         }
       ]
     }
