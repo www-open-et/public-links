@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3495,
+      "next_id": 3496,
       "links": [
         {
           "id": 1,
@@ -72630,6 +72630,16 @@
           "title": "Project Zero Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:37.160Z"
+        },
+        {
+          "id": 3495,
+          "code": "3495",
+          "business": "yayehutmarket",
+          "url": "https://infomindsolutions-my.sharepoint.com/:w:/g/personal/yared_bezabih_ethiojobs_net/IQDWeX3UW4a4RaAzbCrFf8nPAWNgGoTKjN082e_FPtwbkgU?e=gnIgxj",
+          "url_hash": "1eda919edb2b167aa012c8754e4aae50801edc0b4908200d11978369d1a1e447",
+          "title": "Procurement Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:37.478Z"
         }
       ]
     }
