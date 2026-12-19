@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1373,
+      "next_id": 1374,
       "links": [
         {
           "id": 1,
@@ -51410,6 +51410,16 @@
           "title": "Branch Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:37.120Z"
+        },
+        {
+          "id": 1373,
+          "code": "1373",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/FolISz7Osr-senior-institutional-banking-officer-re-advertisement",
+          "url_hash": "40099de19474869e07affc2ce5f6f174b599520c1755975cc3a59e9feb1e2dc7",
+          "title": "Senior, Institutional Banking  Officer (Re-advertisement)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:37.331Z"
         }
       ]
     }
