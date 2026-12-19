@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 233,
+      "next_id": 234,
       "links": [
         {
           "id": 1,
@@ -40010,6 +40010,16 @@
           "title": "Expert Governance and Peacebuilding",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:07.441Z"
+        },
+        {
+          "id": 233,
+          "code": "0233",
+          "business": "yayehutmarket",
+          "url": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22233",
+          "url_hash": "5b5bb28b961b6170f72302c95a23794bdfc4eda2ff955e6840dca181bea77623",
+          "title": "Grants Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:07.620Z"
         }
       ]
     }
