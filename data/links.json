@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 406,
+      "next_id": 407,
       "links": [
         {
           "id": 1,
@@ -41740,6 +41740,16 @@
           "title": "Enat Bank S.C Job Vacancy 2026 – 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:37.324Z"
+        },
+        {
+          "id": 406,
+          "code": "0406",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/engineering-and-quality-control-job-vacancies-a91bce43",
+          "url_hash": "674fa27d2ba5e525ed9d0f732ea86d5593085dfa36faae96a86053c8a36037a5",
+          "title": "Engineering and Quality Control Job Vacancies",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:37.611Z"
         }
       ]
     }
