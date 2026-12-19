@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2720,
+      "next_id": 2721,
       "links": [
         {
           "id": 1,
@@ -64880,6 +64880,16 @@
           "title": "Chief Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:53.911Z"
+        },
+        {
+          "id": 2720,
+          "code": "2720",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/nAJrMXrFJ3-general-service-supervisor-yekatit-paper-converting-plc",
+          "url_hash": "c76f72affed011706d7abdbda6982b1b83d3b3301a56dd33b09cee811c9bb80f",
+          "title": "General Service Supervisor - Yekatit Paper Converting PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:54.125Z"
         }
       ]
     }
