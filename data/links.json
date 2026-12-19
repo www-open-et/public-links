@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6816,
+      "next_id": 6817,
       "links": [
         {
           "id": 1,
@@ -105840,6 +105840,16 @@
           "title": ". Sleeping Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:12.624Z"
+        },
+        {
+          "id": 6816,
+          "code": "6816",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/camping-gear/sleeping-bag-high-quality-dKcdBwon6njRGnAHg8vepxis.html",
+          "url_hash": "85f93dbc2e41da62826d8a50007d00df8dbc4a33262b051cfcff0722c7dad824",
+          "title": "Sleeping Bag High Quality",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:13.082Z"
         }
       ]
     }
