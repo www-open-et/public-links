@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5146,
+      "next_id": 5147,
       "links": [
         {
           "id": 1,
@@ -89140,6 +89140,16 @@
           "title": "Rowia 2 Litter Boiler",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:11.921Z"
+        },
+        {
+          "id": 5146,
+          "code": "5146",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/kitchen-appliances/samsung-362-net-litter-fan-system-frige-g8gXKkJg3cWlRUwasyi5bp6y.html",
+          "url_hash": "2a29b2659ad917042a832ff161914cf83195c3d2add852f68880a829d0837ec5",
+          "title": "Samsung 362 Net Litter Fan System Frige",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:12.262Z"
         }
       ]
     }
