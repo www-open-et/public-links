@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3914,
+      "next_id": 3915,
       "links": [
         {
           "id": 1,
@@ -76820,6 +76820,16 @@
           "title": "Necklace New",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:43.910Z"
+        },
+        {
+          "id": 3914,
+          "code": "3914",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/jewellery-and-watches/yaho-jewelry-gift-dzaKFamknLQ9hqX8QMip4WHE.html",
+          "url_hash": "4d080546c8ddb9c6482912e60b1b8f8bdb5da91dd649065d3c1c1da9d4056e3f",
+          "title": "Yaho Jewelry Gift",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:44.170Z"
         }
       ]
     }
