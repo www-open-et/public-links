@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6263,
+      "next_id": 6264,
       "links": [
         {
           "id": 1,
@@ -100310,6 +100310,16 @@
           "title": "Jetour X70plus Head Lamp(የፊት ማብራት)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:58.251Z"
+        },
+        {
+          "id": 6263,
+          "code": "6263",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/melkamu-spar-pert-441Diwba3N4i5PsejOCGOCCx.html",
+          "url_hash": "71fdfbdb1545932852ea4e0db320b665c5cb840a5c38e5416b52901540165ee1",
+          "title": "Melkamu Spar Pert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:58.663Z"
         }
       ]
     }
