@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6105,
+      "next_id": 6106,
       "links": [
         {
           "id": 1,
@@ -98730,6 +98730,16 @@
           "title": "Personal Assistance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:50.946Z"
+        },
+        {
+          "id": 6105,
+          "code": "6105",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/part-time-and-weekend-cvs/personal-assistant-AZfHX5esUqJMQsYpg8u7UtJy.html",
+          "url_hash": "efd45235271c85cf6bd1c6080ab72579d78e33bc17708b8ce2ab2bc06d44a061",
+          "title": "Personal Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:51.333Z"
         }
       ]
     }
