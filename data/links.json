@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2351,
+      "next_id": 2352,
       "links": [
         {
           "id": 1,
@@ -61190,6 +61190,16 @@
           "title": "Civil Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:22.823Z"
+        },
+        {
+          "id": 2351,
+          "code": "2351",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/el84GuL4Fj-finance-manager-on-behalf-of-ekos-steel-manufacturing",
+          "url_hash": "c6958d2cd8b8fbdae53c262147ee69f991e83c5db47ea03bfe370695cd5188c2",
+          "title": "FINANCE MANAGER - On behalf Of Ekos Steel Manufacturing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:23.090Z"
         }
       ]
     }
