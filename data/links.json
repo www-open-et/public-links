@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3198,
+      "next_id": 3199,
       "links": [
         {
           "id": 1,
@@ -69660,6 +69660,16 @@
           "title": "Executive Assistant to the Group CEO",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:05.497Z"
+        },
+        {
+          "id": 3198,
+          "code": "3198",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/yZh96X7sKN-human-resource-officer",
+          "url_hash": "5d91a5f2e4234673655e3b4d1abb213e10172f98ebc0d78f35e59ec281a91aee",
+          "title": "Human Resource  Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:05.802Z"
         }
       ]
     }
