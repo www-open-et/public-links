@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4365,
+      "next_id": 4366,
       "links": [
         {
           "id": 1,
@@ -81330,6 +81330,16 @@
           "title": "Lunch Box የምሳ እቃ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:17.146Z"
+        },
+        {
+          "id": 4365,
+          "code": "4365",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/babies-and-kids-accessories/marvel-superheroes-coloring-book-rPzHFnmrrCqz8KiT76U57nuq.html",
+          "url_hash": "ee5f760a14ce43805297b39583f7cc27544c1d4f789b273cf33e2c2a203173c1",
+          "title": "Marvel Superheroes Coloring Book",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:17.447Z"
         }
       ]
     }
