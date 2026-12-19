@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2438,
+      "next_id": 2439,
       "links": [
         {
           "id": 1,
@@ -62060,6 +62060,16 @@
           "title": "Executive Secretaries",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:44.166Z"
+        },
+        {
+          "id": 2438,
+          "code": "2438",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/grRThCrAsG-iycf-e-officer",
+          "url_hash": "7cf48cc8782e37ab6eec52d964a061714dee9c8e98b61667580ab2b13f21657b",
+          "title": "IYCF-E Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:44.405Z"
         }
       ]
     }
