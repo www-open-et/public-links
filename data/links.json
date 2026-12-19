@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2320,
+      "next_id": 2321,
       "links": [
         {
           "id": 1,
@@ -60880,6 +60880,16 @@
           "title": "General Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:14.853Z"
+        },
+        {
+          "id": 2320,
+          "code": "2320",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/e0apBNT8IL-tor-for-capacity-strengthening-training-focusing-on-human-rights-based-project-development-for-csos",
+          "url_hash": "4ae6cd8e6d0d496547f20f33beb45eb59941f000049d364d66d5e9fff08417ce",
+          "title": "ToR for capacity strengthening training focusing on Human Rights–Based Project development for CSOs",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:15.106Z"
         }
       ]
     }
