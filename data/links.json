@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1276,
+      "next_id": 1277,
       "links": [
         {
           "id": 1,
@@ -50440,6 +50440,16 @@
           "title": "Pharmaceuticals Import Sales Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:17.323Z"
+        },
+        {
+          "id": 1276,
+          "code": "1276",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/DPus3bD8yk-transport-operations-manager",
+          "url_hash": "2ddd4aded8bc81b0a8050e1c0dc842788ff86878829310377c7b22989e6070e0",
+          "title": "Transport Operations Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:17.522Z"
         }
       ]
     }
