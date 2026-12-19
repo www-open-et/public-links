@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6097,
+      "next_id": 6098,
       "links": [
         {
           "id": 1,
@@ -98650,6 +98650,16 @@
           "title": "Apple iPhone 15 Pro Max 256 GB Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:47.635Z"
+        },
+        {
+          "id": 6097,
+          "code": "6097",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/mobile-phones/new-apple-iphone-17-pro-max-256-gb-silver-1tHwo3NXFHxO6b0oIOIZQbA.html",
+          "url_hash": "f5fabd1eb8187dc5ccd26b199560ff637b1ddd77e1c4978c8658a2d9c980b768",
+          "title": "New Apple iPhone 17 Pro Max 256 GB Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:48.096Z"
         }
       ]
     }
