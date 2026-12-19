@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3859,
+      "next_id": 3860,
       "links": [
         {
           "id": 1,
@@ -76270,6 +76270,16 @@
           "title": "ሸያጭ መሥራት ምትፈልጉ ሠዎች",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:27.162Z"
+        },
+        {
+          "id": 3859,
+          "code": "3859",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/agew-awi/technology-cvs/software-engineering-1vjGoDySqJehQPZsNBtpPkPH.html",
+          "url_hash": "b68e2ac2365e73e6734a8ea4e57de97b20299363c97bb17df4be9803f7ff65e1",
+          "title": "Software Engineering",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:27.461Z"
         }
       ]
     }
