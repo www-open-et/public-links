@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5113,
+      "next_id": 5114,
       "links": [
         {
           "id": 1,
@@ -88810,6 +88810,16 @@
           "title": "Tigris Jwellery Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:58.927Z"
+        },
+        {
+          "id": 5113,
+          "code": "5113",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/jewellery-and-watches/unique-bracelets-stone-5wea2uOkW36mFDw2n0HCGK9a.html",
+          "url_hash": "d31123b2bc68a28914eb2a2291bf7f4b1abe32848c7421c403e1cd88e13e7d0e",
+          "title": "Unique Bracelets Stone",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:59.308Z"
         }
       ]
     }
