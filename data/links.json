@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6500,
+      "next_id": 6501,
       "links": [
         {
           "id": 1,
@@ -102680,6 +102680,16 @@
           "title": "Powerbeats Pro Earbuds",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:44.288Z"
+        },
+        {
+          "id": 6500,
+          "code": "6500",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/headphones/pro-5s-airpod-black-nJoSDOOJxHd0hTTk4x6O8DkI.html",
+          "url_hash": "df705e27c60c00bec22936daa1db633a00621425104b5c7676f6532de8fb93a2",
+          "title": "Pro 5s Airpod Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:44.774Z"
         }
       ]
     }
