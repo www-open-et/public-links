@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2823,
+      "next_id": 2824,
       "links": [
         {
           "id": 1,
@@ -65910,6 +65910,16 @@
           "title": "System Administrator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:21.012Z"
+        },
+        {
+          "id": 2823,
+          "code": "2823",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/pjPz4KVP3H-open-bid-moterbike-injection",
+          "url_hash": "95a16686b632ba1900ef4081ee1c5db35b8f11afd9d43763d392f969a3ac98dc",
+          "title": "OPEN BID: Moterbike (Injection)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:21.279Z"
         }
       ]
     }
