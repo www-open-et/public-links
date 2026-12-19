@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6449,
+      "next_id": 6450,
       "links": [
         {
           "id": 1,
@@ -102170,6 +102170,16 @@
           "title": "Cleaning Service",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:21.674Z"
+        },
+        {
+          "id": 6449,
+          "code": "6449",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/cleaning-services/mk-car-wash-and-detailing-uVZVedW2pbsniY2yuTb16UoD.html",
+          "url_hash": "0d0a8f7b2d980d4c6512d4cb2bb42678279ce8c2241eb1c302ce88aeb64f14a7",
+          "title": "Mk Car Wash and Detailing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:22.056Z"
         }
       ]
     }
