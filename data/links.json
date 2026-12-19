@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2553,
+      "next_id": 2554,
       "links": [
         {
           "id": 1,
@@ -63210,6 +63210,16 @@
           "title": "E-TUTORS CITY MANAGER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:12.414Z"
+        },
+        {
+          "id": 2553,
+          "code": "2553",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/jRcvBVy05C-medical-data-officer",
+          "url_hash": "b50a2f9bdf54b4bb6189a20244b0ddd6dea926e35371b5215d4d774bc86f51b4",
+          "title": "Medical Data Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:12.640Z"
         }
       ]
     }
