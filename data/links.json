@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2540,
+      "next_id": 2541,
       "links": [
         {
           "id": 1,
@@ -63080,6 +63080,16 @@
           "title": "Tender Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:08.914Z"
+        },
+        {
+          "id": 2540,
+          "code": "2540",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/j8FojycNsj-readvertised-counseling-program-coordinator",
+          "url_hash": "c54add47adb78d88a6d87a58c7419b5f16e3c054330ab7458eb0e6bf639940cc",
+          "title": "Readvertised-Counseling Program Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:09.148Z"
         }
       ]
     }
