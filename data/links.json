@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6199,
+      "next_id": 6200,
       "links": [
         {
           "id": 1,
@@ -99670,6 +99670,16 @@
           "title": "Reeze Plus 6-Drawer Hairdressing Beauty Trolley(ባለ 6 መሳቢያ የውበት ሳሎን ጋሪ)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:30.608Z"
+        },
+        {
+          "id": 6199,
+          "code": "6199",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/sports-bicycles-and-fitness/dumbbel-and-burbbel-gjbB8i1ZZZuYtKQ30O0gTtzV.html",
+          "url_hash": "372718fab29f6e126fc5af84d57369c64ddc1077124abe77f99c020837ff02e4",
+          "title": "Dumbbel and Burbbel",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:31.084Z"
         }
       ]
     }
