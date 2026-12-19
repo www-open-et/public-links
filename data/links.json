@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 157,
+      "next_id": 158,
       "links": [
         {
           "id": 1,
@@ -39250,6 +39250,16 @@
           "title": "Equipment Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:55.563Z"
+        },
+        {
+          "id": 157,
+          "code": "0157",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdBsQvItQCT1wUZT7hoW-JztTOxFlX8eDajqs9nH9IvT-tdrw/viewform",
+          "url_hash": "e37a7f4b7519698a0d76b21257869505ca0f4aa26b1cd811b6cc09a8274bd023",
+          "title": "Senior Laboratory Technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:55.731Z"
         }
       ]
     }
