@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6910,
+      "next_id": 6911,
       "links": [
         {
           "id": 1,
@@ -106780,6 +106780,16 @@
           "title": "Manchester United Player Quality",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:55.807Z"
+        },
+        {
+          "id": 6910,
+          "code": "6910",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/clothing/original-madrid-kids-jersey-6uC6pQosXEsLMH9TwvS7hkHq.html",
+          "url_hash": "123631f571d4f41791322115a38b2069f0cdfeac9fa8279cac4e1ebe4557241d",
+          "title": "Original Madrid Kids Jersey",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:56.337Z"
         }
       ]
     }
