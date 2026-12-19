@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7054,
+      "next_id": 7055,
       "links": [
         {
           "id": 1,
@@ -108220,6 +108220,16 @@
           "title": "Furnished 4bdrm Villa in ቪላ +ሰርቪስ, Yeka for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:59.193Z"
+        },
+        {
+          "id": 7054,
+          "code": "7054",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/houses-apartments-for-sale/furnished-5bdrm-villa-in-samite-yeka-for-sale-ffviEPfGcpOazloiCyK5GScd.html",
+          "url_hash": "32dcf3bf9d62edf3744d13b71648527b7726a9844aed14a3f98ac2862580452d",
+          "title": "Furnished 5bdrm Villa in ሰሚት, Yeka for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:59.700Z"
         }
       ]
     }
