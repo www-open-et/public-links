@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6047,
+      "next_id": 6048,
       "links": [
         {
           "id": 1,
@@ -98150,6 +98150,16 @@
           "title": "Turkish Abaya for Muslim Women’S",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:26.184Z"
+        },
+        {
+          "id": 6047,
+          "code": "6047",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/clothing/yazenaabe-kaape-rain-poncho-nkjfsqkXQx8YZzj8PmNX0prH.html",
+          "url_hash": "0dae3c770090bc976980f779225bf9e06df94c94f25b3440c82154596e7b5518",
+          "title": "የዝናብ ካፕ (Rain Poncho)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:26.678Z"
         }
       ]
     }
