@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6066,
+      "next_id": 6067,
       "links": [
         {
           "id": 1,
@@ -98340,6 +98340,16 @@
           "title": "4bdrm Apartment in Kazanchis, Kirkos for rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:34.456Z"
+        },
+        {
+          "id": 6066,
+          "code": "6066",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/houses-apartments-for-rent/furnished-1bdrm-apartment-in-kirkos-for-rent-tD9LClLJjvpccv203RrwVbEx.html",
+          "url_hash": "1a92b2ee8baa89151c692ca4119f7b9a0eb8952d1ad738c7fc9d48e8b787a441",
+          "title": "Furnished 1bdrm Apartment in Kirkos for rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:35.215Z"
         }
       ]
     }
