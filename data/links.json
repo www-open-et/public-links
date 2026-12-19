@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5733,
+      "next_id": 5734,
       "links": [
         {
           "id": 1,
@@ -95010,6 +95010,16 @@
           "title": "3-Tier Metal Storage Trolley",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:30:07.368Z"
+        },
+        {
+          "id": 5733,
+          "code": "5733",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/storage-organization/4-layer-movable-kitchen-storage-rack-shelf-dK3Ty66O4h0rbBGbQUbeOevZ.html",
+          "url_hash": "5710eb4d3f68038e9e78ab0539274abb07a66ee282c49e48060439a47fcf1d07",
+          "title": "4-layer Movable Kitchen Storage Rack/Shelf",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:30:07.765Z"
         }
       ]
     }
