@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2797,
+      "next_id": 2798,
       "links": [
         {
           "id": 1,
@@ -65650,6 +65650,16 @@
           "title": "Electrician (Re-Advert)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:13.666Z"
+        },
+        {
+          "id": 2797,
+          "code": "2797",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/pAHEdYxHog-photography-videography-and-documentation-services",
+          "url_hash": "ed400ca4e343fb3aa18406aceab8e7d8eaf95b2548cad8a4b63adbb46b85663a",
+          "title": "Photography, Videography and Documentation Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:13.923Z"
         }
       ]
     }
