@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7218,
+      "next_id": 7219,
       "links": [
         {
           "id": 1,
@@ -109860,6 +109860,16 @@
           "title": "Nike Zoomx Gore-Tex Original Running Shoes – Ultra Comfort Edition",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:11.490Z"
+        },
+        {
+          "id": 7218,
+          "code": "7218",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/shoes/quality-shoes-yQwhm8ahvCr6inekZmfpy1cP.html",
+          "url_hash": "6fbcb1a4f4da6c21addc997bd4fc36eedf52326d96aa4d6b5c4ef9175327dfdc",
+          "title": "Quality Shoes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:11.952Z"
         }
       ]
     }
