@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3880,
+      "next_id": 3881,
       "links": [
         {
           "id": 1,
@@ -76480,6 +76480,16 @@
           "title": "Brasil World Cup Jersey",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:33.590Z"
+        },
+        {
+          "id": 3880,
+          "code": "3880",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/clothing/felt-coat-from-soaked-in-luxury-geZ2RgOjIeClpTXJTyyRmmvj.html",
+          "url_hash": "04f2e3fe2309be093627e154754e6e332628bfd5a8d2c7f3f7463fbdb0c0ceb4",
+          "title": "Felt Coat From Soaked in Luxury",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:33.859Z"
         }
       ]
     }
