@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6190,
+      "next_id": 6191,
       "links": [
         {
           "id": 1,
@@ -99580,6 +99580,16 @@
           "title": "Toyota Corolla",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:26.816Z"
+        },
+        {
+          "id": 6190,
+          "code": "6190",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/repair-services/maanenyaaweme-ayenate-seleke-enegazaalane-dawelu-at-bilu-ye-umi-7pyuktx63ZHGafzpZ9plQ574.html",
+          "url_hash": "67d598cb380ae6b2a898867cd9dca1308b93a3214ce6392350257b1575a3ff69",
+          "title": "ማንኛውም አይነት ስልክ እንገዛለን ደውሉ at Bilu_ye_umi",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:27.237Z"
         }
       ]
     }
