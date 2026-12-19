@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3806,
+      "next_id": 3807,
       "links": [
         {
           "id": 1,
@@ -75740,6 +75740,16 @@
           "title": "Sublimation Paper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:11.204Z"
+        },
+        {
+          "id": 3806,
+          "code": "3806",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/stationery/uhu-all-purpose-uhu-49W1FQpPfeeQzRexGE83d9yA.html",
+          "url_hash": "84f739473189955c0c34acee92c089de49ff145047d4caf1f285847294ee5938",
+          "title": "Uhu,All Purpose(ኡሁ)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:11.560Z"
         }
       ]
     }
