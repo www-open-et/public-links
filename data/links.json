@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5929,
+      "next_id": 5930,
       "links": [
         {
           "id": 1,
@@ -96970,6 +96970,16 @@
           "title": "Gold-Tone, Rhinestone-Embellished Bvlgari-Branded Fashion",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:31:36.986Z"
+        },
+        {
+          "id": 5929,
+          "code": "5929",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/watches/gold-toned-diamond-encrusted-patek-philippe-watch-with-a-square-44kGyhQVrSynRlX8SegYrFA6.html",
+          "url_hash": "66f085ad1ec143b445881e564a78463fee2a2a249a2e0d9da66a7372368fc210",
+          "title": "Gold-Toned, Diamond-Encrusted Patek Philippe Watch With a Square",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:31:37.452Z"
         }
       ]
     }
