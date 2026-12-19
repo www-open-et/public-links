@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2794,
+      "next_id": 2795,
       "links": [
         {
           "id": 1,
@@ -65620,6 +65620,16 @@
           "title": "TSFP Facilitators",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:12.904Z"
+        },
+        {
+          "id": 2794,
+          "code": "2794",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/p2TnpDqxJU-sponsorship-system-data-management-specialist",
+          "url_hash": "7bed079989d7ad4da9b62deb017c4eeb2a97783725d8918442f6c3f8851d765c",
+          "title": "Sponsorship System & Data Management Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:13.165Z"
         }
       ]
     }
