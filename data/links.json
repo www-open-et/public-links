@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6046,
+      "next_id": 6047,
       "links": [
         {
           "id": 1,
@@ -98140,6 +98140,16 @@
           "title": "Deriya (Indian)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:25.780Z"
+        },
+        {
+          "id": 6046,
+          "code": "6046",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/clothing/turkish-abaya-for-muslim-womens-gkUSiQvaiOGsbIlKAEp3zyH3.html",
+          "url_hash": "40e4d52924b27f24b760cf61efa489b0439cc65a6c6c97b9bfce1a13c56bcdf3",
+          "title": "Turkish Abaya for Muslim Women’S",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:26.184Z"
         }
       ]
     }
