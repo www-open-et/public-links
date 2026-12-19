@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4583,
+      "next_id": 4584,
       "links": [
         {
           "id": 1,
@@ -83510,6 +83510,16 @@
           "title": "Experienced Tutor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:32.154Z"
+        },
+        {
+          "id": 4583,
+          "code": "4583",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/child-care-and-education-services/home-tutor-beete-labeete-asethanye-pXnnYyifvz74ZJFj3c6UkbZ0.html",
+          "url_hash": "a1ce86a8edfe08e397aa516ab2eccc9c9ac4969f81d238d034bacf46c2766c3a",
+          "title": "Home Tutor ቤት ለቤት አስጠኝ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:32.519Z"
         }
       ]
     }
