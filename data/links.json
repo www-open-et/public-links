@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4233,
+      "next_id": 4234,
       "links": [
         {
           "id": 1,
@@ -80010,6 +80010,16 @@
           "title": "Electromechanical Equipment Installation and Maintenance",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:25.107Z"
+        },
+        {
+          "id": 4233,
+          "code": "4233",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/repair-services/mene-tabalaashabewo-meneme-bibalaashe-ayechanaqu-ahlOGDXHXVAkQqX0F325cWTc.html",
+          "url_hash": "b8e735b67685c599448c9f00446b679465707f7f5a8e9c3d367a5d256f015113",
+          "title": "ምን ተበላሸብዎ ምንም ቢበላሽ አይጨነቁ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:25.409Z"
         }
       ]
     }
