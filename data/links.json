@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2363,
+      "next_id": 2364,
       "links": [
         {
           "id": 1,
@@ -61310,6 +61310,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:25.977Z"
+        },
+        {
+          "id": 2363,
+          "code": "2363",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/f98QnihTUl-project-financing-cost-planning-controlling-specialist",
+          "url_hash": "b7c896ea20ba9f6df3e14c557d844e1354d62728d23282255d4841442621fade",
+          "title": "Project Financing, Cost Planning & Controlling Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:26.230Z"
         }
       ]
     }
