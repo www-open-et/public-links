@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4672,
+      "next_id": 4673,
       "links": [
         {
           "id": 1,
@@ -84400,6 +84400,16 @@
           "title": "Light Green 5 Set-Pieces Pygma Night Sleepwear",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:04.454Z"
+        },
+        {
+          "id": 4672,
+          "code": "4672",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/clothing/light-green-5set-piece-womens-pygma-kFJQdKcw6qKeclSwCVzHw4mU.html",
+          "url_hash": "7c57c928ba34cf92c3836602fd61a40c51c9469574023f9723a18c7a242fad06",
+          "title": "Light Green 5set-Piece Women's Pygma",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:04.773Z"
         }
       ]
     }
