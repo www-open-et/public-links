@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 808,
+      "next_id": 809,
       "links": [
         {
           "id": 1,
@@ -45760,6 +45760,16 @@
           "title": "Financing Appraisal Officer II (Re-advertised)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:47.374Z"
+        },
+        {
+          "id": 808,
+          "code": "0808",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/29TZGpsMga-driver",
+          "url_hash": "f11cc4e23e4ad9bf7c785859e6b12d18dd8d59d90c305c2f1b92c4cbe99bfc58",
+          "title": "Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:47.537Z"
         }
       ]
     }
