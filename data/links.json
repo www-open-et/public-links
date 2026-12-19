@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1496,
+      "next_id": 1497,
       "links": [
         {
           "id": 1,
@@ -52640,6 +52640,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:03.244Z"
+        },
+        {
+          "id": 1496,
+          "code": "1496",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/IxQVdRlv7l-community-engagement-facilitator",
+          "url_hash": "8cb753ea770beaf864503cf1aeb61b6ebc547c59c873932a2a681ec89f35a04c",
+          "title": "Community Engagement Facilitator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:03.609Z"
         }
       ]
     }
