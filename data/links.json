@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7357,
+      "next_id": 7358,
       "links": [
         {
           "id": 1,
@@ -111250,6 +111250,16 @@
           "title": "Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:15.513Z"
+        },
+        {
+          "id": 7357,
+          "code": "7357",
+          "business": "yayehutmarket",
+          "url": "https://jobs.plan-international.org/job-invite/55310/",
+          "url_hash": "0314bbf2911728277d304537290d629e2b8c3920b10013bd30c15f5065aa596f",
+          "title": "Education Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:15.992Z"
         }
       ]
     }
