@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1591,
+      "next_id": 1592,
       "links": [
         {
           "id": 1,
@@ -53590,6 +53590,16 @@
           "title": "Junior Cashier/Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:28.018Z"
+        },
+        {
+          "id": 1591,
+          "code": "1591",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/LDofriVevx-webmaster-officer",
+          "url_hash": "9af6d058654ac6a02ec51c44e541435e7542f9fc877117a51b863643fd0b448f",
+          "title": "Webmaster Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:28.219Z"
         }
       ]
     }
