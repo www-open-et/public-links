@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6706,
+      "next_id": 6707,
       "links": [
         {
           "id": 1,
@@ -104740,6 +104740,16 @@
           "title": "Internet Patch Cord Cable",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:24.078Z"
+        },
+        {
+          "id": 6706,
+          "code": "6706",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/accessories-and-supplies-for-electronics/pointer-wireless-aM4H6LEVqcFxk5Umks1VnnIq.html",
+          "url_hash": "dbe4a23d74c5363d3587e4809e6ca94f4e67d13844f14db3c2ca72dd87b1c6a1",
+          "title": "Pointer Wireless",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:24.504Z"
         }
       ]
     }
