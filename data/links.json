@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7089,
+      "next_id": 7090,
       "links": [
         {
           "id": 1,
@@ -108570,6 +108570,16 @@
           "title": "አያት አካባቢ ለጅ+3 መሠሬት የወጣለት 250 ካሬ ሺያጭ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:14.087Z"
+        },
+        {
+          "id": 7089,
+          "code": "7089",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/land-and-plots-for-sale/ayaate-zone-komefaawenede-wesethe-yamishathe-500-kaaree-botaa-1wumfv0w7LDUJJ53YrGYuc3P.html",
+          "url_hash": "1bc0bfb57846d22a95a7c6af0156a9e93d4561dfce027153def8c4aa0e37b322",
+          "title": "አያት ዞን ኮምፋውንድ ውስጥ የሚሸጥ 500 ካሬ ቦታ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:14.574Z"
         }
       ]
     }
