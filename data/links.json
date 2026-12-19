@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3860,
+      "next_id": 3861,
       "links": [
         {
           "id": 1,
@@ -76280,6 +76280,16 @@
           "title": "Software Engineering",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:27.461Z"
+        },
+        {
+          "id": 3860,
+          "code": "3860",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/accessories-and-supplies-for-electronics/splitter-8-hdml-used-qaWEk9SVuoJXH03kXm4BPiNo.html",
+          "url_hash": "258d8acac77d4f4e6603bf9fe2bf69c03fc7454b74f83de6e6430eac3c754cc4",
+          "title": "Splitter 8 HDML Used",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:27.799Z"
         }
       ]
     }
