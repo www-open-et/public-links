@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5710,
+      "next_id": 5711,
       "links": [
         {
           "id": 1,
@@ -94780,6 +94780,16 @@
           "title": "New Everlast Boxing Gloves",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:57.437Z"
+        },
+        {
+          "id": 5710,
+          "code": "5710",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/sports-bicycles-and-fitness/new-pregnancy-yoga-ball-l1O3LUrdiauVoTGrqFCpQFou.html",
+          "url_hash": "d9d22d85b03d4f6fee61cc4080c9156690e20d231fa384bf02fa493f80d35cbf",
+          "title": "New Pregnancy Yoga Ball",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:57.788Z"
         }
       ]
     }
