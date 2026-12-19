@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1451,
+      "next_id": 1452,
       "links": [
         {
           "id": 1,
@@ -52190,6 +52190,16 @@
           "title": "Project Officer – Smart Agriculture",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:53.629Z"
+        },
+        {
+          "id": 1451,
+          "code": "1451",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/HjKyH2TxdE-program-assistant",
+          "url_hash": "1624b2440dffe2cdb2ede0e7c66a1e92f2b31a97879ec65dc600e7271a6c01ac",
+          "title": "Program Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:53.850Z"
         }
       ]
     }
