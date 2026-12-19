@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1097,
+      "next_id": 1098,
       "links": [
         {
           "id": 1,
@@ -48650,6 +48650,16 @@
           "title": "Director of Human Resource Management & Administration",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:42.282Z"
+        },
+        {
+          "id": 1097,
+          "code": "1097",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8p2sBhghzs-researcher-panda-unit",
+          "url_hash": "a1a565ffa16b62d8eac3c707088996d6dd9dbfec8fc52663a98cde2fb9674798",
+          "title": "Researcher – PANDA Unit",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:42.459Z"
         }
       ]
     }
