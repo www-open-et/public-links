@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 772,
+      "next_id": 773,
       "links": [
         {
           "id": 1,
@@ -45400,6 +45400,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:40.758Z"
+        },
+        {
+          "id": 772,
+          "code": "0772",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/19hr957mTi-branch-laon-officer",
+          "url_hash": "e7475e56d748730c92bbb08d57bf14a8c68cdedde082171e0fe8c0e0efd55b66",
+          "title": "Branch Laon Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:40.926Z"
         }
       ]
     }
