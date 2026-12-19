@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4587,
+      "next_id": 4588,
       "links": [
         {
           "id": 1,
@@ -83550,6 +83550,16 @@
           "title": "Science Summer Bootcamp",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:33.579Z"
+        },
+        {
+          "id": 4587,
+          "code": "4587",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/child-care-and-education-services/tutorial-services-BNAV0ENLaozWks5FEGBOZQDn.html",
+          "url_hash": "34953f4695436a1b0da3f1658bddb7d21da2eddf429b364186a7183409ea4fae",
+          "title": "Tutorial Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:34.020Z"
         }
       ]
     }
