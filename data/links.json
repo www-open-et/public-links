@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6162,
+      "next_id": 6163,
       "links": [
         {
           "id": 1,
@@ -99300,6 +99300,16 @@
           "title": "Water Tanker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:15.082Z"
+        },
+        {
+          "id": 6162,
+          "code": "6162",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kolfe-keranio/massagers/blueidea-lcd-display-fascial-gun-uDJhGsrH0ZDJa6PJ4z5Z3Bn0.html",
+          "url_hash": "32cfc28e544cd33b59a3e2d34848348bf6685e8490b396aa5b6fd752c77770fb",
+          "title": "Blueidea LCD Display Fascial Gun",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:15.473Z"
         }
       ]
     }
