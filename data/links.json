@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 175,
+      "next_id": 176,
       "links": [
         {
           "id": 1,
@@ -39430,6 +39430,16 @@
           "title": "CUSTOMER SERVICE OFFICER I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:58.313Z"
+        },
+        {
+          "id": 175,
+          "code": "0175",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdr4ORemot9FAYyfG6akZj0QgEVkc-_R5MXzBVIf0Zue3RK4A/viewform?usp=dialog",
+          "url_hash": "ce327a79774b623608852ee77536198cfbe41a9ae848c7a5d9fa8d47467403c1",
+          "title": "CUSTOMER SERVICE OFFICER I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:58.487Z"
         }
       ]
     }
