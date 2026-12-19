@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6422,
+      "next_id": 6423,
       "links": [
         {
           "id": 1,
@@ -101900,6 +101900,16 @@
           "title": "Accelator Pedalrubber PRT No 92-0082",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:09.668Z"
+        },
+        {
+          "id": 6422,
+          "code": "6422",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/car-parts-and-accessories/brach-bokola-link-bush-kit-km-prt-no-101-8WVtZNG25qVEOTdeiDYBMYKO.html",
+          "url_hash": "7769f08884c5020d8fe2a422992d2bc403189deeb73d96c11746b79bf862e237",
+          "title": "Brach Bokola(Link Bush Kit Km) PRT No 101",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:10.116Z"
         }
       ]
     }
