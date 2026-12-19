@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7283,
+      "next_id": 7284,
       "links": [
         {
           "id": 1,
@@ -110510,6 +110510,16 @@
           "title": "Bslatoli Tesabi",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:41.462Z"
+        },
+        {
+          "id": 7283,
+          "code": "7283",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/cacino-2021-model-iGelOhZPj19D3sWxPNP646cG.html",
+          "url_hash": "7bcd05a143f6663fb020fac2a13bf821a6814b446302841f918cfd1ea80d1e40",
+          "title": "Cacino. 2021 Model",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:41.905Z"
         }
       ]
     }
