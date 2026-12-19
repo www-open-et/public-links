@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4940,
+      "next_id": 4941,
       "links": [
         {
           "id": 1,
@@ -87080,6 +87080,16 @@
           "title": "Total Cordless 3d Laser Level Kit",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:24:43.569Z"
+        },
+        {
+          "id": 4940,
+          "code": "4940",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/hand-and-power-tools/total-tile-cutter-80-cm-tCsLZyTSm5FieuJXPXKX5JEk.html",
+          "url_hash": "0e3e2d998a986b9b4c3d9d8609773db425f986fe10794a7762454d57ee77d96c",
+          "title": "Total Tile Cutter 80 Cm",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:24:43.909Z"
         }
       ]
     }
