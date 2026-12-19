@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 841,
+      "next_id": 842,
       "links": [
         {
           "id": 1,
@@ -46090,6 +46090,16 @@
           "title": "Community Mobilizer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:53.487Z"
+        },
+        {
+          "id": 841,
+          "code": "0841",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2pL9SAlDgr-clinical-psychologist",
+          "url_hash": "fbc84c053b625e23acd39b57fa0b5cea64d962ed9a0d05fbe66b195ad6cc5b0a",
+          "title": "Clinical Psychologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:53.659Z"
         }
       ]
     }
