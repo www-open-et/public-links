@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1235,
+      "next_id": 1236,
       "links": [
         {
           "id": 1,
@@ -50030,6 +50030,16 @@
           "title": "Legal Officer / Attorney",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:09.401Z"
+        },
+        {
+          "id": 1235,
+          "code": "1235",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/CDeSPwCQ3v-smart-office-administration-coordinator",
+          "url_hash": "08dfc540045aee56f8d596e7d6ca00391ecaca2ed9f24bd7e30589810624ee6d",
+          "title": "Smart Office & Administration Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:09.592Z"
         }
       ]
     }
