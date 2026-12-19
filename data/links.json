@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6113,
+      "next_id": 6114,
       "links": [
         {
           "id": 1,
@@ -98810,6 +98810,16 @@
           "title": "Kb Pump and Motor Repair የፓንፕ እና የሞተር ጥገና",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:54.272Z"
+        },
+        {
+          "id": 6113,
+          "code": "6113",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/repair-services/washing-machine-and-refrigerator-repair-CoySn2c3clTYwIQDGXtvZqkK.html",
+          "url_hash": "1011b4b02fe09fd6d9c5dd134d6df438b515672d43c34510404697cd49501859",
+          "title": "Washing Machine and Refrigerator Repair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:54.742Z"
         }
       ]
     }
