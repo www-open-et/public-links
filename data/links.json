@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 207,
+      "next_id": 208,
       "links": [
         {
           "id": 1,
@@ -39750,6 +39750,16 @@
           "title": "Human Resources Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:03.387Z"
+        },
+        {
+          "id": 207,
+          "code": "0207",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfoWu5JErtlv3Am3XjhJFNS8m20gw03AlG76zMLYm70jBuDag/viewform",
+          "url_hash": "e463e11e5ac099024a8273c26749d4e8ff74f196d847424ba50bd281a4dec7b0",
+          "title": "Project Zero Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:03.528Z"
         }
       ]
     }
