@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7226,
+      "next_id": 7227,
       "links": [
         {
           "id": 1,
@@ -109940,6 +109940,16 @@
           "title": "Skin Aqua Sunscreen Spf50",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:14.970Z"
+        },
+        {
+          "id": 7226,
+          "code": "7226",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/smart-watches/haino-teko-germany-watch-4-pro-k7w3Cn6JVmpOpMHzePG1YAwF.html",
+          "url_hash": "b07d0e664f31f3060aeb202ce54a5a992cd488ed96fbbe0f28a89065cad98d28",
+          "title": "Haino Teko —Germany—Watch 4 Pro",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:15.388Z"
         }
       ]
     }
