@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1882,
+      "next_id": 1883,
       "links": [
         {
           "id": 1,
@@ -56500,6 +56500,16 @@
           "title": "Deputy Director for Strong’HER project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:30.729Z"
+        },
+        {
+          "id": 1882,
+          "code": "1882",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/TFzraVvhax-office-manager-tourism-operations-coordinator",
+          "url_hash": "bd3f754177b6a595dbf78d426ef75b5873bc63b9f4cb60529d26c69944861453",
+          "title": "Office Manager & Tourism Operations Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:30.948Z"
         }
       ]
     }
