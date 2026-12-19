@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2474,
+      "next_id": 2475,
       "links": [
         {
           "id": 1,
@@ -62420,6 +62420,16 @@
           "title": "Senior Auto Mobile Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:52.775Z"
+        },
+        {
+          "id": 2474,
+          "code": "2474",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/hdRi8p0hSS-office-manager",
+          "url_hash": "9502e0117d52556cf7f72faabe5c4a046cd731d112c50ff4b33eda90eb9ded7a",
+          "title": "Office Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:53.043Z"
         }
       ]
     }
