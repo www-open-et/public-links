@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3146,
+      "next_id": 3147,
       "links": [
         {
           "id": 1,
@@ -69140,6 +69140,16 @@
           "title": "CONSULTANCY ANNOUNCEMENT",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:50.852Z"
+        },
+        {
+          "id": 3146,
+          "code": "3146",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xKbcFwjla1-general-manager",
+          "url_hash": "e3875288f65c5878fa6b5dfe19b715fff960a013d9ac43792b970c13a7d2da4b",
+          "title": "General Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:51.171Z"
         }
       ]
     }
