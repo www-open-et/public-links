@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5451,
+      "next_id": 5452,
       "links": [
         {
           "id": 1,
@@ -92190,6 +92190,16 @@
           "title": "Veterinary Services",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:28:10.242Z"
+        },
+        {
+          "id": 5451,
+          "code": "5451",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/pets-accessories/anti-fella-dog-shampoo-2PUYCKRVtiJ8nxUxR5t94CfD.html",
+          "url_hash": "8e26281a15e577d39e3ba98fbc512cb3eb5e804759b8df391f5491eec82b9218",
+          "title": "Anti Fella Dog Shampoo",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:28:10.594Z"
         }
       ]
     }
