@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2381,
+      "next_id": 2382,
       "links": [
         {
           "id": 1,
@@ -61490,6 +61490,16 @@
           "title": "Sales and Marketing Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:30.529Z"
+        },
+        {
+          "id": 2381,
+          "code": "2381",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/fWawx5nBZc-banking-business-officer-i",
+          "url_hash": "88130d6026e8add8cd45045dac4f252e983e1dc2851427f881d2d22ffe179193",
+          "title": "Banking Business Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:30.761Z"
         }
       ]
     }
