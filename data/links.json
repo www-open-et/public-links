@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3196,
+      "next_id": 3197,
       "links": [
         {
           "id": 1,
@@ -69640,6 +69640,16 @@
           "title": "Import/Export Documentation Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:04.970Z"
+        },
+        {
+          "id": 3196,
+          "code": "3196",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/yYb7c9gcug-manager-district-business",
+          "url_hash": "39606d5ec5a23b87b4b9a387ca470141b64ef39f77324819ae051ab9aaaf1abe",
+          "title": "Manager, District Business",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:05.187Z"
         }
       ]
     }
