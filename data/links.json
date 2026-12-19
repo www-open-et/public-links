@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5005,
+      "next_id": 5006,
       "links": [
         {
           "id": 1,
@@ -87730,6 +87730,16 @@
           "title": "Philips Electric Iron ፊሊፕስ ካውያ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:08.265Z"
+        },
+        {
+          "id": 5005,
+          "code": "5005",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/home-appliances/qurtz-16-kg-waching-machine-93OsyCA4teqAUubCmpLHIXJt.html",
+          "url_hash": "7e7b63c7d000555a12f304ed2dee1b5f8b576244b882eb3898b930435b68fba1",
+          "title": "Qurtz 16 Kg Waching Machine",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:08.637Z"
         }
       ]
     }
