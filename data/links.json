@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 606,
+      "next_id": 607,
       "links": [
         {
           "id": 1,
@@ -43740,6 +43740,16 @@
           "title": "Project Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:11.240Z"
+        },
+        {
+          "id": 606,
+          "code": "0606",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/project-driver-fe31481d",
+          "url_hash": "51bd288c8ca578e985f5bfb033e4a3da696cf291ba13eafec02172696f267b5f",
+          "title": "Project Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:11.404Z"
         }
       ]
     }
