@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4238,
+      "next_id": 4239,
       "links": [
         {
           "id": 1,
@@ -80060,6 +80060,16 @@
           "title": "Sales and Promotion",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:26.859Z"
+        },
+        {
+          "id": 4238,
+          "code": "4238",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/sales-and-telemarketing-cvs/sales-and-telemarketing-q2VY6rhhmFGtC7yBiwqcDPzW.html",
+          "url_hash": "8350cc856a36b50251970d9a344481e1eb1dcdfbed75c9aa0a309ac2c881bca2",
+          "title": "Sales and Telemarketing",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:27.190Z"
         }
       ]
     }
