@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1535,
+      "next_id": 1536,
       "links": [
         {
           "id": 1,
@@ -53030,6 +53030,16 @@
           "title": "Regional TA for Gavi TCA project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:15.797Z"
+        },
+        {
+          "id": 1535,
+          "code": "1535",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/JtpNiFzQPr-it-training-officer",
+          "url_hash": "5fec5a8dbff306347917fa39eb5fc356de27d6d8400361340a4b6520cf6c92bf",
+          "title": "IT & Training Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:15.982Z"
         }
       ]
     }
