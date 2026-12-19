@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4384,
+      "next_id": 4385,
       "links": [
         {
           "id": 1,
@@ -81520,6 +81520,16 @@
           "title": "Laptop Bag",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:23.826Z"
+        },
+        {
+          "id": 4384,
+          "code": "4384",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/bags/laptop-bag-strr7Uvva6H5R6SHt3nThN8T.html",
+          "url_hash": "404a5a8d772541e08571c11f7b73590a4c5e66e9aa7068a147b1dc10e3f4659a",
+          "title": "Laptop Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:24.156Z"
         }
       ]
     }
