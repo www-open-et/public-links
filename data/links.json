@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4289,
+      "next_id": 4290,
       "links": [
         {
           "id": 1,
@@ -80570,6 +80570,16 @@
           "title": "Original Hp Designjet 712 Ink",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:43.880Z"
+        },
+        {
+          "id": 4289,
+          "code": "4289",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/accessories-and-supplies-for-electronics/printer-ink-4YpAVB4uqPV5aIhOomCbNNUT.html",
+          "url_hash": "2adbcedd1092271b8ef71ac5fa68845c34139f978ca90391e2cb0399c057d8f0",
+          "title": "Printer Ink",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:44.167Z"
         }
       ]
     }
