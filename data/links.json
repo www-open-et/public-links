@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6028,
+      "next_id": 6029,
       "links": [
         {
           "id": 1,
@@ -97960,6 +97960,16 @@
           "title": "Arabic , Amharic , Afaan Oromo Tutor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:18.086Z"
+        },
+        {
+          "id": 6028,
+          "code": "6028",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/jimma/driver-cvs/car-driver-3Q90uEwL2jGSV4oaOuhejavb.html",
+          "url_hash": "7273230bba266a7a63bf64a41c75796f4f89847026cc8a65345f91a2bec24e3d",
+          "title": "Car Driver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:18.487Z"
         }
       ]
     }
