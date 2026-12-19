@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7424,
+      "next_id": 7425,
       "links": [
         {
           "id": 1,
@@ -111920,6 +111920,16 @@
           "title": "16 Job Vacancies in Banking, IT, Audit and Management – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:42:47.736Z"
+        },
+        {
+          "id": 7424,
+          "code": "7424",
+          "business": "yayehutmarket",
+          "url": "https://rammisbank.et/jobs/apply/163",
+          "url_hash": "0a182e3e2358c2254957b594664dc113e3530edae726c9e11174f76f8bebbc23",
+          "title": "16 Job Vacancies in Banking, IT, Audit and Management – 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:42:48.243Z"
         }
       ]
     }
