@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3109,
+      "next_id": 3110,
       "links": [
         {
           "id": 1,
@@ -68770,6 +68770,16 @@
           "title": "Senior Procurement Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:40.531Z"
+        },
+        {
+          "id": 3109,
+          "code": "3109",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wRkZwtRLF8-senior-solar-sales-officer",
+          "url_hash": "ffbb677c18649238da18fbb6630145fa0c7d277f348eeae943f3b17d5e8a227d",
+          "title": "Senior Solar Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:40.791Z"
         }
       ]
     }
