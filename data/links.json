@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3396,
+      "next_id": 3397,
       "links": [
         {
           "id": 1,
@@ -71640,6 +71640,16 @@
           "title": "Cashier / Data Encoder/ የምድር ሚዛን Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:08.435Z"
+        },
+        {
+          "id": 3396,
+          "code": "3396",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/b5FqoWRBpGWBxJyh9",
+          "url_hash": "5d7e276ba13d25e5ec249e67ef2977d876527610b8b0ba077f8f1f688e8e5a85",
+          "title": "Laboratory technician/technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:08.735Z"
         }
       ]
     }
