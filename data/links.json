@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2646,
+      "next_id": 2647,
       "links": [
         {
           "id": 1,
@@ -64140,6 +64140,16 @@
           "title": "Office Support Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:35.419Z"
+        },
+        {
+          "id": 2646,
+          "code": "2646",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/lUcH3qLfNN-marketing-manager",
+          "url_hash": "e8fd05f68697a382565d0188cdf6131255c945f89d6d4256461b1dde058b290b",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:35.650Z"
         }
       ]
     }
