@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1174,
+      "next_id": 1175,
       "links": [
         {
           "id": 1,
@@ -49420,6 +49420,16 @@
           "title": "Construction Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:57.239Z"
+        },
+        {
+          "id": 1174,
+          "code": "1174",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/AYzzrInBct-hr-and-property-administration-manager",
+          "url_hash": "acd558b0003ce4ec586041615d5fe1b4256a10d7bab6a08aa0b177201b1a81f6",
+          "title": "HR and Property Administration Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:57.420Z"
         }
       ]
     }
