@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2672,
+      "next_id": 2673,
       "links": [
         {
           "id": 1,
@@ -64400,6 +64400,16 @@
           "title": "Tax & Customs Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:41.945Z"
+        },
+        {
+          "id": 2672,
+          "code": "2672",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/m8i0Ayf2pi-regional-up-country-sales-manager",
+          "url_hash": "d3d9ca17de79b341cc80db5edbe89a004f1edcb5638fd995835680d1a8951ba9",
+          "title": "Regional up country sales manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:42.186Z"
         }
       ]
     }
