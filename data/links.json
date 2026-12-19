@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1826,
+      "next_id": 1827,
       "links": [
         {
           "id": 1,
@@ -55940,6 +55940,16 @@
           "title": "General foreman",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:18.508Z"
+        },
+        {
+          "id": 1826,
+          "code": "1826",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/RjtIRKaqoo-senior-human-resource-officerhr-head",
+          "url_hash": "1aec51d72b6037121840067bc5d30c502d203a5adfbdbae6c4a5aa768e7fb5ae",
+          "title": "Senior Human Resource Officer/HR Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:18.720Z"
         }
       ]
     }
