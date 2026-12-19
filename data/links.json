@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3824,
+      "next_id": 3825,
       "links": [
         {
           "id": 1,
@@ -75920,6 +75920,16 @@
           "title": "Metal Dectector(መፈተሻ)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:16.522Z"
+        },
+        {
+          "id": 3824,
+          "code": "3824",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tools-accessories/mini-loky-pistra-AT3mhH8T5pLaJ67isFOvnBRb.html",
+          "url_hash": "6f3304618d51e2b7618eb66c5f42192847eb7b59794756f0e053dcce17604dc8",
+          "title": "Mini Loky Pistra",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:16.807Z"
         }
       ]
     }
