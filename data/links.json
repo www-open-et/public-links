@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4216,
+      "next_id": 4217,
       "links": [
         {
           "id": 1,
@@ -79840,6 +79840,16 @@
           "title": "ሁዲ ላይ ህትመት እንሰራን",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:19.309Z"
+        },
+        {
+          "id": 4216,
+          "code": "4216",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/maage-enaa-yaweha-kodaa-laaye-logo-hetemate-enesaraalane-imo3s04qwMFDIB5lyAoajvI3.html",
+          "url_hash": "5dee9fa07aa7b58461c72728022ddd374feb0192589792291f150ef284abc47f",
+          "title": "ማግ እና የውሀ ኮዳ ላይ ሎጎ ህትመት እንሰራለን::",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:19.748Z"
         }
       ]
     }
