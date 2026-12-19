@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7146,
+      "next_id": 7147,
       "links": [
         {
           "id": 1,
@@ -109140,6 +109140,16 @@
           "title": "150 ካሬ Villa Ayat ለባንክ ይቻላል ዋጋ 16million",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:38.920Z"
+        },
+        {
+          "id": 7146,
+          "code": "7146",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/new-builds/2bdrm-apartment-in-baala-2-manyetaa-97kaaree-thaqelaalaa-yeka-for-sale-kmewPYyN7U0Hw3r0F5mIsaLa.html",
+          "url_hash": "0f04d13ba6f85a01f3010b9536802813cc7dd4b481113d3548997e06ccaa1961",
+          "title": "2bdrm Apartment In ባለ 2 መኝታ 97ካሬ ጠቅላላ, Yeka For Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:39.300Z"
         }
       ]
     }
