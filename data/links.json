@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2733,
+      "next_id": 2734,
       "links": [
         {
           "id": 1,
@@ -65010,6 +65010,16 @@
           "title": "NATIONAL PROJECT COORDINATOR (NPC)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:57.152Z"
+        },
+        {
+          "id": 2733,
+          "code": "2733",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/nUZrKcP4DW-machinist",
+          "url_hash": "cd468620b971001ac3775351b4333eb3259e36b61991202b2bcc0d419f81bb14",
+          "title": "Machinist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:57.386Z"
         }
       ]
     }
