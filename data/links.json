@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2773,
+      "next_id": 2774,
       "links": [
         {
           "id": 1,
@@ -65410,6 +65410,16 @@
           "title": "Senior Secretaries",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:07.262Z"
+        },
+        {
+          "id": 2773,
+          "code": "2773",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/obmYjsRCNf-junior-accountant-ar-and-collection-o2c",
+          "url_hash": "7a6b9ae4250f2b1f9ad9fbed70e30c0d30d9fee291718aaa467c20e59184cdd6",
+          "title": "Junior Accountant - AR and Collection (O2C)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:07.498Z"
         }
       ]
     }
