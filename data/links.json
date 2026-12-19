@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3830,
+      "next_id": 3831,
       "links": [
         {
           "id": 1,
@@ -75980,6 +75980,16 @@
           "title": "Kids Play Mat",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:18.550Z"
+        },
+        {
+          "id": 3830,
+          "code": "3830",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/abm-tv-55-inch-1bXk1KL513C1M4ywQqM4Kbv2.html",
+          "url_hash": "75cca36e2b1bcb5736e81e76e4a61c7d123b1e69de4b8939b336c2b29867abac",
+          "title": "(Abm Tv 55 Inch )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:18.840Z"
         }
       ]
     }
