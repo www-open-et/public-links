@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5101,
+      "next_id": 5102,
       "links": [
         {
           "id": 1,
@@ -88690,6 +88690,16 @@
           "title": "6bdrm House in የሚሸጥ ቤት ወሰን አካባቢ , Bole for sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:25:53.913Z"
+        },
+        {
+          "id": 5101,
+          "code": "5101",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/houses-apartments-for-sale/7bdrm-house-in-saamite-456kaamee-je-1-bole-for-sale-xEcG0yaWoWBnzuy1vG8gOLCu.html",
+          "url_hash": "dad174630a4e71fd3212bdede1976c0042aff865c7f66e81e0667bfca00af867",
+          "title": "7bdrm House in ሳሚት 456ካሜ ጅ+1 , Bole for sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:25:54.305Z"
         }
       ]
     }
