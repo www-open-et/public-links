@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2397,
+      "next_id": 2398,
       "links": [
         {
           "id": 1,
@@ -61650,6 +61650,16 @@
           "title": "Professional Electrical Engineer (Supervisor)AV",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:34.328Z"
+        },
+        {
+          "id": 2397,
+          "code": "2397",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/g1LbfLertu-digital-marketer-on-behalf-of-yusra-homes",
+          "url_hash": "15a64a77bb8676141ebac3e2a50d93879e799901a22a12fccf17d14534e4362a",
+          "title": "Digital Marketer- On behalf of Yusra Homes",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:34.546Z"
         }
       ]
     }
