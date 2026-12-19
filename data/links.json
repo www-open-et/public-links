@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6432,
+      "next_id": 6433,
       "links": [
         {
           "id": 1,
@@ -102000,6 +102000,16 @@
           "title": "Triangle Tire All in Stock",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:14.136Z"
+        },
+        {
+          "id": 6432,
+          "code": "6432",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/cars/byd-yuan-up-2025-teal-Bkh5gHAQO92pLmpGLjcUng9W.html",
+          "url_hash": "97a7daff7f9a161b28a76a16bee7c9477273b133f765911acbc009ff3d921e6c",
+          "title": "BYD Yuan Up 2025 Teal",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:14.581Z"
         }
       ]
     }
