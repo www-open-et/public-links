@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6009,
+      "next_id": 6010,
       "links": [
         {
           "id": 1,
@@ -97770,6 +97770,16 @@
           "title": "10kw Solar Panel,Invertor and Lithium Ion Batteries",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:10.249Z"
+        },
+        {
+          "id": 6009,
+          "code": "6009",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/power-equipments/5kw-solar-panel-invertor-and-lithium-ion-batteries-psLjLJKpauSSaLmOKBmETRyW.html",
+          "url_hash": "37a1d488a04d392c8cfe355591d9779d532e1223b6783de6dbf1df50679beb87",
+          "title": "5kw Solar Panel Invertor and Lithium Ion Batteries",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:10.653Z"
         }
       ]
     }
