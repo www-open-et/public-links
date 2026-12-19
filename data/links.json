@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2370,
+      "next_id": 2371,
       "links": [
         {
           "id": 1,
@@ -61380,6 +61380,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:11:27.699Z"
+        },
+        {
+          "id": 2370,
+          "code": "2370",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/fIhn87UBoz-network-engineer",
+          "url_hash": "acde74da3e1376c8bf6b841d53db26bd991b9e6a2363b668df88f2755f8a5b4b",
+          "title": "NETWORK ENGINEER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:11:27.933Z"
         }
       ]
     }
