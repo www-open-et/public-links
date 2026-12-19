@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4250,
+      "next_id": 4251,
       "links": [
         {
           "id": 1,
@@ -80180,6 +80180,16 @@
           "title": "OTEETO KS2 Kids Smart Watch Original With SIM Card Insert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:30.866Z"
+        },
+        {
+          "id": 4250,
+          "code": "4250",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/smart-watches/smart-watch-smartwatch-haino-teko-sq-15-ultra-3-rWeDvoeHsUatB581ZQ7z5DGt.html",
+          "url_hash": "c691e5a8d4bd5b18e3435d85bc58efb4d3414d3a229802d129363b03bd8f35f6",
+          "title": "Smart Watch (Smartwatch) Haino Teko Sq-15 Ultra 3",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:31.181Z"
         }
       ]
     }
