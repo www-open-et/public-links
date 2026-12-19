@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 579,
+      "next_id": 580,
       "links": [
         {
           "id": 1,
@@ -43470,6 +43470,16 @@
           "title": "PAPDA – Internship Opportunities in 4 Functional Areas | 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:06.735Z"
+        },
+        {
+          "id": 579,
+          "code": "0579",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/people-and-culture-associate-g-6-ta-6-months-00139718-addis-ababa-ethiopia-esar-d28f972e",
+          "url_hash": "9e3a974873e0e0a4912c5c90018a330b47f3190b6971139af8222780c6d0b579",
+          "title": "People and Culture Associate (G-6), TA (6 months), #00139718, Addis Ababa - Ethiopia, ESAR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:06.892Z"
         }
       ]
     }
