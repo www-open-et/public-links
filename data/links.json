@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3243,
+      "next_id": 3244,
       "links": [
         {
           "id": 1,
@@ -70110,6 +70110,16 @@
           "title": "Associate Researcher I - Public Health and Research Coordination",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:23.948Z"
+        },
+        {
+          "id": 3243,
+          "code": "3243",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/zRze3FINyc-warehouse-officer",
+          "url_hash": "78f659cf73fc999fc7329e2122dc1b6cecf87eb64de72b7f03218042ab3b3a9c",
+          "title": "Warehouse Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:24.474Z"
         }
       ]
     }
