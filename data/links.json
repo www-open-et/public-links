@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3879,
+      "next_id": 3880,
       "links": [
         {
           "id": 1,
@@ -76470,6 +76470,16 @@
           "title": "Car Cleaner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:33.303Z"
+        },
+        {
+          "id": 3879,
+          "code": "3879",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/clothing/brasil-world-cup-jersey-d5fBKgeP6cpLOK3TJuhAyr0a.html",
+          "url_hash": "1b14c7e88b5189b09174ee184d673c1b12464fd02c802aadcbcfdd0cef6a5e1a",
+          "title": "Brasil World Cup Jersey",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:33.590Z"
         }
       ]
     }
