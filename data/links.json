@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1443,
+      "next_id": 1444,
       "links": [
         {
           "id": 1,
@@ -52110,6 +52110,16 @@
           "title": "Banking Center Manager, Grade C (Wolkite Town)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:51.936Z"
+        },
+        {
+          "id": 1443,
+          "code": "1443",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Hch2CVpOO5-project-manager-danida",
+          "url_hash": "bf02f8e77255307cbf450dd1cc8436994809d12ec08c2778f09a84fffb5f2cc2",
+          "title": "Project Manager - DANIDA",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:52.113Z"
         }
       ]
     }
