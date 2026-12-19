@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7284,
+      "next_id": 7285,
       "links": [
         {
           "id": 1,
@@ -110520,6 +110520,16 @@
           "title": "Cacino. 2021 Model",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:41.905Z"
+        },
+        {
+          "id": 7284,
+          "code": "7284",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/trucks-commercial-agricultiral/cacion-2016-model-3wU7XLtJiHoQUHAwyeng4jq0.html",
+          "url_hash": "dffe6beb212b2696bed792bf6336a6b7e968f61f3008b7083dba451797a2c47f",
+          "title": "Cacion. 2016. Model",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:42.392Z"
         }
       ]
     }
