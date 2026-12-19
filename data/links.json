@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5300,
+      "next_id": 5301,
       "links": [
         {
           "id": 1,
@@ -90680,6 +90680,16 @@
           "title": "New Samsung Galaxy Z Flip7 512 GB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:11.122Z"
+        },
+        {
+          "id": 5300,
+          "code": "5300",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/samsung-galaxy-m05-64-gb-blue-4XjCEb6GG8vBhmSuBoRW1KQB.html",
+          "url_hash": "770fa0978d788382293e45ef0d9899f024a811e67bb4f9778069737e009baac6",
+          "title": "Samsung Galaxy M05 64 GB Blue",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:11.528Z"
         }
       ]
     }
