@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2592,
+      "next_id": 2593,
       "links": [
         {
           "id": 1,
@@ -63600,6 +63600,16 @@
           "title": "Quality Improvement Officer (re-post )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:22.014Z"
+        },
+        {
+          "id": 2592,
+          "code": "2592",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/kEY7bUQRIp-experienced-all-round-chef",
+          "url_hash": "0387c31194eb0dfda602a1927ba0ce4faf90acd675c624fc3724eaa75d1dbecd",
+          "title": "EXPERIENCED ALL-ROUND CHEF",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:22.263Z"
         }
       ]
     }
