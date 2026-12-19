@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3174,
+      "next_id": 3175,
       "links": [
         {
           "id": 1,
@@ -69420,6 +69420,16 @@
           "title": "Internship Program",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:58.729Z"
+        },
+        {
+          "id": 3174,
+          "code": "3174",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/xvFNZdMkTU-civil-engineer-construction-management",
+          "url_hash": "3a18a2d2727d1e5a40cb8b455aa645baded1fdae6dfb099dbce56ffb3b9594a5",
+          "title": "Civil Engineer / Construction Management",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:59.032Z"
         }
       ]
     }
