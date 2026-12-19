@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 888,
+      "next_id": 889,
       "links": [
         {
           "id": 1,
@@ -46560,6 +46560,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:02.128Z"
+        },
+        {
+          "id": 888,
+          "code": "0888",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/45T4pN50Av-general-manager-social-business",
+          "url_hash": "0cab62c50173b7ae41669cf4cdd1e5cec95ccdc805f5438f0c80a73fb4619942",
+          "title": "General Manager -Social Business",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:02.349Z"
         }
       ]
     }
