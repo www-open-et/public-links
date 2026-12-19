@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3766,
+      "next_id": 3767,
       "links": [
         {
           "id": 1,
@@ -75340,6 +75340,16 @@
           "title": "Senior Acountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:59.133Z"
+        },
+        {
+          "id": 3766,
+          "code": "3766",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/salon-equipment/barber-chair-9SaejSONt83eVctFLOMBpxVX.html",
+          "url_hash": "c6f26a3980bab6d69e4666a9d43035cdc9abfaa29ecb6e7260f8d50114d412fe",
+          "title": "Barber Chair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:59.395Z"
         }
       ]
     }
