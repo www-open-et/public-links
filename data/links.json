@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1133,
+      "next_id": 1134,
       "links": [
         {
           "id": 1,
@@ -49010,6 +49010,16 @@
           "title": "Senior Legal Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:49.370Z"
+        },
+        {
+          "id": 1133,
+          "code": "1133",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/9WCyGEFbPJ-terms-of-reference-for-regional-manager-south-ethiopia",
+          "url_hash": "dd23ea8115c2fc881a5a41acce0de9791c2a6576e9d64b7865fd6cfbe2fed50f",
+          "title": "Terms of reference for Regional Manager – South Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:49.560Z"
         }
       ]
     }
