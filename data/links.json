@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5194,
+      "next_id": 5195,
       "links": [
         {
           "id": 1,
@@ -89620,6 +89620,16 @@
           "title": "Tg Flora Gardening/Landscaping Indoor Plants(Soil,Grass,Pots Plant)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:30.416Z"
+        },
+        {
+          "id": 5194,
+          "code": "5194",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/13pcs-portable-travel-makeup-brush-set-fdjNW0XeU9i6aHimKzHi3pbV.html",
+          "url_hash": "8722d59a66fd6a4eb0f4d7a268c1b7d55f0f7316b5bcb3b5b5eb351c8477ef99",
+          "title": "13pcs Portable Travel Makeup Brush Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:30.768Z"
         }
       ]
     }
