@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7463,
+      "next_id": 7464,
       "links": [
         {
           "id": 1,
@@ -112310,6 +112310,16 @@
           "title": "Human Resource Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:06.801Z"
+        },
+        {
+          "id": 7463,
+          "code": "7463",
+          "business": "yayehutmarket",
+          "url": "https://t.me/ecff_09",
+          "url_hash": "413ee0677d9c9c7c8e848cc45a7c58bdf11fd89b4517b4802aaa6e4df3de443d",
+          "title": "CONSULTANCY ANNOUNCEMENT",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:07.230Z"
         }
       ]
     }
