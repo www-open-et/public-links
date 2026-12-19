@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7577,
+      "next_id": 7578,
       "links": [
         {
           "id": 1,
@@ -113450,6 +113450,16 @@
           "title": "BAN-DRCE Job Vacancies 2026 – Fresh Graduates and Experienced Professionals",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:44:02.484Z"
+        },
+        {
+          "id": 7577,
+          "code": "7577",
+          "business": "yayehutmarket",
+          "url": "https://www.linkedin.com/company/dashen-bank-official-page",
+          "url_hash": "a1827766002c49990c138e13fee850c17a00761ef9aa9e092b44df02861bd45b",
+          "title": "Junior Attorney, Litigation for Addis Ababa, Head Office",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:44:03.009Z"
         }
       ]
     }
