@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2650,
+      "next_id": 2651,
       "links": [
         {
           "id": 1,
@@ -64180,6 +64180,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:36.355Z"
+        },
+        {
+          "id": 2650,
+          "code": "2650",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/lWL0u1ePcX-procurement-and-logistics-coordinator",
+          "url_hash": "2d3e4bb80875cf1043d9a3467da096414e04d0f381d499e21b8353220bc1c2de",
+          "title": "Procurement and Logistics Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:36.579Z"
         }
       ]
     }
