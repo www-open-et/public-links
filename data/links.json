@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1435,
+      "next_id": 1436,
       "links": [
         {
           "id": 1,
@@ -52030,6 +52030,16 @@
           "title": "Digital Marketing and Social Media Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:50.316Z"
+        },
+        {
+          "id": 1435,
+          "code": "1435",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/HWILPqlsRp-mechanical-engineering-cnc-operator",
+          "url_hash": "0e6d02d780e7d2267d58a566e5f3baa5953528be925d323594140b2cf4582350",
+          "title": "mechanical engineering (cnc operator )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:50.555Z"
         }
       ]
     }
