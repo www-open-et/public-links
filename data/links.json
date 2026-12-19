@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3719,
+      "next_id": 3720,
       "links": [
         {
           "id": 1,
@@ -74870,6 +74870,16 @@
           "title": "Only Baby\" Electrical Breast Pumb የእጅ ንክኪ አልባ ጡት ማለቢያ!",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:45.190Z"
+        },
+        {
+          "id": 3719,
+          "code": "3719",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/maternity-and-pregnancy/only-hands-free-electric-breast-pump-tLibZ6mGFDNHhzle8pSYsJX5.html",
+          "url_hash": "be33c58f3971dd82a5776b496840d03a536c173dd86013c8b849a244d6ac710b",
+          "title": "Only Hands Free Electric Breast Pump",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:45.471Z"
         }
       ]
     }
