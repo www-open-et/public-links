@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6772,
+      "next_id": 6773,
       "links": [
         {
           "id": 1,
@@ -105400,6 +105400,16 @@
           "title": "Abbysinian Parrots",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:53.221Z"
+        },
+        {
+          "id": 6772,
+          "code": "6772",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/birds/laganaa-sethotaa-christmas-gift-abissina-parrots-A3LFveiW6a6ymcW3eZ3h9cAB.html",
+          "url_hash": "08f26ac4f37989e6c91e6b08ba8e3196a552734ef29cbf9589f51d81c85a41d8",
+          "title": "ለገና ስጦታ(Christmas Gift) Abissina Parrots",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:53.602Z"
         }
       ]
     }
