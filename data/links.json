@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 195,
+      "next_id": 196,
       "links": [
         {
           "id": 1,
@@ -39630,6 +39630,16 @@
           "title": "Business Development & Project Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:01.598Z"
+        },
+        {
+          "id": 195,
+          "code": "0195",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSehyOAF5LG4fxqAxQwpdKEBSEJTpu-dbXIpWKOsjbdSNhtRPw/viewform?usp=sharing&ouid=115806127621295672851",
+          "url_hash": "050b4194273d96aea0c72f73f98e590af6d564e617640e4e18801a3a2c8821ad",
+          "title": "After sales engineer(fresh graduates)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:01.769Z"
         }
       ]
     }
