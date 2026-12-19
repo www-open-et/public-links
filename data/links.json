@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4221,
+      "next_id": 4222,
       "links": [
         {
           "id": 1,
@@ -79890,6 +79890,16 @@
           "title": "Post Card Enseralen (የጥሪ ካርድ እንሰራለን)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:20:21.157Z"
+        },
+        {
+          "id": 4221,
+          "code": "4221",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/printing-services/stamp-enseralen-3OGQB8pxvRxIXyTvxtKvXuYb.html",
+          "url_hash": "df2a7c6603fe9fab01d95ef104afd25fcee9a634c831d395abf8b5285e2865ad",
+          "title": "Stamp Enseralen",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:20:21.457Z"
         }
       ]
     }
