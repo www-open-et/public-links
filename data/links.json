@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6562,
+      "next_id": 6563,
       "links": [
         {
           "id": 1,
@@ -103300,6 +103300,16 @@
           "title": "E.L.F. Soap Brow",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:11.129Z"
+        },
+        {
+          "id": 6562,
+          "code": "6562",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/massagers/4-in-1-massager-dvHxInyuZZiVLPMeQYbSsBjH.html",
+          "url_hash": "779d609769c7671dbb8b788db876906dddbe0fe8988ff8537b3d154364b0547f",
+          "title": "4 in 1 Massager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:11.511Z"
         }
       ]
     }
