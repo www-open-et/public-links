@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5303,
+      "next_id": 5304,
       "links": [
         {
           "id": 1,
@@ -90710,6 +90710,16 @@
           "title": "Samsung Galaxy S22 5G 256 GB Black",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:12.420Z"
+        },
+        {
+          "id": 5303,
+          "code": "5303",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/samsung-galaxy-s22-ultra-256-gb-black-hdtgPgYfe2VGekodPpciHQKC.html",
+          "url_hash": "92c06b19d7d4fc86aa21935b74864b494fb075e11a1b9cb17a2abeb3466a3ef3",
+          "title": "Samsung Galaxy S22 Ultra 256 GB Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:12.777Z"
         }
       ]
     }
