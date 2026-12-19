@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4698,
+      "next_id": 4699,
       "links": [
         {
           "id": 1,
@@ -84660,6 +84660,16 @@
           "title": "Building for Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:13.550Z"
+        },
+        {
+          "id": 4698,
+          "code": "4698",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/building-for-rent-iqoxCjkhYk22rEiSe9wCJKUh.html",
+          "url_hash": "8ce787edcf1c0bf79e0c3a025d5a78a4d2207869c091bc4c4d8b7dac101b49a2",
+          "title": "Building for Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:13.924Z"
         }
       ]
     }
