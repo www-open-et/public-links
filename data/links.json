@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 481,
+      "next_id": 482,
       "links": [
         {
           "id": 1,
@@ -42490,6 +42490,16 @@
           "title": "Hotel and Security Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:49.959Z"
+        },
+        {
+          "id": 481,
+          "code": "0481",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/hr-intern-667de89d",
+          "url_hash": "9fab8828480c026f22baf5deb9c8a1b1bbe0d7858fa1cd534599d723a0e59e2e",
+          "title": "HR Intern",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:50.135Z"
         }
       ]
     }
