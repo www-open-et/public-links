@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7061,
+      "next_id": 7062,
       "links": [
         {
           "id": 1,
@@ -108290,6 +108290,16 @@
           "title": "Food Warmer/Chafing Dish",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:40:02.248Z"
+        },
+        {
+          "id": 7061,
+          "code": "7061",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/kitchen-and-dining/jubake-hand-mixer-with-turbo-botton-fqlvWOLZdX5F0rHFkKnISIQV.html",
+          "url_hash": "dc58ef3692dae5e9f5886558d1b8b5edfbc7fad00f0513bf8a4f911c85d9590f",
+          "title": "Jubake Hand Mixer With Turbo Botton",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:40:02.792Z"
         }
       ]
     }
