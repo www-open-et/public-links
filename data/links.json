@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3359,
+      "next_id": 3360,
       "links": [
         {
           "id": 1,
@@ -71270,6 +71270,16 @@
           "title": "Zemen Insurance S.C Job Vacancy 2026 – 3 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:57.969Z"
+        },
+        {
+          "id": 3359,
+          "code": "3359",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/MdSkSu8FaaVDVVTd9",
+          "url_hash": "b5132cd2ed2f6b7c34e3da74c1a84e45d08ab4fb2e189a9769948899a733fba8",
+          "title": "Junior Software developer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:58.239Z"
         }
       ]
     }
