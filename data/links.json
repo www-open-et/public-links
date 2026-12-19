@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 847,
+      "next_id": 848,
       "links": [
         {
           "id": 1,
@@ -46150,6 +46150,16 @@
           "title": "Receptionist-GIZ Minaye Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:54.532Z"
+        },
+        {
+          "id": 847,
+          "code": "0847",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/2xDoWamNlE-human-resource-facility-supervisor",
+          "url_hash": "05c30bf1e051ba89390a85e6a273e7f5610299cec2475d90f5e2663eccf72f71",
+          "title": "Human Resource & Facility Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:54.695Z"
         }
       ]
     }
