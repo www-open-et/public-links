@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6558,
+      "next_id": 6559,
       "links": [
         {
           "id": 1,
@@ -103260,6 +103260,16 @@
           "title": "87 L Refrigerator With Free Delivery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:09.190Z"
+        },
+        {
+          "id": 6558,
+          "code": "6558",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/kitchen-appliances/kitchen-scale-upto-10-kg-hZoQqjIhqKQggc3CYOfsecYz.html",
+          "url_hash": "f468c77c6054ada156593e15018d7756f7064de9de565c784420867c651d8ff8",
+          "title": "Kitchen Scale Upto 10 Kg",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:09.660Z"
         }
       ]
     }
