@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 986,
+      "next_id": 987,
       "links": [
         {
           "id": 1,
@@ -47540,6 +47540,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:21.052Z"
+        },
+        {
+          "id": 986,
+          "code": "0986",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/6Q0YbhFtPJ-case-management-supervisor",
+          "url_hash": "c1ac38d8543f2c6a8bf85e0524f45588fce56d8a94cca5d91bc9b7691041fb16",
+          "title": "Case Management Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:21.244Z"
         }
       ]
     }
