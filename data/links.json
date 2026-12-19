@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 761,
+      "next_id": 762,
       "links": [
         {
           "id": 1,
@@ -45290,6 +45290,16 @@
           "title": "Driver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:38.758Z"
+        },
+        {
+          "id": 761,
+          "code": "0761",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/0qkOt4y3WC-sales-invoice-officer",
+          "url_hash": "1c2286bfe55ed6dd05150cb0e3707e9e461d4082b20cb5a8698579e54f91cd07",
+          "title": "Sales Invoice Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:38.960Z"
         }
       ]
     }
