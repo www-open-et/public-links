@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 944,
+      "next_id": 945,
       "links": [
         {
           "id": 1,
@@ -47120,6 +47120,16 @@
           "title": "Distributor Development Partner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:13.070Z"
+        },
+        {
+          "id": 944,
+          "code": "0944",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/5HmB8gZ2wX-call-for-proposals-consultancy-services-for-an-automated-meal-system",
+          "url_hash": "9dd41ce584ec5f4efed4fbe03d62339e7666bf7a2bb6db00bc8d271c1ccd0c47",
+          "title": "CALL FOR PROPOSALS: CONSULTANCY SERVICES FOR AN AUTOMATED MEAL SYSTEM",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:13.286Z"
         }
       ]
     }
