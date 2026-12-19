@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4020,
+      "next_id": 4021,
       "links": [
         {
           "id": 1,
@@ -77880,6 +77880,16 @@
           "title": "Soloffer 100w Type C Super Fast Charger - 3 Ports - New",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:16.114Z"
+        },
+        {
+          "id": 4020,
+          "code": "4020",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/cell-phones-tablets-accessories/tablet-stand-tablet-holder-360-rotating-metal-bzxs9cEZCtMFfhcxmT8WNL8l.html",
+          "url_hash": "7472aa0e5e8df087c55ab353ada5cf4d6cc1fb14f1e9bed192a56a1251a80c0a",
+          "title": "Tablet Stand (Tablet Holder) 360 Rotating Metal",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:16.439Z"
         }
       ]
     }
