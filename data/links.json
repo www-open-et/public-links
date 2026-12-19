@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3947,
+      "next_id": 3948,
       "links": [
         {
           "id": 1,
@@ -77150,6 +77150,16 @@
           "title": "Sinotruk 2016 ሞዴል",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:54.014Z"
+        },
+        {
+          "id": 3947,
+          "code": "3947",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/trucks-commercial-agricultiral/yamikaraaye-masefene-tasaabi-waasetenaa-lamiyaaqarebe-2PebCkUdqT96DcxHx3lFhNZL.html",
+          "url_hash": "7ce70f581c7de360debd62d392e76c07e0ae8da8e79b5b49a895a2673748fd69",
+          "title": "የሚከራይ መስፍን ተሳቢ ዋስትና ለሚያቀርብ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:54.335Z"
         }
       ]
     }
