@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 87,
+      "next_id": 88,
       "links": [
         {
           "id": 1,
@@ -38550,6 +38550,16 @@
           "title": "Project Finance and Admin Officer (Kebribeyah)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:44.238Z"
+        },
+        {
+          "id": 87,
+          "code": "0087",
+          "business": "yayehutmarket",
+          "url": "https://careers-sos-kd.icims.com/jobs/2963/project-livelihood-officer-%28kebribeyah%29/job?mode=view",
+          "url_hash": "cb0dabe42d274226e79c14797faa1f10be50195f3963fa0880ddf99b114987a5",
+          "title": "Project Livelihood Officer (Kebribeyah)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:44.402Z"
         }
       ]
     }
