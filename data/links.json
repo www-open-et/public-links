@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4700,
+      "next_id": 4701,
       "links": [
         {
           "id": 1,
@@ -84680,6 +84680,16 @@
           "title": "Building for Rent",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:14.230Z"
+        },
+        {
+          "id": 4700,
+          "code": "4700",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/for-embassy-and-ngo-tWGZqCE8YOLJlezjtWesHCIT.html",
+          "url_hash": "da1014057e6a61e9445055827efa50501c7fd3fca88f95c05604e497d038e02a",
+          "title": "For Embassy and Ngo",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:14.562Z"
         }
       ]
     }
