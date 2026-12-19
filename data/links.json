@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7542,
+      "next_id": 7543,
       "links": [
         {
           "id": 1,
@@ -113100,6 +113100,16 @@
           "title": "MENTAL HEALTH AND PSYCHOSOCIAL SUPPORT (MHPSS) OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:43:45.075Z"
+        },
+        {
+          "id": 7542,
+          "code": "7542",
+          "business": "yayehutmarket",
+          "url": "https://www.dololoet.com/",
+          "url_hash": "1f2f6acceb4bdccbb6c62eee695880a3fce76a4b656446f3f42bf92a9fc4a90f",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:43:45.584Z"
         }
       ]
     }
