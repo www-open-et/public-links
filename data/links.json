@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3116,
+      "next_id": 3117,
       "links": [
         {
           "id": 1,
@@ -68840,6 +68840,16 @@
           "title": "Sales Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:42.415Z"
+        },
+        {
+          "id": 3116,
+          "code": "3116",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wYxQR1GDIB-structural-designer",
+          "url_hash": "e05097395d55bbcf86610ec81be8caf46695c90ce766cff36bae3bc37e260810",
+          "title": "Supply and Procurement Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:42.730Z"
         }
       ]
     }
