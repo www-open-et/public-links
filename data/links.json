@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1414,
+      "next_id": 1415,
       "links": [
         {
           "id": 1,
@@ -51820,6 +51820,16 @@
           "title": "REINTEGRATION OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:07:45.673Z"
+        },
+        {
+          "id": 1414,
+          "code": "1414",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/H2Aer7cA6H-senior-secretary",
+          "url_hash": "ed9d66683f003b17d4ddea4ae90b6bbc38bba85c7e12dc83209a3eecc308d6ec",
+          "title": "Senior Secretary",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:07:45.864Z"
         }
       ]
     }
