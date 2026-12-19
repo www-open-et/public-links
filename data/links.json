@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1673,
+      "next_id": 1674,
       "links": [
         {
           "id": 1,
@@ -54410,6 +54410,16 @@
           "title": "ICT Officer (አይሲቲ ኦፊሰር )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:45.487Z"
+        },
+        {
+          "id": 1673,
+          "code": "1673",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/NVabS91KXp-operation-manager",
+          "url_hash": "3e175de69dd99db5684a9c15ddc3bbfd1af6a250e3d5b7a37a724ec713e74e21",
+          "title": "Operation Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:45.711Z"
         }
       ]
     }
