@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4087,
+      "next_id": 4088,
       "links": [
         {
           "id": 1,
@@ -78550,6 +78550,16 @@
           "title": "Ingco 1500w Wall Chaser ዎልቼዘር",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:37.708Z"
+        },
+        {
+          "id": 4087,
+          "code": "4087",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/garden/iron-shark-hand-sprayer-rod-for-construct-dope-4l-g7jMqs7VYO9J3eIrG47K371I.html",
+          "url_hash": "cec8d1b873927a8c107115d70c6147c3bdbb27c0dc147e7e4ac18fe304cbb71d",
+          "title": "Iron Shark Hand Sprayer Rod For Construct Dope 4l",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:38.023Z"
         }
       ]
     }
