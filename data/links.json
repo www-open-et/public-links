@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2716,
+      "next_id": 2717,
       "links": [
         {
           "id": 1,
@@ -64840,6 +64840,16 @@
           "title": "Secretary & Office Management",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:12:52.978Z"
+        },
+        {
+          "id": 2716,
+          "code": "2716",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/n2alfG2Xm4-mechanical-engineering-cnc-opretar",
+          "url_hash": "9dc13ae05c0eda167eb9272b80eead693df7949519d582e58510b28eeeab57e5",
+          "title": "mechanical engineering (cnc opretar)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:12:53.191Z"
         }
       ]
     }
