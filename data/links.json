@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6641,
+      "next_id": 6642,
       "links": [
         {
           "id": 1,
@@ -104090,6 +104090,16 @@
           "title": "Kids Smart Watch For Boys And Girls",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:36:46.570Z"
+        },
+        {
+          "id": 6641,
+          "code": "6641",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/smart-watches/queen-t9-mini-smartwatch-set-18FCxhoYvEARhPWjpYdUT407.html",
+          "url_hash": "3c812858d337832a53a91d7b3355f9b75b36c02bea9c59e4782726cd08d6ea49",
+          "title": "Queen T9 Mini Smartwatch Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:36:46.972Z"
         }
       ]
     }
