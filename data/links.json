@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6862,
+      "next_id": 6863,
       "links": [
         {
           "id": 1,
@@ -106300,6 +106300,16 @@
           "title": "Home Tutor ቤት ለቤት አስጠኝ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:33.768Z"
+        },
+        {
+          "id": 6862,
+          "code": "6862",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/child-care-and-education-services/leyi-yakeramete-thenaate-lalejewo-yBqfoFvfDwSoUTwrYvcgx1sf.html",
+          "url_hash": "a054b4f81f3c1a2ca2da8072dd7384eb6f8896670967a58833afcdac54e4a9c8",
+          "title": "ልዪ የክረምት ጥናት ለልጅዎ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:34.249Z"
         }
       ]
     }
