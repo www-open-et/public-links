@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5338,
+      "next_id": 5339,
       "links": [
         {
           "id": 1,
@@ -91060,6 +91060,16 @@
           "title": "ቦሌ ወሎ ሰፈር ላይ ኮምፓውንድ ከባለ እስከ ባለ 3 መኝታ አፓርትመንት በ6 ወር የምትረከቧቸውን ቤቶች በ10%",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:26.034Z"
+        },
+        {
+          "id": 5338,
+          "code": "5338",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/bulebulaa-lanegede-seenetare-bahona-botaa-laaye-90-yatathanaaqaqa-yanegede-suqoce-sheyaache-karileseteete-4arg8E4kk93YkmiyyljTKMHd.html",
+          "url_hash": "ba73b2b8a1acb5b69e2d0f4bd3025de469eca81e1507b501a03dae9f25179777",
+          "title": "#ቡልቡላ ለንግድ ሴንተር በሆነ ቦታ ላይ_90% የተጠናቀቀ የንግድ ሱቆች ሽያጭ ከሪልስቴት",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:26.478Z"
         }
       ]
     }
