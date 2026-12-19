@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4603,
+      "next_id": 4604,
       "links": [
         {
           "id": 1,
@@ -83710,6 +83710,16 @@
           "title": "Doctor Costume Clothes",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:39.549Z"
+        },
+        {
+          "id": 4603,
+          "code": "4603",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/childrens-clothing/dress-6-years-available-at-our-store-kNVhZcsKGRYfKFn5bBGhjEXQ.html",
+          "url_hash": "0d5a139c59a5319d2705805dbe314cb1a465b2ca076aa86678458e4b9efdd23e",
+          "title": "Dress 6 Years Available at Our Store",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:39.863Z"
         }
       ]
     }
