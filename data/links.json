@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4136,
+      "next_id": 4137,
       "links": [
         {
           "id": 1,
@@ -79040,6 +79040,16 @@
           "title": "Casagrande Liquid Limit Apparatus.",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:53.463Z"
+        },
+        {
+          "id": 4136,
+          "code": "4136",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/manufacturing-materials-and-tools/jack-hammer-hbDekPBD5YKyGo1iaVBm0q0K.html",
+          "url_hash": "e9932ba80ec898b6c7b061ead7e9bb69595f07d92541883cac5d555368d86e3e",
+          "title": "Jack Hammer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:53.806Z"
         }
       ]
     }
