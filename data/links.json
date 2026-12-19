@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3406,
+      "next_id": 3407,
       "links": [
         {
           "id": 1,
@@ -71740,6 +71740,16 @@
           "title": "Manager, District Business",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:16:11.186Z"
+        },
+        {
+          "id": 3406,
+          "code": "3406",
+          "business": "yayehutmarket",
+          "url": "https://forms.gle/geSKTfadXyBxbjTU9",
+          "url_hash": "022a2473974176a62c6374e35de7cad0d9a9dd27f95a4404e05d7eca7051cc7c",
+          "title": "Junior Customer Experience Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:16:11.435Z"
         }
       ]
     }
