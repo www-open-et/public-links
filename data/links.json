@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6671,
+      "next_id": 6672,
       "links": [
         {
           "id": 1,
@@ -104390,6 +104390,16 @@
           "title": "Yaho Women's Gift Package",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:37:08.488Z"
+        },
+        {
+          "id": 6671,
+          "code": "6671",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/watches/yaho-womens-gift-packages-w5HbXcPXhTO5ix1gZ9vxpVe6.html",
+          "url_hash": "584fef0eb765f5374b71222571d04d390325ba8a4149f39582c6fddd223dec19",
+          "title": "Yaho Women's Gift Packages",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:37:09.022Z"
         }
       ]
     }
