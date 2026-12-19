@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6351,
+      "next_id": 6352,
       "links": [
         {
           "id": 1,
@@ -101190,6 +101190,16 @@
           "title": "Electric Wire 2.5",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:37.290Z"
+        },
+        {
+          "id": 6351,
+          "code": "6351",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/power-equipments/kstar-ups-800va-3000va-power-backup-for-pc-home-office-new-8WOl5cpDPJ3qHm9XvBf2S8Yc.html",
+          "url_hash": "189193bdf5d333798bb0e64939ccc903c4d7e6007dc1df39b5d4ac58bfc76e1c",
+          "title": "Kstar Ups 800va-3000va | Power Backup For Pc/Home/Office | New\"",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:37.854Z"
         }
       ]
     }
