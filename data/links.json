@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6885,
+      "next_id": 6886,
       "links": [
         {
           "id": 1,
@@ -106530,6 +106530,16 @@
           "title": "ለህፃናት ምርጥ መራመጃ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:43.924Z"
+        },
+        {
+          "id": 6885,
+          "code": "6885",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/childrens-gear-and-safety/multifunctional-3-in-1-baby-walker-stroller-with-sun-canopy-C5qUUdxKdCisz9wuWEOufGW2.html",
+          "url_hash": "6629aebea715a1c05cd0599d26c0b329788eeea8b85483f7e0ae17368b5d0540",
+          "title": "Multifunctional 3-in-1 Baby Walker Stroller With Sun Canopy",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:44.354Z"
         }
       ]
     }
