@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3771,
+      "next_id": 3772,
       "links": [
         {
           "id": 1,
@@ -75390,6 +75390,16 @@
           "title": "Hair Washing Chair ( የፀጉር ማጠቢያ )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:00.705Z"
+        },
+        {
+          "id": 3771,
+          "code": "3771",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/salon-equipment/massage-bed-kjkIwfrELkdbCLikcL9kQnJ3.html",
+          "url_hash": "4f6788b39df00fd43d7a7736271afeb2bcc43679208c68ac1f91c25977bc8f4b",
+          "title": "Massage Bed",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:01.066Z"
         }
       ]
     }
