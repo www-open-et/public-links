@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6532,
+      "next_id": 6533,
       "links": [
         {
           "id": 1,
@@ -103000,6 +103000,16 @@
           "title": "Simple Jewelry Gift Set",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:57.950Z"
+        },
+        {
+          "id": 6532,
+          "code": "6532",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/jewellery-and-watches/womens-gift-package-2sXz5jnXpBTZSqmwsO5XJ8Ew.html",
+          "url_hash": "c8259ec0b4571962e31fb9cfb81cc64a538d9099a214402290232f14f6725a21",
+          "title": "Women's Gift Package",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:58.394Z"
         }
       ]
     }
