@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2910,
+      "next_id": 2911,
       "links": [
         {
           "id": 1,
@@ -66780,6 +66780,16 @@
           "title": "Branch Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:45.590Z"
+        },
+        {
+          "id": 2910,
+          "code": "2910",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/rSG2crMPlO-driver-i",
+          "url_hash": "59cc1deb8ff8c512eaf359785b02a70c9a3bcf2eeb8678fdb5666bbbb9e3eb24",
+          "title": "Driver I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:45.845Z"
         }
       ]
     }
