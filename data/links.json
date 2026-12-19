@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6257,
+      "next_id": 6258,
       "links": [
         {
           "id": 1,
@@ -100250,6 +100250,16 @@
           "title": "Changan E-Star Head Lamp(Led)የፊት ማብራት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:33:55.543Z"
+        },
+        {
+          "id": 6257,
+          "code": "6257",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/car-parts-and-accessories/e-star-front-bumper-yafite-paaraaolete-1D7D8oFMet51m1igivnsLDFY.html",
+          "url_hash": "31099effd674b8d017ed086321c8c0284a3be54e754102d84a08ca2c28c0db34",
+          "title": "E Star Front Bumper (የፊት ፓራኦልት)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:33:56.034Z"
         }
       ]
     }
