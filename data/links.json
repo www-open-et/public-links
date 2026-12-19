@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3660,
+      "next_id": 3661,
       "links": [
         {
           "id": 1,
@@ -74280,6 +74280,16 @@
           "title": "Pro 5s Earbud",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:26.961Z"
+        },
+        {
+          "id": 3660,
+          "code": "3660",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/heavy-equipments-machinery/case-tractor-for-sale-fLC6hF570KKBZlFQ8z6DDsvn.html",
+          "url_hash": "d9daef9a098ee1bf878b4a5dab6e6a874a13e020983fecb9c3207a2e63e02567",
+          "title": "Case Tractor for Sale",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:27.218Z"
         }
       ]
     }
