@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 199,
+      "next_id": 200,
       "links": [
         {
           "id": 1,
@@ -39670,6 +39670,16 @@
           "title": "Auto-Electrician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:02.261Z"
+        },
+        {
+          "id": 199,
+          "code": "0199",
+          "business": "yayehutmarket",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf12jttcvz-gH--6u4S5nEYSV2mwbq3eChm9SKOm1qVutLn7w/viewform?usp=publish-editor",
+          "url_hash": "a9f422d17e605fbac7af7002feeef354572b12e9bb9953b91f06b3ad707292e2",
+          "title": "Junior Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:02.407Z"
         }
       ]
     }
