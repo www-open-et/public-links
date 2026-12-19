@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6898,
+      "next_id": 6899,
       "links": [
         {
           "id": 1,
@@ -106660,6 +106660,16 @@
           "title": "Sanford 21 Liter Vaccume Cleaner",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:38:49.606Z"
+        },
+        {
+          "id": 6898,
+          "code": "6898",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/cleaning-services/soap-pump-dispenser-with-sponge-nb7MQ7dYlDEr2H5bxAnA6hUD.html",
+          "url_hash": "28759f39bff1972d1c55641c0ad7a78f501a48ef3a3dc14b3b5ea8c672126516",
+          "title": "Soap Pump Dispenser With Sponge",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:38:50.013Z"
         }
       ]
     }
