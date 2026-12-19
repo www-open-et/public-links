@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5715,
+      "next_id": 5716,
       "links": [
         {
           "id": 1,
@@ -94830,6 +94830,16 @@
           "title": "ዘመናዊ Adidas Home Performing Single Station Home Gym",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:59.288Z"
+        },
+        {
+          "id": 5715,
+          "code": "5715",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/stage-lighting-and-effects/globe-light-cNd9qwoHvAGI1EIoHLmADJKY.html",
+          "url_hash": "e2309d7cbbd1b3ae5ba0ba00cc3469248f06ef999f85b96f00d67956aab43ee4",
+          "title": "Globe Light",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:59.765Z"
         }
       ]
     }
