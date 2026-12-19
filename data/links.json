@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3086,
+      "next_id": 3087,
       "links": [
         {
           "id": 1,
@@ -68540,6 +68540,16 @@
           "title": "Call Center Operator & Sales Executive",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:34.246Z"
+        },
+        {
+          "id": 3086,
+          "code": "3086",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/vtFRCSRcuJ-sales-clerk",
+          "url_hash": "f71491b1425c4683b97419c7395cdc9b3cc95b9a1ad7a7151541352eb6a58c94",
+          "title": "Sales Clerk",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:34.503Z"
         }
       ]
     }
