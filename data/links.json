@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3691,
+      "next_id": 3692,
       "links": [
         {
           "id": 1,
@@ -74590,6 +74590,16 @@
           "title": "Nonstick Frying Pans With Colorful Handles",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:36.808Z"
+        },
+        {
+          "id": 3691,
+          "code": "3691",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/kitchen-and-dining/water-glasses-red-cherry-fwaKsMvP7aL7fTs1zwtwZW2e.html",
+          "url_hash": "5dd0b0942dff1e9f94649e102ff4771af7aae757a90209ffddebfb546804ba10",
+          "title": "Water Glasses Red Cherry",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:37.147Z"
         }
       ]
     }
