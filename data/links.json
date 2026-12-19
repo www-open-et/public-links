@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3214,
+      "next_id": 3215,
       "links": [
         {
           "id": 1,
@@ -69820,6 +69820,16 @@
           "title": "Customer service Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:15:09.972Z"
+        },
+        {
+          "id": 3214,
+          "code": "3214",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/yqMwPc8xJZ-senior-office-engineer",
+          "url_hash": "3f921b3f37076035a0de5f6e0015a1765645d2f7b715a61d562838837eb70634",
+          "title": "Senior Office Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:15:10.247Z"
         }
       ]
     }
