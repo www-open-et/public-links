@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3877,
+      "next_id": 3878,
       "links": [
         {
           "id": 1,
@@ -76450,6 +76450,16 @@
           "title": "Home English Teaching",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:32.719Z"
+        },
+        {
+          "id": 3877,
+          "code": "3877",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/akaky-kaliti/classes-and-courses/summer-home-tutor-for-grade-1-4-students-in-adiss-ababa-5fIf70l4bXm3L60Ebs79EiP6.html",
+          "url_hash": "535f11e5ba6393678358f8e9b9251922f12365975b6ec2affc3697621b3e9bfa",
+          "title": "Summer Home Tutor For Grade 1-4 Students In Adiss Ababa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:33.000Z"
         }
       ]
     }
