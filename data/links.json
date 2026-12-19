@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1087,
+      "next_id": 1088,
       "links": [
         {
           "id": 1,
@@ -48550,6 +48550,16 @@
           "title": "CEO Office Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:40.277Z"
+        },
+        {
+          "id": 1087,
+          "code": "1087",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/8ahdiQGvxo-finance-human-resources-manager",
+          "url_hash": "16f6a766c9a58c115fa78efd00ec08d360c590c404541d21a3eeb2050ebd02c7",
+          "title": "FINANCE & HUMAN RESOURCES MANAGER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:40.466Z"
         }
       ]
     }
