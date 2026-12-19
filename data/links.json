@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3985,
+      "next_id": 3986,
       "links": [
         {
           "id": 1,
@@ -77530,6 +77530,16 @@
           "title": "Feifanlituo Brand Duffel Bag Is Designed for Travel and Gym Use Unisex",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:19:05.578Z"
+        },
+        {
+          "id": 3985,
+          "code": "3985",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/arada/bags/gaming-coolbell-laptop-backpack-coolbell-cb-8277-2zhyGHNJwgechGJSBW7SrO3.html",
+          "url_hash": "67d41c1b397d8d5ac074a1f24d8108c8b35c7e3dba0b991c319ab901d6168c6f",
+          "title": "Gaming Coolbell Laptop Backpack. Coolbell Cb-8277",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:19:05.915Z"
         }
       ]
     }
