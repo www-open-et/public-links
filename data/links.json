@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2126,
+      "next_id": 2127,
       "links": [
         {
           "id": 1,
@@ -58940,6 +58940,16 @@
           "title": "M&E Accountability Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:25.555Z"
+        },
+        {
+          "id": 2126,
+          "code": "2126",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/ZPRLrJIbEq-scout-manager",
+          "url_hash": "db20a5fee84bb25d74e694ea8312abb6d7d8487cd3ff1808640b019a77c1d569",
+          "title": "Scout Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:25.812Z"
         }
       ]
     }
