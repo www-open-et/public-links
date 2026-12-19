@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4772,
+      "next_id": 4773,
       "links": [
         {
           "id": 1,
@@ -85400,6 +85400,16 @@
           "title": "New Laptop Asus ROG Zephyrus G16 16GB Intel Core I9 SSD 1T",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:40.382Z"
+        },
+        {
+          "id": 4772,
+          "code": "4772",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/computers-and-laptops/new-laptop-asus-tuf-gaming-a15-16gb-amd-ryzen-7-ssd-512gb-eT8kAsZ8nanNTznJPKXJqtOg.html",
+          "url_hash": "365b0b719f61cc3f3ff5010eff0a6900f2a6e253f1e06cc52a7411a9e9b9c7e7",
+          "title": "New Laptop Asus TUF Gaming A15 16GB AMD Ryzen 7 SSD 512GB",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:40.714Z"
         }
       ]
     }
