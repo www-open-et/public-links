@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1916,
+      "next_id": 1917,
       "links": [
         {
           "id": 1,
@@ -56840,6 +56840,16 @@
           "title": "Senior Operation Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:38.049Z"
+        },
+        {
+          "id": 1916,
+          "code": "1916",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/UHyCcN8l6C-wash-coordinator",
+          "url_hash": "89babd7e8665fecff7434bed0e4b5d976fa9f4e87d9896fbe11fc763d2da33f9",
+          "title": "WASH Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:38.332Z"
         }
       ]
     }
