@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3820,
+      "next_id": 3821,
       "links": [
         {
           "id": 1,
@@ -75880,6 +75880,16 @@
           "title": "Online English and Amharic Languages Instructor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:18:15.355Z"
+        },
+        {
+          "id": 3820,
+          "code": "3820",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/technology-cvs/maanenyaawuneme-yadaataa-enaa-kaameeraa-seraa-enesaraalane-yQBDxDQtiMt09rk9Afj3nFuT.html",
+          "url_hash": "f254b7c00287ee0e499b83566678ed58c5f5bf6a166111a9f4bf26b3b3f1ed49",
+          "title": "ማንኛዉንም የዳታ እና ካሜራ ስራ እንሰራለን",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:18:15.636Z"
         }
       ]
     }
