@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1693,
+      "next_id": 1694,
       "links": [
         {
           "id": 1,
@@ -54610,6 +54610,16 @@
           "title": "Teaching Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:08:49.698Z"
+        },
+        {
+          "id": 1693,
+          "code": "1693",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/O8egr8EFDn-planning-and-control-tower-manager",
+          "url_hash": "5c0025036a309aa2897984a20ca1f7b188eded4acfb9b8a2f48e9cac48471019",
+          "title": "Planning and Control Tower Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:08:49.930Z"
         }
       ]
     }
