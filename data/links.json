@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6041,
+      "next_id": 6042,
       "links": [
         {
           "id": 1,
@@ -98090,6 +98090,16 @@
           "title": "Suzuki Dzire 2021 Silver",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:23.682Z"
+        },
+        {
+          "id": 6041,
+          "code": "6041",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/cars/suzuki-swift-sport-2021-burgundy-wbLD1DqBaB2el6a8l59Yb6nE.html",
+          "url_hash": "e709648f98f90afa308b263b0f64aa1f8391c3a07ba964b62d21aabc3293f5a2",
+          "title": "Suzuki Swift Sport 2021 Burgundy",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:24.157Z"
         }
       ]
     }
