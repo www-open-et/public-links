@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 667,
+      "next_id": 668,
       "links": [
         {
           "id": 1,
@@ -44350,6 +44350,16 @@
           "title": "Senior Researcher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:21.817Z"
+        },
+        {
+          "id": 667,
+          "code": "0667",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/senior-strategic-sourcing-analyst-c11ea2e2",
+          "url_hash": "af17f69b2dbb307e53d33935ae316045695d4b496dbbe0e7df548e64e24160c5",
+          "title": "Senior Strategic Sourcing Analyst",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:22.027Z"
         }
       ]
     }
