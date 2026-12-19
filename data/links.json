@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1766,
+      "next_id": 1767,
       "links": [
         {
           "id": 1,
@@ -55340,6 +55340,16 @@
           "title": "HR & Administration Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:09:05.356Z"
+        },
+        {
+          "id": 1766,
+          "code": "1766",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/Q1OlIYxojs-senior-cost-accountant",
+          "url_hash": "16a5a9b425725cda64e12cd5695db59044d30e9c1f2dbc37d64fbd74b79b3873",
+          "title": "Senior Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:09:05.629Z"
         }
       ]
     }
