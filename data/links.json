@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 1019,
+      "next_id": 1020,
       "links": [
         {
           "id": 1,
@@ -47870,6 +47870,16 @@
           "title": "Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:27.146Z"
+        },
+        {
+          "id": 1019,
+          "code": "1019",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/76K5gROO6r-invitation-to-bid-itb-supply-delivery-and-installation-of-a-multifunction-colour-laser-printer",
+          "url_hash": "f0668cd6e8b2f45bce1193e24959957aabf70d959515f1a8f292080069c3cadc",
+          "title": "INVITATION TO BID (ITB) SUPPLY, DELIVERY AND INSTALLATION OF A MULTIFUNCTION COLOUR LASER PRINTER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:27.349Z"
         }
       ]
     }
