@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2883,
+      "next_id": 2884,
       "links": [
         {
           "id": 1,
@@ -66510,6 +66510,16 @@
           "title": "Project senior Office Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:13:38.337Z"
+        },
+        {
+          "id": 2883,
+          "code": "2883",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/qz7pZXe60D-call-for-external-audit-services",
+          "url_hash": "19f23c1cc6950aa5ae223e30fa7cbfd7fc203d789d3a95c1c89eb8cad4ebcf19",
+          "title": "Call for External Audit Services",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:13:38.611Z"
         }
       ]
     }
