@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4704,
+      "next_id": 4705,
       "links": [
         {
           "id": 1,
@@ -84720,6 +84720,16 @@
           "title": "Furnished Office",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:23:15.499Z"
+        },
+        {
+          "id": 4704,
+          "code": "4704",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/commercial-property-for-rent/kasanchis-office-rent-tEv2qUfZXIL6kbySOUdFxGkz.html",
+          "url_hash": "2e04a2411d40689635977edf581c2defc6d64ae04a6243307caa10ea82e14fcd",
+          "title": "Kasanchis Office Rent",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:23:15.802Z"
         }
       ]
     }
