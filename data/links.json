@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5658,
+      "next_id": 5659,
       "links": [
         {
           "id": 1,
@@ -94260,6 +94260,16 @@
           "title": "Skinoren Cream 20% Azelaic Acid",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:35.868Z"
+        },
+        {
+          "id": 5658,
+          "code": "5658",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/skin-care/skinoren-cream-20-azelaic-acid-an-anti-acne-treatment-9ZpgMTFbqdVSenua2fLucQm8.html",
+          "url_hash": "4279d862acdd7773c5072a0fb5106b48a8d2dbfb418c233a330cd65b2440a487",
+          "title": "Skinoren Cream 20% Azelaic Acid, an Anti-Acne Treatment.",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:36.206Z"
         }
       ]
     }
