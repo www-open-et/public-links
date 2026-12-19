@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6502,
+      "next_id": 6503,
       "links": [
         {
           "id": 1,
@@ -102700,6 +102700,16 @@
           "title": "2019 Doosan for Sale",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:35:45.198Z"
+        },
+        {
+          "id": 6502,
+          "code": "6502",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/nifas-silk-lafto/heavy-equipments-machinery/2025-hitach-excavator-6adH496itUDoTMWc3s2VyQWX.html",
+          "url_hash": "6841bb4cd7909fdf440e1b5645603b331bdf05644e8163822faa5b3232c56f90",
+          "title": "2025 Hitach Excavator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:35:45.609Z"
         }
       ]
     }
