@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6953,
+      "next_id": 6954,
       "links": [
         {
           "id": 1,
@@ -107210,6 +107210,16 @@
           "title": "Travel Neck Pillow",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:39:14.568Z"
+        },
+        {
+          "id": 6953,
+          "code": "6953",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/decor-accessories/universal-water-saving-dishwasher-head-1m0j9dDWxWMF6QYagIEPuW4t.html",
+          "url_hash": "669ec676d7ba58b572c4b694804cc31dbe51e64e510b92ecfd9b38ba87fc28c1",
+          "title": "Universal Water-Saving Dishwasher Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:39:14.991Z"
         }
       ]
     }
