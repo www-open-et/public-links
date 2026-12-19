@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6039,
+      "next_id": 6040,
       "links": [
         {
           "id": 1,
@@ -98070,6 +98070,16 @@
           "title": "Marcedes M Class Fuel Filter Part Number",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:22.624Z"
+        },
+        {
+          "id": 6039,
+          "code": "6039",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/car-parts-and-accessories/toyota-yarisnz-low-milage-complete-engine-with-gear-2A92R7T5Ok8HqgveSXM51MAD.html",
+          "url_hash": "159f9e2354ed1637c61fd85b8976c06130f0ee42d2a70bdb92d3b333b6aaf490",
+          "title": "Toyota Yarisnz Low Milage Complete Engine With Gear",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:23.167Z"
         }
       ]
     }
