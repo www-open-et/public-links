@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 660,
+      "next_id": 661,
       "links": [
         {
           "id": 1,
@@ -44280,6 +44280,16 @@
           "title": "Senior Field Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:20.526Z"
+        },
+        {
+          "id": 660,
+          "code": "0660",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/senior-field-associate-764eb467",
+          "url_hash": "376471607b8c8aef0f4118ee81b71fef00405d1e00ed3cd8084ed35564fcc654",
+          "title": "Senior Field Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:20.692Z"
         }
       ]
     }
