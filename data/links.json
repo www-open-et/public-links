@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 64,
+      "next_id": 65,
       "links": [
         {
           "id": 1,
@@ -38320,6 +38320,16 @@
           "title": "Cash Service Attendant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:03:40.909Z"
+        },
+        {
+          "id": 64,
+          "code": "0064",
+          "business": "yayehutmarket",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2491&company=dashenbank",
+          "url_hash": "57c745820db216557d106528b7f1d073a1dd893e01a1d4b031683d92389ab036",
+          "title": "Dashen Bank Job Vacancies 2026 – 4 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:03:41.051Z"
         }
       ]
     }
