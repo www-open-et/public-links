@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5219,
+      "next_id": 5220,
       "links": [
         {
           "id": 1,
@@ -89870,6 +89870,16 @@
           "title": "Maybelline New York Fit Me Tinted Moisturizer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:39.868Z"
+        },
+        {
+          "id": 5219,
+          "code": "5219",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/makeup/micolor-2in1-pressed-powder-perlite-mlDxCVDP9yzKIPn6deW9YS8K.html",
+          "url_hash": "7fe83447453ec7825509238ac7f63007d62702392dc35b9f8481b4fbb6d7a508",
+          "title": "Micolor 2in1 Pressed Powder Perlite",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:40.262Z"
         }
       ]
     }
