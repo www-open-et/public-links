@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5315,
+      "next_id": 5316,
       "links": [
         {
           "id": 1,
@@ -90830,6 +90830,16 @@
           "title": "Tenor Original Saxphone",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:16.938Z"
+        },
+        {
+          "id": 5315,
+          "code": "5315",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/new-builds/200kaaree-villa-18-5mimi-6i5OgHMnF6GrMxXEuepp8CxV.html",
+          "url_hash": "2a3e77dd6c3606980f1da03e1b4b4c081d9a06c3a2b3ad28fa41e12d7cba722c",
+          "title": "200ካሬ Villa 18.5ሚሚ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:17.257Z"
         }
       ]
     }
