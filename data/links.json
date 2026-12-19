@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3110,
+      "next_id": 3111,
       "links": [
         {
           "id": 1,
@@ -68780,6 +68780,16 @@
           "title": "Senior Solar Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:14:40.791Z"
+        },
+        {
+          "id": 3110,
+          "code": "3110",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/wTHZOfOkKL-education-manager",
+          "url_hash": "fc5129110c9774289ac331cec761ca0e66550f4ace210cfd1cb14be6e35e1a79",
+          "title": "Education Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:14:41.043Z"
         }
       ]
     }
