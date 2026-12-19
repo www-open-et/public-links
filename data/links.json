@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 7202,
+      "next_id": 7203,
       "links": [
         {
           "id": 1,
@@ -109700,6 +109700,16 @@
           "title": "Sanitary Service Installation የውሀ እና የፍሳሽ መስመር ዝርጋታ እና ጥገና",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:41:04.545Z"
+        },
+        {
+          "id": 7202,
+          "code": "7202",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/yeka/repair-services/smar-lock-system-service-aEBhDQE7kBv0ahmWkzBUi6HC.html",
+          "url_hash": "54bb8847d20b4f563bc51551033021865cd8910b9edcf28da56192141b2293b3",
+          "title": "Smar Lock System Service",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:41:05.002Z"
         }
       ]
     }
