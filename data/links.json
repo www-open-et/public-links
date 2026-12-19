@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4565,
+      "next_id": 4566,
       "links": [
         {
           "id": 1,
@@ -83330,6 +83330,16 @@
           "title": "Calus P207 Max Power Bank – 20,000mah Fast Charging Portable Battery",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:25.233Z"
+        },
+        {
+          "id": 4565,
+          "code": "4565",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cell-phones-tablets-accessories/calus-power-bank-g6qKGIEPwkJEfFr5JH0zSw0U.html",
+          "url_hash": "7494a4b89c7815f275280f6ec0382fefc55d6260b7d855d6446be69526737d4f",
+          "title": "Calus Power Bank",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:25.646Z"
         }
       ]
     }
