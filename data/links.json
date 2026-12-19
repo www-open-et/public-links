@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3742,
+      "next_id": 3743,
       "links": [
         {
           "id": 1,
@@ -75100,6 +75100,16 @@
           "title": "360 Degree Rotating Car Seat",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:52.035Z"
+        },
+        {
+          "id": 3742,
+          "code": "3742",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/prams-and-strollers/5-in-1-mother-bag-s2I1XNCzVJGl44pqJXHKqdLu.html",
+          "url_hash": "d3858dd9e92f53fd9ab98a66ccb82b8f7b5dc0b09ea39f1a72cf7bf60cb53fb2",
+          "title": "5 in 1 Mother Bag",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:52.296Z"
         }
       ]
     }
