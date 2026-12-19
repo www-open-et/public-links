@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4649,
+      "next_id": 4650,
       "links": [
         {
           "id": 1,
@@ -84170,6 +84170,16 @@
           "title": "ፍሳሽ ቆሻሻ ማስወገድ ኣገልግሎት",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:56.380Z"
+        },
+        {
+          "id": 4649,
+          "code": "4649",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cleaning-services/golden-clean-series-drvyuujrWrTSKIwgyvVUlRxy.html",
+          "url_hash": "cab2fc220524ddee11ca402285b58f34b570648cacf1e04431c82685c5c3df05",
+          "title": "Golden Clean Series",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:56.704Z"
         }
       ]
     }
