@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5301,
+      "next_id": 5302,
       "links": [
         {
           "id": 1,
@@ -90690,6 +90690,16 @@
           "title": "Samsung Galaxy M05 64 GB Blue",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:27:11.528Z"
+        },
+        {
+          "id": 5301,
+          "code": "5301",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/mobile-phones/samsung-galaxy-s21-ultra-5g-256-gb-black-pByxo9JEkNZbDLLqa0WWzlxW.html",
+          "url_hash": "5c1808920880f512587638c69133161310b9c69a9a7417b783454adf785ffd55",
+          "title": "Samsung Galaxy S21 Ultra 5G 256 GB Black",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:27:11.989Z"
         }
       ]
     }
