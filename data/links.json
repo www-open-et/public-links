@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5681,
+      "next_id": 5682,
       "links": [
         {
           "id": 1,
@@ -94490,6 +94490,16 @@
           "title": "Hainoteko Sq-15 Ultra 3 Smart Watch - Up to 10 Days Battery + 3 Straps",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:29:45.615Z"
+        },
+        {
+          "id": 5681,
+          "code": "5681",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/smart-watches/keqiwear-kw28-ultra-3-smartwatch-d5i6dorL5BeC5Fl5QMq1HUxu.html",
+          "url_hash": "64f7ec647672523aa99c5fcb0047d796fddf9971978503a28042bf140c2b9ff0",
+          "title": "Keqiwear Kw28 Ultra 3 Smartwatch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:29:46.102Z"
         }
       ]
     }
