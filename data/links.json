@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 525,
+      "next_id": 526,
       "links": [
         {
           "id": 1,
@@ -42930,6 +42930,16 @@
           "title": "Learning Support Assistant and Primary School Teacher Jobs",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:04:57.473Z"
+        },
+        {
+          "id": 525,
+          "code": "0525",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/livelihood-and-economic-inclusion-associate-04c23808",
+          "url_hash": "97a821a9b699fab6754d46dca9494a380bb259f2f4f5aa8de701bfce2c2f6dc7",
+          "title": "Livelihood and Economic Inclusion Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:04:57.651Z"
         }
       ]
     }
