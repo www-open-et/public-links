@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4536,
+      "next_id": 4537,
       "links": [
         {
           "id": 1,
@@ -83040,6 +83040,16 @@
           "title": "Toyota Hilux 2021",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:22:14.384Z"
+        },
+        {
+          "id": 4536,
+          "code": "4536",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/cars/toyota-land-cruiser-100-4-2-2008-silver-az1g22gHCPj00jWbfD812UB3.html",
+          "url_hash": "be5c8a0702088383f67a702fa4ed68093ace1e061fe44db2a97860c8105afbee",
+          "title": "Toyota Land Cruiser 100 4.2 2008 Silver",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:22:14.684Z"
         }
       ]
     }
