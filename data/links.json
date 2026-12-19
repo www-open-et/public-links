@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 586,
+      "next_id": 587,
       "links": [
         {
           "id": 1,
@@ -43540,6 +43540,16 @@
           "title": "Political Advisor /Movement Cooperation officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:05:07.969Z"
+        },
+        {
+          "id": 586,
+          "code": "0586",
+          "business": "yayehutmarket",
+          "url": "https://etcareers.com/jobs/political-labor-assistant-95baefc3",
+          "url_hash": "de1c839e954d7e19657f145df5f1d097e811a5f3a11488ec76d06380d573b7e1",
+          "title": "Political/Labor Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:05:08.127Z"
         }
       ]
     }
