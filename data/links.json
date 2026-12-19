@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 913,
+      "next_id": 914,
       "links": [
         {
           "id": 1,
@@ -46810,6 +46810,16 @@
           "title": "Regional Immunization HIS specialist – Consultant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:06:07.098Z"
+        },
+        {
+          "id": 913,
+          "code": "0913",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/4ZB2g9iZ35-strides-ethiopia-zonal-polio-surveillance-consultants",
+          "url_hash": "794e77f23db291b648803801cc50ae8f1ea334410405df5692bbbcdb8b5c689c",
+          "title": "STRIDES Ethiopia Zonal Polio Surveillance Consultants",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:06:07.313Z"
         }
       ]
     }
