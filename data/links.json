@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3624,
+      "next_id": 3625,
       "links": [
         {
           "id": 1,
@@ -73920,6 +73920,16 @@
           "title": "1 Million Perfume",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:15.398Z"
+        },
+        {
+          "id": 3624,
+          "code": "3624",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/fragrance/1million-perfume-HCQCOCh5ScZuWPs890WW4k0.html",
+          "url_hash": "bedf52df34b1f40a06053722a810329938d8901c5a25c2faae691fb11b5a5e7c",
+          "title": "1million Perfume",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:15.750Z"
         }
       ]
     }
