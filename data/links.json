@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 3678,
+      "next_id": 3679,
       "links": [
         {
           "id": 1,
@@ -74460,6 +74460,16 @@
           "title": "Sanford 4kg Mini Washing Machine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:17:32.588Z"
+        },
+        {
+          "id": 3678,
+          "code": "3678",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/addis-ketema/home-appliances/sanford-mini-washing-machine-2-5kg-compact-powerful-haK8fqMmo5l6bqsCYSXkaNi.html",
+          "url_hash": "abee406ce751e675d987d4dd63a82daadcea588feaea948d08e868ec194b0061",
+          "title": "Sanford Mini Washing Machine 2.5kg – Compact Powerful!",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:17:32.926Z"
         }
       ]
     }
