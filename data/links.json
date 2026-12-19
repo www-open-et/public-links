@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6011,
+      "next_id": 6012,
       "links": [
         {
           "id": 1,
@@ -97790,6 +97790,16 @@
           "title": "Mixer and Enjine",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:11.047Z"
+        },
+        {
+          "id": 6011,
+          "code": "6011",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/gullele/repair-services/supare-yajeeneereetare-theganaa-super-generator-maintenance-and-repair-wcGeK8b6ORfUjJCSGXHFlX6A.html",
+          "url_hash": "b6a1b0b8880301c8a42219558d9f53f71b418349765e914ee889e824bdcd70cd",
+          "title": "ሱፐር የጄኔሬተር ጥገና Super Generator Maintenance and Repair",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:11.432Z"
         }
       ]
     }
