@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 5181,
+      "next_id": 5182,
       "links": [
         {
           "id": 1,
@@ -89490,6 +89490,16 @@
           "title": "መገናኛ አካባቢ የሚሸጥ የድሮ ቤት ለአፓርትመንት የሚሆ ቆንጆ ቦታ ከአሰፓልት ግልባጭ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:26:25.221Z"
+        },
+        {
+          "id": 5181,
+          "code": "5181",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/land-and-plots-for-sale/saamite-ateleetoce-manedare-500-kaaree-baado-botaa-yeshametu-uxnLH8n6F3lq077GtgmlFtB0.html",
+          "url_hash": "c714a55dbdad3f67c8e3060e69d8849232845a3b2aa02249db417e349118cfbc",
+          "title": "ሳሚት አትሌቶች መንደር 500 ካሬ ባዶ ቦታ ይሸምቱ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:26:25.671Z"
         }
       ]
     }
