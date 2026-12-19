@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6353,
+      "next_id": 6354,
       "links": [
         {
           "id": 1,
@@ -101210,6 +101210,16 @@
           "title": "Solar Street Light 1000watt",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:34:38.249Z"
+        },
+        {
+          "id": 6353,
+          "code": "6353",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/lideta/power-equipments/surge-arrester-gmcwE6QbdSWlCqNbDJK2FKN3.html",
+          "url_hash": "36b88bbd80d751ccbcedf2da53ecde261b8d9d9275674bd62bc740f4e7928c17",
+          "title": "Surge Arrester",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:34:38.649Z"
         }
       ]
     }
