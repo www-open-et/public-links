@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 6101,
+      "next_id": 6102,
       "links": [
         {
           "id": 1,
@@ -98690,6 +98690,16 @@
           "title": "Crest Scope Discount",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:32:49.453Z"
+        },
+        {
+          "id": 6101,
+          "code": "6101",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/kirkos/oral-care/dentek-floss-l6hZ1VvUngN83EsAEaGuZ791.html",
+          "url_hash": "ada019ba0407543f19fd6449d6f243057d8979c0d63851a1c7aa3513de27db92",
+          "title": "Dentek Floss",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:32:49.858Z"
         }
       ]
     }
