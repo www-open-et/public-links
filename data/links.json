@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 4349,
+      "next_id": 4350,
       "links": [
         {
           "id": 1,
@@ -81170,6 +81170,16 @@
           "title": "Graphics Designer Painter (Visual Artist)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:21:11.935Z"
+        },
+        {
+          "id": 4349,
+          "code": "4349",
+          "business": "yayehutmarket",
+          "url": "https://jiji.com.et/bole/babies-and-kids-accessories/3in1-silicon-baby-bottle-cleaning-brush-set-5v7ZAzIJ5FnDj2SrDjprqU1s.html",
+          "url_hash": "58c03e0eb59ac13bc5f3e86beb91d4af2505bebff1ce1b27e04fbda9122fe70e",
+          "title": "3in1 Silicon Baby Bottle Cleaning Brush Set",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:21:12.251Z"
         }
       ]
     }
