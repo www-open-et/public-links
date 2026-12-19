@@ -37689,7 +37689,7 @@
     },
     "yayehutmarket": {
       "name": "yayehut-market",
-      "next_id": 2166,
+      "next_id": 2167,
       "links": [
         {
           "id": 1,
@@ -59340,6 +59340,16 @@
           "title": "Collection Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-19T16:10:38.421Z"
+        },
+        {
+          "id": 2166,
+          "code": "2166",
+          "business": "yayehutmarket",
+          "url": "https://ethiojobs.net/job/aIEDLBBAeF-protection-assistant-monitoring",
+          "url_hash": "67f79d943fb7ce74ba6410da81204191f299a88c852105d5d711fea35b8512b0",
+          "title": "Protection Assistant - Monitoring",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-19T16:10:38.652Z"
         }
       ]
     }
