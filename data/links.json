@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4016,
+      "next_id": 4017,
       "links": [
         {
           "id": 1,
@@ -40154,6 +40154,16 @@
           "title": "Nutrition Assistant/Measurer/Registrar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T17:11:21.414Z"
+        },
+        {
+          "id": 4016,
+          "code": "4016",
+          "business": "kbjobs",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55561&company=PlanInt",
+          "url_hash": "e97fd3028009fc26847ea16fbc2ffcb4dd81295bd2b75e4e62bd0a4ee004a936",
+          "title": "Nutrition Assistant/Measurer/Registrar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T17:11:21.849Z"
         }
       ]
     },
