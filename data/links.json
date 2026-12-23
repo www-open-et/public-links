@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3891,
+      "next_id": 3892,
       "links": [
         {
           "id": 1,
@@ -38904,6 +38904,16 @@
           "title": "Talent Reserve",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:12.321Z"
+        },
+        {
+          "id": 3891,
+          "code": "3891",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1U0VEKnw6o-office-administrator",
+          "url_hash": "25bd1fb3c9c52d5902cfb4814a85646056f71c02088dbfa797582b5f1d6c3d0c",
+          "title": "Office Administrator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:13.025Z"
         }
       ]
     },
