@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3946,
+      "next_id": 3947,
       "links": [
         {
           "id": 1,
@@ -39454,6 +39454,16 @@
           "title": "Mechanic",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:30.130Z"
+        },
+        {
+          "id": 3946,
+          "code": "3946",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TOBTQN8Vgd-mason",
+          "url_hash": "c8bc95dcc77483733112f158c68438665339e2ef9e517117ce01abc75259b476",
+          "title": "Mason",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:30.551Z"
         }
       ]
     },
