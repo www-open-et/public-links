@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3910,
+      "next_id": 3911,
       "links": [
         {
           "id": 1,
@@ -39094,6 +39094,16 @@
           "title": "Invitation to Bid: Design of a Pilot Water Fund Based on Lessons Learned from the Upper Tana–Nairobi",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:22.710Z"
+        },
+        {
+          "id": 3910,
+          "code": "3910",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ysf2LpeQGK-process-chemist",
+          "url_hash": "635a5a4d97c8c30bd7b04723290ec8bf300662ddbdf11926f7d1df7833556681",
+          "title": "Process Chemist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:23.257Z"
         }
       ]
     },
