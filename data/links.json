@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3885,
+      "next_id": 3886,
       "links": [
         {
           "id": 1,
@@ -38844,6 +38844,16 @@
           "title": "Akufada Micro Finance Job Vacancy 2026 – Graduate Trainee",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:09.866Z"
+        },
+        {
+          "id": 3885,
+          "code": "3885",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/junior-legal-officer-a7372053",
+          "url_hash": "5386b196c42b6ca430f9cad1bfdd38bf5a85d8543a0cae5399faa43f80f99798",
+          "title": "Junior Legal Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:10.247Z"
         }
       ]
     },
