@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3920,
+      "next_id": 3921,
       "links": [
         {
           "id": 1,
@@ -39194,6 +39194,16 @@
           "title": "5 forklift driver and 50 labor worker",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:28.329Z"
+        },
+        {
+          "id": 3920,
+          "code": "3920",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vhLWcILOIG-storyteller-and-editorial-writer",
+          "url_hash": "a4110f7724ce3db4bbd4d310a70aa3d77d447f13b9bdeed0a9b8e3ab9a67f599",
+          "title": "Storyteller and Editorial Writer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:28.748Z"
         }
       ]
     },
