@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3838,
+      "next_id": 3839,
       "links": [
         {
           "id": 1,
@@ -38374,6 +38374,16 @@
           "title": "Digitalization and ICT Manager-Awash Melkasa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:21.045Z"
+        },
+        {
+          "id": 3838,
+          "code": "3838",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yceymffPpC-freight-operational-manager-logistics",
+          "url_hash": "a65a3bbd5c210268728efb5353d048ac1a4154e413d0552b907ca580614c8bee",
+          "title": "Freight Operational Manager (Logistics)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:21.908Z"
         }
       ]
     },
