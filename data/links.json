@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3905,
+      "next_id": 3906,
       "links": [
         {
           "id": 1,
@@ -39044,6 +39044,16 @@
           "title": "Secretary (Maternity Cover)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:20.141Z"
+        },
+        {
+          "id": 3905,
+          "code": "3905",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RzBzR5uMde-commercial-planning-and-customer-relationship-management-crm-officer",
+          "url_hash": "ce83f27a36d415e0e31ed9a0c5404d9c0ac6dc172bd9af5dc324234eb74e5472",
+          "title": "Commercial Planning and Customer Relationship Management (CRM) Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:20.709Z"
         }
       ]
     },
