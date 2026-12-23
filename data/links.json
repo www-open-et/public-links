@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4010,
+      "next_id": 4011,
       "links": [
         {
           "id": 1,
@@ -40094,6 +40094,16 @@
           "title": "Oromo Language Project Contributor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T17:11:18.824Z"
+        },
+        {
+          "id": 4010,
+          "code": "4010",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/program-strategy-quality-and-impact-director-ea3e1b70",
+          "url_hash": "edb5e328954017b049ba9e852754cb646c941495cc990a73c201391bac6f51d8",
+          "title": "Program Strategy, Quality and Impact Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T17:11:19.225Z"
         }
       ]
     },
