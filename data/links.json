@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3811,
+      "next_id": 3812,
       "links": [
         {
           "id": 1,
@@ -38104,6 +38104,16 @@
           "title": "Maintenance planner and Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:59.181Z"
+        },
+        {
+          "id": 3811,
+          "code": "3811",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/GotgyawoUl-duty-and-night-manager",
+          "url_hash": "51598e2e105812ac4e9f28b4a4d9150bb8cd999c7e521f64447b5df1f37d7015",
+          "title": "Duty and Night Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:00.052Z"
         }
       ]
     },
