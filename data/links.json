@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3870,
+      "next_id": 3871,
       "links": [
         {
           "id": 1,
@@ -38694,6 +38694,16 @@
           "title": "Senior Financial Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:44.104Z"
+        },
+        {
+          "id": 3870,
+          "code": "3870",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/g4w0uQnazy-internal-audit-service-manager",
+          "url_hash": "df91ea9f7d5345bb26109e83db456486a678731b21dc1a7a82d87dca806b7b20",
+          "title": "Internal Audit Service Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:44.520Z"
         }
       ]
     },
