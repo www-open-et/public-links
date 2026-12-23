@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4026,
+      "next_id": 4027,
       "links": [
         {
           "id": 1,
@@ -40254,6 +40254,16 @@
           "title": "Programme Specialist – Systems Transformation and Innovation  [Open to Tier 0, 1 & 2 applicants]",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T21:33:39.714Z"
+        },
+        {
+          "id": 4026,
+          "code": "4026",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-digital-health-dh-advisor-ethiopia-03444cef",
+          "url_hash": "b0faeebd5fa022fb613afb58c71077cb267ce3579ee70b981610bf3dff6fae3e",
+          "title": "Senior Digital Health (DH) Advisor - Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T21:33:40.145Z"
         }
       ]
     },
