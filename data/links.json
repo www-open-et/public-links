@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3928,
+      "next_id": 3929,
       "links": [
         {
           "id": 1,
@@ -39274,6 +39274,16 @@
           "title": "Geda Transport and Logistics S.C | Procurement | Human Resources | Finance & Accounting",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:32.043Z"
+        },
+        {
+          "id": 3928,
+          "code": "3928",
+          "business": "kbjobs",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55569&company=PlanInt",
+          "url_hash": "bdb40f9e5032d6d4064c6595e43a40c0dc0a3483df0b05dd74634046447b4623",
+          "title": "Finance Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:32.457Z"
         }
       ]
     },
