@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3979,
+      "next_id": 3980,
       "links": [
         {
           "id": 1,
@@ -39784,6 +39784,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:28.280Z"
+        },
+        {
+          "id": 3979,
+          "code": "3979",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/66JNRGOqi6-project-and-administration-assistant",
+          "url_hash": "04cd4578e7922870271048c502b5810437a32c1cc264fbe6dfbb2e16666d97d4",
+          "title": "Project and Administration Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:28.716Z"
         }
       ]
     },
