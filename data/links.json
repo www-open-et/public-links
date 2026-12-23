@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3841,
+      "next_id": 3842,
       "links": [
         {
           "id": 1,
@@ -38404,6 +38404,16 @@
           "title": "Monitoring,Evaluation,Accountability and Learning Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:23.704Z"
+        },
+        {
+          "id": 3841,
+          "code": "3841",
+          "business": "kbjobs",
+          "url": "https://fh.ethicspoint.com/",
+          "url_hash": "922d5bb960ef5e3d31ca6e7935b93398c560e8f58fad799c2b91aa24c046bb6e",
+          "title": "WASH Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:24.423Z"
         }
       ]
     },
