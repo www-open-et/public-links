@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3995,
+      "next_id": 3996,
       "links": [
         {
           "id": 1,
@@ -39944,6 +39944,16 @@
           "title": "Runner (Ranur)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:35.122Z"
+        },
+        {
+          "id": 3995,
+          "code": "3995",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cMGSdGkJbN-junior-accountant",
+          "url_hash": "262f16d2b550cecc949d0beb12ccfc71a2100136cf62a3592658a050da1d4be5",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:35.555Z"
         }
       ]
     },
