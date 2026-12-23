@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4005,
+      "next_id": 4006,
       "links": [
         {
           "id": 1,
@@ -40044,6 +40044,16 @@
           "title": "Nib Bank Job Vacancy 2026 – 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:39.558Z"
+        },
+        {
+          "id": 4005,
+          "code": "4005",
+          "business": "kbjobs",
+          "url": "https://www.centraldesign.et/",
+          "url_hash": "3d18564748fc7ebbf3391a8de53814744a7b730e901dcbc5a9eb056208372862",
+          "title": "Software Developer & IT Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:40.120Z"
         }
       ]
     },
