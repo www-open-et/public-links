@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3917,
+      "next_id": 3918,
       "links": [
         {
           "id": 1,
@@ -39164,6 +39164,16 @@
           "title": "CEO Office Administrator and Executive Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:26.716Z"
+        },
+        {
+          "id": 3917,
+          "code": "3917",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mYrdiyBkfk-accountant-fresh-graduate",
+          "url_hash": "1a0c69e13efc3edfc7a088633a2bbe8059213c2c6e8ceb961f45e594d3e50e5c",
+          "title": "Accountant (Fresh graduate)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:27.127Z"
         }
       ]
     },
