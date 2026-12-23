@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3958,
+      "next_id": 3959,
       "links": [
         {
           "id": 1,
@@ -39574,6 +39574,16 @@
           "title": "Senior Accountant – Supermarket - Great Abyssinia PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:35.206Z"
+        },
+        {
+          "id": 3958,
+          "code": "3958",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zJbGygG0nJ-storekeeper",
+          "url_hash": "4add6c2fd93aceb8608bab8b2e9cc3a5c4ccf2b44a0704c24da2b2ef39bf46d9",
+          "title": "Storekeeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:35.639Z"
         }
       ]
     },
