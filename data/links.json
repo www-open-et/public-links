@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3802,
+      "next_id": 3803,
       "links": [
         {
           "id": 1,
@@ -38014,6 +38014,16 @@
           "title": "Senior Regional TB Laboratory Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:52.126Z"
+        },
+        {
+          "id": 3802,
+          "code": "3802",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/wash-officer-c7855fd7",
+          "url_hash": "28d11401edf48fef90c4c0e2c15a7d91b22e59a385bf8a19310d9a4a1cf9bb83",
+          "title": "WASH Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:52.943Z"
         }
       ]
     },
