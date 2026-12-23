@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4027,
+      "next_id": 4028,
       "links": [
         {
           "id": 1,
@@ -40264,6 +40264,16 @@
           "title": "Senior Digital Health (DH) Advisor - Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T21:33:40.145Z"
+        },
+        {
+          "id": 4027,
+          "code": "4027",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-tsfp-technical-facilitator-c1d9336c",
+          "url_hash": "abfc8d015a1cbbcf1d55a0159bde4eb3b84a366566ef965becfae251855e5bae",
+          "title": "Senior TSFP Technical Facilitator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T21:33:40.575Z"
         }
       ]
     },
