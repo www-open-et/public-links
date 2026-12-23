@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3853,
+      "next_id": 3854,
       "links": [
         {
           "id": 1,
@@ -38524,6 +38524,16 @@
           "title": "Project Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:36.986Z"
+        },
+        {
+          "id": 3853,
+          "code": "3853",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/66Bld3OAZK-manager-youth-development-and-engagement-division",
+          "url_hash": "bca88e85dc03d7be223e6d58238e0936d021769b7dc4098a510e228e2d6e478d",
+          "title": "Manager, Youth Development and Engagement Division",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:37.415Z"
         }
       ]
     },
