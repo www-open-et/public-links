@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3953,
+      "next_id": 3954,
       "links": [
         {
           "id": 1,
@@ -39524,6 +39524,16 @@
           "title": "Human Resources and Administration Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:33.059Z"
+        },
+        {
+          "id": 3953,
+          "code": "3953",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/q860i0zyN1-zonal-tsfp-nutrition-coordinator",
+          "url_hash": "63ea870022ca979fa888bc579eef69d64a833916b348e3e3000699555ca0325c",
+          "title": "Zonal TSFP Nutrition Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:33.482Z"
         }
       ]
     },
