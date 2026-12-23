@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3926,
+      "next_id": 3927,
       "links": [
         {
           "id": 1,
@@ -39254,6 +39254,16 @@
           "title": "Akufada Micro Finance Job Vacancy 2026 – Graduate Trainee",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:31.199Z"
+        },
+        {
+          "id": 3926,
+          "code": "3926",
+          "business": "kbjobs",
+          "url": "https://jobs.plan-international.org/job-invite/55569/",
+          "url_hash": "adc5e06ebfd691a7076b258c24c6a38a82479b39b31b9c2485177d1087a43f5f",
+          "title": "Finance Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:31.623Z"
         }
       ]
     },
