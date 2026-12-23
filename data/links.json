@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4019,
+      "next_id": 4020,
       "links": [
         {
           "id": 1,
@@ -40184,6 +40184,16 @@
           "title": "Control Room Operations - Team Lead (Africa CDC)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T20:32:25.940Z"
+        },
+        {
+          "id": 4019,
+          "code": "4019",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/security-control-room-operation-assistant-africa-cdc-126b5d85",
+          "url_hash": "d4cf42071443c51cc38bc393fb2ee0cb371ee385ca18169aed5852e075e22421",
+          "title": "Security Control Room Operation Assistant (Africa CDC)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T20:32:26.331Z"
         }
       ]
     },
