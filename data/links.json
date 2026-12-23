@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3793,
+      "next_id": 3794,
       "links": [
         {
           "id": 1,
@@ -37924,6 +37924,16 @@
           "title": "MEAL Specialist for HIBRET Project",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:44.112Z"
+        },
+        {
+          "id": 3793,
+          "code": "3793",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/monitoring-evaluation-accountability-and-learning-meal-specialist-6b2188f2",
+          "url_hash": "7c73385c8fe761935fc478b5375587a213c953407491a182ec2255cd7ad4f8f7",
+          "title": "Monitoring, Evaluation, Accountability and Learning (MEAL) Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:44.879Z"
         }
       ]
     },
