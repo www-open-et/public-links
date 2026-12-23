@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3800,
+      "next_id": 3801,
       "links": [
         {
           "id": 1,
@@ -37994,6 +37994,16 @@
           "title": "Sales & Marketing Representative – 6 Fresh Graduate Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:50.454Z"
+        },
+        {
+          "id": 3800,
+          "code": "3800",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/secondment-administrative-assistant-03a3d690",
+          "url_hash": "7fe1904ba728d0a5738409fa1ad886950bb798d9719726c47238bd6794e6eab1",
+          "title": "SECONDMENT - Administrative Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:51.260Z"
         }
       ]
     },
