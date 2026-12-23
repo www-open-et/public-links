@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3886,
+      "next_id": 3887,
       "links": [
         {
           "id": 1,
@@ -38854,6 +38854,16 @@
           "title": "Junior Legal Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:10.247Z"
+        },
+        {
+          "id": 3886,
+          "code": "3886",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/lion-insurance-job-vacancies-2026-3-positions-1a06947b",
+          "url_hash": "1e3b9e8946c5435ac0830a65fcccdf6908f539c49e475d51435cd5faf64b10bb",
+          "title": "Lion Insurance Job Vacancies 2026 (3 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:10.682Z"
         }
       ]
     },
