@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3971,
+      "next_id": 3972,
       "links": [
         {
           "id": 1,
@@ -39704,6 +39704,16 @@
           "title": "Nib Bank Job Vacancy 2026 – 2 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:24.906Z"
+        },
+        {
+          "id": 3971,
+          "code": "3971",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/software-engineer-intern-18-positions-6f995479",
+          "url_hash": "bce0c98268fac1876ffb2c20a0c70bee9bf9521a83336b452d069dc46a5af068",
+          "title": "Software Engineer Intern (18 Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:25.283Z"
         }
       ]
     },
