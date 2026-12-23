@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3868,
+      "next_id": 3869,
       "links": [
         {
           "id": 1,
@@ -38674,6 +38674,16 @@
           "title": "Warehouse Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:43.253Z"
+        },
+        {
+          "id": 3868,
+          "code": "3868",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YTCJMNbUAq-consultancy-to-conduct-comprehensive-gbv-and-protection-service-mapping-and-gbv-safety-audits",
+          "url_hash": "4f68d3e1cb2e6b0ad2b97a281dfdef01588004f907b6648ea09dc3c6d4d0e09a",
+          "title": "Consultancy to Conduct Comprehensive GBV and Protection Service Mapping and GBV Safety Audits",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:43.676Z"
         }
       ]
     },
