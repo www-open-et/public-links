@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3877,
+      "next_id": 3878,
       "links": [
         {
           "id": 1,
@@ -38764,6 +38764,16 @@
           "title": "Company Sales Representative /CSR/ For Diredawa, Arbaminch, Wolayta, Nekemt, Gondar, Mekele, Adama, ",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:47.002Z"
+        },
+        {
+          "id": 3877,
+          "code": "3877",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uiyfrYt9yo-hrm-development-division-head",
+          "url_hash": "44c793ef0b54d37676e1ea56dd875cff72972372c78ca1b78b81af33d84f8852",
+          "title": "HRM & Development Division Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:47.428Z"
         }
       ]
     },
