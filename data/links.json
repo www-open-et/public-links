@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3924,
+      "next_id": 3925,
       "links": [
         {
           "id": 1,
@@ -39234,6 +39234,16 @@
           "title": "Accountant (Fresh graduate)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:30.389Z"
+        },
+        {
+          "id": 3924,
+          "code": "3924",
+          "business": "kbjobs",
+          "url": "https://forms.gle/bUgyJabLz5Gx5yn49",
+          "url_hash": "511e1faac71d332c1edd335ef5ec0b6d532cfe89fb75016cec2039ff5c2f032d",
+          "title": "Casher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:30.813Z"
         }
       ]
     },
