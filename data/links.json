@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3807,
+      "next_id": 3808,
       "links": [
         {
           "id": 1,
@@ -38064,6 +38064,16 @@
           "title": "Terms of Reference (ToR) to conduct baseline study of Tigray Integrated Humanitarian Response (TIHR)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:56.040Z"
+        },
+        {
+          "id": 3807,
+          "code": "3807",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/BLEOeEC2vp-agronomy-advisor-temporary3-months",
+          "url_hash": "621a370de1d21a93bc33f95100afc2d6a7c286b807aa5dc4f71751f1a36163b7",
+          "title": "Agronomy Advisor- Temporary(3 Months)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:56.847Z"
         }
       ]
     },
