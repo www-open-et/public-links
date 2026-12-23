@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4013,
+      "next_id": 4014,
       "links": [
         {
           "id": 1,
@@ -40124,6 +40124,16 @@
           "title": "Nutrition Assistant/Measurer/Registrar",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T17:11:20.103Z"
+        },
+        {
+          "id": 4013,
+          "code": "4013",
+          "business": "kbjobs",
+          "url": "https://forms.gle/5CzAZHTPo7EhbhME9",
+          "url_hash": "a96587938f0fc0d063ef7715592a2b99b8aff4db42864a02ff575502ddcd868e",
+          "title": "Area Sales representative (ASR) / Adama",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T17:11:20.536Z"
         }
       ]
     },
