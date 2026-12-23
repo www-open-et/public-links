@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3776,
+      "next_id": 3777,
       "links": [
         {
           "id": 1,
@@ -37754,6 +37754,16 @@
           "title": "Accountability Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:30.018Z"
+        },
+        {
+          "id": 3776,
+          "code": "3776",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/africa-insurance-job-vacancies-4-positions-ae4aa047",
+          "url_hash": "515062d79f483e5fce7121165c8e4fb6acdbfcbe793ecf430af79b9ea7a4d164",
+          "title": "Africa Insurance Job Vacancies – 4 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:30.927Z"
         }
       ]
     },
