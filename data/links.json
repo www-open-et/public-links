@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3919,
+      "next_id": 3920,
       "links": [
         {
           "id": 1,
@@ -39184,6 +39184,16 @@
           "title": "Casher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:27.826Z"
+        },
+        {
+          "id": 3919,
+          "code": "3919",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vaFLLr0Se2-they-need-5-forklift-driver-and-50-labor-worker",
+          "url_hash": "4e8070c2afe81118801a87d3678919810652e62a92006981ee3a5a043132f350",
+          "title": "5 forklift driver and 50 labor worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:28.329Z"
         }
       ]
     },
