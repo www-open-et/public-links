@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3792,
+      "next_id": 3793,
       "links": [
         {
           "id": 1,
@@ -37914,6 +37914,16 @@
           "title": "Korean Hospital Job Vacancy 2026 – 3 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:43.295Z"
+        },
+        {
+          "id": 3792,
+          "code": "3792",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/meal-specialist-for-hibret-project-89f142c9",
+          "url_hash": "77f0eb70ae7a6c8a96eb3293b1b159d0645102d8a39b30263ea05e4b96e1ff3d",
+          "title": "MEAL Specialist for HIBRET Project",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:44.112Z"
         }
       ]
     },
