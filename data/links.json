@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3957,
+      "next_id": 3958,
       "links": [
         {
           "id": 1,
@@ -39564,6 +39564,16 @@
           "title": "Distribution Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:34.793Z"
+        },
+        {
+          "id": 3957,
+          "code": "3957",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/yw43B7q0Pq-senior-accountant-supermarket-great-abyssinia-plc",
+          "url_hash": "33802c5f5b2356ab20ee4fc7acee35f742e928f134bf9c2ba59e0123be48cc17",
+          "title": "Senior Accountant – Supermarket - Great Abyssinia PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:35.206Z"
         }
       ]
     },
