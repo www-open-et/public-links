@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4025,
+      "next_id": 4026,
       "links": [
         {
           "id": 1,
@@ -40244,6 +40244,16 @@
           "title": "Nutrition Assistant/ Measurer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T21:33:39.293Z"
+        },
+        {
+          "id": 4025,
+          "code": "4025",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/programme-specialist-systems-transformation-and-innovation-open-to-tier-0-1-2-applicants-32dcc42f",
+          "url_hash": "e61393b0aa01f03aeed0f9626367a3ae3af65d4515ea9c62e1c18cbacc0a7fef",
+          "title": "Programme Specialist – Systems Transformation and Innovation  [Open to Tier 0, 1 & 2 applicants]",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T21:33:39.714Z"
         }
       ]
     },
