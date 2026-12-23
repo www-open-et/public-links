@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3797,
+      "next_id": 3798,
       "links": [
         {
           "id": 1,
@@ -37964,6 +37964,16 @@
           "title": "Production Support / Sustaining Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:47.239Z"
+        },
+        {
+          "id": 3797,
+          "code": "3797",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/regional-health-care-financing-specialist-two-positions-ethiopia-4076469e",
+          "url_hash": "ce23edce79af9b10416c93c43181e19dd9c05e8382930bfd3ff133d18f69d89b",
+          "title": "Regional Health Care Financing Specialist (Two Positions) - Ethiopia",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:48.045Z"
         }
       ]
     },
