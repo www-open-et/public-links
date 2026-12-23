@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3956,
+      "next_id": 3957,
       "links": [
         {
           "id": 1,
@@ -39554,6 +39554,16 @@
           "title": "Carpenter",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:34.286Z"
+        },
+        {
+          "id": 3956,
+          "code": "3956",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/w6Oh9ZPYdx-distribution-supervisor",
+          "url_hash": "dc9721d26e454f7f0767c436c415f8dd69bb7880cc9e3d1eea5888c6001a69f0",
+          "title": "Distribution Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:34.793Z"
         }
       ]
     },
