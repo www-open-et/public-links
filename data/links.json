@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3826,
+      "next_id": 3827,
       "links": [
         {
           "id": 1,
@@ -38254,6 +38254,16 @@
           "title": "The HR & Operations Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:11.262Z"
+        },
+        {
+          "id": 3826,
+          "code": "3826",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gy0IGHvZq1-chief-finance-officer-cfo",
+          "url_hash": "d97a79e588149ea6d387aa449efa2afb8d2d5464eed953ecf850e8e13813d355",
+          "title": "Chief Finance Officer-CFO",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:12.123Z"
         }
       ]
     },
