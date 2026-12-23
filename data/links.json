@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3810,
+      "next_id": 3811,
       "links": [
         {
           "id": 1,
@@ -38094,6 +38094,16 @@
           "title": "Company Nurse (Catering & Restaurant Operations)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:58.316Z"
+        },
+        {
+          "id": 3810,
+          "code": "3810",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ExMwUTkoXS-maintenance-planner-and-coordinator",
+          "url_hash": "943bb86f3ecd96404c6013384be337dd7f6f6455199f4f72d982d993c8fc86eb",
+          "title": "Maintenance planner and Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:59.181Z"
         }
       ]
     },
