@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3888,
+      "next_id": 3889,
       "links": [
         {
           "id": 1,
@@ -38874,6 +38874,16 @@
           "title": "Paint Sales Representative (Ethiopia)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:11.107Z"
+        },
+        {
+          "id": 3888,
+          "code": "3888",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/real-estate-sales-jobs-in-addis-ababa-30-vacancies-b12246a2",
+          "url_hash": "8036baa0ad74b27216d65c41f737418d28964fe388ea86a01fb36a6709efeff8",
+          "title": "Real Estate Sales Jobs in Addis Ababa (30+ Vacancies)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:11.528Z"
         }
       ]
     },
