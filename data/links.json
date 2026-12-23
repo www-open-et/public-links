@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3934,
+      "next_id": 3935,
       "links": [
         {
           "id": 1,
@@ -39334,6 +39334,16 @@
           "title": "Cashier Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:24.659Z"
+        },
+        {
+          "id": 3934,
+          "code": "3934",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3Hmku9lKut-cost-and-budget-head-great-abyssinia-plc",
+          "url_hash": "7b1616a84fce551c12f402f062d3371c72a2235aa028484c0257850cf4875342",
+          "title": "Cost and Budget Head- Great Abyssinia PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:25.086Z"
         }
       ]
     },
