@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3991,
+      "next_id": 3992,
       "links": [
         {
           "id": 1,
@@ -39904,6 +39904,16 @@
           "title": "Junior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:33.427Z"
+        },
+        {
+          "id": 3991,
+          "code": "3991",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Z33U6cVHDB-production-planner",
+          "url_hash": "b49ffc2345659553aaf15018dda1460234770b0f04295ec2481833e08705f4da",
+          "title": "Production Planner",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:33.853Z"
         }
       ]
     },
