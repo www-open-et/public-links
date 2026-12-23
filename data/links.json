@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3815,
+      "next_id": 3816,
       "links": [
         {
           "id": 1,
@@ -38144,6 +38144,16 @@
           "title": "Research Development Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:02.402Z"
+        },
+        {
+          "id": 3815,
+          "code": "3815",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MphPn6jppg-senior-strategic-planning-monitoring-evalaution-expert",
+          "url_hash": "92ea94be4542357b067850008427267bad2b1627863fea2b7e7c2c5ad11cb5a4",
+          "title": "Senior Strategic Planning, Monitoring & Evalaution Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:03.252Z"
         }
       ]
     },
