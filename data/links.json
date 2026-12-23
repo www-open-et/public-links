@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3951,
+      "next_id": 3952,
       "links": [
         {
           "id": 1,
@@ -39504,6 +39504,16 @@
           "title": "Terms of Reference  (ToR) Support for SMEs to Diversify Products and Strengthen Geographic Market Li",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:32.202Z"
+        },
+        {
+          "id": 3951,
+          "code": "3951",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jRAK0piwRx-sales-invoicing-officer-maternity-cover-hawassa",
+          "url_hash": "bf4e4bd04ef56b5ab2eba4de6dce57ea45a3ec997d722d02c4566aedcada83d6",
+          "title": "Sales Invoicing Officer (Maternity Cover) - Hawassa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:32.624Z"
         }
       ]
     },
