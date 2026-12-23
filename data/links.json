@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3901,
+      "next_id": 3902,
       "links": [
         {
           "id": 1,
@@ -39004,6 +39004,16 @@
           "title": "Marketing and Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:18.048Z"
+        },
+        {
+          "id": 3901,
+          "code": "3901",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NsUSwb5jJk-procurment-and-ware-house-dept-head",
+          "url_hash": "858e9c3d049a214c2811a6f727cab3f8d5f801388ed601216e7c3c2f7a2a3b16",
+          "title": "procurment and ware house Dep't Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:18.596Z"
         }
       ]
     },
