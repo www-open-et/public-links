@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3964,
+      "next_id": 3965,
       "links": [
         {
           "id": 1,
@@ -39634,6 +39634,16 @@
           "title": "Distribution Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:37.744Z"
+        },
+        {
+          "id": 3964,
+          "code": "3964",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Tigray-Region-Ethiopia/Storekeeper_JR54791",
+          "url_hash": "08423719489c0ea1280d8d9633f42e5e9bcb742d4481c3290f42529819c50a34",
+          "title": "Storekeeper",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:38.177Z"
         }
       ]
     },
