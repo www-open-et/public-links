@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3961,
+      "next_id": 3962,
       "links": [
         {
           "id": 1,
@@ -39604,6 +39604,16 @@
           "title": "Nutrition Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:36.504Z"
+        },
+        {
+          "id": 3961,
+          "code": "3961",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Mekele-Ethiopia/Zonal-TSFP-Nutrition-Coordinator_JR54810",
+          "url_hash": "cc198aa4b7bd99822f0b818d625c9c21c80a18b091413f150b08b01a1f1f4fe9",
+          "title": "Zonal TSFP Nutrition Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:36.939Z"
         }
       ]
     },
