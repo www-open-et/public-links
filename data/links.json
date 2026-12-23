@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3849,
+      "next_id": 3850,
       "links": [
         {
           "id": 1,
@@ -38484,6 +38484,16 @@
           "title": "Manager, Youth Development and Engagement Division",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:35.171Z"
+        },
+        {
+          "id": 3849,
+          "code": "3849",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/agent-welfare-associate-c5b543a4",
+          "url_hash": "480cb6d00a8aead7e09edda76549fa3e28f5455cc736e3a3cf8b85aa57ce3a6c",
+          "title": "Agent Welfare Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:35.701Z"
         }
       ]
     },
