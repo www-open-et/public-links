@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3999,
+      "next_id": 4000,
       "links": [
         {
           "id": 1,
@@ -39984,6 +39984,16 @@
           "title": "Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:36.841Z"
+        },
+        {
+          "id": 3999,
+          "code": "3999",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/k56Kmq65dV-banking-business-officer-i",
+          "url_hash": "8e5d17a9097267adb13f3a003e0fa0b1d87bfea474bea23948b82a24720fc6dc",
+          "title": "Banking Business Officer I",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:37.235Z"
         }
       ]
     },
