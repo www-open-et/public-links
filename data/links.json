@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3837,
+      "next_id": 3838,
       "links": [
         {
           "id": 1,
@@ -38364,6 +38364,16 @@
           "title": "Support Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:20.226Z"
+        },
+        {
+          "id": 3837,
+          "code": "3837",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/wegqpcOHH8-digitalization-and-ict-manager-awash-melkasa",
+          "url_hash": "c79bc01f1b26f107cef268649ffdce00b9a01a94a5f79f62b21bf1ff77b688e1",
+          "title": "Digitalization and ICT Manager-Awash Melkasa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:21.045Z"
         }
       ]
     },
