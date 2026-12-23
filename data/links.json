@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4001,
+      "next_id": 4002,
       "links": [
         {
           "id": 1,
@@ -40004,6 +40004,16 @@
           "title": "Sales Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:37.663Z"
+        },
+        {
+          "id": 4001,
+          "code": "4001",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/y7RneSMwtW-human-capital-and-talent-management-department-head",
+          "url_hash": "b7f7cda2927b02749b1f09b52701e0a6f1659fd9989dd21f61bb8ed3be809f84",
+          "title": "Human Capital and Talent Management Department Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:38.095Z"
         }
       ]
     },
