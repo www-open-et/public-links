@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3774,
+      "next_id": 3775,
       "links": [
         {
           "id": 1,
@@ -37734,6 +37734,16 @@
           "title": "Senior Reserach, Business Development & Investment Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:27.865Z"
+        },
+        {
+          "id": 3774,
+          "code": "3774",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/abay-insurance-job-vacancies-8-positions-b7fe02d0",
+          "url_hash": "13b4a17418c875b0c4e864f9beb8dd27d73b5a197fcadcdd3b49f2b4e885289a",
+          "title": "Abay Insurance Job Vacancies – 8 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:29.234Z"
         }
       ]
     },
