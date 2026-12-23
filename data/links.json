@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3772,
+      "next_id": 3773,
       "links": [
         {
           "id": 1,
@@ -37714,6 +37714,16 @@
           "title": "Senior Strategic Planning, Monitoring & Evalaution Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:26.250Z"
+        },
+        {
+          "id": 3772,
+          "code": "3772",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdTJbO1kwOaEkrjItLiwgin8_JbisvGKITsprunr4M07d0zbg/viewform?usp=publish-editor",
+          "url_hash": "914c683da71e06482837d7550ef7c8069a07ca1c6c2739d5aca21783ce529c43",
+          "title": "Senior Engineering Value, Cost Saving and Cost Control Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:27.041Z"
         }
       ]
     },
