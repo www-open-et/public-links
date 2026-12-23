@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4000,
+      "next_id": 4001,
       "links": [
         {
           "id": 1,
@@ -39994,6 +39994,16 @@
           "title": "Banking Business Officer I",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:37.235Z"
+        },
+        {
+          "id": 4000,
+          "code": "4000",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/r0qeViq0tm-sales-manager",
+          "url_hash": "18d659ead791d40d16387451da0a520f95db3ba8211cf28afa302ad9b5100622",
+          "title": "Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:37.663Z"
         }
       ]
     },
