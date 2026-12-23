@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3859,
+      "next_id": 3860,
       "links": [
         {
           "id": 1,
@@ -38584,6 +38584,16 @@
           "title": "Maintenance Technician (Data Center Technician)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:39.493Z"
+        },
+        {
+          "id": 3859,
+          "code": "3859",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KweeTGYmb6-senior-sales-and-marketing-officer-blue-mountain-re-advertise",
+          "url_hash": "9d24644b267aa9e41b6470b328b46108e1c555038ff0254c02601100fb424e3b",
+          "title": "Senior Sales and Marketing Officer - Blue Mountain ( Re advertise)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:39.912Z"
         }
       ]
     },
