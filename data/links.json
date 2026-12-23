@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3897,
+      "next_id": 3898,
       "links": [
         {
           "id": 1,
@@ -38964,6 +38964,16 @@
           "title": "INVITATION TO BID (ITB) Procurement and Supply of Coffee Seeds, Farm and Nursery Tools, and Solar-Po",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:15.842Z"
+        },
+        {
+          "id": 3897,
+          "code": "3897",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Azi0SPG7i1-social-media-and-digital-marketing-officer",
+          "url_hash": "a75416000e6a397615ad0c7ad1313974bf273a4afdc875c3cdc5727d01033ec0",
+          "title": "Social Media and Digital Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:16.232Z"
         }
       ]
     },
