@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3959,
+      "next_id": 3960,
       "links": [
         {
           "id": 1,
@@ -39584,6 +39584,16 @@
           "title": "Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:35.639Z"
+        },
+        {
+          "id": 3959,
+          "code": "3959",
+          "business": "kbjobs",
+          "url": "https://jobs.plan-international.org/job-invite/55560/",
+          "url_hash": "8e710c7dabf7d1ffe35ee488d5bc78e2241b8ac9776509bb6479bf73eb65a6a9",
+          "title": "Nutrition Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:36.070Z"
         }
       ]
     },
