@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4002,
+      "next_id": 4003,
       "links": [
         {
           "id": 1,
@@ -40014,6 +40014,16 @@
           "title": "Human Capital and Talent Management Department Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:38.095Z"
+        },
+        {
+          "id": 4002,
+          "code": "4002",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ynzqFWQxLO-software-developer-it-expert",
+          "url_hash": "15ed59a5b3e303c190b210c8f4a051341662187efd9e630e29354463946d4400",
+          "title": "Software Developer & IT Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:38.517Z"
         }
       ]
     },
