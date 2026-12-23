@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3900,
+      "next_id": 3901,
       "links": [
         {
           "id": 1,
@@ -38994,6 +38994,16 @@
           "title": "Photographer and Videographer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:17.212Z"
+        },
+        {
+          "id": 3900,
+          "code": "3900",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MzhjJMQMOS-marketing-and-sales-officer",
+          "url_hash": "ae5ece226bcf754b3a57c6aff48c9e2e133a148ef5ea4a739534527165f60f1a",
+          "title": "Marketing and Sales Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:18.048Z"
         }
       ]
     },
