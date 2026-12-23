@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3980,
+      "next_id": 3981,
       "links": [
         {
           "id": 1,
@@ -39794,6 +39794,16 @@
           "title": "Project and Administration Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:28.716Z"
+        },
+        {
+          "id": 3980,
+          "code": "3980",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/70d0jgdbLv-chemist",
+          "url_hash": "b74c8c6f23055fc9fc1722c90e905b0255dd776ddb836d347378f8febeaed938",
+          "title": "Chemist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:29.154Z"
         }
       ]
     },
