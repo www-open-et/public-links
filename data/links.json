@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3843,
+      "next_id": 3844,
       "links": [
         {
           "id": 1,
@@ -38424,6 +38424,16 @@
           "title": "Manager, Business Development and Sustainability",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:25.242Z"
+        },
+        {
+          "id": 3843,
+          "code": "3843",
+          "business": "kbjobs",
+          "url": "https://forms.gle/7N9GG2Rj8Rm5Tthc6",
+          "url_hash": "2ea83f0f4d7b8571fcc3c72515faf8e5dc4c43e80a42c7bb6231d64be54c3f52",
+          "title": "Internship Program – 50 Positions (Fresh Graduates)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:26.100Z"
         }
       ]
     },
