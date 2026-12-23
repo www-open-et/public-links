@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3805,
+      "next_id": 3806,
       "links": [
         {
           "id": 1,
@@ -38044,6 +38044,16 @@
           "title": "Sales Person (Logistics)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:54.392Z"
+        },
+        {
+          "id": 3805,
+          "code": "3805",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/262IlkBynt-import-export-specialist-expert",
+          "url_hash": "de8ad693a78a0a9222c86bee00ad8363e0db8e700290aaab1664fe722d4abf10",
+          "title": "Import & Export Specialist / Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:55.212Z"
         }
       ]
     },
