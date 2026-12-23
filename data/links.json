@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3880,
+      "next_id": 3881,
       "links": [
         {
           "id": 1,
@@ -38794,6 +38794,16 @@
           "title": "Branch Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:48.230Z"
+        },
+        {
+          "id": 3880,
+          "code": "3880",
+          "business": "kbjobs",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/?job=junior-procurement-and-contracting-specialist-132-2026-82a5ab8ab156",
+          "url_hash": "46df6e7e2e3a5f3e433bd0cf2dfd7a1641212d635def33bb18b7d1813d2691ba",
+          "title": "Junior Procurement and Contracting Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:48.785Z"
         }
       ]
     },
