@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3847,
+      "next_id": 3848,
       "links": [
         {
           "id": 1,
@@ -38464,6 +38464,16 @@
           "title": "Senior Agronomy Advisor-Temporary(3 Months)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:28.943Z"
+        },
+        {
+          "id": 3847,
+          "code": "3847",
+          "business": "kbjobs",
+          "url": "https://sites.google.com/view/nyalainsurancesc/home",
+          "url_hash": "fed1f901df1c55f06b96034d814290fa7556b539955d06d29aa8fcc4b9a6127c",
+          "title": "Nyala Insurance Job Vacancies – 4 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:29.789Z"
         }
       ]
     },
