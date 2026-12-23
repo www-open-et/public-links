@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3820,
+      "next_id": 3821,
       "links": [
         {
           "id": 1,
@@ -38194,6 +38194,16 @@
           "title": "Business Advisory Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:06.474Z"
+        },
+        {
+          "id": 3820,
+          "code": "3820",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/VAtUVvRY07-freight-specialist",
+          "url_hash": "ca26538c5a545e578d8acdd26f699772938eff549675898b76b6e02698abe94b",
+          "title": "Freight Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:07.285Z"
         }
       ]
     },
