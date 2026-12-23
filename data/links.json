@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3938,
+      "next_id": 3939,
       "links": [
         {
           "id": 1,
@@ -39374,6 +39374,16 @@
           "title": "HR & OPERATIONS COORDINATOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:26.352Z"
+        },
+        {
+          "id": 3938,
+          "code": "3938",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5JvTZl4dvn-social-media-manager",
+          "url_hash": "dc0a02ce9c7ef7b267bd4a4380a9b076795197b5f51faa622742addbcaa059b8",
+          "title": "Social Media Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:26.794Z"
         }
       ]
     },
