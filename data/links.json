@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3832,
+      "next_id": 3833,
       "links": [
         {
           "id": 1,
@@ -38314,6 +38314,16 @@
           "title": "Food & Beverage (F&B) Cost Control Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:16.259Z"
+        },
+        {
+          "id": 3832,
+          "code": "3832",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oiiGNsFdzH-length-machine-operator",
+          "url_hash": "1ab840cb838257caf136a1a0d4fbae7c881f82f405daccffb68eadf0bde5fd75",
+          "title": "LENGTH MACHINE OPERATOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:17.130Z"
         }
       ]
     },
