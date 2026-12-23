@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3869,
+      "next_id": 3870,
       "links": [
         {
           "id": 1,
@@ -38684,6 +38684,16 @@
           "title": "Consultancy to Conduct Comprehensive GBV and Protection Service Mapping and GBV Safety Audits",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:43.676Z"
+        },
+        {
+          "id": 3869,
+          "code": "3869",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/fP5mYlMPOP-senior-financial-accountant",
+          "url_hash": "9f4236a5bcc9378fc6e32a436df1c2f07bca65a24840a34006d28a63a735d482",
+          "title": "Senior Financial Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:44.104Z"
         }
       ]
     },
