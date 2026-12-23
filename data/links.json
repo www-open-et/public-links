@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3858,
+      "next_id": 3859,
       "links": [
         {
           "id": 1,
@@ -38574,6 +38574,16 @@
           "title": "Audit Firms",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:39.079Z"
+        },
+        {
+          "id": 3858,
+          "code": "3858",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IlCB4ecisT-senior-project-change-analyst",
+          "url_hash": "20a6d1262576b64e7f666c0adda2f766c3b22c31239df9205fd6f552941932b9",
+          "title": "Maintenance Technician (Data Center Technician)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:39.493Z"
         }
       ]
     },
