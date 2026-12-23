@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3876,
+      "next_id": 3877,
       "links": [
         {
           "id": 1,
@@ -38754,6 +38754,16 @@
           "title": "Company Nurse (Catering & Restaurant Operations)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:46.569Z"
+        },
+        {
+          "id": 3876,
+          "code": "3876",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/o7NZ84T2r1-company-sales-representative-csr-for-diredawa-arbaminch-wolayta-nekemt-gondar-mekele-adama-borena",
+          "url_hash": "01fd8ba0865a200003df406c624c362aafef30b65b886ced9c7f8fae7081f7ce",
+          "title": "Company Sales Representative /CSR/ For Diredawa, Arbaminch, Wolayta, Nekemt, Gondar, Mekele, Adama, ",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:47.002Z"
         }
       ]
     },
