@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3795,
+      "next_id": 3796,
       "links": [
         {
           "id": 1,
@@ -37944,6 +37944,16 @@
           "title": "Nyala Insurance Job Vacancies – 4 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:45.648Z"
+        },
+        {
+          "id": 3795,
+          "code": "3795",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/oromia-bank-job-vacancies-5-positions-ba52cf58",
+          "url_hash": "dfae6ebd0ddffef5db3c4088a94a6da405da23997f07ce6d0c342250f6254c7f",
+          "title": "Oromia Bank Job Vacancies – 5 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:46.463Z"
         }
       ]
     },
