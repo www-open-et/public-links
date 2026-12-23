@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3987,
+      "next_id": 3988,
       "links": [
         {
           "id": 1,
@@ -39864,6 +39864,16 @@
           "title": "Site Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:31.703Z"
+        },
+        {
+          "id": 3987,
+          "code": "3987",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/NPs1gEVPDi-product-manager-radiology-equipment",
+          "url_hash": "2d54065cb0c4db2a4e403e934d2aebfeaeddc13f4459d8d3456158f5eeabef6e",
+          "title": "Product Manager – Radiology Equipment",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:32.141Z"
         }
       ]
     },
