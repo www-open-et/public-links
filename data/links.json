@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3831,
+      "next_id": 3832,
       "links": [
         {
           "id": 1,
@@ -38304,6 +38304,16 @@
           "title": "SHAPER MACHINE OPERATOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:15.325Z"
+        },
+        {
+          "id": 3831,
+          "code": "3831",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/oNIFSlbxKi-food-beverage-fb-cost-control-officer",
+          "url_hash": "84986e1785e1397f9513c46d3536821c28ae15c1223d1dd5900ec2d3539685cc",
+          "title": "Food & Beverage (F&B) Cost Control Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:16.259Z"
         }
       ]
     },
