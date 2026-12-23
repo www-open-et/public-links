@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3816,
+      "next_id": 3817,
       "links": [
         {
           "id": 1,
@@ -38154,6 +38154,16 @@
           "title": "Senior Strategic Planning, Monitoring & Evalaution Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:03.252Z"
+        },
+        {
+          "id": 3816,
+          "code": "3816",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OyF7fL1YHG-senior-accountant",
+          "url_hash": "a6116089c5d2c8c00c025dd5227f1ee0c794e836150b4d3285c27ec4bc0c7f58",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:04.050Z"
         }
       ]
     },
