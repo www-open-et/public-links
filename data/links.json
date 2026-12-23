@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3967,
+      "next_id": 3968,
       "links": [
         {
           "id": 1,
@@ -39664,6 +39664,16 @@
           "title": "TSFP Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:39.020Z"
+        },
+        {
+          "id": 3967,
+          "code": "3967",
+          "business": "kbjobs",
+          "url": "https://airtable.com/appuJqn0X3CPoQMRO/shrRXK1sGO8IsvHFt",
+          "url_hash": "637295e5dbc30b62edc944a567085f6391f7d4f6913f86a50edeeae098095b27",
+          "title": "Project and Administration Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:23.609Z"
         }
       ]
     },
