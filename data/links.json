@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3873,
+      "next_id": 3874,
       "links": [
         {
           "id": 1,
@@ -38724,6 +38724,16 @@
           "title": "Logistics Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:45.314Z"
+        },
+        {
+          "id": 3873,
+          "code": "3873",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iJsRZJQrax-cost-accountant",
+          "url_hash": "97f8beef54648ee20859ff3c628f2204f8f637acea20aa1442fdc7400f9e66fc",
+          "title": "Cost accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:45.736Z"
         }
       ]
     },
