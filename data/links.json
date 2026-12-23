@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4012,
+      "next_id": 4013,
       "links": [
         {
           "id": 1,
@@ -40114,6 +40114,16 @@
           "title": "Area Sales representative (ASR) / Adama",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T17:11:19.662Z"
+        },
+        {
+          "id": 4012,
+          "code": "4012",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mPkom29yYL-nutrition-assistantmeasurerregistrar",
+          "url_hash": "94e7f52cee09e04110e8dcf2fc4b4e2ca448aa6573ccac7cedcc3f07976b44cd",
+          "title": "Nutrition Assistant/Measurer/Registrar",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T17:11:20.103Z"
         }
       ]
     },
