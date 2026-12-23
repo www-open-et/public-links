@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3879,
+      "next_id": 3880,
       "links": [
         {
           "id": 1,
@@ -38784,6 +38784,16 @@
           "title": "Branch Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:47.851Z"
+        },
+        {
+          "id": 3879,
+          "code": "3879",
+          "business": "kbjobs",
+          "url": "https://forms.gle/JxdDMX5jXcrXhcsQ6",
+          "url_hash": "dbbe3c054578397bf797410f3c9ee16eab5ab492f017fb1ee53e9a464edecfdd",
+          "title": "Branch Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:48.230Z"
         }
       ]
     },
