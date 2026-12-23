@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3819,
+      "next_id": 3820,
       "links": [
         {
           "id": 1,
@@ -38184,6 +38184,16 @@
           "title": "Fleet Manager-Awash Melkasa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:05.646Z"
+        },
+        {
+          "id": 3819,
+          "code": "3819",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UBhasGylCe-business-advisory-associate",
+          "url_hash": "eb5a54a4d1d257e3ce8f7ed1ece0d493f9b2f102dcecf142fe384776ec2ffeff",
+          "title": "Business Advisory Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:06.474Z"
         }
       ]
     },
