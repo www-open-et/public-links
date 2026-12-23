@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3808,
+      "next_id": 3809,
       "links": [
         {
           "id": 1,
@@ -38074,6 +38074,16 @@
           "title": "Agronomy Advisor- Temporary(3 Months)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:56.847Z"
+        },
+        {
+          "id": 3808,
+          "code": "3808",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/C0FXkx8m52-erp-and-digitalization-head-awash-melkasa",
+          "url_hash": "56933ce183953ebbdc7edce5d8fb756b99f5b7d61580c80b2c2767b6f8a5f336",
+          "title": "ERP and Digitalization Head-Awash Melkasa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:57.519Z"
         }
       ]
     },
