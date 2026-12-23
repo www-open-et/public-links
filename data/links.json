@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3872,
+      "next_id": 3873,
       "links": [
         {
           "id": 1,
@@ -38714,6 +38714,16 @@
           "title": "Audit Section Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:44.942Z"
+        },
+        {
+          "id": 3872,
+          "code": "3872",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gIDTvQhIKD-logistics-manager",
+          "url_hash": "84efab9d93231748fdd1d56cb11df1f4a856194f6a40fef8fca5fd70d2c40c65",
+          "title": "Logistics Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:45.314Z"
         }
       ]
     },
