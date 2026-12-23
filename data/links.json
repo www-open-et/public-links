@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3812,
+      "next_id": 3813,
       "links": [
         {
           "id": 1,
@@ -38114,6 +38114,16 @@
           "title": "Duty and Night Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:00.052Z"
+        },
+        {
+          "id": 3812,
+          "code": "3812",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/KG6Q3qziLg-senior-agronomy-advisor-temporary",
+          "url_hash": "16711874441ea6d1240cd1f234108155a55fe9ae95cdcab47cbe38642f23116f",
+          "title": "Senior Agronomy Advisor-Temporary(3 Months)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:00.901Z"
         }
       ]
     },
