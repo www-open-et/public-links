@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3827,
+      "next_id": 3828,
       "links": [
         {
           "id": 1,
@@ -38264,6 +38264,16 @@
           "title": "Chief Finance Officer-CFO",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:12.123Z"
+        },
+        {
+          "id": 3827,
+          "code": "3827",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iMapjXYxbU-senior-social-worker",
+          "url_hash": "bf85a34966d2b555a8c54e120ea6f2fc25b79f0070ab56bc36a966e47d9fa21a",
+          "title": "Senior Social Worker",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:12.943Z"
         }
       ]
     },
