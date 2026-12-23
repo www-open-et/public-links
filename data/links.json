@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3882,
+      "next_id": 3883,
       "links": [
         {
           "id": 1,
@@ -38814,6 +38814,16 @@
           "title": "Project Sales Technical Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T09:47:12.720Z"
+        },
+        {
+          "id": 3882,
+          "code": "3882",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/vimiyAJPAh-food-beverage-fb-cost-control-officer",
+          "url_hash": "2af55b151f04d5bf779e86f5509457f191cb64132ad92c5a370126ef55d31953",
+          "title": "Food & Beverage (F&B) Cost Control Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T09:47:13.270Z"
         }
       ]
     },
