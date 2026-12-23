@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4007,
+      "next_id": 4008,
       "links": [
         {
           "id": 1,
@@ -40064,6 +40064,16 @@
           "title": "Program Strategy, Quality and Impact Director",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T16:01:32.304Z"
+        },
+        {
+          "id": 4007,
+          "code": "4007",
+          "business": "kbjobs",
+          "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Addis-Ababa-Ethiopia/Program-Strategy--Quality-and-Impact-Director_JR54771",
+          "url_hash": "4e8c7723db6b10f82b91631f6eeb6f24d1a891613509ffd18c1c5cecf399009c",
+          "title": "Program Strategy, Quality and Impact Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T16:01:32.740Z"
         }
       ]
     },
