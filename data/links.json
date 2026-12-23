@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3884,
+      "next_id": 3885,
       "links": [
         {
           "id": 1,
@@ -38834,6 +38834,16 @@
           "title": "Social Media and Digital Marketing Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:09.160Z"
+        },
+        {
+          "id": 3884,
+          "code": "3884",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/akufada-micro-finance-job-vacancy-2026-graduate-trainee-bdc2c36d",
+          "url_hash": "6b5bd9409d2b509e91dbfa141afbaf636c3ee66ed7553d68d52260f2ddbbb693",
+          "title": "Akufada Micro Finance Job Vacancy 2026 – Graduate Trainee",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:09.866Z"
         }
       ]
     },
