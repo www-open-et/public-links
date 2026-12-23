@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4024,
+      "next_id": 4025,
       "links": [
         {
           "id": 1,
@@ -40234,6 +40234,16 @@
           "title": "Internal Communication & Employee Engagement Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T21:33:38.894Z"
+        },
+        {
+          "id": 4024,
+          "code": "4024",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/nutrition-assistant-measurer-e1181372",
+          "url_hash": "4bcad681fab6d789aefa4422b11422338cbc3bfe8a4995b18ed0dd06e7c14f67",
+          "title": "Nutrition Assistant/ Measurer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T21:33:39.293Z"
         }
       ]
     },
