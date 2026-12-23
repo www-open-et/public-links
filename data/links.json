@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3788,
+      "next_id": 3789,
       "links": [
         {
           "id": 1,
@@ -37874,6 +37874,16 @@
           "title": "Internship Program – 50 Positions (Fresh Graduates)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:40.189Z"
+        },
+        {
+          "id": 3788,
+          "code": "3788",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/job-posting-storekeeper-cf7088f0",
+          "url_hash": "2ca1afc0ca1f924350105a9808cdb4b849ed7e07c38d00d086cc2452c646aada",
+          "title": "STOREKEEPER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:40.984Z"
         }
       ]
     },
