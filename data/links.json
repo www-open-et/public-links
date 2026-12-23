@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3834,
+      "next_id": 3835,
       "links": [
         {
           "id": 1,
@@ -38334,6 +38334,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:17.936Z"
+        },
+        {
+          "id": 3834,
+          "code": "3834",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rTJw2eqha2-banquetoutside-catering-supervisor",
+          "url_hash": "c7743924f3fef2086ce9f1a856febeda41724379dd57ede617a4338bfdacc00b",
+          "title": "Banquet/Outside Catering Supervisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:18.691Z"
         }
       ]
     },
