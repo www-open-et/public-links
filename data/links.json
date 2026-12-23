@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3998,
+      "next_id": 3999,
       "links": [
         {
           "id": 1,
@@ -39974,6 +39974,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:36.414Z"
+        },
+        {
+          "id": 3998,
+          "code": "3998",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/hxSJTPPzdM-finance-manager",
+          "url_hash": "ef94cdb968501f789cb7398c5cfc33c3aa1edb99ec16f0f954b9c4288b3cfbda",
+          "title": "Finance Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:36.841Z"
         }
       ]
     },
