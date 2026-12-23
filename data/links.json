@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3986,
+      "next_id": 3987,
       "links": [
         {
           "id": 1,
@@ -39854,6 +39854,16 @@
           "title": "Regional Organizational Capacity Development Coach",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:31.275Z"
+        },
+        {
+          "id": 3986,
+          "code": "3986",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IJ5qAtEasj-site-engineer",
+          "url_hash": "9e1fb5701f38a5a4bc02a581babe3434f504f90963ee826a4d619bc9a7823950",
+          "title": "Site Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:31.703Z"
         }
       ]
     },
