@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3866,
+      "next_id": 3867,
       "links": [
         {
           "id": 1,
@@ -38654,6 +38654,16 @@
           "title": "Junior Business Intelligence Analyst",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:42.440Z"
+        },
+        {
+          "id": 3866,
+          "code": "3866",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SeItiAp5t7-import-and-export-document-ion-officer",
+          "url_hash": "3705fc93abf3f79402cf9dab24fcfc6662588f42d99b4d2b611da0301c3a808d",
+          "title": "Import and export document ion officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:42.863Z"
         }
       ]
     },
