@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3927,
+      "next_id": 3928,
       "links": [
         {
           "id": 1,
@@ -39264,6 +39264,16 @@
           "title": "Finance Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:31.623Z"
+        },
+        {
+          "id": 3927,
+          "code": "3927",
+          "business": "kbjobs",
+          "url": "https://jobs.worksimplehr.com/companies/geda-transport-and-logistics-s-c",
+          "url_hash": "bcc105e51cfc2fc40d0caa110624836e8c461ffe5033127e73aef4523094d093",
+          "title": "Geda Transport and Logistics S.C | Procurement | Human Resources | Finance & Accounting",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:32.043Z"
         }
       ]
     },
