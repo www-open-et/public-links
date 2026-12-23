@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3899,
+      "next_id": 3900,
       "links": [
         {
           "id": 1,
@@ -38984,6 +38984,16 @@
           "title": "Lead Structural Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:16.795Z"
+        },
+        {
+          "id": 3899,
+          "code": "3899",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Ek1BNhuhqv-photographer-and-videographer",
+          "url_hash": "bb52cb027978068ffbbd9cf571a2a4822fd4f6f650e14cf100c0151f7f271b64",
+          "title": "Photographer and Videographer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:17.212Z"
         }
       ]
     },
