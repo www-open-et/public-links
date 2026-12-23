@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4003,
+      "next_id": 4004,
       "links": [
         {
           "id": 1,
@@ -40024,6 +40024,16 @@
           "title": "Software Developer & IT Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:38.517Z"
+        },
+        {
+          "id": 4003,
+          "code": "4003",
+          "business": "kbjobs",
+          "url": "https://forms.gle/8nu9EshL8qdHpFPM8",
+          "url_hash": "f126dab9eb9a72814eee6e6a722e145993df65e9429f0c5863ab55fa2b597827",
+          "title": "Sr. Treasury and Fund Management Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:38.946Z"
         }
       ]
     },
