@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3784,
+      "next_id": 3785,
       "links": [
         {
           "id": 1,
@@ -37834,6 +37834,16 @@
           "title": "Enat Bank Job Vacancies – 5 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:36.963Z"
+        },
+        {
+          "id": 3784,
+          "code": "3784",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ethiopian-skylight-hotel-wonchi-eco-lodge-job-vacancies-2026-20-positions-8ae67268",
+          "url_hash": "2bed861e819cb55993350ec683b24e305daa9418b3a88032239359975d781950",
+          "title": "Ethiopian Skylight Hotel – Wonchi Eco Lodge Job Vacancies 2026 – 20 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:37.829Z"
         }
       ]
     },
