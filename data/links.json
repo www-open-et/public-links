@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3954,
+      "next_id": 3955,
       "links": [
         {
           "id": 1,
@@ -39534,6 +39534,16 @@
           "title": "Zonal TSFP Nutrition Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:33.482Z"
+        },
+        {
+          "id": 3954,
+          "code": "3954",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/r8AlMorbF8-ev-mechanic-electrical-vehicle-mechanic",
+          "url_hash": "a400b5f2af5dd2aae2234fea20371c8f40cb6411898d31e2c007bf15343ed73c",
+          "title": "EV_ Mechanic ( Electrical Vehicle_ Mechanic )",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:33.906Z"
         }
       ]
     },
