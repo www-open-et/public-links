@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3949,
+      "next_id": 3950,
       "links": [
         {
           "id": 1,
@@ -39484,6 +39484,16 @@
           "title": "Sales Officer – Commercial Farm Segment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:31.395Z"
+        },
+        {
+          "id": 3949,
+          "code": "3949",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/cbAzefXs8z-senior-mechanic",
+          "url_hash": "0fde35f18f41ab94424ff219c6ca106834f26b347526bfbf53ffcef679d35a32",
+          "title": "Senior Mechanic (Awash Tannery Factory)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:31.819Z"
         }
       ]
     },
