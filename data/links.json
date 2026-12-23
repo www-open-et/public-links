@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3865,
+      "next_id": 3866,
       "links": [
         {
           "id": 1,
@@ -38644,6 +38644,16 @@
           "title": "Excutive Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:42.020Z"
+        },
+        {
+          "id": 3865,
+          "code": "3865",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/SV5ZbFTISs-junior-business-intelligence-analyst",
+          "url_hash": "6cfddba1d6938c96c2fe212397774e9db9d111182b5c0e16221cd07523fe6191",
+          "title": "Junior Business Intelligence Analyst",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:42.440Z"
         }
       ]
     },
