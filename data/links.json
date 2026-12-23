@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3845,
+      "next_id": 3846,
       "links": [
         {
           "id": 1,
@@ -38444,6 +38444,16 @@
           "title": "Audit Service Corporation (ASC) Job Vacancies – 11 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:26.936Z"
+        },
+        {
+          "id": 3845,
+          "code": "3845",
+          "business": "kbjobs",
+          "url": "https://recruiting.ultipro.com/TEC1006TESER/JobBoard/817b593e-69ab-4cba-b403-869d36c4b229/OpportunityDetail?opportunityId=5eb50f97-e1d2-4382-b581-273f5a8e27ad",
+          "url_hash": "ebf17acd14a97c6f76f02ba71a2e2d8797db68bd770aef759f5f5792925c0838",
+          "title": "Agronomy Advisor- Temporary(3 Months)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:28.116Z"
         }
       ]
     },
