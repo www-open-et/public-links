@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3990,
+      "next_id": 3991,
       "links": [
         {
           "id": 1,
@@ -39894,6 +39894,16 @@
           "title": "Junior Laboratory Engineer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:32.993Z"
+        },
+        {
+          "id": 3990,
+          "code": "3990",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/U5UiqofdHO-junior-accountant",
+          "url_hash": "e91fb0d2eeb893c44fd6524fa30eb8e7a560d91b181231d27bc6586e2c748456",
+          "title": "Junior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:33.427Z"
         }
       ]
     },
