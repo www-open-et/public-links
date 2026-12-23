@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4020,
+      "next_id": 4021,
       "links": [
         {
           "id": 1,
@@ -40194,6 +40194,16 @@
           "title": "Security Control Room Operation Assistant (Africa CDC)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T20:32:26.331Z"
+        },
+        {
+          "id": 4020,
+          "code": "4020",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/security-patrol-and-intervention-assistant-africa-cdc-c9467702",
+          "url_hash": "3818bf01fe34cb9d9d3042ef0d80ed67ceee1e1242cf47a5d5e8955a69debc3b",
+          "title": "Security Patrol and Intervention Assistant (Africa CDC)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T20:32:26.759Z"
         }
       ]
     },
