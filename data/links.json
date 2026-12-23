@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3929,
+      "next_id": 3930,
       "links": [
         {
           "id": 1,
@@ -39284,6 +39284,16 @@
           "title": "Finance Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:32.457Z"
+        },
+        {
+          "id": 3929,
+          "code": "3929",
+          "business": "kbjobs",
+          "url": "https://technopaints.com/",
+          "url_hash": "bda447787392baac6262bf21f0d372ffac64b5d3fd41d39a25444c42bba877f2",
+          "title": "Paint Sales Representative (Ethiopia)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:32.887Z"
         }
       ]
     },
