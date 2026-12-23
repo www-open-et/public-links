@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4009,
+      "next_id": 4010,
       "links": [
         {
           "id": 1,
@@ -40084,6 +40084,16 @@
           "title": "Oromo Language Project Contributor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T17:11:18.376Z"
+        },
+        {
+          "id": 4009,
+          "code": "4009",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/oromo-language-project-contributor-6a3e3e6e",
+          "url_hash": "caa1858f3e707638a68e4d1ac0cf497b6c36e3587be2bdffdbbd6765dc692dfd",
+          "title": "Oromo Language Project Contributor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T17:11:18.824Z"
         }
       ]
     },
