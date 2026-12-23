@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3840,
+      "next_id": 3841,
       "links": [
         {
           "id": 1,
@@ -38394,6 +38394,16 @@
           "title": "Plant and Equipment Maintenance Division Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:22.686Z"
+        },
+        {
+          "id": 3840,
+          "code": "3840",
+          "business": "kbjobs",
+          "url": "https://fca.rekrytointi.com/paikat/?o=A_A&jid=922",
+          "url_hash": "10c9b77f65c8c0e36c2379ee31c9c8ca2d2edcc0c57dd9b20ad0eaa6e2404368",
+          "title": "Monitoring,Evaluation,Accountability and Learning Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:23.704Z"
         }
       ]
     },
