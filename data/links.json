@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3848,
+      "next_id": 3849,
       "links": [
         {
           "id": 1,
@@ -38474,6 +38474,16 @@
           "title": "Nyala Insurance Job Vacancies – 4 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:29.789Z"
+        },
+        {
+          "id": 3848,
+          "code": "3848",
+          "business": "kbjobs",
+          "url": "https://erp.redcrosseth.org/job-opening?opening=312lq41vej",
+          "url_hash": "9c0123b5865c224975939d9290029e35271d849798a7f797dc38fb6f236afbc0",
+          "title": "Manager, Youth Development and Engagement Division",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:35.171Z"
         }
       ]
     },
