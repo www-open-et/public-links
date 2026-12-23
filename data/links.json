@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3794,
+      "next_id": 3795,
       "links": [
         {
           "id": 1,
@@ -37934,6 +37934,16 @@
           "title": "Monitoring, Evaluation, Accountability and Learning (MEAL) Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:44.879Z"
+        },
+        {
+          "id": 3794,
+          "code": "3794",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/nyala-insurance-job-vacancies-4-positions-e14502d1",
+          "url_hash": "32a717035ae85198656daf22d5d0a8d83207d3722828a78e2f23597801111b23",
+          "title": "Nyala Insurance Job Vacancies – 4 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:45.648Z"
         }
       ]
     },
