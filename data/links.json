@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3903,
+      "next_id": 3904,
       "links": [
         {
           "id": 1,
@@ -39024,6 +39024,16 @@
           "title": "Sales coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:19.292Z"
+        },
+        {
+          "id": 3903,
+          "code": "3903",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PfSClTmP7E-marketing-and-bakery-ingredients-expert",
+          "url_hash": "ceff270adfe2982d7fd87332c5e7c22881c92ca23ea58e00693ac691715caabf",
+          "title": "Marketing and Bakery Ingredients Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:19.708Z"
         }
       ]
     },
