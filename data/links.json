@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3844,
+      "next_id": 3845,
       "links": [
         {
           "id": 1,
@@ -38434,6 +38434,16 @@
           "title": "Internship Program – 50 Positions (Fresh Graduates)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:26.100Z"
+        },
+        {
+          "id": 3844,
+          "code": "3844",
+          "business": "kbjobs",
+          "url": "https://forms.gle/Kxehsmdb3ZaHRPKj8",
+          "url_hash": "2a57740ad39c7094dcd8411e55bbac390fc839f0011eac09a091a726b92c42f0",
+          "title": "Audit Service Corporation (ASC) Job Vacancies – 11 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:26.936Z"
         }
       ]
     },
