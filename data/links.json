@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3823,
+      "next_id": 3824,
       "links": [
         {
           "id": 1,
@@ -38224,6 +38224,16 @@
           "title": "Import and Export Ops Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:08.864Z"
+        },
+        {
+          "id": 3823,
+          "code": "3823",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZHFxlQfxiQ-monitoringevaluationaccountability-and-learning-manager",
+          "url_hash": "d710e8d966837a1c90c78c28af6dbb4522d6bf1cf0bcf6cfc0a539956a29ee68",
+          "title": "Monitoring,Evaluation,Accountability and Learning Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:09.667Z"
         }
       ]
     },
