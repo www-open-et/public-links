@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3821,
+      "next_id": 3822,
       "links": [
         {
           "id": 1,
@@ -38204,6 +38204,16 @@
           "title": "Freight Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:07.285Z"
+        },
+        {
+          "id": 3821,
+          "code": "3821",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/WyAo7wyvnr-engineering-and-maintenance-manager-awash-melkasa",
+          "url_hash": "1ed507b727de09694b5b715a202ef6f41a5f28c9b88b6453d162aa6ce939c2d3",
+          "title": "Engineering and Maintenance Manager-Awash Melkasa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:08.065Z"
         }
       ]
     },
