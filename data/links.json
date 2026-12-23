@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4006,
+      "next_id": 4007,
       "links": [
         {
           "id": 1,
@@ -40054,6 +40054,16 @@
           "title": "Software Developer & IT Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:40.120Z"
+        },
+        {
+          "id": 4006,
+          "code": "4006",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jyETbgDdIR-program-strategy-quality-and-impact-director",
+          "url_hash": "a55dc871ab30f937f6262b5869d9cde3e294744095038db1be4209f2ccc8e498",
+          "title": "Program Strategy, Quality and Impact Director",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T16:01:32.304Z"
         }
       ]
     },
