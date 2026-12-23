@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3830,
+      "next_id": 3831,
       "links": [
         {
           "id": 1,
@@ -38294,6 +38294,16 @@
           "title": "Senior Engineering Value, Cost Saving and Cost Control Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:14.516Z"
+        },
+        {
+          "id": 3830,
+          "code": "3830",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/msqSqTJbIz-shaper-machine-operator",
+          "url_hash": "aaeee39d085f02975d995cfaf236d094cb237cc9b5e76a21f3dabdbfffd11a51",
+          "title": "SHAPER MACHINE OPERATOR",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:15.325Z"
         }
       ]
     },
