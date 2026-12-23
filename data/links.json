@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3871,
+      "next_id": 3872,
       "links": [
         {
           "id": 1,
@@ -38704,6 +38704,16 @@
           "title": "Internal Audit Service Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:44.520Z"
+        },
+        {
+          "id": 3871,
+          "code": "3871",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/gEbWYbig7t-audit-section-head",
+          "url_hash": "43ef77904ede95673f85b16107478b43f7c45d5d7a51bf9cfe942529dac02a46",
+          "title": "Audit Section Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:44.942Z"
         }
       ]
     },
