@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3930,
+      "next_id": 3931,
       "links": [
         {
           "id": 1,
@@ -39294,6 +39294,16 @@
           "title": "Paint Sales Representative (Ethiopia)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:32.887Z"
+        },
+        {
+          "id": 3930,
+          "code": "3930",
+          "business": "kbjobs",
+          "url": "https://bgiethiopia.com/jobdescription.html?id=219",
+          "url_hash": "560537f780b24b550e78d1ed80cfb05e0becd91f36ab4b0b8fb1c458487bc90f",
+          "title": "Sales Invoicing Officer (Maternity Cover) - Hawassa",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:23.250Z"
         }
       ]
     },
