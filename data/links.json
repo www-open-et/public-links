@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3804,
+      "next_id": 3805,
       "links": [
         {
           "id": 1,
@@ -38034,6 +38034,16 @@
           "title": "Yegna Microfinance Multiple Job Vacancies – 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:53.658Z"
+        },
+        {
+          "id": 3804,
+          "code": "3804",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/0Wi2PESOp1-sales-person-logistics",
+          "url_hash": "5f653a4643fabf1c6c7c5a21fc5ad7ea5ed334ec8cdbcf0239d88170535f2082",
+          "title": "Sales Person (Logistics)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:54.392Z"
         }
       ]
     },
