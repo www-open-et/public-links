@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3769,
+      "next_id": 3770,
       "links": [
         {
           "id": 1,
@@ -37684,6 +37684,16 @@
           "title": "Finance Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-17T17:01:33.951Z"
+        },
+        {
+          "id": 3769,
+          "code": "3769",
+          "business": "kbjobs",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2392&company=dashenbank",
+          "url_hash": "ed965daca7ac13c15b3691a2c4f2ea14c33aa868943eb21de2db7835292eb408",
+          "title": "Dashen Bank Job Vacancy 2026 – Multiple Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:24.713Z"
         }
       ]
     },
