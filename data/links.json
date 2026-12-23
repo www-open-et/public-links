@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3889,
+      "next_id": 3890,
       "links": [
         {
           "id": 1,
@@ -38884,6 +38884,16 @@
           "title": "Real Estate Sales Jobs in Addis Ababa (30+ Vacancies)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:11.528Z"
+        },
+        {
+          "id": 3889,
+          "code": "3889",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/school-of-tomorrow-job-vacancies-multiple-positions-e2dfa28b",
+          "url_hash": "699a970e1609d10be9a3da2185874092beb89e75652e03d3e5b2b650e08a0674",
+          "title": "School of Tomorrow Job Vacancies  (Multiple Positions)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:11.950Z"
         }
       ]
     },
