@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3984,
+      "next_id": 3985,
       "links": [
         {
           "id": 1,
@@ -39834,6 +39834,16 @@
           "title": "System Development Engineer I for Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:30.442Z"
+        },
+        {
+          "id": 3984,
+          "code": "3984",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/I1FBSQ94yH-senior-accountant",
+          "url_hash": "b94835e2ac1a96571de34b756e0a1522a0ab7068d73d7811a2a336cb57c8a3fe",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:30.878Z"
         }
       ]
     },
