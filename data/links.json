@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4023,
+      "next_id": 4024,
       "links": [
         {
           "id": 1,
@@ -40224,6 +40224,16 @@
           "title": "Executive Associate (G-6), FT, #001139, Addis Ababa – Ethiopia (ESAR)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T21:33:38.468Z"
+        },
+        {
+          "id": 4023,
+          "code": "4023",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/internal-communication-employee-engagement-specialist-414aac38",
+          "url_hash": "e6d40412c8d22e098a14ae4c0eb34d3c50341b8184bbb952292a408f0ae06d9c",
+          "title": "Internal Communication & Employee Engagement Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T21:33:38.894Z"
         }
       ]
     },
