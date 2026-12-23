@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3809,
+      "next_id": 3810,
       "links": [
         {
           "id": 1,
@@ -38084,6 +38084,16 @@
           "title": "ERP and Digitalization Head-Awash Melkasa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:57.519Z"
+        },
+        {
+          "id": 3809,
+          "code": "3809",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/D4J8vsq7uu-company-nurse-catering-restaurant-operations",
+          "url_hash": "aa5f5cb70ac0a8dbd3643691f5b0a7c536cfa85a2470622920c8b8648c79d0db",
+          "title": "Company Nurse (Catering & Restaurant Operations)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:58.316Z"
         }
       ]
     },
