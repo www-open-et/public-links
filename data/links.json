@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3854,
+      "next_id": 3855,
       "links": [
         {
           "id": 1,
@@ -38534,6 +38534,16 @@
           "title": "Manager, Youth Development and Engagement Division",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:37.415Z"
+        },
+        {
+          "id": 3854,
+          "code": "3854",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/76Y31gRnvZ-senior-full-stack-developer",
+          "url_hash": "645223bc018d603430cd9d0f22586c0364e7dc47995c390e61f762b94043bc2c",
+          "title": "Senior Full-Stack Developer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:37.833Z"
         }
       ]
     },
