@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3856,
+      "next_id": 3857,
       "links": [
         {
           "id": 1,
@@ -38554,6 +38554,16 @@
           "title": "Junior Procurement and Contracting Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:38.223Z"
+        },
+        {
+          "id": 3856,
+          "code": "3856",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9UcgtthEmN-wash-engineer",
+          "url_hash": "693178871db85805e142e8d4d6b4cf5622c21b79a55c14d4c4e341288cb7b17a",
+          "title": "WASH Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:38.650Z"
         }
       ]
     },
