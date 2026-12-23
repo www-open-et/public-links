@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3785,
+      "next_id": 3786,
       "links": [
         {
           "id": 1,
@@ -37844,6 +37844,16 @@
           "title": "Ethiopian Skylight Hotel – Wonchi Eco Lodge Job Vacancies 2026 – 20 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:37.829Z"
+        },
+        {
+          "id": 3785,
+          "code": "3785",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/global-bank-job-vacancies-2026-4-positions-93e2ec85",
+          "url_hash": "e9d5f8ac2e7512e80eaa218995cc2cd5500d8f5a017cc645b62c16f828f5c93b",
+          "title": "Global Bank Job Vacancies 2026 – 4 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:38.539Z"
         }
       ]
     },
