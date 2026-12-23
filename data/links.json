@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3787,
+      "next_id": 3788,
       "links": [
         {
           "id": 1,
@@ -37864,6 +37864,16 @@
           "title": "Graduate Trainee – IFB (Fresh Graduate)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:39.329Z"
+        },
+        {
+          "id": 3787,
+          "code": "3787",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/internship-program-50-positions-fresh-graduates-41ca5d73",
+          "url_hash": "e6633d28d20a4be7a894f2a36ad6c5b1e7d73098a91108d93712b0d4e8a515a1",
+          "title": "Internship Program – 50 Positions (Fresh Graduates)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:40.189Z"
         }
       ]
     },
