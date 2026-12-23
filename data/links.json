@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3909,
+      "next_id": 3910,
       "links": [
         {
           "id": 1,
@@ -39084,6 +39084,16 @@
           "title": "Plumber",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:22.277Z"
+        },
+        {
+          "id": 3909,
+          "code": "3909",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Wot5KxOzcR-invitation-to-bid-design-of-a-pilot-water-fund-based-on-lessons-learned-from-the-upper-tana-nairobi-water-fund-model",
+          "url_hash": "d8a6d52810481afe6bc20b0931d711285ce021327c21e4c254072fd19f035664",
+          "title": "Invitation to Bid: Design of a Pilot Water Fund Based on Lessons Learned from the Upper Tana–Nairobi",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:22.710Z"
         }
       ]
     },
