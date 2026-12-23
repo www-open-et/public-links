@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3895,
+      "next_id": 3896,
       "links": [
         {
           "id": 1,
@@ -38944,6 +38944,16 @@
           "title": "DTH Drilling Rig Operator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:14.734Z"
+        },
+        {
+          "id": 3895,
+          "code": "3895",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/9OfpuSzWVb-finance-assistant",
+          "url_hash": "8ea4b6779827921e8e2c922e41a85b969d4b6ce76b3fc18781f1c86465e624bf",
+          "title": "Finance Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:15.279Z"
         }
       ]
     },
