@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3778,
+      "next_id": 3779,
       "links": [
         {
           "id": 1,
@@ -37774,6 +37774,16 @@
           "title": "Audit Service Corporation (ASC) Job Vacancies – 11 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:32.173Z"
+        },
+        {
+          "id": 3778,
+          "code": "3778",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/coop-bank-job-vacancies-2026-16-positions-1ea88d28",
+          "url_hash": "8bb84697602d41990ad9bb261c2b112752447fd1e6d56f74b1b1a04a1160f3eb",
+          "title": "COOP Bank Job Vacancies 2026 – 16 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:33.043Z"
         }
       ]
     },
