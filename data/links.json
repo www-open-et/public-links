@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3770,
+      "next_id": 3771,
       "links": [
         {
           "id": 1,
@@ -37694,6 +37694,16 @@
           "title": "Dashen Bank Job Vacancy 2026 – Multiple Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:24.713Z"
+        },
+        {
+          "id": 3770,
+          "code": "3770",
+          "business": "kbjobs",
+          "url": "https://career55.sapsf.eu/sfcareer/jobreqcareer?jobId=2638&company=dashenbank",
+          "url_hash": "a35fb25ffb5aba5df1b28cd7b3cd705903000f992f9e2dabc0e1c379a45da88a",
+          "title": "Dashen Bank Job Vacancy 2026 – Multiple Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:25.455Z"
         }
       ]
     },
