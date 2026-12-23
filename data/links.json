@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3936,
+      "next_id": 3937,
       "links": [
         {
           "id": 1,
@@ -39354,6 +39354,16 @@
           "title": "TSFP Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:25.516Z"
+        },
+        {
+          "id": 3936,
+          "code": "3936",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4IdIp0bBrC-duty-and-night-catering-manager",
+          "url_hash": "c49118be87a1830e62517308211f297122593bbb51cc83d00d6ced1feabc6a1c",
+          "title": "Duty and Night catering Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:25.960Z"
         }
       ]
     },
