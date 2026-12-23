@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3814,
+      "next_id": 3815,
       "links": [
         {
           "id": 1,
@@ -38134,6 +38134,16 @@
           "title": "Office Administration Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:01.642Z"
+        },
+        {
+          "id": 3814,
+          "code": "3814",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LkpmECHGvD-research-development-specialist",
+          "url_hash": "79d962dd4c0f098dee372b61edbced9a648e4d3a2cc27d6a34b35f7a87a2b655",
+          "title": "Research Development Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:02.402Z"
         }
       ]
     },
