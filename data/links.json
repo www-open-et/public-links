@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3855,
+      "next_id": 3856,
       "links": [
         {
           "id": 1,
@@ -38544,6 +38544,16 @@
           "title": "Senior Full-Stack Developer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:37.833Z"
+        },
+        {
+          "id": 3855,
+          "code": "3855",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8vWbcS8Tic-junior-procurement-and-contracting-specialist",
+          "url_hash": "4753876a9b8ca1243967422a54526fbdc38ea19490793ec5ffa3bb83c5ff5fac",
+          "title": "Junior Procurement and Contracting Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:38.223Z"
         }
       ]
     },
