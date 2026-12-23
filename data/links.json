@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3976,
+      "next_id": 3977,
       "links": [
         {
           "id": 1,
@@ -39754,6 +39754,16 @@
           "title": "Sr. Treasury and Fund Management Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:27.027Z"
+        },
+        {
+          "id": 3976,
+          "code": "3976",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/2mQYkifSdU-coffee-grading-specialist",
+          "url_hash": "09d76f4dcc940d5fbc305fa38a27e25ec9cb6111606498fc4f0f29679f925441",
+          "title": "Coffee Grading Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:27.460Z"
         }
       ]
     },
