@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3824,
+      "next_id": 3825,
       "links": [
         {
           "id": 1,
@@ -38234,6 +38234,16 @@
           "title": "Monitoring,Evaluation,Accountability and Learning Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:09.667Z"
+        },
+        {
+          "id": 3824,
+          "code": "3824",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/d8Ey9wUy9y-manager-business-development-and-sustainability",
+          "url_hash": "3f3983d3924c5f798326c0ee938a8458646d52baf0b2110a8d780679876c1e1a",
+          "title": "Manager, Business Development and Sustainability",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:10.444Z"
         }
       ]
     },
