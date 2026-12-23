@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3912,
+      "next_id": 3913,
       "links": [
         {
           "id": 1,
@@ -39114,6 +39114,16 @@
           "title": "Field Sales Representative (Jimma & Hosaena and surrounding)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:23.682Z"
+        },
+        {
+          "id": 3912,
+          "code": "3912",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/aQvrMKK301-driverliaison-logistics-officer",
+          "url_hash": "a218e76eef4e1d9b398d5f475e40080d3e46e3f6da594250a3d54845cc1db7c6",
+          "title": "Driver/Liaison/ Logistics Officer Re- Advertised",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:24.091Z"
         }
       ]
     },
