@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4028,
+      "next_id": 4029,
       "links": [
         {
           "id": 1,
@@ -40274,6 +40274,16 @@
           "title": "Senior TSFP Technical Facilitator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T21:33:40.575Z"
+        },
+        {
+          "id": 4028,
+          "code": "4028",
+          "business": "kbjobs",
+          "url": "https://www.inchcape.com/",
+          "url_hash": "e27ad564e675577cadb6845bd086a386600da20efcdb6dde31399ed54e9aedc3",
+          "title": "Internal Communication & Employee Engagement Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T21:33:41.005Z"
         }
       ]
     },
