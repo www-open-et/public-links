@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3798,
+      "next_id": 3799,
       "links": [
         {
           "id": 1,
@@ -37974,6 +37974,16 @@
           "title": "Regional Health Care Financing Specialist (Two Positions) - Ethiopia",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:48.045Z"
+        },
+        {
+          "id": 3798,
+          "code": "3798",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/reservation-manager-cbbd7ac0",
+          "url_hash": "60057ea80fb9d6b8132da61206b640ec67d4eccd662051ad8cbf919bb20648da",
+          "title": "Reservation Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:49.771Z"
         }
       ]
     },
