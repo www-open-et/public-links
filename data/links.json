@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3941,
+      "next_id": 3942,
       "links": [
         {
           "id": 1,
@@ -39404,6 +39404,16 @@
           "title": "Accountant - Great Abyssinia PLC",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:27.645Z"
+        },
+        {
+          "id": 3941,
+          "code": "3941",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/JbJ7no3GyB-nutrition-assistant",
+          "url_hash": "9adf2903fe5cfbb5771600a2ebc651723e6f967f8461396e1fcfae7116abd19c",
+          "title": "Nutrition Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:28.073Z"
         }
       ]
     },
