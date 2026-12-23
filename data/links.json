@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3947,
+      "next_id": 3948,
       "links": [
         {
           "id": 1,
@@ -39464,6 +39464,16 @@
           "title": "Mason",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:30.551Z"
+        },
+        {
+          "id": 3947,
+          "code": "3947",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TkQghcioom-cost-and-budget-head-great-abyssinia-plc",
+          "url_hash": "397b4987b42c1387180716dc4da4e1fb0a417cb2f4f7b8d6e45549a08a8bf3d5",
+          "title": "Cost and Budget Head- Great Abyssinia PLC",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:30.965Z"
         }
       ]
     },
