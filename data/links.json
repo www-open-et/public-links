@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3822,
+      "next_id": 3823,
       "links": [
         {
           "id": 1,
@@ -38214,6 +38214,16 @@
           "title": "Engineering and Maintenance Manager-Awash Melkasa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:08.065Z"
+        },
+        {
+          "id": 3822,
+          "code": "3822",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YsybmhkaNO-import-and-export-ops-manager",
+          "url_hash": "86d0a017492c6c06980dfb2100dc971e7a67039f5adf25f4fd06c263d8e84a44",
+          "title": "Import and Export Ops Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:08.864Z"
         }
       ]
     },
