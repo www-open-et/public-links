@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3790,
+      "next_id": 3791,
       "links": [
         {
           "id": 1,
@@ -37894,6 +37894,16 @@
           "title": "KB Academy Multiple Job Vacancies in Addis Ababa",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:41.768Z"
+        },
+        {
+          "id": 3790,
+          "code": "3790",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/knowledge-management-learning-innovation-specialist-9473ea3f",
+          "url_hash": "2fe99ff8c724e0c6796663d92664c181bd8f850250b7ec2d9750c1f5fa4c2da8",
+          "title": "Knowledge Management Learning & Innovation Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:42.475Z"
         }
       ]
     },
