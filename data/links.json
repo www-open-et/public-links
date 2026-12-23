@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3796,
+      "next_id": 3797,
       "links": [
         {
           "id": 1,
@@ -37954,6 +37954,16 @@
           "title": "Oromia Bank Job Vacancies – 5 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:46.463Z"
+        },
+        {
+          "id": 3796,
+          "code": "3796",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/production-support-sustaining-engineer-9c21b953",
+          "url_hash": "d6808d98fb37f98f201a7dda7efad1cd155a60a5af45ae0f28441fbdef821b65",
+          "title": "Production Support / Sustaining Engineer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:47.239Z"
         }
       ]
     },
