@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3904,
+      "next_id": 3905,
       "links": [
         {
           "id": 1,
@@ -39034,6 +39034,16 @@
           "title": "Marketing and Bakery Ingredients Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:19.708Z"
+        },
+        {
+          "id": 3904,
+          "code": "3904",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/PldtpbGdIy-secretary-maternity-cover",
+          "url_hash": "24f8ea0a88f7e9c3289a0f60fa70b2ebe072332251b53339c19b6856527c0c34",
+          "title": "Secretary (Maternity Cover)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:20.141Z"
         }
       ]
     },
