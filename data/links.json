@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3950,
+      "next_id": 3951,
       "links": [
         {
           "id": 1,
@@ -39494,6 +39494,16 @@
           "title": "Senior Mechanic (Awash Tannery Factory)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:31.819Z"
+        },
+        {
+          "id": 3950,
+          "code": "3950",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/drSXwM58g1-terms-of-reference-tor-support-for-smes-to-diversify-products-and-strengthen-geographic-market-linkages-local-external-markets",
+          "url_hash": "8a4ac8695ddb5616ad97bfb0c01105f8a58c9b4ed3b6514026a285be9aa95c21",
+          "title": "Terms of Reference  (ToR) Support for SMEs to Diversify Products and Strengthen Geographic Market Li",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:32.202Z"
         }
       ]
     },
