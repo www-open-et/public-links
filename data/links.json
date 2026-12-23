@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3864,
+      "next_id": 3865,
       "links": [
         {
           "id": 1,
@@ -38634,6 +38634,16 @@
           "title": "SENIOR BID ON SOLAR ENERGY & PROJECT SPECIALIST",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:41.599Z"
+        },
+        {
+          "id": 3864,
+          "code": "3864",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RPgDvO0Clm-excutive-assistant",
+          "url_hash": "857cf090c4d801db47bf130afc41e0afd71178a2027dd77cc44a01c5581b4020",
+          "title": "Excutive Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:42.020Z"
         }
       ]
     },
