@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3973,
+      "next_id": 3974,
       "links": [
         {
           "id": 1,
@@ -39724,6 +39724,16 @@
           "title": "Machinist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:25.721Z"
+        },
+        {
+          "id": 3973,
+          "code": "3973",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1VoLQCnq53-executive-documentation-custom-clearance",
+          "url_hash": "9211984b18c139d9587ff6fdf9bd250e994cb91bf90f3cdac560a1c76cd48431",
+          "title": "Executive Documentation– Custom Clearance",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:26.158Z"
         }
       ]
     },
