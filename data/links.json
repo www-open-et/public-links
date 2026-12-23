@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3799,
+      "next_id": 3800,
       "links": [
         {
           "id": 1,
@@ -37984,6 +37984,16 @@
           "title": "Reservation Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:49.771Z"
+        },
+        {
+          "id": 3799,
+          "code": "3799",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/sales-marketing-representative-6-fresh-graduate-positions-cc6e6174",
+          "url_hash": "4e2eeb7cfbab1cffb4486fc98d9946370c309257f27702ce71ef0afaf1e7d266",
+          "title": "Sales & Marketing Representative – 6 Fresh Graduate Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:50.454Z"
         }
       ]
     },
