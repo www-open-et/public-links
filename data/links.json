@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3907,
+      "next_id": 3908,
       "links": [
         {
           "id": 1,
@@ -39064,6 +39064,16 @@
           "title": "Key Account Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:21.487Z"
+        },
+        {
+          "id": 3907,
+          "code": "3907",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/UwCQ7yvcRC-call-centre-operator-and-data-encoder",
+          "url_hash": "ae74541fdedb44664f618e2efe85b12e7c7a02dcb9ae829506934893781ea5c3",
+          "title": "Call Centre Operator and Data Encoder",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:21.910Z"
         }
       ]
     },
