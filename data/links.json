@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3988,
+      "next_id": 3989,
       "links": [
         {
           "id": 1,
@@ -39874,6 +39874,16 @@
           "title": "Product Manager – Radiology Equipment",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:32.141Z"
+        },
+        {
+          "id": 3988,
+          "code": "3988",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/OT51ijCdN3-executive-documentation-export",
+          "url_hash": "282cd14df076f30afddb6d68f0fb8dda44ca21b3e65e809d66ef3bdd17dce89d",
+          "title": "Executive Documentation– Export",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:32.565Z"
         }
       ]
     },
