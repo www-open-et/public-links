@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3852,
+      "next_id": 3853,
       "links": [
         {
           "id": 1,
@@ -38514,6 +38514,16 @@
           "title": "Project Sales Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:36.551Z"
+        },
+        {
+          "id": 3852,
+          "code": "3852",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5z6LvW0tkY-project-officer",
+          "url_hash": "5387f29452382f466fe6331270fc728fc20ff128edecadc18d38abe04a977906",
+          "title": "Project Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:36.986Z"
         }
       ]
     },
