@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3942,
+      "next_id": 3943,
       "links": [
         {
           "id": 1,
@@ -39414,6 +39414,16 @@
           "title": "Nutrition Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:28.073Z"
+        },
+        {
+          "id": 3942,
+          "code": "3942",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Li0a4INEXb-procurement-logistics-manager",
+          "url_hash": "c442d455e7f5024157007ccce858bd80ef913306a9464161bc34f06da3bf6de7",
+          "title": "Procurement & logistics Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:28.491Z"
         }
       ]
     },
