@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3985,
+      "next_id": 3986,
       "links": [
         {
           "id": 1,
@@ -39844,6 +39844,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:30.878Z"
+        },
+        {
+          "id": 3985,
+          "code": "3985",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/IDrLmeSTfo-regional-organizational-capacity-development-coach",
+          "url_hash": "2f84915c20791e0fd210a70381cc772297dccb24a638a39ed434e7cfd78ea6a9",
+          "title": "Regional Organizational Capacity Development Coach",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:31.275Z"
         }
       ]
     },
