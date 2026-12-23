@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3860,
+      "next_id": 3861,
       "links": [
         {
           "id": 1,
@@ -38594,6 +38594,16 @@
           "title": "Senior Sales and Marketing Officer - Blue Mountain ( Re advertise)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T07:36:39.912Z"
+        },
+        {
+          "id": 3860,
+          "code": "3860",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LdDPkKeaJ4-property-manager",
+          "url_hash": "fea756f0c20795a41bee37ef8dfff23ae4ede54c2dc108d103477b8204974624",
+          "title": "Property Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T07:36:40.320Z"
         }
       ]
     },
