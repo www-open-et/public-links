@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3922,
+      "next_id": 3923,
       "links": [
         {
           "id": 1,
@@ -39214,6 +39214,16 @@
           "title": "Process Chemist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:29.403Z"
+        },
+        {
+          "id": 3922,
+          "code": "3922",
+          "business": "kbjobs",
+          "url": "https://forms.gle/Ui15r7Kzy3KnKpvJA",
+          "url_hash": "7545118b465c007d26a24df25508214f948649ca9b0859424b221fd62de8ccbd",
+          "title": "Field Sales Representative (Jimma & Hosaena and surrounding)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:29.971Z"
         }
       ]
     },
