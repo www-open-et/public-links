@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3835,
+      "next_id": 3836,
       "links": [
         {
           "id": 1,
@@ -38344,6 +38344,16 @@
           "title": "Banquet/Outside Catering Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:18.691Z"
+        },
+        {
+          "id": 3835,
+          "code": "3835",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/u2dEPY3ESD-digital-marketing-and-branding-officer",
+          "url_hash": "0601c17bf9869ec223f9cf41abdb9b6a8659e12758ba011b21607d3c1d9aa5bb",
+          "title": "Digital Marketing and Branding Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:19.420Z"
         }
       ]
     },
