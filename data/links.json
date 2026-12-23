@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3960,
+      "next_id": 3961,
       "links": [
         {
           "id": 1,
@@ -39594,6 +39594,16 @@
           "title": "Nutrition Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:36.070Z"
+        },
+        {
+          "id": 3960,
+          "code": "3960",
+          "business": "kbjobs",
+          "url": "https://performancemanager5.successfactors.eu/sf/jobreq?jobId=55560&company=PlanInt",
+          "url_hash": "2bfebca79dbf8bbab6fefb59b0cc81b30db893863df27955743380b49d27a5a9",
+          "title": "Nutrition Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:36.504Z"
         }
       ]
     },
