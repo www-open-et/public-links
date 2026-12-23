@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3915,
+      "next_id": 3916,
       "links": [
         {
           "id": 1,
@@ -39144,6 +39144,16 @@
           "title": "Associate, Impact Communication",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:25.190Z"
+        },
+        {
+          "id": 3915,
+          "code": "3915",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/it3Kl1PBYF-software-engineer-intern-2026-graduates",
+          "url_hash": "a392039660bef3b8fface30f419615927106cf6c562812719d107aafe69bab18",
+          "title": "Software Engineer Intern (2026 Graduates)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:26.154Z"
         }
       ]
     },
