@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3981,
+      "next_id": 3982,
       "links": [
         {
           "id": 1,
@@ -39804,6 +39804,16 @@
           "title": "Chemist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:29.154Z"
+        },
+        {
+          "id": 3981,
+          "code": "3981",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8oT525KnEv-chemist",
+          "url_hash": "ad05e5a9f00f55d75a8e42cc98782ff6eb4276fdfb63f98dde9f46b75ef37fdb",
+          "title": "Oprator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:29.588Z"
         }
       ]
     },
