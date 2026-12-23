@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3773,
+      "next_id": 3774,
       "links": [
         {
           "id": 1,
@@ -37724,6 +37724,16 @@
           "title": "Senior Engineering Value, Cost Saving and Cost Control Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:27.041Z"
+        },
+        {
+          "id": 3773,
+          "code": "3773",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfhH2L75nGWxb5cVkDZX13fQdj8azKvUJBz6Qs56j0pxHBaeQ/viewform?usp=publish-editor",
+          "url_hash": "a872d9042d2fcc41de4703b8eb6195fa4ad9f803b94bd55eab0ed1221cf18438",
+          "title": "Senior Reserach, Business Development & Investment Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:27.865Z"
         }
       ]
     },
