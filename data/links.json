@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3791,
+      "next_id": 3792,
       "links": [
         {
           "id": 1,
@@ -37904,6 +37904,16 @@
           "title": "Knowledge Management Learning & Innovation Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:42.475Z"
+        },
+        {
+          "id": 3791,
+          "code": "3791",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/korean-hospital-job-vacancy-2026-3-positions-d25e7a7b",
+          "url_hash": "b36e363bc3117eb0cb5d2e73ea0519321e7da7b5c1e53b9746ee0cfc8f11d3d1",
+          "title": "Korean Hospital Job Vacancy 2026 – 3 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:43.295Z"
         }
       ]
     },
