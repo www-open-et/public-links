@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3786,
+      "next_id": 3787,
       "links": [
         {
           "id": 1,
@@ -37854,6 +37854,16 @@
           "title": "Global Bank Job Vacancies 2026 – 4 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:05:38.539Z"
+        },
+        {
+          "id": 3786,
+          "code": "3786",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/graduate-trainee-ifb-fresh-graduate-eabc0e56",
+          "url_hash": "e55f13449c93736e96c651703786d08187a44d70b10369ae4ff1a1d0517a28d4",
+          "title": "Graduate Trainee – IFB (Fresh Graduate)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:05:39.329Z"
         }
       ]
     },
