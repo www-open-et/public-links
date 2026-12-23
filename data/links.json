@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3839,
+      "next_id": 3840,
       "links": [
         {
           "id": 1,
@@ -38384,6 +38384,16 @@
           "title": "Freight Operational Manager (Logistics)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:21.908Z"
+        },
+        {
+          "id": 3839,
+          "code": "3839",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zc4bcA5nIX-plant-and-equipment-maintenance-division-head",
+          "url_hash": "78645acaed14e247ff19946b74915d12faa88fe8e6f83936186b57c82feb3ed8",
+          "title": "Plant and Equipment Maintenance Division Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:22.686Z"
         }
       ]
     },
