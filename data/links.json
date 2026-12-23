@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3817,
+      "next_id": 3818,
       "links": [
         {
           "id": 1,
@@ -38164,6 +38164,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:04.050Z"
+        },
+        {
+          "id": 3817,
+          "code": "3817",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/TAMSReZt4H-senior-reserach-business-development-investment-expert",
+          "url_hash": "3844027ad5f87bbb1c08d31699e172da658cb676f61cd332f733a81ff17a01d6",
+          "title": "Senior Reserach, Business Development & Investment Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:04.930Z"
         }
       ]
     },
