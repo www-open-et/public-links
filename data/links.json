@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4014,
+      "next_id": 4015,
       "links": [
         {
           "id": 1,
@@ -40134,6 +40134,16 @@
           "title": "Area Sales representative (ASR) / Adama",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T17:11:20.536Z"
+        },
+        {
+          "id": 4014,
+          "code": "4014",
+          "business": "kbjobs",
+          "url": "https://forms.gle/rghnyaTGez6baxGd9",
+          "url_hash": "97ad1c08ce63172533225b02868995cdbe14107d05dcf7bf74d73579f4c19a11",
+          "title": "Area Sales representative (ASR) / Adama",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T17:11:20.976Z"
         }
       ]
     },
