@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3972,
+      "next_id": 3973,
       "links": [
         {
           "id": 1,
@@ -39714,6 +39714,16 @@
           "title": "Software Engineer Intern (18 Positions)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T15:01:25.283Z"
+        },
+        {
+          "id": 3972,
+          "code": "3972",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/1B041WosQW-machinist",
+          "url_hash": "265d630ad0321516a2c292ebb9ad9d7bb98366aa60f8fbba57ff26c1f85e12ef",
+          "title": "Machinist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T15:01:25.721Z"
         }
       ]
     },
