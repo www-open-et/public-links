@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3894,
+      "next_id": 3895,
       "links": [
         {
           "id": 1,
@@ -38934,6 +38934,16 @@
           "title": "Executive Secretary",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T11:48:14.158Z"
+        },
+        {
+          "id": 3894,
+          "code": "3894",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7KswjE0lwz-dth-drilling-rig-operator",
+          "url_hash": "e2f232f2cdeb2b49e82023b8abca5ab165c793f3e19f787d7bf129979dcff5aa",
+          "title": "DTH Drilling Rig Operator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:14.734Z"
         }
       ]
     },
