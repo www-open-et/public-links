@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3883,
+      "next_id": 3884,
       "links": [
         {
           "id": 1,
@@ -38824,6 +38824,16 @@
           "title": "Food & Beverage (F&B) Cost Control Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T09:47:13.270Z"
+        },
+        {
+          "id": 3883,
+          "code": "3883",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSdeXhApnx5ZIkWQxItAgtCzng-5PtmQzAC9RAPaj0Fg9o_DRg/viewform?usp=publish-editor",
+          "url_hash": "7b16837b0f8dadb5d5c0ea2e3447d166c0228ef947fee3aa9b4c272678993e8b",
+          "title": "Social Media and Digital Marketing Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T11:48:09.160Z"
         }
       ]
     },
