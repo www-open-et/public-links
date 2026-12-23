@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3955,
+      "next_id": 3956,
       "links": [
         {
           "id": 1,
@@ -39544,6 +39544,16 @@
           "title": "EV_ Mechanic ( Electrical Vehicle_ Mechanic )",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T13:03:33.906Z"
+        },
+        {
+          "id": 3955,
+          "code": "3955",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/uggilAJnMK-carpenter",
+          "url_hash": "36bba62258fd4910ee6568b048d5a84352db594ef75034a3a7413203fec6f48a",
+          "title": "Carpenter",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T13:03:34.286Z"
         }
       ]
     },
