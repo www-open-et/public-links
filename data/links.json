@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 3833,
+      "next_id": 3834,
       "links": [
         {
           "id": 1,
@@ -38324,6 +38324,16 @@
           "title": "LENGTH MACHINE OPERATOR",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-23T05:06:17.130Z"
+        },
+        {
+          "id": 3833,
+          "code": "3833",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/pxFKOyZfi2-marketing-manager",
+          "url_hash": "c8cb4b5f5a50cc3dd59b891df51a137dc915c88b489145063b6d32e99a6094db",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-23T05:06:17.936Z"
         }
       ]
     },
