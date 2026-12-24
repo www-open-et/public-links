@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4039,
+      "next_id": 4040,
       "links": [
         {
           "id": 1,
@@ -40384,6 +40384,16 @@
           "title": "Manager, Partnership & MSME Support Division",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T08:06:33.360Z"
+        },
+        {
+          "id": 4039,
+          "code": "4039",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DpSliknYIN-chinese-and-english-fluent-executive-assistant",
+          "url_hash": "1e3f8d2790c56e4cc00f7db52ca9d24fbddb4f2da220f97fc6ef480cc5004837",
+          "title": "Chinese and English fluent Executive Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T08:06:33.914Z"
         }
       ]
     },
