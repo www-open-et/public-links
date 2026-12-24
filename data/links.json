@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4077,
+      "next_id": 4078,
       "links": [
         {
           "id": 1,
@@ -40764,6 +40764,16 @@
           "title": "Quality Control and Food Safety Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:38.431Z"
+        },
+        {
+          "id": 4077,
+          "code": "4077",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/AaA0U90UFJ-sen",
+          "url_hash": "a314040c5d89a675ed0e553b64b4ac709e9c948b89c2dac23e5d33c4dc6898aa",
+          "title": "Senior Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:38.981Z"
         }
       ]
     },
