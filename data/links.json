@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4114,
+      "next_id": 4115,
       "links": [
         {
           "id": 1,
@@ -41134,6 +41134,16 @@
           "title": "TSFP Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:36.626Z"
+        },
+        {
+          "id": 4114,
+          "code": "4114",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/zonal-tsfp-nutrition-coordinator-977630d1",
+          "url_hash": "d991bc326881d28fffb27c1ad5d011a5baf75aa8e0a5ceaf81e06bafd3e2dcd1",
+          "title": "Zonal TSFP Nutrition Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:37.074Z"
         }
       ]
     },
