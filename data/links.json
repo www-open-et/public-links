@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4061,
+      "next_id": 4062,
       "links": [
         {
           "id": 1,
@@ -40604,6 +40604,16 @@
           "title": "Group Head of Digital Growth and Commercialization",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T10:17:16.799Z"
+        },
+        {
+          "id": 4061,
+          "code": "4061",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/RhvSi3nNKs-inventory-record-controller",
+          "url_hash": "46aaedfdb5110ad90a00ba6a2a0d3d02afb396e26c95e92fa2aee3d7c1ab2a9a",
+          "title": "Inventory & Record Controller",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T10:17:17.295Z"
         }
       ]
     },
