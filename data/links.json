@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4133,
+      "next_id": 4134,
       "links": [
         {
           "id": 1,
@@ -41324,6 +41324,16 @@
           "title": "Driver/Logistics Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T19:33:24.613Z"
+        },
+        {
+          "id": 4133,
+          "code": "4133",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/logistics-assistance-warehouse-and-asset-420d5128",
+          "url_hash": "9de8d00e606b643c01a9d700dc4f03834797f9f363b7245467d8787211cb873f",
+          "title": "Logistics Assistance-Warehouse and Asset",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T19:33:25.050Z"
         }
       ]
     },
