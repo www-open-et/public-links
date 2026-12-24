@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4075,
+      "next_id": 4076,
       "links": [
         {
           "id": 1,
@@ -40744,6 +40744,16 @@
           "title": "Branch Manager “D”",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:37.381Z"
+        },
+        {
+          "id": 4075,
+          "code": "4075",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/7j9BRurA1A-it-systems-administrator-and-digital-marketing-coordinator",
+          "url_hash": "e73c412daba003253217bf31e5664f18383d2b3ca4c2989adc7b5f75ca9015ea",
+          "title": "IT Systems Administrator and Digital marketing Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:37.937Z"
         }
       ]
     },
