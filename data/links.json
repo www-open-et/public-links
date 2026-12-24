@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4109,
+      "next_id": 4110,
       "links": [
         {
           "id": 1,
@@ -41084,6 +41084,16 @@
           "title": "Distribution Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:34.446Z"
+        },
+        {
+          "id": 4109,
+          "code": "4109",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/marketing-and-communication-officer-9dd88fda",
+          "url_hash": "68325f8298ffe3001101e91077770d08d2c1e8825ee05c365060f93e4259638b",
+          "title": "Marketing and Communication Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:34.887Z"
         }
       ]
     },
