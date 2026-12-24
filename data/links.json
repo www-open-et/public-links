@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4138,
+      "next_id": 4139,
       "links": [
         {
           "id": 1,
@@ -41374,6 +41374,16 @@
           "title": "Science Programme Support Associate",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T19:33:26.863Z"
+        },
+        {
+          "id": 4138,
+          "code": "4138",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/senior-agronomy-advisor-d231530a",
+          "url_hash": "3492b2f2a56f077f7e6e9b47b8aa7085bbf8f94546f24eaea6164c18bc6ca425",
+          "title": "Senior Agronomy Advisor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T19:33:27.268Z"
         }
       ]
     },
