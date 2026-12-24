@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4097,
+      "next_id": 4098,
       "links": [
         {
           "id": 1,
@@ -40964,6 +40964,16 @@
           "title": "Project Officer (PO)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:49.064Z"
+        },
+        {
+          "id": 4097,
+          "code": "4097",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/sEMHqWxcjw-security-and-safety-head",
+          "url_hash": "fa51423e047c5093d0374561a51b72c8866edfe8affba8c97ffc6bb7dad716ef",
+          "title": "Security and Safety Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:49.605Z"
         }
       ]
     },
