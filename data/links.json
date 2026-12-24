@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4057,
+      "next_id": 4058,
       "links": [
         {
           "id": 1,
@@ -40564,6 +40564,16 @@
           "title": "Digital & Content Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T10:17:14.649Z"
+        },
+        {
+          "id": 4057,
+          "code": "4057",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6GQ3Hg8iI0-call-center-officer-inside-sales-lead-qualification",
+          "url_hash": "b0ac56ebbd964b2ac7cff67618ab89af6b48cdd01fe45b6f772858251e501671",
+          "title": "Call Center Officer (Inside Sales & Lead Qualification)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T10:17:15.215Z"
         }
       ]
     },
