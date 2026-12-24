@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4064,
+      "next_id": 4065,
       "links": [
         {
           "id": 1,
@@ -40634,6 +40634,16 @@
           "title": "Sales Representative (Apartments & Commercial Shops)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T10:17:18.345Z"
+        },
+        {
+          "id": 4064,
+          "code": "4064",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/cccc-ethiopia-job-vacanciies-multiple-positions-17c32a51",
+          "url_hash": "faf268a531a2fa768d7be8d830bdb5b552b5a41383e78d65e82e31a9f461ba62",
+          "title": "CCCC Ethiopia Job Vacanciies  – Multiple Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T11:51:42.351Z"
         }
       ]
     },
