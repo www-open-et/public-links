@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4062,
+      "next_id": 4063,
       "links": [
         {
           "id": 1,
@@ -40614,6 +40614,16 @@
           "title": "Inventory & Record Controller",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T10:17:17.295Z"
+        },
+        {
+          "id": 4062,
+          "code": "4062",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bLwYgbthyB-senior-sales-marketing-manager",
+          "url_hash": "14d28bb1e6ecf8b241a2400426efa8d72428150ed7b168aa7c1b2cf501df0b5a",
+          "title": "Senior Sales & Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T10:17:17.835Z"
         }
       ]
     },
