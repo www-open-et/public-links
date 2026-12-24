@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4096,
+      "next_id": 4097,
       "links": [
         {
           "id": 1,
@@ -40954,6 +40954,16 @@
           "title": "Junior Palliative Care Nurse (JPCN)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:48.505Z"
+        },
+        {
+          "id": 4096,
+          "code": "4096",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/rbredHhwNr-project-officer-po",
+          "url_hash": "7080e47e2213bef74f7d52ae9d6ac85e9eabc7eda34a99394de2fb3b9617ecc1",
+          "title": "Project Officer (PO)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:49.064Z"
         }
       ]
     },
