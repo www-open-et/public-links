@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4127,
+      "next_id": 4128,
       "links": [
         {
           "id": 1,
@@ -41264,6 +41264,16 @@
           "title": "Marketing & Research Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:42.271Z"
+        },
+        {
+          "id": 4127,
+          "code": "4127",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/xs0hCsdkGI-marketing-manager",
+          "url_hash": "2a3e871cb8229218f469c9361b2df96490d8a4323d5b771f8545f608d086bdac",
+          "title": "Marketing Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:42.703Z"
         }
       ]
     },
