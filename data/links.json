@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4059,
+      "next_id": 4060,
       "links": [
         {
           "id": 1,
@@ -40584,6 +40584,16 @@
           "title": "Sales Supervisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T10:17:15.743Z"
+        },
+        {
+          "id": 4059,
+          "code": "4059",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/HJBl9vjdCb-software-solution-architect",
+          "url_hash": "ccbc906875f69a51700733226b304f7330b6da0852a67762a5ded52d5b19970c",
+          "title": "Software Solution Architect",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T10:17:16.261Z"
         }
       ]
     },
