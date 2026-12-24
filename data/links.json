@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4094,
+      "next_id": 4095,
       "links": [
         {
           "id": 1,
@@ -40934,6 +40934,16 @@
           "title": "Cashier",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:47.438Z"
+        },
+        {
+          "id": 4094,
+          "code": "4094",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lLwLJy4hYA-talent-development-officer",
+          "url_hash": "3e89f0735b693168b3f45ea120a1daf160f77cf12f517f4b3a3e7a0e06603d40",
+          "title": "Talent Development Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:47.962Z"
         }
       ]
     },
