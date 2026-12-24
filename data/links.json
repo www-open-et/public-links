@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4072,
+      "next_id": 4073,
       "links": [
         {
           "id": 1,
@@ -40714,6 +40714,16 @@
           "title": "Gebeta SACCOS 15+ Marketing and Sales Professional – Fresh Graduate Job Vacanciies",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:35.836Z"
+        },
+        {
+          "id": 4072,
+          "code": "4072",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4A3BRNELoE-sales-officer-national-e-invoicing-campaign",
+          "url_hash": "a622e4feef21a74f1e3111f420d9b7adc4eef85f5feec842a0ef7553fc8a241d",
+          "title": "Sales Officer – National E-Invoicing Campaign",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:36.345Z"
         }
       ]
     },
