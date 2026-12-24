@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4080,
+      "next_id": 4081,
       "links": [
         {
           "id": 1,
@@ -40794,6 +40794,16 @@
           "title": "Cooperative training and Job Linkage and Accounting and Finance Department Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:40.094Z"
+        },
+        {
+          "id": 4080,
+          "code": "4080",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/D8fPAFpRLS-auditor",
+          "url_hash": "a5ae7865cfd80ead4bbe5fc04fd8cd3f4ef903898f99287b64bc7cfad074e553",
+          "title": "Auditor",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:40.651Z"
         }
       ]
     },
