@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4069,
+      "next_id": 4070,
       "links": [
         {
           "id": 1,
@@ -40684,6 +40684,16 @@
           "title": "GIZ Ethiopia Fresh Graduate Job Vacancies 2026 – 3 Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T11:51:44.683Z"
+        },
+        {
+          "id": 4069,
+          "code": "4069",
+          "business": "kbjobs",
+          "url": "https://erp.wagwagoelectric.com/jobs/assistant-technician-1168",
+          "url_hash": "3eefd407b4bf8c6b8f4ffb5e975ac7580f72629b5de01ee6e64c78ec6fa563bb",
+          "title": "Assistant Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:34.678Z"
         }
       ]
     },
