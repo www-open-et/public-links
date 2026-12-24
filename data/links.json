@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4041,
+      "next_id": 4042,
       "links": [
         {
           "id": 1,
@@ -40404,6 +40404,16 @@
           "title": "Customer Service Officer II Modjo Branch",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T08:06:34.406Z"
+        },
+        {
+          "id": 4041,
+          "code": "4041",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LT5EFgYRgP-part-time-graphic-designer",
+          "url_hash": "f0cc41517bd8d4d402daee32451f94ddca7bbb7b48ef540d745fbf56879fd47b",
+          "title": "Graphic Designer (Part-Time)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T08:06:34.963Z"
         }
       ]
     },
