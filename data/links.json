@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4092,
+      "next_id": 4093,
       "links": [
         {
           "id": 1,
@@ -40914,6 +40914,16 @@
           "title": "Manager – Commercial Import Execution Division",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:46.395Z"
+        },
+        {
+          "id": 4092,
+          "code": "4092",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/jKsOyBguP6-sales-manager-automobile-industry",
+          "url_hash": "8fbcd58849fdffdf59215dc8f1f28e45fe09f3c1e79d48eb9e4cf1f819695ed3",
+          "title": "SALES MANAGER (AUTOMOBILE INDUSTRY)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:46.959Z"
         }
       ]
     },
