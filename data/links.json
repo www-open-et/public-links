@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4137,
+      "next_id": 4138,
       "links": [
         {
           "id": 1,
@@ -41364,6 +41364,16 @@
           "title": "Project Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T19:33:26.396Z"
+        },
+        {
+          "id": 4137,
+          "code": "4137",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/science-programme-support-associate-42e85d1f",
+          "url_hash": "f5f087ef21e49fb8e80864933dfda9703f2b522a836d6396f53c9bcf2208f569",
+          "title": "Science Programme Support Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T19:33:26.863Z"
         }
       ]
     },
