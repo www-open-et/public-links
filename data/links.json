@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4136,
+      "next_id": 4137,
       "links": [
         {
           "id": 1,
@@ -41354,6 +41354,16 @@
           "title": "Nutrition Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T19:33:25.959Z"
+        },
+        {
+          "id": 4136,
+          "code": "4136",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/project-coordinator-2aa35853",
+          "url_hash": "cec68729d2053641261ea1ff9989278303cad36fe4138c68c1d142fcf79cfaaf",
+          "title": "Project Coordinator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T19:33:26.396Z"
         }
       ]
     },
