@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4095,
+      "next_id": 4096,
       "links": [
         {
           "id": 1,
@@ -40944,6 +40944,16 @@
           "title": "Talent Development Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:47.962Z"
+        },
+        {
+          "id": 4095,
+          "code": "4095",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/lvosEf64HT-junior-palliative-care-nurse-jpcn",
+          "url_hash": "384c9fcf594f32f8894cf048d4c2cb1ac5c21cb58b09b6fe3499cb15d61040a8",
+          "title": "Junior Palliative Care Nurse (JPCN)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:48.505Z"
         }
       ]
     },
