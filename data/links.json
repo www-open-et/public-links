@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4121,
+      "next_id": 4122,
       "links": [
         {
           "id": 1,
@@ -41204,6 +41204,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:39.684Z"
+        },
+        {
+          "id": 4121,
+          "code": "4121",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Pau8fcjoRZ-cost-accountant",
+          "url_hash": "bd8089b8e7f3f71c46c28fabb23ac18385b0642470d82d0c47b09cdae1c4266b",
+          "title": "Cost Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:40.117Z"
         }
       ]
     },
