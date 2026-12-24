@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4112,
+      "next_id": 4113,
       "links": [
         {
           "id": 1,
@@ -41114,6 +41114,16 @@
           "title": "Storekeeper",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:35.727Z"
+        },
+        {
+          "id": 4112,
+          "code": "4112",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/tsfp-facilitator-5c12e691",
+          "url_hash": "fe02e4c766ad3699280e92c3246629e43bbb0002a2072d995307406e8ae14236",
+          "title": "TSFP Facilitator",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:36.179Z"
         }
       ]
     },
