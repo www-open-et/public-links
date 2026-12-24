@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4120,
+      "next_id": 4121,
       "links": [
         {
           "id": 1,
@@ -41194,6 +41194,16 @@
           "title": "Administrative Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:39.247Z"
+        },
+        {
+          "id": 4120,
+          "code": "4120",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/MdipGA5XSf-accountant",
+          "url_hash": "765e4c28901e4c1afc5825ab9eb94492dec1e7a66b8aeb9411928eae202018aa",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:39.684Z"
         }
       ]
     },
