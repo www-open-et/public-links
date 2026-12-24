@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4063,
+      "next_id": 4064,
       "links": [
         {
           "id": 1,
@@ -40624,6 +40624,16 @@
           "title": "Senior Sales & Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T10:17:17.835Z"
+        },
+        {
+          "id": 4063,
+          "code": "4063",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/i2Bw4DVT3R-sales-representative-apartments-commercial-shops",
+          "url_hash": "c771fdc7ba0e6e6d6713d8518460b70a415aedf7a3a4844df6f218e88f0d23b2",
+          "title": "Sales Representative (Apartments & Commercial Shops)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T10:17:18.345Z"
         }
       ]
     },
