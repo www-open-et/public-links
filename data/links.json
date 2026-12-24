@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4046,
+      "next_id": 4047,
       "links": [
         {
           "id": 1,
@@ -40454,6 +40454,16 @@
           "title": "Principal Credit Analysis & Appraisal Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T08:06:37.237Z"
+        },
+        {
+          "id": 4046,
+          "code": "4046",
+          "business": "kbjobs",
+          "url": "https://forms.gle/sL5Xc5AgQPt6DWeP7",
+          "url_hash": "90d0231b11930d5996d7d6899f675d2b44b58388dc07c6c859f7cb292dde5b7b",
+          "title": "Customer Service Officer II Modjo Branch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T08:06:37.783Z"
         }
       ]
     },
