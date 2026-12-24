@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4110,
+      "next_id": 4111,
       "links": [
         {
           "id": 1,
@@ -41094,6 +41094,16 @@
           "title": "Marketing and Communication Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:34.887Z"
+        },
+        {
+          "id": 4110,
+          "code": "4110",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/readvertised-it-operations-associate-sc6-dollo-ado-1b60baef",
+          "url_hash": "5a50c0f90f41610aebc955a2ed3804a9c521a9b8de10cabb6191054009435314",
+          "title": "Readvertised - IT Operations Associate, SC6, Dollo Ado",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:35.283Z"
         }
       ]
     },
