@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4081,
+      "next_id": 4082,
       "links": [
         {
           "id": 1,
@@ -40804,6 +40804,16 @@
           "title": "Auditor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:40.651Z"
+        },
+        {
+          "id": 4081,
+          "code": "4081",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DE8RtmIl8t-accountant",
+          "url_hash": "4ca9a46498fb77e8e38a913af4dc636d7868aa1054c2cc52d94337ac7208933b",
+          "title": "Accountant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:41.209Z"
         }
       ]
     },
