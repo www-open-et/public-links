@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4124,
+      "next_id": 4125,
       "links": [
         {
           "id": 1,
@@ -41234,6 +41234,16 @@
           "title": "Sales Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:40.998Z"
+        },
+        {
+          "id": 4124,
+          "code": "4124",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mOx9yAchFa-senior-nurse",
+          "url_hash": "be3305fff9784e8aa65a6807fc5b3b01812056cd54b9dad4e75afb6e35eab994",
+          "title": "Senior Nurse",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:41.427Z"
         }
       ]
     },
