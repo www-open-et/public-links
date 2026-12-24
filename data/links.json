@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4076,
+      "next_id": 4077,
       "links": [
         {
           "id": 1,
@@ -40754,6 +40754,16 @@
           "title": "IT Systems Administrator and Digital marketing Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:37.937Z"
+        },
+        {
+          "id": 4076,
+          "code": "4076",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/8HOkXRqqXr-quality-control-and-food-safety-officer",
+          "url_hash": "e07850d2580f810ebb7274233c3906bcea49ef930e09e4cc8b5816ff4297a6de",
+          "title": "Quality Control and Food Safety Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:38.431Z"
         }
       ]
     },
