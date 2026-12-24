@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4066,
+      "next_id": 4067,
       "links": [
         {
           "id": 1,
@@ -40654,6 +40654,16 @@
           "title": "Ethiopian Airlines Job Vacancy 2026 – Jr. Flight Dispatcher",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T11:51:42.903Z"
+        },
+        {
+          "id": 4066,
+          "code": "4066",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/giz-ethiopia-fresh-graduate-job-vacancies-2026-3-positions-bb243867",
+          "url_hash": "b025c17c95be49ef24b6607c9966ec397a5fa7c85a6f76b0e55c91256ea68027",
+          "title": "GIZ Ethiopia Fresh Graduate Job Vacancies 2026 – 3 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T11:51:43.374Z"
         }
       ]
     },
