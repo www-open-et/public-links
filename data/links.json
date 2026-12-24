@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4036,
+      "next_id": 4037,
       "links": [
         {
           "id": 1,
@@ -40354,6 +40354,16 @@
           "title": "Marketing and Sales Professional",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T08:06:31.662Z"
+        },
+        {
+          "id": 4036,
+          "code": "4036",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6hJF6xWae1-accounting-manager",
+          "url_hash": "f6d144ff7f05fe79e06df960e0db3172ce67670c40a5d3495c029e9bbde2a0cc",
+          "title": "Accounting Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T08:06:32.221Z"
         }
       ]
     },
