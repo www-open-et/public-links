@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4128,
+      "next_id": 4129,
       "links": [
         {
           "id": 1,
@@ -41274,6 +41274,16 @@
           "title": "Marketing Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:42.703Z"
+        },
+        {
+          "id": 4128,
+          "code": "4128",
+          "business": "kbjobs",
+          "url": "https://www.wiseethiopia.org/",
+          "url_hash": "46d331f84d814c2ecaca4f09015cc195c3fa54982e87856952860112108f91d8",
+          "title": "Environmental and Agro-Processing Technology Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:43.516Z"
         }
       ]
     },
