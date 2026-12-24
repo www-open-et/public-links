@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4113,
+      "next_id": 4114,
       "links": [
         {
           "id": 1,
@@ -41124,6 +41124,16 @@
           "title": "TSFP Facilitator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:36.179Z"
+        },
+        {
+          "id": 4113,
+          "code": "4113",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/tsfp-officer-55a0a3cb",
+          "url_hash": "7aa653629132b64f560d4ba5c266433fea0b8c6d47a503a1fdf40565f976487b",
+          "title": "TSFP Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:36.626Z"
         }
       ]
     },
