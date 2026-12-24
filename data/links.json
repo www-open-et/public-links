@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4060,
+      "next_id": 4061,
       "links": [
         {
           "id": 1,
@@ -40594,6 +40594,16 @@
           "title": "Software Solution Architect",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T10:17:16.261Z"
+        },
+        {
+          "id": 4060,
+          "code": "4060",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ITfnov4nph-group-head-of-digital-growth-and-commercialization",
+          "url_hash": "0120c6f9c80d461c0563b2cdd08f80a5e36ce773c82cf7ee787e4fa7d6b709ba",
+          "title": "Group Head of Digital Growth and Commercialization",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T10:17:16.799Z"
         }
       ]
     },
