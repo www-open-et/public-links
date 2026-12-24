@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4115,
+      "next_id": 4116,
       "links": [
         {
           "id": 1,
@@ -41144,6 +41144,16 @@
           "title": "Zonal TSFP Nutrition Coordinator",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:37.074Z"
+        },
+        {
+          "id": 4115,
+          "code": "4115",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/18aYQKdPHt-environmental-and-agro-processing-technology-specialist",
+          "url_hash": "adac1bb389ead92846da7da6ef2cb520f406cec8f7526dd49c36a9fc00dce351",
+          "title": "Environmental and Agro-Processing Technology Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:37.515Z"
         }
       ]
     },
