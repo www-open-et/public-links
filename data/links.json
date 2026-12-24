@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4051,
+      "next_id": 4052,
       "links": [
         {
           "id": 1,
@@ -40504,6 +40504,16 @@
           "title": "Tax compliance Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T09:16:04.566Z"
+        },
+        {
+          "id": 4051,
+          "code": "4051",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LJE5d9mNdZ-telecom-engineer-on-behalf-of-our-client",
+          "url_hash": "174476add3f20348f386a079a10de65475337d1988621ced3bcecb51072ea6d3",
+          "title": "Telecom Engineer- On Behalf of Our client",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T09:16:05.115Z"
         }
       ]
     },
