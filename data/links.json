@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4098,
+      "next_id": 4099,
       "links": [
         {
           "id": 1,
@@ -40974,6 +40974,16 @@
           "title": "Security and Safety Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:49.605Z"
+        },
+        {
+          "id": 4098,
+          "code": "4098",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/z7gGaipnSL-technician",
+          "url_hash": "4bb622491b0562ad8b747a927314fa784fb35e3abdfc6876261f87768aa8e1d4",
+          "title": "Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:50.147Z"
         }
       ]
     },
