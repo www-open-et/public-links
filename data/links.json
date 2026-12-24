@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4084,
+      "next_id": 4085,
       "links": [
         {
           "id": 1,
@@ -40834,6 +40834,16 @@
           "title": "FAST FOOD CHEF",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:42.252Z"
+        },
+        {
+          "id": 4084,
+          "code": "4084",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/STzSj9JzDp-operation-manager",
+          "url_hash": "893c07376c3c017c9e3c7ec9d5ba7e9d3fad5fc4231dce7a3c2f29c3e769a4fa",
+          "title": "Operation Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:42.794Z"
         }
       ]
     },
