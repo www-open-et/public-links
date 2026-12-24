@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4088,
+      "next_id": 4089,
       "links": [
         {
           "id": 1,
@@ -40874,6 +40874,16 @@
           "title": "Assistant Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:44.324Z"
+        },
+        {
+          "id": 4088,
+          "code": "4088",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/ZThWHwoWWX-sales-person-import-export",
+          "url_hash": "4a9e8379b6c46e51d421857e2170e052d65a9fb3583a043260b0ab5ade262d06",
+          "title": "Sales Person (Import & Export)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:44.884Z"
         }
       ]
     },
