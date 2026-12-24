@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4038,
+      "next_id": 4039,
       "links": [
         {
           "id": 1,
@@ -40374,6 +40374,16 @@
           "title": "Nursing Team supervisor-  Begi - For West Wellega Mobile Clinics",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T08:06:32.802Z"
+        },
+        {
+          "id": 4038,
+          "code": "4038",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/DbA8lYHlCf-manager-partnership-msme-support-division",
+          "url_hash": "3f5e5845e2ce9dbdc187bfbcbad25f39c617b3da80dde64b0ccd971a0e92a383",
+          "title": "Manager, Partnership & MSME Support Division",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T08:06:33.360Z"
         }
       ]
     },
