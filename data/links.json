@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4106,
+      "next_id": 4107,
       "links": [
         {
           "id": 1,
@@ -41054,6 +41054,16 @@
           "title": "Marketing and Communication Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:33.140Z"
+        },
+        {
+          "id": 4106,
+          "code": "4106",
+          "business": "kbjobs",
+          "url": "https://docs.google.com/forms/d/1Re1g-72cfOMoVWcd2xpwp9VJuGlTVnqZZDelJjW9_ZI/edit",
+          "url_hash": "05ecfe8bebe1abbd08b7102027da4d39ace61c342d1d891357793a65186f3eb4",
+          "title": "Marketing & Research Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:33.574Z"
         }
       ]
     },
