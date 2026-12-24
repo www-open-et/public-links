@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4054,
+      "next_id": 4055,
       "links": [
         {
           "id": 1,
@@ -40534,6 +40534,16 @@
           "title": "Solution Architect SA",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T09:16:06.277Z"
+        },
+        {
+          "id": 4054,
+          "code": "4054",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ahadu-bank-multiple-job-vacancies-2026-54d1d5ad",
+          "url_hash": "3c14f11f545d4c526495bc55a9aeaa50011034950ffb21206e7baaf2890b9ef6",
+          "title": "Ahadu Bank Multiple Job Vacancies 2026",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T10:17:13.564Z"
         }
       ]
     },
