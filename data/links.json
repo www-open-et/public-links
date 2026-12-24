@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4053,
+      "next_id": 4054,
       "links": [
         {
           "id": 1,
@@ -40524,6 +40524,16 @@
           "title": "Operations Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T09:16:05.697Z"
+        },
+        {
+          "id": 4053,
+          "code": "4053",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/iTK0ZwzwcS-solution-architect-sa",
+          "url_hash": "617427bf0addf96ad1ff0a08a5cc9d7dd501b2805c80522c1972e17ac9be5ec6",
+          "title": "Solution Architect SA",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T09:16:06.277Z"
         }
       ]
     },
