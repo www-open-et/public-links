@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4139,
+      "next_id": 4140,
       "links": [
         {
           "id": 1,
@@ -41384,6 +41384,16 @@
           "title": "Senior Agronomy Advisor",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T19:33:27.268Z"
+        },
+        {
+          "id": 4139,
+          "code": "4139",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3haqzTfG51-junior-marketing-officer-marketing-associate",
+          "url_hash": "51ab667e38d279ce9f834f393fc867180567002808a3fb4638a109e06b660a13",
+          "title": "Junior Marketing Officer / Marketing Associate",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T19:33:27.720Z"
         }
       ]
     },
