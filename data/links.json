@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4074,
+      "next_id": 4075,
       "links": [
         {
           "id": 1,
@@ -40734,6 +40734,16 @@
           "title": "Deputy Director (DD)- Internal/External",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:36.891Z"
+        },
+        {
+          "id": 4074,
+          "code": "4074",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/73txeJfYcl-branch-manager-d",
+          "url_hash": "ddb58328c24e97cfa9c4b7a4f901f5748345912e4af3a1974d169b83bf825f09",
+          "title": "Branch Manager “D”",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:37.381Z"
         }
       ]
     },
