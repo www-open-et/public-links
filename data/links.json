@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4083,
+      "next_id": 4084,
       "links": [
         {
           "id": 1,
@@ -40824,6 +40824,16 @@
           "title": "Audit Section Head",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:41.755Z"
+        },
+        {
+          "id": 4083,
+          "code": "4083",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/O4ppQdF3rw-fast-food-chef",
+          "url_hash": "ad5d581c1247e19e7066bdedc5ceac2741cfc2aae6408633147d3b2b7d2770a0",
+          "title": "FAST FOOD CHEF",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:42.252Z"
         }
       ]
     },
