@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4105,
+      "next_id": 4106,
       "links": [
         {
           "id": 1,
@@ -41044,6 +41044,16 @@
           "title": "Senior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:32.701Z"
+        },
+        {
+          "id": 4105,
+          "code": "4105",
+          "business": "kbjobs",
+          "url": "https://africanparks.simplify.hr/vacancy/mb9ztq",
+          "url_hash": "794bbc76a4d08851af1488847534b044aec0ce6eb950cc015f1e0feebc5b712b",
+          "title": "Marketing and Communication Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:33.140Z"
         }
       ]
     },
