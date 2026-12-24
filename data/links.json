@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4126,
+      "next_id": 4127,
       "links": [
         {
           "id": 1,
@@ -41254,6 +41254,16 @@
           "title": "Senior Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:41.861Z"
+        },
+        {
+          "id": 4126,
+          "code": "4126",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/noYUIaYcZQ-marketing-research-manager",
+          "url_hash": "be08a8fe429ab7e4d02fa676fe644047b61cca4a4efd68a18296fe7e912079fb",
+          "title": "Marketing & Research Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:42.271Z"
         }
       ]
     },
