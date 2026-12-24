@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4065,
+      "next_id": 4066,
       "links": [
         {
           "id": 1,
@@ -40644,6 +40644,16 @@
           "title": "CCCC Ethiopia Job Vacanciies  – Multiple Positions",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T11:51:42.351Z"
+        },
+        {
+          "id": 4065,
+          "code": "4065",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/ethiopian-airlines-job-vacancy-2026-jr-flight-dispatcher-6b4d4d02",
+          "url_hash": "8ea4cc793da8734110ec4fec55d0441280a13af0e3f00eb785d3327c5a797071",
+          "title": "Ethiopian Airlines Job Vacancy 2026 – Jr. Flight Dispatcher",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T11:51:42.903Z"
         }
       ]
     },
