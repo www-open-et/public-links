@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4116,
+      "next_id": 4117,
       "links": [
         {
           "id": 1,
@@ -41154,6 +41154,16 @@
           "title": "Environmental and Agro-Processing Technology Specialist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:37.515Z"
+        },
+        {
+          "id": 4116,
+          "code": "4116",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/4KwWpE21EA-senior-finance-officer",
+          "url_hash": "491bdc1f235acd1a8e5517189190daca1630b6d918d407345c5feeea3cf0ca1d",
+          "title": "Senior Finance Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:37.954Z"
         }
       ]
     },
