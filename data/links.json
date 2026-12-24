@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4135,
+      "next_id": 4136,
       "links": [
         {
           "id": 1,
@@ -41344,6 +41344,16 @@
           "title": "Marketing & Innovation Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T19:33:25.515Z"
+        },
+        {
+          "id": 4135,
+          "code": "4135",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/nutrition-officer-5f017ceb",
+          "url_hash": "ed576b36c463c518ac9c65f24cd005d4be5bb688b7ada3b007bab187670b0fef",
+          "title": "Nutrition Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T19:33:25.959Z"
         }
       ]
     },
