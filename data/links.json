@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4102,
+      "next_id": 4103,
       "links": [
         {
           "id": 1,
@@ -41014,6 +41014,16 @@
           "title": "Junior Laboratory Technologist",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:31.281Z"
+        },
+        {
+          "id": 4102,
+          "code": "4102",
+          "business": "kbjobs",
+          "url": "https://a.peoplehum.com/abcwj",
+          "url_hash": "2ecc7cce9df068c5fc7913cc51fc425c851345dc52711768f2976448ba8f58fb",
+          "title": "Medical Radiology Technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:31.860Z"
         }
       ]
     },
