@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4037,
+      "next_id": 4038,
       "links": [
         {
           "id": 1,
@@ -40364,6 +40364,16 @@
           "title": "Accounting Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T08:06:32.221Z"
+        },
+        {
+          "id": 4037,
+          "code": "4037",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/AgOUlBplzM-nursing-team-supervisor-nts-begi-for-west-oromia-mobile-clinics",
+          "url_hash": "e5b88449a4302167e5c5b5e2a6d3101751bbeaa3497cab5c5d1df9c8367a8d1e",
+          "title": "Nursing Team supervisor-  Begi - For West Wellega Mobile Clinics",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T08:06:32.802Z"
         }
       ]
     },
