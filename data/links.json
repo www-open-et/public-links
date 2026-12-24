@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4073,
+      "next_id": 4074,
       "links": [
         {
           "id": 1,
@@ -40724,6 +40724,16 @@
           "title": "Sales Officer – National E-Invoicing Campaign",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:36.345Z"
+        },
+        {
+          "id": 4073,
+          "code": "4073",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/6KpapxyGQx-deputy-director-dd-internalexternal",
+          "url_hash": "078caa23c07d9b0da411e21d988a9baa299b3058f9d3bbb4e8190bbf2e4a4d5b",
+          "title": "Deputy Director (DD)- Internal/External",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:36.891Z"
         }
       ]
     },
