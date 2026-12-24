@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4049,
+      "next_id": 4050,
       "links": [
         {
           "id": 1,
@@ -40484,6 +40484,16 @@
           "title": "Accounting Manager",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T08:06:38.864Z"
+        },
+        {
+          "id": 4049,
+          "code": "4049",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/3bz85HTa1Z-senior-system-deployment-engineer-field",
+          "url_hash": "188bfd7153b80e2c1530e177acacdece86b9dbd5e276c6109ea51860e8d7c0fc",
+          "title": "Senior System Deployment Engineer  (Field)",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T09:16:04.023Z"
         }
       ]
     },
