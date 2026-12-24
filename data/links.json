@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4099,
+      "next_id": 4100,
       "links": [
         {
           "id": 1,
@@ -40984,6 +40984,16 @@
           "title": "Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:50.147Z"
+        },
+        {
+          "id": 4099,
+          "code": "4099",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/zSTqK07Qw4-accountant-finance-and-tax-officer",
+          "url_hash": "f8a05b3cc73b25e6285ec55291c001ed2955ed955c73a5851fc74d3d4d61b9ff",
+          "title": "Accountant / Finance and Tax Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:50.697Z"
         }
       ]
     },
