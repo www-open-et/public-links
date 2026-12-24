@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4082,
+      "next_id": 4083,
       "links": [
         {
           "id": 1,
@@ -40814,6 +40814,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:41.209Z"
+        },
+        {
+          "id": 4082,
+          "code": "4082",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/LhAbNBpaxk-audit-section-head",
+          "url_hash": "2c3af5276e319a5106b31d21dbc6474829ad18361b00afa5120534182ec5eaaf",
+          "title": "Audit Section Head",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:41.755Z"
         }
       ]
     },
