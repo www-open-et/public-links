@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4070,
+      "next_id": 4071,
       "links": [
         {
           "id": 1,
@@ -40694,6 +40694,16 @@
           "title": "Assistant Technician",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:34.678Z"
+        },
+        {
+          "id": 4070,
+          "code": "4070",
+          "business": "kbjobs",
+          "url": "https://erp.wagwagoelectric.com/jobs/technician-1169",
+          "url_hash": "7cae6938be01397bc30787a10ef791f7c6a0bb2be91f43c17e88a12daf2fb7c9",
+          "title": "Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:35.286Z"
         }
       ]
     },
