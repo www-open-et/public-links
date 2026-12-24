@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4068,
+      "next_id": 4069,
       "links": [
         {
           "id": 1,
@@ -40674,6 +40674,16 @@
           "title": "Accountant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T11:51:43.906Z"
+        },
+        {
+          "id": 4068,
+          "code": "4068",
+          "business": "kbjobs",
+          "url": "https://www.giz-jobs.com/ethiopia-djibouti/?job=junior-travel-management-specialist-135-2026-85d035e6c3c2",
+          "url_hash": "4db8a85993cff1a1d424cffed86dc1a59f00c9bfc3626b7b0fce3e2b1cf0b969",
+          "title": "GIZ Ethiopia Fresh Graduate Job Vacancies 2026 – 3 Positions",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T11:51:44.683Z"
         }
       ]
     },
