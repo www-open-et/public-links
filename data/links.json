@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4042,
+      "next_id": 4043,
       "links": [
         {
           "id": 1,
@@ -40414,6 +40414,16 @@
           "title": "Graphic Designer (Part-Time)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T08:06:34.963Z"
+        },
+        {
+          "id": 4042,
+          "code": "4042",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/YeBQUXxLQJ-marketing-and-sales-manager",
+          "url_hash": "ce7361339f884b9822c06bb14d19603202a5a3e38d60ce73d9106524340a94d3",
+          "title": "Marketing and Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T08:06:35.536Z"
         }
       ]
     },
