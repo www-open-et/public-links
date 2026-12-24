@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4089,
+      "next_id": 4090,
       "links": [
         {
           "id": 1,
@@ -40884,6 +40884,16 @@
           "title": "Sales Person (Import & Export)",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:44.884Z"
+        },
+        {
+          "id": 4089,
+          "code": "4089",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/bKKCrVj3xj-logistics-officer",
+          "url_hash": "cc90f79b1cde52fd44c9063ccc4500fe01e337fd5e8904924cabde0f96db60c2",
+          "title": "LOGISTICS OFFICER",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:45.373Z"
         }
       ]
     },
