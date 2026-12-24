@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4123,
+      "next_id": 4124,
       "links": [
         {
           "id": 1,
@@ -41224,6 +41224,16 @@
           "title": "Marketing and Communication Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:40.557Z"
+        },
+        {
+          "id": 4123,
+          "code": "4123",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/mMPYspFRke-sales-manager",
+          "url_hash": "5e5b24a7c3b3ee75abe8bc4dc9008e05aa9a6bd473741fdbb23c597eda1694e1",
+          "title": "Sales Manager",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:40.998Z"
         }
       ]
     },
