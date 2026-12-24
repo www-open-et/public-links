@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4132,
+      "next_id": 4133,
       "links": [
         {
           "id": 1,
@@ -41314,6 +41314,16 @@
           "title": "Branch Business Relationship Manager-IFB",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T19:33:24.168Z"
+        },
+        {
+          "id": 4132,
+          "code": "4132",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/driver-logistics-assistant-65382610",
+          "url_hash": "ec5e12509b82d71f3fd304e172ae4ce5e4b85c086006869135cd995e25d989bd",
+          "title": "Driver/Logistics Assistant",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T19:33:24.613Z"
         }
       ]
     },
