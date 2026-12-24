@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4100,
+      "next_id": 4101,
       "links": [
         {
           "id": 1,
@@ -40994,6 +40994,16 @@
           "title": "Accountant / Finance and Tax Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:50.697Z"
+        },
+        {
+          "id": 4100,
+          "code": "4100",
+          "business": "kbjobs",
+          "url": "https://forms.gle/8wG1uNXPoc73GVLJ8",
+          "url_hash": "680263ad498f1ec7b014ff17264e6277141b6b557369f47a2ece226d499094d5",
+          "title": "Sales Officer – National E-Invoicing Campaign",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:51.234Z"
         }
       ]
     },
