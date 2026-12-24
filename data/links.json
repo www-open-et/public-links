@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4090,
+      "next_id": 4091,
       "links": [
         {
           "id": 1,
@@ -40894,6 +40894,16 @@
           "title": "LOGISTICS OFFICER",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:45.373Z"
+        },
+        {
+          "id": 4090,
+          "code": "4090",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/foGQ0lYOFq-regional-csocbo-capacity-strengthening-trainerscoaches",
+          "url_hash": "1baa26f9aed643e37a283e3cce57c4cc9b743c6ce4bf4bf0b7a5982a1592612a",
+          "title": "Regional CSO/CBO Capacity Strengthening Trainers/Coaches",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:45.931Z"
         }
       ]
     },
