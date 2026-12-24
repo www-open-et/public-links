@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4040,
+      "next_id": 4041,
       "links": [
         {
           "id": 1,
@@ -40394,6 +40394,16 @@
           "title": "Chinese and English fluent Executive Assistant",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T08:06:33.914Z"
+        },
+        {
+          "id": 4040,
+          "code": "4040",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Faxk2hs2l9-customer-service-officer-i-modjo-branch",
+          "url_hash": "e53ae12d6910f6202a5a9b5f23c03523effcabd7ed0d3adc19d9080abb707986",
+          "title": "Customer Service Officer II Modjo Branch",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T08:06:34.406Z"
         }
       ]
     },
