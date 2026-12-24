@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4117,
+      "next_id": 4118,
       "links": [
         {
           "id": 1,
@@ -41164,6 +41164,16 @@
           "title": "Senior Finance Officer",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T17:22:37.954Z"
+        },
+        {
+          "id": 4117,
+          "code": "4117",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/5T0E4OLjbY-junior-laboratory-technologist",
+          "url_hash": "f22183e79460a00827711bf3292c6999d52b0ddfdfe13596c489e06cde0ae83c",
+          "title": "Junior Laboratory Technologist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T17:22:38.398Z"
         }
       ]
     },
