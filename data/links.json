@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4033,
+      "next_id": 4034,
       "links": [
         {
           "id": 1,
@@ -40324,6 +40324,16 @@
           "title": "Senior HR Planning and Recruitment Expert",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T07:06:24.247Z"
+        },
+        {
+          "id": 4033,
+          "code": "4033",
+          "business": "kbjobs",
+          "url": "https://forms.gle/ZRcM9Tx1vmAzsyuZ9",
+          "url_hash": "1aab07f1b9d2b2a2e4c507050c89da854319fe93bedd5051818049d347e0f548",
+          "title": "Senior HR Planning and Recruitment Expert",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T07:06:24.802Z"
         }
       ]
     },
