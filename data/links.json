@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4087,
+      "next_id": 4088,
       "links": [
         {
           "id": 1,
@@ -40864,6 +40864,16 @@
           "title": "Sales Representative",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T13:31:43.833Z"
+        },
+        {
+          "id": 4087,
+          "code": "4087",
+          "business": "kbjobs",
+          "url": "https://ethiojobs.net/job/Xg2QvidbqH-assistant-technician",
+          "url_hash": "b621d7dbf971e9b0bbac326e6792ac6157e00566d905ba105dde6b290e40a6cf",
+          "title": "Assistant Technician",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T13:31:44.324Z"
         }
       ]
     },
