@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4045,
+      "next_id": 4046,
       "links": [
         {
           "id": 1,
@@ -40444,6 +40444,16 @@
           "title": "Nursing Team Supervisor - Nekemete- For mobile clinics in East Wellega",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T08:06:36.675Z"
+        },
+        {
+          "id": 4045,
+          "code": "4045",
+          "business": "kbjobs",
+          "url": "https://forms.gle/ocWeY3bRHv57yjRh7",
+          "url_hash": "e56506b65e46f18c0ac5cf6280b4c2b39e399d8830c799d3fe8c10ee5a2f4f71",
+          "title": "Principal Credit Analysis & Appraisal Officer",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T08:06:37.237Z"
         }
       ]
     },
