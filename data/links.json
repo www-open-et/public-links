@@ -3,7 +3,7 @@
   "businesses": {
     "kbjobs": {
       "name": "kb-jobs",
-      "next_id": 4055,
+      "next_id": 4056,
       "links": [
         {
           "id": 1,
@@ -40544,6 +40544,16 @@
           "title": "Ahadu Bank Multiple Job Vacancies 2026",
           "description": "Review the destination, then continue to the original source or application page.",
           "created_at": "2026-12-24T10:17:13.564Z"
+        },
+        {
+          "id": 4055,
+          "code": "4055",
+          "business": "kbjobs",
+          "url": "https://etcareers.com/jobs/enat-bank-fresh-graduate-job-vacancy-2026-junior-customer-service-specialist-ce368508",
+          "url_hash": "508c8f5a2affef17e13d77298ef01c4d0df9821b79134280c9f6a3341963e9cf",
+          "title": "Enat Bank Fresh Graduate Job Vacancy 2026 – Junior Customer Service Specialist",
+          "description": "Review the destination, then continue to the original source or application page.",
+          "created_at": "2026-12-24T10:17:14.114Z"
         }
       ]
     },
